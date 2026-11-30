@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 931" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t d">
+<title id="t">Where the vow falls</title>
+<desc id="d">Three rows, one for each account, and three columns: before the bread, the bread, and after the bread or after supper (meta to deipnēsai). Matthew 26:26-29 and Mark 14:22-26 narrate bread and then one cup, my blood of the new covenant, and the vow attaches to it. Luke 22:14-20 narrates two cups: the first, before the bread, carries the vow (22:17-18); the second, after supper, is the new covenant in my blood (22:20). 1 Corinthians 11:23-26 narrates bread and then the cup after supper, the new covenant in my blood, with no vow.</desc>
+<rect width="720" height="931" fill="#faf6ec"/>
+<rect x="8" y="8" width="704" height="915" fill="none" stroke="#3b2f1e" stroke-width="2.5"/>
+<rect x="14" y="14" width="692" height="903" fill="none" stroke="#3b2f1e" stroke-width="0.8"/>
+<text x="360.0" y="50.0" font-size="26" fill="#3b2f1e" text-anchor="middle" font-weight="bold" letter-spacing="2">WHERE THE VOW FALLS</text>
+<text x="360.0" y="78.0" font-size="15" fill="#6b5a3e" text-anchor="middle" font-style="italic">The cups in the three accounts of the Last Supper</text>
+<path d="M210.0 92 H510.0" stroke="#3b2f1e" stroke-width="0.8"/>
+<circle cx="360.0" cy="92" r="3" fill="#3b2f1e"/>
+<rect x="186.0" y="112" width="166.0" height="28" rx="4" fill="#3b2f1e"/>
+<text x="269.0" y="131.0" font-size="11.5" fill="#faf6ec" text-anchor="middle" font-weight="bold" letter-spacing="0.8">BEFORE THE BREAD</text>
+<rect x="360.0" y="112" width="166.0" height="28" rx="4" fill="#3b2f1e"/>
+<text x="443.0" y="131.0" font-size="11.5" fill="#faf6ec" text-anchor="middle" font-weight="bold" letter-spacing="0.8">THE BREAD</text>
+<rect x="534.0" y="112" width="166.0" height="28" rx="4" fill="#3b2f1e"/>
+<text x="617.0" y="131.0" font-size="11.5" fill="#faf6ec" text-anchor="middle" font-weight="bold" letter-spacing="0.8">AFTER THE BREAD</text>
+<text x="700.0" y="156.0" font-size="12" fill="#6b5a3e" text-anchor="end" font-style="italic">Luke and Paul: “after supper”,</text>
+<text x="700.0" y="172.0" font-size="12" fill="#6b5a3e" text-anchor="end" font-style="italic">μετὰ τὸ δειπνῆσαι (meta to deipnēsai)</text>
+<rect x="28" y="180" width="664" height="153" rx="6" fill="#efe4d0" opacity="0.5"/>
+<text x="38.0" y="208.0" font-size="13.5" fill="#3b2f1e" font-weight="bold">Matthew 26:26-29</text>
+<text x="38.0" y="226.0" font-size="13.5" fill="#3b2f1e" font-weight="bold">Mark 14:22-26</text>
+<text x="38.0" y="246.0" font-size="12.5" fill="#6b5a3e" font-style="italic">one cup</text>
+<path d="M206.0 256.5 H332.0" stroke="#6b5a3e" stroke-width="1" stroke-dasharray="2 4"/>
+<g transform="translate(443.0 212.0) scale(0.833)"><rect x="-20" y="-14" width="40" height="28" rx="4" fill="#e9cf98" stroke="#8a6440" stroke-width="1.6"/><circle cx="-12" cy="-7" r="1.2" fill="#8a6440"/><circle cx="-12" cy="0" r="1.2" fill="#8a6440"/><circle cx="-12" cy="7" r="1.2" fill="#8a6440"/><circle cx="-4" cy="-7" r="1.2" fill="#8a6440"/><circle cx="-4" cy="0" r="1.2" fill="#8a6440"/><circle cx="-4" cy="7" r="1.2" fill="#8a6440"/><circle cx="4" cy="-7" r="1.2" fill="#8a6440"/><circle cx="4" cy="0" r="1.2" fill="#8a6440"/><circle cx="4" cy="7" r="1.2" fill="#8a6440"/><circle cx="12" cy="-7" r="1.2" fill="#8a6440"/><circle cx="12" cy="0" r="1.2" fill="#8a6440"/><circle cx="12" cy="7" r="1.2" fill="#8a6440"/><path d="M-14 -14 V14 M14 -14 V14" stroke="#8a6440" stroke-width="0.8" opacity="0.5"/></g>
+<rect x="360.0" y="242.0" width="166.0" height="52.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="368.0" y="264.8" font-size="15" fill="#3b2f1e" font-weight="bold">Bread</text>
+<text x="368.0" y="282.3" font-size="13.5" fill="#3b2f1e" font-style="italic">“this is my body”</text>
+<g transform="translate(617.0 212.0) scale(0.833)"><path d="M-14 -20 H14 Q14 0 2 4 V14 H10 V20 H-10 V14 H-2 V4 Q-14 0 -14 -20 Z" fill="#e8c46a" stroke="#a67c3d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-12 -16 H12 Q11 -6 0 -4 Q-11 -6 -12 -16 Z" fill="#8b1e1e" opacity="0.85"/></g>
+<g transform="translate(583.0 208.0) scale(0.500)"><circle r="18" fill="#8b1e1e"/><circle r="13" fill="none" stroke="#f1dcd4" stroke-width="1.2"/><path d="M-7 0 L-2 6 L8 -6" stroke="#faf6ec" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="567.0" y="212.0" font-size="11.5" fill="#8b1e1e" text-anchor="end" font-weight="bold">THE VOW</text>
+<rect x="534.0" y="242.0" width="166.0" height="85.0" rx="5" fill="#fbf1ec" stroke="#8b1e1e" stroke-width="2"/>
+<text x="542.0" y="264.8" font-size="15" fill="#3b2f1e" font-weight="bold">One cup</text>
+<text x="542.0" y="282.3" font-size="13.5" fill="#3b2f1e" font-style="italic">“this is my blood of</text>
+<text x="542.0" y="299.3" font-size="13.5" fill="#3b2f1e" font-style="italic">the new covenant”</text>
+<text x="542.0" y="315.5" font-size="12.5" fill="#6b5a3e" font-style="italic">Matthew 26:28, WEB</text>
+<rect x="28" y="343" width="664" height="170" rx="6" fill="#efe4d0" opacity="0.5"/>
+<text x="38.0" y="371.0" font-size="13.5" fill="#3b2f1e" font-weight="bold">Luke 22:14-20</text>
+<text x="38.0" y="391.0" font-size="12.5" fill="#6b5a3e" font-style="italic">two cups</text>
+<g transform="translate(269.0 375.0) scale(0.833)"><path d="M-14 -20 H14 Q14 0 2 4 V14 H10 V20 H-10 V14 H-2 V4 Q-14 0 -14 -20 Z" fill="#e8c46a" stroke="#a67c3d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-12 -16 H12 Q11 -6 0 -4 Q-11 -6 -12 -16 Z" fill="#8b1e1e" opacity="0.85"/></g>
+<g transform="translate(235.0 371.0) scale(0.500)"><circle r="18" fill="#8b1e1e"/><circle r="13" fill="none" stroke="#f1dcd4" stroke-width="1.2"/><path d="M-7 0 L-2 6 L8 -6" stroke="#faf6ec" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="219.0" y="375.0" font-size="11.5" fill="#8b1e1e" text-anchor="end" font-weight="bold">THE VOW</text>
+<rect x="186.0" y="405.0" width="166.0" height="102.0" rx="5" fill="#fbf1ec" stroke="#8b1e1e" stroke-width="2"/>
+<text x="194.0" y="427.8" font-size="15" fill="#3b2f1e" font-weight="bold">First cup</text>
+<text x="194.0" y="445.3" font-size="13.5" fill="#3b2f1e" font-style="italic">“I will not drink at</text>
+<text x="194.0" y="462.3" font-size="13.5" fill="#3b2f1e" font-style="italic">all again from the</text>
+<text x="194.0" y="479.3" font-size="13.5" fill="#3b2f1e" font-style="italic">fruit of the vine”</text>
+<text x="194.0" y="495.5" font-size="12.5" fill="#6b5a3e" font-style="italic">Luke 22:17-18, WEB</text>
+<g transform="translate(443.0 375.0) scale(0.833)"><rect x="-20" y="-14" width="40" height="28" rx="4" fill="#e9cf98" stroke="#8a6440" stroke-width="1.6"/><circle cx="-12" cy="-7" r="1.2" fill="#8a6440"/><circle cx="-12" cy="0" r="1.2" fill="#8a6440"/><circle cx="-12" cy="7" r="1.2" fill="#8a6440"/><circle cx="-4" cy="-7" r="1.2" fill="#8a6440"/><circle cx="-4" cy="0" r="1.2" fill="#8a6440"/><circle cx="-4" cy="7" r="1.2" fill="#8a6440"/><circle cx="4" cy="-7" r="1.2" fill="#8a6440"/><circle cx="4" cy="0" r="1.2" fill="#8a6440"/><circle cx="4" cy="7" r="1.2" fill="#8a6440"/><circle cx="12" cy="-7" r="1.2" fill="#8a6440"/><circle cx="12" cy="0" r="1.2" fill="#8a6440"/><circle cx="12" cy="7" r="1.2" fill="#8a6440"/><path d="M-14 -14 V14 M14 -14 V14" stroke="#8a6440" stroke-width="0.8" opacity="0.5"/></g>
+<rect x="360.0" y="405.0" width="166.0" height="51.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="368.0" y="427.8" font-size="15" fill="#3b2f1e" font-weight="bold">Bread</text>
+<text x="368.0" y="444.5" font-size="12.5" fill="#6b5a3e" font-style="italic">Luke 22:19</text>
+<g transform="translate(617.0 375.0) scale(0.833)"><path d="M-14 -20 H14 Q14 0 2 4 V14 H10 V20 H-10 V14 H-2 V4 Q-14 0 -14 -20 Z" fill="#e8c46a" stroke="#a67c3d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-12 -16 H12 Q11 -6 0 -4 Q-11 -6 -12 -16 Z" fill="#8b1e1e" opacity="0.85"/></g>
+<rect x="534.0" y="405.0" width="166.0" height="85.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="542.0" y="427.8" font-size="15" fill="#3b2f1e" font-weight="bold">Second cup</text>
+<text x="542.0" y="445.3" font-size="13.5" fill="#3b2f1e" font-style="italic">“This cup is the new</text>
+<text x="542.0" y="462.3" font-size="13.5" fill="#3b2f1e" font-style="italic">covenant in my blood”</text>
+<text x="542.0" y="478.5" font-size="12.5" fill="#6b5a3e" font-style="italic">Luke 22:20, WEB</text>
+<rect x="28" y="523" width="664" height="169" rx="6" fill="#efe4d0" opacity="0.5"/>
+<text x="38.0" y="551.0" font-size="13.5" fill="#3b2f1e" font-weight="bold">1 Corinthians 11:23-26</text>
+<text x="38.0" y="571.0" font-size="12.5" fill="#6b5a3e" font-style="italic">one cup</text>
+<path d="M206.0 607.5 H332.0" stroke="#6b5a3e" stroke-width="1" stroke-dasharray="2 4"/>
+<g transform="translate(443.0 555.0) scale(0.833)"><rect x="-20" y="-14" width="40" height="28" rx="4" fill="#e9cf98" stroke="#8a6440" stroke-width="1.6"/><circle cx="-12" cy="-7" r="1.2" fill="#8a6440"/><circle cx="-12" cy="0" r="1.2" fill="#8a6440"/><circle cx="-12" cy="7" r="1.2" fill="#8a6440"/><circle cx="-4" cy="-7" r="1.2" fill="#8a6440"/><circle cx="-4" cy="0" r="1.2" fill="#8a6440"/><circle cx="-4" cy="7" r="1.2" fill="#8a6440"/><circle cx="4" cy="-7" r="1.2" fill="#8a6440"/><circle cx="4" cy="0" r="1.2" fill="#8a6440"/><circle cx="4" cy="7" r="1.2" fill="#8a6440"/><circle cx="12" cy="-7" r="1.2" fill="#8a6440"/><circle cx="12" cy="0" r="1.2" fill="#8a6440"/><circle cx="12" cy="7" r="1.2" fill="#8a6440"/><path d="M-14 -14 V14 M14 -14 V14" stroke="#8a6440" stroke-width="0.8" opacity="0.5"/></g>
+<rect x="360.0" y="585.0" width="166.0" height="51.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="368.0" y="607.8" font-size="15" fill="#3b2f1e" font-weight="bold">Bread</text>
+<text x="368.0" y="624.5" font-size="12.5" fill="#6b5a3e" font-style="italic">1 Corinthians 11:23-24</text>
+<g transform="translate(617.0 555.0) scale(0.833)"><path d="M-14 -20 H14 Q14 0 2 4 V14 H10 V20 H-10 V14 H-2 V4 Q-14 0 -14 -20 Z" fill="#e8c46a" stroke="#a67c3d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-12 -16 H12 Q11 -6 0 -4 Q-11 -6 -12 -16 Z" fill="#8b1e1e" opacity="0.85"/></g>
+<rect x="534.0" y="585.0" width="166.0" height="101.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="542.0" y="607.8" font-size="15" fill="#3b2f1e" font-weight="bold">Cup, after supper</text>
+<text x="542.0" y="625.3" font-size="13.5" fill="#3b2f1e" font-style="italic">“This cup is the new</text>
+<text x="542.0" y="642.3" font-size="13.5" fill="#3b2f1e" font-style="italic">covenant in my blood”</text>
+<text x="542.0" y="658.5" font-size="13" fill="#6b5a3e">no vow narrated</text>
+<text x="542.0" y="674.5" font-size="12.5" fill="#6b5a3e" font-style="italic">1 Corinthians 11:25, WEB</text>
+<g transform="translate(210.0 718.0) scale(0.458)"><circle r="18" fill="#8b1e1e"/><circle r="13" fill="none" stroke="#f1dcd4" stroke-width="1.2"/><path d="M-7 0 L-2 6 L8 -6" stroke="#faf6ec" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="226.0" y="723.0" font-size="13" fill="#8b1e1e" font-style="italic">the vow: “I will not drink … until”</text>
+<text x="360.0" y="758.5" font-size="13" fill="#6b5a3e" text-anchor="middle">Matthew and Mark attach the vow to the cup He has just called His blood. Luke attaches it to</text>
+<text x="360.0" y="774.5" font-size="13" fill="#6b5a3e" text-anchor="middle">a first cup, before the bread, and Paul agrees with Luke that the covenant cup came after</text>
+<text x="360.0" y="790.5" font-size="13" fill="#6b5a3e" text-anchor="middle">supper.</text>
+<path d="M210.0 810 H510.0" stroke="#a67c3d" stroke-width="0.8"/>
+<text x="360.0" y="834.0" font-size="16" fill="#3b2f1e" text-anchor="middle" font-style="italic">“I will not drink of this fruit of the vine from now on, until that day</text>
+<text x="360.0" y="856.0" font-size="16" fill="#3b2f1e" text-anchor="middle" font-style="italic">when I drink it anew with you in my Father’s Kingdom.”</text>
+<text x="360.0" y="878.0" font-size="13" fill="#6b5a3e" text-anchor="middle" font-style="italic">Matthew 26:29, WEB</text>
+<text x="696.0" y="909.0" font-size="11" fill="#6b5a3e" text-anchor="end" font-style="italic">After the manner of Clarence Larkin · the-way.lewy.au</text>
+</svg>

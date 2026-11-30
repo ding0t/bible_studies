@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Genesis 11:10-32"
 bible_references: ["Genesis 5:1-32", "Genesis 7:11", "Genesis 11:10-32", "Genesis 12:4", "Exodus 12:40-41", "1 Kings 6:1", "Acts 7:4", "Galatians 3:17"]
 date_created: 2026-08-22
-date_modified: 2026-10-22
+date_modified: 2026-11-30
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -37,19 +37,7 @@ Every dated event in Scripture ultimately hangs on one extra-biblical peg: a sol
 
 Above Terah the method changes completely. Genesis 5 and 11 give a father's age at his heir's birth for nineteen consecutive generations, ten from Adam to Noah and nine from Shem to Terah, and nowhere else does Scripture supply that. But those are exactly the figures the manuscript traditions disagree about, so the count above Abraham is only as firm as the text you read it from.
 
-```mermaid
-flowchart LR
-    subgraph E["ELASTIC — the count varies by manuscript"]
-        direction TB
-        A["Creation<br/>3959-5425 BC<br/>depending on the tradition"] --> B["The Flood"] --> C["Babel"]
-    end
-    subgraph R["RIGID — the dates are fixed by anchors"]
-        direction TB
-        D["Abraham<br/>1951 BC<br/>all traditions agree"] --> F["Exodus"] --> G["Solomon's temple"] --> H["Exile and return"] --> I["Christ"]
-    end
-    E --> R
-    J["763 BC eclipse<br/>Assyrian eponym list"] -.->|"anchors everything<br/>by working backward"| R
-```
+[![A timeline at scale from 5600 BC to AD 100. Left of Abraham is the elastic zone: three springs, one per manuscript tradition, run from creation (Masoretic 3959 BC, Samaritan 4200 BC, Septuagint 5425 BC) to Abraham in 1951 BC, where all agree. Right of him is the rigid zone: a rod through the Exodus, Solomon's temple, the exile and Christ, pinned by the eclipse of 763 BC in the Assyrian eponym list, which anchors everything by working backward.](../assets/img/chronology/elastic-and-rigid.svg)](../assets/img/chronology/elastic-and-rigid.svg)
 
 ## The spine
 
@@ -57,32 +45,7 @@ The order of events is certain even where their dates are not. No manuscript tra
 
 The spine — order first, dates second.
 
-```mermaid
-flowchart TD
-    subgraph elastic["Elastic — the order is firm, the dates are not"]
-      direction TB
-      A["Creation<br/>Adam and Eve"] --> B["The Flood<br/>eight survive, six of childbearing age"]
-      B --> C["Babel<br/>the seventy clans scatter"]
-    end
-    subgraph hinge["The hinge"]
-      direction TB
-      D["Abraham<br/>every tradition agrees on 1951 BC"]
-    end
-    subgraph rigid["Rigid — anchored to datable events"]
-      direction TB
-      E["Exodus<br/>Israel leaves Egypt"] --> F["Solomon<br/>the first temple begun"]
-      F --> G["Exile<br/>Jerusalem falls, then the return"]
-      G --> H["Antiochus<br/>the temple desecrated and rededicated"]
-      H --> I["Christ<br/>crucified and raised"]
-    end
-    subgraph since["Since"]
-      direction TB
-      J["The church age<br/>running now"]
-    end
-    elastic --> hinge
-    hinge --> rigid
-    rigid --> since
-```
+[![The order of events, which no manuscript tradition disputes, drawn as a spine. The elastic stretch, joined by a spring and dashed because its dates vary: creation, Adam and Eve; the Flood, eight survive and six of childbearing age; Babel, the seventy clans scatter. The hinge: Abraham, on whose year, 1951 BC, every tradition agrees. The rigid stretch, joined by a rod: the Exodus; Solomon and the first temple; the exile and return; Antiochus, the temple desecrated and rededicated; Christ, crucified and raised. Since then, the church age.](../assets/img/chronology/the-spine.svg)](../assets/img/chronology/the-spine.svg)
 
 ## The elastic zone: creation to Abraham
 
@@ -105,13 +68,7 @@ retired.
 
 The stretch itself is what varies. Measured in years from creation to Abraham's birth:
 
-```mermaid
-xychart-beta
-    title "Length of the elastic zone — creation to Abraham, in years"
-    x-axis ["Masoretic", "Samaritan", "Septuagint"]
-    y-axis "years" 0 --> 3600
-    bar [2008, 2249, 3474]
-```
+[![Years from creation to Abraham's birth in each manuscript tradition, drawn as stretched springs on one scale: Masoretic 2,008 years, from 3959 BC; Samaritan 2,249 years, from 4200 BC; Septuagint 3,474 years, from 5425 BC. Every bar ends at Abraham in 1951 BC.](../assets/img/chronology/elastic-lengths.svg)](../assets/img/chronology/elastic-lengths.svg)
 
 The Septuagint's chain is half as long again as the Samaritan's, and about three-quarters longer than the Masoretic's. Which of them preserves the older figures is a text-critical question, not an arithmetical one, and [Genealogy and Times](genealogy-times.md) works through the evidence — including the finding that the Samaritan Pentateuch sides with the Masoretic Text six times to nil in Genesis 5 and with the Septuagint six times to nil in Genesis 11, which is why the two chapters cannot be decided as one block.
 

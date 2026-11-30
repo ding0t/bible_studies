@@ -8,7 +8,7 @@ draft: false
 primary_passage: "2 Corinthians 5:1-10"
 bible_references: ["2 Corinthians 1:8-9", "2 Corinthians 1:22", "2 Corinthians 4:16-18", "2 Corinthians 5:1-10", "Philippians 1:21-24", "Philippians 3:21", "Luke 23:43", "Luke 16:19-31", "Ephesians 4:8-10", "Ephesians 1:14", "Colossians 2:15", "Genesis 38:17-20", "Leviticus 23:10", "Acts 18:3", "Revelation 6:9-11", "Revelation 20:13-14", "1 Thessalonians 4:13-18", "1 Corinthians 15:20-23", "1 Corinthians 15:51-53", "2 Peter 2:4", "Jude 6", "Jude 14-15", "Isaiah 24:21-22", "Genesis 6:1-4", "Numbers 21:8-9", "2 Kings 18:4"]
 date_created: 2026-09-26
-date_modified: 2026-11-15
+date_modified: 2026-11-30
 ai_provider_models:
   - anthropic/claude-opus-5.5
   - anthropic/claude-sonnet-5.5
@@ -348,29 +348,7 @@ thesis marks that timing as contested. The same question, at greater length, is 
 The sections above, laid out at once. The two tracks run side by side because that is the claim:
 **one realm holding two conditions**, of which only one was emptied.
 
-```mermaid
-flowchart TD
-    subgraph BEF["Before the resurrection · a chasm fixed between · Luke 16:26"]
-      direction LR
-      B1["<b>Abraham's side</b><br/>the righteous dead,<br/>comforted<br/>Luke 16:22"]
-      B2["<b>torment</b><br/>the unrighteous<br/>Luke 16:23"]
-      B1 ~~~ B2
-    end
-    subgraph NOW["Now · since the ascension"]
-      direction LR
-      N1["<b>with Christ</b>,<br/>away from the body,<br/>conscious, waiting,<br/><i>still unclothed</i><br/>2 Cor 5:8 · Rev 6:9"]
-      N2["<b>torment</b>,<br/>still occupied<br/>Rev 20:13"]
-      N1 ~~~ N2
-    end
-    subgraph FIN["At His coming, and after"]
-      direction LR
-      F1["<b>raised imperishable</b><br/>the body, out<br/>of the grave<br/>1 Cor 15:53"]
-      F2["Death and Hades<br/>into the lake of fire<br/>Rev 20:14"]
-      F1 ~~~ F2
-    end
-    BEF --> NOW
-    NOW --> FIN
-```
+[![Three rows, two columns. Before the resurrection the righteous dead are at Abraham's side, comforted, and the unrighteous in torment, one realm with a great chasm fixed between (Luke 16:22-26). Now, since the ascension, the believer who dies is away from the body and at home with the Lord, conscious and waiting and still unclothed (2 Corinthians 5:4, 8; Philippians 1:23; Revelation 6:9-10), while the other side is still occupied (Revelation 20:13). When the righteous side emptied is marked contested: Paradise moved on the two-compartment reading (Luke 23:43; 2 Corinthians 12:2-4; Revelation 2:7), and the ESV Study Bible reads it as heaven throughout. At His coming the body is raised imperishable (1 Corinthians 15:52-53), and Death and Hades are thrown into the lake of fire (Revelation 20:14).](../assets/img/last-things/one-realm-two-conditions.svg)](../assets/img/last-things/one-realm-two-conditions.svg)
 
 The picture settles two things. **The change was on one side only.** The right-hand column runs
 unbroken from Luke 16 to Revelation 20, which is why "the descent emptied Hades" says more than the

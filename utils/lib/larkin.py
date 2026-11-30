@@ -142,3 +142,121 @@ def credit(h):
                 "end", fill=MUTED, italic=True)
 
 
+
+
+# --- wrapped text, nodes and arrows: the diagram kit for the Larkin hand -------------------------
+# The relationship and sequence plates that replaced the mermaid flowcharts are built from these, so
+# every node across the site measures, wraps and marks its confidence the same way.
+
+def width_of(s, size, bold=False):
+    """Georgia's average advance, measured: ~0.5 em roman, ~0.56 em bold."""
+    return len(s) * size * (0.56 if bold else 0.5)
+
+
+def wrap(s, size, width, bold=False):
+    words, lines, cur = s.split(), [], ""
+    for w in words:
+        trial = f"{cur} {w}".strip()
+        if width_of(trial, size, bold) > width and cur:
+            lines.append(cur)
+            cur = w
+        else:
+            cur = trial
+    return lines + [cur] if cur else lines
+
+
+# row kinds for node(): (size, weight, italic, fill, line height)
+ROW = {
+    "title": (15, "bold", False, INK, 19),
+    "body": (13.5, None, False, INK, 17),
+    "quote": (13.5, None, True, INK, 17),
+    "muted": (13, None, False, MUTED, 16),
+    "ref": (12.5, None, True, MUTED, 16),
+    "red": (14, "bold", False, RED, 18),
+    "big": (18, "bold", False, INK, 22),
+}
+
+
+def rows_height(rows, width):
+    h = 0
+    for s, kind in rows:
+        size, weight, _, _, lh = ROW[kind]
+        h += lh * len(wrap(s, size, width, bool(weight)))
+    return h
+
+
+def rows_svg(x, y, rows, width, anchor="start"):
+    """Wrapped rows from a top edge y; returns (svg, height)."""
+    out, ty = [], y
+    for s, kind in rows:
+        size, weight, italic, fill, lh = ROW[kind]
+        for ln in wrap(s, size, width, bool(weight)):
+            out.append(text(x, ty + lh * 0.78, ln, size, anchor, weight, fill, italic))
+            ty += lh
+    return out, ty - y
+
+
+def node(x, y, w, rows, icon=None, icon_size=40, dashed=False, stroke=INK, fill=CARD, pad=10,
+         min_h=0, centre=False, sw=1.4):
+    """A card of wrapped rows with an optional pictogram on its left. Returns (svg, height).
+
+    rows: [(text, kind)], kind from ROW. Dashed is the plate's inference mark."""
+    from lib.pictos import pict  # pictos imports this module's inks
+    tx = x + pad + (icon_size + 8 if icon else 0)
+    tw = x + w - pad - tx
+    inner = rows_height(rows, tw)
+    h = max(min_h, inner + 2 * pad, (icon_size + 2 * pad) if icon else 0)
+    dash = ' stroke-dasharray="5 4"' if dashed else ""
+    out = [f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" rx="5" fill="{fill}" '
+           f'stroke="{stroke}" stroke-width="{sw}"{dash}/>']
+    if icon:
+        out.append(pict(icon, x + pad + icon_size / 2, y + h / 2, icon_size))
+    ty = y + (h - inner) / 2
+    if centre:
+        svg, _ = rows_svg(tx + tw / 2, ty, rows, tw, "middle")
+    else:
+        svg, _ = rows_svg(tx, ty, rows, tw)
+    return out + svg, h
+
+
+def arrow(x1, y1, x2, y2, colour=INK, dashed=False, width=1.8, head=9):
+    """A straight arrow, head at (x2, y2)."""
+    ang = math.degrees(math.atan2(y2 - y1, x2 - x1))
+    k = head * 0.8 / max(1e-6, math.hypot(x2 - x1, y2 - y1))
+    ex, ey = x2 - (x2 - x1) * k, y2 - (y2 - y1) * k
+    dash = ' stroke-dasharray="6 4"' if dashed else ""
+    return [f'<path d="M{x1:.1f} {y1:.1f} L{ex:.1f} {ey:.1f}" stroke="{colour}" stroke-width="{width}" '
+            f'fill="none"{dash}/>', arrow_head(x2, y2, ang, head, colour)]
+
+
+def arrow_path(pts, colour=INK, dashed=False, width=1.8, head=9):
+    """An elbowed arrow through the points, head on the last."""
+    (xa, ya), (xb, yb) = pts[-2], pts[-1]
+    ang = math.degrees(math.atan2(yb - ya, xb - xa))
+    k = head * 0.8 / max(1e-6, math.hypot(xb - xa, yb - ya))
+    end = (xb - (xb - xa) * k, yb - (yb - ya) * k)
+    d = "M" + " L".join(f"{px:.1f} {py:.1f}" for px, py in list(pts[:-1]) + [end])
+    dash = ' stroke-dasharray="6 4"' if dashed else ""
+    return [f'<path d="{d}" stroke="{colour}" stroke-width="{width}" fill="none" '
+            f'stroke-linejoin="round"{dash}/>', arrow_head(xb, yb, ang, head, colour)]
+
+
+def closing(y, line, ref, size=16):
+    """The plate's last line: what the scene shows about God, in the text's words."""
+    out = [f'<path d="M{W / 2 - 150} {y - 24} H{W / 2 + 150}" stroke="{GOLD_EDGE}" stroke-width="0.8"/>']
+    ty = y
+    for ln in wrap(line, size, W - 120):
+        out.append(text(W / 2, ty, ln, size, "middle", italic=True))
+        ty += size + 6
+    out.append(text(W / 2, ty, ref, 13, "middle", fill=MUTED, italic=True))
+    return out, ty + 13 - y
+
+
+def key_solid_dashed(x, y, solid="Stated in the text", dashed="Inferred, or a reading"):
+    """The confidence key every diagram carries: solid is stated, dashed is inference."""
+    out = [f'<rect x="{x}" y="{y}" width="34" height="18" rx="3" fill="{CARD}" stroke="{INK}" stroke-width="1.4"/>',
+           text(x + 42, y + 14, solid, 13)]
+    x2 = x + 50 + width_of(solid, 13) + 24
+    out += [f'<rect x="{x2}" y="{y}" width="34" height="18" rx="3" fill="{CARD}" stroke="{INK}" '
+            f'stroke-width="1.4" stroke-dasharray="5 4"/>', text(x2 + 42, y + 14, dashed, 13)]
+    return out

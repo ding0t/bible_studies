@@ -619,12 +619,96 @@ def type_stands_on():
     return "\n".join(svg_open(h, "What the picture stands on", desc) + out + ["</svg>"]) + "\n"
 
 
+# ---------------------------------------------------------------------------------------------
+# wife-of-the-lamb.md: the marriage and what it brings (replaced a mermaid flowchart).
+# ---------------------------------------------------------------------------------------------
+
+from lib.larkin import (PAPER, credit, node, arrow, closing, rows_svg)  # noqa: E402
+from lib.pictos import pict  # noqa: E402
+
+GIFTS = [
+    ("door_light", [("Rest", "title"), ("σαββατισμός (sabbatismos)", "muted"),
+                    ("“there remains a Sabbath rest for the people of God”", "quote"), ("Hebrews 4:9", "ref")]),
+    ("crown", [("Reign", "title"), ("συμβασιλεύω (symbasileuō)", "muted"),
+               ("“if we endure, we will also reign with him”", "quote"), ("2 Timothy 2:12 · Revelation 20:6", "ref")]),
+    ("deed", [("Inheritance, both ways", "title"),
+              ("“In him we have obtained an inheritance”; and “his glorious inheritance in the saints”", "quote"),
+              ("Ephesians 1:11, 14, 18", "ref")]),
+    ("family", [("Family", "title"), ("υἱοθεσία (huiothesia), adoption · πατριά (patria), family", "muted"),
+                ("“from whom every family in heaven and on earth is named”", "quote"), ("Ephesians 1:5 · 3:15", "ref")]),
+]
+
+
+def marriage_and_its_gifts():
+    out = [heading_line for heading_line in heading("The Marriage and What It Brings",
+                                                     "Four gifts of the Lamb's wife, and the one that crowns them")]
+    y = 118
+    cx = W / 2
+    # the marriage: two rings in a gold medallion
+    out.append(f'<circle cx="{cx}" cy="{y + 56}" r="56" fill="{GOLD_TINT}" stroke="{GOLD_EDGE}" stroke-width="2.4"/>')
+    out.append(f'<circle cx="{cx}" cy="{y + 56}" r="49" fill="none" stroke="{GOLD_EDGE}" stroke-width="0.8"/>')
+    out.append(pict("rings", cx, y + 50, 62))
+    y += 124
+    out.append(text(cx, y, "The marriage of the Lamb", 18, "middle", "bold"))
+    out.append(text(cx, y + 20, "ἡ γυνὴ αὐτοῦ (hē gynē autou), “his wife” · Revelation 19:7", 13, "middle",
+                    italic=True, fill=MUTED))
+    y += 40
+    hub = y
+    cw, gap = 300, 48
+    xs = [cx - cw - gap / 2, cx + gap / 2]
+    y += 24
+    cards = [(xs[i % 2], icon, rows) for i, (icon, rows) in enumerate(GIFTS)]
+    row1 = max(node(xs[0], 0, cw, GIFTS[0][1], icon="crown", icon_size=46)[1],
+               node(xs[1], 0, cw, GIFTS[1][1], icon="crown", icon_size=46)[1])
+    row2 = max(node(xs[0], 0, cw, GIFTS[2][1], icon="crown", icon_size=46)[1],
+               node(xs[1], 0, cw, GIFTS[3][1], icon="crown", icon_size=46)[1])
+    tops = [y, y, y + row1 + 18, y + row1 + 18]
+    # one trunk down the middle, a branch to each gift
+    out.append(f'<path d="M{cx} {hub - 6} V{tops[2] + row2 / 2}" stroke="{GOLD_EDGE}" stroke-width="2.4"/>')
+    for (x, icon, rows), top, rh in zip(cards, tops, (row1, row1, row2, row2)):
+        mid = top + rh / 2
+        edge = x + cw if x < cx else x
+        out += arrow(cx, mid, edge + (3 if x < cx else -3), mid, colour=GOLD_EDGE, width=2)
+        s, h = node(x, top, cw, rows, icon=icon, icon_size=46, min_h=rh)
+        out += s
+    y += row1 + 18 + row2
+    # every gift runs on to His face
+    face_y = y + 120
+    for x in xs:
+        out += arrow(x + cw / 2, y + 2, cx + (-40 if x < cx else 40), face_y - 52, colour=GOLD_EDGE, width=1.8)
+    out.append(f'<circle cx="{cx}" cy="{face_y}" r="58" fill="{GOLD_TINT}" opacity="0.9"/>')
+    out.append(pict("radiance", cx, face_y, 96))
+    y = face_y + 76
+    out.append(text(cx, y, "His face", 20, "middle", "bold"))
+    out.append(text(cx, y + 22, "“They will see his face, and his name will be on their foreheads.”", 14.5, "middle",
+                    italic=True))
+    out.append(text(cx, y + 40, "Revelation 22:4, ESV · drawn as light: the text gives no form", 12.5, "middle",
+                    italic=True, fill=MUTED))
+    y += 90
+    c, ch = closing(y, "“The Spirit and the Bride say, ‘Come.’”", "Revelation 22:17, ESV")
+    out += c
+    h = y + ch + 40
+    desc = ("The marriage of the Lamb (Revelation 19:7, hē gynē autou, his wife) with the four gifts the study "
+            "traces from it: rest, sabbatismos (Hebrews 4:9); reign, symbasileuō (2 Timothy 2:12; Revelation "
+            "20:6); inheritance both ways, ours in Him and His in the saints (Ephesians 1:11, 14, 18); and "
+            "family, huiothesia and patria (Ephesians 1:5; 3:15). All four lead to His face (Revelation 22:4), "
+            "drawn as light. It closes on Revelation 22:17: The Spirit and the Bride say, Come.")
+    return "\n".join(svg_open(h, "The marriage and what it brings", desc) + out + [credit(h), "</svg>"]) + "\n"
+
+
+def arrow_path_in(x0, y0, x1, y1):
+    """A gentle curve from the medallion's foot to the top of a card."""
+    return [f'<path d="M{x0:.1f} {y0:.1f} C{x0:.1f} {y0 + 24:.1f} {x1:.1f} {y1 - 30:.1f} {x1:.1f} {y1 - 8:.1f}" '
+            f'stroke="{GOLD_EDGE}" stroke-width="1.8" fill="none"/>', arrow_head(x1, y1, 90, 9, GOLD_EDGE)]
+
+
 PLATES = {
     "promised-messiah": promised_messiah,
     "bride-through-scripture": bride_through_scripture,
     "wedding-pattern": wedding_pattern,
     "bride-and-the-ages": bride_and_the_ages,
     "type-stands-on": type_stands_on,
+    "marriage-and-its-gifts": marriage_and_its_gifts,
 }
 
 

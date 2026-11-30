@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Psalm 90:1-17"
 bible_references: ["Psalm 90:1-17", "Psalm 89:46-52", "Psalm 92:1-14", "Psalm 106:45", "Psalm 102:27", "Exodus 32:12-14", "Exodus 34:6", "Numbers 14:29", "Numbers 14:34", "Deuteronomy 33:1", "Genesis 3:19", "Ecclesiastes 6:6", "Judges 7:19", "Hebrews 1:8-12", "Hebrews 13:8", "John 1:14", "2 Timothy 1:10", "1 Corinthians 15:58", "2 Peter 3:4", "2 Peter 3:8-9"]
 date_created: 2026-09-26
-date_modified: 2026-11-15
+date_modified: 2026-11-30
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -274,15 +274,7 @@ Peter's scoffers ask the question of Psalm 89 — "Where is the promise of his c
 — and he answers with Psalm 90:4: "with the Lord one day is as a thousand years, and a thousand
 years as one day" (2 Peter 3:8, ESV). He is repeating the Psalter's move.
 
-```mermaid
-flowchart LR
-    A["Psalm 89 · Book III closes<br/>'How long, O LORD?' (89:46)<br/>'Where is your steadfast love of old' (89:49)"]
-    B["Psalm 90 · Book IV opens<br/>'from everlasting to everlasting you are God' (90:2)<br/>'a thousand years... as yesterday' (90:4)"]
-    C["2 Peter 3:4 · the scoffers<br/>'Where is the promise of his coming?'"]
-    D["2 Peter 3:8 · Peter's answer<br/>'one day is as a thousand years,<br/>and a thousand years as one day'"]
-    A -->|"doxology, Ps 89:52"| B
-    C -->|"the same pattern"| D
-```
+[![Two complaints and two answers in the same shape. In the Psalter, Book III closes on Psalm 89's How long, O LORD? and Where is your steadfast love of old (89:46, 49); after the doxology (89:52), Book IV opens with Psalm 90: from everlasting to everlasting you are God, and a thousand years in your sight are as yesterday (90:2, 4). In 2 Peter 3 the scoffers ask, Where is the promise of his coming? (3:4), and Peter answers with Psalm 90: one day is as a thousand years, and a thousand years as one day (3:8), drawn as a balance held level.](../assets/img/last-things/psalter-and-peter.svg)](../assets/img/last-things/psalter-and-peter.svg)
 
 The top arrow is a textual seam: Psalm 89's doxology closes Book III, and Psalm 90 opens Book IV.
 The lower arrow is a resemblance. Peter's next sentence gives the reason for the wait: the Lord "is

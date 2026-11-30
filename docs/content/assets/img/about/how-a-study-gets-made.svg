@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 881" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t d">
+<title id="t">How a study gets made</title>
+<desc id="d">A passage or question goes through historical and literary context (author, audience, occasion, genre), a word study in the original language grounded in local lexical data, and cross-references and translation comparison; those three are the exegesis. Commentaries come last, to check the reading and never to form it. Then human review checks every line against Scripture: what does not hold up goes back to the context step, and what is verified and owned is published.</desc>
+<rect width="720" height="881" fill="#faf6ec"/>
+<rect x="8" y="8" width="704" height="865" fill="none" stroke="#3b2f1e" stroke-width="2.5"/>
+<rect x="14" y="14" width="692" height="853" fill="none" stroke="#3b2f1e" stroke-width="0.8"/>
+<text x="360.0" y="50.0" font-size="26" fill="#3b2f1e" text-anchor="middle" font-weight="bold" letter-spacing="2">HOW A STUDY GETS MADE</text>
+<text x="360.0" y="78.0" font-size="15" fill="#6b5a3e" text-anchor="middle" font-style="italic">Exegesis first: what the text meant, then and there</text>
+<path d="M210.0 92 H510.0" stroke="#3b2f1e" stroke-width="0.8"/>
+<circle cx="360.0" cy="92" r="3" fill="#3b2f1e"/>
+<rect x="130.0" y="112.0" width="420.0" height="58.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(159.0 141.0) scale(0.792)"><circle r="20" fill="#f6ecd0" stroke="#a67c3d" stroke-width="2"/><text y="11" font-size="32" text-anchor="middle" font-weight="bold" fill="#3b2f1e">?</text></g>
+<text x="186.0" y="146.3" font-size="15" fill="#3b2f1e" font-weight="bold">A passage or a question</text>
+<path d="M340.0 172.0 L340.0 184.8" stroke="#3b2f1e" stroke-width="1.8" fill="none"/>
+<path d="M340.0 192.0 L336.1 183.9 L343.9 183.9 Z" fill="#3b2f1e"/>
+<rect x="130.0" y="194.0" width="420.0" height="58.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(159.0 223.0) scale(0.792)"><path d="M-22 -16 L-8 -20 L8 -14 L22 -18 V16 L8 20 L-8 14 L-22 18 Z" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-8 -20 V14 M8 -14 V20" stroke="#3b2f1e" stroke-width="1" opacity="0.6"/><path d="M-16 4 Q-10 -6 -2 0 T14 -4" fill="none" stroke="#7d9bb0" stroke-width="2"/><circle cx="4" cy="6" r="2.6" fill="#8b1e1e"/></g>
+<text x="186.0" y="219.8" font-size="15" fill="#3b2f1e" font-weight="bold">Historical and literary context</text>
+<text x="186.0" y="237.3" font-size="13.5" fill="#3b2f1e">author, audience, occasion, genre</text>
+<path d="M340.0 254.0 L340.0 266.8" stroke="#3b2f1e" stroke-width="1.8" fill="none"/>
+<path d="M340.0 274.0 L336.1 265.9 L343.9 265.9 Z" fill="#3b2f1e"/>
+<rect x="130.0" y="276.0" width="420.0" height="58.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(159.0 305.0) scale(0.792)"><rect x="-20" y="-20" width="40" height="40" rx="4" fill="#f6ecd0" stroke="#a67c3d" stroke-width="1.6"/><text y="11" font-size="30" text-anchor="middle" fill="#3b2f1e">א</text></g>
+<text x="186.0" y="301.8" font-size="15" fill="#3b2f1e" font-weight="bold">Word study in the original language</text>
+<text x="186.0" y="319.3" font-size="13.5" fill="#3b2f1e">grounded in local lexical data</text>
+<path d="M340.0 336.0 L340.0 348.8" stroke="#3b2f1e" stroke-width="1.8" fill="none"/>
+<path d="M340.0 356.0 L336.1 347.9 L343.9 347.9 Z" fill="#3b2f1e"/>
+<rect x="130.0" y="358.0" width="420.0" height="58.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(159.0 387.0) scale(0.792)"><rect x="-22" y="-7" width="24" height="14" rx="7" fill="none" stroke="#3b2f1e" stroke-width="3" transform="rotate(-30 -10 0)"/><rect x="-2" y="-7" width="24" height="14" rx="7" fill="none" stroke="#3b2f1e" stroke-width="3" transform="rotate(-30 10 0)"/></g>
+<text x="186.0" y="382.8" font-size="15" fill="#3b2f1e" font-weight="bold">Cross-references and translation</text>
+<text x="186.0" y="401.8" font-size="15" fill="#3b2f1e" font-weight="bold">comparison</text>
+<path d="M340.0 418.0 L340.0 430.8" stroke="#3b2f1e" stroke-width="1.8" fill="none"/>
+<path d="M340.0 438.0 L336.1 429.9 L343.9 429.9 Z" fill="#3b2f1e"/>
+<rect x="130.0" y="440.0" width="420.0" height="58.0" rx="5" fill="#fffdf7" stroke="#6b5a3e" stroke-width="1.4"/>
+<g transform="translate(159.0 469.0) scale(0.792)"><rect x="-20" y="8" width="40" height="11" rx="1.5" fill="#2f4f7f" stroke="#3b2f1e" stroke-width="1.2"/><rect x="-16" y="-3" width="34" height="11" rx="1.5" fill="#8b1e1e" stroke="#3b2f1e" stroke-width="1.2"/><rect x="-18" y="-14" width="36" height="11" rx="1.5" fill="#5e7d3a" stroke="#3b2f1e" stroke-width="1.2"/><path d="M-14 13.5 H14 M-11 2.5 H13 M-13 -8.5 H13" stroke="#faf6ec" stroke-width="1"/></g>
+<text x="186.0" y="465.8" font-size="15" fill="#3b2f1e" font-weight="bold">Commentaries, consulted last</text>
+<text x="186.0" y="483.3" font-size="13.5" fill="#3b2f1e">to check the reading, never to form it</text>
+<path d="M340.0 500.0 L340.0 512.8" stroke="#3b2f1e" stroke-width="1.8" fill="none"/>
+<path d="M340.0 520.0 L336.1 511.9 L343.9 511.9 Z" fill="#3b2f1e"/>
+<path d="M340.0 522 L490.0 580 L340.0 638 L190.0 580 Z" fill="#f6ecd0" stroke="#a67c3d" stroke-width="2"/>
+<g transform="translate(340.0 556.0) scale(0.625)"><circle r="20" fill="#fffdf7" stroke="#3b2f1e" stroke-width="2"/><path d="M-9 0 L-2 8 L11 -8" stroke="#8b1e1e" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="340.0" y="588.0" font-size="15" fill="#3b2f1e" text-anchor="middle" font-weight="bold">Human review</text>
+<text x="340.0" y="606.0" font-size="13" fill="#3b2f1e" text-anchor="middle" font-style="italic">every line, against Scripture</text>
+<path d="M190.0 580.0 L64.0 580.0 L64.0 223.0 L119.8 223.0" stroke="#8b1e1e" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<path d="M127.0 223.0 L118.9 226.9 L118.9 219.1 Z" fill="#8b1e1e"/>
+<text x="72.0" y="572.0" font-size="12.5" fill="#8b1e1e" font-style="italic">does not hold up:</text>
+<text x="72.0" y="588.0" font-size="12.5" fill="#8b1e1e" font-style="italic">back to the text</text>
+<path d="M340.0 640.0 L340.0 664.8" stroke="#3b2f1e" stroke-width="2" fill="none"/>
+<path d="M340.0 672.0 L336.1 663.9 L343.9 663.9 Z" fill="#3b2f1e"/>
+<text x="350.0" y="660.0" font-size="12.5" fill="#6b5a3e" font-style="italic">verified and owned</text>
+<rect x="190.0" y="676.0" width="300.0" height="58.0" rx="5" fill="#fffdf7" stroke="#a67c3d" stroke-width="2"/>
+<g transform="translate(219.0 705.0) scale(0.792)"><rect x="-22" y="-18" width="44" height="36" rx="3" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M-22 -10 H22" fill="none" stroke="#3b2f1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-17" cy="-14" r="1.4" fill="#8b1e1e"/><circle cx="-12" cy="-14" r="1.4" fill="#e8c46a"/><path d="M-15 -2 H15 M-15 5 H9 M-15 12 H12" stroke="#6b5a3e" stroke-width="1.4"/></g>
+<text x="246.0" y="702.3" font-size="15" fill="#3b2f1e" font-weight="bold">Published</text>
+<text x="246.0" y="719.0" font-size="12.5" fill="#6b5a3e" font-style="italic">the-way.lewy.au</text>
+<path d="M564 198 H574 V412 H564" fill="none" stroke="#2f4f7f" stroke-width="2"/>
+<text x="582.0" y="299.0" font-size="13.5" fill="#2f4f7f" font-weight="bold">exegesis</text>
+<text x="582.0" y="317.0" font-size="12" fill="#6b5a3e" font-style="italic">what it meant</text>
+<path d="M210.0 760 H510.0" stroke="#a67c3d" stroke-width="0.8"/>
+<text x="360.0" y="784.0" font-size="16" fill="#3b2f1e" text-anchor="middle" font-style="italic">“Do your best to present yourself to God as one approved, a worker who has</text>
+<text x="360.0" y="806.0" font-size="16" fill="#3b2f1e" text-anchor="middle" font-style="italic">no need to be ashamed, rightly handling the word of truth.”</text>
+<text x="360.0" y="828.0" font-size="13" fill="#6b5a3e" text-anchor="middle" font-style="italic">2 Timothy 2:15, ESV</text>
+<text x="696.0" y="859.0" font-size="11" fill="#6b5a3e" text-anchor="end" font-style="italic">After the manner of Clarence Larkin · the-way.lewy.au</text>
+</svg>

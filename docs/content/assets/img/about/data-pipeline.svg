@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1020" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t d">
+<title id="t">The data pipeline</title>
+<desc id="d">Three stages of local tooling. The text pipeline: open-data submodules (MACULA Greek and Hebrew, morphhb, SBLGNT, Strong's, STEPBible) and eBible.org (WEB, Brenton LXX, Tischendorf) build bible-text.db, open plus restricted-nc, which query.py reads. External and cached: Sefaria-Export goes to the sefaria.py fetch-and-cache with no database; commercial study Bibles go to study-notes.db, quotation-only and stored outside this repo. Generated pages: study markdown's primary_passage and bible_references feed commentary_index.py, which writes the Bible commentaries, and section_index.py, which writes the nav landing pages.</desc>
+<rect width="720" height="1020" fill="#faf6ec"/>
+<rect x="8" y="8" width="704" height="1004" fill="none" stroke="#3b2f1e" stroke-width="2.5"/>
+<rect x="14" y="14" width="692" height="992" fill="none" stroke="#3b2f1e" stroke-width="0.8"/>
+<text x="360.0" y="50.0" font-size="26" fill="#3b2f1e" text-anchor="middle" font-weight="bold" letter-spacing="2">THE DATA PIPELINE</text>
+<text x="360.0" y="78.0" font-size="15" fill="#6b5a3e" text-anchor="middle" font-style="italic">Local tooling that produces content; none of it is deployed</text>
+<path d="M210.0 92 H510.0" stroke="#3b2f1e" stroke-width="0.8"/>
+<circle cx="360.0" cy="92" r="3" fill="#3b2f1e"/>
+<rect x="28" y="112" width="664" height="28" rx="5" fill="#2f4f7f"/>
+<text x="360.0" y="131.0" font-size="13" fill="#faf6ec" text-anchor="middle" font-weight="bold" letter-spacing="1.3">TEXT PIPELINE</text>
+<text x="360.0" y="158.0" font-size="13" fill="#2f4f7f" text-anchor="middle" font-style="italic">references/build/</text>
+<rect x="40.0" y="170.0" width="300.0" height="71.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(68.0 205.5) scale(0.750)"><rect x="-16" y="-18" width="32" height="36" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><rect x="-21" y="-22" width="6" height="44" rx="3" fill="#8a6440" stroke="#3b2f1e" stroke-width="1.2"/><rect x="15" y="-22" width="6" height="44" rx="3" fill="#8a6440" stroke="#3b2f1e" stroke-width="1.2"/><path d="M-10 -10 H10 M-10 -3 H10 M-10 4 H10 M-10 11 H4" stroke="#6b5a3e" stroke-width="1.5"/></g>
+<text x="94.0" y="194.8" font-size="15" fill="#3b2f1e" font-weight="bold">Open-data submodules</text>
+<text x="94.0" y="211.5" font-size="13" fill="#6b5a3e">MACULA Greek and Hebrew, morphhb,</text>
+<text x="94.0" y="227.5" font-size="13" fill="#6b5a3e">SBLGNT, Strong's, STEPBible</text>
+<rect x="380.0" y="170.0" width="300.0" height="56.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(408.0 198.0) scale(0.750)"><path d="M0 -12 C-8 -18 -16 -18 -22 -15 V16 C-16 13 -8 13 0 18 C8 13 16 13 22 16 V-15 C16 -18 8 -18 0 -12 Z" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 -12 V18" fill="none" stroke="#3b2f1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M-17 -7 H-5 M-17 -1 H-5 M-17 5 H-7 M5 -7 H17 M5 -1 H17 M5 5 H15" stroke="#6b5a3e" stroke-width="1.2"/></g>
+<text x="434.0" y="195.3" font-size="15" fill="#3b2f1e" font-weight="bold">eBible.org</text>
+<text x="434.0" y="212.0" font-size="13" fill="#6b5a3e">WEB, Brenton LXX, Tischendorf</text>
+<path d="M190.0 241.0 L190.0 301.0 L189.8 301.0" stroke="#3b2f1e" stroke-width="1.8" fill="none" stroke-linejoin="round"/>
+<path d="M197.0 301.0 L188.9 304.9 L188.9 297.1 Z" fill="#3b2f1e"/>
+<path d="M530.0 241.0 L530.0 301.0 L530.2 301.0" stroke="#3b2f1e" stroke-width="1.8" fill="none" stroke-linejoin="round"/>
+<path d="M523.0 301.0 L531.1 297.1 L531.1 304.9 Z" fill="#3b2f1e"/>
+<rect x="200.0" y="281.0" width="320.0" height="58.0" rx="5" fill="#e3e9f2" stroke="#2f4f7f" stroke-width="2"/>
+<g transform="translate(229.0 310.0) scale(0.792)"><ellipse cx="0" cy="-14" rx="18" ry="6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/><path d="M-18 -14 V14 C-18 20 18 20 18 14 V-14" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/><path d="M-18 0 C-18 6 18 6 18 0" fill="none" stroke="#3b2f1e" stroke-width="1.4"/><ellipse cx="0" cy="-14" rx="18" ry="6" fill="none" stroke="#3b2f1e" stroke-width="1.8"/></g>
+<text x="256.0" y="307.3" font-size="15" fill="#3b2f1e" font-weight="bold">bible-text.db</text>
+<text x="256.0" y="324.0" font-size="13" fill="#6b5a3e">open plus restricted-nc</text>
+<path d="M360.0 341.0 L360.0 355.8" stroke="#3b2f1e" stroke-width="1.8" fill="none"/>
+<path d="M360.0 363.0 L356.1 354.9 L363.9 354.9 Z" fill="#3b2f1e"/>
+<rect x="200.0" y="365.0" width="320.0" height="55.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(227.0 392.5) scale(0.708)"><circle cx="-4" cy="-4" r="13" fill="#e3e9f2" stroke="#3b2f1e" stroke-width="2.4"/><path d="M6 6 L20 20" stroke="#8a6440" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="252.0" y="389.8" font-size="15" fill="#3b2f1e" font-weight="bold">query.py</text>
+<text x="252.0" y="406.5" font-size="13" fill="#6b5a3e">word, concordance, domain, verse lookup</text>
+<rect x="28" y="450" width="664" height="28" rx="5" fill="#8b1e1e"/>
+<text x="360.0" y="469.0" font-size="13" fill="#faf6ec" text-anchor="middle" font-weight="bold" letter-spacing="1.3">EXTERNAL, CACHED</text>
+<text x="360.0" y="496.0" font-size="13" fill="#8b1e1e" text-anchor="middle" font-style="italic">outside the database, or outside the repo</text>
+<rect x="40.0" y="508.0" width="300.0" height="55.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(67.0 535.5) scale(0.708)"><rect x="-16" y="-18" width="32" height="36" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><rect x="-21" y="-22" width="6" height="44" rx="3" fill="#8a6440" stroke="#3b2f1e" stroke-width="1.2"/><rect x="15" y="-22" width="6" height="44" rx="3" fill="#8a6440" stroke="#3b2f1e" stroke-width="1.2"/><path d="M-10 -10 H10 M-10 -3 H10 M-10 4 H10 M-10 11 H4" stroke="#6b5a3e" stroke-width="1.5"/></g>
+<text x="92.0" y="532.8" font-size="15" fill="#3b2f1e" font-weight="bold">Sefaria-Export</text>
+<text x="92.0" y="549.5" font-size="13" fill="#6b5a3e">Mishnah, Talmud</text>
+<rect x="380.0" y="508.0" width="300.0" height="55.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(407.0 535.5) scale(0.708)"><path d="M-15 -20 H8 L16 -12 V20 H-15 Z" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 -20 V-12 H16" fill="none" stroke="#3b2f1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M-9 -8 H10 M-9 -1 H10 M-9 6 H10 M-9 13 H4" stroke="#6b5a3e" stroke-width="1.4"/></g>
+<text x="432.0" y="532.8" font-size="15" fill="#3b2f1e" font-weight="bold">sefaria.py cache</text>
+<text x="432.0" y="549.5" font-size="13" fill="#6b5a3e">fetch and cache, no database</text>
+<path d="M343.0 535.5 L369.8 535.5" stroke="#3b2f1e" stroke-width="1.8" fill="none"/>
+<path d="M377.0 535.5 L368.9 539.4 L368.9 531.6 Z" fill="#3b2f1e"/>
+<rect x="40.0" y="577.0" width="300.0" height="71.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(67.0 612.5) scale(0.708)"><rect x="-20" y="8" width="40" height="11" rx="1.5" fill="#2f4f7f" stroke="#3b2f1e" stroke-width="1.2"/><rect x="-16" y="-3" width="34" height="11" rx="1.5" fill="#8b1e1e" stroke="#3b2f1e" stroke-width="1.2"/><rect x="-18" y="-14" width="36" height="11" rx="1.5" fill="#5e7d3a" stroke="#3b2f1e" stroke-width="1.2"/><path d="M-14 13.5 H14 M-11 2.5 H13 M-13 -8.5 H13" stroke="#faf6ec" stroke-width="1"/></g>
+<text x="92.0" y="601.8" font-size="15" fill="#3b2f1e" font-weight="bold">Commercial study Bibles</text>
+<text x="92.0" y="618.5" font-size="13" fill="#6b5a3e">ESV Study Bible, Cultural</text>
+<text x="92.0" y="634.5" font-size="13" fill="#6b5a3e">Backgrounds Study Bible</text>
+<rect x="380.0" y="577.0" width="300.0" height="71.0" rx="5" fill="#f1dcd4" stroke="#8b1e1e" stroke-width="1.4"/>
+<g transform="translate(407.0 612.5) scale(0.708)"><ellipse cx="0" cy="-14" rx="18" ry="6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/><path d="M-18 -14 V14 C-18 20 18 20 18 14 V-14" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/><path d="M-18 0 C-18 6 18 6 18 0" fill="none" stroke="#3b2f1e" stroke-width="1.4"/><ellipse cx="0" cy="-14" rx="18" ry="6" fill="none" stroke="#3b2f1e" stroke-width="1.8"/></g>
+<text x="432.0" y="601.8" font-size="15" fill="#3b2f1e" font-weight="bold">study-notes.db</text>
+<text x="432.0" y="618.5" font-size="13" fill="#6b5a3e">quotation-only, stored outside this</text>
+<text x="432.0" y="634.5" font-size="13" fill="#6b5a3e">repo</text>
+<path d="M343.0 612.5 L369.8 612.5" stroke="#3b2f1e" stroke-width="1.8" fill="none"/>
+<path d="M377.0 612.5 L368.9 616.4 L368.9 608.6 Z" fill="#3b2f1e"/>
+<g transform="translate(648.0 585.0)" fill="none" stroke="#8b1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="1.5"/><path d="M8 11 V8 a4 4 0 0 1 8 0 V11"/></g>
+<rect x="28" y="678" width="664" height="28" rx="5" fill="#a67c3d"/>
+<text x="360.0" y="697.0" font-size="13" fill="#faf6ec" text-anchor="middle" font-weight="bold" letter-spacing="1.3">GENERATED PAGES</text>
+<text x="360.0" y="724.0" font-size="13" fill="#a67c3d" text-anchor="middle" font-style="italic">written into docs/content/, inside marked blocks only</text>
+<rect x="190.0" y="736.0" width="340.0" height="55.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(217.0 763.5) scale(0.708)"><path d="M20 -22 C6 -18 -6 -4 -12 16 L-14 22" fill="none" stroke="#3b2f1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 -22 C18 -6 6 6 -10 10" fill="#f6ecd0" stroke="#3b2f1e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M-4 0 L8 -12" fill="none" stroke="#3b2f1e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="242.0" y="760.8" font-size="15" fill="#3b2f1e" font-weight="bold">Study markdown</text>
+<text x="242.0" y="777.5" font-size="13" fill="#6b5a3e">primary_passage, bible_references</text>
+<path d="M360.0 791 V811 M190.0 811 H530.0" stroke="#3b2f1e" stroke-width="1.8" fill="none"/>
+<path d="M190.0 811.0 L190.0 825.8" stroke="#3b2f1e" stroke-width="1.8" fill="none"/>
+<path d="M190.0 833.0 L186.1 824.9 L193.9 824.9 Z" fill="#3b2f1e"/>
+<rect x="40.0" y="835.0" width="300.0" height="50.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(65.0 860.0) scale(0.625)"><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(0)"/><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(45)"/><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(90)"/><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(135)"/><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(180)"/><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(225)"/><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(270)"/><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(315)"/><circle r="15" fill="#6b5a3e"/><circle r="6" fill="#faf6ec"/></g>
+<text x="88.0" y="865.3" font-size="15" fill="#3b2f1e" font-weight="bold">commentary_index.py</text>
+<path d="M190.0 887.0 L190.0 899.8" stroke="#3b2f1e" stroke-width="1.8" fill="none"/>
+<path d="M190.0 907.0 L186.1 898.9 L193.9 898.9 Z" fill="#3b2f1e"/>
+<rect x="40.0" y="909.0" width="300.0" height="71.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(67.0 944.5) scale(0.708)"><rect x="-22" y="-18" width="44" height="36" rx="3" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M-22 -10 H22" fill="none" stroke="#3b2f1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-17" cy="-14" r="1.4" fill="#8b1e1e"/><circle cx="-12" cy="-14" r="1.4" fill="#e8c46a"/><path d="M-15 -2 H15 M-15 5 H9 M-15 12 H12" stroke="#6b5a3e" stroke-width="1.4"/></g>
+<text x="92.0" y="933.8" font-size="15" fill="#3b2f1e" font-weight="bold">Bible commentaries</text>
+<text x="92.0" y="950.5" font-size="13" fill="#6b5a3e">every chapter linked to the studies</text>
+<text x="92.0" y="966.5" font-size="13" fill="#6b5a3e">that treat it</text>
+<path d="M530.0 811.0 L530.0 825.8" stroke="#3b2f1e" stroke-width="1.8" fill="none"/>
+<path d="M530.0 833.0 L526.1 824.9 L533.9 824.9 Z" fill="#3b2f1e"/>
+<rect x="380.0" y="835.0" width="300.0" height="50.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(405.0 860.0) scale(0.625)"><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(0)"/><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(45)"/><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(90)"/><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(135)"/><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(180)"/><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(225)"/><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(270)"/><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(315)"/><circle r="15" fill="#6b5a3e"/><circle r="6" fill="#faf6ec"/></g>
+<text x="428.0" y="865.3" font-size="15" fill="#3b2f1e" font-weight="bold">section_index.py</text>
+<path d="M530.0 887.0 L530.0 899.8" stroke="#3b2f1e" stroke-width="1.8" fill="none"/>
+<path d="M530.0 907.0 L526.1 898.9 L533.9 898.9 Z" fill="#3b2f1e"/>
+<rect x="380.0" y="909.0" width="300.0" height="55.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(407.0 936.5) scale(0.708)"><rect x="-22" y="-18" width="44" height="36" rx="3" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M-22 -10 H22" fill="none" stroke="#3b2f1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-17" cy="-14" r="1.4" fill="#8b1e1e"/><circle cx="-12" cy="-14" r="1.4" fill="#e8c46a"/><path d="M-15 -2 H15 M-15 5 H9 M-15 12 H12" stroke="#6b5a3e" stroke-width="1.4"/></g>
+<text x="432.0" y="933.8" font-size="15" fill="#3b2f1e" font-weight="bold">Nav landing pages</text>
+<text x="432.0" y="950.5" font-size="13" fill="#6b5a3e">one for every directory</text>
+<text x="696.0" y="998.0" font-size="11" fill="#6b5a3e" text-anchor="end" font-style="italic">After the manner of Clarence Larkin · the-way.lewy.au</text>
+</svg>

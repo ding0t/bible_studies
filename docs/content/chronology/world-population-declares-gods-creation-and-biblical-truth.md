@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Genesis 9:1-19"
 bible_references: ["Genesis 1:20-21", "Genesis 1:28", "Genesis 5:32", "Genesis 6:1", "Genesis 7:11", "Genesis 7:21", "Genesis 8:17", "Genesis 9:1-19", "Genesis 9:28-29", "Genesis 10:1-32", "Genesis 11:1-9", "Genesis 11:10", "Genesis 13:16", "Genesis 15:5", "Genesis 22:17", "Genesis 46:26-27", "Exodus 1:5-7", "Exodus 1:12", "Exodus 8:3", "Exodus 12:37-41", "Leviticus 11:29", "Leviticus 11:41-46", "Numbers 1:2-3", "Numbers 1:45-46", "Deuteronomy 10:22", "2 Samuel 24:9", "1 Chronicles 21:5", "Psalm 105:30", "Jeremiah 33:22", "Ezekiel 47:9", "Acts 7:14", "Acts 17:26", "Romans 1:20", "Galatians 3:16", "Galatians 3:17", "Galatians 3:29", "Hebrews 11:12", "Revelation 7:9"]
 date_created: 2026-08-22
-date_modified: 2026-11-22
+date_modified: 2026-11-30
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -383,32 +383,7 @@ read out of the Masoretic Text, Septuagint and Samaritan Pentateuch and turned i
 
 Population anchors, each given as an AM year (from creation) beside its Gregorian date.
 
-```mermaid
-flowchart TD
-    subgraph a["Creation to Flood"]
-      direction TB
-      A["AM 0 · 3959 BC<br/>Adam and Eve — 2 people"] --> B["AM 1655 · 2304 BC<br/>Eve of the Flood<br/>modelled 100 million<br/>band 30–900 million, no biblical figure"]
-      B --> C["AM 1656 · 2303 BC<br/>The Flood — 8 survive,<br/>6 of childbearing age"]
-    end
-    subgraph b["Flood to Abraham"]
-      direction TB
-      D["AM 1757 · 2202 BC<br/>Peleg born — the earth divided"] --> E["AM 1856 · 2103 BC<br/>Babel — the 70 clans scatter"]
-      E --> F["AM 2008 · 1951 BC<br/>Abraham born"]
-    end
-    subgraph c["Abraham to Christ"]
-      direction TB
-      G["AM 2513 · 1446 BC<br/>Exodus — about 2 million leave Egypt"] --> H["AM 2984 · c. 975 BC<br/>David's census — 1.3 million fighting men"]
-      H --> I["AM 3959 · AD 1<br/>Christ — world about 300 million"]
-    end
-    subgraph d["Christ to now"]
-      direction TB
-      J["AM 5758 · AD 1800 — 1 billion"] --> K["AM 5908 · AD 1950 — 2.5 billion"]
-      K --> L["AM 5984 · AD 2026 — 8.2 billion"]
-    end
-    a --> b
-    b --> c
-    c --> d
-```
+[![The population anchors on the biblical (Masoretic) chronology, each with its AM year and Gregorian date and, where there is a figure, a bar in powers of ten. Adam and Eve, AM 0, 3959 BC, 2 people; Eve of the Flood, AM 1655, 2304 BC, modelled 100 million; band 30-900 million; no biblical figure; The Flood, AM 1656, 2303 BC, 8 survive, 6 of childbearing age; Peleg born, AM 1757, 2202 BC, “in his days the earth was divided”; Babel, AM 1856, 2103 BC, the seventy clans scatter (placed c. 200 years after the Flood); Abraham born, AM 2008, 1951 BC; The Exodus, AM 2513, 1446 BC, about 2 million leave Egypt, from 603,550 fighting men; David's census, AM 2984, 975 BC, 1.3 million fighting men (c. 975 BC); Christ, AM 3959, AD 1, world about 300 million; AD 1800, AM 5758, AD 1800, 1 billion; AD 1950, AM 5908, AD 1950, 2.5 billion; AD 2026, AM 5984, AD 2026, 8.2 billion. The pre-Flood figure is a model and drawn dashed.](../assets/img/chronology/population-anchors.svg)](../assets/img/chronology/population-anchors.svg)
 
 David's figure comes from Joab's census: "in Israel there were 800,000 valiant men who drew the
 sword, and the men of Judah were 500,000" (2 Samuel 24:9, ESV). The parallel at 1 Chronicles 21:5
@@ -457,16 +432,10 @@ A single smooth exponential from the ark to the present is off by two orders of 
 midpoint.
 
 The real curve is steep at the front, nearly flat through the middle, steep again at the end.
-Plotted on a log scale, because a linear axis showing 8 billion cannot also show six — the x-axis is
-by event, not to scale:
+Plotted on a log scale, because a linear axis showing 8 billion cannot also show six, with the years drawn
+to scale:
 
-```mermaid
-xychart-beta
-    title "World population, log10 scale (biblical chronology, Masoretic)"
-    x-axis ["3959 BC", "2959 BC", "2304 BC", "2303 BC", "2103 BC", "1951 BC", "1446 BC", "975 BC", "AD 1", "AD 1200", "AD 1800", "AD 1950", "AD 2026"]
-    y-axis "log10(people)" 0 --> 10
-    line [0.3, 4.6, 8.0, 0.8, 4.0, 4.7, 6.7, 7.5, 8.5, 8.7, 9.0, 9.4, 9.9]
-```
+[![World population on a log scale against years drawn to scale, from 3959 BC to AD 2026, on the Masoretic chronology. Two people at creation; a modelled pre-Flood rise to about 100 million (dashed); the fall to eight at the Flood in 2303 BC; a steep recovery through Babel, Abraham and the Exodus to about 5 million (modelled), about 300 million at Christ, then nearly flat to AD 1800 and steep again to 8.2 billion in AD 2026.](../assets/img/chronology/population-curve.svg)](../assets/img/chronology/population-curve.svg)
 
 #### Before the Flood: a modeled 100 million
 
@@ -587,16 +556,9 @@ AD 2026, which is why the total differs slightly from PRB's published 2022 figur
 | **Total ever born** | **~118 billion** | **~73 billion** |
 | Share alive today (8.2 bn) | 7.0% | 11.2% |
 
-```mermaid
-xychart-beta
-    title "Cumulative births ever, billions"
-    x-axis ["Before AD 1", "AD 1-1200", "1200-1750", "1750-1900", "1900-2026"]
-    y-axis "billions born" 0 --> 60
-    bar [55.0, 26.6, 16.0, 7.0, 13.1]
-    line [10.4, 26.6, 16.0, 7.0, 13.1]
-```
+[![Two stacked columns of cumulative births in billions. The Population Reference Bureau's 190,000-year model totals about 118 billion; the biblical model of 5,985 years about 73 billion. By era: Before AD 1 55 against 10.4; AD 1-1200 26.6 against 26.6; 1200-1750 16 against 16; 1750-1900 7 against 7; 1900-2026 13.1 against 13.1. The two agree from AD 1 by construction; only the block before AD 1 differs, by 45 billion.](../assets/img/chronology/births-ever.svg)](../assets/img/chronology/births-ever.svg)
 
-(Bars: PRB's deep-time model. Line: the biblical chronology. The two coincide from AD 1 onward by
+(Left: PRB's deep-time model. Right: the biblical chronology. The two coincide from AD 1 onward by
 construction — only the pre-Christian block differs, and it differs by 45 billion.)
 
 The antediluvian world is the one term Scripture leaves open. Applying the births formula across the

@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 887" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t d">
+<title id="t">How the matching works</title>
+<desc id="d">The method worked on Matthew 1:23 against Isaiah 7:14 in Brenton's Septuagint. 1, prepare: both texts in Greek, accents and case removed. 2, find and score: every four-word sequence is indexed and the pair shares 4; aligned word for word, the longest identical run is 5 words and there are 2 edits (exei for lēpsetai, kalesousin for kaleseis), which local alignment allows for. 3, corroborate: the link is checked against outside lists and stored as a graded, typed link.</desc>
+<rect width="720" height="887" fill="#faf6ec"/>
+<rect x="8" y="8" width="704" height="871" fill="none" stroke="#3b2f1e" stroke-width="2.5"/>
+<rect x="14" y="14" width="692" height="859" fill="none" stroke="#3b2f1e" stroke-width="0.8"/>
+<text x="360.0" y="50.0" font-size="26" fill="#3b2f1e" text-anchor="middle" font-weight="bold" letter-spacing="2">HOW THE MATCHING WORKS</text>
+<text x="360.0" y="78.0" font-size="15" fill="#6b5a3e" text-anchor="middle" font-style="italic">Worked on Matthew 1:23 and Isaiah 7:14 in the Septuagint</text>
+<path d="M210.0 92 H510.0" stroke="#3b2f1e" stroke-width="0.8"/>
+<circle cx="360.0" cy="92" r="3" fill="#3b2f1e"/>
+<rect x="28" y="112" width="664" height="28" rx="5" fill="#2f4f7f"/>
+<text x="360.0" y="131.0" font-size="13" fill="#faf6ec" text-anchor="middle" font-weight="bold" letter-spacing="1.3">1 · PREPARE THE TEXTS</text>
+<text x="360.0" y="158.0" font-size="13" fill="#2f4f7f" text-anchor="middle" font-style="italic">both in the same language; accents and case removed</text>
+<rect x="40.0" y="170.0" width="640.0" height="73.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(65.0 206.5) scale(0.625)"><rect x="-16" y="-18" width="32" height="36" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><rect x="-21" y="-22" width="6" height="44" rx="3" fill="#8a6440" stroke="#3b2f1e" stroke-width="1.2"/><rect x="15" y="-22" width="6" height="44" rx="3" fill="#8a6440" stroke="#3b2f1e" stroke-width="1.2"/><path d="M-10 -10 H10 M-10 -3 H10 M-10 4 H10 M-10 11 H4" stroke="#6b5a3e" stroke-width="1.5"/></g>
+<text x="88.0" y="194.8" font-size="15" fill="#3b2f1e" font-weight="bold">Matthew 1:23 · SBLGNT</text>
+<text x="88.0" y="212.3" font-size="13.5" fill="#3b2f1e">Ἰδοὺ ἡ παρθένος ἐν γαστρὶ ἕξει καὶ τέξεται υἱόν, καὶ καλέσουσιν τὸ ὄνομα αὐτοῦ</text>
+<text x="88.0" y="229.3" font-size="13.5" fill="#3b2f1e">Ἐμμανουήλ</text>
+<rect x="40.0" y="251.0" width="640.0" height="73.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(65.0 287.5) scale(0.625)"><rect x="-16" y="-18" width="32" height="36" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><rect x="-21" y="-22" width="6" height="44" rx="3" fill="#8a6440" stroke="#3b2f1e" stroke-width="1.2"/><rect x="15" y="-22" width="6" height="44" rx="3" fill="#8a6440" stroke="#3b2f1e" stroke-width="1.2"/><path d="M-10 -10 H10 M-10 -3 H10 M-10 4 H10 M-10 11 H4" stroke="#6b5a3e" stroke-width="1.5"/></g>
+<text x="88.0" y="275.8" font-size="15" fill="#3b2f1e" font-weight="bold">Isaiah 7:14 · Brenton LXX</text>
+<text x="88.0" y="293.3" font-size="13.5" fill="#3b2f1e">… ἰδοὺ ἡ παρθένος ἐν γαστρὶ λήψεται, καὶ τέξεται υἱὸν, καὶ καλέσεις τὸ ὄνομα αὐτοῦ</text>
+<text x="88.0" y="310.3" font-size="13.5" fill="#3b2f1e">Ἐμμανουήλ</text>
+<text x="360.0" y="348.0" font-size="13" fill="#6b5a3e" text-anchor="middle" font-style="italic">normalised: ιδου η παρθενος εν γαστρι … (no accents, no capitals)</text>
+<rect x="28" y="366" width="664" height="28" rx="5" fill="#3b2f1e"/>
+<text x="360.0" y="385.0" font-size="13" fill="#faf6ec" text-anchor="middle" font-weight="bold" letter-spacing="1.3">2 · FIND CANDIDATES AND SCORE THEM</text>
+<text x="360.0" y="412.0" font-size="13" fill="#3b2f1e" text-anchor="middle" font-style="italic">every four-word sequence indexed; a pair must share two</text>
+<rect x="56.0" y="424" width="72" height="26" rx="4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="92.0" y="442.0" font-size="12.5" fill="#3b2f1e" text-anchor="middle">ιδου</text>
+<rect x="56.0" y="476" width="72" height="26" rx="4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="92.0" y="494.0" font-size="12.5" fill="#3b2f1e" text-anchor="middle">ιδου</text>
+<path d="M92.0 450 V476" stroke="#3b2f1e" stroke-width="1.6"/>
+<rect x="132.0" y="424" width="72" height="26" rx="4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="168.0" y="442.0" font-size="12.5" fill="#3b2f1e" text-anchor="middle">η</text>
+<rect x="132.0" y="476" width="72" height="26" rx="4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="168.0" y="494.0" font-size="12.5" fill="#3b2f1e" text-anchor="middle">η</text>
+<path d="M168.0 450 V476" stroke="#3b2f1e" stroke-width="1.6"/>
+<rect x="208.0" y="424" width="72" height="26" rx="4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="244.0" y="442.0" font-size="12.5" fill="#3b2f1e" text-anchor="middle">παρθενος</text>
+<rect x="208.0" y="476" width="72" height="26" rx="4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="244.0" y="494.0" font-size="12.5" fill="#3b2f1e" text-anchor="middle">παρθενος</text>
+<path d="M244.0 450 V476" stroke="#3b2f1e" stroke-width="1.6"/>
+<rect x="284.0" y="424" width="72" height="26" rx="4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="320.0" y="442.0" font-size="12.5" fill="#3b2f1e" text-anchor="middle">εν</text>
+<rect x="284.0" y="476" width="72" height="26" rx="4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="320.0" y="494.0" font-size="12.5" fill="#3b2f1e" text-anchor="middle">εν</text>
+<path d="M320.0 450 V476" stroke="#3b2f1e" stroke-width="1.6"/>
+<rect x="360.0" y="424" width="72" height="26" rx="4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="396.0" y="442.0" font-size="12.5" fill="#3b2f1e" text-anchor="middle">γαστρι</text>
+<rect x="360.0" y="476" width="72" height="26" rx="4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="396.0" y="494.0" font-size="12.5" fill="#3b2f1e" text-anchor="middle">γαστρι</text>
+<path d="M396.0 450 V476" stroke="#3b2f1e" stroke-width="1.6"/>
+<rect x="436.0" y="424" width="72" height="26" rx="4" fill="#f1dcd4" stroke="#8b1e1e" stroke-width="1.2"/>
+<text x="472.0" y="442.0" font-size="12.5" fill="#3b2f1e" text-anchor="middle">εξει</text>
+<rect x="436.0" y="476" width="72" height="26" rx="4" fill="#f1dcd4" stroke="#8b1e1e" stroke-width="1.2"/>
+<text x="472.0" y="494.0" font-size="12.5" fill="#3b2f1e" text-anchor="middle">ληψεται</text>
+<path d="M472.0 450 V476" stroke="#8b1e1e" stroke-width="1.2" stroke-dasharray="3 3"/>
+<rect x="512.0" y="424" width="72" height="26" rx="4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="548.0" y="442.0" font-size="12.5" fill="#3b2f1e" text-anchor="middle">και</text>
+<rect x="512.0" y="476" width="72" height="26" rx="4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="548.0" y="494.0" font-size="12.5" fill="#3b2f1e" text-anchor="middle">και</text>
+<path d="M548.0 450 V476" stroke="#3b2f1e" stroke-width="1.6"/>
+<rect x="588.0" y="424" width="72" height="26" rx="4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="624.0" y="442.0" font-size="12.5" fill="#3b2f1e" text-anchor="middle">τεξεται</text>
+<rect x="588.0" y="476" width="72" height="26" rx="4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="624.0" y="494.0" font-size="12.5" fill="#3b2f1e" text-anchor="middle">τεξεται</text>
+<path d="M624.0 450 V476" stroke="#3b2f1e" stroke-width="1.6"/>
+<text x="48.0" y="442.0" font-size="12" fill="#6b5a3e" text-anchor="end" font-weight="bold">Mt</text>
+<text x="48.0" y="494.0" font-size="12" fill="#6b5a3e" text-anchor="end" font-weight="bold">LXX</text>
+<rect x="94.0" y="520" width="72" height="26" rx="4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="130.0" y="538.0" font-size="12.5" fill="#3b2f1e" text-anchor="middle">υιον</text>
+<rect x="94.0" y="572" width="72" height="26" rx="4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="130.0" y="590.0" font-size="12.5" fill="#3b2f1e" text-anchor="middle">υιον</text>
+<path d="M130.0 546 V572" stroke="#3b2f1e" stroke-width="1.6"/>
+<rect x="170.0" y="520" width="72" height="26" rx="4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="206.0" y="538.0" font-size="12.5" fill="#3b2f1e" text-anchor="middle">και</text>
+<rect x="170.0" y="572" width="72" height="26" rx="4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="206.0" y="590.0" font-size="12.5" fill="#3b2f1e" text-anchor="middle">και</text>
+<path d="M206.0 546 V572" stroke="#3b2f1e" stroke-width="1.6"/>
+<rect x="246.0" y="520" width="72" height="26" rx="4" fill="#f1dcd4" stroke="#8b1e1e" stroke-width="1.2"/>
+<text x="282.0" y="538.0" font-size="11" fill="#3b2f1e" text-anchor="middle">καλεσουσιν</text>
+<rect x="246.0" y="572" width="72" height="26" rx="4" fill="#f1dcd4" stroke="#8b1e1e" stroke-width="1.2"/>
+<text x="282.0" y="590.0" font-size="12.5" fill="#3b2f1e" text-anchor="middle">καλεσεις</text>
+<path d="M282.0 546 V572" stroke="#8b1e1e" stroke-width="1.2" stroke-dasharray="3 3"/>
+<rect x="322.0" y="520" width="72" height="26" rx="4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="358.0" y="538.0" font-size="12.5" fill="#3b2f1e" text-anchor="middle">το</text>
+<rect x="322.0" y="572" width="72" height="26" rx="4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="358.0" y="590.0" font-size="12.5" fill="#3b2f1e" text-anchor="middle">το</text>
+<path d="M358.0 546 V572" stroke="#3b2f1e" stroke-width="1.6"/>
+<rect x="398.0" y="520" width="72" height="26" rx="4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="434.0" y="538.0" font-size="12.5" fill="#3b2f1e" text-anchor="middle">ονομα</text>
+<rect x="398.0" y="572" width="72" height="26" rx="4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="434.0" y="590.0" font-size="12.5" fill="#3b2f1e" text-anchor="middle">ονομα</text>
+<path d="M434.0 546 V572" stroke="#3b2f1e" stroke-width="1.6"/>
+<rect x="474.0" y="520" width="72" height="26" rx="4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="510.0" y="538.0" font-size="12.5" fill="#3b2f1e" text-anchor="middle">αυτου</text>
+<rect x="474.0" y="572" width="72" height="26" rx="4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="510.0" y="590.0" font-size="12.5" fill="#3b2f1e" text-anchor="middle">αυτου</text>
+<path d="M510.0 546 V572" stroke="#3b2f1e" stroke-width="1.6"/>
+<rect x="550.0" y="520" width="72" height="26" rx="4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="586.0" y="538.0" font-size="11" fill="#3b2f1e" text-anchor="middle">εμμανουηλ</text>
+<rect x="550.0" y="572" width="72" height="26" rx="4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="586.0" y="590.0" font-size="11" fill="#3b2f1e" text-anchor="middle">εμμανουηλ</text>
+<path d="M586.0 546 V572" stroke="#3b2f1e" stroke-width="1.6"/>
+<text x="360.0" y="621.3" font-size="13.5" fill="#3b2f1e" text-anchor="middle">Shared four-word sequences: 4. Longest identical run: 5 words. Edits: 2, the verbs Matthew</text>
+<text x="360.0" y="638.3" font-size="13.5" fill="#3b2f1e" text-anchor="middle">changes.</text>
+<text x="360.0" y="654.5" font-size="13" fill="#6b5a3e" text-anchor="middle">A count of unbroken runs stops at the first edit. Local alignment (Smith-Waterman) allows for</text>
+<text x="360.0" y="670.5" font-size="13" fill="#6b5a3e" text-anchor="middle">them and finds the whole quotation.</text>
+<rect x="28" y="696" width="664" height="28" rx="5" fill="#a67c3d"/>
+<text x="360.0" y="715.0" font-size="13" fill="#faf6ec" text-anchor="middle" font-weight="bold" letter-spacing="1.3">3 · CORROBORATE</text>
+<text x="360.0" y="742.0" font-size="13" fill="#a67c3d" text-anchor="middle" font-style="italic">checked against lists with no connection to the method</text>
+<rect x="40.0" y="754.0" width="300.0" height="73.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(68.0 790.5) scale(0.750)"><rect x="-20" y="8" width="40" height="11" rx="1.5" fill="#2f4f7f" stroke="#3b2f1e" stroke-width="1.2"/><rect x="-16" y="-3" width="34" height="11" rx="1.5" fill="#8b1e1e" stroke="#3b2f1e" stroke-width="1.2"/><rect x="-18" y="-14" width="36" height="11" rx="1.5" fill="#5e7d3a" stroke="#3b2f1e" stroke-width="1.2"/><path d="M-14 13.5 H14 M-11 2.5 H13 M-13 -8.5 H13" stroke="#faf6ec" stroke-width="1"/></g>
+<text x="94.0" y="778.8" font-size="15" fill="#3b2f1e" font-weight="bold">Outside lists</text>
+<text x="94.0" y="796.3" font-size="13.5" fill="#3b2f1e">a crowd-voted set and the WEB</text>
+<text x="94.0" y="813.3" font-size="13.5" fill="#3b2f1e">translators' footnotes</text>
+<rect x="380.0" y="754.0" width="300.0" height="73.0" rx="5" fill="#f6ecd0" stroke="#a67c3d" stroke-width="2"/>
+<g transform="translate(408.0 790.5) scale(0.750)"><rect x="-22" y="-7" width="24" height="14" rx="7" fill="none" stroke="#3b2f1e" stroke-width="3" transform="rotate(-30 -10 0)"/><rect x="-2" y="-7" width="24" height="14" rx="7" fill="none" stroke="#3b2f1e" stroke-width="3" transform="rotate(-30 10 0)"/></g>
+<text x="434.0" y="778.8" font-size="15" fill="#3b2f1e" font-weight="bold">A graded, typed link</text>
+<text x="434.0" y="796.3" font-size="13.5" fill="#3b2f1e">quotation-greek, its scores stored</text>
+<text x="434.0" y="813.3" font-size="13.5" fill="#3b2f1e">side by side, never summed</text>
+<path d="M343.0 790.5 L369.8 790.5" stroke="#3b2f1e" stroke-width="1.8" fill="none"/>
+<path d="M377.0 790.5 L368.9 794.4 L368.9 786.6 Z" fill="#3b2f1e"/>
+<text x="696.0" y="865.0" font-size="11" fill="#6b5a3e" text-anchor="end" font-style="italic">After the manner of Clarence Larkin · the-way.lewy.au</text>
+</svg>

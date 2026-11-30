@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 855" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t d">
+<title id="t">Kinds of link, kept apart</title>
+<desc id="d">Two groups of link, never summed into one score. Textual fact, the same language on both sides: quotation-greek (the Greek New Testament quoting the Greek Old Testament), inner-biblical (the Hebrew Old Testament quoting itself), quotation-crosslang (the Greek New Testament read against the Hebrew), and allusion-lemma (shared rare vocabulary). These are what a study may lean on. Someone's judgement, drawn dashed: quotation-hebrew (a 19th-century Hebrew New Testament matching the Hebrew Old Testament) and inherited, crowd-assembled cross-references. These are leads worth chasing.</desc>
+<rect width="720" height="855" fill="#faf6ec"/>
+<rect x="8" y="8" width="704" height="839" fill="none" stroke="#3b2f1e" stroke-width="2.5"/>
+<rect x="14" y="14" width="692" height="827" fill="none" stroke="#3b2f1e" stroke-width="0.8"/>
+<text x="360.0" y="50.0" font-size="26" fill="#3b2f1e" text-anchor="middle" font-weight="bold" letter-spacing="2">KINDS OF LINK, KEPT APART</text>
+<text x="360.0" y="78.0" font-size="15" fill="#6b5a3e" text-anchor="middle" font-style="italic">What each rests on decides what it can carry</text>
+<path d="M210.0 92 H510.0" stroke="#3b2f1e" stroke-width="0.8"/>
+<circle cx="360.0" cy="92" r="3" fill="#3b2f1e"/>
+<rect x="28" y="112" width="664" height="28" rx="5" fill="#3b2f1e"/>
+<text x="360.0" y="131.0" font-size="13" fill="#faf6ec" text-anchor="middle" font-weight="bold" letter-spacing="1.3">TEXTUAL FACT</text>
+<text x="360.0" y="158.0" font-size="13" fill="#3b2f1e" text-anchor="middle" font-style="italic">the same language on both sides: anyone can check it</text>
+<rect x="36.0" y="170.0" width="316.0" height="73.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(64.0 206.5) scale(0.750)"><rect x="-16" y="-18" width="32" height="36" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><rect x="-21" y="-22" width="6" height="44" rx="3" fill="#8a6440" stroke="#3b2f1e" stroke-width="1.2"/><rect x="15" y="-22" width="6" height="44" rx="3" fill="#8a6440" stroke="#3b2f1e" stroke-width="1.2"/><path d="M-10 -10 H10 M-10 -3 H10 M-10 4 H10 M-10 11 H4" stroke="#6b5a3e" stroke-width="1.5"/></g>
+<text x="90.0" y="194.8" font-size="15" fill="#3b2f1e" font-weight="bold">quotation-greek</text>
+<text x="90.0" y="212.3" font-size="13.5" fill="#3b2f1e">the Greek New Testament quoting the</text>
+<text x="90.0" y="229.3" font-size="13.5" fill="#3b2f1e">Greek Old Testament</text>
+<rect x="368.0" y="170.0" width="316.0" height="73.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(396.0 206.5) scale(0.750)"><rect x="-20" y="-20" width="40" height="40" rx="4" fill="#f6ecd0" stroke="#a67c3d" stroke-width="1.6"/><text y="11" font-size="30" text-anchor="middle" fill="#3b2f1e">א</text></g>
+<text x="422.0" y="194.8" font-size="15" fill="#3b2f1e" font-weight="bold">inner-biblical</text>
+<text x="422.0" y="212.3" font-size="13.5" fill="#3b2f1e">the Hebrew Old Testament quoting</text>
+<text x="422.0" y="229.3" font-size="13.5" fill="#3b2f1e">itself</text>
+<rect x="36.0" y="255.0" width="316.0" height="73.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(64.0 291.5) scale(0.750)"><rect x="-22" y="-7" width="24" height="14" rx="7" fill="none" stroke="#3b2f1e" stroke-width="3" transform="rotate(-30 -10 0)"/><rect x="-2" y="-7" width="24" height="14" rx="7" fill="none" stroke="#3b2f1e" stroke-width="3" transform="rotate(-30 10 0)"/></g>
+<text x="90.0" y="279.8" font-size="15" fill="#3b2f1e" font-weight="bold">quotation-crosslang</text>
+<text x="90.0" y="297.3" font-size="13.5" fill="#3b2f1e">the Greek New Testament read against</text>
+<text x="90.0" y="314.3" font-size="13.5" fill="#3b2f1e">the Hebrew Old Testament</text>
+<rect x="368.0" y="255.0" width="316.0" height="73.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(396.0 291.5) scale(0.750)"><circle cx="-4" cy="-4" r="13" fill="#e3e9f2" stroke="#3b2f1e" stroke-width="2.4"/><path d="M6 6 L20 20" stroke="#8a6440" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="422.0" y="279.8" font-size="15" fill="#3b2f1e" font-weight="bold">allusion-lemma</text>
+<text x="422.0" y="297.3" font-size="13.5" fill="#3b2f1e">shared rare vocabulary; no shared</text>
+<text x="422.0" y="314.3" font-size="13.5" fill="#3b2f1e">phrasing needed</text>
+<path d="M360.0 332.0 L360.0 350.8" stroke="#3b2f1e" stroke-width="2.2" fill="none"/>
+<path d="M360.0 358.0 L356.1 349.9 L363.9 349.9 Z" fill="#3b2f1e"/>
+<rect x="190.0" y="362.0" width="340.0" height="56.0" rx="5" fill="#f6ecd0" stroke="#a67c3d" stroke-width="2"/>
+<g transform="translate(218.0 390.0) scale(0.750)"><circle cy="-16" r="4.5" fill="none" stroke="#3b2f1e" stroke-width="2.4"/><path d="M0 -11 V20 M-10 -4 H10 M-18 6 Q-14 20 0 20 Q14 20 18 6" fill="none" stroke="#3b2f1e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-21 9 L-18 4 L-14 9 M21 9 L18 4 L14 9" fill="none" stroke="#3b2f1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="244.0" y="395.3" font-size="15" fill="#3b2f1e" font-weight="bold">What a study may lean on</text>
+<rect x="28" y="454" width="664" height="28" rx="5" fill="#6b5a3e"/>
+<text x="360.0" y="473.0" font-size="13" fill="#faf6ec" text-anchor="middle" font-weight="bold" letter-spacing="1.3">SOMEONE'S JUDGEMENT</text>
+<text x="360.0" y="500.0" font-size="13" fill="#6b5a3e" text-anchor="middle" font-style="italic">useful, but not the same thing</text>
+<rect x="36.0" y="512.0" width="316.0" height="107.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4" stroke-dasharray="5 4"/>
+<g transform="translate(64.0 565.5) scale(0.750)"><path d="M0 -12 C-8 -18 -16 -18 -22 -15 V16 C-16 13 -8 13 0 18 C8 13 16 13 22 16 V-15 C16 -18 8 -18 0 -12 Z" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 -12 V18" fill="none" stroke="#3b2f1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M-17 -7 H-5 M-17 -1 H-5 M-17 5 H-7 M5 -7 H17 M5 -1 H17 M5 5 H15" stroke="#6b5a3e" stroke-width="1.2"/></g>
+<text x="90.0" y="536.8" font-size="15" fill="#3b2f1e" font-weight="bold">quotation-hebrew</text>
+<text x="90.0" y="554.3" font-size="13.5" fill="#3b2f1e">a 19th-century Hebrew New Testament</text>
+<text x="90.0" y="571.3" font-size="13.5" fill="#3b2f1e">matching the Hebrew Old Testament: a</text>
+<text x="90.0" y="588.3" font-size="13.5" fill="#3b2f1e">translator's judgement, labelled a</text>
+<text x="90.0" y="605.3" font-size="13.5" fill="#3b2f1e">candidate</text>
+<rect x="368.0" y="512.0" width="316.0" height="107.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4" stroke-dasharray="5 4"/>
+<g transform="translate(396.0 565.5) scale(0.750)"><rect x="-20" y="8" width="40" height="11" rx="1.5" fill="#2f4f7f" stroke="#3b2f1e" stroke-width="1.2"/><rect x="-16" y="-3" width="34" height="11" rx="1.5" fill="#8b1e1e" stroke="#3b2f1e" stroke-width="1.2"/><rect x="-18" y="-14" width="36" height="11" rx="1.5" fill="#5e7d3a" stroke="#3b2f1e" stroke-width="1.2"/><path d="M-14 13.5 H14 M-11 2.5 H13 M-13 -8.5 H13" stroke="#faf6ec" stroke-width="1"/></g>
+<text x="422.0" y="562.3" font-size="15" fill="#3b2f1e" font-weight="bold">cross-references</text>
+<text x="422.0" y="579.8" font-size="13.5" fill="#3b2f1e">crowd-assembled and inherited lists</text>
+<path d="M360.0 623.0 L360.0 641.8" stroke="#3b2f1e" stroke-width="2.2" fill="none" stroke-dasharray="6 4"/>
+<path d="M360.0 649.0 L356.1 640.9 L363.9 640.9 Z" fill="#3b2f1e"/>
+<rect x="190.0" y="653.0" width="340.0" height="56.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4" stroke-dasharray="5 4"/>
+<g transform="translate(218.0 681.0) scale(0.750)"><circle cx="-4" cy="-4" r="13" fill="#e3e9f2" stroke="#3b2f1e" stroke-width="2.4"/><path d="M6 6 L20 20" stroke="#8a6440" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="244.0" y="686.3" font-size="15" fill="#3b2f1e" font-weight="bold">Leads worth chasing</text>
+<rect x="140.0" y="739" width="34" height="18" rx="3" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="182.0" y="753.0" font-size="13" fill="#3b2f1e">Checkable on the page</text>
+<rect x="350.5" y="739" width="34" height="18" rx="3" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="392.5" y="753.0" font-size="13" fill="#3b2f1e">A judgement: a lead, not proof</text>
+<text x="360.0" y="797.5" font-size="13" fill="#6b5a3e" text-anchor="middle">Each kind is stored on its own and never added into one relevance score.</text>
+<text x="696.0" y="833.0" font-size="11" fill="#6b5a3e" text-anchor="end" font-style="italic">After the manner of Clarence Larkin · the-way.lewy.au</text>
+</svg>

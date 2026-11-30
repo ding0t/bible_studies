@@ -5,7 +5,7 @@ description: "How AI is used to research and draft the studies on this site: wha
 tags: ["ai", "study-method", "transparency"]
 draft: false
 date_created: 2026-07-25
-date_modified: 2026-11-23
+date_modified: 2026-11-30
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -76,16 +76,7 @@ A human reads every line against the text before it is published.
 
 Exegesis first — what the text meant, then and there — and only afterwards what it means here and now.
 
-```mermaid
-flowchart TD
-    A[Passage or question] --> B[Historical & literary context<br>author, audience, occasion, genre]
-    B --> C[Original-language word study<br>grounded in local lexical data]
-    C --> D[Cross-references &<br>translation comparison]
-    D --> E[Commentaries consulted last<br>to check the reading, not to form it]
-    E --> F{Human review<br>every line, against Scripture}
-    F -->|Doesn't hold up| B
-    F -->|Verified & owned| G[Published]
-```
+[![A passage or question goes through historical and literary context (author, audience, occasion, genre), a word study in the original language grounded in local lexical data, and cross-references and translation comparison; those three are the exegesis. Commentaries come last, to check the reading and never to form it. Then human review checks every line against Scripture: what does not hold up goes back to the context step, and what is verified and owned is published.](../assets/img/about/how-a-study-gets-made.svg)](../assets/img/about/how-a-study-gets-made.svg)
 
 The loop back to context matters more than the arrow forward. A conclusion that won't stand on the
 passage in its own setting goes back for rework; it doesn't get published with softer wording.

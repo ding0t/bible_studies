@@ -818,13 +818,122 @@ def the_lords_courtroom():
     return "\n".join(out)
 
 
+# ---------------------------------------------------------------------------------------------
+# woman-with-the-issue-of-blood.md: what each Gospel says she touched (replaced a mermaid chart).
+# ---------------------------------------------------------------------------------------------
+
+from lib.larkin import node, arrow, arrow_path, closing, rows_svg  # noqa: E402
+from lib.pictos import figure  # noqa: E402
+
+CLOTH = "#e7dcc4"
+CLOTH_EDGE = "#8d7650"
+TEKHELET = "#2f4f7f"
+
+
+def tassel(x, y, s=1.0, glow=False):
+    """A tsitsit hanging from a corner: white cords with one cord of blue (Numbers 15:38)."""
+    out = []
+    if glow:
+        out.append(f'<circle cx="{x}" cy="{y + 22 * s}" r="{26 * s}" fill="{GOLD}" opacity="0.45"/>')
+    out.append(f'<circle cx="{x}" cy="{y + 2 * s}" r="{3.4 * s}" fill="#fffdf7" stroke="{CLOTH_EDGE}" stroke-width="1"/>')
+    for k, dx in enumerate((-5, -2.5, 0, 2.5, 5)):
+        colour = TEKHELET if k == 2 else "#fffdf7"
+        out.append(f'<path d="M{x} {y + 4 * s} Q{x + dx * s} {y + 20 * s} {x + dx * 1.4 * s} {y + 40 * s}" '
+                   f'stroke="{CLOTH_EDGE}" stroke-width="{3.2 * s}" fill="none" stroke-linecap="round"/>')
+        out.append(f'<path d="M{x} {y + 4 * s} Q{x + dx * s} {y + 20 * s} {x + dx * 1.4 * s} {y + 40 * s}" '
+                   f'stroke="{colour}" stroke-width="{2 * s}" fill="none" stroke-linecap="round"/>')
+    for wy in (12, 18):
+        out.append(f'<path d="M{x - 4 * s} {y + wy * s} H{x + 4 * s}" stroke="{TEKHELET}" stroke-width="{1.6 * s}"/>')
+    return out
+
+
+def what_she_touched():
+    out = heading("What She Touched", "Mark, Matthew and Luke on the same moment")
+    y = 128
+    # the mantle, ἱμάτιον, drawn spread out, with a tassel at each of its four corners
+    gx, gw, gh = 110, 420, 190
+    out.append(f'<rect x="{gx}" y="{y}" width="{gw}" height="{gh}" fill="{CLOTH}" stroke="{CLOTH_EDGE}" stroke-width="1.6"/>')
+    for k in range(1, 12):
+        out.append(f'<path d="M{gx} {y + k * gh / 12:.1f} H{gx + gw}" stroke="{CLOTH_EDGE}" stroke-width="0.4" opacity="0.5"/>')
+    for sy in (y + 24, y + gh - 30):
+        out.append(f'<rect x="{gx}" y="{sy}" width="{gw}" height="6" fill="{CLOTH_EDGE}" opacity="0.55"/>')
+    # Mark: the garment itself
+    out.append(f'<rect x="{gx + 70}" y="{y + 52}" width="{gw - 140}" height="{gh - 104}" rx="6" fill="{BLUE}" opacity="0.14" '
+               f'stroke="{BLUE}" stroke-width="2" stroke-dasharray="6 4"/>')
+    out.append(text(gx + gw / 2, y + gh / 2 - 4, "ἱμάτιον · himation", 16, "middle", "bold", fill=BLUE))
+    out.append(text(gx + gw / 2, y + gh / 2 + 16, "the garment: Mark", 13, "middle", italic=True, fill=BLUE))
+    corners = [(gx, y + gh), (gx + gw, y + gh), (gx, y), (gx + gw, y)]
+    for i, (tx, ty) in enumerate(corners):
+        if ty == y:  # the upper corners' tassels lie out to the side
+            turn = 90 if tx == gx else -90
+            out.append(f'<g transform="rotate({turn} {tx} {ty})">' + "".join(tassel(tx, ty, 1.3)) + "</g>")
+        else:
+            out += tassel(tx, ty, 1.3, glow=(i == 1))
+    out.append(text(gx + gw - 28, y + gh + 30, "κράσπεδον · kraspedon", 15, "end", "bold", fill=GOLD_EDGE))
+    out.append(text(gx + gw - 28, y + gh + 48, "the fringe: Matthew, Luke", 13, "end", italic=True, fill=GOLD_EDGE))
+    out.append(text(gx + 26, y + gh + 30, "צִיצִת · tsitsit", 15, weight="bold", fill=MUTED))
+    out.append(text(gx + 26, y + gh + 48, "on each corner · Numbers 15:38", 12.5, italic=True, fill=MUTED))
+    # she comes up behind Him in the crowd (Mark 5:27), reaching
+    fx, fy = gx + gw + 92, y + gh + 110
+    out.append(figure(fx, fy, 64, "#7a5a3a", "#9a7a5a"))
+    out.append(f'<path d="M{fx - 6} {fy - 40} Q{fx - 30} {fy - 66} {gx + gw + 8} {y + gh + 56}" stroke="#7a5a3a" '
+               f'stroke-width="4" fill="none" stroke-linecap="round"/>')
+    y += gh + 140
+    cw, gap = 212, 14
+    xs = [28 + i * (cw + gap) for i in range(3)]
+    accounts = [
+        ("Mark 5:27", "ἥψατο τοῦ ἱματίου αὐτοῦ", "hēpsato tou himatiou autou", "“touched his clothes”",
+         "No fringe named", BLUE),
+        ("Matthew 9:20", "ἥψατο τοῦ κρασπέδου τοῦ ἱματίου αὐτοῦ", "hēpsato tou kraspedou tou himatiou autou",
+         "“touched the fringe of his garment”", "The fringe", GOLD_EDGE),
+        ("Luke 8:44", "ἥψατο τοῦ κρασπέδου τοῦ ἱματίου αὐτοῦ", "hēpsato tou kraspedou tou himatiou autou",
+         "“touched the fringe of his cloak”", "The fringe", GOLD_EDGE),
+    ]
+    hh = 0
+    built = []
+    for (ref, gk, tr, en, verdict, colour), x in zip(accounts, xs):
+        s, h = node(x, y, cw, [(ref, "title"), (gk, "body"), (tr, "ref"), (en, "quote"), (verdict, "red")],
+                    stroke=colour, sw=2)
+        built.append((x, s, h, colour))
+        hh = max(hh, h)
+    for (ref, gk, tr, en, verdict, colour), (x, _, _, _) in zip(accounts, built):
+        s, _ = node(x, y, cw, [(ref, "title"), (gk, "body"), (tr, "ref"), (en, "quote"), (verdict, "red")],
+                    stroke=colour, sw=2, min_h=hh)
+        out += s
+        out.append(f'<rect x="{x}" y="{y}" width="{cw}" height="6" fill="{colour}"/>')
+    y += hh + 24
+    note, nh = rows_svg(W / 2, y, [
+        ("English from the WEB; Greek from the SBLGNT. The fullest account is the one that names no fringe. "
+         "Mark knows the word: the sick beg to touch “the fringe of his garment” a chapter later (Mark 6:56).",
+         "muted"),
+        ("The Septuagint's Numbers 15:38: κράσπεδα ἐπὶ τὰ πτερύγια τῶν ἱματίων, fringes on the corners "
+         "(“little wings”) of the garments.", "muted")], W - 100, "middle")
+    out += note
+    y += nh + 40
+    c, ch = closing(y, "“Daughter, your faith has made you well. Go in peace, and be cured of your disease.”",
+                    "Mark 5:34, WEB")
+    out += c
+    h = y + ch + 40
+    desc = ("A mantle, the himation, drawn spread out with a tassel, tsitsit, at each of its four corners, white "
+            "cords with one of blue (Numbers 15:38). A woman reaches for one tassel from behind. Below, the three "
+            "accounts. Mark 5:27: hēpsato tou himatiou autou, she touched his clothes, the garment, no fringe "
+            "named. Matthew 9:20 and Luke 8:44: hēpsato tou kraspedou tou himatiou autou, she touched the fringe "
+            "of his garment, kraspedon, the Septuagint's word for the tassels of Numbers 15:38. Mark uses the "
+            "word himself at 6:56.")
+    out = svg_open(h, "What she touched", desc) + out
+    out.append(credit(h))
+    out.append("</svg>")
+    return "\n".join(out)
+
+
 CHARTS = {"where-jesus-stopped-reading": where_jesus_stopped_reading,
           "known-before-seen-after": known_before_seen_after,
           "prophets-view-historys-view": prophets_view_historys_view,
           "passion-week": passion_week,
           "the-lords-words": the_lords_words,
           "which-text": which_text,
-          "the-lords-courtroom": the_lords_courtroom}
+          "the-lords-courtroom": the_lords_courtroom,
+          "what-she-touched": what_she_touched}
 
 
 def main():

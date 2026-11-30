@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 628" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t d">
+<title id="t">The shape of the curve</title>
+<desc id="d">World population on a log scale against years drawn to scale, from 3959 BC to AD 2026, on the Masoretic chronology. Two people at creation; a modelled pre-Flood rise to about 100 million (dashed); the fall to eight at the Flood in 2303 BC; a steep recovery through Babel, Abraham and the Exodus to about 5 million (modelled), about 300 million at Christ, then nearly flat to AD 1800 and steep again to 8.2 billion in AD 2026.</desc>
+<rect width="720" height="628" fill="#faf6ec"/>
+<rect x="8" y="8" width="704" height="612" fill="none" stroke="#3b2f1e" stroke-width="2.5"/>
+<rect x="14" y="14" width="692" height="600" fill="none" stroke="#3b2f1e" stroke-width="0.8"/>
+<text x="360.0" y="50.0" font-size="26" fill="#3b2f1e" text-anchor="middle" font-weight="bold" letter-spacing="2">THE SHAPE OF THE CURVE</text>
+<text x="360.0" y="78.0" font-size="15" fill="#6b5a3e" text-anchor="middle" font-style="italic">World population on a log scale, years to scale</text>
+<path d="M210.0 92 H510.0" stroke="#3b2f1e" stroke-width="0.8"/>
+<circle cx="360.0" cy="92" r="3" fill="#3b2f1e"/>
+<path d="M86 460.0 H680" stroke="#6b5a3e" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="78.0" y="464.0" font-size="11" fill="#6b5a3e" text-anchor="end">1</text>
+<path d="M86 392.0 H680" stroke="#6b5a3e" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="78.0" y="396.0" font-size="11" fill="#6b5a3e" text-anchor="end">100</text>
+<path d="M86 324.0 H680" stroke="#6b5a3e" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="78.0" y="328.0" font-size="11" fill="#6b5a3e" text-anchor="end">10,000</text>
+<path d="M86 256.0 H680" stroke="#6b5a3e" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="78.0" y="260.0" font-size="11" fill="#6b5a3e" text-anchor="end">1 million</text>
+<path d="M86 188.0 H680" stroke="#6b5a3e" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="78.0" y="192.0" font-size="11" fill="#6b5a3e" text-anchor="end">100 million</text>
+<path d="M86 120.0 H680" stroke="#6b5a3e" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="78.0" y="124.0" font-size="11" fill="#6b5a3e" text-anchor="end">10 billion</text>
+<path d="M86.0 460 V466" stroke="#3b2f1e"/>
+<text x="86.0" y="480.0" font-size="11.5" fill="#6b5a3e" text-anchor="middle">4000 BC</text>
+<path d="M183.4 460 V466" stroke="#3b2f1e"/>
+<text x="183.4" y="480.0" font-size="11.5" fill="#6b5a3e" text-anchor="middle">3000 BC</text>
+<path d="M280.8 460 V466" stroke="#3b2f1e"/>
+<text x="280.8" y="480.0" font-size="11.5" fill="#6b5a3e" text-anchor="middle">2000 BC</text>
+<path d="M378.2 460 V466" stroke="#3b2f1e"/>
+<text x="378.2" y="480.0" font-size="11.5" fill="#6b5a3e" text-anchor="middle">1000 BC</text>
+<path d="M475.5 460 V466" stroke="#3b2f1e"/>
+<text x="475.5" y="480.0" font-size="11.5" fill="#6b5a3e" text-anchor="middle">AD 1</text>
+<path d="M572.9 460 V466" stroke="#3b2f1e"/>
+<text x="572.9" y="480.0" font-size="11.5" fill="#6b5a3e" text-anchor="middle">AD 1000</text>
+<path d="M670.3 460 V466" stroke="#3b2f1e"/>
+<text x="670.3" y="480.0" font-size="11.5" fill="#6b5a3e" text-anchor="middle">AD 2000</text>
+<path d="M86 120 V460 H680" stroke="#3b2f1e" stroke-width="1.2" fill="none"/>
+<rect x="248.3" y="120" width="6" height="340" fill="#d7e3ee"/>
+<text x="259.3" y="136.0" font-size="12" fill="#2f4f7f" font-weight="bold">the Flood: eight survive</text>
+<path d="M90.0 449.8 L187.4 303.6" stroke="#7a5a36" stroke-width="2.4" stroke-dasharray="6 4"/>
+<path d="M187.4 303.6 L251.2 188.0" stroke="#7a5a36" stroke-width="2.4" stroke-dasharray="6 4"/>
+<path d="M251.2 188.0 L251.3 432.8" stroke="#7a5a36" stroke-width="2.4" stroke-dasharray="6 4"/>
+<path d="M251.3 432.8 L270.8 324.0" stroke="#7a5a36" stroke-width="2.4" stroke-dasharray="6 4"/>
+<path d="M270.8 324.0 L285.6 300.2" stroke="#7a5a36" stroke-width="2.4" stroke-dasharray="6 4"/>
+<path d="M285.6 300.2 L334.7 232.2" stroke="#7a5a36" stroke-width="2.4" stroke-dasharray="6 4"/>
+<path d="M334.7 232.2 L380.6 205.0" stroke="#7a5a36" stroke-width="2.4" stroke-dasharray="6 4"/>
+<path d="M380.6 205.0 L475.6 171.0" stroke="#7a5a36" stroke-width="2.4" stroke-dasharray="6 4"/>
+<path d="M475.6 171.0 L592.3 164.2" stroke="#8b1e1e" stroke-width="2.4"/>
+<path d="M592.3 164.2 L650.8 154.0" stroke="#8b1e1e" stroke-width="2.4"/>
+<path d="M650.8 154.0 L665.4 140.4" stroke="#8b1e1e" stroke-width="2.4"/>
+<path d="M665.4 140.4 L672.8 123.4" stroke="#8b1e1e" stroke-width="2.4"/>
+<circle cx="90.0" cy="449.8" r="3.6" fill="#8b1e1e" stroke="#8b1e1e" stroke-width="1.6"/>
+<circle cx="187.4" cy="303.6" r="3.6" fill="#faf6ec" stroke="#7a5a36" stroke-width="1.6"/>
+<circle cx="251.2" cy="188.0" r="3.6" fill="#faf6ec" stroke="#7a5a36" stroke-width="1.6"/>
+<circle cx="251.3" cy="432.8" r="3.6" fill="#8b1e1e" stroke="#8b1e1e" stroke-width="1.6"/>
+<circle cx="270.8" cy="324.0" r="3.6" fill="#faf6ec" stroke="#7a5a36" stroke-width="1.6"/>
+<circle cx="285.6" cy="300.2" r="3.6" fill="#faf6ec" stroke="#7a5a36" stroke-width="1.6"/>
+<circle cx="334.7" cy="232.2" r="3.6" fill="#faf6ec" stroke="#7a5a36" stroke-width="1.6"/>
+<circle cx="380.6" cy="205.0" r="3.6" fill="#faf6ec" stroke="#7a5a36" stroke-width="1.6"/>
+<circle cx="475.6" cy="171.0" r="3.6" fill="#8b1e1e" stroke="#8b1e1e" stroke-width="1.6"/>
+<circle cx="592.3" cy="164.2" r="3.6" fill="#8b1e1e" stroke="#8b1e1e" stroke-width="1.6"/>
+<circle cx="650.8" cy="154.0" r="3.6" fill="#8b1e1e" stroke="#8b1e1e" stroke-width="1.6"/>
+<circle cx="665.4" cy="140.4" r="3.6" fill="#8b1e1e" stroke="#8b1e1e" stroke-width="1.6"/>
+<circle cx="672.8" cy="123.4" r="3.6" fill="#8b1e1e" stroke="#8b1e1e" stroke-width="1.6"/>
+<text x="98.0" y="441.8" font-size="12" fill="#3b2f1e" font-weight="bold">Adam and Eve</text>
+<text x="326.7" y="222.2" font-size="12" fill="#3b2f1e" text-anchor="end" font-weight="bold">Exodus</text>
+<text x="469.6" y="159.0" font-size="12" fill="#3b2f1e" text-anchor="end" font-weight="bold">Christ</text>
+<text x="664.8" y="115.4" font-size="12" fill="#3b2f1e" text-anchor="end" font-weight="bold">8.2 billion</text>
+<path d="M110.0 512 H144.0" stroke="#8b1e1e" stroke-width="2.4"/>
+<circle cx="127.0" cy="512" r="3.6" fill="#8b1e1e"/>
+<text x="154.0" y="517.0" font-size="12.5" fill="#3b2f1e">Scripture's figure, or historians' estimate</text>
+<path d="M430.0 512 H464.0" stroke="#7a5a36" stroke-width="2.4" stroke-dasharray="6 4"/>
+<circle cx="447.0" cy="512" r="3.6" fill="#faf6ec" stroke="#7a5a36" stroke-width="1.6"/>
+<text x="474.0" y="517.0" font-size="12.5" fill="#3b2f1e">the study's model</text>
+<text x="360.0" y="556.5" font-size="13" fill="#6b5a3e" text-anchor="middle">Steep at the front, nearly flat through the middle, steep again at the end. A log scale, because</text>
+<text x="360.0" y="572.5" font-size="13" fill="#6b5a3e" text-anchor="middle">an axis that shows 8 billion cannot also show six.</text>
+<text x="696.0" y="606.0" font-size="11" fill="#6b5a3e" text-anchor="end" font-style="italic">After the manner of Clarence Larkin · the-way.lewy.au</text>
+</svg>

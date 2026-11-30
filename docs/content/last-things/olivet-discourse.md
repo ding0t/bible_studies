@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Matthew 24; Mark 13; Luke 21"
 bible_references: ["Matthew 23:36-39", "Matthew 24:1-51", "Mark 13:1-37", "Mark 14:32-42", "Mark 14:50", "Luke 21:5-36", "Luke 19:41-44", "Daniel 9:24-27", "Daniel 11:31", "Daniel 12:1-11", "Zechariah 14:1-5", "Isaiah 13:9-10", "Joel 2:30-31", "Daniel 7:13-14", "Revelation 1:7", "1 Thessalonians 4:13-18", "1 Thessalonians 5:1-4", "2 Peter 3:3-13", "John 14:3", "Acts 1:9-12", "Matthew 25:19", "Exodus 22:26-27", "Matthew 10:35-36", "Micah 7:6"]
 date_created: 2026-08-29
-date_modified: 2026-11-15
+date_modified: 2026-11-30
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -131,17 +131,7 @@ side of a stretch of time the disciples did not know was there. This shows that 
 His own timetable and that Jesus answers His disciples truthfully: you are told what you need in
 order to obey, and the Father keeps the rest.
 
-```mermaid
-flowchart LR
-    Q["Matthew 24:3 —<br/>three questions,<br/>asked as though<br/>they were one"]
-    Q --> Q1["1. When will<br/>these things be?<br/>(the temple)"]
-    Q1 --> A1["Already answered<br/>at 24:1-2, before<br/>they asked.<br/>Fulfilled AD 70 —<br/>Luke 21:20-24;<br/>Josephus"]
-    Q --> Q2["2. What is the sign<br/>of your coming?"]
-    Q2 --> A2["24:27, 30 — ONE sign:<br/>the coming itself,<br/>needing no herald"]
-    Q --> Q3["3. And of the<br/>end of the age?"]
-    Q3 --> A3["24:15-31 — the<br/>distress, then<br/>immediately the<br/>coming. Daniel's<br/>70th week (Dan 9:27)"]
-    Q2 -.->|"and, four times over,<br/>a warning about anyone<br/>offering a different sign"| D["24:4-5, 11,<br/>23-26"]
-```
+[![On the Mount of Olives, across the Kidron from the temple, the disciples ask three questions as one (Matthew 24:3). 1, when will these things be: already answered at 24:1-2 and fulfilled in AD 70 (Luke 21:20-24; Josephus). 2, the sign of your coming: one sign, the coming itself, like lightning from east to west (24:27, 30). 3, the end of the age: the distress, then immediately the coming (24:15-31), Daniel's seventieth week (Daniel 9:27). A warning runs beside the second answer four times: anyone offering a different sign (24:4-5, 11, 23-26).](../assets/img/last-things/three-questions.svg)](../assets/img/last-things/three-questions.svg)
 
 ### One conversation, three records
 
@@ -307,15 +297,7 @@ structural spine, and it lands at Mark 13:5, 13:9, 13:23 and 13:33 — all four 
 discourse opens with Jesus asking "Do you *see* (βλέπεις) these great buildings?" (Mark 13:2). You see the
 buildings. Now watch out.
 
-```mermaid
-flowchart TD
-    S["13:2 — 'Do you SEE (blepeis)<br/>these great buildings?'"]
-    S --> B1["13:5 BLEPETE<br/>'that no one leads you astray'"]
-    B1 --> B2["13:9 BLEPETE<br/>'they will deliver you over'"]
-    B2 --> B3["13:23 BLEPETE<br/>'I have told you all things beforehand'"]
-    B3 --> B4["13:33 BLEPETE + AGRYPNEITE<br/>'you do not know when the time will come'"]
-    B4 --> G["13:37 — 'And what I say to you<br/>I say to all: Stay awake'"]
-```
+[![Mark 13 hangs on one command. It opens with Jesus asking, Do you see (blepeis) these great buildings? (13:2), and then commands blepete, be on guard, four times: against deception (13:5), against persecution (13:9), against false christs and their signs (13:23), and against the unknown hour (13:33, with agrypneite, keep awake). It closes, What I say to you I say to all: Stay awake (13:37, grēgoreite).](../assets/img/last-things/watch-out.svg)](../assets/img/last-things/watch-out.svg)
 
 The *ESV Study Bible* reads Mark the same way: "Jesus gives this entire discourse about the end times
 so that the disciples will be on guard (vv. 5, 9, 23)... Instead of speculating about the specific
@@ -556,27 +538,7 @@ for.
 Then Mark does something with those four watches. Within a chapter, his own narrative walks through
 all four, in order — and at each one, the men who were told to stay awake do not.
 
-```mermaid
-flowchart LR
-    subgraph W["Mark 13:35 — the four watches"]
-      direction TB
-      W1["evening<br/>(opse)"]
-      W2["midnight<br/>(mesonyktion)"]
-      W3["cockcrow<br/>(alektorophonia)"]
-      W4["morning<br/>(proi)"]
-    end
-    subgraph P["Mark 14-15 — what happened"]
-      direction TB
-      P1["14:17 'when it was evening' (opsias)<br/>the last supper; a betrayer at the table"]
-      P2["14:32-41 Gethsemane<br/>'he came and found them sleeping'"]
-      P3["14:72 'the rooster crowed' (alektor)<br/>Peter denies him three times"]
-      P4["15:1 'as soon as it was morning' (proi)<br/>handed over to Pilate"]
-    end
-    W1 --> P1
-    W2 --> P2
-    W3 --> P3
-    W4 --> P4
-```
+[![Mark 13:35 names the four watches of the night: evening (opse), midnight (mesonyktion), cockcrow (alektorophōnia) and morning (prōi). Mark's own narrative then walks through all four in order. Evening: he came with the twelve, and a betrayer at the table (14:17-18). Midnight, dashed because Mark gives Gethsemane no hour: he found them sleeping (14:37). Cockcrow: the rooster crowed a second time, and Peter had denied him three times (14:72). Morning: they bound Jesus and delivered him over to Pilate (15:1). The plate closes on Mark 13:36-37: lest he find you asleep; stay awake.](../assets/img/last-things/four-watches.svg)](../assets/img/last-things/four-watches.svg)
 
 Three of the four are lexical matches. Mark 13:35's ὀψέ answers to ὀψία at 14:17; ἀλεκτοροφωνία
 ("cockcrow", G219) answers to ἀλέκτωρ at 14:72; and πρωΐ at 15:1 is the identical word in the identical

@@ -18,6 +18,7 @@ the same file, so the page, the charts and the timeline cannot drift apart.
 
 import json
 import re
+import sys
 from pathlib import Path
 
 from lib.larkin import (W, INK, MUTED, PAPER, CARD, RED, BLUE_TINT, EARTH_TINT, GOLD_TINT, RED_TINT,
@@ -440,12 +441,431 @@ def the_year_of_the_cross():
     return "\n".join(out)
 
 
+# ---------------------------------------------------------------------------------------------
+# Plates that replaced mermaid charts in combined-timeline.md and world-population-...md.
+# Dates come from chronology.json (the anchor rows, the Exodus milestone) and from the generated
+# genealogy variants (each tradition's creation year), never retyped.
+# ---------------------------------------------------------------------------------------------
+
+import math  # noqa: E402
+
+from lib.larkin import (GOLD, BLUE, node, arrow, arrow_path, closing, rows_svg, key_solid_dashed)  # noqa: E402
+from lib.pictos import pict  # noqa: E402
+
+GENERATED = ROOT / "docs" / "data" / "genealogy" / "generated"
+TRADITIONS = [("mt", "Masoretic"), ("sp", "Samaritan"), ("lxx", "Septuagint")]
+CREATION_BC = {t: json.loads((GENERATED / f"{t}.json").read_text(encoding="utf-8"))["creation_bc"]
+               for t, _ in TRADITIONS}
+ANCHOR = {r["id"]: r["gregorian_year"] for r in DATA["anchor_table"]}
+# Abram 75 at the call (Genesis 12:4) and 430 years from the call to the Exodus (Galatians 3:17):
+# every tradition inherits this year, which is why it is the hinge.
+ABRAHAM_BC = EXODUS_BC + 430 + 75
+SPRING = "#7a5a36"
+
+
+def _finish(body, h, title, desc):
+    h += 18  # room for the credit line under the last element
+    return "\n".join(svg_open(h, title, desc) + body + [credit(h), "</svg>"]) + "\n"
+
+
+def _spring_path(x0, x1, y, amp=9, pitch=12):
+    n = max(2, int((x1 - x0) / pitch))
+    step = (x1 - x0) / n
+    pts = [f"M{x0:.1f} {y}"] + [f"L{x0 + (k + 0.5) * step:.1f} {y + (amp if k % 2 else -amp)}" for k in range(n)]
+    return " ".join(pts) + f" L{x1:.1f} {y}"
+
+
+def elastic_and_rigid():
+    out = heading("Elastic, Then Rigid", "Why the timeline has two zones")
+    y = 116
+    x0, x1 = 50, W - 40
+    start, end = -5600, 100
+
+    def X(g):
+        return x0 + (astro(g) - astro(start)) / (astro(end) - astro(start)) * (x1 - x0)
+
+    # the scale
+    out.append(f'<path d="M{x0} {y + 270} H{x1}" stroke="{INK}" stroke-width="1"/>')
+    for g in range(-5500, 1, 500):
+        out.append(f'<path d="M{X(g):.1f} {y + 266} V{y + 274}" stroke="{INK}" stroke-width="1"/>')
+        if g % 1000 == 0 or g == -500:
+            out.append(text(X(g), y + 290, year_label(g) if g else "AD 1", 11.5, "middle", fill=MUTED))
+    ab = X(-ABRAHAM_BC)
+    out.append(f'<rect x="{x0}" y="{y}" width="{ab - x0:.1f}" height="250" fill="{EARTH_TINT}" opacity="0.6"/>')
+    out.append(f'<rect x="{ab:.1f}" y="{y}" width="{x1 - ab:.1f}" height="250" fill="{BLUE_TINT}" opacity="0.6"/>')
+    out.append(text((x0 + ab) / 2, y + 22, "ELASTIC", 15, "middle", "bold", fill=SPRING, spacing="2"))
+    out.append(text((x0 + ab) / 2, y + 40, "the count varies by manuscript", 12.5, "middle", italic=True, fill=SPRING))
+    out.append(text((ab + x1) / 2, y + 22, "RIGID", 15, "middle", "bold", fill=BLUE, spacing="2"))
+    out.append(text((ab + x1) / 2, y + 40, "fixed by datable anchors", 12.5, "middle", italic=True, fill=BLUE))
+    # three springs, one per tradition, each drawn from its own creation year to Abraham
+    for k, (t, name) in enumerate(TRADITIONS):
+        sy = y + 78 + k * 46
+        cx_ = X(-CREATION_BC[t])
+        out.append(f'<path d="{_spring_path(cx_, ab, sy)}" fill="none" stroke="{SPRING}" stroke-width="2" '
+                   f'stroke-linejoin="round"/>')
+        out.append(f'<circle cx="{cx_:.1f}" cy="{sy}" r="5" fill="{PAPER}" stroke="{SPRING}" stroke-width="2"/>')
+        out.append(text(cx_ - 8, sy - 10, f"{name} · {CREATION_BC[t]} BC", 12, "start" if cx_ < 160 else "end",
+                        weight="bold", fill=SPRING))
+    # the hinge at Abraham, and the rod from there to Christ
+    out.append(f'<path d="M{ab:.1f} {y + 60} V{y + 250}" stroke="{INK}" stroke-width="1.4" stroke-dasharray="4 3"/>')
+    rod_y = y + 170
+    out.append(f'<rect x="{ab:.1f}" y="{rod_y - 6}" width="{X(33) - ab:.1f}" height="12" rx="3" fill="{BLUE}"/>')
+    out.append(f'<circle cx="{ab:.1f}" cy="{rod_y}" r="9" fill="{GOLD}" stroke="{GOLD_EDGE}" stroke-width="2"/>')
+    out.append(text(ab, y + 262, f"Abraham · {ABRAHAM_BC} BC", 12, "middle", "bold"))
+    rod_marks = [(-EXODUS_BC, "Exodus"), (ANCHOR["anchor_01"], "Temple"), (ANCHOR["anchor_12"], "Exile"),
+                 (ANCHOR["anchor_41"], "Christ")]
+    for k, (g, name) in enumerate(rod_marks):
+        px = X(g)
+        out.append(f'<circle cx="{px:.1f}" cy="{rod_y}" r="4" fill="{PAPER}"/>')
+        ly = rod_y + (26 if k % 2 == 0 else 58)
+        anchor = "end" if k == len(rod_marks) - 1 else "middle"
+        lx_ = px + (6 if anchor == "end" else 0)
+        out.append(f'<path d="M{px:.1f} {rod_y + 6} V{ly - 13}" stroke="{BLUE}" stroke-width="0.8"/>')
+        out.append(text(lx_, ly, name, 12, anchor, "bold", fill=BLUE))
+        out.append(text(lx_, ly + 14, year_label(g), 11, anchor, fill=MUTED))
+    # the eclipse that pins it, and the arrow working backward
+    ex = X(ANCHOR["anchor_07"])
+    out.append(pict("eclipse", ex, y + 84, 40))
+    out.append(text(ex, y + 120, f"{-ANCHOR['anchor_07']} BC eclipse", 12, "middle", "bold"))
+    out.append(text(ex, y + 134, "Assyrian eponym list", 11, "middle", italic=True, fill=MUTED))
+    out.append(f'<path d="M{ex:.1f} {y + 140} V{rod_y - 8}" stroke="{RED}" stroke-width="1.8"/>')
+    out += arrow_path([(ex - 20, y + 64), (ab + 14, y + 64)], colour=RED, width=1.8)
+    out.append(text((ex + ab) / 2, y + 58, "anchors it by working backward", 11.5, "middle", italic=True, fill=RED))
+    y += 320
+    lines, nh = rows_svg(W / 2, y, [
+        ("Above Abraham the years come only from the fathers' ages in Genesis 5 and 11, and the manuscripts "
+         "disagree about them. From Abraham on, the Bur-Sagale eclipse turns the Assyrian list into fixed years, "
+         "and Scripture's own intervals carry them back to him.", "muted")], W - 90, "middle")
+    out += lines
+    y += nh + 34
+    return _finish(out, y, "Elastic, then rigid",
+                   "A timeline at scale from 5600 BC to AD 100. Left of Abraham is the elastic zone: three springs, "
+                   f"one per manuscript tradition, run from creation (Masoretic {CREATION_BC['mt']} BC, Samaritan "
+                   f"{CREATION_BC['sp']} BC, Septuagint {CREATION_BC['lxx']} BC) to Abraham in {ABRAHAM_BC} BC, "
+                   "where all agree. Right of him is the rigid zone: a rod through the Exodus, Solomon's temple, the "
+                   f"exile and Christ, pinned by the eclipse of {-ANCHOR['anchor_07']} BC in the Assyrian eponym "
+                   "list, which anchors everything by working backward.")
+
+
+SPINE = [
+    # (zone, pictogram, title, line)
+    ("elastic", "tree_garden", "Creation", "Adam and Eve"),
+    ("elastic", "ark_boat", "The Flood", "eight survive, six of childbearing age"),
+    ("elastic", "tower", "Babel", "the seventy clans scatter"),
+    ("hinge", "tent_stars", "Abraham", f"every tradition agrees on {ABRAHAM_BC} BC"),
+    ("rigid", "sea_parted", "The Exodus", "Israel leaves Egypt"),
+    ("rigid", "temple", "Solomon", "the first temple begun"),
+    ("rigid", "broken_wall", "The exile", "Jerusalem falls, then the return"),
+    ("rigid", "lampstand7", "Antiochus", "the temple desecrated and rededicated"),
+    ("rigid", "tomb_open", "Christ", "crucified and raised"),
+    ("since", "people", "The church age", "running now"),
+]
+
+
+def the_spine():
+    out = heading("The Spine", "Order first, dates second: no tradition disputes the sequence")
+    y = 136
+    sx = 150
+    step = 74
+    colours = {"elastic": SPRING, "hinge": GOLD_EDGE, "rigid": BLUE, "since": MUTED}
+    labels = {"elastic": ("ELASTIC", "the order is firm, the dates are not"),
+              "hinge": ("THE HINGE", ""), "rigid": ("RIGID", "anchored to datable events"), "since": ("SINCE", "")}
+    ys = [y + k * step for k in range(len(SPINE))]
+    # the joins: a spring through the elastic stretch, a rod through the rigid
+    for k in range(len(SPINE) - 1):
+        z0, z1 = SPINE[k][0], SPINE[k + 1][0]
+        a, b = ys[k] + 26, ys[k + 1] - 26 + step * 0
+        if z0 == "elastic" or (z0 == "elastic" and z1 == "hinge"):
+            pts = " ".join(f"L{sx + (8 if j % 2 else -8)} {a + (j + 0.5) * (ys[k + 1] - 26 - a) / 6:.1f}" for j in range(6))
+            out.append(f'<path d="M{sx} {a} {pts} L{sx} {ys[k + 1] - 26}" fill="none" stroke="{SPRING}" stroke-width="2.2"/>')
+        elif z1 == "since":
+            out.append(f'<path d="M{sx} {a} V{ys[k + 1] - 26}" stroke="{MUTED}" stroke-width="3" stroke-dasharray="5 4"/>')
+        else:
+            out.append(f'<rect x="{sx - 5}" y="{a}" width="10" height="{ys[k + 1] - 26 - a}" fill="{BLUE}"/>')
+    prev_zone = None
+    for (zone, icon, title, line), cy in zip(SPINE, ys):
+        c = colours[zone]
+        dashed = zone == "elastic"
+        dash = ' stroke-dasharray="5 4"' if dashed else ""
+        out.append(f'<rect x="{sx - 34}" y="{cy - 26}" width="68" height="52" rx="16" fill="{PAPER}" stroke="{c}" '
+                   f'stroke-width="{2.6 if zone == "hinge" else 1.8}"{dash}/>')
+        out.append(pict(icon, sx, cy, 40))
+        out.append(f'<path d="M{sx + 34} {cy} H{sx + 56}" stroke="{c}" stroke-width="1.2"/>')
+        s, h = node(sx + 56, cy - 24, 360, [(title, "title"), (line, "body")], dashed=dashed, stroke=c, min_h=48,
+                    fill=GOLD_TINT if zone == "hinge" else CARD)
+        out += s
+        if zone != prev_zone:
+            lab, sub = labels[zone]
+            out.append(text(W - 40, cy - 6, lab, 13, "end", "bold", fill=c, spacing="1.5"))
+            if sub:
+                out += [text(W - 40, cy + 10 + 14 * i, part, 11.5, "end", italic=True, fill=MUTED)
+                        for i, part in enumerate(wrap(sub, 11.5, 140))]
+        prev_zone = zone
+    y = ys[-1] + 60
+    out += key_solid_dashed(W / 2 - 230, y, "Dated by outside anchors", "Order firm, dates vary by text")
+    y += 50
+    return _finish(out, y, "The spine",
+                   "The order of events, which no manuscript tradition disputes, drawn as a spine. The elastic "
+                   "stretch, joined by a spring and dashed because its dates vary: creation, Adam and Eve; the "
+                   "Flood, eight survive and six of childbearing age; Babel, the seventy clans scatter. The hinge: "
+                   f"Abraham, on whose year, {ABRAHAM_BC} BC, every tradition agrees. The rigid stretch, joined by a "
+                   "rod: the Exodus; Solomon and the first temple; the exile and return; Antiochus, the temple "
+                   "desecrated and rededicated; Christ, crucified and raised. Since then, the church age.")
+
+
+def elastic_lengths():
+    out = heading("How Long Is the Elastic Zone?", "Creation to Abraham's birth, in years, by manuscript")
+    y = 124
+    lengths = [(name, CREATION_BC[t] - ABRAHAM_BC, CREATION_BC[t]) for t, name in TRADITIONS]
+    top = max(v for _, v, _ in lengths)
+    scale_max = math.ceil(top / 500) * 500
+    x0, x1 = 150, W - 90
+    bar_h, gap = 46, 30
+
+    def X(v):
+        return x0 + v / scale_max * (x1 - x0)
+
+    for v in range(0, scale_max + 1, 500):
+        out.append(f'<path d="M{X(v):.1f} {y - 6} V{y + 3 * (bar_h + gap)}" stroke="{MUTED}" stroke-width="0.6" '
+                   f'stroke-dasharray="2 4"/>')
+        out.append(text(X(v), y + 3 * (bar_h + gap) + 16, f"{v:,}", 11.5, "middle", fill=MUTED))
+    for k, (name, v, cbc) in enumerate(lengths):
+        by = y + k * (bar_h + gap)
+        out.append(text(x0 - 12, by + 22, name, 14, "end", "bold"))
+        out.append(text(x0 - 12, by + 38, f"from {cbc} BC", 11.5, "end", italic=True, fill=MUTED))
+        out.append(f'<rect x="{x0}" y="{by}" width="{X(v) - x0:.1f}" height="{bar_h}" rx="4" fill="{EARTH_TINT}" '
+                   f'stroke="{SPRING}" stroke-width="1.4"/>')
+        out.append(f'<path d="{_spring_path(x0 + 6, X(v) - 6, by + bar_h / 2, amp=13, pitch=14)}" fill="none" '
+                   f'stroke="{SPRING}" stroke-width="1.6"/>')
+        out.append(text(X(v) + 8, by + 29, f"{v:,}", 15, weight="bold"))
+    y += 3 * (bar_h + gap) + 44
+    mt, sp, lxx = (v for _, v, _ in lengths)
+    lines, nh = rows_svg(W / 2, y, [
+        (f"Every bar ends at Abraham, {ABRAHAM_BC} BC. The Septuagint's chain is {lxx / sp:.2f} times the "
+         f"Samaritan's and {lxx / mt:.2f} times the Masoretic's. Which preserves the older figures is a "
+         "text-critical question, not an arithmetical one.", "muted")], W - 90, "middle")
+    out += lines
+    y += nh + 34
+    return _finish(out, y, "How long is the elastic zone",
+                   "Years from creation to Abraham's birth in each manuscript tradition, drawn as stretched springs "
+                   "on one scale: " + "; ".join(f"{n} {v:,} years, from {c} BC" for n, v, c in lengths) +
+                   f". Every bar ends at Abraham in {ABRAHAM_BC} BC.")
+
+
+# ---- world population ----------------------------------------------------------------------------
+# The study's population anchors (its "Population anchors" list and its log-scale table). The
+# biblical figures are the text's; the pre-Flood one is a model; the modern ones are demographers'.
+# (BC year as negative, people, what kind of figure, title, line)
+POPULATION = [
+    (-3959, 2, "text", "Adam and Eve", "2 people", "a"),
+    (-2304, 100e6, "model", "Eve of the Flood", "modelled 100 million; band 30-900 million; no biblical figure", "a"),
+    (-2303, 8, "text", "The Flood", "8 survive, 6 of childbearing age", "a"),
+    (-2202, None, "text", "Peleg born", "“in his days the earth was divided”", "b"),
+    (-2103, None, "model", "Babel", "the seventy clans scatter (placed c. 200 years after the Flood)", "b"),
+    (-1951, None, "text", "Abraham born", "", "b"),
+    (-1446, 2e6, "text", "The Exodus", "about 2 million leave Egypt, from 603,550 fighting men", "c"),
+    (-975, 1.3e6, "text", "David's census", "1.3 million fighting men (c. 975 BC)", "c"),
+    (1, 300e6, "estimate", "Christ", "world about 300 million", "c"),
+    (1800, 1e9, "estimate", "AD 1800", "1 billion", "d"),
+    (1950, 2.5e9, "estimate", "AD 1950", "2.5 billion", "d"),
+    (2026, 8.2e9, "estimate", "AD 2026", "8.2 billion", "d"),
+]
+STAGES = {"a": "Creation to the Flood", "b": "The Flood to Abraham", "c": "Abraham to Christ", "d": "Christ to now"}
+POP_ICON = {"Adam and Eve": "tree_garden", "Eve of the Flood": "people", "The Flood": "ark_boat",
+            "Peleg born": "globe", "Babel": "tower", "Abraham born": "tent_stars", "The Exodus": "sea_parted",
+            "David's census": "crown", "Christ": "cross", "AD 1800": "people", "AD 1950": "people",
+            "AD 2026": "globe"}
+
+
+def _am(g):
+    return am(g)
+
+
+def population_anchors():
+    out = heading("Population Anchors", "From two people to eight billion, by the biblical chronology")
+    y = 116
+    cur = None
+    bar_x, bar_w = W - 40 - 200, 200
+    for g, n, kind, title, line, stage in POPULATION:
+        if stage != cur:
+            out += banner(W / 2, y, 300, STAGES[stage].upper(), size=12.5)
+            y += 40
+            cur = stage
+        when = f"AM {_am(g)} · {year_label(g)}"
+        rows = [(f"{title}", "title"), (when, "ref")] + ([(line, "body")] if line else [])
+        s, h = node(40, y, bar_x - 52, rows, icon=POP_ICON[title], icon_size=34, dashed=kind == "model")
+        out += s
+        if n:
+            lg = math.log10(n)
+            mid = y + h / 2
+            out.append(f'<rect x="{bar_x}" y="{mid - 7}" width="{bar_w}" height="14" rx="3" fill="none" stroke="{MUTED}" '
+                       f'stroke-width="0.6" stroke-dasharray="2 3"/>')
+            colour = {"text": GOLD_EDGE, "model": SPRING, "estimate": BLUE}[kind]
+            dash = ' stroke-dasharray="4 3"' if kind == "model" else ""
+            out.append(f'<rect x="{bar_x}" y="{mid - 7}" width="{bar_w * lg / 10:.1f}" height="14" rx="3" '
+                       f'fill="{colour}" opacity="{0.35 if kind == "model" else 0.8}" stroke="{colour}"{dash}/>')
+            label = f"{n:,.0f}" if n < 1e6 else (f"{n / 1e9:g} billion" if n >= 1e9 else f"{n / 1e6:g} million")
+            out.append(text(bar_x + bar_w, mid - 11, label, 11.5, "end", "bold", fill=colour))
+        y += h + 10
+    y += 6
+    out.append(text(bar_x + bar_w / 2, y + 4, "bars: powers of ten, 1 to 10 billion", 11, "middle", italic=True,
+                    fill=MUTED))
+    y += 22
+    out.append(f'<rect x="60" y="{y}" width="16" height="12" fill="{GOLD_EDGE}" opacity="0.8"/>')
+    out.append(text(82, y + 11, "Scripture's figure", 12.5))
+    out.append(f'<rect x="230" y="{y}" width="16" height="12" fill="{SPRING}" opacity="0.35" stroke="{SPRING}" '
+               f'stroke-dasharray="4 3"/>')
+    out.append(text(252, y + 11, "a model, no biblical figure", 12.5))
+    out.append(f'<rect x="440" y="{y}" width="16" height="12" fill="{BLUE}" opacity="0.8"/>')
+    out.append(text(462, y + 11, "demographers' estimate", 12.5))
+    y += 44
+    return _finish(out, y, "Population anchors",
+                   "The population anchors on the biblical (Masoretic) chronology, each with its AM year and "
+                   "Gregorian date and, where there is a figure, a bar in powers of ten. " +
+                   "; ".join(f"{t}, AM {_am(g)}, {year_label(g)}" + (f", {l}" if l else "")
+                             for g, n, k, t, l, s in POPULATION) + ". The pre-Flood figure is a model and drawn dashed.")
+
+
+# (year, log10 of world population, modelled?) from the study's log-scale table
+CURVE = [(-3959, 0.3, False), (-2959, 4.6, True), (-2304, 8.0, True), (-2303, 0.8, False), (-2103, 4.0, True),
+         (-1951, 4.7, True), (-1446, 6.7, True), (-975, 7.5, True), (1, 8.5, False), (1200, 8.7, False),
+         (1800, 9.0, False), (1950, 9.4, False), (2026, 9.9, False)]
+
+
+def population_curve():
+    out = heading("The Shape of the Curve", "World population on a log scale, years to scale")
+    y = 120
+    x0, x1, ph = 86, W - 40, 340
+    g0, g1 = -4000, 2100
+
+    def X(g):
+        return x0 + (astro(g) - astro(g0)) / (astro(g1) - astro(g0)) * (x1 - x0)
+
+    def Y(v):
+        return y + ph - v / 10 * ph
+
+    for v in range(0, 11, 2):
+        out.append(f'<path d="M{x0} {Y(v):.1f} H{x1}" stroke="{MUTED}" stroke-width="0.5" stroke-dasharray="2 4"/>')
+        label = {0: "1", 2: "100", 4: "10,000", 6: "1 million", 8: "100 million", 10: "10 billion"}[v]
+        out.append(text(x0 - 8, Y(v) + 4, label, 11, "end", fill=MUTED))
+    for g in range(-4000, 2001, 1000):
+        out.append(f'<path d="M{X(g):.1f} {y + ph} V{y + ph + 6}" stroke="{INK}"/>')
+        out.append(text(X(g), y + ph + 20, year_label(g) if g else "AD 1", 11.5, "middle", fill=MUTED))
+    out.append(f'<path d="M{x0} {y} V{y + ph} H{x1}" stroke="{INK}" stroke-width="1.2" fill="none"/>')
+    # the Flood: the one place the curve falls
+    fx = X(-2303)
+    out.append(f'<rect x="{fx - 3:.1f}" y="{y}" width="6" height="{ph}" fill="{WATER_TINT}"/>')
+    out.append(text(fx + 8, y + 16, "the Flood: eight survive", 12, weight="bold", fill=BLUE))
+    pts = [(X(g), Y(v), m) for g, v, m in CURVE]
+    for (xa, ya, ma), (xb, yb, mb) in zip(pts, pts[1:]):
+        modelled = ma or mb
+        out.append(f'<path d="M{xa:.1f} {ya:.1f} L{xb:.1f} {yb:.1f}" stroke="{SPRING if modelled else RED}" '
+                   f'stroke-width="2.4"{" stroke-dasharray=\"6 4\"" if modelled else ""}/>')
+    for (g, v, m), (px, py, _) in zip(CURVE, pts):
+        out.append(f'<circle cx="{px:.1f}" cy="{py:.1f}" r="3.6" fill="{PAPER if m else RED}" stroke="{SPRING if m else RED}" '
+                   f'stroke-width="1.6"/>')
+    for g, label, dx, dy in ((-3959, "Adam and Eve", 8, -8), (-1446, "Exodus", -8, -10), (1, "Christ", -6, -12),
+                             (2026, "8.2 billion", -8, -8)):
+        v = next(v for gg, v, _ in CURVE if gg == g)
+        out.append(text(X(g) + dx, Y(v) + dy, label, 12, "start" if dx > 0 else "end", "bold"))
+    y += ph + 44
+    kx = W / 2 - 250
+    out.append(f'<path d="M{kx} {y + 8} H{kx + 34}" stroke="{RED}" stroke-width="2.4"/>')
+    out.append(f'<circle cx="{kx + 17}" cy="{y + 8}" r="3.6" fill="{RED}"/>')
+    out.append(text(kx + 44, y + 13, "Scripture's figure, or historians' estimate", 12.5))
+    kx += 320
+    out.append(f'<path d="M{kx} {y + 8} H{kx + 34}" stroke="{SPRING}" stroke-width="2.4" stroke-dasharray="6 4"/>')
+    out.append(f'<circle cx="{kx + 17}" cy="{y + 8}" r="3.6" fill="{PAPER}" stroke="{SPRING}" stroke-width="1.6"/>')
+    out.append(text(kx + 44, y + 13, "the study's model", 12.5))
+    y += 40
+    lines, nh = rows_svg(W / 2, y, [
+        ("Steep at the front, nearly flat through the middle, steep again at the end. A log scale, because an axis "
+         "that shows 8 billion cannot also show six.", "muted")], W - 90, "middle")
+    out += lines
+    y += nh + 34
+    return _finish(out, y, "The shape of the curve",
+                   "World population on a log scale against years drawn to scale, from 3959 BC to AD 2026, on the "
+                   "Masoretic chronology. Two people at creation; a modelled pre-Flood rise to about 100 million "
+                   "(dashed); the fall to eight at the Flood in 2303 BC; a steep recovery through Babel, Abraham "
+                   "and the Exodus to about 5 million (modelled), about 300 million at Christ, then nearly flat to "
+                   "AD 1800 and steep again to 8.2 billion in AD 2026.")
+
+
+WATER_TINT = "#d7e3ee"
+
+# Cumulative births by era, billions: PRB's deep-time model and the biblical model. The two agree from
+# AD 1 by construction (the study keeps PRB's benchmarks from there).
+BIRTHS = [("Before AD 1", 55.0, 10.4), ("AD 1-1200", 26.6, 26.6), ("1200-1750", 16.0, 16.0),
+          ("1750-1900", 7.0, 7.0), ("1900-2026", 13.1, 13.1)]
+ALIVE = 8.2
+
+
+def births_ever():
+    out = heading("How Many Have Ever Lived?", "Cumulative births, billions: deep time against the biblical span")
+    y = 128
+    totals = [sum(b[1] for b in BIRTHS), sum(b[2] for b in BIRTHS)]
+    top = 125
+    base = y + 420
+    col_w = 150
+    cols = [(150, "PRB", "190,000 years", 1), (420, "Biblical model", "5,985 years", 2)]
+    tints = ["#c9b994", BLUE_TINT, "#e4ece1", GOLD_TINT, RED_TINT]
+
+    def H(v):
+        return v / top * 420
+
+    for v in range(0, top + 1, 25):
+        out.append(f'<path d="M100 {base - H(v):.1f} H{W - 60}" stroke="{MUTED}" stroke-width="0.5" stroke-dasharray="2 4"/>')
+        out.append(text(92, base - H(v) + 4, str(v), 11, "end", fill=MUTED))
+    for (x, name, span, idx), total in zip(cols, totals):
+        yy = base
+        for k, row in enumerate(BIRTHS):
+            v = row[idx]
+            hh = H(v)
+            out.append(f'<rect x="{x}" y="{yy - hh:.1f}" width="{col_w}" height="{hh:.1f}" fill="{tints[k]}" '
+                       f'stroke="{INK}" stroke-width="1"/>')
+            if hh > 16:
+                out.append(text(x + col_w / 2, yy - hh / 2 + 5, f"{v:g}", 13, "middle", "bold"))
+            yy -= hh
+        out.append(text(x + col_w / 2, yy - 26, f"~{total:.0f} billion", 16, "middle", "bold"))
+        out.append(text(x + col_w / 2, yy - 10, f"{ALIVE / total:.1%} alive today", 12, "middle", italic=True, fill=MUTED))
+        out.append(text(x + col_w / 2, base + 20, name, 14, "middle", "bold"))
+        out.append(text(x + col_w / 2, base + 36, span, 12, "middle", italic=True, fill=MUTED))
+    # the key, era by era, beside the bars
+    kx = 330
+    for k, row in enumerate(BIRTHS):
+        ky = base - 24 - k * 24
+        out.append(f'<rect x="{kx}" y="{ky}" width="14" height="14" fill="{tints[k]}" stroke="{INK}" stroke-width="0.8"/>')
+        out.append(text(kx + 20, ky + 11.5, row[0], 11.5))
+    # where they differ
+    d = BIRTHS[0][1] - BIRTHS[0][2]
+    out.append(f'<path d="M{cols[0][0] + col_w + 4} {base - H(BIRTHS[0][1]):.1f} H{cols[1][0] - 4}" stroke="{RED}" '
+               f'stroke-width="1.2" stroke-dasharray="4 3"/>')
+    y = base + 60
+    lines, nh = rows_svg(W / 2, y, [
+        (f"Only the pre-Christian block differs, by {d:.0f} billion births. Compressing 190,000 years to 5,985 "
+         "removes a third of all births, not 99%: births are made by population, not by duration.", "muted")],
+        W - 90, "middle")
+    out += lines
+    y += nh + 34
+    return _finish(out, y, "How many have ever lived",
+                   "Two stacked columns of cumulative births in billions. The Population Reference Bureau's "
+                   f"190,000-year model totals about {totals[0]:.0f} billion; the biblical model of 5,985 years about "
+                   f"{totals[1]:.0f} billion. By era: " + "; ".join(f"{e} {a:g} against {b:g}" for e, a, b in BIRTHS) +
+                   f". The two agree from AD 1 by construction; only the block before AD 1 differs, by {d:.0f} "
+                   "billion.")
+
+
+CHARTS = {"what-dates-what": what_dates_what, "the-rail": the_rail, "the-year-of-the-cross": the_year_of_the_cross,
+          "elastic-and-rigid": elastic_and_rigid, "the-spine": the_spine, "elastic-lengths": elastic_lengths,
+          "population-anchors": population_anchors, "population-curve": population_curve,
+          "births-ever": births_ever}
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    for name, fn in (("what-dates-what.svg", what_dates_what), ("the-rail.svg", the_rail),
-                     ("the-year-of-the-cross.svg", the_year_of_the_cross)):
-        (OUT / name).write_text(fn(), encoding="utf-8")
-        print("wrote", OUT / name)
+    for name in sys.argv[1:] or CHARTS:
+        (OUT / f"{name}.svg").write_text(CHARTS[name](), encoding="utf-8")
+        print("wrote", OUT / f"{name}.svg")
 
 
 if __name__ == "__main__":

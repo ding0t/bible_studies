@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Matthew 24:29-31; Daniel 9:24-27"
 bible_references: ["Matthew 24:1-31", "Daniel 9:1", "Matthew 4:20", "Matthew 26:74", "Mark 13:24", "Daniel 9:2", "Daniel 9:19", "Daniel 9:24-27", "Daniel 2:44", "Luke 21:20-24", "Luke 4:16-21", "Isaiah 61:1-2", "2 Thessalonians 2:3-4", "1 Thessalonians 4:16-17", "2 Thessalonians 2:1", "1 Corinthians 15:51", "Romans 11:25-26", "Hebrews 10:1-9", "Daniel 7:13-14", "Daniel 12:1", "Revelation 7:14", "Revelation 19:11-16", "Revelation 21:1-4", "Revelation 20:1-15", "2 Peter 3:7-13", "Zechariah 14:4", "Revelation 4:1", "Revelation 6:1-12", "1 Corinthians 15:3", "Zechariah 14:1-2", "Daniel 9:25"]
 date_created: 2026-09-26
-date_modified: 2026-11-27
+date_modified: 2026-11-30
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -201,21 +201,7 @@ vantage the prophets themselves did not have.
 *Clarence Larkin, "The 'Mountain Peaks' of Prophecy," public domain, via
 [clarencelarkincharts.com](http://clarencelarkincharts.com/).*
 
-```mermaid
-flowchart TD
-    N["AD 70 — the near answer<br/>temple destroyed (24:1-2)<br/>Luke 21:20-24; Dan 9:26"]
-    N -.->|"the gap: Daniel's 69th to 70th week<br/>the church age"| WEEK
-    subgraph WEEK["Daniel's 70th week — the far answer"]
-      direction TB
-      A["The beginning of birth pains<br/>false christs, war, famine,<br/>martyrdom (24:4-14; Rev 6)"] --> B["Midpoint: abomination of desolation<br/>(24:15; Dan 9:27)"]
-      B --> C["Flee — and flee fast<br/>(24:16-20)"]
-      C --> D["Great tribulation, days cut short<br/>(24:21-22; Dan 12:1)"]
-      D --> E["False christs, great signs<br/>'do not believe it'<br/>(24:23-26)"]
-    end
-    WEEK ==>|"24:29 EUTHEOS<br/>immediately after"| F["Cosmic signs<br/>(24:29)"]
-    F --> G["The one sign: Son of Man<br/>on the clouds, like lightning<br/>(24:27, 30; Dan 7:13-14)"]
-    G --> H["Elect gathered<br/>(24:31)"]
-```
+[![Matthew 24 drawn as the prophets' mountain peaks. The near peak is AD 70, the temple destroyed (24:1-2; Luke 21:20-24; Daniel 9:26). Between the peaks lies a valley the prophets did not see, the church age between Daniel's 69th and 70th weeks (dashed, the study's reading). The far peak is Daniel's seventieth week: the beginning of birth pains (24:4-14, placed by order), then from the midpoint the abomination of desolation (24:15; Daniel 9:27), flight (24:16-20), great tribulation (24:21-22) and false christs (24:23-26). Immediately after (eutheōs, 24:29) come the cosmic signs, the Son of Man on the clouds (24:27, 30; Daniel 7:13-14) and the elect gathered by trumpet from the four winds (24:31).](../assets/img/last-things/near-and-far.svg)](../assets/img/last-things/near-and-far.svg)
 
 The long interval is real, and it sits **earlier**, before the week opens at verse 4. AD 70 falls
 inside it, as Daniel's own order requires (Daniel 9:26): the temple prophecy of Matthew 24:1-2 was kept in full, on a
@@ -325,19 +311,7 @@ That is a judgement about modern events, and [Israel's Regathering and
 Refining](../israel-and-church/israels-regathering-and-refining.md#about-1948) weighs it; the closing
 condition the text names is the kingdom's arrival.
 
-```mermaid
-flowchart TD
-    A["The cross<br/>'anointed one cut off'<br/>Dan 9:26"] --> B["AD 70<br/>city and sanctuary destroyed<br/>Dan 9:26b; Luke 21:20-24"]
-    B --> C["The church age<br/><i>outside Daniel's count</i><br/>the times of the Gentiles run on<br/>586 BC to the return — Luke 21:24"]
-    C -.->|"the church removed<br/>1 Thess 4:16-17<br/>2 Thess 2:1"| D["Daniel's 70th week<br/>a covenant with many<br/>Dan 9:27 — seven years"]
-    D --> E["Midpoint: sacrifice stopped,<br/>the abomination set up<br/>Dan 9:27; 2 Thess 2:4"]
-    E --> F["Great tribulation<br/>Matt 24:21; Dan 12:1; Rev 7:14"]
-    F --> G["THE SIGN<br/>Son of Man on the clouds<br/>Matt 24:30; Rev 19:11-16<br/>feet on Olivet — Zech 14:4"]
-    G --> H["Millennial kingdom<br/>Rev 20:1-6; Dan 2:44"]
-    H --> I["Final judgment<br/>Rev 20:11-15"]
-    I --> J["Heavens pass away, burned<br/>2 Pet 3:7, 10, 12"]
-    J --> K["New heavens and new earth<br/>2 Pet 3:13; Rev 21:1-4"]
-```
+[![One line from the cross to the new heavens and earth, with Daniel's count beside it. The 69 weeks end at the cross, the anointed one cut off (Daniel 9:26), and AD 70 destroys city and sanctuary (Daniel 9:26; Luke 21:20-24). The church age stands outside Daniel's count while the times of the Gentiles run on (Luke 21:24). The church is removed, placed before the week as the study's reading (1 Thessalonians 4:16-17; 2 Thessalonians 2:1). Then the seventieth week of seven years (Daniel 9:27): the midpoint abomination (2 Thessalonians 2:4), great tribulation (Matthew 24:21), the sign of the Son of Man (Matthew 24:30; Revelation 19:11-16; Zechariah 14:4), the millennial kingdom (Revelation 20:1-6), the final judgment (Revelation 20:11-15), the heavens burned (2 Peter 3:7, 10, 12) and new heavens and a new earth (2 Peter 3:13; Revelation 21:1-4).](../assets/img/last-things/cross-to-new-creation.svg)](../assets/img/last-things/cross-to-new-creation.svg)
 
 ### The rapture's place on this diagram
 

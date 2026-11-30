@@ -22,7 +22,8 @@ from pathlib import Path
 
 from lib.larkin import (W, PAPER, INK, MUTED, CARD, RED, RED_TINT, GOLD, GOLD_EDGE, GOLD_TINT, BLUE,
                         BLUE_TINT, EARTH_TINT, HALO, esc, text, svg_open, heading, banner, cloud, arrow_head,
-                        card, legend_row, credit)
+                        card, legend_row, credit, node, arrow, arrow_path, closing, key_solid_dashed,
+                        rows_svg)
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "docs" / "content" / "assets" / "img" / "last-things"
@@ -2532,6 +2533,334 @@ def one_stretch_counted_twice():
     return "\n".join(out)
 
 
+
+# ---------------------------------------------------------------------------------------------
+# Three plates that replaced mermaid flowcharts: at-home-with-the-lord.md, prophecy-chart.md and
+# rapture.md. Drawn with larkin.py's diagram kit (node, arrow) and lib/pictos.py.
+# ---------------------------------------------------------------------------------------------
+
+def _finish(body, h, title, desc):
+    return "\n".join(svg_open(h, title, desc) + body + [credit(h), "</svg>"])
+
+
+def one_realm_two_conditions():
+    out = heading("One Realm, Two Conditions", "Where the dead are, before, now and at His coming")
+    y = 112
+    lx, rx, cw = 40, 380, 300
+    out.append(text(lx + cw / 2, y, "THE RIGHTEOUS DEAD", 13.5, "middle", "bold", fill=GOLD_EDGE, spacing="1.5"))
+    out.append(text(rx + cw / 2, y, "THE UNRIGHTEOUS DEAD", 13.5, "middle", "bold", fill=RED, spacing="1.5"))
+    y += 22
+
+    def band(y, label, sub):
+        return banner(W / 2, y, 330, label, size=13) + [text(W / 2, y + 44, sub, 13, "middle", italic=True, fill=MUTED)]
+
+    # 1. before the resurrection: one realm, two compartments, a chasm fixed between
+    out += band(y, "BEFORE THE RESURRECTION", "one realm, ᾅδης (hadēs), a chasm fixed between · Luke 16:26")
+    y += 60
+    left, lh = node(lx + 10, y + 16, cw - 20, [("Abraham's side", "title"), ("the righteous dead, comforted", "body"),
+                                                 ("“he is comforted here”", "quote"), ("Luke 16:22, 25", "ref")],
+                    icon="tent_stars", icon_size=40, fill=GOLD_TINT, stroke=GOLD_EDGE)
+    right, rh = node(rx + 10, y + 16, cw - 20, [("Torment", "title"), ("the unrighteous dead", "body"),
+                                                  ("“I am in anguish in this flame”", "quote"), ("Luke 16:23-24", "ref")],
+                     icon="flames", icon_size=40, fill=RED_TINT, stroke=RED)
+    rh_ = max(lh, rh) + 32
+    out.append(f'<rect x="{lx - 8}" y="{y}" width="{rx + cw - lx + 16}" height="{rh_}" rx="10" fill="{EARTH_TINT}" '
+               f'stroke="{MUTED}" stroke-width="1.4"/>')
+    out += left + right
+    gx = (lx + cw + rx) / 2
+    out.append(f'<path d="M{gx - 14} {y + 6} L{gx - 6} {y + rh_ / 2} L{gx - 12} {y + rh_ - 6} H{gx + 12} '
+               f'L{gx + 6} {y + rh_ / 2} L{gx + 14} {y + 6} Z" fill="#2a2016"/>')
+    out.append(text(gx, y + rh_ + 18, "“a great chasm has been fixed” · Luke 16:26", 12.5, "middle", italic=True, fill=MUTED))
+    y += rh_ + 40
+    for x in (lx + cw / 2, rx + cw / 2):
+        out += arrow(x, y - 12, x, y + 8)
+    y += 16
+
+    # 2. now: the believer is with Christ; the other compartment is still occupied
+    out += band(y, "NOW · SINCE THE ASCENSION", "the left-hand side emptied; the right still occupied")
+    y += 60
+    glow = f'<ellipse cx="{lx + cw / 2}" cy="{y + 60}" rx="{cw / 2 + 6}" ry="70" fill="{GOLD_TINT}" opacity="0.9"/>'
+    out.append(glow)
+    left, lh = node(lx + 10, y + 10, cw - 20, [("With Christ", "title"),
+                                                 ("“away from the body and at home with the Lord”", "quote"),
+                                                 ("conscious and waiting (Revelation 6:9-10), still unclothed (2 Corinthians 5:4)", "body"),
+                                                 ("2 Corinthians 5:8 · Philippians 1:23", "ref")],
+                    icon="soul_with_christ", icon_size=44, fill=CARD, stroke=GOLD_EDGE)
+    right, rh = node(rx + 10, y + 10, cw - 20, [("Torment, still occupied", "title"),
+                                                  ("“Death and Hades gave up the dead who were in them”: so they still held them", "body"),
+                                                  ("Revelation 20:13", "ref")],
+                     icon="flames", icon_size=40, fill=RED_TINT, stroke=RED)
+    out += left + right
+    hh = max(lh, rh)
+    y += hh + 22
+    note, nh = node(lx + 10, y, rx + cw - lx - 20, [
+        ("When did the righteous side empty? Contested.", "title"),
+        ("Paradise is below with the thief on the Friday (Luke 23:43) and in the third heaven after the ascension "
+         "(2 Corinthians 12:2-4; Revelation 2:7): on the two-compartment reading it moved, and the text does not "
+         "say when. The ESV Study Bible reads Luke 23:43's paradise as heaven already, so nothing moved.", "body")],
+        dashed=True, stroke=GOLD_EDGE)
+    out += note
+    y += nh + 30
+    for x in (lx + cw / 2, rx + cw / 2):
+        out += arrow(x, y - 12, x, y + 8)
+    y += 16
+
+    # 3. at His coming and after
+    out += band(y, "AT HIS COMING, AND AFTER", "the body raised; Death and Hades emptied and ended")
+    y += 60
+    left, lh = node(lx + 10, y, cw - 20, [("Raised imperishable", "title"),
+                                            ("“this perishable body must put on the imperishable”", "quote"),
+                                            ("the body, out of the grave, at the last trumpet", "body"),
+                                            ("1 Corinthians 15:52-53", "ref")],
+                    icon="raised_body", icon_size=44, fill=GOLD_TINT, stroke=GOLD_EDGE)
+    right, rh = node(rx + 10, y, cw - 20, [("Death and Hades into the lake of fire", "title"),
+                                             ("“This is the second death, the lake of fire.”", "quote"),
+                                             ("Revelation 20:14", "ref")],
+                     icon="lake_fire", icon_size=44, fill=RED_TINT, stroke=RED)
+    out += left + right
+    y += max(lh, rh) + 34
+    out += key_solid_dashed(W / 2 - 200, y, "Stated in the text", "Contested timing")
+    y += 50
+    c, ch = closing(y, "“and so we will always be with the Lord”", "1 Thessalonians 4:17, ESV")
+    out += c
+    h = y + ch + 40
+    return _finish(out, h, "One realm, two conditions",
+                   "Three rows, two columns. Before the resurrection the righteous dead are at Abraham's side, "
+                   "comforted, and the unrighteous in torment, one realm with a great chasm fixed between "
+                   "(Luke 16:22-26). Now, since the ascension, the believer who dies is away from the body and at "
+                   "home with the Lord, conscious and waiting and still unclothed (2 Corinthians 5:4, 8; "
+                   "Philippians 1:23; Revelation 6:9-10), while the other side is still occupied (Revelation "
+                   "20:13). When the righteous side emptied is marked contested: Paradise moved on the "
+                   "two-compartment reading (Luke 23:43; 2 Corinthians 12:2-4; Revelation 2:7), and the ESV Study "
+                   "Bible reads it as heaven throughout. At His coming the body is raised imperishable (1 "
+                   "Corinthians 15:52-53), and Death and Hades are thrown into the lake of fire (Revelation 20:14).")
+
+
+def _ribbon(x0, y0, x1, y1, colour, width=30, opacity=0.5, dashed=False):
+    dash = ' stroke-dasharray="14 8"' if dashed else ""
+    my = (y0 + y1) / 2
+    return (f'<path d="M{x0:.1f} {y0:.1f} C{x0:.1f} {my:.1f} {x1:.1f} {my:.1f} {x1:.1f} {y1:.1f}" '
+            f'stroke="{colour}" stroke-width="{width}" fill="none" opacity="{opacity}"{dash}/>')
+
+
+def jew_gentile_church():
+    out = heading("Jew, Gentile and Church", "Larkin's two threads, from the Flood to the kingdom")
+    LEAFG = "#5e7d3a"
+    y = 112
+    cx = W / 2
+    cw = 300
+    lx, rx = 40, W - 40 - cw
+    lc, rc = lx + cw / 2, rx + cw / 2
+    body = []
+    # the trunk
+    a, ah = node(cx - 200, y, 400, [("Noah's three sons", "title"), ("Japheth, Shem and Ham: “from these the people of the "
+                                                                    "whole earth were dispersed”", "body"),
+                                     ("Genesis 9:18-19 · 10:32", "ref")], icon="ark_boat", icon_size=44)
+    body += a
+    y_a = y + ah
+    y += ah + 40
+    b, bh = node(cx - 200, y, 400, [("Abraham's line: the Jews", "title"), ("a nation set apart among the nations", "body"),
+                                     ("Genesis 12:1-3", "ref")], icon="tent_stars", icon_size=44)
+    body += b
+    y_b = y + bh
+    trunk = [_ribbon(cx, y_a - 10, cx, y_b, "#b89a6a", 44, 0.55)]
+    y += bh + 50
+    # the fork
+    out.append(text(lc, y - 14, "THE CHURCH", 14, "middle", "bold", fill=BLUE, spacing="1.5"))
+    out.append(text(rc, y - 14, "ISRAEL AND THE NATIONS", 14, "middle", "bold", fill="#7a5a36", spacing="1.5"))
+    trunk.append(_ribbon(cx, y_b, lc, y + 10, BLUE, 30, 0.45))
+    trunk.append(_ribbon(cx, y_b, rc, y + 10, "#b89a6a", 30, 0.55))
+    ly = ry = y
+    left_rows = [
+        ("people", [("Jesus, then Pentecost", "title"), ("Jew and Gentile gathered into one body, “from every "
+                                                        "nation”", "body"), ("Acts 2 · Revelation 7:9", "ref")], False),
+        ("cloud", [("The Church caught out", "title"), ("“caught up together with them in the clouds”", "quote"),
+                   ("1 Thessalonians 4:16-17", "ref")], False),
+        ("bema", [("The judgment seat of Christ, the marriage feast", "title"),
+                  ("1 Corinthians 3:10-15 · Revelation 19:7-9", "ref")], False),
+    ]
+    right_rows = [
+        ("broken_wall", [("Scattered in AD 70", "title"), ("Jerusalem “trampled underfoot by the Gentiles”",
+                                                          "body"), ("Luke 21:24", "ref")], False),
+        ("tent_stars", [("Gathered back", "title"), ("“gather you from all the countries and bring you into your own land”", "quote"),
+                        ("Ezekiel 36:24 · how and when: see the studies", "ref")], True),
+        ("flames", [("The Tribulation", "title"), ("judgment of the Jews and the nations", "body"),
+                    ("Revelation 19:11-21 · Matthew 25:31-46", "ref")], False),
+    ]
+    lcards, rcards = [], []
+    for rows, xs, store in ((left_rows, lx, lcards), (right_rows, rx, rcards)):
+        yy = y
+        for icon, r, dashed in rows:
+            s, h = node(xs, yy, cw, r, icon=icon, icon_size=38, dashed=dashed,
+                        stroke=BLUE if xs == lx else INK)
+            store.append((yy, h, s))
+            yy += h + 28
+        store.append(yy)
+    for store, x in ((lcards, lc), (rcards, rc)):
+        top = store[0][0]
+        bottom = store[-1]
+        trunk.append(f'<path d="M{x} {top} V{bottom}" stroke="{BLUE if x == lc else "#b89a6a"}" '
+                     f'stroke-width="30" opacity="{0.45 if x == lc else 0.55}"/>')
+        for yy, h, s in store[:-1]:
+            body += s
+    y = max(lcards[-1], rcards[-1]) + 20
+    conv = y + 30
+    trunk.append(_ribbon(lc, lcards[-1] - 28, cx, conv, BLUE, 30, 0.45))
+    trunk.append(_ribbon(rc, rcards[-1] - 28, cx, conv, "#b89a6a", 30, 0.55))
+    y = conv
+    g, gh = node(cx - 220, y, 440, [("The Church returns with Christ", "title"),
+                                     ("“his feet shall stand on the Mount of Olives … and all the holy ones with him”",
+                                      "quote"), ("Zechariah 14:4-5 · Revelation 19:14", "ref")],
+                 icon="lightning", icon_size=40, stroke=GOLD_EDGE, fill=GOLD_TINT)
+    body += g
+    y += gh + 26
+    trunk.append(f'<path d="M{cx} {y - 26} V{y}" stroke="{LEAFG}" stroke-width="44" opacity="0.4"/>')
+    body += arrow(cx, y - 24, cx, y)
+    k, kh = node(cx - 260, y, 520, [("The Millennial Kingdom", "title"),
+                                     ("Israel's tribes resettled in the land; the Gentile nations in blessing beside "
+                                      "them", "body"), ("Revelation 20:1-6 · Ezekiel 47:13-48:29 · Isaiah 2:2-4", "ref")],
+                 icon="crown", icon_size=44, stroke=GOLD_EDGE, sw=2)
+    body += k
+    y += kh + 30
+    out = out[:4] + trunk + out[4:] + body
+    out += key_solid_dashed(W / 2 - 220, y, "Stated in the text", "How and when: argued in the studies")
+    y += 46
+    note, nh = rows_svg(W / 2, y, [("A map of Larkin's chart, not a proof: each step is argued in The Rapture of the "
+                                    "Church and Bible Prophecy Essentials.", "muted")], W - 120, "middle")
+    out += note
+    y += nh + 40
+    c, ch = closing(y, "“a great multitude that no one could number, from every nation, from all tribes and "
+                       "peoples and languages”", "Revelation 7:9, ESV")
+    out += c
+    h = y + ch + 40
+    return _finish(out, h, "Jew, Gentile and Church",
+                   "Larkin's relation of Jew, Gentile and Church, redrawn as two threads. From Noah's three sons "
+                   "(Genesis 9:18-19; 10:32) comes Abraham's line, the Jews (Genesis 12:1-3). The thread forks. The "
+                   "Church: Jesus, then Pentecost, Jew and Gentile gathered into one body (Acts 2; Revelation 7:9); "
+                   "caught out (1 Thessalonians 4:16-17); the judgment seat of Christ and the marriage feast (1 "
+                   "Corinthians 3:10-15; Revelation 19:7-9). Israel and the nations: scattered in AD 70 (Luke "
+                   "21:24); gathered back (Ezekiel 36:24, dashed: how and when are argued in the studies); the "
+                   "Tribulation, judgment of the Jews and the nations (Revelation 19:11-21; Matthew 25:31-46). The "
+                   "threads meet when the Church returns with Christ (Zechariah 14:4-5; Revelation 19:14) and run "
+                   "on as one into the Millennial Kingdom (Revelation 20:1-6).")
+
+
+def pretribulation_order():
+    out = heading("The Pretribulational Order", "Two tracks from the rapture to His return")
+    y = 112
+    cx = W / 2
+    s, h = node(cx - 220, y, 440, [("The Church age, continuing today", "title"), ("no sign to wait on", "muted")],
+                icon="people", icon_size=40)
+    out += s
+    y += h
+    out += arrow(cx, y + 2, cx, y + 26)
+    y += 30
+    s, h = node(cx - 250, y, 500, [("The rapture: the whole Church caught up", "title"),
+                                    ("“caught up together with them in the clouds to meet the Lord in the air”", "quote"),
+                                    ("1 Thessalonians 4:16-17 · 1 Corinthians 15:51-53", "ref")],
+                icon="cloud", icon_size=44, stroke=GOLD_EDGE, fill=GOLD_TINT, sw=2)
+    out += s
+    y += h
+    fork = y
+    y += 50
+    cw = 300
+    lx, rx = 40, W - 40 - cw
+    top = y
+    heaven = [
+        ("bema", [("The judgment seat", "title"), ("believers' works assessed", "body"),
+                  ("2 Corinthians 5:10 · 1 Corinthians 3:11-15", "ref")], False),
+        (None, [("clothed in her righteous deeds", "quote"), ("Revelation 19:8", "ref")], None),
+        ("rings", [("The marriage of the Lamb, and the supper", "title"),
+                   ("“the marriage of the Lamb has come, and his Bride has made herself ready”", "quote"),
+                   ("Revelation 19:7-9", "ref")], False),
+    ]
+    earth = [
+        (None, [("Tribulation begins", "title"), ("seven years; a covenant confirmed", "body"), ("Daniel 9:27", "ref")], False),
+        ("temple", [("Midpoint", "title"), ("the abomination of desolation; the lawless one seated in the temple",
+                                            "body"), ("Matthew 24:15 · 2 Thessalonians 2:4", "ref")], False),
+        (None, [("“Immediately after the tribulation of those days”", "quote"), ("Matthew 24:29", "ref")], None),
+    ]
+    bands = []
+    cols = []
+    for items, x, stroke in ((heaven, lx, GOLD_EDGE), (earth, rx, INK)):
+        yy = top + 36
+        drawn = []
+        for icon, rows, dashed in items:
+            if dashed is None:  # a link label between cards, set on the arrow
+                lab, lh = rows_svg(x + cw / 2, yy + 2, rows, cw - 40, "middle")
+                drawn += arrow(x + cw / 2, yy - 18, x + cw / 2, yy - 2) + lab
+                yy += lh + 22
+                continue
+            if not icon:
+                s, h = node(x, yy, cw, rows, stroke=stroke)
+                s += week_bar_small(x + cw - 120, yy + h - 26, 104)
+            else:
+                s, h = node(x, yy, cw, rows, icon=icon, icon_size=38, stroke=stroke)
+            if drawn and dashed is False and not drawn[-1].startswith("<text"):
+                drawn += arrow(x + cw / 2, yy - 18, x + cw / 2, yy - 2)
+            drawn += s
+            yy += h + 20
+        cols.append((x, drawn, yy))
+    bottom = max(c[2] for c in cols) + 4
+    for (x, drawn, yy), (label, tint, colour) in zip(cols, (("IN HEAVEN · WITH CHRIST", GOLD_TINT, GOLD_EDGE),
+                                                             ("ON EARTH · THE CHURCH REMOVED", EARTH_TINT, MUTED))):
+        out.append(f'<rect x="{x - 10}" y="{top}" width="{cw + 20}" height="{bottom - top}" rx="10" fill="{tint}" '
+                   f'opacity="0.7" stroke="{colour}" stroke-width="1"/>')
+        out.append(text(x + cw / 2, top + 22, label, 12.5, "middle", "bold", fill=colour, spacing="1.2"))
+        out += drawn
+    out += arrow_path([(cx, fork), (cx, fork + 22), (lx + cw / 2, fork + 22), (lx + cw / 2, top - 2)])
+    out += arrow_path([(cx, fork + 22), (rx + cw / 2, fork + 22), (rx + cw / 2, top - 2)], dashed=True)
+    out.append(text(cx + 10, fork + 16, "placed before the week: the reading", 11.5, fill=MUTED, italic=True))
+    y = bottom + 60
+    # the tracks converge
+    out += arrow_path([(lx + cw / 2, bottom), (lx + cw / 2, y - 16), (cx - 40, y - 16), (cx - 40, y - 2)])
+    out += arrow_path([(rx + cw / 2, bottom), (rx + cw / 2, y - 16), (cx + 40, y - 16), (cx + 40, y - 2)])
+    out.append(text(lx + cw / 2 + 8, bottom + 20, "returns with Him · Revelation 19:14 · Colossians 3:4", 11.5,
+                    fill=MUTED, italic=True))
+    seq = [
+        ("lightning", [("The second coming", "title"), ("“every eye will see him”", "quote"),
+                       ("Revelation 1:7 · 19:11-16 · Matthew 24:30", "ref")], GOLD_EDGE, GOLD_TINT),
+        ("crown", [("The millennium", "title"), ("Christ reigns a thousand years", "body"), ("Revelation 20:1-6", "ref")],
+         INK, CARD),
+        ("white_throne", [("The great white throne", "title"), ("the unsaved judged", "body"),
+                          ("Revelation 20:11-15", "ref")], INK, CARD),
+        ("new_creation", [("Eternity", "title"), ("a new heaven and a new earth", "body"), ("Revelation 21:1-4", "ref")],
+         GOLD_EDGE, GOLD_TINT),
+    ]
+    for i, (icon, rows, stroke, fill) in enumerate(seq):
+        if i:
+            out += arrow(cx, y - 18, cx, y - 2)
+        s, h = node(cx - 220, y, 440, rows, icon=icon, icon_size=40, stroke=stroke, fill=fill)
+        out += s
+        y += h + 20
+    y += 10
+    out += key_solid_dashed(W / 2 - 210, y, "Stated in the text", "The pretribulational placement")
+    y += 50
+    c, ch = closing(y, "“and so we will always be with the Lord”", "1 Thessalonians 4:17, ESV")
+    out += c
+    h = y + ch + 40
+    return _finish(out, h, "The pretribulational order",
+                   "On the pretribulational reading: the Church age continues with no sign to wait on; the rapture "
+                   "takes the whole Church up (1 Thessalonians 4:16-17; 1 Corinthians 15:51-53). Two tracks then run "
+                   "side by side. In heaven, the Church with Christ: the judgment seat (2 Corinthians 5:10; 1 "
+                   "Corinthians 3:11-15), then, clothed in her righteous deeds (Revelation 19:8), the marriage of "
+                   "the Lamb (Revelation 19:7-9). On earth, the Church removed (dashed, the reading's placement): "
+                   "seven years begin with a covenant (Daniel 9:27), the midpoint abomination (Matthew 24:15; 2 "
+                   "Thessalonians 2:4), and immediately after the tribulation (Matthew 24:29) the second coming, "
+                   "when every eye sees Him (Revelation 1:7; 19:11-16) and the Church returns with Him "
+                   "(Revelation 19:14; Colossians 3:4). Then the millennium (Revelation 20:1-6), the great white "
+                   "throne (Revelation 20:11-15) and the new heaven and new earth (Revelation 21:1-4).")
+
+
+def week_bar_small(x, y, w, h=14):
+    out = []
+    for k in range(7):
+        out.append(f'<rect x="{x + k * w / 7:.1f}" y="{y}" width="{w / 7:.1f}" height="{h}" '
+                   f'fill="{RED_TINT if k >= 3.5 else GOLD_TINT}" stroke="{INK}" stroke-width="0.8"/>')
+    out.append(f'<path d="M{x + w / 2:.1f} {y - 4} V{y + h + 4}" stroke="{RED}" stroke-width="2"/>')
+    return out
+
+
 FEAST_OUT = ROOT / "docs" / "content" / "assets" / "img" / "feasts"
 FEAST_CHARTS = {
     "weeks-within-weeks": weeks_within_weeks,
@@ -2554,6 +2883,9 @@ CHARTS = {
     **{n: (lambda n=n: underworld_detail(n)) for n in UNDERWORLD_DETAILS},
     "sown-and-raised": sown_and_raised,
     **{n: (lambda n=n: body_detail(n)) for n in BODY_DETAILS},
+    "one-realm-two-conditions": one_realm_two_conditions,
+    "jew-gentile-church": jew_gentile_church,
+    "pretribulational-order": pretribulation_order,
 }
 
 

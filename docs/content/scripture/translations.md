@@ -6,7 +6,7 @@ tags: ["translations", "versions", "lang/hebrew", "lang/greek", "septuagint", "m
 questions: ["Which Bible translation should I use?", "Why not use the KJV for study?"]
 draft: false
 date_created: 2025-06-07
-date_modified: 2026-11-15
+date_modified: 2026-11-30
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -267,25 +267,7 @@ introducing his verse-by-verse work on the Hebrew Thessalonians
 because the shape is a useful map of the disagreement even where his argument is contested. In the
 table, "Textus Receptus" and "critical text" are the endpoints of a live dispute.
 
-```mermaid
-flowchart LR
-    NT["New Testament<br/>c. AD 45-96"]
-    NT ==> L1
-    NT --> L2
-    NT --> L3
-    subgraph L1["Byzantine line — the one he argues for"]
-      direction TB
-      A1["Greek, Lucianic<br/>c. AD 150"] --> A2["Received Text<br/>printed AD 1400s"] --> A3["'Fullest text'<br/>KJV, AD 1611"]
-    end
-    subgraph L2["Alexandrian line"]
-      direction TB
-      B1["Greek, 'abridged'<br/>c. AD 100-200"] --> B2["Critical Text<br/>printed AD 1880s"] --> B3["'Smallest text'"]
-    end
-    subgraph L3["Hebrew / Aramaic line"]
-      direction TB
-      C1["Text c. AD 200<br/>manuscripts AD 500-1500"] --> C2["Copied from Greek<br/>in the Middle Ages"] --> C3["'Received Text plus'"]
-    end
-```
+[![Ken Johnson's three lines of New Testament transmission, redrawn with his spoken dates. From the New Testament (c. AD 45-96): the Byzantine line, which he argues for, drawn heavy, through a Lucianic Greek text he dates c. AD 150 (dashed: Lucian died in 312 and the attribution is debated), the Received Text printed in the 1400s and the fullest text, the KJV of 1611; the Alexandrian line, through an abridged Greek text c. AD 100-200 (dashed: abridged assumes the disputed direction), the Critical Text printed in the 1880s and the smallest text; and the Hebrew and Aramaic line, a text c. AD 200 in manuscripts of AD 500-1500, mostly copied from Greek in the Middle Ages, which he calls Received Text plus.](../assets/img/scripture/nt-three-lines.svg)](../assets/img/scripture/nt-three-lines.svg)
 
 **His argument.** The Received Text is the fullest, and the critical text is that text with material
 removed. The third line runs through Hebrew and Aramaic manuscripts. Most of it is medieval back-
@@ -340,25 +322,7 @@ The companion to [the New Testament diagram above](#three-lines-of-transmission-
 from the same study. Three witnesses descend from the Hebrew, and he grades each on two axes: whether
 it agrees with the New Testament's quotations, and whether its genealogical numbers are sound.
 
-```mermaid
-flowchart LR
-    HB["Hebrew Old Testament<br/>c. 1500-400 BC"]
-    HB --> S1
-    HB --> S2
-    HB ==> S3
-    subgraph S1["Septuagint line"]
-      direction TB
-      A1["Greek (LXX)<br/>c. 200 BC"] --> A2["Agrees with Paul<br/>Dates corrupted"] --> A3["Corrupted AD 350s<br/>published AD 1800s"]
-    end
-    subgraph S2["Masoretic line"]
-      direction TB
-      B1["Masoretic Text<br/>c. AD 700"] --> B2["Disagrees with Paul<br/>Dates correct"] --> B3["Corrupted AD 700s<br/>published AD 1800s"]
-    end
-    subgraph S3["Scrolls — his preferred"]
-      direction TB
-      C1["Dead Sea Scrolls<br/>c. 200 BC"] --> C2["Agrees with Paul<br/>Dates correct"] --> C3["Uncorrupted but<br/>fragmentary<br/>published AD 1990s"]
-    end
-```
+[![Ken Johnson's three Old Testament witnesses descending from the Hebrew (c. 1500-400 BC), each graded on two axes. The Septuagint (c. 200 BC; corrupted in the AD 350s, published in the 1800s): agrees with Paul, dates unsound. The Masoretic Text (c. AD 700; corrupted in the 700s, published in the 1800s): disagrees with Paul, dates sound. The Dead Sea Scrolls, the line he prefers, drawn heavy (c. 200 BC; published in the 1990s): agrees with Paul and dates sound, with dashed cautions that the scrolls are fragmentary, 31.8% of their words carry an editorial mark, and the dates verdict rests on one verse of Genesis 5 and none of Genesis 11. What checks out: at Genesis 5:3 the Septuagint has 230 to the Hebrew's 130, and at Genesis 5:13 4Q2 sides with the Masoretic, 840 against 740.](../assets/img/scripture/ot-three-lines.svg)](../assets/img/scripture/ot-three-lines.svg)
 
 **His argument.** The Masoretic Text is a thousand years younger than the scrolls and was copied by
 scribes with a motive to smooth over messianic readings, so where a New Testament writer quotes the

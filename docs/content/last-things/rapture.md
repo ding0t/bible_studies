@@ -8,7 +8,7 @@ draft: false
 primary_passage: "1 Thessalonians 4:15-18"
 bible_references: ["John 14:1-4", "Matthew 24:36-44", "Matthew 25:1-13", "1 Corinthians 15:51-53", "2 Thessalonians 2:1-7", "2 Corinthians 12:2-4", "Acts 8:39", "Revelation 12:5", "1 Thessalonians 5:9", "Revelation 3:10", "Daniel 9:27", "Revelation 19:11-16", "2 Corinthians 5:10", "1 Corinthians 3:11-15", "Revelation 20:1-6", "Revelation 20:11-15", "Revelation 21:1-4", "Genesis 5:21-24", "Hebrews 11:5", "Genesis 19:15-16", "Genesis 19:24", "Revelation 7:9-14", "Colossians 3:4", "Revelation 19:14", "Matthew 24:29-31", "Matthew 25:6", "1 Thessalonians 1:10", "1 Thessalonians 3:13", "1 Thessalonians 4:13-14", "1 Thessalonians 5:2-4", "2 Thessalonians 1:6-10", "Titus 2:13", "Revelation 1:7", "Revelation 6:16-17", "Revelation 15:1-6", "Revelation 17:14", "Revelation 19:7-9", "Daniel 9:24", "Ephesians 3:5-6", "John 17:15", "Acts 7:5", "Acts 28:15", "1 Timothy 5:21", "1 Corinthians 4:5"]
 date_created: 2024-04-23
-date_modified: 2026-11-15
+date_modified: 2026-11-30
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -411,19 +411,7 @@ Two tracks then run in parallel through the tribulation years: one on earth, whi
 been removed from, and one in heaven, where she is. They converge at the second coming, when she
 returns with Him.
 
-```mermaid
-flowchart TD
-    A["The Church age<br/>continues today"] -->|"no sign to wait on"| B["The rapture<br/>the whole Church<br/>is caught up<br/>1 Thess 4:16-17<br/>1 Cor 15:51-53"]
-    B -->|"on earth,<br/>the Church removed"| C["Tribulation begins<br/>seven years<br/>covenant confirmed<br/>Dan 9:27"]
-    C --> D["Midpoint<br/>abomination of desolation<br/>Matt 24:15<br/>lawless one seated<br/>in the temple<br/>2 Thess 2:4"]
-    D -->|"after the tribulation<br/>Matt 24:29"| E["The second coming<br/>every eye sees Him<br/>Rev 19:11-16; Matt 24:30"]
-    E --> F["The millennium<br/>Christ reigns, 1000 years<br/>Rev 20:1-6"]
-    F --> G["Great White Throne<br/>the unsaved judged<br/>Rev 20:11-15"]
-    G --> H["Eternity<br/>new heaven, new earth<br/>Rev 21:1-4"]
-    B -->|"in heaven,<br/>the Church with Christ"| X["Bema seat<br/>believers' works assessed<br/>2 Cor 5:10; 1 Cor 3:11-15"]
-    X -->|"clothed in her<br/>righteous deeds<br/>Rev 19:8"| Y["Marriage of the Lamb<br/>and the supper<br/>Rev 19:7-9"]
-    Y -->|"returns with Him<br/>Rev 19:14; Col 3:4"| E
-```
+[![On the pretribulational reading: the Church age continues with no sign to wait on; the rapture takes the whole Church up (1 Thessalonians 4:16-17; 1 Corinthians 15:51-53). Two tracks then run side by side. In heaven, the Church with Christ: the judgment seat (2 Corinthians 5:10; 1 Corinthians 3:11-15), then, clothed in her righteous deeds (Revelation 19:8), the marriage of the Lamb (Revelation 19:7-9). On earth, the Church removed (dashed, the reading's placement): seven years begin with a covenant (Daniel 9:27), the midpoint abomination (Matthew 24:15; 2 Thessalonians 2:4), and immediately after the tribulation (Matthew 24:29) the second coming, when every eye sees Him (Revelation 1:7; 19:11-16) and the Church returns with Him (Revelation 19:14; Colossians 3:4). Then the millennium (Revelation 20:1-6), the great white throne (Revelation 20:11-15) and the new heaven and new earth (Revelation 21:1-4).](../assets/img/last-things/pretribulational-order.svg)](../assets/img/last-things/pretribulational-order.svg)
 
 ## Other end-times views
 

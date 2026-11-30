@@ -6,7 +6,7 @@ tags: ["chart", "timeline", "dispensationalism", "larkin"]
 draft: false
 bible_references: ["Genesis 1:1-2:3", "Exodus 20:11", "Colossians 2:16-17", "Hebrews 4:9", "Daniel 9:27", "1 Thessalonians 4:16-17", "Revelation 19:7-9", "Revelation 20:1-6", "Zechariah 14:4-5", "Luke 16:19-31", "Luke 23:43", "2 Corinthians 5:8", "Philippians 1:23", "Ephesians 4:8-10"]
 date_created: 2024-05-29
-date_modified: 2026-11-16
+date_modified: 2026-11-30
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -22,7 +22,7 @@ dispensational framework this site argues for in prose across
 millennium, or how Jew, Gentile, and Church relate across that sweep -- is easier to see laid out
 than to read paragraph by paragraph. Larkin's own charts are reproduced below; his *Dispensational
 Truth* (1918/1920) is in the public domain in the United States. After the first comes this site's own
-redrawing of it on the site's chronology; after the second, a mermaid diagram of the same framework;
+redrawing of it on the site's chronology; after the second, a drawing of its two threads;
 and the third, of the underworld, stands beside its redrawing.
 
 ## The seven thousand years of human history
@@ -66,17 +66,7 @@ AD 70 are gathered back, the two threads converging through **the Tribulation** 
 (Revelation 19:11-21; Matthew 25:31-46) into a single **Millennial Kingdom** -- Israel's tribes
 resettled in the land, the Gentile nations "in blessing" alongside them.
 
-```mermaid
-flowchart TD
-    A["Noah's three sons<br/>Japheth, Shem, Ham<br/>(Gen 7:1-24)"] --> B["Abraham's line<br/>the Jews"]
-    B --> C["Jesus, then Pentecost<br/>Jew and Gentile<br/>gathered into the Church"]
-    C --> D["The Church<br/>caught out<br/>(1 Thess 4:16-17)"]
-    B -.->|"scattered AD 70,<br/>gathered back"| E["The Tribulation<br/>judgment of the Jews<br/>and the nations"]
-    D --> F["Judgment seat of Christ<br/>the marriage feast<br/>(1 Cor 3:10; Rev 19:7-9)"]
-    F --> G["The Church returns<br/>with Christ<br/>(Zech 14:4-5)"]
-    E --> G
-    G --> H["Millennial Kingdom<br/>Israel's tribes resettled;<br/>Gentile nations in blessing"]
-```
+[![Larkin's relation of Jew, Gentile and Church, redrawn as two threads. From Noah's three sons (Genesis 9:18-19; 10:32) comes Abraham's line, the Jews (Genesis 12:1-3). The thread forks. The Church: Jesus, then Pentecost, Jew and Gentile gathered into one body (Acts 2; Revelation 7:9); caught out (1 Thessalonians 4:16-17); the judgment seat of Christ and the marriage feast (1 Corinthians 3:10-15; Revelation 19:7-9). Israel and the nations: scattered in AD 70 (Luke 21:24); gathered back (Ezekiel 36:24, dashed: how and when are argued in the studies); the Tribulation, judgment of the Jews and the nations (Revelation 19:11-21; Matthew 25:31-46). The threads meet when the Church returns with Christ (Zechariah 14:4-5; Revelation 19:14) and run on as one into the Millennial Kingdom (Revelation 20:1-6).](../assets/img/last-things/jew-gentile-church.svg)](../assets/img/last-things/jew-gentile-church.svg)
 
 Read together with [The Rapture of the Church](rapture.md) (which works out the Church's removal,
 the tribulation's judgments, and the millennium verse by verse) and

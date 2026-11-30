@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Leviticus 23:15-22; Acts 2:1-41"
 bible_references: ["Leviticus 23:15-22", "Leviticus 23:10", "Leviticus 2:11-12", "Deuteronomy 16:9-12", "Deuteronomy 16:16", "Exodus 23:16", "Exodus 34:22", "Numbers 28:26", "Exodus 19:1", "Exodus 19:16-18", "Exodus 32:28", "Ruth 2:23", "Acts 1:3-5", "Acts 1:9", "Matthew 28:1", "Acts 2:1-11", "Acts 2:16-18", "Acts 2:32-35", "Psalm 110:1", "Acts 2:41", "Acts 11:15", "Acts 10:44-48", "Acts 20:16", "1 Corinthians 16:8", "John 16:7", "Joel 2:28-32", "Jeremiah 31:33", "Ezekiel 36:26-27", "2 Corinthians 3:3", "2 Corinthians 3:6", "Romans 8:23", "Ephesians 1:13-14", "Ephesians 2:14-16"]
 date_created: 2026-10-02
-date_modified: 2026-11-23
+date_modified: 2026-11-30
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -176,21 +176,7 @@ ESV). He told them "not to depart from Jerusalem, but to wait for the promise of
 will be baptized with the Holy Spirit not many days from now" (Acts 1:4-5, ESV). Then He ascended (Acts 1:9), and
 they waited until the feast:
 
-```mermaid
-flowchart TD
-    subgraph law["The count · Leviticus 23"]
-      direction TB
-      L1["Firstfruits<br/>the first sheaf waved"] --> L2["Seven full weeks counted"]
-      L2 --> L3["The fiftieth day"]
-      L3 --> L4["Two loaves of new wheat waved"]
-    end
-    subgraph fulfil["The fulfilment · Acts 1-2"]
-      direction TB
-      F1["Jesus raised<br/>the first day of the week"] --> F2["Forty days of appearances"]
-      F2 --> F3["The ascension, then waiting"]
-      F3 --> F4["Pentecost<br/>the Holy Spirit poured out"]
-    end
-```
+[![Leviticus 23:15-16's seven full weeks and fiftieth day drawn as a calendar of fifty days from a Sunday. Day 1: the sheaf of firstfruits waved, and Jesus raised on the first day of the week. Days 1 to 40: He appeared to them during forty days (Acts 1:3). About day 40, dashed because the day is not given: the ascension (Acts 1:9). Days 41 to 49: waiting, not many days (Acts 1:5). Day 50: two loaves of new wheat waved (Leviticus 23:17), and the Holy Spirit poured out on the day of Pentecost (Acts 2:1-4).](../assets/img/feasts/fifty-days.svg)](../assets/img/feasts/fifty-days.svg)
 
 > ✝️ Acts 2:1-4 (ESV)
 >

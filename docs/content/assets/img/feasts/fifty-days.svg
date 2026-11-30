@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 922" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t d">
+<title id="t">The count of fifty days</title>
+<desc id="d">Leviticus 23:15-16's seven full weeks and fiftieth day drawn as a calendar of fifty days from a Sunday. Day 1: the sheaf of firstfruits waved, and Jesus raised on the first day of the week. Days 1 to 40: He appeared to them during forty days (Acts 1:3). About day 40, dashed because the day is not given: the ascension (Acts 1:9). Days 41 to 49: waiting, not many days (Acts 1:5). Day 50: two loaves of new wheat waved (Leviticus 23:17), and the Holy Spirit poured out on the day of Pentecost (Acts 2:1-4).</desc>
+<rect width="720" height="922" fill="#faf6ec"/>
+<rect x="8" y="8" width="704" height="906" fill="none" stroke="#3b2f1e" stroke-width="2.5"/>
+<rect x="14" y="14" width="692" height="894" fill="none" stroke="#3b2f1e" stroke-width="0.8"/>
+<text x="360.0" y="50.0" font-size="26" fill="#3b2f1e" text-anchor="middle" font-weight="bold" letter-spacing="2">THE COUNT OF FIFTY DAYS</text>
+<text x="360.0" y="78.0" font-size="15" fill="#6b5a3e" text-anchor="middle" font-style="italic">Leviticus 23 and Acts 1-2 on one calendar</text>
+<path d="M210.0 92 H510.0" stroke="#3b2f1e" stroke-width="0.8"/>
+<circle cx="360.0" cy="92" r="3" fill="#3b2f1e"/>
+<text x="360.0" y="121.3" font-size="13.5" fill="#3b2f1e" text-anchor="middle" font-style="italic">“You shall count seven full weeks … fifty days to the day after the seventh Sabbath.”</text>
+<text x="360.0" y="137.5" font-size="12.5" fill="#6b5a3e" text-anchor="middle" font-style="italic">Leviticus 23:15-16, ESV</text>
+<text x="151.0" y="165.0" font-size="12" fill="#6b5a3e" text-anchor="middle" font-weight="bold">Sun</text>
+<text x="217.0" y="165.0" font-size="12" fill="#6b5a3e" text-anchor="middle" font-weight="bold">Mon</text>
+<text x="283.0" y="165.0" font-size="12" fill="#6b5a3e" text-anchor="middle" font-weight="bold">Tue</text>
+<text x="349.0" y="165.0" font-size="12" fill="#6b5a3e" text-anchor="middle" font-weight="bold">Wed</text>
+<text x="415.0" y="165.0" font-size="12" fill="#6b5a3e" text-anchor="middle" font-weight="bold">Thu</text>
+<text x="481.0" y="165.0" font-size="12" fill="#6b5a3e" text-anchor="middle" font-weight="bold">Fri</text>
+<text x="547.0" y="165.0" font-size="12" fill="#6b5a3e" text-anchor="middle" font-weight="bold">Sat</text>
+<text x="106.0" y="213.0" font-size="12" fill="#6b5a3e" text-anchor="end" font-style="italic">week 1</text>
+<text x="106.0" y="279.0" font-size="12" fill="#6b5a3e" text-anchor="end" font-style="italic">week 2</text>
+<text x="106.0" y="345.0" font-size="12" fill="#6b5a3e" text-anchor="end" font-style="italic">week 3</text>
+<text x="106.0" y="411.0" font-size="12" fill="#6b5a3e" text-anchor="end" font-style="italic">week 4</text>
+<text x="106.0" y="477.0" font-size="12" fill="#6b5a3e" text-anchor="end" font-style="italic">week 5</text>
+<text x="106.0" y="543.0" font-size="12" fill="#6b5a3e" text-anchor="end" font-style="italic">week 6</text>
+<text x="106.0" y="609.0" font-size="12" fill="#6b5a3e" text-anchor="end" font-style="italic">week 7</text>
+<text x="106.0" y="675.0" font-size="12" fill="#6b5a3e" text-anchor="end" font-style="italic"></text>
+<rect x="121" y="178" width="60" height="60" rx="5" fill="#e8c46a" stroke="#3b2f1e" stroke-width="2"/>
+<text x="128.0" y="193.0" font-size="11.5" fill="#3b2f1e" font-weight="bold">1</text>
+<rect x="187" y="178" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="194.0" y="193.0" font-size="11.5" fill="#6b5a3e">2</text>
+<rect x="253" y="178" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="260.0" y="193.0" font-size="11.5" fill="#6b5a3e">3</text>
+<rect x="319" y="178" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="326.0" y="193.0" font-size="11.5" fill="#6b5a3e">4</text>
+<rect x="385" y="178" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="392.0" y="193.0" font-size="11.5" fill="#6b5a3e">5</text>
+<rect x="451" y="178" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="458.0" y="193.0" font-size="11.5" fill="#6b5a3e">6</text>
+<rect x="517" y="178" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="524.0" y="193.0" font-size="11.5" fill="#6b5a3e">7</text>
+<rect x="121" y="244" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="128.0" y="259.0" font-size="11.5" fill="#6b5a3e">8</text>
+<rect x="187" y="244" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="194.0" y="259.0" font-size="11.5" fill="#6b5a3e">9</text>
+<rect x="253" y="244" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="260.0" y="259.0" font-size="11.5" fill="#6b5a3e">10</text>
+<rect x="319" y="244" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="326.0" y="259.0" font-size="11.5" fill="#6b5a3e">11</text>
+<rect x="385" y="244" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="392.0" y="259.0" font-size="11.5" fill="#6b5a3e">12</text>
+<rect x="451" y="244" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="458.0" y="259.0" font-size="11.5" fill="#6b5a3e">13</text>
+<rect x="517" y="244" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="524.0" y="259.0" font-size="11.5" fill="#6b5a3e">14</text>
+<rect x="121" y="310" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="128.0" y="325.0" font-size="11.5" fill="#6b5a3e">15</text>
+<rect x="187" y="310" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="194.0" y="325.0" font-size="11.5" fill="#6b5a3e">16</text>
+<rect x="253" y="310" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="260.0" y="325.0" font-size="11.5" fill="#6b5a3e">17</text>
+<rect x="319" y="310" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="326.0" y="325.0" font-size="11.5" fill="#6b5a3e">18</text>
+<rect x="385" y="310" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="392.0" y="325.0" font-size="11.5" fill="#6b5a3e">19</text>
+<rect x="451" y="310" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="458.0" y="325.0" font-size="11.5" fill="#6b5a3e">20</text>
+<rect x="517" y="310" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="524.0" y="325.0" font-size="11.5" fill="#6b5a3e">21</text>
+<rect x="121" y="376" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="128.0" y="391.0" font-size="11.5" fill="#6b5a3e">22</text>
+<rect x="187" y="376" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="194.0" y="391.0" font-size="11.5" fill="#6b5a3e">23</text>
+<rect x="253" y="376" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="260.0" y="391.0" font-size="11.5" fill="#6b5a3e">24</text>
+<rect x="319" y="376" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="326.0" y="391.0" font-size="11.5" fill="#6b5a3e">25</text>
+<rect x="385" y="376" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="392.0" y="391.0" font-size="11.5" fill="#6b5a3e">26</text>
+<rect x="451" y="376" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="458.0" y="391.0" font-size="11.5" fill="#6b5a3e">27</text>
+<rect x="517" y="376" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="524.0" y="391.0" font-size="11.5" fill="#6b5a3e">28</text>
+<rect x="121" y="442" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="128.0" y="457.0" font-size="11.5" fill="#6b5a3e">29</text>
+<rect x="187" y="442" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="194.0" y="457.0" font-size="11.5" fill="#6b5a3e">30</text>
+<rect x="253" y="442" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="260.0" y="457.0" font-size="11.5" fill="#6b5a3e">31</text>
+<rect x="319" y="442" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="326.0" y="457.0" font-size="11.5" fill="#6b5a3e">32</text>
+<rect x="385" y="442" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="392.0" y="457.0" font-size="11.5" fill="#6b5a3e">33</text>
+<rect x="451" y="442" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="458.0" y="457.0" font-size="11.5" fill="#6b5a3e">34</text>
+<rect x="517" y="442" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="524.0" y="457.0" font-size="11.5" fill="#6b5a3e">35</text>
+<rect x="121" y="508" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="128.0" y="523.0" font-size="11.5" fill="#6b5a3e">36</text>
+<rect x="187" y="508" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="194.0" y="523.0" font-size="11.5" fill="#6b5a3e">37</text>
+<rect x="253" y="508" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="260.0" y="523.0" font-size="11.5" fill="#6b5a3e">38</text>
+<rect x="319" y="508" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="326.0" y="523.0" font-size="11.5" fill="#6b5a3e">39</text>
+<rect x="385" y="508" width="60" height="60" rx="5" fill="#f6ecd0" stroke="#6b5a3e" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="392.0" y="523.0" font-size="11.5" fill="#6b5a3e">40</text>
+<rect x="451" y="508" width="60" height="60" rx="5" fill="#e3e9f2" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="458.0" y="523.0" font-size="11.5" fill="#6b5a3e">41</text>
+<rect x="517" y="508" width="60" height="60" rx="5" fill="#e3e9f2" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="524.0" y="523.0" font-size="11.5" fill="#6b5a3e">42</text>
+<rect x="121" y="574" width="60" height="60" rx="5" fill="#e3e9f2" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="128.0" y="589.0" font-size="11.5" fill="#6b5a3e">43</text>
+<rect x="187" y="574" width="60" height="60" rx="5" fill="#e3e9f2" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="194.0" y="589.0" font-size="11.5" fill="#6b5a3e">44</text>
+<rect x="253" y="574" width="60" height="60" rx="5" fill="#e3e9f2" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="260.0" y="589.0" font-size="11.5" fill="#6b5a3e">45</text>
+<rect x="319" y="574" width="60" height="60" rx="5" fill="#e3e9f2" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="326.0" y="589.0" font-size="11.5" fill="#6b5a3e">46</text>
+<rect x="385" y="574" width="60" height="60" rx="5" fill="#e3e9f2" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="392.0" y="589.0" font-size="11.5" fill="#6b5a3e">47</text>
+<rect x="451" y="574" width="60" height="60" rx="5" fill="#e3e9f2" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="458.0" y="589.0" font-size="11.5" fill="#6b5a3e">48</text>
+<rect x="517" y="574" width="60" height="60" rx="5" fill="#e3e9f2" stroke="#6b5a3e" stroke-width="0.8"/>
+<text x="524.0" y="589.0" font-size="11.5" fill="#6b5a3e">49</text>
+<rect x="121" y="640" width="60" height="60" rx="5" fill="#f1dcd4" stroke="#3b2f1e" stroke-width="2"/>
+<text x="128.0" y="655.0" font-size="11.5" fill="#3b2f1e" font-weight="bold">50</text>
+<g transform="translate(142.0 216.0) scale(0.542)"><path d="M0 20 L-10 -10" stroke="#d9b45a" stroke-width="2"/><path d="M0 20 L-5 -10" stroke="#d9b45a" stroke-width="2"/><path d="M0 20 L0 -10" stroke="#d9b45a" stroke-width="2"/><path d="M0 20 L5 -10" stroke="#d9b45a" stroke-width="2"/><path d="M0 20 L10 -10" stroke="#d9b45a" stroke-width="2"/><ellipse cx="-10" cy="-14" rx="2.6" ry="7" fill="#d9b45a" stroke="#a6823a" stroke-width="0.8" transform="rotate(-16.0 -10 -14)"/><ellipse cx="-5" cy="-14" rx="2.6" ry="7" fill="#d9b45a" stroke="#a6823a" stroke-width="0.8" transform="rotate(-8.0 -5 -14)"/><ellipse cx="0" cy="-14" rx="2.6" ry="7" fill="#d9b45a" stroke="#a6823a" stroke-width="0.8" transform="rotate(0.0 0 -14)"/><ellipse cx="5" cy="-14" rx="2.6" ry="7" fill="#d9b45a" stroke="#a6823a" stroke-width="0.8" transform="rotate(8.0 5 -14)"/><ellipse cx="10" cy="-14" rx="2.6" ry="7" fill="#d9b45a" stroke="#a6823a" stroke-width="0.8" transform="rotate(16.0 10 -14)"/><path d="M-6 8 H6" stroke="#8a6440" stroke-width="3"/></g>
+<g transform="translate(166.0 220.0) scale(0.458)"><path d="M-22 18 V-2 Q-18 -18 0 -19 Q18 -18 22 -2 V18 Z" fill="#cdbb94" stroke="#8d7650" stroke-width="1.4"/><path d="M-8 18 V2 Q0 -6 8 2 V18 Z" fill="#2a2016"/><circle cx="15" cy="10" r="8" fill="#a39274" stroke="#6e5f44" stroke-width="1.2"/></g>
+<g transform="translate(415.0 544.0) scale(0.625)"><g fill="#ffffff" stroke="#a67c3d" stroke-width="1.5"><circle cx="-12" cy="4" r="9"/><circle cx="0" cy="-3" r="12"/><circle cx="13" cy="4" r="9"/></g><rect x="-13" y="2" width="27" height="10" fill="#ffffff"/><path d="M-21 12 H22" stroke="#a67c3d" stroke-width="1.5"/><path d="M-6 -22 L-3 -14 M6 -22 L3 -14 M0 -24 V-15" stroke="#e8c46a" stroke-width="1.6"/></g>
+<g transform="translate(143.0 678.0) scale(0.542)"><ellipse cx="-9" cy="4" rx="12" ry="8" fill="#d9a65a" stroke="#8a6440" stroke-width="1.4"/><ellipse cx="9" cy="-2" rx="12" ry="8" fill="#d9a65a" stroke="#8a6440" stroke-width="1.4"/><path d="M-15 2 Q-9 -2 -3 2 M3 -4 Q9 -8 15 -4" stroke="#8a6440" stroke-width="1" fill="none"/></g>
+<g transform="translate(167.0 672.0) scale(0.500)"><path d="M-20 4 Q-8 2 0 -2 Q-6 -14 -2 -22 Q8 -12 8 -2 Q14 -4 20 -8 Q18 0 12 4 Q2 10 -10 8 Z" fill="#ffffff" stroke="#3b2f1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="14" cy="-5" r="1" fill="#3b2f1e"/><path d="M-2 20 q-4.199999999999999 -4.199999999999999 -1.4 -9.799999999999999 q0.7 3.5 2.8 4.199999999999999 q-0.7 -4.199999999999999 2.0999999999999996 -7.699999999999999 q0.0 5.6 2.8 8.399999999999999 q2.0999999999999996 2.8 -0.7 4.8999999999999995 Z" fill="#e8c46a" stroke="#8b1e1e" stroke-width="0.8"/><path d="M8 22 q-3.5999999999999996 -3.5999999999999996 -1.2 -8.4 q0.6 3.0 2.4 3.5999999999999996 q-0.6 -3.5999999999999996 1.7999999999999998 -6.6 q0.0 4.8 2.4 7.199999999999999 q1.7999999999999998 2.4 -0.6 4.2 Z" fill="#e8c46a" stroke="#8b1e1e" stroke-width="0.8"/></g>
+<rect x="202" y="641" width="16" height="16" rx="3" fill="#e8c46a" stroke="#3b2f1e"/>
+<text x="226.0" y="653.5" font-size="11.5" fill="#3b2f1e">Day 1 · Firstfruits, the sheaf waved · Jesus raised “on the first day of the week”</text>
+<rect x="202" y="663" width="16" height="16" rx="3" fill="#f6ecd0" stroke="#6b5a3e"/>
+<text x="226.0" y="675.5" font-size="11.5" fill="#3b2f1e">Days 1-40 · “appearing to them during forty days” (Acts 1:3)</text>
+<rect x="202" y="685" width="16" height="16" rx="3" fill="#f6ecd0" stroke="#6b5a3e" stroke-dasharray="4 3"/>
+<text x="226.0" y="697.5" font-size="11.5" fill="#3b2f1e">About day 40 · the ascension (Acts 1:9): the day is not given</text>
+<rect x="202" y="707" width="16" height="16" rx="3" fill="#e3e9f2" stroke="#6b5a3e"/>
+<text x="226.0" y="719.5" font-size="11.5" fill="#3b2f1e">Days 41-49 · waiting, “not many days from now” (Acts 1:5)</text>
+<rect x="202" y="729" width="16" height="16" rx="3" fill="#f1dcd4" stroke="#3b2f1e"/>
+<text x="226.0" y="741.5" font-size="11.5" fill="#3b2f1e">Day 50 · two loaves waved (Leviticus 23:17); the Spirit poured out (Acts 2:1-4)</text>
+<text x="360.0" y="787.5" font-size="13" fill="#6b5a3e" text-anchor="middle">The count is drawn from the Sunday He rose, as the study reads Leviticus 23:15's “day after</text>
+<text x="360.0" y="803.5" font-size="13" fill="#6b5a3e" text-anchor="middle">the Sabbath”. Πεντηκοστή (pentēkostē), Pentecost, means “fiftieth”.</text>
+<path d="M210.0 823 H510.0" stroke="#a67c3d" stroke-width="0.8"/>
+<text x="360.0" y="847.0" font-size="16" fill="#3b2f1e" text-anchor="middle" font-style="italic">“When the day of Pentecost arrived, they were all together in one place.”</text>
+<text x="360.0" y="869.0" font-size="13" fill="#6b5a3e" text-anchor="middle" font-style="italic">Acts 2:1, ESV</text>
+<text x="696.0" y="900.0" font-size="11" fill="#6b5a3e" text-anchor="end" font-style="italic">After the manner of Clarence Larkin · the-way.lewy.au</text>
+</svg>

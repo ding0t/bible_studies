@@ -2,10 +2,10 @@
 title: "How We Cross-Reference Scripture"
 category: "other"
 description: "Scripture links on this site are derived from the biblical texts themselves rather than copied from a cross-reference list — how that works, the five kinds of evidence it produces, and why they are never merged into a single score."
-tags: ["data", "method/textual-criticism", "cross-references", "septuagint", "transparency", "mermaid"]
+tags: ["data", "method/textual-criticism", "cross-references", "septuagint", "transparency"]
 draft: false
 date_created: 2026-09-04
-date_modified: 2026-10-20
+date_modified: 2026-11-30
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -59,25 +59,7 @@ The method produces five kinds of link. Each is stored on its own and they are *
 into one relevance score**. They rest on different evidence, and the kind of evidence decides what a
 link can be used for.
 
-```mermaid
-flowchart LR
-    subgraph textual["Textual fact — the same language on both sides"]
-        direction TB
-        QG["quotation-greek<br/>Greek New Testament quoting<br/>the Greek Old Testament"]
-        IB["inner-biblical<br/>the Hebrew Old Testament<br/>quoting itself"]
-        XL["quotation-crosslang<br/>the Greek New Testament read<br/>against the Hebrew Old Testament"]
-        AL["allusion-lemma<br/>shared rare vocabulary,<br/>no shared phrasing needed"]
-        QG ~~~ IB ~~~ XL ~~~ AL
-    end
-    subgraph judged["Someone's judgement — useful, but not the same thing"]
-        direction TB
-        QH["quotation-hebrew<br/>a 19th-century Hebrew New Testament<br/>matching the Hebrew Old Testament"]
-        XR["cross-references<br/>crowd-assembled, inherited"]
-        QH ~~~ XR
-    end
-    textual --> USE(["What a study may lean on"])
-    judged --> LEAD(["Leads worth chasing"])
-```
+[![Two groups of link, never summed into one score. Textual fact, the same language on both sides: quotation-greek (the Greek New Testament quoting the Greek Old Testament), inner-biblical (the Hebrew Old Testament quoting itself), quotation-crosslang (the Greek New Testament read against the Hebrew), and allusion-lemma (shared rare vocabulary). These are what a study may lean on. Someone's judgement, drawn dashed: quotation-hebrew (a 19th-century Hebrew New Testament matching the Hebrew Old Testament) and inherited, crowd-assembled cross-references. These are leads worth chasing.](../assets/img/about/kinds-of-link.svg)](../assets/img/about/kinds-of-link.svg)
 
 **Greek quotation.** The New Testament writers wrote in Greek and read their Old Testament in Greek.
 When Paul quotes Isaiah, both sides are in the same language, so a quotation shows up as the same
@@ -102,22 +84,7 @@ candidates everywhere they appear.
 The technique comes from text-reuse detection, the same field that produces plagiarism checkers. It
 is adjusted for Scripture, which quotes itself openly and often changes the wording as it does.
 
-```mermaid
-flowchart TD
-    subgraph prep["Prepare the texts"]
-      direction TB
-      A["Both texts, same language"] --> B["Normalise — accents and case removed"] --> C["Index every 4-word sequence"]
-    end
-    subgraph match["Find candidates"]
-      direction TB
-      D["Pairs sharing those sequences"] --> E["Score by local alignment, rarity and overlap"]
-    end
-    subgraph check["Corroborate"]
-      direction TB
-      F["Check against an unrelated reference list"] --> G(["Graded, typed link"])
-    end
-    prep --> match --> check
-```
+[![The method worked on Matthew 1:23 against Isaiah 7:14 in Brenton's Septuagint. 1, prepare: both texts in Greek, accents and case removed. 2, find and score: every four-word sequence is indexed and the pair shares 4; aligned word for word, the longest identical run is 5 words and there are 2 edits (exei for lēpsetai, kalesousin for kaleseis), which local alignment allows for. 3, corroborate: the link is checked against outside lists and stored as a graded, typed link.](../assets/img/about/how-the-matching-works.svg)](../assets/img/about/how-the-matching-works.svg)
 
 Three steps in that process decide what it finds.
 

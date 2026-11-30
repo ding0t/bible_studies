@@ -48,6 +48,25 @@ along a line of time. Name the dominant kind and follow its rules.
 - **Generate, don't hand-draw.** Each graphic is a function in a `utils/build_*_graphics.py`
   script, so a corrected reference is one edit and a re-run.
 
+## The diagram kit: flowcharts drawn in the same hand
+
+The plates that replaced the site's mermaid flowcharts (`build_olivet_graphics.py`,
+`build_scripture_graphics.py`, and a section in each other generator) share a kit in
+`utils/lib/larkin.py`, so a new diagram is a list of nodes rather than a page of coordinates:
+
+- `node(x, y, w, rows, icon=..., dashed=...)` draws a card of wrapped rows (`title`, `body`,
+  `quote`, `muted`, `ref`, `red`) with a pictogram on its left and returns its height, so a column
+  of cards stacks itself. Pass `min_h` to give a row of cards one height.
+- `arrow()` and `arrow_path()` (an elbowed route) carry `dashed=True` for an inferred link;
+  `key_solid_dashed()` prints the key, worded for the plate; `closing()` ends on the verse.
+- `utils/lib/pictos.py` holds about seventy pictograms in one 48-unit box (`pict(name, cx, cy,
+  size)`): a goblet, the mercy seat, a lampstand, a sheaf, an eclipse, a spring, a database. Render
+  `pictos.ART` on a contact sheet before adding one, and keep it generic where the text gives no
+  form. The comic's props (`utils/lib/comic.py`) are scenery; these are labels.
+- Draw the picture where the diagram has one: Mark's four watches as a night sky from dusk to dawn,
+  the fifty days of Leviticus 23 as a calendar, the elastic zone as springs at scale. A diagram that
+  is only boxes is a mermaid chart in a different font.
+
 ## Sequence
 
 - Time runs one way across the graphic, at a constant scale where the text gives the numbers.

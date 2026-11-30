@@ -69,9 +69,9 @@ Two details make this work:
 
 - **`direction TB` inside the subgraph** is what stacks the steps. Mermaid's docs warn that a
   subgraph's direction is ignored when its nodes link outside it — so **link stage-to-stage
-  (`prep --> match`), not node-to-node across a boundary**. Both forms are already in this repo
-  (`olivet-discourse.md:429` and `:882`), and stage-to-stage is the one that reliably keeps the
-  inner direction. This is not a style preference: keeping the per-node edges on
+  (`prep --> match`), not node-to-node across a boundary**. Both forms were in this repo on
+  `olivet-discourse.md` before its diagrams were redrawn as SVGs, and stage-to-stage is the one that
+  reliably keeps the inner direction. This is not a style preference: keeping the per-node edges on
   `about-our-datasets.md` and merely adding `direction TB` left the diagram at 2674px, because
   every `source --> btdb` edge voided the direction of the cluster the source sat in.
 - **The stages should mean something.** If you can't name three stages, the diagram is a list and
@@ -131,6 +131,9 @@ The 2026 width sweeps, file by file: [why-the-rules.md](../why-the-rules.md#diag
 
 ## Drawn graphics
 
-When mermaid cannot carry it, draw an SVG. [drawn-graphics.md](drawn-graphics.md) sets out the four
+Since 2026-11-30 no published page carries a mermaid diagram: all thirty were redrawn as plates with
+`node()`, `arrow()` and the pictograms in `utils/lib/pictos.py` (see drawn-graphics.md, "The diagram
+kit"). A flowchart drawn that way costs one function and gains pictures, the confidence code and a
+closing verse. When mermaid cannot carry it, draw an SVG. [drawn-graphics.md](drawn-graphics.md) sets out the four
 kinds (sequence, relationship, pattern and imagery), the rules they share (720 wide, one hand,
 solid for stated and dashed for inferred, read data, render and look) and the rules for each kind.

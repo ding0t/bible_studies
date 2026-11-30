@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 893" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t d">
+<title id="t">Three Old Testament Lines</title>
+<desc id="d">Ken Johnson's three Old Testament witnesses descending from the Hebrew (c. 1500-400 BC), each graded on two axes. The Septuagint (c. 200 BC; corrupted in the AD 350s, published in the 1800s): agrees with Paul, dates unsound. The Masoretic Text (c. AD 700; corrupted in the 700s, published in the 1800s): disagrees with Paul, dates sound. The Dead Sea Scrolls, the line he prefers, drawn heavy (c. 200 BC; published in the 1990s): agrees with Paul and dates sound, with dashed cautions that the scrolls are fragmentary, 31.8% of their words carry an editorial mark, and the dates verdict rests on one verse of Genesis 5 and none of Genesis 11. What checks out: at Genesis 5:3 the Septuagint has 230 to the Hebrew's 130, and at Genesis 5:13 4Q2 sides with the Masoretic, 840 against 740.</desc>
+<rect width="720" height="893" fill="#faf6ec"/>
+<rect x="8" y="8" width="704" height="877" fill="none" stroke="#3b2f1e" stroke-width="2.5"/>
+<rect x="14" y="14" width="692" height="865" fill="none" stroke="#3b2f1e" stroke-width="0.8"/>
+<text x="360.0" y="50.0" font-size="26" fill="#3b2f1e" text-anchor="middle" font-weight="bold" letter-spacing="2">THREE OLD TESTAMENT LINES</text>
+<text x="360.0" y="78.0" font-size="15" fill="#6b5a3e" text-anchor="middle" font-style="italic">As Ken Johnson grades them, on two axes</text>
+<path d="M210.0 92 H510.0" stroke="#3b2f1e" stroke-width="0.8"/>
+<circle cx="360.0" cy="92" r="3" fill="#3b2f1e"/>
+<rect x="40" y="112" width="640" height="30" rx="5" fill="#f6ecd0" stroke="#a67c3d" stroke-dasharray="5 4"/>
+<text x="360.0" y="132.0" font-size="13" fill="#a67c3d" text-anchor="middle" font-style="italic">His framing and his spoken dates, redrawn: a map of a disagreement</text>
+<rect x="190.0" y="160.0" width="340.0" height="60.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="2"/>
+<g transform="translate(220.0 190.0) scale(0.833)"><rect x="-16" y="-18" width="32" height="36" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><rect x="-21" y="-22" width="6" height="44" rx="3" fill="#8a6440" stroke="#3b2f1e" stroke-width="1.2"/><rect x="15" y="-22" width="6" height="44" rx="3" fill="#8a6440" stroke="#3b2f1e" stroke-width="1.2"/><path d="M-10 -10 H10 M-10 -3 H10 M-10 4 H10 M-10 11 H4" stroke="#6b5a3e" stroke-width="1.5"/></g>
+<text x="248.0" y="187.3" font-size="15" fill="#3b2f1e" font-weight="bold">The Hebrew Old Testament</text>
+<text x="248.0" y="204.0" font-size="12.5" fill="#6b5a3e" font-style="italic">c. 1500-400 BC</text>
+<path d="M360.0 220 V246" stroke="#3b2f1e" stroke-width="2"/>
+<path d="M360.0 246 H131.0 V290" stroke="#a67c3d" stroke-width="2" fill="none"/>
+<rect x="28" y="292" width="206" height="34" rx="5" fill="#a67c3d"/>
+<text x="131.0" y="305.0" font-size="12.5" fill="#faf6ec" text-anchor="middle" font-weight="bold">SEPTUAGINT LINE</text>
+<rect x="28.0" y="340.0" width="206.0" height="55.0" rx="5" fill="#fffdf7" stroke="#a67c3d" stroke-width="1.4"/>
+<text x="38.0" y="364.8" font-size="15" fill="#3b2f1e" font-weight="bold">Greek, the LXX</text>
+<text x="38.0" y="381.5" font-size="12.5" fill="#6b5a3e" font-style="italic">c. 200 BC</text>
+<path d="M131.0 397.0 L131.0 404.6" stroke="#a67c3d" stroke-width="1.9333333333333331" fill="none"/>
+<path d="M131.0 411.0 L127.5 403.8 L134.5 403.8 Z" fill="#a67c3d"/>
+<rect x="28.0" y="413.0" width="206.0" height="55.0" rx="5" fill="#fffdf7" stroke="#a67c3d" stroke-width="1.4"/>
+<text x="38.0" y="437.8" font-size="15" fill="#3b2f1e" font-weight="bold">Corrupted AD 350s</text>
+<text x="38.0" y="454.5" font-size="12.5" fill="#6b5a3e" font-style="italic">published AD 1800s</text>
+<path d="M131.0 470.0 L131.0 477.6" stroke="#a67c3d" stroke-width="1.9333333333333331" fill="none"/>
+<path d="M131.0 484.0 L127.5 476.8 L134.5 476.8 Z" fill="#a67c3d"/>
+<circle cx="71.0" cy="488" r="9" fill="#4f6b2f"/>
+<path d="M67.0 488 L70.0 492 L76.0 484" stroke="#faf6ec" stroke-width="2.2" fill="none"/>
+<text x="87.0" y="493.0" font-size="12.5" fill="#4f6b2f" font-weight="bold">agrees with Paul</text>
+<circle cx="71.0" cy="514" r="9" fill="#8b1e1e"/>
+<path d="M67.0 510 L75.0 518 M75.0 510 L67.0 518" stroke="#faf6ec" stroke-width="2.2"/>
+<text x="87.0" y="519.0" font-size="12.5" fill="#8b1e1e" font-weight="bold">dates sound</text>
+<path d="M360.0 246 H353.0 V290" stroke="#2f4f7f" stroke-width="2" fill="none"/>
+<rect x="250" y="292" width="206" height="34" rx="5" fill="#2f4f7f"/>
+<text x="353.0" y="305.0" font-size="12.5" fill="#faf6ec" text-anchor="middle" font-weight="bold">MASORETIC LINE</text>
+<rect x="250.0" y="340.0" width="206.0" height="87.0" rx="5" fill="#fffdf7" stroke="#2f4f7f" stroke-width="1.4"/>
+<text x="260.0" y="364.8" font-size="15" fill="#3b2f1e" font-weight="bold">The Masoretic Text</text>
+<text x="260.0" y="381.5" font-size="12.5" fill="#6b5a3e" font-style="italic">c. AD 700 (his slide says</text>
+<text x="260.0" y="397.5" font-size="12.5" fill="#6b5a3e" font-style="italic">~700 BC; the spoken date is</text>
+<text x="260.0" y="413.5" font-size="12.5" fill="#6b5a3e" font-style="italic">the one to read)</text>
+<path d="M353.0 429.0 L353.0 436.6" stroke="#2f4f7f" stroke-width="1.9333333333333331" fill="none"/>
+<path d="M353.0 443.0 L349.5 435.8 L356.5 435.8 Z" fill="#2f4f7f"/>
+<rect x="250.0" y="445.0" width="206.0" height="55.0" rx="5" fill="#fffdf7" stroke="#2f4f7f" stroke-width="1.4"/>
+<text x="260.0" y="469.8" font-size="15" fill="#3b2f1e" font-weight="bold">Corrupted AD 700s</text>
+<text x="260.0" y="486.5" font-size="12.5" fill="#6b5a3e" font-style="italic">published AD 1800s</text>
+<path d="M353.0 502.0 L353.0 509.6" stroke="#2f4f7f" stroke-width="1.9333333333333331" fill="none"/>
+<path d="M353.0 516.0 L349.5 508.8 L356.5 508.8 Z" fill="#2f4f7f"/>
+<circle cx="293.0" cy="520" r="9" fill="#8b1e1e"/>
+<path d="M289.0 516 L297.0 524 M297.0 516 L289.0 524" stroke="#faf6ec" stroke-width="2.2"/>
+<text x="309.0" y="525.0" font-size="12.5" fill="#8b1e1e" font-weight="bold">agrees with Paul</text>
+<circle cx="293.0" cy="546" r="9" fill="#4f6b2f"/>
+<path d="M289.0 546 L292.0 550 L298.0 542" stroke="#faf6ec" stroke-width="2.2" fill="none"/>
+<text x="309.0" y="551.0" font-size="12.5" fill="#4f6b2f" font-weight="bold">dates sound</text>
+<path d="M360.0 246 H575.0 V290" stroke="#4f6b2f" stroke-width="6" fill="none"/>
+<rect x="472" y="292" width="206" height="34" rx="5" fill="#4f6b2f"/>
+<text x="575.0" y="305.0" font-size="12.5" fill="#faf6ec" text-anchor="middle" font-weight="bold">THE SCROLLS</text>
+<rect x="472.0" y="340.0" width="206.0" height="55.0" rx="5" fill="#fffdf7" stroke="#4f6b2f" stroke-width="2"/>
+<text x="482.0" y="364.8" font-size="15" fill="#3b2f1e" font-weight="bold">The Dead Sea Scrolls</text>
+<text x="482.0" y="381.5" font-size="12.5" fill="#6b5a3e" font-style="italic">c. 200 BC</text>
+<path d="M575.0 397.0 L575.0 404.6" stroke="#4f6b2f" stroke-width="4.6" fill="none"/>
+<path d="M575.0 411.0 L571.5 403.8 L578.5 403.8 Z" fill="#4f6b2f"/>
+<rect x="472.0" y="413.0" width="206.0" height="106.0" rx="5" fill="#fffdf7" stroke="#8b1e1e" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="482.0" y="437.8" font-size="15" fill="#3b2f1e" font-weight="bold">“Uncorrupted” but</text>
+<text x="482.0" y="456.8" font-size="15" fill="#3b2f1e" font-weight="bold">fragmentary</text>
+<text x="482.0" y="473.5" font-size="12.5" fill="#6b5a3e" font-style="italic">published AD 1990s</text>
+<text x="482.0" y="489.5" font-size="13" fill="#6b5a3e">31.8% of words carry an</text>
+<text x="482.0" y="505.5" font-size="13" fill="#6b5a3e">editorial mark</text>
+<path d="M575.0 521.0 L575.0 528.6" stroke="#4f6b2f" stroke-width="4.6" fill="none"/>
+<path d="M575.0 535.0 L571.5 527.8 L578.5 527.8 Z" fill="#4f6b2f"/>
+<circle cx="515.0" cy="539" r="9" fill="#4f6b2f"/>
+<path d="M511.0 539 L514.0 543 L520.0 535" stroke="#faf6ec" stroke-width="2.2" fill="none"/>
+<text x="531.0" y="544.0" font-size="12.5" fill="#4f6b2f" font-weight="bold">agrees with Paul</text>
+<circle cx="515.0" cy="565" r="9" fill="#4f6b2f"/>
+<path d="M511.0 565 L514.0 569 L520.0 561" stroke="#faf6ec" stroke-width="2.2" fill="none"/>
+<text x="531.0" y="570.0" font-size="12.5" fill="#4f6b2f" font-weight="bold">dates sound</text>
+<rect x="475.0" y="583.0" width="200.0" height="62.0" rx="5" fill="#fffdf7" stroke="#8b1e1e" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="482.0" y="602.5" font-size="13" fill="#6b5a3e">“Dates sound” rests on one</text>
+<text x="482.0" y="618.5" font-size="13" fill="#6b5a3e">verse of Genesis 5 and none</text>
+<text x="482.0" y="634.5" font-size="13" fill="#6b5a3e">of Genesis 11</text>
+<text x="575.0" y="284.0" font-size="12" fill="#4f6b2f" text-anchor="middle" font-style="italic" stroke="#faf6ec" stroke-width="5" stroke-linejoin="round" paint-order="stroke">the line he argues for</text>
+<rect x="130.0" y="671" width="34" height="18" rx="3" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="172.0" y="685.0" font-size="13" fill="#3b2f1e">His claim</text>
+<rect x="262.5" y="671" width="34" height="18" rx="3" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="304.5" y="685.0" font-size="13" fill="#3b2f1e">A claim this page disputes</text>
+<text x="360.0" y="725.5" font-size="13" fill="#6b5a3e" text-anchor="middle">He grades each witness on whether it agrees with the New Testament's quotations and whether its</text>
+<text x="360.0" y="741.5" font-size="13" fill="#6b5a3e" text-anchor="middle">genealogical numbers are sound.</text>
+<rect x="40.0" y="765.0" width="640.0" height="90.0" rx="5" fill="#fffdf7" stroke="#4f6b2f" stroke-width="1.4"/>
+<g transform="translate(67.0 810.0) scale(0.708)"><circle cx="-4" cy="-4" r="13" fill="#e3e9f2" stroke="#3b2f1e" stroke-width="2.4"/><path d="M6 6 L20 20" stroke="#8a6440" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="92.0" y="789.8" font-size="15" fill="#3b2f1e" font-weight="bold">What checks out here</text>
+<text x="92.0" y="807.3" font-size="13.5" fill="#3b2f1e">Genesis 5:3: Brenton's Septuagint reads 230 years to Seth's birth where the Hebrew</text>
+<text x="92.0" y="824.3" font-size="13.5" fill="#3b2f1e">reads 130. Genesis 5:13: 4Q2 reads eight hundred and forty with the Masoretic,</text>
+<text x="92.0" y="841.3" font-size="13.5" fill="#3b2f1e">against the Septuagint's 740.</text>
+<text x="696.0" y="871.0" font-size="11" fill="#6b5a3e" text-anchor="end" font-style="italic">After the manner of Clarence Larkin · the-way.lewy.au</text>
+</svg>

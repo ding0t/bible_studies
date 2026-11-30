@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Matthew 24:35"
 bible_references: ["Matthew 24:3-44", "Matthew 24:8", "Matthew 5:18", "Mark 13:3", "Mark 13:31", "Luke 21:33", "Isaiah 40:8", "Isaiah 51:6", "Isaiah 65:17", "2 Peter 1:16", "2 Peter 3:1-14", "1 Thessalonians 4:15", "1 Thessalonians 5:1-11", "Acts 1:7", "Revelation 3:3", "Revelation 16:15", "Revelation 20:4-15", "Revelation 21:1", "Romans 8:18-25", "2 Peter 3:5-7", "2 Peter 2:4-9", "Genesis 8:22", "Genesis 9:11", "Isaiah 54:9", "Isaiah 66:16", "Zephaniah 3:8", "Luke 17:26-30", "Jude 6", "Jude 14", "Luke 12:39-40", "Luke 21:34-36", "Isaiah 13:8", "Hebrews 1:10-12", "Psalm 102:25-27", "1 Peter 1:24-25", "Luke 16:17", "1 Corinthians 15:42", "1 Corinthians 15:51", "1 Corinthians 7:31", "Matthew 19:28", "Acts 3:21", "Revelation 21:5"]
 date_created: 2026-09-26
-date_modified: 2026-11-15
+date_modified: 2026-11-30
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -410,14 +410,7 @@ a child of the day who is expected home.
 
 The image Jesus used of Himself travels further than any other in the discourse:
 
-```mermaid
-flowchart LR
-    J["Jesus<br/>Luke 12:39 · Matt 24:43<br/>(kleptes, G2812)"]
-    J --> P["Paul — 1 Thess 5:2, 4<br/>'the day of the Lord will come<br/>like a thief in the night'"]
-    J --> PE["Peter — 2 Pet 3:10<br/>'the day of the Lord<br/>will come like a thief'"]
-    J --> R1["Christ to Sardis — Rev 3:3<br/>'If you will not wake up,<br/>I will come like a thief'"]
-    J --> R2["Rev 16:15, in the bowls<br/>'Behold, I am coming like a thief!'"]
-```
+[![Jesus' saying about the thief who comes in the night (kleptēs, G2812; Matthew 24:43; Luke 12:39) is picked up four times. The apostles apply it to the day of the Lord: Paul (1 Thessalonians 5:2, 4, adding that believers are not in darkness for that day to surprise them) and Peter (2 Peter 3:10). In Revelation Christ speaks it again of Himself: to Sardis, If you will not wake up, I will come like a thief (3:3), and between the sixth and seventh bowls, Behold, I am coming like a thief (16:15).](../assets/img/last-things/thief-traced.svg)](../assets/img/last-things/thief-traced.svg)
 
 Seven times the New Testament uses the thief for the Lord's coming or His day: Luke 12:39 and
 Matthew 24:43 from Jesus, 1 Thessalonians 5:2 and 5:4 from Paul, 2 Peter 3:10, and Revelation 3:3

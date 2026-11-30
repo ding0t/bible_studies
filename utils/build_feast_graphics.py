@@ -318,12 +318,334 @@ def badge(slug, lines, status):
 """
 
 
+# ---------------------------------------------------------------------------------------------
+# Plates that replaced mermaid flowcharts in last-supper-four-cups.md, day-of-atonement.md and
+# weeks.md, drawn with larkin.py's diagram kit and lib/pictos.py's pictograms.
+# ---------------------------------------------------------------------------------------------
+
+from lib.larkin import (W as LW_, CARD, RED, RED_TINT, GOLD_TINT, BLUE, BLUE_TINT, EARTH_TINT, text, svg_open,  # noqa: E402
+                        heading, banner, credit, node, arrow, closing, key_solid_dashed, rows_svg)
+from lib.pictos import pict  # noqa: E402
+
+
+def _finish(body, h, title, desc):
+    return "\n".join(svg_open(h, title, desc) + body + [credit(h), "</svg>"])
+
+
+def cup_order():
+    out = heading("Where the Vow Falls", "The cups in the three accounts of the Last Supper")
+    y = 112
+    x0, lab_w = 28, 150
+    cols = ["Before the bread", "The bread", "After the bread"]
+    cw = (LW_ - 2 * x0 - lab_w - 2 * 8) / 3
+    cx = [x0 + lab_w + 8 + i * (cw + 8) for i in range(3)]
+    for c, label in zip(cx, cols):
+        out.append(f'<rect x="{c:.1f}" y="{y}" width="{cw:.1f}" height="28" rx="4" fill="{INK}"/>')
+        out.append(text(c + cw / 2, y + 19, label.upper(), 11.5, "middle", "bold", fill=PAPER, spacing="0.8"))
+    out.append(text(cx[2] + cw, y + 44, "Luke and Paul: “after supper”,", 12, "end", italic=True, fill=MUTED))
+    out.append(text(cx[2] + cw, y + 60, "μετὰ τὸ δειπνῆσαι (meta to deipnēsai)", 12, "end", italic=True,
+                    fill=MUTED))
+    y += 74
+    rows = [
+        ("Matthew 26:26-29", "Mark 14:22-26", "one cup",
+         [None,
+          ("matzah", [("Bread", "title"), ("“this is my body”", "quote")], False),
+          ("goblet", [("One cup", "title"), ("“this is my blood of the new covenant”", "quote"),
+                      ("Matthew 26:28, WEB", "ref")], True)]),
+        ("Luke 22:14-20", "", "two cups",
+         [("goblet", [("First cup", "title"), ("“I will not drink at all again from the fruit of the vine”", "quote"),
+                      ("Luke 22:17-18, WEB", "ref")], True),
+          ("matzah", [("Bread", "title"), ("Luke 22:19", "ref")], False),
+          ("goblet", [("Second cup", "title"), ("“This cup is the new covenant in my blood”", "quote"),
+                      ("Luke 22:20, WEB", "ref")], False)]),
+        ("1 Corinthians 11:23-26", "", "one cup",
+         [None,
+          ("matzah", [("Bread", "title"), ("1 Corinthians 11:23-24", "ref")], False),
+          ("goblet", [("Cup, after supper", "title"), ("“This cup is the new covenant in my blood”", "quote"),
+                      ("no vow narrated", "muted"), ("1 Corinthians 11:25, WEB", "ref")], False)]),
+    ]
+    for ref1, ref2, count, cells in rows:
+        built = []
+        rh = 0
+        for c, cell in zip(cx, cells):
+            if cell is None:
+                built.append(None)
+                continue
+            icon, r, vow = cell
+            s, h = node(c, y + 56, cw, r, pad=8, stroke=RED if vow else INK, sw=2 if vow else 1.4,
+                        fill="#fbf1ec" if vow else CARD)
+            built.append((c, icon, s, h, vow))
+            rh = max(rh, h)
+        rh += 56
+        out.append(f'<rect x="{x0}" y="{y - 6}" width="{LW_ - 2 * x0}" height="{rh + 12}" rx="6" fill="{EARTH_TINT}" opacity="0.5"/>')
+        out.append(text(x0 + 10, y + 22, ref1, 13.5, weight="bold"))
+        if ref2:
+            out.append(text(x0 + 10, y + 40, ref2, 13.5, weight="bold"))
+        out.append(text(x0 + 10, y + (60 if ref2 else 42), count, 12.5, italic=True, fill=MUTED))
+        for i, b in enumerate(built):
+            if b is None:
+                out.append(f'<path d="M{cx[i] + 20:.1f} {y + rh / 2:.1f} H{cx[i] + cw - 20:.1f}" stroke="{MUTED}" '
+                           f'stroke-width="1" stroke-dasharray="2 4"/>')
+                continue
+            c, icon, s, h, vow = b
+            out.append(pict(icon, c + cw / 2, y + 26, 40))
+            if vow:
+                out.append(pict("seal_vow", c + cw / 2 - 34, y + 22, 24))
+                out.append(text(c + cw / 2 - 50, y + 26, "THE VOW", 11.5, "end", "bold", fill=RED))
+            out += s
+        y += rh + 22
+    y += 4
+    out.append(pict("seal_vow", LW_ / 2 - 150, y + 6, 22))
+    out.append(text(LW_ / 2 - 134, y + 11, "the vow: “I will not drink … until”", 13, fill=RED, italic=True))
+    y += 34
+    note, nh = rows_svg(LW_ / 2, y, [
+        ("Matthew and Mark attach the vow to the cup He has just called His blood. Luke attaches it to a first "
+         "cup, before the bread, and Paul agrees with Luke that the covenant cup came after supper.", "muted")],
+        LW_ - 120, "middle")
+    out += note
+    y += nh + 40
+    c, ch = closing(y, "“I will not drink of this fruit of the vine from now on, until that day when I drink it "
+                       "anew with you in my Father’s Kingdom.”", "Matthew 26:29, WEB")
+    out += c
+    h = y + ch + 40
+    return _finish(out, h, "Where the vow falls",
+                   "Three rows, one for each account, and three columns: before the bread, the bread, and after "
+                   "the bread or after supper (meta to deipnēsai). Matthew 26:26-29 and Mark 14:22-26 narrate "
+                   "bread and then one cup, my blood of the new covenant, and the vow attaches to it. Luke "
+                   "22:14-20 narrates two cups: the first, before the bread, carries the vow (22:17-18); the "
+                   "second, after supper, is the new covenant in my blood (22:20). 1 Corinthians 11:23-26 "
+                   "narrates bread and then the cup after supper, the new covenant in my blood, with no vow.")
+
+
+FOUR_CUPS = [
+    # (cup, its place in the Seder, the promise of Exodus 6:6-7 (WEB), the New Testament, state)
+    ("Cup 1", "the Kiddush", "“I will bring you out from under the burdens of the Egyptians”",
+     [("“who delivered us out of the power of darkness”", "quote"), ("Colossians 1:13, WEB", "ref")], "kept"),
+    ("Cup 2", "after the telling (Maggid)", "“I will rid you out of their bondage”",
+     [("“Being made free from sin, you became bondservants of righteousness”", "quote"), ("Romans 6:18, WEB", "ref")],
+     "kept"),
+    ("Cup 3", "after the meal:|the cup of blessing", "“I will redeem you with an outstretched arm”",
+     [("“In him we have our redemption through his blood”", "quote"), ("Ephesians 1:7 · 1 Peter 1:18-19, WEB", "ref"),
+      ("THE CUP HE HANDS THEM", "red")], "handed"),
+    ("Cup 4", "with the Hallel", "“I will take you to myself for a people”",
+     [("No New Testament writer reports it kept: believers still “waiting for adoption, the redemption of our "
+       "body”", "body"), ("Romans 8:23 · Revelation 21:3, WEB", "ref"), ("THE CUP HE DEFERS", "red")], "deferred"),
+]
+
+
+def four_cups():
+    out = heading("Four Cups, Four Promises", "The Seder's cups, Exodus 6:6-7, and what His blood secures")
+    y = 112
+    xc, cupw = 28, 110
+    xp, pw = xc + cupw + 10, 230
+    xn = xp + pw + 22
+    nw = LW_ - 28 - xn
+    out.append(text(xc + cupw / 2, y, "THE CUP", 12, "middle", "bold", spacing="1.2"))
+    out.append(text(xp + pw / 2, y, "GOD'S PROMISE · EXODUS 6:6-7", 12, "middle", "bold", spacing="1.2"))
+    out.append(text(xn + nw / 2, y, "WHAT HIS BLOOD SECURES", 12, "middle", "bold", spacing="1.2"))
+    y += 16
+    for cup, when, promise, nt, state in FOUR_CUPS:
+        p, ph = node(xp, y, pw, [(promise, "quote")], fill=GOLD_TINT, stroke=GOLD_EDGE)
+        n, nh = node(xn, y, nw, nt, dashed=(state == "deferred"),
+                     stroke=RED if state != "kept" else INK, sw=2 if state == "handed" else 1.4)
+        rh = max(ph, nh, 110)
+        # the cup: full and gold for the three kept, empty and dashed for the one deferred
+        cx = xc + cupw / 2
+        if state == "deferred":
+            out.append(f'<g transform="translate({cx} {y + 40}) scale(1.05)" opacity="0.9">'
+                       f'<path d="M-14 -20 H14 Q14 0 2 4 V14 H10 V20 H-10 V14 H-2 V4 Q-14 0 -14 -20 Z" fill="{PAPER}" '
+                       f'stroke="{GOLD_EDGE}" stroke-width="1.6" stroke-dasharray="3 2"/></g>')
+        else:
+            if state == "handed":
+                out.append(f'<circle cx="{cx}" cy="{y + 40}" r="34" fill="{GOLD}" opacity="0.35"/>')
+            out.append(pict("goblet", cx, y + 40, 50))
+        out.append(text(cx, y + 86, cup, 14, "middle", "bold"))
+        for k, part in enumerate(when.split("|")):
+            out.append(text(cx, y + 102 + 14 * k, part, 11, "middle", italic=True, fill=MUTED))
+        out.append(f'<g transform="translate(0 {(rh - ph) / 2:.1f})">' + "".join(p) + "</g>")
+        out.append(f'<g transform="translate(0 {(rh - nh) / 2:.1f})">' + "".join(n) + "</g>")
+        out += arrow(xp + pw + 3, y + rh / 2, xn - 3, y + rh / 2)
+        y += rh + 18
+    y += 10
+    out.append(text(LW_ / 2, y, "Three promises the New Testament says His blood has kept; the fourth He holds back", 13.5,
+                    "middle", italic=True))
+    out.append(text(LW_ / 2, y + 18, "for “that day” in His Father's kingdom (Matthew 26:29).", 13.5, "middle", italic=True))
+    y += 60
+    c, ch = closing(y, "“Behold, God’s dwelling is with people; and he will dwell with them, and they will be his "
+                       "people”", "Revelation 21:3, WEB")
+    out += c
+    h = y + ch + 40
+    return _finish(out, h, "Four cups, four promises",
+                   "Each of the Seder's four cups carries one promise of Exodus 6:6-7, set beside what the New "
+                   "Testament says Christ's blood secures. Cup 1, the Kiddush: I will bring you out; delivered "
+                   "out of the power of darkness (Colossians 1:13). Cup 2, after the telling: I will rid you out "
+                   "of their bondage; made free from sin (Romans 6:18). Cup 3, after the meal, the cup of "
+                   "blessing and the cup He hands them: I will redeem you with an outstretched arm; redemption "
+                   "through his blood (Ephesians 1:7; 1 Peter 1:18-19). Cup 4, with the Hallel, the cup He "
+                   "defers, drawn empty: I will take you to myself for a people; no New Testament writer reports "
+                   "it kept, and believers still wait for adoption (Romans 8:23; Revelation 21:3).")
+
+
+ATONEMENT = [
+    # (Leviticus pictogram, Leviticus rows, Hebrews pictogram, Hebrews rows)
+    ("bull", [("A bull for his own sin", "title"), ("“a sin offering for himself”", "quote"), ("Leviticus 16:6", "ref")],
+     "high_priest", [("A high priest without sin", "title"), ("“holy, innocent, unstained”; “He has no need … first "
+                                                             "for his own sins”", "quote"), ("Hebrews 7:26-27", "ref")]),
+    ("mercy_seat", [("The LORD's goat: blood on the mercy seat", "title"), ("“bring its blood inside the veil”", "quote"),
+                    ("Leviticus 16:15", "ref")],
+     "radiance", [("His own blood, in heaven itself", "title"), ("“by means of his own blood”", "quote"),
+                  ("Hebrews 9:12, 24", "ref")]),
+    ("goat", [("The live goat carries the sins away", "title"), ("“The goat shall bear all their iniquities on "
+                                                               "itself”", "quote"), ("Leviticus 16:20-22", "ref")],
+     "cross", [("Sin put away", "title"), ("“to put away sin by the sacrifice of himself”", "quote"),
+               ("Hebrews 9:26", "ref")]),
+    ("high_priest", [("He comes out to the people", "title"), ("“until he comes out”", "quote"),
+                     ("Leviticus 16:17-18", "ref")],
+     "cloud", [("He will appear a second time", "title"), ("“not to deal with sin but to save those who are eagerly "
+                                                          "waiting for him”", "quote"), ("Hebrews 9:28", "ref")]),
+    ("flames", [("Bodies burned outside the camp", "title"), ("“carried outside the camp”", "quote"),
+                ("Leviticus 16:27", "ref")],
+     "gate", [("He suffered outside the gate", "title"), ("“in order to sanctify the people through his own blood”",
+                                                          "quote"), ("Hebrews 13:12", "ref")]),
+]
+
+
+def year_ring(cx, cy, r=18):
+    """A year turning on itself: the day came round again (Leviticus 16:34)."""
+    return [f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{INK}" stroke-width="2" stroke-dasharray="80 20"/>',
+            f'<path d="M{cx + r - 5} {cy - 12} L{cx + r + 1} {cy - 4} L{cx + r + 6} {cy - 13}" fill="none" stroke="{INK}" stroke-width="2"/>']
+
+
+def once_for_all():
+    out = heading("Once a Year, Once for All", "The Day of Atonement and the Hebrews that answers it")
+    y = 112
+    cw = 300
+    lx, rx = 28, LW_ - 28 - cw
+    out += year_ring(lx + 24, y + 6)
+    out.append(text(lx + 52, y + 2, "LEVITICUS 16", 14, weight="bold", spacing="1.5"))
+    out.append(text(lx + 52, y + 19, "“once in the year” · 16:34", 12.5, italic=True, fill=MUTED))
+    out.append(f'<circle cx="{rx + 24}" cy="{y + 6}" r="18" fill="{GOLD}" stroke="{GOLD_EDGE}" stroke-width="2"/>')
+    out.append(text(rx + 24, y + 11, "1", 15, "middle", "bold"))
+    out.append(text(rx + 52, y + 2, "HEBREWS", 14, weight="bold", spacing="1.5"))
+    out.append(text(rx + 52, y + 19, "ἐφάπαξ (ephapax), “once for all” · 9:12", 12.5, italic=True, fill=MUTED))
+    y += 44
+    for i, (lic, lrows, ric, rrows) in enumerate(ATONEMENT):
+        l, lh = node(lx, y, cw, lrows, icon=lic, icon_size=40)
+        r, rh = node(rx, y, cw, rrows, icon=ric, icon_size=40, stroke=GOLD_EDGE, fill=GOLD_TINT)
+        hh = max(lh, rh)
+        out.append(f'<g transform="translate(0 {(hh - lh) / 2:.1f})">' + "".join(l) + "</g>")
+        out.append(f'<g transform="translate(0 {(hh - rh) / 2:.1f})">' + "".join(r) + "</g>")
+        mid = y + hh / 2
+        out.append(f'<path d="M{lx + cw + 6} {mid} H{rx - 6}" stroke="{GOLD_EDGE}" stroke-width="1.4" stroke-dasharray="3 3"/>')
+        out.append(f'<circle cx="{LW_ / 2}" cy="{mid}" r="11" fill="{PAPER}" stroke="{GOLD_EDGE}" stroke-width="1.4"/>')
+        out.append(text(LW_ / 2, mid + 4.5, str(i + 1), 12, "middle", "bold", fill=GOLD_EDGE))
+        y += hh
+        if i < len(ATONEMENT) - 1:
+            out += arrow(lx + cw / 2, y + 2, lx + cw / 2, y + 18)
+        y += 20
+    y += 4
+    note, nh = rows_svg(LW_ / 2, y, [("The Leviticus column follows the order of the day; the Hebrews column pairs "
+                                      "each step with the verse that answers it.", "muted")], LW_ - 120, "middle")
+    out += note
+    y += nh + 40
+    c, ch = closing(y, "“we have been sanctified through the offering of the body of Jesus Christ once for all.”",
+                    "Hebrews 10:10, ESV")
+    out += c
+    h = y + ch + 40
+    return _finish(out, h, "Once a year, once for all",
+                   "Five steps of the Day of Atonement, in order, each paired with the verse in Hebrews that "
+                   "answers it. A bull for the high priest's own sin (Leviticus 16:6) and a high priest holy, "
+                   "with no need to offer for his own sins (Hebrews 7:26-27). The LORD's goat's blood on the "
+                   "mercy seat (16:15) and His own blood in heaven itself (9:12, 24). The live goat bearing the "
+                   "iniquities away (16:20-22) and sin put away by His sacrifice (9:26). The priest coming out "
+                   "(16:17-18) and Christ appearing a second time (9:28). The bodies burned outside the camp "
+                   "(16:27) and Jesus suffering outside the gate (13:12). The day came once a year (16:34); "
+                   "His offering was once for all (9:12; 10:10).")
+
+
+def fifty_days():
+    out = heading("The Count of Fifty Days", "Leviticus 23 and Acts 1-2 on one calendar")
+    y = 108
+    lines, nh = rows_svg(LW_ / 2, y, [("“You shall count seven full weeks … fifty days to the day after the seventh "
+                                       "Sabbath.”", "quote"), ("Leviticus 23:15-16, ESV", "ref")], LW_ - 120, "middle")
+    out += lines
+    y += nh + 18
+    days = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
+    gx, cell = 118, 66
+    for k, d in enumerate(days):
+        out.append(text(gx + k * cell + cell / 2, y + 6, d, 12, "middle", "bold", fill=MUTED))
+    y += 16
+    top = y
+    for wk in range(8):
+        out.append(text(gx - 12, top + wk * cell + cell / 2 + 5, f"week {wk + 1}" if wk < 7 else "", 12, "end",
+                        fill=MUTED, italic=True))
+    for n in range(1, 51):
+        wk, dd = divmod(n - 1, 7)
+        x, yy = gx + dd * cell, top + wk * cell
+        if n == 1:
+            fill = GOLD
+        elif n <= 40:
+            fill = GOLD_TINT
+        elif n < 50:
+            fill = BLUE_TINT
+        else:
+            fill = RED_TINT
+        dash = ' stroke-dasharray="4 3"' if n == 40 else ""
+        out.append(f'<rect x="{x + 3}" y="{yy + 3}" width="{cell - 6}" height="{cell - 6}" rx="5" fill="{fill}" '
+                   f'stroke="{INK if n in (1, 50) else MUTED}" stroke-width="{2 if n in (1, 50) else 0.8}"{dash}/>')
+        out.append(text(x + 10, yy + 18, str(n), 11.5, fill=MUTED if n not in (1, 50) else INK,
+                        weight="bold" if n in (1, 50) else None))
+    # the marked days
+    out.append(pict("sheaf", gx + cell / 2 - 9, top + cell / 2 + 8, 26))
+    out.append(pict("tomb_open", gx + cell / 2 + 15, top + cell / 2 + 12, 22))
+    out.append(pict("cloud", gx + 4 * cell + cell / 2, top + 5 * cell + cell / 2 + 6, 30))
+    out.append(pict("two_loaves", gx + cell / 2 - 8, top + 7 * cell + cell / 2 + 8, 26))
+    out.append(pict("dove", gx + cell / 2 + 16, top + 7 * cell + cell / 2 + 2, 24))
+    # the key to the right of week 8
+    ky = top + 7 * cell + 4
+    kx = gx + cell + 18
+    key = [
+        (GOLD, INK, False, "Day 1 · Firstfruits, the sheaf waved · Jesus raised “on the first day of the week”"),
+        (GOLD_TINT, MUTED, False, "Days 1-40 · “appearing to them during forty days” (Acts 1:3)"),
+        (GOLD_TINT, MUTED, True, "About day 40 · the ascension (Acts 1:9): the day is not given"),
+        (BLUE_TINT, MUTED, False, "Days 41-49 · waiting, “not many days from now” (Acts 1:5)"),
+        (RED_TINT, INK, False, "Day 50 · two loaves waved (Leviticus 23:17); the Spirit poured out (Acts 2:1-4)"),
+    ]
+    for i, (fill, stroke, dashed, label) in enumerate(key):
+        dash = ' stroke-dasharray="4 3"' if dashed else ""
+        yy = ky + i * 22
+        out.append(f'<rect x="{kx}" y="{yy}" width="16" height="16" rx="3" fill="{fill}" stroke="{stroke}"{dash}/>')
+        out.append(text(kx + 24, yy + 12.5, label, 11.5))
+    y = ky + len(key) * 22 + 24
+    note, nh = rows_svg(LW_ / 2, y, [("The count is drawn from the Sunday He rose, as the study reads Leviticus "
+                                      "23:15's “day after the Sabbath”. Πεντηκοστή (pentēkostē), Pentecost, means "
+                                      "“fiftieth”.", "muted")], LW_ - 110, "middle")
+    out += note
+    y += nh + 40
+    c, ch = closing(y, "“When the day of Pentecost arrived, they were all together in one place.”", "Acts 2:1, ESV")
+    out += c
+    h = y + ch + 40
+    return _finish(out, h, "The count of fifty days",
+                   "Leviticus 23:15-16's seven full weeks and fiftieth day drawn as a calendar of fifty days "
+                   "from a Sunday. Day 1: the sheaf of firstfruits waved, and Jesus raised on the first day of "
+                   "the week. Days 1 to 40: He appeared to them during forty days (Acts 1:3). About day 40, "
+                   "dashed because the day is not given: the ascension (Acts 1:9). Days 41 to 49: waiting, not "
+                   "many days (Acts 1:5). Day 50: two loaves of new wheat waved (Leviticus 23:17), and the Holy "
+                   "Spirit poured out on the day of Pentecost (Acts 2:1-4).")
+
+
+PLATES = {"cup-order": cup_order, "four-cups-four-promises": four_cups,
+          "once-a-year-once-for-all": once_for_all, "fifty-days": fifty_days}
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "feasts-year-wheel.svg").write_text(wheel() + "\n", encoding="utf-8")
     for slug, lines, _month, _day, status, _when, _ref, _ang in FEASTS:
         (OUT / f"{slug}.svg").write_text(badge(slug, lines, status), encoding="utf-8")
-    print(f"wrote {len(FEASTS) + 1} files to {OUT}")
+    for name, draw in PLATES.items():
+        (OUT / f"{name}.svg").write_text(draw() + "\n", encoding="utf-8")
+    print(f"wrote {len(FEASTS) + 1 + len(PLATES)} files to {OUT}")
 
 
 if __name__ == "__main__":

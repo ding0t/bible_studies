@@ -9,7 +9,7 @@ bible_references: ["Mark 5:21-43", "Matthew 9:18-26", "Luke 8:40-56", "Leviticus
 zadok_year: 3990
 gregorian_year: 32
 date_created: 2026-08-23
-date_modified: 2026-11-15
+date_modified: 2026-11-30
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -156,12 +156,7 @@ standing.
 Read on their own terms before harmonizing, the three accounts differ in what they report her
 touching:
 
-```mermaid
-flowchart LR
-    MK["Mark 5:27"] --> MK1["ἥψατο τοῦ ἱματίου αὐτοῦ<br/>hēpsato tou himatiou autou<br/>'she touched his garment'<br/>NO fringe mentioned"]
-    MT["Matthew 9:20"] --> MT1["ἥψατο τοῦ κρασπέδου τοῦ ἱματίου<br/>hēpsato tou kraspedou tou himatiou<br/>'she touched the FRINGE of his garment'"]
-    LK["Luke 8:44"] --> LK1["ἥψατο τοῦ κρασπέδου τοῦ ἱματίου<br/>hēpsato tou kraspedou tou himatiou<br/>'she touched the FRINGE of his garment'"]
-```
+[![A mantle, the himation, drawn spread out with a tassel, tsitsit, at each of its four corners, white cords with one of blue (Numbers 15:38). A woman reaches for one tassel from behind. Below, the three accounts. Mark 5:27: hēpsato tou himatiou autou, she touched his clothes, the garment, no fringe named. Matthew 9:20 and Luke 8:44: hēpsato tou kraspedou tou himatiou autou, she touched the fringe of his garment, kraspedon, the Septuagint's word for the tassels of Numbers 15:38. Mark uses the word himself at 6:56.](../assets/img/jesus/what-she-touched.svg)](../assets/img/jesus/what-she-touched.svg)
 
 Mark, the fullest account of the scene by a wide margin, is the one that does **not** mention the
 fringe. Matthew and Luke, both of whom compress the story, both keep it. The claim that "all three

@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Leviticus 16:1-34; Leviticus 23:26-32; Hebrews 9:6-28"
 bible_references: ["Leviticus 16:1-34", "Leviticus 23:26-32", "Leviticus 25:9", "Leviticus 10:1-2", "Acts 27:9", "Psalm 103:12", "Isaiah 53:6", "Hebrews 4:16", "Hebrews 7:26-27", "Hebrews 9:5", "Hebrews 9:6-14", "Hebrews 9:24-28", "Hebrews 10:11-22", "Hebrews 13:11-13", "Matthew 27:51", "Romans 3:23-26", "1 John 2:2", "Zechariah 12:10", "Zechariah 13:1", "Romans 11:25-27", "John 19:37", "Revelation 1:7", "Jeremiah 31:34"]
 date_created: 2026-10-02
-date_modified: 2026-10-31
+date_modified: 2026-11-30
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -151,23 +151,7 @@ The ritual moved inward and then out again:
 Hebrews reads the same day in Christ. The Leviticus column follows the order of the day; the
 Hebrews column pairs each step with the verse that answers it (Hebrews 7:26; 9:12, 26, 28; 13:12):
 
-```mermaid
-flowchart TD
-    subgraph lev["Leviticus 16 · once a year"]
-      direction TB
-      L1["The high priest's bull<br/>for his own sin"] --> L2["The LORD's goat<br/>blood on the mercy seat"]
-      L2 --> L3["The live goat<br/>carries the sins away"]
-      L3 --> L4["He comes out<br/>to the waiting people"]
-      L4 --> L5["Bodies burned<br/>outside the camp"]
-    end
-    subgraph heb["Hebrews · once for all"]
-      direction TB
-      H1["A high priest<br/>holy and without sin"] ~~~ H2["His own blood<br/>in heaven itself"]
-      H2 ~~~ H3["Sin put away<br/>by His sacrifice"]
-      H3 ~~~ H4["He will appear<br/>a second time"]
-      H4 ~~~ H5["He suffered<br/>outside the gate"]
-    end
-```
+[![Five steps of the Day of Atonement, in order, each paired with the verse in Hebrews that answers it. A bull for the high priest's own sin (Leviticus 16:6) and a high priest holy, with no need to offer for his own sins (Hebrews 7:26-27). The LORD's goat's blood on the mercy seat (16:15) and His own blood in heaven itself (9:12, 24). The live goat bearing the iniquities away (16:20-22) and sin put away by His sacrifice (9:26). The priest coming out (16:17-18) and Christ appearing a second time (9:28). The bodies burned outside the camp (16:27) and Jesus suffering outside the gate (13:12). The day came once a year (16:34); His offering was once for all (9:12; 10:10).](../assets/img/feasts/once-a-year-once-for-all.svg)](../assets/img/feasts/once-a-year-once-for-all.svg)
 
 ## The two goats
 

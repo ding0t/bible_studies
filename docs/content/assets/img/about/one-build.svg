@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 973" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t d">
+<title id="t">One build</title>
+<desc id="d">Study markdown carries title, category, zadok_year and gregorian_year. build-events.js scans that frontmatter into events.json, which with the genealogy JSON files feeds the esbuild bundles; they are written into docs/content/assets/js as ordinary site assets. mkdocs build takes the markdown and those assets together, so every page and both tools come from one build, and the site is deployed to Cloudflare Workers. A dashed note recalls the two builds before August 2026.</desc>
+<rect width="720" height="973" fill="#faf6ec"/>
+<rect x="8" y="8" width="704" height="957" fill="none" stroke="#3b2f1e" stroke-width="2.5"/>
+<rect x="14" y="14" width="692" height="945" fill="none" stroke="#3b2f1e" stroke-width="0.8"/>
+<text x="360.0" y="50.0" font-size="26" fill="#3b2f1e" text-anchor="middle" font-weight="bold" letter-spacing="2">ONE BUILD</text>
+<text x="360.0" y="78.0" font-size="15" fill="#6b5a3e" text-anchor="middle" font-style="italic">How a study becomes a page, and the timeline reads it</text>
+<path d="M210.0 92 H510.0" stroke="#3b2f1e" stroke-width="0.8"/>
+<circle cx="360.0" cy="92" r="3" fill="#3b2f1e"/>
+<rect x="40.0" y="112.0" width="300.0" height="71.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(69.0 147.5) scale(0.792)"><path d="M20 -22 C6 -18 -6 -4 -12 16 L-14 22" fill="none" stroke="#3b2f1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 -22 C18 -6 6 6 -10 10" fill="#f6ecd0" stroke="#3b2f1e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M-4 0 L8 -12" fill="none" stroke="#3b2f1e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="96.0" y="136.8" font-size="15" fill="#3b2f1e" font-weight="bold">Study markdown</text>
+<text x="96.0" y="153.5" font-size="13" fill="#6b5a3e">title, category, zadok_year,</text>
+<text x="96.0" y="169.5" font-size="13" fill="#6b5a3e">gregorian_year</text>
+<rect x="380.0" y="112.0" width="300.0" height="58.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(409.0 141.0) scale(0.792)"><ellipse cx="0" cy="-14" rx="18" ry="6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/><path d="M-18 -14 V14 C-18 20 18 20 18 14 V-14" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/><path d="M-18 0 C-18 6 18 6 18 0" fill="none" stroke="#3b2f1e" stroke-width="1.4"/><ellipse cx="0" cy="-14" rx="18" ry="6" fill="none" stroke="#3b2f1e" stroke-width="1.8"/></g>
+<text x="436.0" y="138.3" font-size="15" fill="#3b2f1e" font-weight="bold">Genealogy JSON files</text>
+<text x="436.0" y="155.0" font-size="13" fill="#6b5a3e">docs/data/genealogy/</text>
+<path d="M300.0 183.0 L300.0 273.0 L369.8 273.0" stroke="#3b2f1e" stroke-width="1.8" fill="none" stroke-linejoin="round"/>
+<path d="M377.0 273.0 L368.9 276.9 L368.9 269.1 Z" fill="#3b2f1e"/>
+<text x="308.0" y="209.0" font-size="12.5" fill="#6b5a3e" font-style="italic">build-events.js</text>
+<text x="308.0" y="225.0" font-size="12" fill="#6b5a3e" font-style="italic">scans the frontmatter</text>
+<rect x="380.0" y="253.0" width="300.0" height="71.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(407.0 288.5) scale(0.708)"><path d="M-15 -20 H8 L16 -12 V20 H-15 Z" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 -20 V-12 H16" fill="none" stroke="#3b2f1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M-9 -8 H10 M-9 -1 H10 M-9 6 H10 M-9 13 H4" stroke="#6b5a3e" stroke-width="1.4"/></g>
+<text x="432.0" y="277.8" font-size="15" fill="#3b2f1e" font-weight="bold">events.json</text>
+<text x="432.0" y="294.5" font-size="13" fill="#6b5a3e">the seam between the prose and the</text>
+<text x="432.0" y="310.5" font-size="13" fill="#6b5a3e">tools</text>
+<path d="M530.0 326.0 L530.0 346.8" stroke="#3b2f1e" stroke-width="1.8" fill="none"/>
+<path d="M530.0 354.0 L526.1 345.9 L533.9 345.9 Z" fill="#3b2f1e"/>
+<rect x="380.0" y="356.0" width="300.0" height="55.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(407.0 383.5) scale(0.708)"><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(0)"/><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(45)"/><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(90)"/><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(135)"/><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(180)"/><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(225)"/><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(270)"/><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(315)"/><circle r="15" fill="#6b5a3e"/><circle r="6" fill="#faf6ec"/></g>
+<text x="432.0" y="380.8" font-size="15" fill="#3b2f1e" font-weight="bold">esbuild bundles</text>
+<text x="432.0" y="397.5" font-size="13" fill="#6b5a3e">timeline.js and the other tools</text>
+<path d="M650.0 183.0 L650.0 201.0 L694.0 201.0 L694.0 383.5 L690.2 383.5" stroke="#3b2f1e" stroke-width="1.8" fill="none" stroke-linejoin="round"/>
+<path d="M683.0 383.5 L691.1 379.6 L691.1 387.4 Z" fill="#3b2f1e"/>
+<path d="M530.0 413.0 L530.0 449.8" stroke="#3b2f1e" stroke-width="1.8" fill="none"/>
+<path d="M530.0 457.0 L526.1 448.9 L533.9 448.9 Z" fill="#3b2f1e"/>
+<text x="520.0" y="433.0" font-size="12" fill="#6b5a3e" text-anchor="end" font-style="italic">written into</text>
+<text x="520.0" y="448.0" font-size="12" fill="#6b5a3e" text-anchor="end" font-style="italic">docs/content/assets/js</text>
+<rect x="380.0" y="459.0" width="300.0" height="55.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(407.0 486.5) scale(0.708)"><path d="M-15 -20 H8 L16 -12 V20 H-15 Z" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 -20 V-12 H16" fill="none" stroke="#3b2f1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M-9 -8 H10 M-9 -1 H10 M-9 6 H10 M-9 13 H4" stroke="#6b5a3e" stroke-width="1.4"/></g>
+<text x="432.0" y="483.8" font-size="15" fill="#3b2f1e" font-weight="bold">Tool bundles</text>
+<text x="432.0" y="500.5" font-size="13" fill="#6b5a3e">ordinary site assets</text>
+<path d="M530.0 514.0 L530.0 538.0 L400.0 538.0 L400.0 553.8" stroke="#3b2f1e" stroke-width="1.8" fill="none" stroke-linejoin="round"/>
+<path d="M400.0 561.0 L396.1 552.9 L403.9 552.9 Z" fill="#3b2f1e"/>
+<rect x="160.0" y="564.0" width="400.0" height="73.0" rx="5" fill="#f6ecd0" stroke="#a67c3d" stroke-width="2"/>
+<g transform="translate(190.0 600.5) scale(0.833)"><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(0)"/><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(45)"/><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(90)"/><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(135)"/><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(180)"/><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(225)"/><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(270)"/><rect x="-3.5" y="-21" width="7" height="8" rx="1" fill="#6b5a3e" transform="rotate(315)"/><circle r="15" fill="#6b5a3e"/><circle r="6" fill="#faf6ec"/></g>
+<text x="218.0" y="588.8" font-size="15" fill="#3b2f1e" font-weight="bold">mkdocs build</text>
+<text x="218.0" y="606.3" font-size="13.5" fill="#3b2f1e">every page, both tools included: one idea of</text>
+<text x="218.0" y="623.3" font-size="13.5" fill="#3b2f1e">where the site root is</text>
+<path d="M80.0 183.0 L80.0 600.5 L149.8 600.5" stroke="#3b2f1e" stroke-width="1.8" fill="none" stroke-linejoin="round"/>
+<path d="M157.0 600.5 L148.9 604.4 L148.9 596.6 Z" fill="#3b2f1e"/>
+<text x="88.0" y="556.0" font-size="12" fill="#6b5a3e" font-style="italic">mkdocs build</text>
+<path d="M360.0 639.0 L360.0 655.8" stroke="#3b2f1e" stroke-width="1.8" fill="none"/>
+<path d="M360.0 663.0 L356.1 654.9 L363.9 654.9 Z" fill="#3b2f1e"/>
+<rect x="160.0" y="665.0" width="400.0" height="60.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(190.0 695.0) scale(0.833)"><rect x="-22" y="-18" width="44" height="36" rx="3" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M-22 -10 H22" fill="none" stroke="#3b2f1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-17" cy="-14" r="1.4" fill="#8b1e1e"/><circle cx="-12" cy="-14" r="1.4" fill="#e8c46a"/><path d="M-15 -2 H15 M-15 5 H9 M-15 12 H12" stroke="#6b5a3e" stroke-width="1.4"/></g>
+<text x="218.0" y="692.3" font-size="15" fill="#3b2f1e" font-weight="bold">the site</text>
+<text x="218.0" y="709.0" font-size="13" fill="#6b5a3e">served at the root of the-way.lewy.au</text>
+<path d="M360.0 727.0 L360.0 743.8" stroke="#3b2f1e" stroke-width="1.8" fill="none"/>
+<path d="M360.0 751.0 L356.1 742.9 L363.9 742.9 Z" fill="#3b2f1e"/>
+<rect x="160.0" y="753.0" width="400.0" height="60.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(190.0 783.0) scale(0.833)"><g fill="#e3e9f2" stroke="#2f4f7f" stroke-width="1.6"><circle cx="-10" cy="2" r="9"/><circle cx="2" cy="-6" r="12"/><circle cx="14" cy="3" r="8"/></g><rect x="-11" y="0" width="26" height="11" fill="#e3e9f2"/><path d="M-19 11 H22" stroke="#2f4f7f" stroke-width="1.6"/></g>
+<text x="218.0" y="780.3" font-size="15" fill="#3b2f1e" font-weight="bold">Cloudflare Workers</text>
+<text x="218.0" y="797.0" font-size="13" fill="#6b5a3e">deployed on every push to main</text>
+<rect x="60.0" y="843.0" width="600.0" height="90.0" rx="5" fill="#fffdf7" stroke="#6b5a3e" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="70.0" y="867.8" font-size="15" fill="#3b2f1e" font-weight="bold">Before August 2026: two builds</text>
+<text x="70.0" y="885.3" font-size="13.5" fill="#3b2f1e">The tools were a separate Astro project stitched into mkdocs' output, with its own</text>
+<text x="70.0" y="902.3" font-size="13.5" fill="#3b2f1e">idea of the site root. When the site moved to its own domain every tool asset 404'd</text>
+<text x="70.0" y="919.3" font-size="13.5" fill="#3b2f1e">silently.</text>
+<text x="696.0" y="951.0" font-size="11" fill="#6b5a3e" text-anchor="end" font-style="italic">After the manner of Clarence Larkin · the-way.lewy.au</text>
+</svg>

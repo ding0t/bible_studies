@@ -5,7 +5,7 @@ description: "Set up the same open-data Bible workbench and AI agent this site i
 tags: ["getting-started", "study-method", "ai", "data"]
 draft: false
 date_created: 2026-10-19
-date_modified: 2026-11-23
+date_modified: 2026-11-30
 ai_provider_models:
   - anthropic/claude-opus-5.5
   - anthropic/claude-sonnet-5.5
@@ -38,12 +38,7 @@ without the workbench? [Guiding AI in Bible Study](guiding-ai-in-bible-study.md)
 
 The workbench comes in layers, each one optional, and each layer is a separate set of files with its own licence.
 
-```mermaid
-flowchart LR
-    A["Level 0<br/>Read the site"] --> B["Level 1<br/>Open data + agent"]
-    B --> C["Level 2<br/>+ restricted data"]
-    C --> D["Level 3<br/>+ commercial sources"]
-```
+[![Four levels drawn as steps. Level 0: read the site, with the verse and word pop-ups; free. Level 1: the open submodules and an agent, for word studies, cross-references, 33 English versions, the Septuagint and the church fathers; open tier, free. Level 2: the restricted submodules, for the Dead Sea Scrolls, the Byzantine and Textus Receptus Greek and the Samaritan Pentateuch; restricted, non-commercial, free. Level 3: commercial Bibles and commentaries, for the ESV, translators' footnotes and study-Bible notes; quotation-only, your purchases.](../assets/img/resources/choose-your-depth.svg)](../assets/img/resources/choose-your-depth.svg)
 
 | Level | You add | Licence tier | Cost | What you can do |
 |---|---|---|---|---|

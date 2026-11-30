@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 692" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t d">
+<title id="t">How many have ever lived</title>
+<desc id="d">Two stacked columns of cumulative births in billions. The Population Reference Bureau's 190,000-year model totals about 118 billion; the biblical model of 5,985 years about 73 billion. By era: Before AD 1 55 against 10.4; AD 1-1200 26.6 against 26.6; 1200-1750 16 against 16; 1750-1900 7 against 7; 1900-2026 13.1 against 13.1. The two agree from AD 1 by construction; only the block before AD 1 differs, by 45 billion.</desc>
+<rect width="720" height="692" fill="#faf6ec"/>
+<rect x="8" y="8" width="704" height="676" fill="none" stroke="#3b2f1e" stroke-width="2.5"/>
+<rect x="14" y="14" width="692" height="664" fill="none" stroke="#3b2f1e" stroke-width="0.8"/>
+<text x="360.0" y="50.0" font-size="26" fill="#3b2f1e" text-anchor="middle" font-weight="bold" letter-spacing="2">HOW MANY HAVE EVER LIVED?</text>
+<text x="360.0" y="78.0" font-size="15" fill="#6b5a3e" text-anchor="middle" font-style="italic">Cumulative births, billions: deep time against the biblical span</text>
+<path d="M210.0 92 H510.0" stroke="#3b2f1e" stroke-width="0.8"/>
+<circle cx="360.0" cy="92" r="3" fill="#3b2f1e"/>
+<path d="M100 548.0 H660" stroke="#6b5a3e" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="92.0" y="552.0" font-size="11" fill="#6b5a3e" text-anchor="end">0</text>
+<path d="M100 464.0 H660" stroke="#6b5a3e" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="92.0" y="468.0" font-size="11" fill="#6b5a3e" text-anchor="end">25</text>
+<path d="M100 380.0 H660" stroke="#6b5a3e" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="92.0" y="384.0" font-size="11" fill="#6b5a3e" text-anchor="end">50</text>
+<path d="M100 296.0 H660" stroke="#6b5a3e" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="92.0" y="300.0" font-size="11" fill="#6b5a3e" text-anchor="end">75</text>
+<path d="M100 212.0 H660" stroke="#6b5a3e" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="92.0" y="216.0" font-size="11" fill="#6b5a3e" text-anchor="end">100</text>
+<path d="M100 128.0 H660" stroke="#6b5a3e" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="92.0" y="132.0" font-size="11" fill="#6b5a3e" text-anchor="end">125</text>
+<rect x="150" y="363.2" width="150" height="184.8" fill="#c9b994" stroke="#3b2f1e" stroke-width="1"/>
+<text x="225.0" y="460.6" font-size="13" fill="#3b2f1e" text-anchor="middle" font-weight="bold">55</text>
+<rect x="150" y="273.8" width="150" height="89.4" fill="#e3e9f2" stroke="#3b2f1e" stroke-width="1"/>
+<text x="225.0" y="323.5" font-size="13" fill="#3b2f1e" text-anchor="middle" font-weight="bold">26.6</text>
+<rect x="150" y="220.1" width="150" height="53.8" fill="#e4ece1" stroke="#3b2f1e" stroke-width="1"/>
+<text x="225.0" y="251.9" font-size="13" fill="#3b2f1e" text-anchor="middle" font-weight="bold">16</text>
+<rect x="150" y="196.5" width="150" height="23.5" fill="#f6ecd0" stroke="#3b2f1e" stroke-width="1"/>
+<text x="225.0" y="213.3" font-size="13" fill="#3b2f1e" text-anchor="middle" font-weight="bold">7</text>
+<rect x="150" y="152.5" width="150" height="44.0" fill="#f1dcd4" stroke="#3b2f1e" stroke-width="1"/>
+<text x="225.0" y="179.5" font-size="13" fill="#3b2f1e" text-anchor="middle" font-weight="bold">13.1</text>
+<text x="225.0" y="126.5" font-size="16" fill="#3b2f1e" text-anchor="middle" font-weight="bold">~118 billion</text>
+<text x="225.0" y="142.5" font-size="12" fill="#6b5a3e" text-anchor="middle" font-style="italic">7.0% alive today</text>
+<text x="225.0" y="568.0" font-size="14" fill="#3b2f1e" text-anchor="middle" font-weight="bold">PRB</text>
+<text x="225.0" y="584.0" font-size="12" fill="#6b5a3e" text-anchor="middle" font-style="italic">190,000 years</text>
+<rect x="420" y="513.1" width="150" height="34.9" fill="#c9b994" stroke="#3b2f1e" stroke-width="1"/>
+<text x="495.0" y="535.5" font-size="13" fill="#3b2f1e" text-anchor="middle" font-weight="bold">10.4</text>
+<rect x="420" y="423.7" width="150" height="89.4" fill="#e3e9f2" stroke="#3b2f1e" stroke-width="1"/>
+<text x="495.0" y="473.4" font-size="13" fill="#3b2f1e" text-anchor="middle" font-weight="bold">26.6</text>
+<rect x="420" y="369.9" width="150" height="53.8" fill="#e4ece1" stroke="#3b2f1e" stroke-width="1"/>
+<text x="495.0" y="401.8" font-size="13" fill="#3b2f1e" text-anchor="middle" font-weight="bold">16</text>
+<rect x="420" y="346.4" width="150" height="23.5" fill="#f6ecd0" stroke="#3b2f1e" stroke-width="1"/>
+<text x="495.0" y="363.2" font-size="13" fill="#3b2f1e" text-anchor="middle" font-weight="bold">7</text>
+<rect x="420" y="302.4" width="150" height="44.0" fill="#f1dcd4" stroke="#3b2f1e" stroke-width="1"/>
+<text x="495.0" y="329.4" font-size="13" fill="#3b2f1e" text-anchor="middle" font-weight="bold">13.1</text>
+<text x="495.0" y="276.4" font-size="16" fill="#3b2f1e" text-anchor="middle" font-weight="bold">~73 billion</text>
+<text x="495.0" y="292.4" font-size="12" fill="#6b5a3e" text-anchor="middle" font-style="italic">11.2% alive today</text>
+<text x="495.0" y="568.0" font-size="14" fill="#3b2f1e" text-anchor="middle" font-weight="bold">Biblical model</text>
+<text x="495.0" y="584.0" font-size="12" fill="#6b5a3e" text-anchor="middle" font-style="italic">5,985 years</text>
+<rect x="330" y="524" width="14" height="14" fill="#c9b994" stroke="#3b2f1e" stroke-width="0.8"/>
+<text x="350.0" y="535.5" font-size="11.5" fill="#3b2f1e">Before AD 1</text>
+<rect x="330" y="500" width="14" height="14" fill="#e3e9f2" stroke="#3b2f1e" stroke-width="0.8"/>
+<text x="350.0" y="511.5" font-size="11.5" fill="#3b2f1e">AD 1-1200</text>
+<rect x="330" y="476" width="14" height="14" fill="#e4ece1" stroke="#3b2f1e" stroke-width="0.8"/>
+<text x="350.0" y="487.5" font-size="11.5" fill="#3b2f1e">1200-1750</text>
+<rect x="330" y="452" width="14" height="14" fill="#f6ecd0" stroke="#3b2f1e" stroke-width="0.8"/>
+<text x="350.0" y="463.5" font-size="11.5" fill="#3b2f1e">1750-1900</text>
+<rect x="330" y="428" width="14" height="14" fill="#f1dcd4" stroke="#3b2f1e" stroke-width="0.8"/>
+<text x="350.0" y="439.5" font-size="11.5" fill="#3b2f1e">1900-2026</text>
+<path d="M304 363.2 H416" stroke="#8b1e1e" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="360.0" y="620.5" font-size="13" fill="#6b5a3e" text-anchor="middle">Only the pre-Christian block differs, by 45 billion births. Compressing 190,000 years to 5,985</text>
+<text x="360.0" y="636.5" font-size="13" fill="#6b5a3e" text-anchor="middle">removes a third of all births, not 99%: births are made by population, not by duration.</text>
+<text x="696.0" y="670.0" font-size="11" fill="#6b5a3e" text-anchor="end" font-style="italic">After the manner of Clarence Larkin · the-way.lewy.au</text>
+</svg>

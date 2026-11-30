@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 496" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t d">
+<title id="t">How long is the elastic zone</title>
+<desc id="d">Years from creation to Abraham's birth in each manuscript tradition, drawn as stretched springs on one scale: Masoretic 2,008 years, from 3959 BC; Samaritan 2,249 years, from 4200 BC; Septuagint 3,474 years, from 5425 BC. Every bar ends at Abraham in 1951 BC.</desc>
+<rect width="720" height="496" fill="#faf6ec"/>
+<rect x="8" y="8" width="704" height="480" fill="none" stroke="#3b2f1e" stroke-width="2.5"/>
+<rect x="14" y="14" width="692" height="468" fill="none" stroke="#3b2f1e" stroke-width="0.8"/>
+<text x="360.0" y="50.0" font-size="26" fill="#3b2f1e" text-anchor="middle" font-weight="bold" letter-spacing="2">HOW LONG IS THE ELASTIC ZONE?</text>
+<text x="360.0" y="78.0" font-size="15" fill="#6b5a3e" text-anchor="middle" font-style="italic">Creation to Abraham's birth, in years, by manuscript</text>
+<path d="M210.0 92 H510.0" stroke="#3b2f1e" stroke-width="0.8"/>
+<circle cx="360.0" cy="92" r="3" fill="#3b2f1e"/>
+<path d="M150.0 118 V352" stroke="#6b5a3e" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="150.0" y="368.0" font-size="11.5" fill="#6b5a3e" text-anchor="middle">0</text>
+<path d="M218.6 118 V352" stroke="#6b5a3e" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="218.6" y="368.0" font-size="11.5" fill="#6b5a3e" text-anchor="middle">500</text>
+<path d="M287.1 118 V352" stroke="#6b5a3e" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="287.1" y="368.0" font-size="11.5" fill="#6b5a3e" text-anchor="middle">1,000</text>
+<path d="M355.7 118 V352" stroke="#6b5a3e" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="355.7" y="368.0" font-size="11.5" fill="#6b5a3e" text-anchor="middle">1,500</text>
+<path d="M424.3 118 V352" stroke="#6b5a3e" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="424.3" y="368.0" font-size="11.5" fill="#6b5a3e" text-anchor="middle">2,000</text>
+<path d="M492.9 118 V352" stroke="#6b5a3e" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="492.9" y="368.0" font-size="11.5" fill="#6b5a3e" text-anchor="middle">2,500</text>
+<path d="M561.4 118 V352" stroke="#6b5a3e" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="561.4" y="368.0" font-size="11.5" fill="#6b5a3e" text-anchor="middle">3,000</text>
+<path d="M630.0 118 V352" stroke="#6b5a3e" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="630.0" y="368.0" font-size="11.5" fill="#6b5a3e" text-anchor="middle">3,500</text>
+<text x="138.0" y="146.0" font-size="14" fill="#3b2f1e" text-anchor="end" font-weight="bold">Masoretic</text>
+<text x="138.0" y="162.0" font-size="11.5" fill="#6b5a3e" text-anchor="end" font-style="italic">from 3959 BC</text>
+<rect x="150" y="124" width="275.4" height="46" rx="4" fill="#efe4d0" stroke="#7a5a36" stroke-width="1.4"/>
+<path d="M156.0 147.0 L163.3 134.0 L177.9 160.0 L192.6 134.0 L207.2 160.0 L221.8 134.0 L236.5 160.0 L251.1 134.0 L265.7 160.0 L280.4 134.0 L295.0 160.0 L309.6 134.0 L324.3 160.0 L338.9 134.0 L353.5 160.0 L368.2 134.0 L382.8 160.0 L397.4 134.0 L412.1 160.0 L419.4 147.0" fill="none" stroke="#7a5a36" stroke-width="1.6"/>
+<text x="433.4" y="153.0" font-size="15" fill="#3b2f1e" font-weight="bold">2,008</text>
+<text x="138.0" y="222.0" font-size="14" fill="#3b2f1e" text-anchor="end" font-weight="bold">Samaritan</text>
+<text x="138.0" y="238.0" font-size="11.5" fill="#6b5a3e" text-anchor="end" font-style="italic">from 4200 BC</text>
+<rect x="150" y="200" width="308.4" height="46" rx="4" fill="#efe4d0" stroke="#7a5a36" stroke-width="1.4"/>
+<path d="M156.0 223.0 L163.1 210.0 L177.2 236.0 L191.3 210.0 L205.4 236.0 L219.5 210.0 L233.6 236.0 L247.8 210.0 L261.9 236.0 L276.0 210.0 L290.1 236.0 L304.2 210.0 L318.3 236.0 L332.4 210.0 L346.6 236.0 L360.7 210.0 L374.8 236.0 L388.9 210.0 L403.0 236.0 L417.1 210.0 L431.3 236.0 L445.4 210.0 L452.4 223.0" fill="none" stroke="#7a5a36" stroke-width="1.6"/>
+<text x="466.4" y="229.0" font-size="15" fill="#3b2f1e" font-weight="bold">2,249</text>
+<text x="138.0" y="298.0" font-size="14" fill="#3b2f1e" text-anchor="end" font-weight="bold">Septuagint</text>
+<text x="138.0" y="314.0" font-size="11.5" fill="#6b5a3e" text-anchor="end" font-style="italic">from 5425 BC</text>
+<rect x="150" y="276" width="476.4" height="46" rx="4" fill="#efe4d0" stroke="#7a5a36" stroke-width="1.4"/>
+<path d="M156.0 299.0 L163.0 286.0 L177.1 312.0 L191.2 286.0 L205.3 312.0 L219.3 286.0 L233.4 312.0 L247.5 286.0 L261.6 312.0 L275.6 286.0 L289.7 312.0 L303.8 286.0 L317.8 312.0 L331.9 286.0 L346.0 312.0 L360.1 286.0 L374.1 312.0 L388.2 286.0 L402.3 312.0 L416.4 286.0 L430.4 312.0 L444.5 286.0 L458.6 312.0 L472.7 286.0 L486.7 312.0 L500.8 286.0 L514.9 312.0 L529.0 286.0 L543.0 312.0 L557.1 286.0 L571.2 312.0 L585.2 286.0 L599.3 312.0 L613.4 286.0 L620.4 299.0" fill="none" stroke="#7a5a36" stroke-width="1.6"/>
+<text x="634.4" y="305.0" font-size="15" fill="#3b2f1e" font-weight="bold">3,474</text>
+<text x="360.0" y="408.5" font-size="13" fill="#6b5a3e" text-anchor="middle">Every bar ends at Abraham, 1951 BC. The Septuagint's chain is 1.54 times the Samaritan's and</text>
+<text x="360.0" y="424.5" font-size="13" fill="#6b5a3e" text-anchor="middle">1.73 times the Masoretic's. Which preserves the older figures is a text-critical question, not</text>
+<text x="360.0" y="440.5" font-size="13" fill="#6b5a3e" text-anchor="middle">an arithmetical one.</text>
+<text x="696.0" y="474.0" font-size="11" fill="#6b5a3e" text-anchor="end" font-style="italic">After the manner of Clarence Larkin · the-way.lewy.au</text>
+</svg>

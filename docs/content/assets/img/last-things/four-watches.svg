@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 760" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t d">
+<title id="t">The four watches, named and fulfilled</title>
+<desc id="d">Mark 13:35 names the four watches of the night: evening (opse), midnight (mesonyktion), cockcrow (alektorophōnia) and morning (prōi). Mark's own narrative then walks through all four in order. Evening: he came with the twelve, and a betrayer at the table (14:17-18). Midnight, dashed because Mark gives Gethsemane no hour: he found them sleeping (14:37). Cockcrow: the rooster crowed a second time, and Peter had denied him three times (14:72). Morning: they bound Jesus and delivered him over to Pilate (15:1). The plate closes on Mark 13:36-37: lest he find you asleep; stay awake.</desc>
+<rect width="720" height="760" fill="#faf6ec"/>
+<rect x="8" y="8" width="704" height="744" fill="none" stroke="#3b2f1e" stroke-width="2.5"/>
+<rect x="14" y="14" width="692" height="732" fill="none" stroke="#3b2f1e" stroke-width="0.8"/>
+<text x="360.0" y="50.0" font-size="26" fill="#3b2f1e" text-anchor="middle" font-weight="bold" letter-spacing="2">THE FOUR WATCHES</text>
+<text x="360.0" y="78.0" font-size="15" fill="#6b5a3e" text-anchor="middle" font-style="italic">Named in Mark 13:35, walked through in Mark 14-15</text>
+<path d="M210.0 92 H510.0" stroke="#3b2f1e" stroke-width="0.8"/>
+<circle cx="360.0" cy="92" r="3" fill="#3b2f1e"/>
+<defs><linearGradient id="fw-sky" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e8b27a"/><stop offset="0.22" stop-color="#6a5a7a"/><stop offset="0.45" stop-color="#2c3550"/><stop offset="0.7" stop-color="#3c4566"/><stop offset="0.9" stop-color="#c8a27a"/><stop offset="1" stop-color="#f0d08a"/></linearGradient></defs>
+<rect x="28" y="112" width="664" height="120" rx="6" fill="url(#fw-sky)"/>
+<path d="M28 214 Q360.0 202 692 216 V232 H28 Z" fill="#3a3326" opacity="0.85"/>
+<text x="108.0" y="136.0" font-size="14" fill="#3b2f1e" text-anchor="middle" font-weight="bold" letter-spacing="1.5">EVENING</text>
+<text x="108.0" y="154.0" font-size="13" fill="#3b2f1e" text-anchor="middle">ὀψέ</text>
+<text x="108.0" y="170.0" font-size="12" fill="#3b2f1e" text-anchor="middle" font-style="italic">opse</text>
+<circle cx="108.0" cy="210" r="20" fill="#e8742a" opacity="0.9"/>
+<path d="M192.0 118 V226" stroke="#faf6ec" stroke-width="0.8" stroke-dasharray="3 4" opacity="0.7"/>
+<text x="276.0" y="136.0" font-size="14" fill="#faf6ec" text-anchor="middle" font-weight="bold" letter-spacing="1.5">MIDNIGHT</text>
+<text x="276.0" y="154.0" font-size="13" fill="#faf6ec" text-anchor="middle">μεσονύκτιον</text>
+<text x="276.0" y="170.0" font-size="12" fill="#faf6ec" text-anchor="middle" font-style="italic">mesonyktion</text>
+<circle cx="276.0" cy="194" r="12" fill="#f6ecd0"/>
+<path d="M360.0 118 V226" stroke="#faf6ec" stroke-width="0.8" stroke-dasharray="3 4" opacity="0.7"/>
+<text x="444.0" y="136.0" font-size="14" fill="#faf6ec" text-anchor="middle" font-weight="bold" letter-spacing="1.5">COCKCROW</text>
+<text x="444.0" y="154.0" font-size="13" fill="#faf6ec" text-anchor="middle">ἀλεκτοροφωνία</text>
+<text x="444.0" y="170.0" font-size="12" fill="#faf6ec" text-anchor="middle" font-style="italic">alektorophōnia</text>
+<circle cx="404.0" cy="184" r="1.3" fill="#fff"/>
+<circle cx="432.0" cy="196" r="1.3" fill="#fff"/>
+<circle cx="462.0" cy="182" r="1.3" fill="#fff"/>
+<circle cx="488.0" cy="198" r="1.3" fill="#fff"/>
+<circle cx="414.0" cy="206" r="1.3" fill="#fff"/>
+<circle cx="474.0" cy="208" r="1.3" fill="#fff"/>
+<path d="M528.0 118 V226" stroke="#faf6ec" stroke-width="0.8" stroke-dasharray="3 4" opacity="0.7"/>
+<text x="612.0" y="136.0" font-size="14" fill="#3b2f1e" text-anchor="middle" font-weight="bold" letter-spacing="1.5">MORNING</text>
+<text x="612.0" y="154.0" font-size="13" fill="#3b2f1e" text-anchor="middle">πρωΐ</text>
+<text x="612.0" y="170.0" font-size="12" fill="#3b2f1e" text-anchor="middle" font-style="italic">prōi</text>
+<path d="M586.0 216 A26 26 0 0 1 638.0 216 Z" fill="#e8c46a"/>
+<path d="M583.0 208.2 L571.4 205.1" stroke="#e8c46a" stroke-width="2"/>
+<path d="M589.0 196.7 L579.8 189.0" stroke="#e8c46a" stroke-width="2"/>
+<path d="M599.3 188.8 L594.3 177.9" stroke="#e8c46a" stroke-width="2"/>
+<path d="M612.0 186.0 L612.0 174.0" stroke="#e8c46a" stroke-width="2"/>
+<path d="M624.7 188.8 L629.7 177.9" stroke="#e8c46a" stroke-width="2"/>
+<path d="M635.0 196.7 L644.2 189.0" stroke="#e8c46a" stroke-width="2"/>
+<path d="M641.0 208.2 L652.6 205.1" stroke="#e8c46a" stroke-width="2"/>
+<text x="360.0" y="254.0" font-size="14" fill="#3b2f1e" text-anchor="middle" font-style="italic">“in the evening, or at midnight, or when the rooster crows, or in the morning”</text>
+<text x="360.0" y="272.0" font-size="12.5" fill="#6b5a3e" text-anchor="middle" font-style="italic">Mark 13:35, ESV: the four watches of the Roman night</text>
+<path d="M108.0 290.0 L108.0 304.8" stroke="#3b2f1e" stroke-width="1.8" fill="none"/>
+<path d="M108.0 312.0 L104.1 303.9 L111.9 303.9 Z" fill="#3b2f1e"/>
+<path d="M276.0 290.0 L276.0 304.8" stroke="#3b2f1e" stroke-width="1.8" fill="none"/>
+<path d="M276.0 312.0 L272.1 303.9 L279.9 303.9 Z" fill="#3b2f1e"/>
+<path d="M444.0 290.0 L444.0 304.8" stroke="#3b2f1e" stroke-width="1.8" fill="none"/>
+<path d="M444.0 312.0 L440.1 303.9 L447.9 303.9 Z" fill="#3b2f1e"/>
+<path d="M612.0 290.0 L612.0 304.8" stroke="#3b2f1e" stroke-width="1.8" fill="none"/>
+<path d="M612.0 312.0 L608.1 303.9 L615.9 303.9 Z" fill="#3b2f1e"/>
+<rect x="28.0" y="320" width="160.0" height="220" rx="6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(108.0 354.0) scale(1.083)"><path d="M-24 6 H24" stroke="#8a6440" stroke-width="4"/><path d="M-18 6 V20 M18 6 V20" stroke="#8a6440" stroke-width="3"/><path d="M-15 -12 H-3 Q-3 -4 -8 -3 V2 H-5 V4 H-13 V2 H-10 V-3 Q-15 -4 -15 -12 Z" fill="#e8c46a" stroke="#a67c3d" stroke-width="1"/><ellipse cx="11" cy="2" rx="9" ry="3" fill="#e9cf98" stroke="#8a6440" stroke-width="1"/></g>
+<text x="37.0" y="409.8" font-size="15" fill="#3b2f1e" font-weight="bold">Mark 14:17</text>
+<text x="37.0" y="427.3" font-size="13.5" fill="#3b2f1e" font-style="italic">“And when it was</text>
+<text x="37.0" y="444.3" font-size="13.5" fill="#3b2f1e" font-style="italic">evening, he came with</text>
+<text x="37.0" y="461.3" font-size="13.5" fill="#3b2f1e" font-style="italic">the twelve.”</text>
+<text x="37.0" y="477.5" font-size="13" fill="#6b5a3e">ὀψίας (opsias). The</text>
+<text x="37.0" y="493.5" font-size="13" fill="#6b5a3e">supper, and a</text>
+<text x="37.0" y="509.5" font-size="13" fill="#6b5a3e">betrayer at the table</text>
+<text x="37.0" y="525.5" font-size="13" fill="#6b5a3e">(14:18).</text>
+<rect x="196.0" y="320" width="160.0" height="220" rx="6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4" stroke-dasharray="5 4"/>
+<g transform="translate(276.0 354.0) scale(1.083)"><path d="M-2 22 Q-4 10 0 2 Q-6 -2 -8 -8 M0 2 Q6 -2 8 -10" fill="none" stroke="#8a6440" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><g fill="#5e7d3a" opacity="0.9"><ellipse cx="-10" cy="-10" rx="10" ry="7"/><ellipse cx="8" cy="-14" rx="11" ry="8"/><ellipse cx="-1" cy="-20" rx="10" ry="6"/></g><g fill="#3f5a2a"><circle cx="-12" cy="-8" r="1.4"/><circle cx="6" cy="-12" r="1.4"/><circle cx="12" cy="-16" r="1.4"/></g></g>
+<text x="205.0" y="409.8" font-size="15" fill="#3b2f1e" font-weight="bold">Mark 14:32-41</text>
+<text x="205.0" y="427.3" font-size="13.5" fill="#3b2f1e" font-style="italic">“And he came and</text>
+<text x="205.0" y="444.3" font-size="13.5" fill="#3b2f1e" font-style="italic">found them sleeping”</text>
+<text x="205.0" y="460.5" font-size="13" fill="#6b5a3e">Gethsemane, 14:37.</text>
+<text x="205.0" y="476.5" font-size="13" fill="#6b5a3e">Mark gives it no</text>
+<text x="205.0" y="492.5" font-size="13" fill="#6b5a3e">hour: placed here by</text>
+<text x="205.0" y="508.5" font-size="13" fill="#6b5a3e">its order.</text>
+<rect x="364.0" y="320" width="160.0" height="220" rx="6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(444.0 354.0) scale(1.083)"><g transform="scale(0.9) translate(-4 26)"><path d="M-2 -2 L-4 -12 M4 -2 L4 -12" stroke="#c9a040" stroke-width="2"/><path d="M-14 -24 Q-22 -34 -16 -46 Q-10 -36 -10 -30 Q-2 -14 12 -18 Q18 -22 16 -34 L20 -40 Q24 -42 24 -36 L26 -34 L22 -32 Q24 -22 18 -14 Q4 -6 -8 -12 Q-14 -16 -14 -24 Z" fill="#6b2c2c" stroke="#2a2016" stroke-width="1"/><path d="M19 -41 q1 -6 4 -4 q2 -4 3 1" fill="#c0392b"/><path d="M-16 -46 Q-26 -40 -22 -28 M-14 -42 Q-20 -30 -14 -24" fill="none" stroke="#2f4f3f" stroke-width="3"/></g></g>
+<text x="373.0" y="409.8" font-size="15" fill="#3b2f1e" font-weight="bold">Mark 14:72</text>
+<text x="373.0" y="427.3" font-size="13.5" fill="#3b2f1e" font-style="italic">“And immediately the</text>
+<text x="373.0" y="444.3" font-size="13.5" fill="#3b2f1e" font-style="italic">rooster crowed a</text>
+<text x="373.0" y="461.3" font-size="13.5" fill="#3b2f1e" font-style="italic">second time.”</text>
+<text x="373.0" y="477.5" font-size="13" fill="#6b5a3e">ἀλέκτωρ (alektōr).</text>
+<text x="373.0" y="493.5" font-size="13" fill="#6b5a3e">Peter has denied Him</text>
+<text x="373.0" y="509.5" font-size="13" fill="#6b5a3e">three times.</text>
+<rect x="532.0" y="320" width="160.0" height="220" rx="6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<g transform="translate(612.0 354.0) scale(1.083)"><path d="M-16 20 Q0 2 16 -6 M16 20 Q0 2 -16 -6" fill="none" stroke="#a67c3d" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="-20" y="-12" width="40" height="7" rx="2" fill="#8b1e1e" stroke="#3b2f1e" stroke-width="1.2"/><path d="M-20 20 H-12 M12 20 H20" stroke="#3b2f1e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M-22 -16 H22" stroke="#a67c3d" stroke-width="1.6" opacity="0"/></g>
+<text x="541.0" y="409.8" font-size="15" fill="#3b2f1e" font-weight="bold">Mark 15:1</text>
+<text x="541.0" y="427.3" font-size="13.5" fill="#3b2f1e" font-style="italic">“And as soon as it</text>
+<text x="541.0" y="444.3" font-size="13.5" fill="#3b2f1e" font-style="italic">was morning … they</text>
+<text x="541.0" y="461.3" font-size="13.5" fill="#3b2f1e" font-style="italic">bound Jesus and …</text>
+<text x="541.0" y="478.3" font-size="13.5" fill="#3b2f1e" font-style="italic">delivered him over to</text>
+<text x="541.0" y="495.3" font-size="13.5" fill="#3b2f1e" font-style="italic">Pilate.”</text>
+<text x="541.0" y="511.5" font-size="13" fill="#6b5a3e">πρωΐ (prōi), the</text>
+<text x="541.0" y="527.5" font-size="13" fill="#6b5a3e">watch's own word.</text>
+<rect x="130.0" y="568" width="34" height="18" rx="3" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="172.0" y="582.0" font-size="13" fill="#3b2f1e">The text names the hour</text>
+<rect x="353.5" y="568" width="34" height="18" rx="3" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="395.5" y="582.0" font-size="13" fill="#3b2f1e">Placed by its order alone</text>
+<text x="360.0" y="620.0" font-size="15" fill="#3b2f1e" text-anchor="middle" font-style="italic">“lest he come suddenly and find you asleep”</text>
+<text x="360.0" y="641.0" font-size="12.5" fill="#6b5a3e" text-anchor="middle" font-style="italic">Mark 13:36, ESV</text>
+<path d="M210.0 661 H510.0" stroke="#a67c3d" stroke-width="0.8"/>
+<text x="360.0" y="685.0" font-size="16" fill="#3b2f1e" text-anchor="middle" font-style="italic">“And what I say to you I say to all: Stay awake.”</text>
+<text x="360.0" y="707.0" font-size="13" fill="#6b5a3e" text-anchor="middle" font-style="italic">Mark 13:37, ESV</text>
+<text x="696.0" y="738.0" font-size="11" fill="#6b5a3e" text-anchor="end" font-style="italic">After the manner of Clarence Larkin · the-way.lewy.au</text>
+</svg>

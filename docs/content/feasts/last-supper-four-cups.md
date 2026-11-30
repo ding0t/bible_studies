@@ -9,7 +9,7 @@ bible_references: ["Matthew 26:26-29", "Mark 14:22-26", "Luke 22:14-20", "1 Cori
 zadok_year: 3991
 gregorian_year: 33
 date_created: 2026-07-19
-date_modified: 2026-11-15
+date_modified: 2026-11-30
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -198,21 +198,7 @@ same way he also took the cup after supper" (1 Cor 11:25, WEB). The Greek is ide
 **μετὰ τὸ δειπνῆσαι** (*meta to deipnēsai*). That is precisely where the Seder's third cup falls,
 after the grace following the meal.
 
-```mermaid
-flowchart LR
-    subgraph MMg["Matthew 26:26-29 · Mark 14:22-26"]
-      direction LR
-      MM1["Bread"] --> MM2["One cup, after the bread<br/>'my blood of the covenant'<br/>THE VOW attaches here"]
-    end
-    subgraph LKg["Luke 22:14-20"]
-      direction LR
-      LK1["First cup, before the bread<br/>THE VOW attaches here"] --> LK2["Bread"] --> LK3["Second cup, after supper<br/>'the new covenant in my blood'"]
-    end
-    subgraph PLg["1 Corinthians 11:23-26"]
-      direction LR
-      PL1["Bread"] --> PL2["Cup, after supper<br/>'the new covenant in my blood'<br/>(no vow narrated)"]
-    end
-```
+[![Three rows, one for each account, and three columns: before the bread, the bread, and after the bread or after supper (meta to deipnēsai). Matthew 26:26-29 and Mark 14:22-26 narrate bread and then one cup, my blood of the new covenant, and the vow attaches to it. Luke 22:14-20 narrates two cups: the first, before the bread, carries the vow (22:17-18); the second, after supper, is the new covenant in my blood (22:20). 1 Corinthians 11:23-26 narrates bread and then the cup after supper, the new covenant in my blood, with no vow.](../assets/img/feasts/cup-order.svg)](../assets/img/feasts/cup-order.svg)
 
 **A textual note on Luke's two cups.** Luke 22:19b-20 is missing from Codex Bezae and a handful of Old Latin
 manuscripts — one of the readings Westcott and Hort called the "Western non-interpolations." The
@@ -318,13 +304,7 @@ secures:
    for adoption, the redemption of our body" (Romans 8:23, WEB), glory arriving when "Christ, our
    life, is revealed" (Colossians 3:4, WEB).
 
-```mermaid
-flowchart LR
-    C1["Cup 1<br/>Kiddush"] --> P1["'I will bring you out'<br/>(Exodus 6:6)"] --> N1["Delivered out of the power<br/>of darkness (Colossians 1:13)"]
-    C2["Cup 2<br/>after the Maggid"] --> P2["'I will rid you out<br/>of their bondage'"] --> N2["Made free from sin<br/>(Romans 6:18)"]
-    C3["Cup 3, after the meal<br/>the cup of blessing<br/>THE CUP HE HANDS THEM"] --> P3["'I will redeem you with<br/>an outstretched arm'"] --> N3["Redemption through his blood<br/>(Ephesians 1:7; 1 Peter 1:18-19)"]
-    C4["Cup 4<br/>with the Hallel<br/>THE CUP HE DEFERS"] --> P4["'I will take you to<br/>myself for a people'"] --> N4["No New Testament writer<br/>reports it kept<br/>(Romans 8:23; Revelation 21:3)"]
-```
+[![Each of the Seder's four cups carries one promise of Exodus 6:6-7, set beside what the New Testament says Christ's blood secures. Cup 1, the Kiddush: I will bring you out; delivered out of the power of darkness (Colossians 1:13). Cup 2, after the telling: I will rid you out of their bondage; made free from sin (Romans 6:18). Cup 3, after the meal, the cup of blessing and the cup He hands them: I will redeem you with an outstretched arm; redemption through his blood (Ephesians 1:7; 1 Peter 1:18-19). Cup 4, with the Hallel, the cup He defers, drawn empty: I will take you to myself for a people; no New Testament writer reports it kept, and believers still wait for adoption (Romans 8:23; Revelation 21:3).](../assets/img/feasts/four-cups-four-promises.svg)](../assets/img/feasts/four-cups-four-promises.svg)
 
 Three are secured by the blood He names at the table; the fourth waits, and so does the cup that
 carries it. This shows that God redeems at a price. The atonement Jesus made in His own blood is the
