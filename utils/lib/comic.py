@@ -216,6 +216,12 @@ FIGURES = {
                       "green tunic and a plain pale head cloth are a fixed choice: the band is left off, so the cloth "
                       "never reads as the priest's blue-banded one. Abraham from Genesis 17:5: tag him with the name "
                       "the passage uses."),
+    "apollos": dict(name="Apollos", study="christian-life/is-christ-divided.md", robes=["#9a9aac"], mantle="stole",
+                    mantle_fill="#4a3a2c", hair="short", beard=True, belt="#5a3d22",
+                    why="\"A Jew named Apollos, a native of Alexandria ... an eloquent man\" (Acts 18:24). Scripture gives "
+                        "no detail of his dress or looks, so a cool grey-lilac tunic under a dark brown stole is a fixed "
+                        "choice, kept apart from Paul's rust and charcoal so the two servants of 1 Corinthians 3:6 "
+                        "never read as one man."),
 }
 CAST.update(FIGURES)
 
@@ -1190,6 +1196,29 @@ def prop_sheep(x, y, s):
             '<ellipse cx="18" cy="-27" rx="3" ry="1.6" fill="#3b2f22" transform="rotate(-30 18 -27)"/></g>')
 
 
+def prop_sprout(x, y, s):
+    """A young plant in a mound of tilled earth, for "I planted, Apollos watered, but God gave the
+    growth" (1 Corinthians 3:6). No species: Paul names none."""
+    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})">'
+            '<path d="M-26 0 Q-14 -10 0 -11 Q14 -10 26 0 Z" fill="#7a5a3a" stroke="#4e3822" stroke-width="1"/>'
+            '<path d="M-14 -4 q3 -2 6 0 M4 -5 q3 -2 6 0" fill="none" stroke="#4e3822" stroke-width="0.8"/>'
+            '<path d="M0 -10 C1 -20 -1 -28 0 -36" fill="none" stroke="#4f7a2e" stroke-width="2.4" stroke-linecap="round"/>'
+            '<path d="M0 -26 C-6 -32 -15 -32 -18 -27 C-12 -22 -5 -23 0 -26 Z" fill="#6f9a3e" stroke="#3f6a2a" stroke-width="0.8"/>'
+            '<path d="M0 -33 C6 -40 15 -40 18 -35 C12 -29 5 -30 0 -33 Z" fill="#6f9a3e" stroke="#3f6a2a" stroke-width="0.8"/>'
+            '<path d="M0 -36 C-3 -41 -2 -45 0 -47 C2 -45 3 -41 0 -36 Z" fill="#8fb35e" stroke="#3f6a2a" stroke-width="0.7"/></g>')
+
+
+def prop_water(x, y, s):
+    """Water poured from a jar, falling as a short stream of drops; x, y is where the stream starts,
+    and it falls down and to the right."""
+    out = [f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})">',
+           f'<path d="M0 0 Q10 8 14 26" fill="none" stroke="{WATER}" stroke-width="2.2" stroke-linecap="round" opacity="0.85"/>']
+    for dx, dy in ((15, 34), (12, 42), (17, 48)):
+        out.append(f'<path d="M{dx} {dy - 4} q2.5 4 0 6 q-2.5 -2 0 -6 Z" fill="{WATER}" opacity="0.85"/>')
+    out.append('</g>')
+    return "".join(out)
+
+
 def prop_load(x, y, s):
     """A bundle tied with cord, the load put on the heavy-laden (Matthew 11:28; 23:4); its base sits on y."""
     return (f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})">'
@@ -1629,7 +1658,7 @@ PROPS = {"beam": prop_beam, "fruit_tree": prop_fruit_tree, "thicket": prop_thick
          "ark": prop_ark, "tower": prop_tower, "tablets": prop_tablets, "rainbow": prop_rainbow,
          "statue": prop_statue, "stone": prop_stone, "chaff": prop_chaff, "mountain": prop_mountain, "bed": prop_bed,
          "donkey": prop_donkey, "donkey_down": prop_donkey_down, "angel_sword": prop_angel_sword, "fieldwall": prop_fieldwall,
-         "colt": prop_colt, "white_horse": prop_white_horse, "diadems": prop_diadems}
+         "sprout": prop_sprout, "water": prop_water, "colt": prop_colt, "white_horse": prop_white_horse, "diadems": prop_diadems}
 
 
 SCENES = {

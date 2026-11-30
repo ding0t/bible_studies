@@ -31,6 +31,7 @@ Each is reserved once, in `FIGURES` in `utils/lib/comic.py`, and drawn the same 
 | `nathan` | Nathan the prophet | Olive tunic, dark brown stole, grey hair and full beard (a fixed choice; Scripture gives no detail), older than the king he rebukes (2 Samuel 12:1) | first-take-the-log-out |
 | `melchizedek` | Melchizedek, king of Salem | Deep wine tunic, cream stole, grey hair and full beard, short hair (a fixed choice; Scripture does not describe his dress); no priest's head cloth, since his priesthood is not Levi's (Hebrews 7:6) | melchizedek-priesthood |
 | `abram` | Abram | Sage green tunic, plain pale head cloth with no band (so it never reads as the priest's), grey hair and full beard (past seventy-five, Genesis 12:4); Abraham from Genesis 17:5, so tag him with the name the passage uses | melchizedek-priesthood |
+| `apollos` | Apollos | Cool grey-lilac tunic, dark brown stole, leather belt, short hair and beard (a fixed choice; Acts 18:24 gives only "a native of Alexandria" and "eloquent"), kept apart from Paul's rust so the two servants of 1 Corinthians 3:6 never read as one man | is-christ-divided |
 
 ## Generic roles
 
@@ -117,7 +118,7 @@ The roles anyone may fill, varied by `tone` so a crowd is not clones:
   `vine` (a grapevine on a trellis, heavy with clusters, John 15:1-5), `lampstand` (a household
   stand with a clay lamp burning on it, Matthew 5:15), `golden_lampstand` (one of Revelation 1:12's
   seven, drawn as a single gold stand with one flame; John gives no shape, so say so in the comic's
-  `note`; give `n = 7` with `x2` for the seven), `kophinos` (a small wicker basket), `spyris` (a large hamper), `loaf`, `sheep`, `load` (a corded
+  `note`; give `n = 7` with `x2` for the seven), `kophinos` (a small wicker basket), `spyris` (a large hamper), `loaf`, `sheep`, `sprout` (a young plant in tilled earth, 1 Corinthians 3:6), `water` (a stream poured from a jar, falling down and right from `x`, `y`), `load` (a corded
   bundle, set down), `yoke`, `statue` (Nebuchadnezzar's image, shared with the History Chart), `stone` (in flight), `chaff` (the image's metals blowing away, Daniel 2:35), `mountain`, `bed` (a figure lying on it takes `dy = -0.075`), `ark`, `tower`, `tablets`, `rainbow`, `well` (a stone parapet, Jacob's well), `shaft` and `spring` (for thought pictures), and `hull`, which runs from
   `x` to `x2` and takes `front = true` so it is drawn over the people standing in it. For judgment
   scenes: `bema` (a raised stone tribunal with steps; a figure on it takes `dy = -0.156 * s`),

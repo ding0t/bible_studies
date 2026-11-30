@@ -1,0 +1,117 @@
+# One-minute comic for docs/content/christian-life/is-christ-divided.md.
+# Drawn by: python3 utils/build_comics.py is-christ-divided
+# ESV wording verified against study-notes.db (esv-study-bible), 2026-11-30.
+# source = "esv" is the ESV's words as printed; "condensed" is shortened from the verses in `ref`.
+#
+# The study in five beats: the four slogans Chloe's people reported (1 Corinthians 1:11-12, two
+# panels); Paul's questions from Ephesus (1:13; 16:8); his picture of two servants and one field,
+# where God gives the growth (3:5-7); his answer to every slogan, "all are yours, and you are
+# Christ's" (3:21-23); and Jesus' answer to "he was not following us" (Mark 9:33-40), told earlier.
+# Whether "I follow Christ" was a fourth party is contested (the study gives both sides), so panel 2
+# says so in its aside. Apollos is reserved here (Acts 18:24); Cephas speaks no words in the letter
+# and is not drawn. The four Corinthians in panel 5 are drawn standing: the letter records no
+# reply, so they say nothing.
+
+title = "Is Christ Divided?"
+subtitle = "1 Corinthians 1-4 in one minute"
+layout = [[270, 1, 1], [300, 1, 1.3], [270, 1], [290, 1]]
+note = "Panel 4 draws Paul’s own picture (1 Corinthians 3:6). Cephas is not drawn; the letter gives him no words."
+point = "Take your name from Christ alone, and count every faithful teacher as His gift to you. The church down the road is His too: never hold it in contempt, and test every teacher by the gospel (1 Corinthians 3:21-23; Mark 9:40)."
+
+[[panel]]
+ref = "1 Corinthians 1:11-12"
+scene = "street"
+sky = "day"
+caption = "Corinth. Chloe’s people report that each one says:"
+caption_w = 240
+shows = "two Corinthian believers in a street, each shouting the name of the teacher he follows"
+cast = [
+  { who = "man", id = "c1", name = "a Corinthian", x = 0.14, face = "right", pose = "shout", tone = 1 },
+  { who = "man", id = "c2", name = "a Corinthian", x = 0.86, face = "left", pose = "raise", tone = 3 },
+]
+say = [
+  { by = "c1", text = "I follow Paul!", source = "esv", style = "shout", at = [0.34, 0.34], w = 95 },
+  { by = "c2", text = "I follow Apollos!", source = "esv", style = "shout", at = [0.64, 0.60], w = 95 },
+]
+
+[[panel]]
+ref = "1 Corinthians 1:12"
+scene = "street"
+sky = "day"
+aside = "Whether “I follow Christ” was a fourth party is contested."
+aside_w = 230
+shows = "two more Corinthian believers, one shouting for Cephas and one for Christ"
+cast = [
+  { who = "woman", id = "c3", name = "a Corinthian", x = 0.14, face = "right", pose = "point", tone = 2 },
+  { who = "man", id = "c4", name = "a Corinthian", x = 0.86, face = "left", pose = "shout", tone = 4 },
+]
+say = [
+  { by = "c3", text = "I follow Cephas!", source = "esv", style = "shout", at = [0.34, 0.42], w = 95 },
+  { by = "c4", text = "I follow *Christ*!", source = "esv", style = "shout", at = [0.64, 0.66], w = 95 },
+]
+
+[[panel]]
+ref = "1 Corinthians 1:13"
+scene = "room"
+caption = "From Ephesus, Paul writes back."
+caption_w = 200
+shows = "Paul seated with a scroll, writing to the church in Corinth"
+cast = [
+  { who = "paul", x = 0.22, face = "right", stance = "sit", pose = "hold", holds = "scroll", tag = "Paul" },
+]
+say = [
+  { by = "paul", text = "*Is Christ divided?* Was Paul crucified for you?", source = "esv", at = [0.66, 0.34], w = 170 },
+]
+
+[[panel]]
+ref = "1 Corinthians 3:5-7"
+scene = "hills"
+sky = "day"
+caption = "Paul’s picture: two servants, one field."
+caption_w = 260
+shows = "Apollos pours water from a jar on a young plant; Paul kneels beside it where he planted it; a soft light falls on the plant"
+spotlight = { at = [0.52, 0.78], r = 0.75 }
+props = [
+  { what = "sprout", x = 0.52, s = 1.3 },
+  { what = "water", x = 0.40, y = 0.60, s = 1.3 },
+]
+cast = [
+  { who = "apollos", x = 0.24, face = "right", pose = "offer", holds = "jar", tag = "Apollos" },
+  { who = "paul", x = 0.74, face = "left", stance = "kneel", pose = "offer" },
+]
+say = [
+  { by = "paul", text = "I planted, Apollos watered, but *God gave the growth*.", source = "esv", at = [0.70, 0.32], w = 190 },
+]
+
+[[panel]]
+ref = "1 Corinthians 3:21-23"
+scene = "street"
+sky = "day"
+caption = "Paul’s answer to every slogan."
+caption_w = 220
+shows = "the four Corinthians stand together in the street while Paul's words are set above them"
+cast = [
+  { who = "man", id = "c1", name = "a Corinthian", x = 0.26, face = "right", pose = "stand", tone = 1 },
+  { who = "woman", id = "c3", name = "a Corinthian", x = 0.42, face = "right", pose = "stand", tone = 2 },
+  { who = "man", id = "c4", name = "a Corinthian", x = 0.58, face = "left", pose = "stand", tone = 4 },
+  { who = "man", id = "c2", name = "a Corinthian", x = 0.74, face = "left", pose = "stand", tone = 3 },
+]
+say = [
+  { by = "paul", name = "Paul", from = [0.7, 0.0], style = "text", text = "Let no one boast in men. All are yours, and you are *Christ’s*.", source = "condensed", at = [0.66, 0.17], w = 300 },
+]
+
+[[panel]]
+ref = "Mark 9:33-40"
+scene = "room"
+flashback = true
+caption = "Earlier, in Capernaum. John tells Jesus about a man casting out demons in His name."
+caption_w = 330
+shows = "John stands before Jesus and tells Him; Jesus answers with open arms"
+cast = [
+  { who = "john", x = 0.34, face = "right", pose = "open", tag = "John" },
+  { who = "jesus", x = 0.64, face = "left", pose = "open" },
+]
+say = [
+  { by = "john", text = "We tried to stop him, because *he was not following us*.", source = "condensed", at = [0.15, 0.46], w = 190 },
+  { by = "jesus", text = "Do not stop him. *The one who is not against us is for us.*", source = "condensed", at = [0.85, 0.46], w = 190 },
+]
