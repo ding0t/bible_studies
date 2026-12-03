@@ -13,4 +13,5 @@ draft: false
 ## Studies referencing this chapter
 
 - [Grace](../../salvation/grace.md) — 8:9
+- [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 8:9
 <!-- commentary-index:auto-end -->

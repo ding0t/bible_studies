@@ -13,4 +13,5 @@ draft: false
 ## Studies referencing this chapter
 
 - [Run the Race: Come to Me, All Who Are Weary](../../christian-life/run-the-race.md) — 4:20-23
+- [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 4:7
 <!-- commentary-index:auto-end -->

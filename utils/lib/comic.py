@@ -307,6 +307,13 @@ def _prop(kind, hand):
         # A ram's-horn trumpet raised to the lips (Ezekiel 33:3).
         return (f'<path d="M{hx - 2} {hy} Q{hx - 6} {hy - 16} {hx - 14} {hy - 22} Q{hx + 4} {hy - 30} {hx + 14} {hy - 12} '
                 f'Q{hx + 8} {hy - 12} {hx + 4} {hy - 2} Z" fill="#d9c08a" stroke="#7a6326" stroke-width="1"/>')
+    if kind == "pearl":
+        # The "one pearl of great value" (Matthew 13:46), held up between finger and thumb: one white
+        # pearl with a sheen and a soft glow, drawn large enough to read at panel size.
+        return (f'<circle cx="{hx + 3}" cy="{hy - 9}" r="11" fill="{GLOW}" opacity="0.6"/>'
+                f'<circle cx="{hx + 3}" cy="{hy - 9}" r="5.6" fill="#f8f5ee" stroke="#a9a091" stroke-width="0.9"/>'
+                f'<circle cx="{hx + 1.4}" cy="{hy - 10.8}" r="1.8" fill="#ffffff"/>'
+                f'<path d="M{hx - 1} {hy - 6} q4 3 8 -1" fill="none" stroke="#d9d0e4" stroke-width="1"/>')
     if kind == "garment":
         # Joseph's garment, caught and left in her hand (Genesis 39:12): a cloth hanging from the fist.
         return (f'<path d="M{hx - 4} {hy - 4} Q{hx + 8} {hy - 8} {hx + 10} {hy} Q{hx + 16} {hy + 22} {hx + 8} {hy + 40} '
@@ -1208,6 +1215,23 @@ def prop_sprout(x, y, s):
             '<path d="M0 -36 C-3 -41 -2 -45 0 -47 C2 -45 3 -41 0 -36 Z" fill="#8fb35e" stroke="#3f6a2a" stroke-width="0.7"/></g>')
 
 
+def prop_hoard(x, y, s):
+    """Treasure found in a field (Matthew 13:44): a storage jar in a freshly dug hole, the earth heaped
+    beside it, gold glinting at the mouth. Matthew does not say what the treasure was; a jar in the
+    ground is how stores were kept in a field (Jeremiah 41:8), so the comic's `note` says so."""
+    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})">'
+            f'<ellipse cx="0" cy="-6" rx="34" ry="16" fill="{GLOW}" opacity="0.55"/>'
+            '<path d="M22 0 Q30 -14 42 -12 Q52 -10 56 0 Z" fill="#8a6a46" stroke="#4e3822" stroke-width="1"/>'
+            '<ellipse cx="0" cy="0" rx="24" ry="6" fill="#4e3822"/>'
+            '<path d="M-10 -2 Q-14 -20 -8 -28 H8 Q14 -20 10 -2 Z" fill="#b5835a" stroke="#6b4a2a" stroke-width="1"/>'
+            '<path d="M-8 -28 Q-9 -31 -6 -32 H6 Q9 -31 8 -28 Z" fill="#9a6a44" stroke="#6b4a2a" stroke-width="0.9"/>'
+            '<circle cx="-3" cy="-32" r="2.6" fill="#e0b84a" stroke="#8d6a1a" stroke-width="0.6"/>'
+            '<circle cx="3" cy="-33" r="2.6" fill="#e0b84a" stroke="#8d6a1a" stroke-width="0.6"/>'
+            '<circle cx="0" cy="-35" r="2.6" fill="#e9c75a" stroke="#8d6a1a" stroke-width="0.6"/>'
+            '<path d="M-14 -40 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#fff6d0" opacity="0.9"/>'
+            '<path d="M12 -44 l1.4 -4 l1.4 4 l4 1.4 l-4 1.4 l-1.4 4 l-1.4 -4 l-4 -1.4 Z" fill="#fff6d0" opacity="0.9"/></g>')
+
+
 def prop_water(x, y, s):
     """Water poured from a jar, falling as a short stream of drops; x, y is where the stream starts,
     and it falls down and to the right."""
@@ -1658,7 +1682,7 @@ PROPS = {"beam": prop_beam, "fruit_tree": prop_fruit_tree, "thicket": prop_thick
          "ark": prop_ark, "tower": prop_tower, "tablets": prop_tablets, "rainbow": prop_rainbow,
          "statue": prop_statue, "stone": prop_stone, "chaff": prop_chaff, "mountain": prop_mountain, "bed": prop_bed,
          "donkey": prop_donkey, "donkey_down": prop_donkey_down, "angel_sword": prop_angel_sword, "fieldwall": prop_fieldwall,
-         "sprout": prop_sprout, "water": prop_water, "colt": prop_colt, "white_horse": prop_white_horse, "diadems": prop_diadems}
+         "sprout": prop_sprout, "hoard": prop_hoard, "water": prop_water, "colt": prop_colt, "white_horse": prop_white_horse, "diadems": prop_diadems}
 
 
 SCENES = {

@@ -29,6 +29,7 @@ draft: false
 - [The King on a Donkey: The Humble Beast from Abraham to the Triumphal Entry](../../jesus/the-king-on-a-donkey.md) — 1:18-19
 - [The Kinsman Redeemer: Boaz, Ruth, and the Right to Buy Back](../../jesus/kinsman-redeemer.md) — 1:18-19
 - [The Names of the Holy Spirit](../../holy-spirit/names-of-the-holy-spirit.md) — 1:11
+- [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 1:18-19
 - [The Wife of the Lamb](../../israel-and-church/wife-of-the-lamb.md) — 1:4
 - [Through a Glass, Darkly](../../christian-life/through-a-glass-darkly.md) — 1:8
 - [Verses Often Misquoted](../../scripture/verses-often-misquoted.md) — 1:3

@@ -4,7 +4,7 @@ category: "other"
 description: "Grace, redemption, assurance, and what happens at death."
 draft: false
 date_created: 2026-08-24
-date_modified: 2026-11-16
+date_modified: 2026-12-03
 ai_provider_models:
   - anthropic/claude-opus-5.5
   - anthropic/claude-sonnet-5
@@ -48,6 +48,14 @@ Grace, redemption, assurance, and what happens at death.
     Paul says a believer who builds with the world's wisdom is saved, but only as one escaping through the flames (1 Corinthians 3:15). Jude sends the church to snatch the drifting out of the fire (Jude 22-23). A study of both, and of the God who plucked Joshua from the fire and clothed him clean.
 
     [:octicons-arrow-right-24: Read](saved-as-through-fire.md)
+
+-   __The Treasure and the Pearl: Who Pays the Price?__
+
+    ---
+
+    Matthew 13:44-46 — a man finds treasure in a field and a merchant finds one pearl, and each sells everything to have it. The one who finds Christ gives up everything gladly; the God who came looking first made that pearl costly with His Son's blood.
+
+    [:octicons-arrow-right-24: Read](the-treasure-and-the-pearl.md)
 
 </div>
 <!-- section-index:auto-end -->

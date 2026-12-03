@@ -21,6 +21,7 @@ draft: false
 - [Partakers of the Divine Nature](../../christian-life/partakers-of-the-divine-nature.md) — 12:2
 - [The Lord's Supper: Do This in Remembrance of Me](../../feasts/lords-supper.md) — 12:2
 - [The New Jerusalem](../../last-things/new-jerusalem.md) — 12:22-24
+- [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 12:2
 - [The Wife of the Lamb](../../israel-and-church/wife-of-the-lamb.md) — 12:22-23
 - [True Worship](../../christian-life/true-worship.md) — 12:28-29
 - [Verses Quoted Well](../../scripture/verses-quoted-well.md) — 12:2

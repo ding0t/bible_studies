@@ -62,7 +62,7 @@ The roles anyone may fill, varied by `tone` so a crowd is not clones:
   `loaf`, `lamp`, `yoke`, `robe` (a white robe held out, folded over the hand), `crown` (a gold
   victor's wreath, the στέφανος), `palm` (a palm branch, Revelation 7:9), `shofar` (a ram's-horn
   trumpet, Ezekiel 33:3), `cup` (the golden cup, Revelation 17:4), `supper_cup` (plain clay, the
-  Last Supper's cup, Luke 22:20), `garment` (a cloth hanging from the fist, Genesis 39:12), and
+  Last Supper's cup, Luke 22:20), `pearl` (one white pearl held up, Matthew 13:46), `garment` (a cloth hanging from the fist, Genesis 39:12), and
   `load`, which goes on the back with the hand on its strap, for the heavy-laden (Matthew 11:28).
 - **`eye = "beam"`** puts the δοκός of Matthew 7:3-5 in the figure's eye, a roof timber jutting
   forward past the frame (`beam = 1.25` lengthens it, `0.8` shortens it); **`eye = "speck"`** draws
@@ -118,7 +118,7 @@ The roles anyone may fill, varied by `tone` so a crowd is not clones:
   `vine` (a grapevine on a trellis, heavy with clusters, John 15:1-5), `lampstand` (a household
   stand with a clay lamp burning on it, Matthew 5:15), `golden_lampstand` (one of Revelation 1:12's
   seven, drawn as a single gold stand with one flame; John gives no shape, so say so in the comic's
-  `note`; give `n = 7` with `x2` for the seven), `kophinos` (a small wicker basket), `spyris` (a large hamper), `loaf`, `sheep`, `sprout` (a young plant in tilled earth, 1 Corinthians 3:6), `water` (a stream poured from a jar, falling down and right from `x`, `y`), `load` (a corded
+  `note`; give `n = 7` with `x2` for the seven), `kophinos` (a small wicker basket), `spyris` (a large hamper), `loaf`, `sheep`, `sprout` (a young plant in tilled earth, 1 Corinthians 3:6), `hoard` (a storage jar glinting with gold in a freshly dug hole, Matthew 13:44; Matthew names no form for the treasure, so the `note` says so, citing Jeremiah 41:8's stores hidden in the field), `water` (a stream poured from a jar, falling down and right from `x`, `y`), `load` (a corded
   bundle, set down), `yoke`, `statue` (Nebuchadnezzar's image, shared with the History Chart), `stone` (in flight), `chaff` (the image's metals blowing away, Daniel 2:35), `mountain`, `bed` (a figure lying on it takes `dy = -0.075`), `ark`, `tower`, `tablets`, `rainbow`, `well` (a stone parapet, Jacob's well), `shaft` and `spring` (for thought pictures), and `hull`, which runs from
   `x` to `x2` and takes `front = true` so it is drawn over the people standing in it. For judgment
   scenes: `bema` (a raised stone tribunal with steps; a figure on it takes `dy = -0.156 * s`),

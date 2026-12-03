@@ -1,0 +1,142 @@
+slug: "the-treasure-and-the-pearl"
+title: "The Treasure and the Pearl: Who Pays the Price?"
+status: published # published 2026-12-03 after review and read passes
+target_path: "docs/content/salvation/the-treasure-and-the-pearl.md" # salvation/ (redemption; how a person comes into the kingdom). Alternative: christian-life/ if the author wants it filed as discipleship
+
+primary_passage: "Matthew 13:44-46"
+supporting_passages: ["Matthew 13:1-52", "Matthew 19:16-30", "Matthew 18:12-14", "Matthew 20:28", "Proverbs 2:1-5", "Proverbs 4:5-7", "Exodus 15:16", "Psalm 74:2", "Exodus 19:5", "1 Corinthians 6:19-20", "Revelation 5:9", "2 Corinthians 8:9", "Hebrews 12:2", "Isaiah 55:1", "Philippians 3:7-8", "Jeremiah 41:8"]
+# Author's question (2026-12-03): do the "kingdom of heaven is like..." parables (treasure, pearl)
+# show God paying the price to purchase us, or that we must value heaven above all, or does it cut
+# both ways?
+sibling_studies:
+  - {slug: "scripture/scribe-trained-for-the-kingdom", role: primary, use: link, note: "Matthew 13:51-52; reads the 'man, a householder' of 13:52 as the disciple, the same construction as 'a man, a merchant' in 13:45. Consistent with this study. (BKC reads 13:52's householder as Jesus.)"}
+  - {slug: "last-things/end-of-the-age", role: primary, use: link, note: "13:36-43, 47-50: the net follows the pearl"}
+  - {slug: "last-things/olivet-discourse-parables", role: cited, use: link, note: "why Jesus spoke in parables, 13:10-17"}
+  - {slug: "last-things/your-kingdom-come", role: cited, use: link, note: "'secrets of the kingdom' as the present form of the kingdom, 13:11"}
+  - {slug: "last-things/the-thousand-years", role: cited, use: none, note: "reads leaven 13:33 as growth; not this study's verses"}
+  - {slug: "feasts/unleavened-bread", role: cited, use: none, note: "13:33"}
+genre: [gospel, parable]
+
+thesis: "The treasure and the pearl are Christ and His kingdom, and the one who finds Him gladly gives up everything to have Him; the God who came looking first, sending His servants and then His Son, made that pearl costly with the blood of Christ."
+outline:
+  - {section: "Hook + In one sentence", says: "The question: who is the buyer? Two serious answers, and the text's own words decide between them"}
+  - {section: "Key Takeaways", says: "Lessons about Jesus, Memory verses (Matthew 13:44; 1 Corinthians 6:20), Be Transformed, Prayer"}
+  - {section: "Where the parables sit", says: "After the rejection of Matthew 12; spoken in the house to disciples (13:36) who had left nets and tax booth (4:20-22; 9:9); 'to you it has been given' (13:11); a twin pair like mustard/leaven"}
+  - {section: "What happens in the story", says: "Hidden stores in a field (Jeremiah 41:8, matmonim); one man stumbles on it, one searches; 'is like' compares the whole story (13:45, 47; 20:1; 22:2), so the grammar alone cannot pick the buyer"}
+  - {section: "Matthew's own words point to the disciple", says: "19:21-22 uses go/sell/treasure and the young man 'went away' grieving where the merchant 'went away' and sold; 19:27 'we have left everything'; seek/find of 6:33 and 7:7-8; Proverbs 2:4-5 (LXX seek/treasures/find) and 4:7 ('with all you have acquired, acquire understanding'); the rocky ground's joy (13:20) set against this joy"}
+  - {section: "The case for Christ as the buyer", says: "At full strength: 13:37-38 (man = Son of Man, field = world); 2 Corinthians 8:9; Hebrews 12:2 joy; agorazo in 1 Corinthians 6:20 and Revelation 5:9; segullah (Exodus 19:5); Romans 3:11; Isaiah 55:1. BKC (Barbieri; Walvoord): treasure Israel, pearl the church. Weighed: true theology; strains are the twin parables' crossed mapping, the oyster detail absent from the text, LXX Exodus 19:5 using periousios rather than thesauros, and no ancient reader taking it so (Irenaeus 4.26.1; Origen Comm. Matt. 10.5-9; Cyprian Works and Alms 7). Marked contested, with the lean stated"}
+  - {section: "Does it cut both ways?", says: "Yes, across Scripture: Matthew uses seek/find/rejoice of God in 18:12-14; qanah is both the wise man buying wisdom and God purchasing His people (Exodus 15:16; Psalm 74:2); the ransom (20:28); Cyprian held both. The parable is the response; the purchase is the ground. Selling all is the response of joy, never the payment (19:25-26; Ephesians 2:8-9)"}
+  - {section: "Discussion questions", says: "Facets mirroring Key Takeaways"}
+  - {section: "References & Recommended Reading", says: ""}
+word_budget: 4200
+word_budget_reason: "The 2026-12-03 review asked for the Christ-as-buyer case to be stated and answered, Proverbs 4:7's second reading and Cyprian's almsgiving context disclosed, and Luke 18:22 added: about 180 words the argument needs."
+
+stages:
+  scoping:
+    done: true
+    notes: "No study treats 13:44-46 directly; new study, no revision question for the author."
+  exegesis:
+    historical_context:
+      done: true
+      notes: "No banks; valuables hidden in fields (Jeremiah 41:8 'hidden stores in the field', מַטְמֹנִים בַּשָּׂדֶה; matmon 5x in the OT: Genesis 43:23, Isaiah 45:3, Jeremiah 41:8, Job 3:21, Proverbs 2:4). NIV Cultural Backgrounds: title to land covered what was in it. Pearls the costliest luxury (Pliny NH 9 -- verify before citing)."
+    literary_context:
+      done: true
+      notes: "Matthew 12 rejection -> 13. 13:1-35 to the crowds from the boat; 13:36 into the house, to disciples: explanation of the weeds, treasure, pearl, net, householder. Twin pairs: mustard/leaven (a man/a woman), treasure/pearl (near-identical endings). ἄνθρωπος figure: 13:24 and 13:27 sower/householder = Son of Man (13:37); 13:52 'a man, a householder' = the discipled scribe. 13:45 'a man, a merchant' (ἀνθρώπῳ marked as a variant in SBLGNT) is grammatically closest to 13:52. 'is like' + dative compares the whole story: the kingdom is 'like a merchant' (13:45), 'like a net' (13:47), 'like a master of a house' (20:1), 'like a king' (22:2)."
+    content_word_studies:
+      done: true
+      notes: "Counts from macula-greek-sblgnt (bible_concordance), 2026-12-03."
+      terms:
+        - {word: "θησαυρός", language: greek, transliteration: "thēsauros", strongs_id: "G2344", gloss: "treasure, storehouse", notes: "Matthew 9 occurrences: 2:11; 6:19, 20, 21; 12:35 (x2); 13:44, 52; 19:21. 19:21 is the only other Matthean verse with πωλέω"}
+        - {word: "πωλέω", language: greek, transliteration: "pōleō", strongs_id: "G4453", gloss: "sell", notes: "Matthew: 10:29; 13:44; 19:21; 21:12 (x2); 25:9"}
+        - {word: "πιπράσκω", language: greek, transliteration: "pipraskō", strongs_id: "G4097", gloss: "sell", notes: "13:46 perfect πέπρακεν; Matthew also 18:25 ('ordered him to be sold ... and all that he had', πάντα ὅσα ἔχει), 26:9"}
+        - {word: "ἀγοράζω", language: greek, transliteration: "agorazō", strongs_id: "G59", gloss: "buy", notes: "30x NT. Of redemption: 1 Corinthians 6:20; 7:23; 2 Peter 2:1; Revelation 5:9; 14:3, 4. In Matthew always commercial (13:44, 46; 14:15; 21:12; 25:9, 10; 27:7). 27:7 is the only other Matthean verse with ἀγοράζω + ἀγρός: the potter's field bought with Jesus' price -- an echo at most; not evidence"}
+        - {word: "ζητέω", language: greek, transliteration: "zēteō", strongs_id: "G2212", gloss: "seek", notes: "Human seeking of the kingdom 6:33; 7:7-8 (with εὑρίσκω); God's seeking 18:12 (with εὑρίσκω 18:13 and χαίρω 18:13)"}
+        - {word: "χαρά", language: greek, transliteration: "chara", strongs_id: "G5479", gloss: "joy", notes: "Matthew 6x: 2:10; 13:20 (rocky ground receives the word 'with joy'); 13:44; 25:21, 23; 28:8"}
+        - {word: "μαργαρίτης", language: greek, transliteration: "margaritēs", strongs_id: "G3135", gloss: "pearl", notes: "NT 9x: Matthew 7:6; 13:45, 46; 1 Timothy 2:9; Revelation 17:4; 18:12, 16; 21:21 (x2)"}
+        - {word: "πολύτιμος", language: greek, transliteration: "polytimos", strongs_id: "G4186", gloss: "very costly", notes: "NT 3x: Matthew 13:46; John 12:3 (Mary's nard); 1 Peter 1:7"}
+        - {word: "ἔμπορος", language: greek, transliteration: "emporos", strongs_id: "G1713", gloss: "merchant (wholesale trader)", notes: "NT 5x: Matthew 13:45; Revelation 18:3, 11, 15, 23"}
+        - {word: "קָנָה", language: hebrew, transliteration: "qanah", strongs_id: "H7069", gloss: "acquire, buy", notes: "Proverbs 4:5, 7 ('with all your acquiring, acquire understanding'), 16:16, 23:23 (buy truth); also God 'purchased' His people Exodus 15:16 (LXX ἐκτήσω) and Psalm 74:2 (with גָּאַל). Background only: the Greek parable uses ἀγοράζω, so no verbal echo"}
+        - {word: "סְגֻלָּה", language: hebrew, transliteration: "segullah", strongs_id: "H5459", gloss: "treasured possession", notes: "Exodus 19:5; LXX λαὸς περιούσιος, not θησαυρός -- weakens a verbal link from 13:44 to Israel"}
+  hermeneutics:
+    cultural_vs_transcultural:
+      done: true
+      notes: "Buried treasure and pearl trading are the setting; the transcultural point is that the kingdom outweighs everything a person has, and finding it produces glad surrender."
+    theological_principle:
+      done: true
+      notes: "Discipleship as joyful response (Matthew 19:21-29; Luke 14:33; Philippians 3:7-8), grounded in redemption by Christ's purchase (Matthew 20:28; 1 Corinthians 6:20; Revelation 5:9). Statement of faith: grace alone, not by anything I have done -> 'buying' is the response of joy, not the payment (Matthew 19:25-26; Isaiah 55:1). No statement-of-faith position decides the buyer's identity."
+    application_draft:
+      done: true
+      notes: "Be Transformed: Think 18:12-13, Attitude Philippians 3:8, Do 19:21."
+  cross_reference:
+    done: true
+    cross_refs:
+      - {ref: "Matthew 19:21-22", relation: "verbal mirror: ὑπάγω, πωλέω, θησαυρός; ἀπῆλθεν vs ἀπελθών; grief vs joy"}
+      - {ref: "Matthew 19:27-29", relation: "'we have left everything'; hundredfold"}
+      - {ref: "Matthew 6:33; 7:7-8", relation: "seek/find of the disciple"}
+      - {ref: "Matthew 18:12-14", relation: "seek/find/rejoice of God -- the other direction in Matthew's own vocabulary"}
+      - {ref: "Proverbs 2:4-5; 4:7; 23:23", relation: "wisdom sought as treasure and bought with all one has"}
+      - {ref: "Exodus 15:16; Psalm 74:2", relation: "God purchased (qanah) His people"}
+      - {ref: "Matthew 20:28; 1 Corinthians 6:20; Revelation 5:9", relation: "Christ's price"}
+      - {ref: "2 Corinthians 8:9; Hebrews 12:2", relation: "Christ-as-buyer reading's best verses"}
+      - {ref: "Exodus 19:5; Psalm 135:4", relation: "BKC's ground for treasure = Israel"}
+      - {ref: "Jeremiah 41:8", relation: "hidden stores in the field"}
+    translations_compared: ["ESV", "BSB", "NASB", "SBLGNT", "LXX (Brenton Greek)", "WLC"]
+    divergences_noted: "None material. Variants: 13:44 Πάλιν added in some MSS and word order of πωλεῖ πάντα ὅσα ἔχει; 13:45 ἀνθρώπῳ; 13:46 ὃς εὑρών. bible_trace's Genesis 7:22 'quotation' is the common phrase πάντα ὅσα ἔχει, not a link."
+  drafting:
+    done: true
+    file: "docs/content/salvation/the-treasure-and-the-pearl.md"
+  review:
+    done: false
+    validated: true # npm run validate: provenance warnings only, cleared by refresh_frontmatter_provenance.py; mkdocs build --strict passed 2026-12-03
+
+prophecy_ledger: []
+open_questions:
+  - "AUTHOR CALL: AGENTS.md prefers dispensational perspectives; BKC (Barbieri, citing Walvoord) reads treasure = Israel, pearl = church, buyer = Christ. The exegesis leans the other way on the parable's point. Proposed handling: present the BKC case at full strength, mark contested, keep the Israel/church distinction itself untouched."
+  - "AUTHOR'S QUESTION (2026-12-03): is 'all that he had' the Son -- God purchasing us with all He had? Weighed: true doctrine (Romans 8:32; Mark 12:6 'he still had one', ἕνα εἶχεν, same verb as 13:46 εἶχεν; 1 Peter 1:18-19 τιμίῳ αἵματι; Acts 20:28). The parable cannot carry it: its exchange sells the lesser for the greater, which would rank us above the Son (against John 17:24; Romans 5:8). Isaiah 43:3-4 is the best support for God exchanging for a people 'precious in my eyes' (price: nations, not the Son). Proposed synthesis: the price and the pearl are one Person -- the Father gave His Son; we find Him and give all. Awaiting the author's response."
+  - "AUTHOR DIRECTIVE (2026-12-03): 'do not get swayed by study bible readings - look at the text itself and early church fathers.' Study notes (ESV, NIV, BKC alike) carry no argument step. Patristic survey of every text on disk + Chrysostom: Irenaeus, Clement, Tertullian, Origen, Cyprian, Augustine, Chrysostom -- none reads the buyer as Christ or God; three read the treasure/pearl as Christ (Irenaeus, Clement, Origen); Cyprian makes the pearl costly by Christ's blood. Where the Christ-as-buyer reading first appears is not traced from primary sources; do not assert an origin."
+  - "AUTHOR'S POINT (2026-12-03): the vineyard owner sends servants, then his only son, 'then leads straight into the pearl parable'. Checked: no Gospel places them together. Matthew 21:33-46 (Jerusalem, Holy Week, to chief priests and Pharisees, 21:45) is followed by the wedding feast 22:1-14; Mark 12:1-12 and Luke 20:9-19 are followed by the question about taxes. The pearl is Matthew 13:45-46 (Galilee, in the house, to disciples, 13:36), eight chapters earlier. The theme of God pursuing is strong in Matthew: 18:12-14 (ζητέω, the merchant's verb in 13:45), 21:33-41, 22:1-10, 23:37. Proposed: a section on God the seeker in Matthew as the frame the parables sit in. Awaiting the author's call on whether to present the merchant-as-God reading as a live option."
+  - "Fork candidate: rabbinic treasure-in-a-field parables (Mekhilta; Song of Songs Rabbah) -- unverified, left out of this draft."
+  - "Verify Pliny, Natural History 9 on pearls' value before citing (or drop)."
+  - "DONE 2026-12-03: one-minute comic docs/data/comics/the-treasure-and-the-pearl.toml (echo: parable vs young man, thread on θησαυρός+πωλέω, shepherd 18:12, Romans 8:32 over empty crosses), embedded after In one sentence. New comic.py props: hoard, pearl (holds). A word-for-word pattern plate of 13:44-46 vs 19:21-22 is no longer needed: the study's table and the comic carry it."
+resources_consulted:
+  - {type: other, title: "Clement of Alexandria, fragment on Matthew 13:46 (Nicetas' Catena on Matthew); The Instructor 2.12", author: "ANF vol. 2", note: "the pearl is Jesus; the oyster image is used of the incarnation"}
+  - {type: other, title: "Tertullian, To the Martyrs 4", author: "ANF vol. 3", note: "'If the bit of glass is so precious, what must the true pearl be worth?' -- the believer lays out everything, 'most joyfully'"}
+  - {type: other, title: "Origen, De Principiis 4.1.23", author: "ANF vol. 4", note: "field = Scripture's surface; treasure = hidden meaning"}
+  - {type: other, title: "Cyprian, On Works and Alms 7 (CSEL 3.1 Latin)", author: "Hartel", note: "pretiosam margaritam, hoc est uitam aeternam, Christi cruore pretiosam -- 'made costly by the blood of Christ'; ANF's 'at the price of' loosens the ablative"}
+  - {type: other, title: "Augustine, De disciplina christiana 2-3", author: "PL 40", note: "finder = believer; the one pearl = the double command of love"}
+  - {type: other, title: "John Chrysostom, Homily 47 on Matthew, section 2", author: "NPNF1 vol. 10 (newadvent.org)", note: "treasure and pearl = the gospel; 'Unless you sell all, you buy not'; twin pair like mustard/leaven; 'with joy'"}
+  - {type: commentary, title: "The Bible Knowledge Commentary, New Testament", author: "Louis A. Barbieri Jr. (Matthew); Walvoord & Zuck, eds.", note: "On 13:44-46: treasure = Israel, pearl = the church, buyer = Christ; quotes Walvoord, Matthew: Thy Kingdom Come, p. 105"}
+  - {type: commentary, title: "ESV Study Bible notes on Matthew 13:44, 45-46", author: "Crossway", note: "buyer = the one who finds; 'does not suggest earning one's salvation'"}
+  - {type: commentary, title: "NIV Biblical Theology Study Bible note on 13:44-46", author: "Zondervan", note: "twin parables; surprise vs search"}
+  - {type: commentary, title: "NIV Cultural Backgrounds Study Bible note on 13:44", author: "Zondervan", note: "buried hoards; title deeds included what was in the land"}
+  - {type: other, title: "Irenaeus, Against Heresies 4.26.1", author: "ANF vol. 1", note: "Christ is the treasure hid in the field, the world (13:38)"}
+  - {type: other, title: "Origen, Commentary on Matthew 10.4-9", author: "ANF vol. 9", note: "field = Scripture or Christ; finder = believer; pearl = Christ; links 7:7-8 and Philippians 3:8; God gives the resolve to sell"}
+  - {type: other, title: "Cyprian, On Works and Alms 7 (Treatise 8)", author: "ANF vol. 5", note: "merchant buys the pearl, eternal life, 'at the price of the blood of Christ'; leans toward almsgiving"}
+last_updated: 2026-12-03
+review_2026-12-03:
+  checked: "All ESV quotations (study + comic) against esv-study-bible; WEB Proverbs 4:7; SBLGNT forms and Strong's for 13:44-46, 19:21-22, 11:25, 18:12-13, Mark 12:6, 1 Peter 1:19; LXX Proverbs 2:4-5, Exodus 19:5 (Brenton); WLC Jeremiah 41:8, Genesis 31:18, Exodus 15:16, Psalm 74:2; counts G2344 9x/G4453 6x Matt (shared only 13:44, 19:21), G5479 6x Matt, G4186 3x NT, G1713 5x NT, H4301 5x OT; patristics against ANF 1/2/3/9, CSEL 3.1 (Cyprian Op. et eleem. 7), PL 40 (De disc. christ. 2-3), newadvent Chrysostom Hom. 47.2; BKC EPUB on 13:44-46."
+  applied: "Chrysostom paraphrase (each pair's two stories, not 'the two pairs'); dropped 'real' intensifier; added (Ephesians 2:8); Discussion Q4 'of the merchant in 13:45-46' -> 'of the two finders in 13:44-46' (the merchant does not rejoice)."
+  open_for_author: "Proverbs 4:7 undisclosed fork (BSB fn 'Or And whatever else you acquire'; ESV 'whatever you get'); Weighing point 3 answers only the Father-as-buyer variant, not BKC's Christ-sold-heavenly-glory; Cyprian's context is almsgiving buying eternal life; 'unbroken reading of the early church' overclaims seven writers; Luke 18:22 / Mark 10:21 parallels unused; minor Strong's tags."
+  validate: "npm run validate passed; no errors or warnings for this file."
+read_2026-12-03:
+  pass: "read-bible-study, fresh session (did not draft). Structure only; prose-identity check against the pre-pass copy: clean, no sentence changed."
+  measurements: "sections 28 -> 32; median prose section 150 -> 115 words; longest 375 -> 268; over 400: 0 -> 0; walls 0 -> 0."
+  changes:
+    - "Split '## The two parables in their setting' into '### Told indoors, to the disciples' and '### Twin parables, one point' (the pair paragraph is what Weighing point 1 rests on; now findable)."
+    - "'### The case at full strength' -> '### The case for God or Christ as the buyer' (content, not function)."
+    - "'### Weighing it' -> '### The parables' own details favour the finder'."
+    - "Added '### A contested reading, with the weight on the finder' over the two closing paragraphs of 'How the early church read it' (the confidence marking was buried under the patristic table)."
+    - "Added '### One Hebrew verb for both purchases' over the qanah paragraph in 'What the Father gave'."
+  not_applied:
+    - "'Wisdom bought with everything' (Proverbs) sits under '## Matthew's own words point to the finder'; the parent heading slightly overclaims. Left: the seek/find -> Proverbs flow is real, and renaming the ## moves an outline anchor."
+    - "'Joy that goes the whole way' opens on a count ('Matthew uses χαρά... six times') before its claim (rule 7); fixing it is a sentence edit."
+    - "The '\"Is like\"' section ends on a bridge line ('The rest of Matthew can.'); author's call."
+    - "Study outline bullets left as drafted; they still describe the ## sections."
+  not_verified: "This pass verifies nothing; content findings in review_2026-12-03.open_for_author remain open."
+  validate: "npm run validate: passed, no errors or warnings for this file. mkdocs build --strict passed (draft page excluded from the build; outline anchors target unchanged ## headings)."
+
+# 2026-12-03: review findings 1-7 applied (Proverbs 4:7 second reading; Christ-as-buyer case and answer
+# from John 17:5 / Philippians 2:9; Cyprian almsgiving disclosure; early-church claim narrowed to the
+# five who name a buyer; Luke 18:22 / Mark 10:21; Q1 and "three words" fixes; Strong's added;
+# "This shows that God" cut from 8 to 5) plus the read pass's joy-opening and bridge-line points.
+# Published (draft: false) the same day.

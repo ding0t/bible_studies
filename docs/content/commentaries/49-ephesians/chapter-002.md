@@ -26,6 +26,7 @@ draft: false
 - [The New Jerusalem](../../last-things/new-jerusalem.md) — 2:20
 - [The Restrainer](../../last-things/the-restrainer.md) — 2:21-22
 - [The Thousand Years: What the Saints Do When Christ Reigns](../../last-things/the-thousand-years.md) — 2:6
+- [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 2:8-9
 - [The Twelve: Disciples and Apostles](../../biblical-figures/twelve-apostles.md) — 2:20
 - [The Wife of the Lamb](../../israel-and-church/wife-of-the-lamb.md) — 2:19
 - [They Were Given White Robes](../../last-things/they-were-given-white-robes.md) — 2:8-10

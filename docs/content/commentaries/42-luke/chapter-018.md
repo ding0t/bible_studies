@@ -22,5 +22,6 @@ draft: false
 - [Pride](../../sin/pride.md) — 18:9-14
 - [Run the Race: Come to Me, All Who Are Weary](../../christian-life/run-the-race.md) — 18:12-14
 - [The Thousand Years: What the Saints Do When Christ Reigns](../../last-things/the-thousand-years.md) — 18:8
+- [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 18:22
 - [Those Who Sigh and Groan: A Heart After God's Own](../../christian-life/those-who-sigh-and-groan.md) — 18:11
 <!-- commentary-index:auto-end -->

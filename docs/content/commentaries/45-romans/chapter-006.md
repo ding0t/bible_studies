@@ -16,6 +16,7 @@ draft: false
 - [Grace](../../salvation/grace.md) — 6:1-2
 - [Jesus, Priest in the Order of Melchizedek](../../jesus/melchizedek-priesthood.md) — 6:10
 - [The Bride of Christ](../../israel-and-church/bride-of-christ.md) — 6:9
+- [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 6:23
 - [Walking in His Will](../../christian-life/walking-in-his-will.md) — 6:13-19
 - [Why We Need Saving](../../sin/why-we-need-saving.md) — 6:16-23
 <!-- commentary-index:auto-end -->

@@ -21,6 +21,7 @@ draft: false
 - [Scribes and Pharisees: a Trade and a School](../../scripture/scribes-and-pharisees.md) — 3:5
 - [Take Up Your Cross](../../christian-life/take-up-your-cross.md) — 3:18-19
 - [The New Jerusalem](../../last-things/new-jerusalem.md) — 3:20
+- [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 3:7-8
 - [Through a Glass, Darkly](../../christian-life/through-a-glass-darkly.md) — 3:8-14
 - [True Worship](../../christian-life/true-worship.md) — 3:3
 - [Verses Often Misquoted](../../scripture/verses-often-misquoted.md) — 3:21

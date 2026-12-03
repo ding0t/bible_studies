@@ -23,6 +23,6 @@ draft: false
 - [Chapter 9](chapter-009.md) — 22 study(ies)
 - [Chapter 10](chapter-010.md) — 25 study(ies)
 - [Chapter 11](chapter-011.md) — 15 study(ies)
-- [Chapter 12](chapter-012.md) — 12 study(ies)
+- [Chapter 12](chapter-012.md) — 13 study(ies)
 - [Chapter 13](chapter-013.md) — 10 study(ies)
 <!-- commentary-index:auto-end -->

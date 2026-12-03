@@ -1,0 +1,146 @@
+# One-minute comic for docs/content/salvation/the-treasure-and-the-pearl.md.
+# Drawn by: python3 utils/build_comics.py the-treasure-and-the-pearl
+# ESV wording verified against study-notes.db (esv-study-bible), 2026-12-03.
+#
+# An echo: the parables Jesus told in the house (Matthew 13:36, 44-46) down the left, and the rich
+# young man down the right, beat for beat, because the study's case is that Matthew 19:21-22 is the
+# merchant in reverse. The word thread under row 1 is the study's verified count: θησαυρός (G2344)
+# and πωλέω (G4453) stand together in Matthew only at 13:44 and 19:21 (bible_concordance on
+# macula-greek-sblgnt). Row 2 sets the parable's joy ("in his joy", 13:44) against the young man's
+# sorrow ("sorrowful", 19:22); the marks are those two words. Row 3 sets the merchant's sale beside
+# Peter's "we have left everything" (19:27). Row 4 crosses to the God who came looking first: the
+# shepherd's search (18:12, which Jesus applies to the Father in 18:14) and the price, Romans 8:32,
+# over empty crosses.
+# The parables give their characters no words, so the parable panels carry Jesus' own telling in
+# text boxes. Matthew does not say what the treasure was: it is drawn as a storage jar in the ground,
+# the way stores were kept in a field (Jeremiah 41:8). The young man is unnamed; he is a generic man,
+# faded as he leaves the story. The shepherd is a generic man: in 18:12 he is "a man".
+
+title = "The Treasure and the Pearl"
+subtitle = "Who sells everything, and who paid for the pearl?"
+layout = [[300, 1, 1], [46, 1], [300, 1, 1], [300, 1, 1], [360, 1, 1]]
+headers = ["The parable (Matthew 13)", "The young man (Matthew 19)"]
+note = "Matthew does not say what the treasure was: drawn as a jar in the ground (Jeremiah 41:8). The parables' figures speak no words."
+point = "Christ is the treasure, and the Father did not spare His Son to make Him yours. When you find Him, let everything else go with joy (Romans 8:32; Matthew 13:44)."
+
+[[panel]]
+ref = "Matthew 13:44"
+scene = "plain"
+sky = "day"
+shows = "a man kneels in a field beside a hole he has dug, where a storage jar glints with gold"
+props = [
+  { what = "hoard", x = 0.62, s = 1.1 },
+]
+cast = [
+  { who = "man", id = "finder", name = "the man in the field", x = 0.36, face = "right", stance = "kneel", pose = "open", marks = ["exclaim"] },
+]
+say = [
+  { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "The kingdom of heaven is like *treasure* hidden in a field, which a man found and covered up.", source = "esv", at = [0.5, 0.12], w = 280 },
+]
+
+[[panel]]
+ref = "Matthew 19:21"
+scene = "street"
+sky = "day"
+shows = "Jesus speaks to a young man"
+cast = [
+  { who = "jesus", x = 0.26, face = "right", pose = "open" },
+  { who = "man", id = "young", name = "the young man", x = 0.72, face = "left", pose = "fold", tone = 2 },
+]
+say = [
+  { by = "jesus", text = "go, sell what you possess and give to the poor, and you will have *treasure* in heaven; and come, follow me.", source = "esv", at = [0.5, 0.08], w = 250 },
+]
+
+[[panel]]
+kind = "thread"
+text = "θησαυρός and πωλέω, “treasure” and “sell”: together in Matthew only at 13:44 and 19:21"
+at = [0.25, 0.75]
+
+[[panel]]
+ref = "Matthew 13:44"
+scene = "plain"
+sky = "day"
+shows = "the man, glad, with his goods set down before a buyer"
+props = [
+  { what = "load", x = 0.52, s = 0.9 },
+]
+cast = [
+  { who = "man", id = "finder", name = "the man in the field", x = 0.30, face = "right", pose = "praise", marks = ["heart"] },
+  { who = "man", id = "buyer", name = "a buyer", x = 0.78, face = "left", pose = "offer", tone = 3 },
+]
+say = [
+  { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "Then *in his joy* he goes and sells all that he has and buys that field.", source = "esv", at = [0.5, 0.1], w = 280 },
+]
+
+[[panel]]
+ref = "Matthew 19:22"
+scene = "street"
+sky = "dusk"
+shows = "the young man walks away, fading, with a sigh; Jesus watches him go"
+cast = [
+  { who = "jesus", x = 0.20, face = "right", pose = "open" },
+  { who = "man", id = "young", name = "the young man", x = 0.70, face = "right", stance = "walk", tone = 2, look = "faded", marks = ["sigh"] },
+]
+say = [
+  { by = "matthew", name = "Matthew", from = [0.5, -0.1], style = "text", text = "When the young man heard this he *went away sorrowful*, for he had great possessions.", source = "esv", at = [0.5, 0.18], w = 250 },
+]
+
+[[panel]]
+ref = "Matthew 13:45-46"
+scene = "street"
+sky = "day"
+shows = "a merchant holds up a single pearl"
+cast = [
+  { who = "man", id = "merchant", name = "the merchant", x = 0.24, face = "right", pose = "raise", holds = "pearl", tone = 1, marks = ["heart"] },
+]
+say = [
+  { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "on finding *one pearl of great value*, went and sold all that he had and bought it.", source = "esv", at = [0.68, 0.30], w = 190 },
+]
+
+[[panel]]
+ref = "Matthew 19:27"
+scene = "street"
+sky = "day"
+shows = "Peter, with two disciples behind him, speaks to Jesus"
+cast = [
+  { who = "peter", x = 0.24, face = "right", pose = "open", tag = "Peter" },
+  { who = "disciple", id = "twelve", name = "the disciples", n = 2, x = 0.06, x2 = 0.14, face = "right", s = 0.85 },
+  { who = "jesus", x = 0.76, face = "left", pose = "open" },
+]
+say = [
+  { by = "peter", text = "See, we have *left everything* and followed you.", source = "esv", at = [0.52, 0.12], w = 190 },
+]
+
+[[panel]]
+ref = "Matthew 18:12-14"
+scene = "hills"
+sky = "dawn"
+caption = "Before anyone finds the treasure, God goes looking."
+caption_w = 300
+aside = "Drawn: a few of the ninety-nine."
+aside_w = 210
+shows = "a shepherd walks toward one lost sheep on the hillside, leaving the flock behind"
+props = [
+  { what = "sheep", n = 3, x = 0.05, x2 = 0.15, s = 0.7 },
+  { what = "sheep", x = 0.88, s = 0.9, face = "left" },
+]
+cast = [
+  { who = "man", id = "shepherd", name = "the shepherd", x = 0.27, face = "right", stance = "walk", holds = "staff", s = 0.85 },
+]
+say = [
+  { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "does he not leave the ninety-nine on the mountains and go *in search of* the one that went astray?", source = "esv", at = [0.69, 0.42], w = 185 },
+]
+
+[[panel]]
+ref = "Romans 8:32"
+scene = "hills"
+sky = "storm"
+caption = "The price of the pearl."
+caption_w = 180
+shows = "three empty crosses on a hill under a dark sky"
+props = [
+  { what = "crosses", x = 0.5, s = 0.75 },
+]
+say = [
+  { by = "paul", name = "Paul", from = [0.5, -0.1], style = "text", text = "He who did not spare *his own Son* but gave him up for us all", source = "esv", at = [0.62, 0.22], w = 220 },
+]

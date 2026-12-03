@@ -19,6 +19,7 @@ draft: false
 - [Partakers of the Divine Nature](../../christian-life/partakers-of-the-divine-nature.md) — 7:17-18
 - [Salt, Light and the Aroma of Christ](../../christian-life/salt-light-and-aroma.md) — 7:24-27
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 7:2
+- [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 7:7-8
 - [The Way](../../jesus/the-way.md) — 7:13-14
 - [When Love Grows Cold: The Falling Away and the Remnant](../../christian-life/when-love-grows-cold.md) — 7:23
 - [Where Two or Three Are Gathered](../../israel-and-church/where-two-or-three-are-gathered.md) — 7:5

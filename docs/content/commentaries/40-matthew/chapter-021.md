@@ -21,5 +21,6 @@ draft: false
 - [The Fig Tree and This Generation](../../last-things/fig-tree-and-this-generation.md) — 21:18-22
 - [The Image and the Kingdoms: Daniel 2 and 7 Through History](../../last-things/the-image-and-the-kingdoms.md) — 21:44
 - [The Names of Jesus](../../jesus/names-of-jesus.md) — 21:42
+- [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 21:33-41
 - [The Way](../../jesus/the-way.md) — 21:32
 <!-- commentary-index:auto-end -->

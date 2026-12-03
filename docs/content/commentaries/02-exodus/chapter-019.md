@@ -16,6 +16,7 @@ draft: false
 - [Feast of Trumpets: Yom Teruah](../../feasts/trumpets.md) — 19:16-20
 - [Grace](../../salvation/grace.md) — 19:5
 - [The Ark of the Covenant](../../jesus/the-heavenly-pattern/ark.md) — 19:16
+- [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 19:5
 - [The Trumpet Call of God](../../last-things/trumpet.md) — 19:16-19
 - [Weeks: Fifty Days to Pentecost](../../feasts/weeks.md) — 19:1
 <!-- commentary-index:auto-end -->

@@ -13,5 +13,6 @@ draft: false
 ## Studies referencing this chapter
 
 - [Scribes and Pharisees: a Trade and a School](../../scripture/scribes-and-pharisees.md) — 12:38
+- [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 12:6
 - [What the Scripture Links Reveal](../../scripture/what-the-links-reveal.md) — 12:30
 <!-- commentary-index:auto-end -->

@@ -27,6 +27,7 @@ draft: false
 - [Take Up Your Cross](../../christian-life/take-up-your-cross.md) — 4:8-10
 - [Teaching the Lord's Prayer at Home](../../christian-life/teaching-the-lords-prayer-at-home.md) — 4:1-11
 - [The Lord's Prayer: What Jesus Taught Us About How to Pray](../../christian-life/lords-prayer.md) — 4:1-4
+- [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 4:18-22
 - [The Twelve: Disciples and Apostles](../../biblical-figures/twelve-apostles.md) — 4:18-22
 - [True Worship](../../christian-life/true-worship.md) — 4:8-10
 - [Verses Often Misquoted](../../scripture/verses-often-misquoted.md) — 4:1-11

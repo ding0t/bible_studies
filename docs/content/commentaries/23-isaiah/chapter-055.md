@@ -16,5 +16,6 @@ draft: false
 - [Bread of Life: The Feeding of the 5,000 and the 4,000](../../jesus/bread-of-life-feeding-the-multitudes.md) — 55:1-3
 - [Faith](../../salvation/faith.md) — 55:1
 - [Proverbs: A Chapter a Day](../../wisdom/proverbs-reflections.md) — 55:9
+- [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 55:1
 - [They Were Given White Robes](../../last-things/they-were-given-white-robes.md) — 55:1
 <!-- commentary-index:auto-end -->

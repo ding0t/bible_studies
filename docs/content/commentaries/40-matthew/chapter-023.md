@@ -23,6 +23,7 @@ draft: false
 - [The New Jerusalem](../../last-things/new-jerusalem.md) — 23:37
 - [The Olivet Discourse](../../last-things/olivet-discourse.md) — 23:36-39
 - [The Scribe Trained for the Kingdom](../../scripture/scribe-trained-for-the-kingdom.md) — 23:34
+- [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 23:37
 - [The Woman Who Touched the Fringe: Uncleanness Running Backwards](../../jesus/woman-with-the-issue-of-blood.md) — 23:5
 - [Verses Often Misquoted](../../scripture/verses-often-misquoted.md) — 23:4
 - [When Love Grows Cold: The Falling Away and the Remnant](../../christian-life/when-love-grows-cold.md) — 23:28

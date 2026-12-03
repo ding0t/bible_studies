@@ -27,6 +27,7 @@ draft: false
 - [The Names of God](../../god/names-of-god.md) — 2:9-11
 - [The Names of Jesus](../../jesus/names-of-jesus.md) — 2:9-11
 - [The Restrainer](../../last-things/the-restrainer.md) — 2:15
+- [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 2:5-11
 - [True Worship](../../christian-life/true-worship.md) — 2:9-11
 - [Walking in His Will](../../christian-life/walking-in-his-will.md) — 2:13
 <!-- commentary-index:auto-end -->
