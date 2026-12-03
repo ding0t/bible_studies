@@ -43,6 +43,7 @@ Add new items here. They get a number and move into their section.
 | [11.2](#112-the-nature-of-god-his-attributes) | The nature of God: His attributes | God the Father |
 | [2.4](#24-the-feedings-and-the-hardened-hearts) | The feedings and the hardened hearts | Jesus |
 | [2.5](#25-the-heavenly-pattern) | The heavenly pattern (series) | Jesus |
+| [2.6](#26-the-kingdom-of-heaven-is-like) | The kingdom of heaven is like (series) | Jesus |
 | [4.2](#42-on-death) | On death | Salvation |
 | [4.5](#45-repentance) | Repentance | Salvation |
 | [4.6](#46-justified) | Justified | Salvation |
@@ -703,6 +704,42 @@ between a memorial and a ceremonial-cleansing reading, with a marked lean to cle
 "make atonement" is said of the altar (Ezekiel 43:20) and the house (Ezekiel 45:20). The
 [statement of faith](statement-of-faith.md) is silent. The altar and house pages can follow the
 [The Thousand Years](../last-things/the-thousand-years.md#the-temple-ezekiel-saw).
+
+### 2.6 The kingdom of heaven is like
+
+The series page is live at [The Kingdom of Heaven Is Like…](../series/kingdom-of-heaven-is-like.md):
+Matthew's ten parables that open "the kingdom of heaven is like" (Matthew 13:24, 31, 33, 44, 45, 47;
+18:23; 20:1; 22:2; 25:1), with the scribe of Matthew 13:52 as an eleventh, in eight weeks. Four weeks
+are written (End of the Age, The Treasure and the Pearl, The Scribe Trained for the Kingdom, The
+Parables of the Olivet Discourse). Four are planned and need a study each; when one is published,
+swap its `planned:` line on the series page for `study:`.
+
+- **The mustard seed and the leaven (Matthew 13:31-33).** Contested, and say so. Leaven elsewhere
+  is corruption (Exodus 12:15; Matthew 16:6, 11-12; 1 Corinthians 5:6-8; Galatians 5:9), and the
+  birds in the mustard's branches meet the birds of Matthew 13:4, which Jesus explains as the evil
+  one (Matthew 13:19). The opposite case is the parables' own frame: each opens "the kingdom of heaven
+  is like", and Luke 13:18-21 sets the pair beside a healing. The Thousand Years already reads the
+  leaven as growth "till it was all leavened" (its "The kingdom grows until it fills the world"
+  line). Settle it from the text and the fathers; if the study disagrees, which page changes is the
+  author's call.
+- **The unforgiving servant (Matthew 18:23-35).** Ten thousand talents against a hundred denarii,
+  the arithmetic verified from a primary source; "my heavenly Father" applies it (Matthew 18:35). The
+  question it answers is Peter's (Matthew 18:21-22). Link
+  [Forgive Us Our Debts](../christian-life/forgiveness.md) and
+  [Where Two or Three Are Gathered](../israel-and-church/where-two-or-three-are-gathered.md), which
+  cite it without treating it.
+- **The labourers in the vineyard (Matthew 20:1-16).** Framed by "the last will be first" (Matthew
+  19:30; 20:16), and told straight after Peter's "what then will we have?" (Matthew 19:27): it
+  answers the same chapter The Treasure and the Pearl reads against the merchant. The master's
+  "do you begrudge my generosity?" (Matthew 20:15) and a denarius as the day's agreed wage (Matthew
+  20:2).
+- **The wedding feast for the king's son (Matthew 22:1-14).** It follows the tenants (Matthew
+  21:33-46): servants sent, then the son, and here servants sent twice to the son's wedding (Matthew
+  22:3-4) before the invitation goes to the roads (Matthew 22:9). The Treasure and the Pearl's "God
+  came looking first" section already uses Matthew 22:4 and 22:9; link it. The wedding garment (Matthew
+  22:11-13) is treated in They Were Given White Robes. Read Luke 14:15-24 in its own setting before
+  comparing. Who the first guests and the later ones are touches Israel and the church: check the
+  conclusion against the [statement of faith](statement-of-faith.md) after the exegesis.
 
 ## 4. Salvation
 
