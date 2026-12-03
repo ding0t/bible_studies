@@ -5,7 +5,7 @@ description: "A public working list of study topics and research items still to 
 tags: ["backlog", "planning", "research", "development"]
 draft: false
 date_created: 2026-08-25
-date_modified: 2026-11-26
+date_modified: 2026-12-03
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -41,7 +41,6 @@ Add new items here. They get a number and move into their section.
 | [1.3](#13-learning-hebrew) | Learning Hebrew | Scripture |
 | [11.1](#111-the-trinity) | The Trinity | God the Father |
 | [11.2](#112-the-nature-of-god-his-attributes) | The nature of God: His attributes | God the Father |
-| [2.1](#21-prophecy-and-jesus) | Prophecy and Jesus | Jesus |
 | [2.4](#24-the-feedings-and-the-hardened-hearts) | The feedings and the hardened hearts | Jesus |
 | [2.5](#25-the-heavenly-pattern) | The heavenly pattern (series) | Jesus |
 | [4.2](#42-on-death) | On death | Salvation |
@@ -98,29 +97,6 @@ What the pop-ups (0.1 and 0.2) left undone.
   so what is left needs a reader's judgement. `references/build/strongs_suggest.py --all` lists it:
   34 words with more than one candidate number (חֶסֶד, pronouns), 40 not in MACULA, and 64 phrases
   where the gloss may belong to one word. The 7 in this page are left for the author.
-- **Every reference names its book.** develop-bible-study now requires `(Revelation 21:2)`, never a
-  bare `(21:2)`, except a continuation within the same citation (`(Revelation 21:2, 9; 22:17)`).
-  912 stand-alone bare references across 46 pages were written before the rule. The pop-up resolves
-  them from the nearest earlier reference, and an edit that moves that reference repoints them with
-  no error: `bride-of-christ.md`'s `(21:2)` opened Isaiah 21:2 after a rewrite cut the sentence naming
-  Revelation 19:7. The 2026-09-27 audit caught only resolutions to a verse that does not exist or
-  with another book named just before, so a wrong book with a real verse can still be hiding. The
-  sweep adds the book to each, checked against its paragraph rather than taken from the resolver.
-  *Done 2026-11-15:* 1,106 book names added across 79 pages, each chosen from what its paragraph
-  discusses (several nearest-reference guesses were the wrong book: John 4:29 opening as Matthew,
-  2 Corinthians 3:17 as Hebrews, Zechariah 13:8-9 as Matthew), and a token check proved nothing
-  else changed. Left bare on purpose: a book named just before the citation ("in Job (1:6; 2:1)"),
-  which the pop-up already resolves and which reads twice if repeated; table cells under a column
-  header naming the book; quotations; non-biblical works (1 Enoch, Jubilees, the Mishnah, Tobit);
-  headings, where adding a book would change the anchor (Olivet Discourse Parables' "(24:45-51)",
-  What Creation Declares' "Where 1:19-23 sits"); and image alt text (Names of God, Names of the
-  Holy Spirit, Lord's Prayer and others, mostly from comic data). Three references numbered by the
-  Hebrew or Aramaic text (Daniel 6:11, Deuteronomy 13:4, Psalm 7:8-9) now carry a `data-ref` to the
-  English verse so the pop-up opens the right one.
-- **A validator warning for a bare reference.** Once the sweep is done, a `validate-content.js`
-  check warns on a chapter-and-verse with no book that is not a continuation in the same citation,
-  so new text cannot drift back. *Done 2026-11-15:* Check 26, with tests in `validate-content.test.js`; the
-  site has no warnings from it.
 - **Pronunciation: prose, card, or neither.** AGENTS.md asks for "the English pronunciation of a
   word" alongside the original text, but most studies give only the transliteration, and the word
   card shows the transliteration without a pronunciation. The studies that do give one use the
@@ -150,48 +126,23 @@ of about four, and record each review in the state file.
 
 - **Priority 1: changed or published since 2026-09-24 with no review since.** Silent doctrinal or
   chronology drift is the risk here.
-  - [Chronology Anchors](../chronology/chronology-anchors.md): 4,600 words the timeline rests on.
-    Reviewed 2026-08-22 alongside Combined Timeline (that day's edits only), then restructured
-    2026-09-20 without review. Reviewed again 2026-10-01; findings await the author.
-  - [At Home with the Lord](../last-things/at-home-with-the-lord.md) (reviewed and fixed 2026-10-04),
-    [Taken Before Judgment](../last-things/taken-before-judgment.md) (reviewed and fixed 2026-10-04),
-    [Six Days of History](../last-things/six-days-of-history.md) and
-    [A Thousand Years in Your Sight](../last-things/a-thousand-years-in-your-sight.md): published
-    2026-09-27 without a review; both reviewed, read and fixed 2026-10-20.
-  - [One Taken, One Left](../last-things/one-taken-one-left.md): reviewed and fixed 2026-10-04; previously never reviewed. The Olivet and
-    rapture studies both point readers to it.
   - [The Olivet Discourse](../last-things/olivet-discourse.md): regrouped 2026-09-28. Last reviewed
     2026-09-04.
-  - [The Bride of Christ](../israel-and-church/bride-of-christ.md): 10,000 words, heavily edited
-    since its 2026-09-23 review.
 - **Priority 2: long, and never reviewed by any model.**
   - [Bible Translations & Source Texts](../scripture/translations.md): the `source_profile` data was distilled from it,
     so an error here reaches every study's choice of translation.
   - [Ancient Texts and Manuscripts](../scripture/ancient-texts-manuscripts.md).
-    [Biblical Numerology](../scripture/numerology.md) was reviewed 2026-10-09.
   - [The Woman Who Touched the Fringe](../jesus/woman-with-the-issue-of-blood.md).
-    [The Woman at the Well](../jesus/woman-at-well.md) was reviewed 2026-09-28.
   - [Paul](../biblical-figures/paul.md) and the ten short apostle pages.
   - [Sin and Idolatry](../sin/idolatry.md): once a stub, now about 5,700 words, with no review
     recorded.
-  - [Fasting](../christian-life/fasting.md) was rewritten and reviewed 2026-10-01, so it drops off
-    this list.
 - **Priority 2b: published since 2026-10-10 with no review recorded in the state file** (checked
-  2026-11-15): [Take Up Your Cross](../christian-life/take-up-your-cross.md),
-  [When Love Grows Cold](../christian-life/when-love-grows-cold.md),
-  [Saved as Through Fire](../salvation/saved-as-through-fire.md),
+  2026-12-02): [Saved as Through Fire](../salvation/saved-as-through-fire.md),
   [What the Scripture Links Reveal](../scripture/what-the-links-reveal.md),
-  [Psalms, Hymns and Spiritual Songs](../christian-life/psalms-hymns-and-spiritual-songs.md),
-  [What Literary Criticism Declares](../scripture/what-literary-criticism-declares.md),
-  [Through a Glass, Darkly](../christian-life/through-a-glass-darkly.md) and
-  [First Take the Log Out](../christian-life/first-take-the-log-out.md). Every other study
-  published since then has a dated `review_` block.
-- **Reviewed, never read.** [Those Who Sigh and Groan](../christian-life/those-who-sigh-and-groan.md)
-  was reviewed 2026-10-21 and published without a read-bible-study pass; run one in a fresh session.
+  [What Literary Criticism Declares](../scripture/what-literary-criticism-declares.md) and
+  [First Take the Log Out](../christian-life/first-take-the-log-out.md).
 - **Priority 3: reviewed before 2026-09-24 and stable since.** The Way, The Trumpet Call of God,
-  The Twelve, Assurance of Salvation and Three Days and Three Nights. The Last Supper's Four Cups
-  (2026-10-01), The Lord's Prayer (2026-10-27), Prayer as Communion (2026-09-29) and Sin and Sexual
-  Immorality (2026-10-17) have been reviewed since, so they drop off.
+  The Twelve, Assurance of Salvation and Three Days and Three Nights.
 
 ### 0.9 Drafts awaiting publication
 
@@ -205,10 +156,9 @@ publish. This list names them by file path and links none, because a published p
 - The Rapture in the Early Church (`last-things/rapture-in-the-early-church.md`) (3,443 words) and
   Meet the Lord in the Air (`last-things/meet-the-lord-in-the-air.md`) (3,138 words).
 
-Published since this list was written, and so off it: How God Answers Prayer and Four Hundred and
-Eighty Years. Three blog posts (`blog/monster-in-man.md`, `blog/sleep-paralysis.md`,
-`blog/the-deceiver.md`, the dream accounts) were taken back to draft on purpose on 2026-11-01 and
-are not waiting on a pass. (List checked 2026-11-15.)
+Three blog posts (`blog/monster-in-man.md`, `blog/sleep-paralysis.md`, `blog/the-deceiver.md`, the
+dream accounts) were taken back to draft on purpose on 2026-11-01 and are not waiting on a pass.
+(List checked 2026-12-02.)
 
 ### 0.10 Cut the AI register
 
@@ -273,8 +223,9 @@ files. The fixes included the "Daughter" and Mark 6:56 claims, 2 Timothy 1:12, L
 the Song 8:6 word count, the "never speak" count on The Twelve, and the Hebrew New Testament
 anchor. The same pass capitalised pronouns for God and Jesus in the studies' own prose and closed
 prayers "In Jesus' name. Amen." What follows is what remains: decisions and new wording that are
-the author's. Checked 2026-11-15: none of the pages below has been edited for these since, and each
-item still stands as written.
+the author's. Checked 2026-12-02: the 2026-11-27 restructure of Christians and Deliverance Ministry
+settled its items (the empty house, the cross and conversion, the single κολαφίζω caveat, the
+Bradley quotation, and a "What this shows about God" section); every other item still stands.
 
 #### Check against a source not held locally
 
@@ -312,10 +263,6 @@ item still stands as written.
 - [Bread of Life](../jesus/bread-of-life-feeding-the-multitudes.md): "abundant" in Theological
   principle against "sufficient, never abundant"; "Grace answers a craving the law once judged"
   (Numbers 11 judges the people); one point made twice.
-- [Christians and Deliverance Ministry](../spiritual-beings/deliverance/christians-and-deliverance.md):
-  what the empty-house danger is to a believer the Spirit indwells; deliverance "at conversion" or
-  "at the cross"; the κολαφίζω caveat appears twice; whether the block quote opening the
-  preparatory-work section is quoted or the site's own words.
 - [The Day No One Knows](../jesus/the-day-no-one-knows.md): name the state-of-exaltation
   distinction behind "no question of incarnational limitation", or soften it.
 - [Assurance of Salvation](../salvation/assurance-of-salvation.md): "the list omits the believer's
@@ -330,7 +277,7 @@ item still stands as written.
 #### New wording only the author can write
 
 - No sentence saying what the passage shows about God, or no "so you…" landing: Prophecy Events
-  and Times and Christians and Deliverance Ministry (neither has Key Takeaways), The Trumpet Call of
+  and Times (no Key Takeaways), The Trumpet Call of
   God ("Then and now"), Genealogy and Times (closing section), Dreams and Visions (Joseph, Daniel,
   Acts 10), What Creation Declares (science section), The Woman Who Touched the Fringe and The
   Twelve ("Theological principle"; election unnamed), Simon the Zealot (reconciliation unnamed),
@@ -630,21 +577,6 @@ everywhere, His knowledge and His power, each from the passages that state it (I
   attributes and the rest, each its own week of [The Nature of God](../series/the-nature-of-god.md).
 
 ## 2. Jesus
-
-### 2.1 Prophecy and Jesus
-
-In progress since 2026-11-25. The ledger is `docs/data/prophecies-of-christ.toml`, and the plan,
-session by session, is `references/study-state/prophecy-and-jesus.yml`. The headings below are
-the ledger's categories.
-
-- Nature
-- Birth and lineage
-- Childhood
-- Ministry
-- Passion
-- Work — redemption
-- Prophet, priest, king
-- Future
 
 ### 2.4 The feedings and the hardened hearts
 
@@ -1015,8 +947,8 @@ scripture is related to this?" or "what is this site about?". Done on 2026-10-21
 Still to do:
 
 - **Questions for the rest.** Write `questions:` for the remaining studies, starting with the ones
-  readers search for. The author should check the first 24, which were drafted by AI. 31 pages
-  carry the field (counted 2026-11-15).
+  readers search for. The author should check the first 24, which were drafted by AI. 36 pages
+  carry the field (counted 2026-12-02).
 - **One small file per Bible chapter.** The studies that treat it, its cross-references and the
   quotations in and out, as JSON. The commentary chapter pages hold this as HTML, kept out of
   search engines.
@@ -1135,3 +1067,5 @@ Kept here so that an old reference like "work on 3.1" still resolves.
 | 10.5 (follow-ups) | Follow-ups from Those Who Sigh and Groan | The four content notes added, 2026-11-15: 2 Peter 2:8's imperfect ἐβασάνιζεν in [Taken Before Judgment](../last-things/taken-before-judgment.md), Ezekiel 36's gift-then-grief order in [Israel's Regathering and Refining](../israel-and-church/israels-regathering-and-refining.md), and links from the Romans 11:4 remnant in [When Love Grows Cold](../christian-life/when-love-grows-cold.md) and Ephesians 4:30 in [The Names of the Holy Spirit](../holy-spirit/names-of-the-holy-spirit.md). What is left moved to [0.7](#07-review-the-older-studies) (its read pass) and [10.9](#109-forks-from-those-who-sigh-and-groan) |
 | 4.4 | Grace | [Grace](../salvation/grace.md), week two of [Saved](../series/saved.md): <span dir="rtl">חֵן</span> (*chen*) from Noah and Moses on the mountain, χάρις (*charis*) in Luke and Paul, Ephesians 2:4-9, Romans 11:6 and 5:15-21, the grace that trains (Titus 2:11-14) and works (1 Corinthians 15:10), published 2026-11-16 |
 | 5.10 | The millennium | [The Thousand Years: What the Saints Do When Christ Reigns](../last-things/the-thousand-years.md): Revelation 20 in its order, the three readings with the case for each, the prophets' pictures, clearing and rebuilding after the tribulation, what the saints do (stated or inferred), Ezekiel's temple (settled in 2.5), and Jewish and early-church expectation behind the extra-biblical warning, published 2026-11-16 |
+| 0.6 (part) | Every reference names its book | 1,106 book names added to bare references across 79 pages, each chosen from its paragraph; validator Check 26 now warns on a bare reference, 2026-11-15 |
+| 2.1 | Prophecy and Jesus | The [Prophecies of Christ](../prophecies-of-christ.md) ledger with its explorer, and the series led by [Foretold Long Ago](../jesus/foretold-long-ago.md), with [Where Jesus Stopped Reading](../jesus/where-jesus-stopped-reading.md), [Known Before, Seen After](../jesus/known-before-seen-after.md) and [Weighing the Prophecies](../jesus/weighing-the-prophecies.md), published 2026-11-26 to 2026-11-28. Open research leads (rabbinic sources, scroll dates) stay in `references/study-state/prophecy-and-jesus.yml` |
