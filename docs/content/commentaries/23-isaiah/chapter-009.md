@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Ezekiel's Temple: The Glory Comes Back to Stay](../../last-things/ezekiels-temple.md) — 9:6
 - [Reading the Song of Songs](../../wisdom/reading-the-song-of-songs.md) — 9:7
 - [Tabernacles: God Dwelling with His People](../../feasts/tabernacles.md) — 9:2
 - [The Angel of the LORD: God the Son Before Bethlehem](../../jesus/the-angel-of-the-lord.md) — 9:6

@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1540" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t d">
+<title id="t">Two cities</title>
+<desc id="d">Above, two city plans side by side, not to one scale. Left, Ezekiel's city, 4,500 cubits square, with three gates a side named for the tribes: on the north Reuben, Judah and Levi; on the east Joseph, Benjamin and Dan; on the south Simeon, Issachar and Zebulun; on the west Gad, Asher and Naphtali (Ezekiel 48:30-34); its name, The LORD Is There (Ezekiel 48:35). Right, John's city, foursquare, with twelve gates of pearl, three a side, the tribes' names on them in no stated order (Revelation 21:12-13, 21), the throne of God and of the Lamb, the river and the tree of life (Revelation 22:1-2), and no temple (Revelation 21:22). In the middle, the two at one scale: John's city is about 949 times as wide as Ezekiel's, which shrinks to a dot. Below, a table of what John keeps from Ezekiel (the high mountain, the twelve gates, the measuring, the river and trees, the presence) and what he changes (a cube for a square, no temple, nothing common or unclean, no sea, no death, no offerings, the apostles' names on the foundations). The plate closes with Revelation 21:3.</desc>
+<rect width="720" height="1540" fill="#faf6ec"/>
+<rect x="8" y="8" width="704" height="1524" fill="none" stroke="#3b2f1e" stroke-width="2.5"/>
+<rect x="14" y="14" width="692" height="1512" fill="none" stroke="#3b2f1e" stroke-width="0.8"/>
+<text x="360.0" y="50.0" font-size="26" fill="#3b2f1e" text-anchor="middle" font-weight="bold" letter-spacing="2">TWO CITIES</text>
+<text x="360.0" y="78.0" font-size="15" fill="#6b5a3e" text-anchor="middle" font-style="italic">Ezekiel 48:30-35 beside Revelation 21:9-22:5</text>
+<path d="M210.0 92 H510.0" stroke="#3b2f1e" stroke-width="0.8"/>
+<circle cx="360.0" cy="92" r="3" fill="#3b2f1e"/>
+<text x="30.0" y="136.0" font-size="13" fill="#6b5a3e" font-weight="bold" letter-spacing="1.2">EZEKIEL’S CITY · EZEKIEL 48:30-35</text>
+<text x="380.0" y="136.0" font-size="13" fill="#6b5a3e" font-weight="bold" letter-spacing="1.2">JOHN’S CITY · REVELATION 21:9-22:5</text>
+<rect x="61.0" y="180.0" width="268" height="264" fill="#efe4d0" stroke="#6b5a3e" stroke-width="0.8" stroke-dasharray="4 3"/>
+<rect x="95.0" y="210.0" width="200.0" height="200.0" fill="#fffdf7" stroke="#3b2f1e" stroke-width="2.2"/>
+<rect x="138.0" y="203.0" width="14" height="14" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="145.0" y="198.0" font-size="11" fill="#3b2f1e" text-anchor="middle" font-style="italic">Reuben</text>
+<rect x="188.0" y="203.0" width="14" height="14" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="195.0" y="198.0" font-size="11" fill="#3b2f1e" text-anchor="middle" font-style="italic">Judah</text>
+<rect x="238.0" y="203.0" width="14" height="14" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="245.0" y="198.0" font-size="11" fill="#3b2f1e" text-anchor="middle" font-style="italic">Levi</text>
+<rect x="288.0" y="253.0" width="14" height="14" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="315.0" y="264.0" font-size="11" fill="#3b2f1e" font-style="italic">Joseph</text>
+<rect x="288.0" y="303.0" width="14" height="14" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="315.0" y="314.0" font-size="11" fill="#3b2f1e" font-style="italic">Benjamin</text>
+<rect x="288.0" y="353.0" width="14" height="14" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="315.0" y="364.0" font-size="11" fill="#3b2f1e" font-style="italic">Dan</text>
+<rect x="138.0" y="403.0" width="14" height="14" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="145.0" y="432.0" font-size="11" fill="#3b2f1e" text-anchor="middle" font-style="italic">Simeon</text>
+<rect x="188.0" y="403.0" width="14" height="14" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="195.0" y="432.0" font-size="11" fill="#3b2f1e" text-anchor="middle" font-style="italic">Issachar</text>
+<rect x="238.0" y="403.0" width="14" height="14" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="245.0" y="432.0" font-size="11" fill="#3b2f1e" text-anchor="middle" font-style="italic">Zebulun</text>
+<rect x="88.0" y="253.0" width="14" height="14" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="75.0" y="264.0" font-size="11" fill="#3b2f1e" text-anchor="end" font-style="italic">Gad</text>
+<rect x="88.0" y="303.0" width="14" height="14" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="75.0" y="314.0" font-size="11" fill="#3b2f1e" text-anchor="end" font-style="italic">Asher</text>
+<rect x="88.0" y="353.0" width="14" height="14" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="75.0" y="364.0" font-size="11" fill="#3b2f1e" text-anchor="end" font-style="italic">Naphtali</text>
+<text x="195.0" y="304.0" font-size="14" fill="#3b2f1e" text-anchor="middle" font-style="italic">“The LORD</text>
+<text x="195.0" y="322.0" font-size="14" fill="#3b2f1e" text-anchor="middle" font-style="italic">Is There”</text>
+<text x="195.0" y="344.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">Ezekiel 48:35</text>
+<text x="195.0" y="468.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">open land, 250 cubits around · 48:17</text>
+<text x="195.0" y="482.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">no temple within: it stands in the priests’ strip</text>
+<text x="195.0" y="496.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">the order along each side is listed, its direction not stated</text>
+<defs><radialGradient id="tc-glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fffbe8"/><stop offset="1" stop-color="#e8c46a" stop-opacity="0"/></radialGradient></defs>
+<rect x="440.0" y="210.0" width="200.0" height="200.0" fill="#e8c46a" stroke="#3b2f1e" stroke-width="4"/>
+<circle cx="490.0" cy="210.0" r="7" fill="#fbf7ee" stroke="#6b5a3e" stroke-width="1.2"/>
+<circle cx="540.0" cy="210.0" r="7" fill="#fbf7ee" stroke="#6b5a3e" stroke-width="1.2"/>
+<circle cx="590.0" cy="210.0" r="7" fill="#fbf7ee" stroke="#6b5a3e" stroke-width="1.2"/>
+<circle cx="640.0" cy="260.0" r="7" fill="#fbf7ee" stroke="#6b5a3e" stroke-width="1.2"/>
+<circle cx="640.0" cy="310.0" r="7" fill="#fbf7ee" stroke="#6b5a3e" stroke-width="1.2"/>
+<circle cx="640.0" cy="360.0" r="7" fill="#fbf7ee" stroke="#6b5a3e" stroke-width="1.2"/>
+<circle cx="490.0" cy="410.0" r="7" fill="#fbf7ee" stroke="#6b5a3e" stroke-width="1.2"/>
+<circle cx="540.0" cy="410.0" r="7" fill="#fbf7ee" stroke="#6b5a3e" stroke-width="1.2"/>
+<circle cx="590.0" cy="410.0" r="7" fill="#fbf7ee" stroke="#6b5a3e" stroke-width="1.2"/>
+<circle cx="440.0" cy="260.0" r="7" fill="#fbf7ee" stroke="#6b5a3e" stroke-width="1.2"/>
+<circle cx="440.0" cy="310.0" r="7" fill="#fbf7ee" stroke="#6b5a3e" stroke-width="1.2"/>
+<circle cx="440.0" cy="360.0" r="7" fill="#fbf7ee" stroke="#6b5a3e" stroke-width="1.2"/>
+<circle cx="540" cy="280" r="70" fill="url(#tc-glow)"/>
+<path d="M526 280 V258 Q540 248 554 258 V280 Z" fill="#fff4cf" stroke="#a67c3d" stroke-width="1.4"/>
+<path d="M540 280 V402.0" stroke="#a9cbe6" stroke-width="10"/>
+<path d="M518 362 V348.5" stroke="#6b4a2a" stroke-width="2.4"/><circle cx="518" cy="343.4" r="9.0" fill="#5f7d3a" stroke="#3f5a24" stroke-width="1"/><circle cx="513.2" cy="347.0" r="6.0" fill="#5f7d3a"/><circle cx="523.1" cy="346.4" r="6.3" fill="#5f7d3a"/><circle cx="521.0" cy="342.2" r="2.2" fill="#c4471c"/><circle cx="512.0" cy="345.5" r="2.2" fill="#c4471c"/>
+<path d="M562 362 V348.5" stroke="#6b4a2a" stroke-width="2.4"/><circle cx="562" cy="343.4" r="9.0" fill="#5f7d3a" stroke="#3f5a24" stroke-width="1"/><circle cx="557.2" cy="347.0" r="6.0" fill="#5f7d3a"/><circle cx="567.1" cy="346.4" r="6.3" fill="#5f7d3a"/><circle cx="565.0" cy="342.2" r="2.2" fill="#c4471c"/><circle cx="556.0" cy="345.5" r="2.2" fill="#c4471c"/>
+<text x="540.0" y="238.0" font-size="11" fill="#3b2f1e" text-anchor="middle" font-style="italic" stroke="#faf6ec" stroke-width="5" stroke-linejoin="round" paint-order="stroke">the throne · 22:1</text>
+<text x="600.0" y="316.0" font-size="12" fill="#8b1e1e" text-anchor="middle" font-weight="bold" stroke="#faf6ec" stroke-width="5" stroke-linejoin="round" paint-order="stroke">no temple</text>
+<text x="600.0" y="330.0" font-size="10.5" fill="#6b5a3e" text-anchor="middle" font-style="italic" stroke="#faf6ec" stroke-width="5" stroke-linejoin="round" paint-order="stroke">21:22</text>
+<text x="540.0" y="438.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">gates of pearl, an angel at each · 21:12, 21</text>
+<text x="540.0" y="454.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">on the gates, the tribes’ names; order not given</text>
+<text x="540.0" y="468.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">east, north, south, west · 21:13</text>
+<text x="540.0" y="482.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">length, width and height equal · 21:16</text>
+<text x="30.0" y="518.0" font-size="13" fill="#6b5a3e" font-weight="bold" letter-spacing="1.5">AT ONE SCALE</text>
+<rect x="60" y="540.0" width="250" height="250" fill="#e8c46a" opacity="0.85" stroke="#a67c3d" stroke-width="2"/>
+<rect x="184.40" y="664.40" width="1.20" height="1.20" fill="#3b2f1e"/>
+<circle cx="185.0" cy="665.0" r="9" fill="none" stroke="#8b1e1e" stroke-width="1.6"/>
+<path d="M194.0 662.0 L470 600.0" stroke="#8b1e1e" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="530" cy="645.0" r="70" fill="#fffdf7" stroke="#8b1e1e" stroke-width="1.6"/>
+<rect x="495.0" y="610.0" width="70.0" height="70.0" fill="#fffdf7" stroke="#3b2f1e" stroke-width="2.2"/>
+<rect x="508.5" y="606.0" width="8" height="8" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1.2"/>
+<rect x="526.0" y="606.0" width="8" height="8" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1.2"/>
+<rect x="543.5" y="606.0" width="8" height="8" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1.2"/>
+<rect x="561.0" y="623.5" width="8" height="8" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1.2"/>
+<rect x="561.0" y="641.0" width="8" height="8" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1.2"/>
+<rect x="561.0" y="658.5" width="8" height="8" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1.2"/>
+<rect x="508.5" y="676.0" width="8" height="8" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1.2"/>
+<rect x="526.0" y="676.0" width="8" height="8" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1.2"/>
+<rect x="543.5" y="676.0" width="8" height="8" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1.2"/>
+<rect x="491.0" y="623.5" width="8" height="8" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1.2"/>
+<rect x="491.0" y="641.0" width="8" height="8" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1.2"/>
+<rect x="491.0" y="658.5" width="8" height="8" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="530.0" y="735.0" font-size="11.5" fill="#8b1e1e" text-anchor="middle" font-style="italic">Ezekiel’s city, magnified</text>
+<text x="185.0" y="810.0" font-size="12" fill="#3b2f1e" text-anchor="middle" font-weight="bold">John’s city, about 2,220 km a side</text>
+<text x="185.0" y="826.0" font-size="11.5" fill="#6b5a3e" text-anchor="middle" font-style="italic">Ezekiel’s, about 2.3 km: one in 949 of the width</text>
+<text x="390.0" y="768.0" font-size="11" fill="#6b5a3e" font-style="italic">Cubit about 52 cm, stadion about 185 m;</text>
+<text x="390.0" y="782.0" font-size="11" fill="#6b5a3e" font-style="italic">both are modern estimates. Any value for</text>
+<text x="390.0" y="796.0" font-size="11" fill="#6b5a3e" font-style="italic">either leaves the ratio near a thousand.</text>
+<text x="30.0" y="862.0" font-size="13" fill="#6b5a3e" font-weight="bold" letter-spacing="1.5">WHAT JOHN KEEPS · WHAT JOHN CHANGES</text>
+<text x="200.0" y="886.0" font-size="11.5" fill="#6b5a3e" font-weight="bold" letter-spacing="1">EZEKIEL</text>
+<text x="450.0" y="886.0" font-size="11.5" fill="#6b5a3e" font-weight="bold" letter-spacing="1">JOHN</text>
+<rect x="30" y="898.0" width="660" height="36" fill="#f6ecd0" opacity="0.85"/>
+<text x="44.0" y="913.0" font-size="12.5" fill="#3b2f1e" font-weight="bold">A very high mountain</text>
+<text x="44.0" y="927.0" font-size="10.5" fill="#a67c3d" font-style="italic">kept</text>
+<text x="200.0" y="913.0" font-size="12" fill="#3b2f1e">“set me down on a very high mountain”</text>
+<text x="200.0" y="927.0" font-size="10.5" fill="#6b5a3e" font-style="italic">Ezekiel 40:2</text>
+<text x="450.0" y="913.0" font-size="12" fill="#3b2f1e">“a great, high mountain”</text>
+<text x="450.0" y="927.0" font-size="10.5" fill="#6b5a3e" font-style="italic">Revelation 21:10</text>
+<rect x="30" y="934.0" width="660" height="36" fill="#f6ecd0" opacity="0.55"/>
+<text x="44.0" y="949.0" font-size="12.5" fill="#3b2f1e" font-weight="bold">Twelve gates</text>
+<text x="44.0" y="963.0" font-size="10.5" fill="#a67c3d" font-style="italic">kept</text>
+<text x="200.0" y="949.0" font-size="12" fill="#3b2f1e">three a side, named for the tribes in order</text>
+<text x="200.0" y="963.0" font-size="10.5" fill="#6b5a3e" font-style="italic">Ezekiel 48:31-34</text>
+<text x="450.0" y="949.0" font-size="12" fill="#3b2f1e">the tribes’ names, no order given</text>
+<text x="450.0" y="963.0" font-size="10.5" fill="#6b5a3e" font-style="italic">Revelation 21:12-13</text>
+<rect x="30" y="970.0" width="660" height="36" fill="#f6ecd0" opacity="0.85"/>
+<text x="44.0" y="985.0" font-size="12.5" fill="#3b2f1e" font-weight="bold">Measured</text>
+<text x="44.0" y="999.0" font-size="10.5" fill="#a67c3d" font-style="italic">kept</text>
+<text x="200.0" y="985.0" font-size="12" fill="#3b2f1e">a reed of six long cubits</text>
+<text x="200.0" y="999.0" font-size="10.5" fill="#6b5a3e" font-style="italic">Ezekiel 40:3, 5</text>
+<text x="450.0" y="985.0" font-size="12" fill="#3b2f1e">“a measuring rod of gold”</text>
+<text x="450.0" y="999.0" font-size="10.5" fill="#6b5a3e" font-style="italic">Revelation 21:15</text>
+<rect x="30" y="1006.0" width="660" height="36" fill="#f6ecd0" opacity="0.55"/>
+<text x="44.0" y="1021.0" font-size="12.5" fill="#3b2f1e" font-weight="bold">River and trees</text>
+<text x="44.0" y="1035.0" font-size="10.5" fill="#a67c3d" font-style="italic">kept</text>
+<text x="200.0" y="1021.0" font-size="12" fill="#3b2f1e">from under the threshold to the sea</text>
+<text x="200.0" y="1035.0" font-size="10.5" fill="#6b5a3e" font-style="italic">Ezekiel 47:1-12</text>
+<text x="450.0" y="1021.0" font-size="12" fill="#3b2f1e">from the throne, through the street</text>
+<text x="450.0" y="1035.0" font-size="10.5" fill="#6b5a3e" font-style="italic">Revelation 22:1-2</text>
+<rect x="30" y="1042.0" width="660" height="36" fill="#f6ecd0" opacity="0.85"/>
+<text x="44.0" y="1057.0" font-size="12.5" fill="#3b2f1e" font-weight="bold">The presence</text>
+<text x="44.0" y="1071.0" font-size="10.5" fill="#a67c3d" font-style="italic">kept</text>
+<text x="200.0" y="1057.0" font-size="12" fill="#3b2f1e">“The LORD Is There”</text>
+<text x="200.0" y="1071.0" font-size="10.5" fill="#6b5a3e" font-style="italic">Ezekiel 48:35</text>
+<text x="450.0" y="1057.0" font-size="12" fill="#3b2f1e">“his name will be on their foreheads”</text>
+<text x="450.0" y="1071.0" font-size="10.5" fill="#6b5a3e" font-style="italic">Revelation 22:4</text>
+<path d="M30 1076.0 H690" stroke="#3b2f1e" stroke-width="1"/>
+<rect x="30" y="1078.0" width="660" height="36" fill="#f1dcd4" opacity="0.55"/>
+<text x="44.0" y="1093.0" font-size="12.5" fill="#3b2f1e" font-weight="bold">Shape and size</text>
+<text x="44.0" y="1107.0" font-size="10.5" fill="#8b1e1e" font-style="italic">changed</text>
+<text x="200.0" y="1093.0" font-size="12" fill="#3b2f1e">a square, 4,500 cubits a side</text>
+<text x="200.0" y="1107.0" font-size="10.5" fill="#6b5a3e" font-style="italic">Ezekiel 48:16</text>
+<text x="450.0" y="1093.0" font-size="12" fill="#3b2f1e">a cube, 12,000 stadia</text>
+<text x="450.0" y="1107.0" font-size="10.5" fill="#6b5a3e" font-style="italic">Revelation 21:16</text>
+<rect x="30" y="1114.0" width="660" height="36" fill="#f1dcd4" opacity="0.85"/>
+<text x="44.0" y="1129.0" font-size="12.5" fill="#3b2f1e" font-weight="bold">The temple</text>
+<text x="44.0" y="1143.0" font-size="10.5" fill="#8b1e1e" font-style="italic">changed</text>
+<text x="200.0" y="1129.0" font-size="12" fill="#3b2f1e">in the priests’ strip, apart from the city</text>
+<text x="200.0" y="1143.0" font-size="10.5" fill="#6b5a3e" font-style="italic">Ezekiel 48:10, 15</text>
+<text x="450.0" y="1129.0" font-size="12" fill="#3b2f1e">“I saw no temple in the city”</text>
+<text x="450.0" y="1143.0" font-size="10.5" fill="#6b5a3e" font-style="italic">Revelation 21:22</text>
+<rect x="30" y="1150.0" width="660" height="36" fill="#f1dcd4" opacity="0.55"/>
+<text x="44.0" y="1165.0" font-size="12.5" fill="#3b2f1e" font-weight="bold">What the city is</text>
+<text x="44.0" y="1179.0" font-size="10.5" fill="#8b1e1e" font-style="italic">changed</text>
+<text x="200.0" y="1165.0" font-size="12" fill="#3b2f1e">“for common use”</text>
+<text x="200.0" y="1179.0" font-size="10.5" fill="#6b5a3e" font-style="italic">Ezekiel 48:15</text>
+<text x="450.0" y="1165.0" font-size="12" fill="#3b2f1e">“nothing unclean will ever enter it”</text>
+<text x="450.0" y="1179.0" font-size="10.5" fill="#6b5a3e" font-style="italic">Revelation 21:27</text>
+<rect x="30" y="1186.0" width="660" height="36" fill="#f1dcd4" opacity="0.85"/>
+<text x="44.0" y="1201.0" font-size="12.5" fill="#3b2f1e" font-weight="bold">The sea</text>
+<text x="44.0" y="1215.0" font-size="10.5" fill="#8b1e1e" font-style="italic">changed</text>
+<text x="200.0" y="1201.0" font-size="12" fill="#3b2f1e">fishermen spread their nets</text>
+<text x="200.0" y="1215.0" font-size="10.5" fill="#6b5a3e" font-style="italic">Ezekiel 47:10</text>
+<text x="450.0" y="1201.0" font-size="12" fill="#3b2f1e">“the sea was no more”</text>
+<text x="450.0" y="1215.0" font-size="10.5" fill="#6b5a3e" font-style="italic">Revelation 21:1</text>
+<rect x="30" y="1222.0" width="660" height="36" fill="#f1dcd4" opacity="0.55"/>
+<text x="44.0" y="1237.0" font-size="12.5" fill="#3b2f1e" font-weight="bold">Death</text>
+<text x="44.0" y="1251.0" font-size="10.5" fill="#8b1e1e" font-style="italic">changed</text>
+<text x="200.0" y="1237.0" font-size="12" fill="#3b2f1e">priests may mourn a father or mother</text>
+<text x="200.0" y="1251.0" font-size="10.5" fill="#6b5a3e" font-style="italic">Ezekiel 44:25</text>
+<text x="450.0" y="1237.0" font-size="12" fill="#3b2f1e">“death shall be no more”</text>
+<text x="450.0" y="1251.0" font-size="10.5" fill="#6b5a3e" font-style="italic">Revelation 21:4</text>
+<rect x="30" y="1258.0" width="660" height="36" fill="#f1dcd4" opacity="0.85"/>
+<text x="44.0" y="1273.0" font-size="12.5" fill="#3b2f1e" font-weight="bold">Offerings</text>
+<text x="44.0" y="1287.0" font-size="10.5" fill="#8b1e1e" font-style="italic">changed</text>
+<text x="200.0" y="1273.0" font-size="12" fill="#3b2f1e">sin offerings to make atonement</text>
+<text x="200.0" y="1287.0" font-size="10.5" fill="#6b5a3e" font-style="italic">Ezekiel 45:17</text>
+<text x="450.0" y="1273.0" font-size="12" fill="#3b2f1e">none named; the Lamb its temple and its lamp</text>
+<text x="450.0" y="1287.0" font-size="10.5" fill="#6b5a3e" font-style="italic">Revelation 21:22-23</text>
+<rect x="30" y="1294.0" width="660" height="36" fill="#f1dcd4" opacity="0.55"/>
+<text x="44.0" y="1309.0" font-size="12.5" fill="#3b2f1e" font-weight="bold">Foundations</text>
+<text x="44.0" y="1323.0" font-size="10.5" fill="#8b1e1e" font-style="italic">changed</text>
+<text x="200.0" y="1309.0" font-size="12" fill="#3b2f1e">none named</text>
+<text x="200.0" y="1323.0" font-size="10.5" fill="#6b5a3e" font-style="italic">Ezekiel 48:30-35</text>
+<text x="450.0" y="1309.0" font-size="12" fill="#3b2f1e">the twelve apostles’ names</text>
+<text x="450.0" y="1323.0" font-size="10.5" fill="#6b5a3e" font-style="italic">Revelation 21:14</text>
+<rect x="30" y="898.0" width="660" height="432" fill="none" stroke="#3b2f1e" stroke-width="1.2"/>
+<path d="M210.0 1370.0 H510.0" stroke="#a67c3d" stroke-width="0.8"/>
+<text x="360.0" y="1394.0" font-size="15" fill="#3b2f1e" text-anchor="middle" font-style="italic">“Behold, the dwelling place of God is with man. He will dwell with them, and</text>
+<text x="360.0" y="1415.0" font-size="15" fill="#3b2f1e" text-anchor="middle" font-style="italic">they will be his people, and God himself will be with them as their God.”</text>
+<text x="360.0" y="1436.0" font-size="13" fill="#6b5a3e" text-anchor="middle" font-style="italic">Revelation 21:3, ESV</text>
+<text x="696.0" y="1518.0" font-size="11" fill="#6b5a3e" text-anchor="end" font-style="italic">After the manner of Clarence Larkin · the-way.lewy.au</text>
+</svg>

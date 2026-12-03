@@ -4,7 +4,7 @@ category: "other"
 description: "End-times prophecy, read dispensationally."
 draft: false
 date_created: 2026-08-07
-date_modified: 2026-11-16
+date_modified: 2026-12-03
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -56,6 +56,14 @@ End-times prophecy, read dispensationally.
     Matthew's five uses of 'the end of the age', the Greek word he shares with Daniel, and why Hebrews and Paul say the end of the ages has already come: it opened at the cross and closes at Christ's return, and Jesus is with you every day in between.
 
     [:octicons-arrow-right-24: Read](end-of-the-age.md)
+
+-   __Ezekiel's Temple: The Glory Comes Back to Stay__
+
+    ---
+
+    Ezekiel 40-48 read in its book: the glory that left by the east gate returns by it. A fulfilment ledger tests the second temple, the church, the thousand years and the new Jerusalem against the vision's own details, and the study weighs the offerings beside the cross, the prince beside the King, and the LORD who is there.
+
+    [:octicons-arrow-right-24: Read](ezekiels-temple.md)
 
 -   __The Fig Tree and This Generation__
 

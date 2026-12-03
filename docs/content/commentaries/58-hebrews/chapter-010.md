@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [A Day Is a Thousand Years](../../last-things/day-is-a-thousand-years.md) — 10:25
+- [Ezekiel's Temple: The Glory Comes Back to Stay](../../last-things/ezekiels-temple.md) — 10:4
 - [Faith](../../salvation/faith.md) — 10:38-39
 - [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 10:1
 - [Hurt by the Church: Wolves, Weeds and the Good Shepherd](../../christian-life/hurt-by-the-church.md) — 10:25

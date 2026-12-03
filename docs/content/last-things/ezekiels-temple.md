@@ -4,11 +4,11 @@ category: "prophecy"
 description: "Ezekiel 40-48 read in its book: the glory that left by the east gate returns by it. A fulfilment ledger tests the second temple, the church, the thousand years and the new Jerusalem against the vision's own details, and the study weighs the offerings beside the cross, the prince beside the King, and the LORD who is there."
 tags: ["ezekiel", "revelation", "hebrews", "zechariah", "ezra", "haggai", "acts", "matthew", "luke", "2-corinthians", "temple", "priesthood", "millennium", "dispensationalism", "atonement", "messianic-prophecy", "christology", "church-fathers", "talmud", "method/word-study", "lang/hebrew", "lang/greek"]
 questions: ["Has Ezekiel's temple been built?", "Why does Ezekiel's temple have sacrifices after the cross?", "Who is the prince in Ezekiel 44-48?"]
-draft: true
+draft: false
 primary_passage: "Ezekiel 40:1-48:35"
 bible_references: ["Ezekiel 8:1-11:25", "Ezekiel 16:62-63", "Ezekiel 20:40-41", "Ezekiel 34:11-24", "Ezekiel 36:22-28", "Ezekiel 37:22-28", "Ezekiel 39:28-29", "Zechariah 6:12-13", "Zechariah 14:4-9", "Zechariah 14:16", "Haggai 2:3-9", "Ezra 3:12", "Ezra 6:3", "Ezra 6:18", "Isaiah 9:6", "Daniel 9:25", "Isaiah 61:1-2", "Luke 4:16-21", "Hosea 5:15", "Jeremiah 30:9", "Leviticus 16:34", "Numbers 6:13-14", "Numbers 28:11", "Matthew 23:37-24:3", "Luke 19:37-44", "Luke 19:10", "Luke 20:35-36", "Luke 22:15-16", "John 1:14", "John 7:37-39", "John 10:11-16", "Acts 1:9-12", "Acts 5:31", "Acts 21:23-26", "2 Corinthians 6:16-7:1", "Hebrews 9:7", "Hebrews 9:13", "Hebrews 10:4", "Hebrews 10:18", "Revelation 1:15", "Revelation 11:1-2", "Revelation 20:1-9", "Revelation 21:1-4", "Revelation 21:10-27", "Revelation 22:1-4"]
 date_created: 2026-11-25
-date_modified: 2026-11-25
+date_modified: 2026-12-03
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -249,6 +249,8 @@ link between them is an inference.
 | 47:1-12 | The river |
 | 47:13-48:35 | The boundaries, the twelve tribes in strips, and the city with twelve gates named for the tribes |
 
+[![The house measured: a ground plan of Ezekiel's temple drawn to the measures of Ezekiel 40-42, north up. A wall 500 cubits square (Ezekiel 42:15-20) with gates of 50 by 25 cubits on the east, north and south, each with seven steps and three side rooms a side (Ezekiel 40:6-27); the outer court with its pavement and thirty chambers (Ezekiel 40:17); the inner court 100 cubits square with three gates of eight steps (Ezekiel 40:28-37, 47); eight tables at the north inner gate (Ezekiel 40:38-43); the altar with its steps to the east (Ezekiel 43:13-17); the house with vestibule, nave and Most Holy Place (Ezekiel 40:48-41:14); the building to the west (Ezekiel 41:12); the priests' chambers (Ezekiel 42:1-14); the kitchens in the corners (Ezekiel 46:21-24); the shut east gate (Ezekiel 44:1-2); and a gold line for the glory's way in (Ezekiel 43:4). Below, five strips add the measures end to end: 100, 100, 100, 50, 100 and 50 make 500 west to east; 50, 100, 50, 100, 50, 100 and 50 make 500 north to south; the house's length and breadth each make 100; a gate's parts make 50. The vestibule is drawn 12 cubits deep and dashed: the Hebrew of Ezekiel 40:49 reads 11, a cubit short of the 100 the Hebrew gives in Ezekiel 41:13, and the Septuagint reads 12; the Hebrew does not count its steps. The Hebrew of Ezekiel 42:16-19 reads 500 reeds; the wall is drawn 500 cubits because Ezekiel 42:20 and 45:2 give 500 with no unit, the wall is the one of Ezekiel 40:5 that the gates stand in, and the measures from it close at 500 cubits.](../assets/img/last-things/house-measured.svg)](../assets/img/last-things/house-measured.svg)
+
 Several things in Moses' tabernacle and Solomon's temple are missing. The concordance finds no ark
 (H727), no lampstand (H4501), no veil (H6532) and no mercy seat (H3727) anywhere in Ezekiel, and no
 "high priest". There is a wooden altar that the guide calls "the table that is before the LORD"
@@ -256,6 +258,34 @@ Several things in Moses' tabernacle and Solomon's temple are missing. The concor
 comes from the glory itself: "the earth shone with his glory" (Ezekiel 43:2, ESV). In John's city,
 "its lamp is the Lamb" (Revelation 21:23, ESV), which is where
 [The Lampstand](../jesus/the-heavenly-pattern/lampstand.md#ezekiels-temple) left the question.
+
+[![The houses at one scale. First, footprints: Ezekiel's sanctuary 500 cubits square (Ezekiel 42:20) beside the tabernacle's court of 100 by 50 (Exodus 27:18), Solomon's house of 60 by 20 with a vestibule of 10 (1 Kings 6:2-3), and the second temple, 60 cubits broad with no length given (Ezra 6:3); the Mishnah's Temple Mount is also 500 square (Middot 2:1). Second, the three houses lined up at their Most Holy Places: the tabernacle's inner room of 10 (inferred), Solomon's of 20, Ezekiel's of 20, each with a holy place twice its length. Third, the Most Holy Place from tent to city: a cube of 10, Solomon's cube of 20 (1 Kings 6:20), Ezekiel's square of 20 with no height given (Ezekiel 41:4), and the new Jerusalem's cube of 12,000 stadia (Revelation 21:16), about 2,220 km a side. The plate closes with Revelation 21:22.](../assets/img/last-things/houses-at-one-scale.svg)](../assets/img/last-things/houses-at-one-scale.svg)
+
+### Why so much detail
+
+Ezekiel 40-42 measures the house in 102 verses, nearly as many as the LORD gave Moses for the tabernacle
+(Exodus 25-27; 30). The detail is a builder's brief. Ezekiel is to write the design down "so that they may
+keep its complete design and all its statutes and may carry them out" (Ezekiel 43:11, BSB). The city John
+sees comes "down out of heaven from God" finished (Revelation 21:2, ESV), in fourteen verses.
+
+[![Who builds it: a bar for each house, as long as the verses that give its measures. The tabernacle, 104 verses and 80 more as built (Exodus 25-27; 30; 36-38); Solomon's temple, 74 and 39 retold (1 Kings 6-7; 2 Chronicles 3-4); the second temple, 2 (Ezra 6:3-4); Ezekiel's temple, 102 (Ezekiel 40:5-42:20; 43:13-17; 46:19-24); the temple John measures, 2 (Revelation 11:1-2); the new Jerusalem, 14 (Revelation 21:10-21; 22:1-2). The houses people build to God's pattern carry the most; the city God builds comes down finished (Revelation 21:2; Hebrews 11:10).](../assets/img/last-things/who-builds-it.svg)](../assets/img/last-things/who-builds-it.svg)
+
+The measures agree with each other. The parts of every gate, court and room add up to the totals Ezekiel
+gives, so a reader with a reed can check the plan; the strips under the plan above do the sums.
+
+The measures also draw lines. Each wall, gate and flight of steps marks how near a person may come, and the
+land is laid out in rings around the house. The priests are to "teach my people the difference between the
+holy and the common" (Ezekiel 44:23, ESV).
+
+[![Going up and going in: a section along the temple's east-west axis. Seven steps climb to the outer gate (Ezekiel 40:22, 26), eight to the inner gate (Ezekiel 40:31), and a flight the Hebrew does not count to the vestibule (Ezekiel 40:49); no heights are given except the altar's (Ezekiel 43:13-15). Below, bars show how far each party comes: the people of the land to the entrance of the inner east gate (Ezekiel 46:3, 9); the Levites at the gates (Ezekiel 44:11-13); the prince to the inner gate's threshold (Ezekiel 44:3; 46:2); the sons of Zadok to the table before the LORD (Ezekiel 44:15-17); Ezekiel to the nave, with only his guide entering the inner room (Ezekiel 41:1-4); and the glory, which fills the house (Ezekiel 43:2-5). The plate closes with Ezekiel 44:23.](../assets/img/last-things/going-in.svg)](../assets/img/last-things/going-in.svg)
+
+[![Holy and common: five frames, each opening into the next. The land in thirteen strips, Dan to Judah, the portion, then Benjamin to Gad (Ezekiel 48:1-29). The portion, 25,000 cubits square between the prince's lands, holding the Levites' strip, holy (Ezekiel 48:13-14), the priests' strip, most holy, with the sanctuary in it (Ezekiel 48:10-12), and the city's strip for common use (Ezekiel 48:15-18). The sanctuary, 500 square with 50 of open space (Ezekiel 45:2); the inner court and the house; and the inner room, 20 cubits square: 'This is the Most Holy Place' (Ezekiel 41:4). The plate closes with Ezekiel 43:12.](../assets/img/last-things/holy-and-common.svg)](../assets/img/last-things/holy-and-common.svg)
+
+And they answer chapter 8. Ezekiel saw the first temple defiled at its gates, on its walls and between its
+porch and altar. The plan of chapters 40-46 answers those places one by one, and Ezekiel draws three of the
+links himself (Ezekiel 43:7-9; 44:6-15).
+
+[![The abominations answered. Above, a sketch of Solomon's temple as Ezekiel toured it in 592 BC, with the image of jealousy at the north inner gate (Ezekiel 8:3, 5), the room of pictures (Ezekiel 8:7-12), women weeping for Tammuz (Ezekiel 8:14), twenty-five men worshiping the sun between the porch and the altar (Ezekiel 8:16), and the kings' threshold by the LORD's (Ezekiel 43:8). Below, each defilement beside its answer in the plan: the kings' dead put far away (Ezekiel 43:9), no foreigner in the sanctuary (Ezekiel 44:9), and the Levites at the gates (Ezekiel 44:11-15), which Ezekiel links himself; and, dashed as this site's pairings, the offering tables at the north inner gate (Ezekiel 40:38-43), the carved cherubim and palms (Ezekiel 41:17-20), and the glory entering by the shut east gate (Ezekiel 43:2-4; 44:1-2).](../assets/img/last-things/abominations-answered.svg)](../assets/img/last-things/abominations-answered.svg)
 
 ### The river
 
@@ -334,6 +364,8 @@ defile themselves for a dead father or mother (Ezekiel 44:25). "The sea was no m
 21:1, ESV), and Ezekiel's fishermen spread nets by one. "Nothing unclean will ever enter it"
 (Revelation 21:27, ESV), and Ezekiel's house is cleansed "for anyone who has sinned through error or
 ignorance" (Ezekiel 45:20, ESV).
+
+[![Two cities. Ezekiel's city, 4,500 cubits square, its twelve gates named Reuben, Judah and Levi on the north, Joseph, Benjamin and Dan on the east, Simeon, Issachar and Zebulun on the south, Gad, Asher and Naphtali on the west, and its name The LORD Is There (Ezekiel 48:30-35). John's city, a cube with twelve gates of pearl, the throne, the river and the tree of life, and no temple (Revelation 21:12-22:2). At one scale John's city is about 950 times as wide, and Ezekiel's is a dot within it. A table lists what John keeps (the high mountain, the twelve gates, the measuring, the river and trees, the presence) and what he changes (a cube, no temple, nothing unclean, no sea, no death, no offerings, the apostles' names). The plate closes with Revelation 21:3.](../assets/img/last-things/two-cities.svg)](../assets/img/last-things/two-cities.svg)
 
 ### The thousand years
 
@@ -633,6 +665,8 @@ the price of His nearness.
 | Now | "You are God's temple… God's Spirit dwells in you" | 1 Corinthians 3:16 |
 | The thousand years | "The place of my throne… where I will dwell" | Ezekiel 43:7 |
 | The new creation | "Its temple is the Lord God the Almighty and the Lamb" | Revelation 21:22 |
+
+[![The dwellings across the eight days: a chart of every house God filled or will fill, on this site's chronology, with time running down through seven thousand-year days and an eighth. The presence: Eden (Genesis 3:8); the tabernacle from 1445 BC (Exodus 40:34); Solomon's temple (2 Chronicles 7:1); gone in 592 BC (Ezekiel 10-11) and absent from the second temple; in Jesus (John 1:14); in His people now (1 Corinthians 3:16); filling Ezekiel's temple in the thousand years (Ezekiel 43:5); and the light of the new Jerusalem (Revelation 21:23). The tabernacle 1445-959 BC; Solomon's temple 966-586 BC; the second temple 536 BC to AD 70, defiled in 167 BC and rebuilt by Herod from 20 BC; the temple of His body (John 2:21); the church; a temple defiled before His return, undated (2 Thessalonians 2:4); Ezekiel's temple, seen in 573 BC and built in the seventh day; and the new Jerusalem in the eighth, with no end. An enlarged strip shows 1500 BC to AD 100. Matching days to millennia is the site's reading.](../assets/img/last-things/dwellings-across-the-ages.svg)](../assets/img/last-things/dwellings-across-the-ages.svg)
 
 The last line of Ezekiel names the city: "The LORD Is There" (Ezekiel 48:35, ESV), <span
 dir="rtl">יְהוָה שָׁמָּה</span> (*YHWH shammah*). The last chapter of the Bible finishes the same

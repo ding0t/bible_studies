@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [A New Heaven and a New Earth](../../last-things/new-heaven-and-new-earth.md) — 37:27
+- [Ezekiel's Temple: The Glory Comes Back to Stay](../../last-things/ezekiels-temple.md) — 37:22-28
 - [Israel's Regathering and Refining](../../israel-and-church/israels-regathering-and-refining.md) — 37:11-12
 - [The Fig Tree and This Generation](../../last-things/fig-tree-and-this-generation.md) — 37:8
 - [The Names of the Holy Spirit](../../holy-spirit/names-of-the-holy-spirit.md) — 37:9-14

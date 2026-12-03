@@ -15,6 +15,7 @@ draft: false
 - [Tabernacles: God Dwelling with His People](../../feasts/tabernacles.md) — 7:37-39 (primary passage)
 - ["You Are Gods": Psalm 82, John 10 and the Authority God Lends](../../jesus/you-are-gods.md) — 7:24
 - [A New Heaven and a New Earth](../../last-things/new-heaven-and-new-earth.md) — 7:37-38
+- [Ezekiel's Temple: The Glory Comes Back to Stay](../../last-things/ezekiels-temple.md) — 7:37-39
 - [First Take the Log Out](../../christian-life/first-take-the-log-out.md) — 7:24
 - [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 7:10
 - [Is Christ Divided?](../../christian-life/is-christ-divided.md) — 7:43

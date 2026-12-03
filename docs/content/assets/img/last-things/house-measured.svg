@@ -1,0 +1,447 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1870" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t d">
+<title id="t">The house measured</title>
+<desc id="d">A ground plan of Ezekiel's temple drawn to the measures of Ezekiel 40-42, north up and east to the right. An outer wall 500 cubits square (Ezekiel 42:15-20) with a gate of 50 by 25 cubits on the east, north and south, each with seven steps and three side rooms a side (Ezekiel 40:6-27); the outer court with its pavement and thirty chambers, their arrangement not stated (Ezekiel 40:17-18); the inner court 100 cubits square with three inner gates of eight steps facing the outer court (Ezekiel 40:28-37, 47); eight tables at the north inner gate (Ezekiel 40:38-43); the altar in the middle of the inner court with its steps to the east (Ezekiel 43:13-17); the house, 100 cubits long, with vestibule, nave and Most Holy Place (Ezekiel 40:48-41:14); the building to the west (Ezekiel 41:12); the priests' chambers (Ezekiel 42:1-14); the kitchens in the four corners (Ezekiel 46:21-24); and the shut east gate (Ezekiel 44:1-2). A gold line runs from the east gate to the Most Holy Place, the way the glory entered (Ezekiel 43:4). Below, five strips add the measures end to end: west to east 100, 100, 100, 50, 100 and 50 make 500; north to south 50, 100, 50, 100, 50, 100 and 50 make 500; the house's length and breadth each make 100; and a gate's parts make 50. The vestibule is drawn 12 cubits deep, dashed: the Hebrew of Ezekiel 40:49 reads 11, which leaves the house a cubit short of the 100 the Hebrew gives in 41:13, and the Septuagint reads 12. The Hebrew does not count the steps up to the vestibule, so they are drawn as a flight.</desc>
+<rect width="720" height="1870" fill="#faf6ec"/>
+<rect x="8" y="8" width="704" height="1854" fill="none" stroke="#3b2f1e" stroke-width="2.5"/>
+<rect x="14" y="14" width="692" height="1842" fill="none" stroke="#3b2f1e" stroke-width="0.8"/>
+<text x="360.0" y="50.0" font-size="26" fill="#3b2f1e" text-anchor="middle" font-weight="bold" letter-spacing="2">THE HOUSE MEASURED</text>
+<text x="360.0" y="78.0" font-size="15" fill="#6b5a3e" text-anchor="middle" font-style="italic">Ezekiel 40-42, drawn to its measures</text>
+<path d="M210.0 92 H510.0" stroke="#3b2f1e" stroke-width="0.8"/>
+<circle cx="360.0" cy="92" r="3" fill="#3b2f1e"/>
+<rect x="85.0" y="150.0" width="550.0" height="550.0" rx="0" fill="#f3ead6" stroke="#3b2f1e" stroke-width="0"/>
+<rect x="91.6" y="156.6" width="536.8" height="48.4" rx="0" fill="#e6d7b6" stroke="none" stroke-width="1.0"/>
+<rect x="91.6" y="645.0" width="536.8" height="48.4" rx="0" fill="#e6d7b6" stroke="none" stroke-width="1.0"/>
+<rect x="580.0" y="156.6" width="48.4" height="536.8" rx="0" fill="#e6d7b6" stroke="none" stroke-width="1.0"/>
+<rect x="91.6" y="205.0" width="488.4" height="440.0" rx="0" fill="#f3ead6" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="142.2" y="167.6" width="15.4" height="13.2" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="181.8" y="167.6" width="15.4" height="13.2" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="221.4" y="167.6" width="15.4" height="13.2" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="261.0" y="167.6" width="15.4" height="13.2" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="300.6" y="167.6" width="15.4" height="13.2" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="404.0" y="167.6" width="15.4" height="13.2" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="443.6" y="167.6" width="15.4" height="13.2" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="483.2" y="167.6" width="15.4" height="13.2" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="522.8" y="167.6" width="15.4" height="13.2" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="562.4" y="167.6" width="15.4" height="13.2" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="142.2" y="669.2" width="15.4" height="13.2" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="181.8" y="669.2" width="15.4" height="13.2" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="221.4" y="669.2" width="15.4" height="13.2" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="261.0" y="669.2" width="15.4" height="13.2" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="300.6" y="669.2" width="15.4" height="13.2" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="404.0" y="669.2" width="15.4" height="13.2" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="443.6" y="669.2" width="15.4" height="13.2" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="483.2" y="669.2" width="15.4" height="13.2" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="522.8" y="669.2" width="15.4" height="13.2" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="562.4" y="669.2" width="15.4" height="13.2" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="599.8" y="202.8" width="15.4" height="13.2" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="599.8" y="242.4" width="15.4" height="13.2" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="599.8" y="282.0" width="15.4" height="13.2" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="599.8" y="321.6" width="15.4" height="13.2" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="599.8" y="361.2" width="15.4" height="13.2" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="599.8" y="464.6" width="15.4" height="13.2" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="599.8" y="504.2" width="15.4" height="13.2" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="599.8" y="543.8" width="15.4" height="13.2" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="599.8" y="583.4" width="15.4" height="13.2" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="599.8" y="623.0" width="15.4" height="13.2" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="91.6" y="156.6" width="44.0" height="33.0" rx="0" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1.1"/>
+<circle cx="113.6" cy="173.1" r="4" fill="none" stroke="#8b1e1e" stroke-width="1.2"/>
+<rect x="584.4" y="156.6" width="44.0" height="33.0" rx="0" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1.1"/>
+<circle cx="606.4" cy="173.1" r="4" fill="none" stroke="#8b1e1e" stroke-width="1.2"/>
+<rect x="91.6" y="660.4" width="44.0" height="33.0" rx="0" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1.1"/>
+<circle cx="113.6" cy="676.9" r="4" fill="none" stroke="#8b1e1e" stroke-width="1.2"/>
+<rect x="584.4" y="660.4" width="44.0" height="33.0" rx="0" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1.1"/>
+<circle cx="606.4" cy="676.9" r="4" fill="none" stroke="#8b1e1e" stroke-width="1.2"/>
+<rect x="88.3" y="153.3" width="543.4" height="543.4" fill="none" stroke="#d8c8a6" stroke-width="6.6"/>
+<rect x="85.0" y="150.0" width="550.0" height="550.0" rx="0" fill="none" stroke="#3b2f1e" stroke-width="1.8"/>
+<rect x="91.6" y="156.6" width="536.8" height="536.8" rx="0" fill="none" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="195.0" y="315.0" width="110.0" height="55.0" rx="0" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="195.0" y="359.0" width="110.0" height="11.0" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.6" stroke-dasharray="4 3"/>
+<rect x="195.0" y="480.0" width="110.0" height="55.0" rx="0" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="195.0" y="480.0" width="110.0" height="11.0" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.6" stroke-dasharray="4 3"/>
+<rect x="195.0" y="315.0" width="13.2" height="27.5" rx="0" fill="#e9d3c4" stroke="#6b5a3e" stroke-width="0.6" stroke-dasharray="4 3"/>
+<rect x="305.0" y="370.0" width="110.0" height="110.0" rx="0" fill="#f6ecd0" stroke="#3b2f1e" stroke-width="1.6"/>
+<rect x="173.0" y="370.0" width="132.0" height="110.0" rx="0" fill="#efe6cf" stroke="#3b2f1e" stroke-width="1.2"/>
+<rect x="85.0" y="370.0" width="88.0" height="110.0" rx="0" fill="#d8c8a6" stroke="#3b2f1e" stroke-width="1.2"/>
+<rect x="90.5" y="375.5" width="77.0" height="99.0" rx="0" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="195.0" y="392.0" width="110.0" height="66.0" rx="0" fill="#e9dfc6" stroke="#6b5a3e" stroke-width="0.6"/>
+<rect x="195.0" y="397.5" width="110.0" height="55.0" rx="0" fill="#d8c8a6" stroke="#3b2f1e" stroke-width="1.3"/>
+<rect x="200.5" y="403.0" width="4.4" height="44.0" rx="0" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.6"/>
+<rect x="211.5" y="414.0" width="22.0" height="22.0" rx="0" fill="#e8c46a" stroke="#3b2f1e" stroke-width="0.9"/>
+<rect x="235.7" y="414.0" width="44.0" height="22.0" rx="0" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.9"/>
+<rect x="286.3" y="414.0" width="13.2" height="22.0" rx="0" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.9" stroke-dasharray="4 3"/>
+<rect x="200.5" y="403.0" width="85.8" height="4.4" rx="0" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.6"/>
+<rect x="200.5" y="442.6" width="85.8" height="4.4" rx="0" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.6"/>
+<circle cx="306.6" cy="411.8" r="2.2" fill="#3b2f1e"/>
+<circle cx="306.6" cy="438.2" r="2.2" fill="#3b2f1e"/>
+<rect x="307.2" y="418.4" width="11.0" height="13.2" rx="0" fill="#e6d7b6" stroke="#3b2f1e" stroke-width="0.6" stroke-dasharray="4 3"/>
+<rect x="237.9" y="423.5" width="2.4" height="3" fill="#a67c3d"/>
+<rect x="350.1" y="415.1" width="19.8" height="19.8" rx="0" fill="#fffdf7" stroke="#6b5a3e" stroke-width="0.7" stroke-dasharray="4 3"/>
+<rect x="352.3" y="417.3" width="15.4" height="15.4" rx="0" fill="#d8c8a6" stroke="#3b2f1e" stroke-width="1"/>
+<rect x="353.4" y="418.4" width="13.2" height="13.2" rx="0" fill="#c86a3a" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M371.0 421.7 V428.3" stroke="#3b2f1e" stroke-width="0.7"/>
+<path d="M372.8 421.7 V428.3" stroke="#3b2f1e" stroke-width="0.7"/>
+<path d="M374.5 421.7 V428.3" stroke="#3b2f1e" stroke-width="0.7"/>
+<path d="M376.3 421.7 V428.3" stroke="#3b2f1e" stroke-width="0.7"/>
+<rect x="580.0" y="411.2" width="55.0" height="27.5" fill="#d8c8a6" stroke="#3b2f1e" stroke-width="1.3"/>
+<rect x="580.0" y="417.9" width="55.0" height="14.3" fill="#fffdf7" stroke="none" stroke-width="1.0"/>
+<rect x="621.8" y="411.2" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="621.8" y="432.2" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="609.7" y="411.2" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="609.7" y="432.2" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="597.6" y="411.2" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="597.6" y="432.2" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="582.2" y="413.5" width="8.8" height="23.1" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M636.5 419.0 L636.5 431.1" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M638.1 419.0 L638.1 431.1" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M639.6 419.0 L639.6 431.1" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M641.2 419.0 L641.2 431.1" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M642.7 419.0 L642.7 431.1" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M644.2 419.0 L644.2 431.1" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M645.8 419.0 L645.8 431.1" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M631.7 417.9 L631.7 432.2" stroke="#a67c3d" stroke-width="4"/>
+<rect x="346.2" y="150.0" width="27.5" height="55.0" fill="#d8c8a6" stroke="#3b2f1e" stroke-width="1.3"/>
+<rect x="352.9" y="150.0" width="14.3" height="55.0" fill="#fffdf7" stroke="none" stroke-width="1.0"/>
+<rect x="346.2" y="156.6" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="367.2" y="156.6" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="346.2" y="168.7" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="367.2" y="168.7" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="346.2" y="180.8" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="367.2" y="180.8" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="348.5" y="194.0" width="23.1" height="8.8" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M354.0 148.5 L366.1 148.5" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M354.0 146.9 L366.1 146.9" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M354.0 145.4 L366.1 145.4" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M354.0 143.8 L366.1 143.8" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M354.0 142.3 L366.1 142.3" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M354.0 140.8 L366.1 140.8" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M354.0 139.2 L366.1 139.2" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="346.2" y="645.0" width="27.5" height="55.0" fill="#d8c8a6" stroke="#3b2f1e" stroke-width="1.3"/>
+<rect x="352.9" y="645.0" width="14.3" height="55.0" fill="#fffdf7" stroke="none" stroke-width="1.0"/>
+<rect x="346.2" y="686.8" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="367.2" y="686.8" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="346.2" y="674.7" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="367.2" y="674.7" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="346.2" y="662.6" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="367.2" y="662.6" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="348.5" y="647.2" width="23.1" height="8.8" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M354.0 701.5 L366.1 701.5" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M354.0 703.1 L366.1 703.1" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M354.0 704.6 L366.1 704.6" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M354.0 706.2 L366.1 706.2" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M354.0 707.7 L366.1 707.7" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M354.0 709.2 L366.1 709.2" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M354.0 710.8 L366.1 710.8" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="415.0" y="411.2" width="55.0" height="27.5" fill="#d8c8a6" stroke="#3b2f1e" stroke-width="1.3"/>
+<rect x="415.0" y="417.9" width="55.0" height="14.3" fill="#fffdf7" stroke="none" stroke-width="1.0"/>
+<rect x="459.0" y="413.5" width="8.8" height="23.1" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="445.8" y="411.2" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="445.8" y="432.2" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="433.7" y="411.2" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="433.7" y="432.2" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="421.6" y="411.2" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="421.6" y="432.2" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M471.5 419.0 L471.5 431.1" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M473.1 419.0 L473.1 431.1" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M474.6 419.0 L474.6 431.1" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M476.2 419.0 L476.2 431.1" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M477.7 419.0 L477.7 431.1" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M479.2 419.0 L479.2 431.1" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M480.8 419.0 L480.8 431.1" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M482.3 419.0 L482.3 431.1" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="346.2" y="315.0" width="27.5" height="55.0" fill="#d8c8a6" stroke="#3b2f1e" stroke-width="1.3"/>
+<rect x="352.9" y="315.0" width="14.3" height="55.0" fill="#fffdf7" stroke="none" stroke-width="1.0"/>
+<rect x="348.5" y="317.2" width="23.1" height="8.8" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="346.2" y="332.6" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="367.2" y="332.6" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="346.2" y="344.7" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="367.2" y="344.7" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="346.2" y="356.8" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="367.2" y="356.8" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M354.0 313.5 L366.1 313.5" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M354.0 311.9 L366.1 311.9" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M354.0 310.4 L366.1 310.4" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M354.0 308.8 L366.1 308.8" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M354.0 307.3 L366.1 307.3" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M354.0 305.8 L366.1 305.8" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M354.0 304.2 L366.1 304.2" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M354.0 302.7 L366.1 302.7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="346.2" y="480.0" width="27.5" height="55.0" fill="#d8c8a6" stroke="#3b2f1e" stroke-width="1.3"/>
+<rect x="352.9" y="480.0" width="14.3" height="55.0" fill="#fffdf7" stroke="none" stroke-width="1.0"/>
+<rect x="348.5" y="524.0" width="23.1" height="8.8" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="346.2" y="510.8" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="367.2" y="510.8" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="346.2" y="498.7" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="367.2" y="498.7" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="346.2" y="486.6" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="367.2" y="486.6" width="6.6" height="6.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M354.0 536.5 L366.1 536.5" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M354.0 538.1 L366.1 538.1" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M354.0 539.6 L366.1 539.6" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M354.0 541.2 L366.1 541.2" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M354.0 542.7 L366.1 542.7" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M354.0 544.2 L366.1 544.2" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M354.0 545.8 L366.1 545.8" stroke="#3b2f1e" stroke-width="0.8"/>
+<path d="M354.0 547.3 L366.1 547.3" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="340.2" y="304.0" width="3.8" height="6.6" rx="0" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.6"/>
+<rect x="375.4" y="304.0" width="3.8" height="6.6" rx="0" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.6"/>
+<rect x="334.7" y="304.0" width="3.8" height="6.6" rx="0" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.6"/>
+<rect x="380.9" y="304.0" width="3.8" height="6.6" rx="0" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.6"/>
+<rect x="329.2" y="304.0" width="3.8" height="6.6" rx="0" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.6"/>
+<rect x="386.4" y="304.0" width="3.8" height="6.6" rx="0" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.6"/>
+<rect x="323.7" y="304.0" width="3.8" height="6.6" rx="0" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.6"/>
+<rect x="391.9" y="304.0" width="3.8" height="6.6" rx="0" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.6"/>
+<path d="M687.8 425.0 H223.6" stroke="#a67c3d" stroke-width="2" stroke-dasharray="1 0" opacity="0.85"/>
+<path d="M223.6 425.0 L231.7 421.1 L231.7 428.9 Z" fill="#a67c3d"/>
+<text x="641.6" y="401.9" font-size="11.5" fill="#a67c3d" font-style="italic">the glory</text>
+<text x="641.6" y="413.9" font-size="10.5" fill="#6b5a3e" font-style="italic">43:4</text>
+<path d="M320.4 123.6 L320.4 145.8" stroke="#2f4f7f" stroke-width="1.6" fill="none"/>
+<path d="M320.4 152.2 L316.9 145.0 L323.9 145.0 Z" fill="#2f4f7f"/>
+<path d="M320.4 697.8 L320.4 720.0" stroke="#2f4f7f" stroke-width="1.6" fill="none"/>
+<path d="M320.4 726.4 L316.9 719.2 L323.9 719.2 Z" fill="#2f4f7f"/>
+<text x="313.8" y="136.0" font-size="11" fill="#2f4f7f" text-anchor="end" font-style="italic">the people in by one, out by the other · 46:9</text>
+<text x="360.0" y="120.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-weight="bold" letter-spacing="2">NORTH</text>
+<text x="73.0" y="425.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-weight="bold" letter-spacing="2" transform="rotate(-90 73 425.0)">WEST</text>
+<text x="687.0" y="513.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-weight="bold" letter-spacing="2" transform="rotate(90 687.0 513.0)">EAST</text>
+<circle cx="610.8" cy="385.4" r="9.5" fill="#3b2f1e" stroke="#faf6ec" stroke-width="1.5"/>
+<text x="610.8" y="389.4" font-size="10.924999999999999" fill="#faf6ec" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="547.0" cy="227.0" r="9.5" fill="#3b2f1e" stroke="#faf6ec" stroke-width="1.5"/>
+<text x="547.0" y="231.0" font-size="10.924999999999999" fill="#faf6ec" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="398.5" cy="174.2" r="9.5" fill="#3b2f1e" stroke="#faf6ec" stroke-width="1.5"/>
+<text x="398.5" y="178.2" font-size="10.924999999999999" fill="#faf6ec" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="450.2" cy="394.2" r="9.5" fill="#3b2f1e" stroke="#faf6ec" stroke-width="1.5"/>
+<text x="450.2" y="398.2" font-size="10.924999999999999" fill="#faf6ec" text-anchor="middle" font-weight="bold">4</text>
+<circle cx="321.5" cy="295.2" r="9.5" fill="#3b2f1e" stroke="#faf6ec" stroke-width="1.5"/>
+<text x="321.5" y="299.2" font-size="10.924999999999999" fill="#faf6ec" text-anchor="middle" font-weight="bold">5</text>
+<circle cx="384.2" cy="464.6" r="9.5" fill="#3b2f1e" stroke="#faf6ec" stroke-width="1.5"/>
+<text x="384.2" y="468.6" font-size="10.924999999999999" fill="#faf6ec" text-anchor="middle" font-weight="bold">6</text>
+<circle cx="250.0" cy="383.2" r="9.5" fill="#3b2f1e" stroke="#faf6ec" stroke-width="1.5"/>
+<text x="250.0" y="387.2" font-size="10.924999999999999" fill="#faf6ec" text-anchor="middle" font-weight="bold">7</text>
+<circle cx="129.0" cy="359.0" r="9.5" fill="#3b2f1e" stroke="#faf6ec" stroke-width="1.5"/>
+<text x="129.0" y="363.0" font-size="10.924999999999999" fill="#faf6ec" text-anchor="middle" font-weight="bold">8</text>
+<circle cx="250.0" cy="304.0" r="9.5" fill="#3b2f1e" stroke="#faf6ec" stroke-width="1.5"/>
+<text x="250.0" y="308.0" font-size="10.924999999999999" fill="#faf6ec" text-anchor="middle" font-weight="bold">9</text>
+<circle cx="635.0" cy="667.0" r="9.5" fill="#3b2f1e" stroke="#faf6ec" stroke-width="1.5"/>
+<text x="635.0" y="671.0" font-size="10.924999999999999" fill="#faf6ec" text-anchor="middle" font-weight="bold">10</text>
+<circle cx="650.4" cy="462.4" r="9.5" fill="#3b2f1e" stroke="#faf6ec" stroke-width="1.5"/>
+<text x="650.4" y="466.4" font-size="10.924999999999999" fill="#faf6ec" text-anchor="middle" font-weight="bold">11</text>
+<circle cx="148.8" cy="651.6" r="9.5" fill="#3b2f1e" stroke="#faf6ec" stroke-width="1.5"/>
+<text x="148.8" y="655.6" font-size="10.924999999999999" fill="#faf6ec" text-anchor="middle" font-weight="bold">12</text>
+<path d="M525.0 726.0 H635.0" stroke="#3b2f1e" stroke-width="2"/>
+<path d="M525.0 722.0 V730.0" stroke="#3b2f1e" stroke-width="1"/>
+<path d="M580.0 722.0 V730.0" stroke="#3b2f1e" stroke-width="1"/>
+<path d="M635.0 722.0 V730.0" stroke="#3b2f1e" stroke-width="1"/>
+<text x="517.0" y="730.0" font-size="11.5" fill="#6b5a3e" text-anchor="end" font-style="italic">100 long cubits, about 52 metres</text>
+<circle cx="44.0" cy="758.0" r="8.5" fill="#3b2f1e" stroke="#faf6ec" stroke-width="1.5"/>
+<text x="44.0" y="761.6" font-size="9.774999999999999" fill="#faf6ec" text-anchor="middle" font-weight="bold">1</text>
+<text x="60.0" y="762.0" font-size="12.5" fill="#3b2f1e">The east gate: seven steps, three side rooms a side, 50 by 25</text>
+<text x="690.0" y="762.0" font-size="11.5" fill="#6b5a3e" text-anchor="end" font-style="italic">Ezekiel 40:6-16</text>
+<circle cx="44.0" cy="779.0" r="8.5" fill="#3b2f1e" stroke="#faf6ec" stroke-width="1.5"/>
+<text x="44.0" y="782.6" font-size="9.774999999999999" fill="#faf6ec" text-anchor="middle" font-weight="bold">2</text>
+<text x="60.0" y="783.0" font-size="12.5" fill="#3b2f1e">The outer court, its pavement and thirty chambers</text>
+<text x="690.0" y="783.0" font-size="11.5" fill="#6b5a3e" text-anchor="end" font-style="italic">Ezekiel 40:17-19</text>
+<circle cx="44.0" cy="800.0" r="8.5" fill="#3b2f1e" stroke="#faf6ec" stroke-width="1.5"/>
+<text x="44.0" y="803.6" font-size="9.774999999999999" fill="#faf6ec" text-anchor="middle" font-weight="bold">3</text>
+<text x="60.0" y="804.0" font-size="12.5" fill="#3b2f1e">The north and south gates, the same size</text>
+<text x="690.0" y="804.0" font-size="11.5" fill="#6b5a3e" text-anchor="end" font-style="italic">Ezekiel 40:20-27</text>
+<circle cx="44.0" cy="821.0" r="8.5" fill="#3b2f1e" stroke="#faf6ec" stroke-width="1.5"/>
+<text x="44.0" y="824.6" font-size="9.774999999999999" fill="#faf6ec" text-anchor="middle" font-weight="bold">4</text>
+<text x="60.0" y="825.0" font-size="12.5" fill="#3b2f1e">The inner gates: eight steps, vestibules toward the outer court</text>
+<text x="690.0" y="825.0" font-size="11.5" fill="#6b5a3e" text-anchor="end" font-style="italic">Ezekiel 40:28-37</text>
+<circle cx="44.0" cy="842.0" r="8.5" fill="#3b2f1e" stroke="#faf6ec" stroke-width="1.5"/>
+<text x="44.0" y="845.6" font-size="9.774999999999999" fill="#faf6ec" text-anchor="middle" font-weight="bold">5</text>
+<text x="60.0" y="846.0" font-size="12.5" fill="#3b2f1e">Eight tables for the offerings at the north inner gate</text>
+<text x="690.0" y="846.0" font-size="11.5" fill="#6b5a3e" text-anchor="end" font-style="italic">Ezekiel 40:38-43</text>
+<circle cx="44.0" cy="863.0" r="8.5" fill="#3b2f1e" stroke="#faf6ec" stroke-width="1.5"/>
+<text x="44.0" y="866.6" font-size="9.774999999999999" fill="#faf6ec" text-anchor="middle" font-weight="bold">6</text>
+<text x="60.0" y="867.0" font-size="12.5" fill="#3b2f1e">The inner court, a hundred square, and the altar before the house</text>
+<text x="690.0" y="867.0" font-size="11.5" fill="#6b5a3e" text-anchor="end" font-style="italic">Ezekiel 40:47; 43:13-17</text>
+<circle cx="44.0" cy="884.0" r="8.5" fill="#3b2f1e" stroke="#faf6ec" stroke-width="1.5"/>
+<text x="44.0" y="887.6" font-size="9.774999999999999" fill="#faf6ec" text-anchor="middle" font-weight="bold">7</text>
+<text x="60.0" y="888.0" font-size="12.5" fill="#3b2f1e">The vestibule, the nave, and “This is the Most Holy Place”</text>
+<text x="690.0" y="888.0" font-size="11.5" fill="#6b5a3e" text-anchor="end" font-style="italic">Ezekiel 40:48-41:4</text>
+<circle cx="44.0" cy="905.0" r="8.5" fill="#3b2f1e" stroke="#faf6ec" stroke-width="1.5"/>
+<text x="44.0" y="908.6" font-size="9.774999999999999" fill="#faf6ec" text-anchor="middle" font-weight="bold">8</text>
+<text x="60.0" y="909.0" font-size="12.5" fill="#3b2f1e">The building on the west, 70 by 90 inside its walls</text>
+<text x="690.0" y="909.0" font-size="11.5" fill="#6b5a3e" text-anchor="end" font-style="italic">Ezekiel 41:12</text>
+<circle cx="44.0" cy="926.0" r="8.5" fill="#3b2f1e" stroke="#faf6ec" stroke-width="1.5"/>
+<text x="44.0" y="929.6" font-size="9.774999999999999" fill="#faf6ec" text-anchor="middle" font-weight="bold">9</text>
+<text x="60.0" y="930.0" font-size="12.5" fill="#3b2f1e">The priests’ holy chambers, north and south of the yard</text>
+<text x="690.0" y="930.0" font-size="11.5" fill="#6b5a3e" text-anchor="end" font-style="italic">Ezekiel 42:1-14</text>
+<circle cx="44.0" cy="947.0" r="8.5" fill="#3b2f1e" stroke="#faf6ec" stroke-width="1.5"/>
+<text x="44.0" y="950.6" font-size="9.774999999999999" fill="#faf6ec" text-anchor="middle" font-weight="bold">10</text>
+<text x="60.0" y="951.0" font-size="12.5" fill="#3b2f1e">The wall, 500 square, “a separation between the holy and the common”</text>
+<text x="690.0" y="951.0" font-size="11.5" fill="#6b5a3e" text-anchor="end" font-style="italic">Ezekiel 42:15-20</text>
+<circle cx="44.0" cy="968.0" r="8.5" fill="#3b2f1e" stroke="#faf6ec" stroke-width="1.5"/>
+<text x="44.0" y="971.6" font-size="9.774999999999999" fill="#faf6ec" text-anchor="middle" font-weight="bold">11</text>
+<text x="60.0" y="972.0" font-size="12.5" fill="#3b2f1e">The east gate shut: “the LORD… has entered by it”</text>
+<text x="690.0" y="972.0" font-size="11.5" fill="#6b5a3e" text-anchor="end" font-style="italic">Ezekiel 44:1-2</text>
+<circle cx="44.0" cy="989.0" r="8.5" fill="#3b2f1e" stroke="#faf6ec" stroke-width="1.5"/>
+<text x="44.0" y="992.6" font-size="9.774999999999999" fill="#faf6ec" text-anchor="middle" font-weight="bold">12</text>
+<text x="60.0" y="993.0" font-size="12.5" fill="#3b2f1e">The kitchens in the four corners, 40 by 30</text>
+<text x="690.0" y="993.0" font-size="11.5" fill="#6b5a3e" text-anchor="end" font-style="italic">Ezekiel 46:21-24</text>
+<path d="M34 1014.0 h20" stroke="#3b2f1e" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="60.0" y="1018.0" font-size="12" fill="#6b5a3e" font-style="italic">Dashed: not stated. The text counts thirty chambers and gives no arrangement; the priests’</text>
+<text x="60.0" y="1033.0" font-size="12" fill="#6b5a3e" font-style="italic">chambers and their kitchen are placed as most plans place them; the altar’s base is a reading.</text>
+<text x="30.0" y="1070.0" font-size="13" fill="#6b5a3e" font-weight="bold" letter-spacing="1.5">THE MEASURES CLOSE · EVERY RUN ADDS UP</text>
+<rect x="30" y="1084.0" width="660" height="560" rx="4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="48.0" y="1110.0" font-size="12.5" fill="#6b5a3e" font-weight="bold" letter-spacing="1">WEST TO EAST · THE WHOLE SQUARE</text>
+<rect x="48.0" y="1120.0" width="109.6" height="26" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="102.8" y="1137.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">100</text>
+<text x="102.8" y="1160.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">building and yard</text>
+<rect x="157.6" y="1120.0" width="109.6" height="26" fill="#f6ecd0" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="212.4" y="1137.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">100</text>
+<text x="212.4" y="1160.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">the house</text>
+<rect x="267.2" y="1120.0" width="109.6" height="26" fill="#f6ecd0" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="322.0" y="1137.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">100</text>
+<text x="322.0" y="1160.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">inner court</text>
+<rect x="376.8" y="1120.0" width="54.8" height="26" fill="#efe4d0" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="404.2" y="1137.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">50</text>
+<text x="404.2" y="1160.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">inner gate</text>
+<rect x="431.6" y="1120.0" width="109.6" height="26" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="486.4" y="1137.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">100</text>
+<text x="486.4" y="1160.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">outer court</text>
+<rect x="541.2" y="1120.0" width="54.8" height="26" fill="#efe4d0" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="568.6" y="1137.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">50</text>
+<text x="568.6" y="1160.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">east gate</text>
+<text x="604.0" y="1138.0" font-size="15" fill="#a67c3d" font-weight="bold">= 500</text>
+<text x="604.0" y="1153.0" font-size="10.5" fill="#6b5a3e" font-style="italic">42:16-20</text>
+<text x="48.0" y="1202.0" font-size="12.5" fill="#6b5a3e" font-weight="bold" letter-spacing="1">NORTH TO SOUTH · THE WHOLE SQUARE</text>
+<rect x="48.0" y="1212.0" width="54.8" height="26" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="75.4" y="1229.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">50</text>
+<text x="75.4" y="1252.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">north gate</text>
+<rect x="102.8" y="1212.0" width="109.6" height="26" fill="#efe4d0" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="157.6" y="1229.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">100</text>
+<text x="157.6" y="1252.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">court</text>
+<rect x="212.4" y="1212.0" width="54.8" height="26" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="239.8" y="1229.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">50</text>
+<text x="239.8" y="1252.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">inner gate</text>
+<rect x="267.2" y="1212.0" width="109.6" height="26" fill="#f6ecd0" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="322.0" y="1229.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">100</text>
+<text x="322.0" y="1252.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">inner court</text>
+<rect x="376.8" y="1212.0" width="54.8" height="26" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="404.2" y="1229.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">50</text>
+<text x="404.2" y="1252.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">inner gate</text>
+<rect x="431.6" y="1212.0" width="109.6" height="26" fill="#efe4d0" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="486.4" y="1229.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">100</text>
+<text x="486.4" y="1252.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">court</text>
+<rect x="541.2" y="1212.0" width="54.8" height="26" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="568.6" y="1229.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">50</text>
+<text x="568.6" y="1252.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">south gate</text>
+<text x="604.0" y="1230.0" font-size="15" fill="#a67c3d" font-weight="bold">= 500</text>
+<text x="604.0" y="1245.0" font-size="10.5" fill="#6b5a3e" font-style="italic">42:16-20</text>
+<text x="48.0" y="1294.0" font-size="12.5" fill="#6b5a3e" font-weight="bold" letter-spacing="1">THE HOUSE · WEST TO EAST</text>
+<rect x="48.0" y="1304.0" width="27.4" height="26" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="61.7" y="1321.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">5</text>
+<text x="61.7" y="1344.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">outer wall</text>
+<rect x="75.4" y="1304.0" width="21.9" height="26" fill="#efe4d0" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="86.4" y="1321.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">4</text>
+<path d="M86.4 1330.0 V1347.0" stroke="#6b5a3e" stroke-width="0.6"/>
+<text x="86.4" y="1357.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">side rooms</text>
+<rect x="97.3" y="1304.0" width="32.9" height="26" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="113.8" y="1321.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">6</text>
+<text x="113.8" y="1344.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">wall</text>
+<rect x="130.2" y="1304.0" width="109.6" height="26" fill="#e8c46a" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="185.0" y="1321.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">20</text>
+<text x="185.0" y="1344.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">Most Holy Place</text>
+<rect x="239.8" y="1304.0" width="11.0" height="26" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="245.3" y="1321.5" font-size="10.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">2</text>
+<text x="245.3" y="1344.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">jambs</text>
+<rect x="250.8" y="1304.0" width="219.2" height="26" fill="#f6ecd0" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="360.4" y="1321.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">40</text>
+<text x="360.4" y="1344.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">nave</text>
+<rect x="470.0" y="1304.0" width="32.9" height="26" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="486.4" y="1321.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">6</text>
+<text x="486.4" y="1344.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">jambs</text>
+<rect x="502.8" y="1304.0" width="65.8" height="26" fill="#f6ecd0" stroke="#3b2f1e" stroke-width="0.9" stroke-dasharray="4 3"/>
+<text x="535.7" y="1321.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">12</text>
+<text x="535.7" y="1344.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">vestibule*</text>
+<rect x="568.6" y="1304.0" width="27.4" height="26" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="582.3" y="1321.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">5</text>
+<text x="582.3" y="1344.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">jambs</text>
+<text x="604.0" y="1322.0" font-size="15" fill="#a67c3d" font-weight="bold">= 100</text>
+<text x="604.0" y="1337.0" font-size="10.5" fill="#6b5a3e" font-style="italic">41:13</text>
+<text x="48.0" y="1398.0" font-size="12.5" fill="#6b5a3e" font-weight="bold" letter-spacing="1">THE HOUSE AND ITS YARD · NORTH TO SOUTH</text>
+<rect x="48.0" y="1408.0" width="109.6" height="26" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="102.8" y="1425.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">20</text>
+<text x="102.8" y="1448.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">yard</text>
+<rect x="157.6" y="1408.0" width="27.4" height="26" fill="#efe4d0" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="171.3" y="1425.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">5</text>
+<text x="171.3" y="1448.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">free space</text>
+<rect x="185.0" y="1408.0" width="27.4" height="26" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="198.7" y="1425.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">5</text>
+<path d="M198.7 1434.0 V1451.0" stroke="#6b5a3e" stroke-width="0.6"/>
+<text x="198.7" y="1461.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">wall</text>
+<rect x="212.4" y="1408.0" width="21.9" height="26" fill="#efe4d0" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="223.4" y="1425.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">4</text>
+<text x="223.4" y="1448.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">rooms</text>
+<rect x="234.3" y="1408.0" width="32.9" height="26" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="250.8" y="1425.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">6</text>
+<path d="M250.8 1434.0 V1451.0" stroke="#6b5a3e" stroke-width="0.6"/>
+<text x="250.8" y="1461.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">wall</text>
+<rect x="267.2" y="1408.0" width="109.6" height="26" fill="#f6ecd0" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="322.0" y="1425.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">20</text>
+<text x="322.0" y="1448.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">nave</text>
+<rect x="376.8" y="1408.0" width="32.9" height="26" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="393.2" y="1425.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">6</text>
+<text x="393.2" y="1448.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">wall</text>
+<rect x="409.7" y="1408.0" width="21.9" height="26" fill="#efe4d0" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="420.6" y="1425.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">4</text>
+<path d="M420.6 1434.0 V1451.0" stroke="#6b5a3e" stroke-width="0.6"/>
+<text x="420.6" y="1461.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">rooms</text>
+<rect x="431.6" y="1408.0" width="27.4" height="26" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="445.3" y="1425.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">5</text>
+<text x="445.3" y="1448.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">wall</text>
+<rect x="459.0" y="1408.0" width="27.4" height="26" fill="#efe4d0" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="472.7" y="1425.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">5</text>
+<path d="M472.7 1434.0 V1451.0" stroke="#6b5a3e" stroke-width="0.6"/>
+<text x="472.7" y="1461.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">free space</text>
+<rect x="486.4" y="1408.0" width="109.6" height="26" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="541.2" y="1425.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">20</text>
+<text x="541.2" y="1448.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">yard</text>
+<text x="604.0" y="1426.0" font-size="15" fill="#a67c3d" font-weight="bold">= 100</text>
+<text x="604.0" y="1441.0" font-size="10.5" fill="#6b5a3e" font-style="italic">41:14</text>
+<text x="48.0" y="1490.0" font-size="12.5" fill="#6b5a3e" font-weight="bold" letter-spacing="1">ONE GATE · OUTER FACE TO INNER</text>
+<rect x="48.0" y="1500.0" width="65.8" height="26" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="80.9" y="1517.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">6</text>
+<text x="80.9" y="1540.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">threshold</text>
+<rect x="113.8" y="1500.0" width="65.8" height="26" fill="#efe4d0" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="146.6" y="1517.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">6</text>
+<text x="146.6" y="1540.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">room</text>
+<rect x="179.5" y="1500.0" width="54.8" height="26" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="206.9" y="1517.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">5</text>
+<text x="206.9" y="1540.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">space</text>
+<rect x="234.3" y="1500.0" width="65.8" height="26" fill="#efe4d0" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="267.2" y="1517.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">6</text>
+<text x="267.2" y="1540.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">room</text>
+<rect x="300.1" y="1500.0" width="54.8" height="26" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="327.5" y="1517.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">5</text>
+<text x="327.5" y="1540.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">space</text>
+<rect x="354.9" y="1500.0" width="65.8" height="26" fill="#efe4d0" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="387.8" y="1517.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">6</text>
+<text x="387.8" y="1540.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">room</text>
+<rect x="420.6" y="1500.0" width="65.8" height="26" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="453.5" y="1517.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">6</text>
+<text x="453.5" y="1540.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">threshold</text>
+<rect x="486.4" y="1500.0" width="87.7" height="26" fill="#efe4d0" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="530.2" y="1517.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">8</text>
+<text x="530.2" y="1540.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">vestibule</text>
+<rect x="574.1" y="1500.0" width="21.9" height="26" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.9"/>
+<text x="585.0" y="1517.5" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">2</text>
+<text x="585.0" y="1540.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">jambs</text>
+<text x="604.0" y="1518.0" font-size="15" fill="#a67c3d" font-weight="bold">= 50</text>
+<text x="604.0" y="1533.0" font-size="10.5" fill="#6b5a3e" font-style="italic">40:15</text>
+<text x="48.0" y="1582.0" font-size="12.5" fill="#3b2f1e" font-style="italic">Ezekiel gives the parts in one place and the whole in another, and they agree. A reader with the</text>
+<text x="48.0" y="1598.0" font-size="12.5" fill="#3b2f1e" font-style="italic">text and a reed can check every line of it (Ezekiel 43:10-11). *The vestibule, dashed: the Hebrew</text>
+<text x="48.0" y="1614.0" font-size="12.5" fill="#3b2f1e" font-style="italic">of 40:49 reads 11 cubits, which leaves this run a cubit short of the 100 the Hebrew gives in 41:13;</text>
+<text x="48.0" y="1630.0" font-size="12.5" fill="#3b2f1e" font-style="italic">the Septuagint’s 12 closes it. The Hebrew gives the steps up to it no number.</text>
+<path d="M34 1664.0 h20" stroke="#3b2f1e" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="60.0" y="1668.0" font-size="12" fill="#6b5a3e" font-style="italic">Contested: the Hebrew of Ezekiel 42:16-19 reads “500 reeds”, 3,000 cubits a side, and the Targum</text>
+<text x="60.0" y="1683.0" font-size="12" fill="#6b5a3e" font-style="italic">agrees. Drawn in cubits: 42:20 and 45:2 give “500” with no unit; the wall is the reed-thick wall of</text>
+<text x="60.0" y="1698.0" font-size="12" fill="#6b5a3e" font-style="italic">40:5 that the gates stand in; and the Hebrew’s measures from it close at 500 cubits. The Septuagint</text>
+<text x="60.0" y="1713.0" font-size="12" fill="#6b5a3e" font-style="italic">reads cubits.</text>
+<path d="M210.0 1750.0 H510.0" stroke="#a67c3d" stroke-width="0.8"/>
+<text x="360.0" y="1774.0" font-size="15" fill="#3b2f1e" text-anchor="middle" font-style="italic">“Describe to the house of Israel the temple, that they may be ashamed of their</text>
+<text x="360.0" y="1795.0" font-size="15" fill="#3b2f1e" text-anchor="middle" font-style="italic">iniquities; and they shall measure the plan.”</text>
+<text x="360.0" y="1816.0" font-size="13" fill="#6b5a3e" text-anchor="middle" font-style="italic">Ezekiel 43:10, ESV</text>
+<text x="696.0" y="1848.0" font-size="11" fill="#6b5a3e" text-anchor="end" font-style="italic">After the manner of Clarence Larkin · the-way.lewy.au</text>
+</svg>

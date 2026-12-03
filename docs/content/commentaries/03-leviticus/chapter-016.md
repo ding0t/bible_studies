@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [The Day of Atonement: Once a Year, Once for All](../../feasts/day-of-atonement.md) — 16:1-34 (primary passage)
+- [Ezekiel's Temple: The Glory Comes Back to Stay](../../last-things/ezekiels-temple.md) — 16:34
 - [Fasting](../../christian-life/fasting.md) — 16:29-31
 - [Jesus, Priest in the Order of Melchizedek](../../jesus/melchizedek-priesthood.md) — 16:1-34
 - [The Ark of the Covenant](../../jesus/the-heavenly-pattern/ark.md) — 16:2

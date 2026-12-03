@@ -14,6 +14,7 @@ draft: false
 
 - [The Bright Morning Star: How Scripture Uses 'Star'](../../jesus/the-bright-morning-star.md) — 22:16 (primary passage)
 - [A New Heaven and a New Earth](../../last-things/new-heaven-and-new-earth.md) — 22:1-5
+- [Ezekiel's Temple: The Glory Comes Back to Stay](../../last-things/ezekiels-temple.md) — 22:1-4
 - [Faith](../../salvation/faith.md) — 22:15
 - [Sin and Sorcery](../../sin/sorcery.md) — 22:15
 - [Teaching the Lord's Prayer at Home](../../christian-life/teaching-the-lords-prayer-at-home.md) — 22:20

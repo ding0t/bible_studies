@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1610" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t d">
+<title id="t">The houses at one scale</title>
+<desc id="d">Three panels. First, footprints at one scale: Ezekiel's sanctuary, 500 cubits square (Ezekiel 42:20), beside the tabernacle's court of 100 by 50 cubits (Exodus 27:18), Solomon's house of 60 by 20 with its vestibule (1 Kings 6:2-3), whose courts are not measured, and the second temple, 60 cubits broad by Cyrus's decree with no length given (Ezra 6:3). A note gives the Mishnah's Temple Mount, also 500 cubits square (Middot 2:1). Second, the three houses at a larger scale, lined up at their Most Holy Places: the tabernacle's tent, 30 by 10 with an inner room of 10; Solomon's, 60 by 20 with an inner room of 20 and side rooms; Ezekiel's, with an inner room of 20, its nave of 40 and a vestibule of 12, the whole 100 by 50 with its walls and side rooms. Third, the Most Holy Place from tent to city: a cube of 10 (inferred), Solomon's cube of 20 (1 Kings 6:20), Ezekiel's square of 20 with no height given (Ezekiel 41:4), and the new Jerusalem, 12,000 stadia with length, width and height equal (Revelation 21:16), drawn far below its true size. The plate closes with Revelation 21:22.</desc>
+<rect width="720" height="1610" fill="#faf6ec"/>
+<rect x="8" y="8" width="704" height="1594" fill="none" stroke="#3b2f1e" stroke-width="2.5"/>
+<rect x="14" y="14" width="692" height="1582" fill="none" stroke="#3b2f1e" stroke-width="0.8"/>
+<defs><radialGradient id="hs-glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff7d6"/><stop offset="1" stop-color="#e8c46a" stop-opacity="0"/></radialGradient></defs>
+<text x="360.0" y="50.0" font-size="26" fill="#3b2f1e" text-anchor="middle" font-weight="bold" letter-spacing="2">THE HOUSES AT ONE SCALE</text>
+<text x="360.0" y="78.0" font-size="15" fill="#6b5a3e" text-anchor="middle" font-style="italic">From the tent to the city: the dwelling God gave measures for</text>
+<path d="M210.0 92 H510.0" stroke="#3b2f1e" stroke-width="0.8"/>
+<circle cx="360.0" cy="92" r="3" fill="#3b2f1e"/>
+<text x="30.0" y="128.0" font-size="13" fill="#6b5a3e" font-weight="bold" letter-spacing="1.5">1 · FOOTPRINTS AT ONE SCALE</text>
+<rect x="30" y="140" width="660" height="520" rx="4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<rect x="46" y="160" width="430.0" height="430.0" fill="#f3ead6" stroke="#3b2f1e" stroke-width="1.6"/>
+<rect x="218.0" y="332.0" width="86.0" height="86.0" fill="#f6ecd0" stroke="#3b2f1e"/>
+<rect x="132.0" y="353.5" width="86.0" height="43.0" fill="#d8c8a6" stroke="#3b2f1e"/>
+<rect x="144.9" y="366.4" width="17.2" height="17.2" fill="#e8c46a" stroke="#3b2f1e" stroke-width="0.6"/>
+<rect x="46" y="332.0" width="68.8" height="86.0" fill="#d8c8a6" stroke="#3b2f1e"/>
+<rect x="433.0" y="364.2" width="43.0" height="21.5" fill="#d8c8a6" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="250.2" y="160.0" width="21.5" height="43.0" fill="#d8c8a6" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="250.2" y="547.0" width="21.5" height="43.0" fill="#d8c8a6" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="304.0" y="364.2" width="43.0" height="21.5" fill="#d8c8a6" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="250.2" y="289.0" width="21.5" height="43.0" fill="#d8c8a6" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="250.2" y="418.0" width="21.5" height="43.0" fill="#d8c8a6" stroke="#3b2f1e" stroke-width="0.8"/>
+<text x="261.0" y="608.0" font-size="12" fill="#3b2f1e" text-anchor="middle" font-weight="bold">Ezekiel’s sanctuary · 500 by 500 · Ezekiel 42:20</text>
+<text x="498.0" y="172.0" font-size="11.5" fill="#3b2f1e" font-weight="bold">the tabernacle’s court</text>
+<text x="498.0" y="186.0" font-size="10.5" fill="#6b5a3e" font-style="italic">100 by 50 · Exodus 27:18</text>
+<rect x="498.0" y="194" width="86.0" height="43.0" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.2"/>
+<rect x="515.2" y="211.2" width="25.8" height="8.6" fill="#d8c8a6" stroke="#3b2f1e" stroke-width="0.7"/>
+<text x="498.0" y="271.0" font-size="11.5" fill="#3b2f1e" font-weight="bold">Solomon’s house</text>
+<text x="498.0" y="285.0" font-size="10.5" fill="#6b5a3e" font-style="italic">60 by 20, vestibule 10 · 1 Kings 6:2-3</text>
+<rect x="498.0" y="293.0" width="60.2" height="17.2" fill="#d8c8a6" stroke="#3b2f1e" stroke-width="1.2"/>
+<rect x="490.0" y="289.0" width="76.2" height="25.2" fill="none" stroke="#3b2f1e" stroke-width="0.9" stroke-dasharray="4 3"/>
+<text x="498.0" y="331.0" font-size="10.5" fill="#6b5a3e" font-style="italic">its courts are not measured</text>
+<text x="498.0" y="363.0" font-size="11.5" fill="#3b2f1e" font-weight="bold">the second temple</text>
+<text x="498.0" y="377.0" font-size="10.5" fill="#6b5a3e" font-style="italic">60 broad, 60 high · Ezra 6:3</text>
+<rect x="498.0" y="385.0" width="51.6" height="20.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="498.0" y="423.0" font-size="10.5" fill="#6b5a3e" font-style="italic">no length is given</text>
+<path d="M498.0 449.0 H584.0" stroke="#3b2f1e" stroke-width="2"/>
+<text x="498.0" y="465.0" font-size="10.5" fill="#6b5a3e" font-style="italic">100 cubits, about 52 m</text>
+<text x="498.0" y="495.0" font-size="11" fill="#6b5a3e" font-style="italic">The Mishnah gives the</text>
+<text x="498.0" y="509.0" font-size="11" fill="#6b5a3e" font-style="italic">Temple Mount of Herod’s</text>
+<text x="498.0" y="523.0" font-size="11" fill="#6b5a3e" font-style="italic">day the same 500 by</text>
+<text x="498.0" y="537.0" font-size="11" fill="#6b5a3e" font-style="italic">500 (Middot 2:1). It is</text>
+<text x="498.0" y="551.0" font-size="11" fill="#6b5a3e" font-style="italic">a tradition, and later</text>
+<text x="498.0" y="565.0" font-size="11" fill="#6b5a3e" font-style="italic">than Ezekiel.</text>
+<path d="M490.0 483.0 V569.0" stroke="#3b2f1e" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="46.0" y="632.0" font-size="11.5" fill="#6b5a3e" font-style="italic">The tabernacle’s whole court would fit in Ezekiel’s inner court twice over. On the Hebrew’s “500 reeds”</text>
+<text x="46.0" y="646.0" font-size="11.5" fill="#6b5a3e" font-style="italic">(Ezekiel 42:16) the outer square would be 3,000 cubits a side, six times the width drawn here.</text>
+<text x="30.0" y="698.0" font-size="13" fill="#6b5a3e" font-weight="bold" letter-spacing="1.5">2 · THE HOUSES, LINED UP AT THE MOST HOLY PLACE</text>
+<rect x="30" y="710" width="660" height="370" rx="4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="70.0" y="740.0" font-size="13.5" fill="#3b2f1e" font-weight="bold">The tabernacle</text>
+<text x="185.8" y="740.0" font-size="11.5" fill="#6b5a3e" font-style="italic">Exodus 26:15-33 · height 10</text>
+<rect x="70" y="752" width="40.0" height="40.0" fill="#e8c46a" stroke="#3b2f1e" stroke-width="1.2" stroke-dasharray="4 3"/>
+<rect x="110.0" y="752" width="80.0" height="40.0" fill="#faf6ec" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="90.0" y="776.0" font-size="12" fill="#3b2f1e" text-anchor="middle" font-weight="bold">10</text>
+<text x="150.0" y="776.0" font-size="11.5" fill="#3b2f1e" text-anchor="middle" font-style="italic">20 · holy place</text>
+<text x="200.0" y="776.0" font-size="11" fill="#6b5a3e" font-style="italic">breadth and the veil’s place inferred from the frames and clasps</text>
+<text x="70.0" y="818.0" font-size="13.5" fill="#3b2f1e" font-weight="bold">Solomon’s temple</text>
+<text x="201.0" y="818.0" font-size="11.5" fill="#6b5a3e" font-style="italic">1 Kings 6:2-3, 16-20 · height 30</text>
+<rect x="70" y="830" width="80.0" height="80.0" fill="#e8c46a" stroke="#3b2f1e" stroke-width="1.2"/>
+<rect x="150.0" y="830" width="160.0" height="80.0" fill="#faf6ec" stroke="#3b2f1e" stroke-width="1.2"/>
+<rect x="310.0" y="830" width="40.0" height="80.0" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="110.0" y="874.0" font-size="12" fill="#3b2f1e" text-anchor="middle" font-weight="bold">20</text>
+<text x="230.0" y="874.0" font-size="11.5" fill="#3b2f1e" text-anchor="middle" font-style="italic">40 · holy place</text>
+<text x="330.0" y="874.0" font-size="11.5" fill="#3b2f1e" text-anchor="middle" font-style="italic">10</text>
+<text x="360.0" y="874.0" font-size="11" fill="#6b5a3e" font-style="italic">wall thickness not given</text>
+<text x="70.0" y="932.0" font-size="13.5" fill="#3b2f1e" font-weight="bold">Ezekiel’s temple</text>
+<text x="201.0" y="932.0" font-size="11.5" fill="#6b5a3e" font-style="italic">Ezekiel 40:48-41:4 · height not given</text>
+<rect x="70" y="944" width="344.0" height="106.6" fill="none"/>
+<rect x="70" y="944" width="80.0" height="80.0" fill="#e8c46a" stroke="#3b2f1e" stroke-width="1.2"/>
+<rect x="150.0" y="944" width="160.0" height="80.0" fill="#faf6ec" stroke="#3b2f1e" stroke-width="1.2"/>
+<rect x="310.0" y="944" width="48.0" height="80.0" fill="#efe4d0" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="110.0" y="988.0" font-size="12" fill="#3b2f1e" text-anchor="middle" font-weight="bold">20</text>
+<text x="230.0" y="988.0" font-size="11.5" fill="#3b2f1e" text-anchor="middle" font-style="italic">40 · holy place</text>
+<text x="334.0" y="988.0" font-size="11.5" fill="#3b2f1e" text-anchor="middle" font-style="italic">12</text>
+<text x="368.0" y="988.0" font-size="11" fill="#6b5a3e" font-style="italic">vestibule 12 by 41:13’s total; 40:49 has 11</text>
+<path d="M70 730 V1046" stroke="#a67c3d" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="70.0" y="1064.0" font-size="11" fill="#a67c3d" font-style="italic">the west wall of each inner room, aligned</text>
+<text x="674.0" y="1064.0" font-size="11" fill="#6b5a3e" text-anchor="end" font-style="italic">interiors only · 10 cubits = 40 units</text>
+<text x="30.0" y="1108.0" font-size="13" fill="#6b5a3e" font-weight="bold" letter-spacing="1.5">3 · THE MOST HOLY PLACE, FROM TENT TO CITY</text>
+<rect x="30" y="1120" width="660" height="330" rx="4" fill="#f6ecd0" stroke="#3b2f1e" stroke-width="1.4"/>
+<path d="M119.3 1326.0 l15.3 -15.3 v-34.0 l-15.3 15.3 Z" fill="#e8c46a" stroke="#a67c3d" stroke-width="1.2" opacity="0.8"/>
+<path d="M85.3 1292.0 l15.3 -15.3 h34.0 l-15.3 15.3 Z" fill="#f3dc9c" stroke="#a67c3d" stroke-width="1.2"/>
+<path d="M85.3 1326.0 h34.0 v-34.0 h-34.0 Z" fill="#e8c46a" stroke="#a67c3d" stroke-width="1.4"/>
+<path d="M80 1330 h60" stroke="#3b2f1e" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="110.0" y="1352.0" font-size="13" fill="#3b2f1e" text-anchor="middle" font-weight="bold">Tabernacle</text>
+<text x="110.0" y="1368.0" font-size="11.5" fill="#3b2f1e" text-anchor="middle" font-style="italic">10 cubits a side</text>
+<text x="110.0" y="1383.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">a reconstruction</text>
+<path d="M258.7 1326.0 l30.6 -30.6 v-68.0 l-30.6 30.6 Z" fill="#e8c46a" stroke="#a67c3d" stroke-width="1.2" opacity="0.8"/>
+<path d="M190.7 1258.0 l30.6 -30.6 h68.0 l-30.6 30.6 Z" fill="#f3dc9c" stroke="#a67c3d" stroke-width="1.2"/>
+<path d="M190.7 1326.0 h68.0 v-68.0 h-68.0 Z" fill="#e8c46a" stroke="#a67c3d" stroke-width="1.4"/>
+<text x="240.0" y="1352.0" font-size="13" fill="#3b2f1e" text-anchor="middle" font-weight="bold">Solomon</text>
+<text x="240.0" y="1368.0" font-size="11.5" fill="#3b2f1e" text-anchor="middle" font-style="italic">20 by 20 by 20</text>
+<text x="240.0" y="1383.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">1 Kings 6:20</text>
+<path d="M330.7 1326.0 h68.0 l30.6 -30.6 h-68.0 Z" fill="#e8c46a" stroke="#a67c3d" stroke-width="1.4"/>
+<path d="M330.7 1326.0 h68.0 v-68.0 h-68.0 Z M330.7 1258.0 l30.6 -30.6 h68.0 l-30.6 30.6 Z M398.7 1326.0 l30.6 -30.6 v-68.0 l-30.6 30.6 Z" fill="none" stroke="#a67c3d" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="380.0" y="1352.0" font-size="13" fill="#3b2f1e" text-anchor="middle" font-weight="bold">Ezekiel</text>
+<text x="380.0" y="1368.0" font-size="11.5" fill="#3b2f1e" text-anchor="middle" font-style="italic">20 by 20, no height</text>
+<text x="380.0" y="1383.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">Ezekiel 41:4</text>
+<circle cx="560.0" cy="1264.0" r="117.8" fill="url(#hs-glow)"/>
+<path d="M594.1 1326.0 l55.8 -55.8 v-124.0 l-55.8 55.8 Z" fill="#e8c46a" stroke="#a67c3d" stroke-width="1.2" opacity="0.8"/>
+<path d="M470.1 1202.0 l55.8 -55.8 h124.0 l-55.8 55.8 Z" fill="#f3dc9c" stroke="#a67c3d" stroke-width="1.2"/>
+<path d="M470.1 1326.0 h124.0 v-124.0 h-124.0 Z" fill="#e8c46a" stroke="#a67c3d" stroke-width="1.4"/>
+<text x="560.0" y="1352.0" font-size="13" fill="#3b2f1e" text-anchor="middle" font-weight="bold">The new Jerusalem</text>
+<text x="560.0" y="1368.0" font-size="11.5" fill="#3b2f1e" text-anchor="middle" font-style="italic">12,000 stadia, all equal</text>
+<text x="560.0" y="1383.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">Revelation 21:16</text>
+<text x="560.0" y="1400.0" font-size="11" fill="#8b1e1e" text-anchor="middle" font-style="italic">drawn far below its size: about 2,220 km a side,</text>
+<text x="560.0" y="1414.0" font-size="11" fill="#8b1e1e" text-anchor="middle" font-style="italic">some 200,000 times as wide as Solomon’s room</text>
+<path d="M34 1428 h20" stroke="#3b2f1e" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="60.0" y="1432.0" font-size="11.5" fill="#6b5a3e" font-style="italic">Dashed: inferred. The tabernacle’s room is reckoned from its frames; John does not name the inner room.</text>
+<path d="M210.0 1480 H510.0" stroke="#a67c3d" stroke-width="0.8"/>
+<text x="360.0" y="1504.0" font-size="15" fill="#3b2f1e" text-anchor="middle" font-style="italic">“And I saw no temple in the city, for its temple is the Lord God the Almighty</text>
+<text x="360.0" y="1525.0" font-size="15" fill="#3b2f1e" text-anchor="middle" font-style="italic">and the Lamb.”</text>
+<text x="360.0" y="1546.0" font-size="13" fill="#6b5a3e" text-anchor="middle" font-style="italic">Revelation 21:22, ESV</text>
+<text x="696.0" y="1588.0" font-size="11" fill="#6b5a3e" text-anchor="end" font-style="italic">After the manner of Clarence Larkin · the-way.lewy.au</text>
+</svg>

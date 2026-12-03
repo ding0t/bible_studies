@@ -18,6 +18,7 @@ draft: false
 - [Bible Prophecy Essentials](../../last-things/prophecy-essentials.md) — 9:24-27
 - [Charting End Times](../../last-things/prophecy-chart.md) — 9:27
 - [Chronology Anchors: What Can Actually Be Dated, and How Tightly](../../chronology/chronology-anchors.md) — 9:2
+- [Ezekiel's Temple: The Glory Comes Back to Stay](../../last-things/ezekiels-temple.md) — 9:25
 - [Fasting](../../christian-life/fasting.md) — 9:3
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 9:25-27
 - [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 9:25-26

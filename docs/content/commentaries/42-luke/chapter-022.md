@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - ["I Will Not Drink Again": The Last Supper and the Cups of Passover](../../feasts/last-supper-four-cups.md) — 22:14-20 (primary passage)
+- [Ezekiel's Temple: The Glory Comes Back to Stay](../../last-things/ezekiels-temple.md) — 22:15-16
 - [In Humility](../../christian-life/humility.md) — 22:24-27
 - [Jesus and Women](../../jesus/jesus-and-women.md) — 22:25-27
 - [Passover: When I See the Blood](../../feasts/passover.md) — 22:15

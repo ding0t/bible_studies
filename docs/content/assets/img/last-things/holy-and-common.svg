@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1500" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t d">
+<title id="t">Holy and common</title>
+<desc id="d">Five frames, each opening into the next. First, the land in thirteen strips from north to south: Dan, Asher, Naphtali, Manasseh, Ephraim, Reuben and Judah (Ezekiel 48:1-7); the portion set apart for the LORD; then Benjamin, Simeon, Issachar, Zebulun and Gad (Ezekiel 48:23-27). Second, the portion: a square of 25,000 cubits (Ezekiel 48:20) between the prince's lands on the west and east (Ezekiel 48:21-22), holding the Levites' strip, holy to the LORD (Ezekiel 48:13-14), the priests' strip, 'a most holy place', with the sanctuary in its midst (Ezekiel 48:10-12), and the city's strip 'for common use', with the city 4,500 cubits square in its midst (Ezekiel 48:15-18). Third, the sanctuary, 500 cubits square with 50 cubits of open space (Ezekiel 45:2), the whole mountaintop most holy (Ezekiel 43:12). Fourth, the inner court and the house. Fifth, the inner room, twenty cubits square: 'This is the Most Holy Place' (Ezekiel 41:4). A strip below sets the five sizes on one scale of tens. The order of the priests' and Levites' strips is not stated and is drawn as most plans draw it.</desc>
+<rect width="720" height="1500" fill="#faf6ec"/>
+<rect x="8" y="8" width="704" height="1484" fill="none" stroke="#3b2f1e" stroke-width="2.5"/>
+<rect x="14" y="14" width="692" height="1472" fill="none" stroke="#3b2f1e" stroke-width="0.8"/>
+<text x="360.0" y="50.0" font-size="26" fill="#3b2f1e" text-anchor="middle" font-weight="bold" letter-spacing="2">HOLY AND COMMON</text>
+<text x="360.0" y="78.0" font-size="15" fill="#6b5a3e" text-anchor="middle" font-style="italic">Ezekiel 41-48: a land drawn in rings, closing on one room</text>
+<path d="M210.0 92 H510.0" stroke="#3b2f1e" stroke-width="0.8"/>
+<circle cx="360.0" cy="92" r="3" fill="#3b2f1e"/>
+<text x="40.0" y="122.0" font-size="13" fill="#3b2f1e" font-weight="bold" letter-spacing="1">THE LAND</text>
+<text x="40.0" y="137.0" font-size="11.5" fill="#6b5a3e" font-style="italic">Ezekiel 47:13-48:29</text>
+<text x="40.0" y="151.0" font-size="11" fill="#6b5a3e" font-style="italic"></text>
+<rect x="34" y="160" width="182" height="520" fill="#e3e9f2" stroke="none"/>
+<path d="M50.0 160.0 L210.0 160.0 L210.0 200.0 L56.0 200.0 Z" fill="#f4efe2" stroke="#3b2f1e" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="135.0" y="184.5" font-size="12" fill="#3b2f1e" text-anchor="middle">Dan</text>
+<path d="M56.0 200.0 L210.0 200.0 L210.0 240.0 L60.9 240.0 Z" fill="#efe4d0" stroke="#3b2f1e" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="135.0" y="224.5" font-size="12" fill="#3b2f1e" text-anchor="middle">Asher</text>
+<path d="M60.9 240.0 L210.0 240.0 L210.0 280.0 L63.6 280.0 Z" fill="#f4efe2" stroke="#3b2f1e" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="135.0" y="264.5" font-size="12" fill="#3b2f1e" text-anchor="middle">Naphtali</text>
+<path d="M63.6 280.0 L210.0 280.0 L210.0 320.0 L63.7 320.0 Z" fill="#efe4d0" stroke="#3b2f1e" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="135.0" y="304.5" font-size="12" fill="#3b2f1e" text-anchor="middle">Manasseh</text>
+<path d="M63.7 320.0 L210.0 320.0 L210.0 360.0 L61.1 360.0 Z" fill="#f4efe2" stroke="#3b2f1e" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="135.0" y="344.5" font-size="12" fill="#3b2f1e" text-anchor="middle">Ephraim</text>
+<path d="M61.1 360.0 L210.0 360.0 L210.0 400.0 L56.4 400.0 Z" fill="#efe4d0" stroke="#3b2f1e" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="135.0" y="384.5" font-size="12" fill="#3b2f1e" text-anchor="middle">Reuben</text>
+<path d="M56.4 400.0 L210.0 400.0 L210.0 440.0 L50.4 440.0 Z" fill="#f4efe2" stroke="#3b2f1e" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="135.0" y="424.5" font-size="12" fill="#3b2f1e" text-anchor="middle">Judah</text>
+<path d="M50.4 440.0 L210.0 440.0 L210.0 480.0 L44.4 480.0 Z" fill="#f3dfa6" stroke="#3b2f1e" stroke-width="0.8"/>
+<text x="135.0" y="464.5" font-size="12" fill="#a67c3d" text-anchor="middle" font-weight="bold">the portion</text>
+<path d="M44.4 480.0 L210.0 480.0 L210.0 520.0 L39.4 520.0 Z" fill="#f4efe2" stroke="#3b2f1e" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="135.0" y="504.5" font-size="12" fill="#3b2f1e" text-anchor="middle">Benjamin</text>
+<path d="M39.4 520.0 L210.0 520.0 L210.0 560.0 L36.5 560.0 Z" fill="#efe4d0" stroke="#3b2f1e" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="135.0" y="544.5" font-size="12" fill="#3b2f1e" text-anchor="middle">Simeon</text>
+<path d="M36.5 560.0 L210.0 560.0 L210.0 600.0 L36.2 600.0 Z" fill="#f4efe2" stroke="#3b2f1e" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="135.0" y="584.5" font-size="12" fill="#3b2f1e" text-anchor="middle">Issachar</text>
+<path d="M36.2 600.0 L210.0 600.0 L210.0 640.0 L38.6 640.0 Z" fill="#efe4d0" stroke="#3b2f1e" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="135.0" y="624.5" font-size="12" fill="#3b2f1e" text-anchor="middle">Zebulun</text>
+<path d="M38.6 640.0 L210.0 640.0 L210.0 680.0 L43.2 680.0 Z" fill="#f4efe2" stroke="#3b2f1e" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="135.0" y="664.5" font-size="12" fill="#3b2f1e" text-anchor="middle">Gad</text>
+<text x="42.0" y="698.0" font-size="11" fill="#2f4f7f" font-style="italic">the Great Sea</text>
+<text x="210.0" y="698.0" font-size="11" fill="#2f4f7f" text-anchor="end" font-style="italic">Jordan</text>
+<text x="125.0" y="716.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">Strips drawn equal: “divide equally”</text>
+<text x="125.0" y="730.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">(Ezekiel 47:14); their widths are not given</text>
+<text x="250.0" y="122.0" font-size="13" fill="#3b2f1e" font-weight="bold" letter-spacing="1">THE PORTION · 25,000 CUBITS SQUARE</text>
+<text x="250.0" y="137.0" font-size="11.5" fill="#6b5a3e" font-style="italic">about 13 km a side · Ezekiel 45:1-8; 48:8-22</text>
+<text x="250.0" y="151.0" font-size="11" fill="#6b5a3e" font-style="italic"></text>
+<rect x="250" y="172" width="65.0" height="300" fill="#efe4d0" stroke="#3b2f1e" stroke-width="0.8" stroke-dasharray="4 3"/>
+<rect x="615.0" y="172" width="65.0" height="300" fill="#efe4d0" stroke="#3b2f1e" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="282.5" y="318.0" font-size="11.5" fill="#3b2f1e" text-anchor="middle" font-style="italic">the</text>
+<text x="282.5" y="332.0" font-size="11.5" fill="#3b2f1e" text-anchor="middle" font-style="italic">prince</text>
+<text x="282.5" y="346.0" font-size="10.5" fill="#6b5a3e" text-anchor="middle" font-style="italic">48:21</text>
+<text x="647.5" y="318.0" font-size="11.5" fill="#3b2f1e" text-anchor="middle" font-style="italic">the</text>
+<text x="647.5" y="332.0" font-size="11.5" fill="#3b2f1e" text-anchor="middle" font-style="italic">prince</text>
+<text x="647.5" y="346.0" font-size="10.5" fill="#6b5a3e" text-anchor="middle" font-style="italic">48:21</text>
+<rect x="315.0" y="172.0" width="300" height="120.0" fill="#f3dfa6" stroke="#3b2f1e" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="325.0" y="190.0" font-size="12.5" fill="#3b2f1e" font-weight="bold">LEVITES</text>
+<text x="325.0" y="205.0" font-size="11" fill="#3b2f1e" font-style="italic">holy to the LORD · 48:13-14</text>
+<rect x="315.0" y="292.0" width="300" height="120.0" fill="#e8c46a" stroke="#3b2f1e" stroke-width="1.2"/>
+<rect x="454.2" y="341.2" width="21.6" height="21.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1"/>
+<text x="325.0" y="310.0" font-size="12.5" fill="#3b2f1e" font-weight="bold">PRIESTS</text>
+<text x="325.0" y="325.0" font-size="11" fill="#3b2f1e" font-style="italic">“a most holy place” · 48:10-12</text>
+<text x="481.8" y="356.0" font-size="10.5" fill="#3b2f1e" font-style="italic">sanctuary, ×3</text>
+<rect x="315.0" y="412.0" width="300" height="60.0" fill="#f4efe2" stroke="#3b2f1e" stroke-width="1.2"/>
+<rect x="435.0" y="412.0" width="60.0" height="60.0" fill="#e7dcc2" stroke="none"/>
+<rect x="438.0" y="415.0" width="54.0" height="54.0" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.2"/>
+<text x="465.0" y="446.0" font-size="10.5" fill="#3b2f1e" text-anchor="middle" font-style="italic">city</text>
+<text x="323.0" y="428.0" font-size="11.5" fill="#3b2f1e" font-weight="bold">CITY</text>
+<text x="323.0" y="442.0" font-size="10.5" fill="#6b5a3e" font-style="italic">farmland · 48:18</text>
+<text x="607.0" y="428.0" font-size="11" fill="#3b2f1e" text-anchor="end" font-style="italic">“for common use” · 48:15</text>
+<text x="607.0" y="442.0" font-size="10.5" fill="#6b5a3e" text-anchor="end" font-style="italic">4,500 square · 48:16</text>
+<rect x="315.0" y="172" width="300" height="300" fill="none" stroke="#3b2f1e" stroke-width="1.8"/>
+<path d="M315.0 488 H615.0" stroke="#3b2f1e" stroke-width="1"/>
+<text x="465.0" y="502.0" font-size="11" fill="#6b5a3e" text-anchor="middle" font-style="italic">25,000 cubits · Ezekiel 48:20</text>
+<path d="M154.0 442.0 L250.0 172.0 M154.0 478.0 L250.0 472.0" stroke="#6b5a3e" stroke-width="0.8" stroke-dasharray="3 3"/>
+<rect x="84.0" y="442.0" width="70.0" height="36.0" fill="none" stroke="#8b1e1e" stroke-width="1.6"/>
+<text x="250.0" y="532.0" font-size="12.5" fill="#3b2f1e" font-style="italic">The house is not in the city. It stands in the</text>
+<text x="250.0" y="548.0" font-size="12.5" fill="#3b2f1e" font-style="italic">priests’ strip, and the city lies apart in the</text>
+<text x="250.0" y="564.0" font-size="12.5" fill="#3b2f1e" font-style="italic">strip “for common use” (Ezekiel 48:10, 15).</text>
+<text x="480.0" y="760.0" font-size="13" fill="#3b2f1e" font-weight="bold" letter-spacing="1">THE SANCTUARY</text>
+<text x="480.0" y="775.0" font-size="11.5" fill="#6b5a3e" font-style="italic">500 square, 50 open around</text>
+<text x="480.0" y="789.0" font-size="11" fill="#6b5a3e" font-style="italic">Ezekiel 42:20; 45:2</text>
+<rect x="480" y="800" width="200" height="200" fill="#e8c46a" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="260.0" y="760.0" font-size="13" fill="#3b2f1e" font-weight="bold" letter-spacing="1">THE HOUSE</text>
+<text x="260.0" y="775.0" font-size="11.5" fill="#6b5a3e" font-style="italic">inner court 100, house 100</text>
+<text x="260.0" y="789.0" font-size="11" fill="#6b5a3e" font-style="italic">Ezekiel 40:47; 41:13</text>
+<rect x="260" y="800" width="200" height="200" fill="#e8c46a" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="40.0" y="760.0" font-size="13" fill="#3b2f1e" font-weight="bold" letter-spacing="1">THE INNER ROOM</text>
+<text x="40.0" y="775.0" font-size="11.5" fill="#6b5a3e" font-style="italic">20 by 20 cubits</text>
+<text x="40.0" y="789.0" font-size="11" fill="#6b5a3e" font-style="italic">Ezekiel 41:4</text>
+<rect x="40" y="800" width="200" height="200" fill="#e8c46a" stroke="#3b2f1e" stroke-width="1.4"/>
+<rect x="496.7" y="816.7" width="166.7" height="166.7" fill="#f3dfa6" stroke="#3b2f1e" stroke-width="1.2"/>
+<rect x="563.3" y="883.3" width="33.3" height="33.3" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="530.0" y="891.7" width="33.3" height="16.7" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
+<text x="580.0" y="994.0" font-size="10.5" fill="#3b2f1e" text-anchor="middle" font-style="italic">open space · 45:2</text>
+<defs><clipPath id="hc-d"><rect x="260" y="800" width="200" height="200"/></clipPath></defs><g clip-path="url(#hc-d)">
+<rect x="260" y="800" width="200" height="200" fill="#f3dfa6"/>
+<rect x="360.0" y="854.5" width="90.9" height="90.9" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1"/>
+<rect x="269.1" y="877.3" width="90.9" height="45.5" fill="#d8c8a6" stroke="#3b2f1e" stroke-width="1"/>
+<rect x="282.7" y="890.9" width="18.2" height="18.2" fill="#e8c46a" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="302.7" y="890.9" width="36.4" height="18.2" fill="#faf6ec" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="344.5" y="890.9" width="10.9" height="18.2" fill="#faf6ec" stroke="#3b2f1e" stroke-width="0.8"/>
+<rect x="400.0" y="894.5" width="10.9" height="10.9" fill="#c86a3a" stroke="#3b2f1e" stroke-width="0.6"/>
+</g>
+<rect x="260" y="800" width="200" height="200" fill="none" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="405.5" y="867.3" font-size="10.5" fill="#3b2f1e" text-anchor="middle" font-style="italic">inner court</text>
+<defs><radialGradient id="hc-glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fffbe8"/><stop offset="1" stop-color="#e8c46a" stop-opacity="0"/></radialGradient></defs>
+<rect x="50" y="810" width="180" height="180" fill="#e8c46a" stroke="#3b2f1e" stroke-width="2"/>
+<circle cx="140.0" cy="900.0" r="80" fill="url(#hc-glow)"/>
+<text x="140.0" y="894.0" font-size="13" fill="#3b2f1e" text-anchor="middle" font-style="italic">“This is the</text>
+<text x="140.0" y="911.0" font-size="13" fill="#3b2f1e" text-anchor="middle" font-style="italic">Most Holy Place”</text>
+<text x="140.0" y="980.0" font-size="10.5" fill="#3b2f1e" text-anchor="middle" font-style="italic">no ark, no veil, no mercy seat</text>
+<path d="M454.2 362.8 L480.0 800.0 M475.8 362.8 L680.0 800.0" stroke="#6b5a3e" stroke-width="0.8" stroke-dasharray="3 3"/>
+<rect x="454.2" y="341.2" width="21.6" height="21.6" fill="none" stroke="#8b1e1e" stroke-width="1.6"/>
+<path d="M563.3 883.3 L460.0 800.0 M563.3 916.7 L460.0 1000.0" stroke="#6b5a3e" stroke-width="0.8" stroke-dasharray="3 3"/>
+<rect x="563.3" y="883.3" width="33.3" height="33.3" fill="none" stroke="#8b1e1e" stroke-width="1.6"/>
+<path d="M282.7 890.9 L240.0 800.0 M282.7 909.1 L240.0 1000.0" stroke="#6b5a3e" stroke-width="0.8" stroke-dasharray="3 3"/>
+<rect x="282.7" y="890.9" width="18.2" height="18.2" fill="none" stroke="#8b1e1e" stroke-width="1.6"/>
+<text x="30.0" y="1054.0" font-size="13" fill="#6b5a3e" font-weight="bold" letter-spacing="1.5">FIVE SIZES ON ONE SCALE OF TENS</text>
+<path d="M60 1100 H660" stroke="#3b2f1e" stroke-width="1.4"/>
+<path d="M60.0 1095 V1105" stroke="#3b2f1e" stroke-width="1"/>
+<text x="60.0" y="1120.0" font-size="11" fill="#6b5a3e" text-anchor="middle">10</text>
+<path d="M210.0 1095 V1105" stroke="#3b2f1e" stroke-width="1"/>
+<text x="210.0" y="1120.0" font-size="11" fill="#6b5a3e" text-anchor="middle">100</text>
+<path d="M360.0 1095 V1105" stroke="#3b2f1e" stroke-width="1"/>
+<text x="360.0" y="1120.0" font-size="11" fill="#6b5a3e" text-anchor="middle">1,000</text>
+<path d="M510.0 1095 V1105" stroke="#3b2f1e" stroke-width="1"/>
+<text x="510.0" y="1120.0" font-size="11" fill="#6b5a3e" text-anchor="middle">10,000</text>
+<path d="M660.0 1095 V1105" stroke="#3b2f1e" stroke-width="1"/>
+<text x="660.0" y="1120.0" font-size="11" fill="#6b5a3e" text-anchor="middle">100,000</text>
+<rect x="100.7" y="1095.5" width="9" height="9" fill="#e8c46a" stroke="#3b2f1e"/>
+<text x="105.2" y="1078.0" font-size="11.5" fill="#3b2f1e" text-anchor="middle" font-weight="bold">inner room 20</text>
+<rect x="204.0" y="1094.0" width="12" height="12" fill="#e8c46a" stroke="#3b2f1e"/>
+<text x="210.0" y="1078.0" font-size="11.5" fill="#3b2f1e" text-anchor="middle">inner court 100</text>
+<rect x="307.3" y="1092.5" width="15" height="15" fill="#e8c46a" stroke="#3b2f1e"/>
+<text x="314.8" y="1078.0" font-size="11.5" fill="#3b2f1e" text-anchor="middle">sanctuary 500</text>
+<rect x="449.0" y="1091.0" width="18" height="18" fill="#f4efe2" stroke="#3b2f1e"/>
+<text x="458.0" y="1078.0" font-size="11.5" fill="#3b2f1e" text-anchor="middle">city 4,500</text>
+<rect x="559.2" y="1089.5" width="21" height="21" fill="#f3dfa6" stroke="#3b2f1e"/>
+<text x="569.7" y="1078.0" font-size="11.5" fill="#3b2f1e" text-anchor="middle">portion 25,000</text>
+<text x="660.0" y="1136.0" font-size="11" fill="#6b5a3e" text-anchor="end" font-style="italic">cubits a side; each step to the right is ten times wider</text>
+<rect x="40" y="1161" width="30" height="17" fill="#f4efe2" stroke="#3b2f1e"/>
+<text x="80.0" y="1174.0" font-size="13" fill="#3b2f1e" font-weight="bold">common</text>
+<text x="160.0" y="1174.0" font-size="12.5" fill="#3b2f1e">“for common use”, the city’s strip</text>
+<text x="690.0" y="1174.0" font-size="11.5" fill="#6b5a3e" text-anchor="end" font-style="italic">Ezekiel 48:15</text>
+<rect x="40" y="1185" width="30" height="17" fill="#f3dfa6" stroke="#3b2f1e"/>
+<text x="80.0" y="1198.0" font-size="13" fill="#3b2f1e" font-weight="bold">holy</text>
+<text x="160.0" y="1198.0" font-size="12.5" fill="#3b2f1e">the Levites’ portion, “holy to the LORD”</text>
+<text x="690.0" y="1198.0" font-size="11.5" fill="#6b5a3e" text-anchor="end" font-style="italic">Ezekiel 48:13-14</text>
+<rect x="40" y="1209" width="30" height="17" fill="#e8c46a" stroke="#3b2f1e"/>
+<text x="80.0" y="1222.0" font-size="13" fill="#3b2f1e" font-weight="bold">most holy</text>
+<text x="160.0" y="1222.0" font-size="12.5" fill="#3b2f1e">the priests’ strip, and “the whole territory on the top of the mountain”</text>
+<text x="690.0" y="1222.0" font-size="11.5" fill="#6b5a3e" text-anchor="end" font-style="italic">Ezekiel 43:12; 48:12</text>
+<text x="360.0" y="1262.0" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-style="italic">The wall of Ezekiel 42:20 stands where the rings meet: “a separation between the holy and the common.”</text>
+<path d="M34 1290 h20" stroke="#3b2f1e" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="60.0" y="1294.0" font-size="12" fill="#6b5a3e" font-style="italic">Dashed: not stated. The tribes’ widths, the prince’s lands, and the order of the Levites’ and priests’</text>
+<text x="60.0" y="1309.0" font-size="12" fill="#6b5a3e" font-style="italic">strips. The portion “for the LORD” of 45:1 and 48:9 is 10,000 broad in the Hebrew, the priests’ strip</text>
+<text x="60.0" y="1324.0" font-size="12" fill="#6b5a3e" font-style="italic">of 48:10, and is drawn so; the ESV reads 20,000. Either way the square is 10,000 + 10,000 + 5,000.</text>
+<path d="M210.0 1360 H510.0" stroke="#a67c3d" stroke-width="0.8"/>
+<text x="360.0" y="1384.0" font-size="15" fill="#3b2f1e" text-anchor="middle" font-style="italic">“This is the law of the temple: the whole territory on the top of the mountain</text>
+<text x="360.0" y="1405.0" font-size="15" fill="#3b2f1e" text-anchor="middle" font-style="italic">all around shall be most holy.”</text>
+<text x="360.0" y="1426.0" font-size="13" fill="#6b5a3e" text-anchor="middle" font-style="italic">Ezekiel 43:12, ESV</text>
+<text x="696.0" y="1478.0" font-size="11" fill="#6b5a3e" text-anchor="end" font-style="italic">After the manner of Clarence Larkin · the-way.lewy.au</text>
+</svg>

@@ -1,6 +1,6 @@
 slug: "ezekiels-temple"
 title: "Ezekiel's Temple"
-status: drafting
+status: published
 target_path: "docs/content/last-things/ezekiels-temple.md"
 
 primary_passage: "Ezekiel 40:1-48:35"
@@ -89,7 +89,7 @@ stages:
       - {ref: "Luke 22:15-18", relation: "Passover 'fulfilled in the kingdom of God'; Ezekiel 45:21 keeps Passover"}
     translations_compared: ["ESV", "MT", "LXX (Brenton)"]
     divergences_noted: "LXX Ezekiel 43:2 lacks 'many waters'. MT 45:21 'feast of weeks of days'."
-  drafting: {done: true, file: "docs/content/last-things/ezekiels-temple.md", notes: "Drafted 2026-11-25, draft: true. Graphics: utils/build_ezekiel_temple_graphics.py (route-of-the-glory, ezekiels-river), rendered and checked by eye."}
+  drafting: {done: true, file: "docs/content/last-things/ezekiels-temple.md", notes: "Drafted 2026-11-25, draft: true. Graphics: utils/build_ezekiel_temple_graphics.py (route-of-the-glory, ezekiels-river), rendered and checked by eye. 2026-12-03: eight more plates at the author's request (house-measured, going-in, holy-and-common, abominations-answered, who-builds-it, houses-at-one-scale, two-cities, dwellings-across-the-ages) and a short Why so much detail subsection; rendered and checked by eye. 2026-12-03, at the author's request: measures taken from the Hebrew. 40:49 steps left uncounted (Hebrew, Targum) where the ESV has the Septuagint's ten; 45:1 and 48:9 portion 10,000 (Hebrew, and coherent with 48:10) where the ESV has 20,000 and the Septuagint 20,000 and 25,000; the vestibule kept at 12 and dashed, since the Hebrew's 11 leaves 41:13's 100 a cubit short; the wall kept at 500 cubits, since the Hebrew's 500 reeds conflicts with its own 40:5-41:14 and 42:20, 45:2."}
   review: {done: false, validated: false}
 
 prophecy_ledger:
@@ -138,4 +138,11 @@ evidence:
   - {id: acts21-26-esv, what: "Paul's purification offering", tool: study_verse, args: {book: Acts, chapter: 21, verse: 26, work_id: esv-study-bible}, expect_contains: "days of purification", checked: 2026-11-25}
   - {id: rev1-15-esv, what: "voice like the roar of many waters", tool: study_verse, args: {book: Rev, chapter: 1, verse: 15, work_id: esv-study-bible}, expect_contains: "roar of many waters", checked: 2026-11-25}
   - {id: acts5-31-kjv, what: "KJV 'a Prince and a Saviour'", tool: bible_verse, args: {book: Acts, chapter: 5, verse: 31, translation: KJV}, expect_contains: "Prince", checked: 2026-11-25}
-last_updated: "2026-11-25"
+  - {id: ezek40-49-mt-eleven, what: "Hebrew of 40:49 reads 11 cubits (ashtei esreh) and uncounted 'by steps'", tool: bible_verse, args: {book: Ezek, chapter: 40, verse: 49, translation: morphhb-wlc}, expect_contains: "עַשְׁתֵּ֣י", checked: 2026-12-03}
+  - {id: ezek40-49-lxx-twelve, what: "Septuagint of 40:49 reads twelve cubits and ten steps", tool: bible_verse, args: {book: Ezek, chapter: 40, verse: 49, translation: ebible-grcbrent}, expect_contains: "δέκα ἀναβαθμῶν", checked: 2026-12-03}
+  - {id: ezek42-17-mt-reeds, what: "Hebrew of 42:17 reads 500 reeds", tool: bible_verse, args: {book: Ezek, chapter: 42, verse: 17, translation: morphhb-wlc}, expect_contains: "קָנִ֛ים", checked: 2026-12-03}
+  - {id: ezek42-17-lxx-cubits, what: "Septuagint of 42:17 reads 500 cubits", tool: bible_verse, args: {book: Ezek, chapter: 42, verse: 17, translation: ebible-grcbrent}, expect_contains: "πήχεις πεντακοσίους", checked: 2026-12-03}
+  - {id: ezek42-16-targum-reeds, what: "Targum Jonathan of 42:16 reads 500 reeds", tool: bible_verse, args: {book: Ezek, chapter: 42, verse: 16, translation: targum-jonathan}, expect_contains: "חֲמֵשׁ מְאָה קְנִין", checked: 2026-12-03}
+  - {id: ezek48-9-mt-ten-thousand, what: "Hebrew of 48:9 gives the portion for the LORD 10,000 broad", tool: bible_verse, args: {book: Ezek, chapter: 48, verse: 9, translation: morphhb-wlc}, expect_contains: "עֲשֶׂ֥רֶת אֲלָפִֽים", checked: 2026-12-03}
+  - {id: ezek48-9-esv-twenty-thousand, what: "ESV 48:9 reads 20,000 against the Hebrew 10,000", tool: study_verse, args: {book: Ezek, chapter: 48, verse: 9, work_id: esv-study-bible}, expect_contains: "20,000 in breadth", checked: 2026-12-03}
+last_updated: "2026-12-03"
