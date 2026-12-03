@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Matthew 13:51-52"
 bible_references: ["Matthew 13:10-17", "Isaiah 6:9-10", "Matthew 13:35", "Matthew 13:44-53", "Matthew 9:16-17", "Matthew 12:35", "Matthew 5:17-20", "Matthew 23:34", "Matthew 28:19-20", "Matthew 8:19", "Matthew 27:57", "Matthew 12:14-50", "Matthew 13:39-40", "Ephesians 3:5-9", "Colossians 1:26", "Daniel 2:27-28", "Ezra 7:6-11", "Psalm 78:2", "2 Timothy 3:16-17", "1 John 2:7-8"]
 date_created: 2026-09-18
-date_modified: 2026-11-15
+date_modified: 2026-12-03
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -232,7 +232,7 @@ Those two verses are exactly the two where the scribe belongs to Jesus.
 two senses: the valuables, and the room they are kept in.
 
 Matthew uses it nine times. Seven of them mean the valuables — treasure in heaven (Matthew 6:20), the
-heart's treasure (Matthew 6:21), the treasure hidden in a field eight verses before ours (Matthew 13:44). The
+heart's treasure (Matthew 6:21), [the treasure hidden in a field](../salvation/the-treasure-and-the-pearl.md) eight verses before ours (Matthew 13:44). The
 annotation tags the magi's treasures (Matthew 2:11) both as valuables and as the chests that held them.
 It puts Matthew 13:52 alone in a different semantic
 domain, one that contains just two words: θησαυρός and ταμεῖον, "storehouse" — the word Jesus
@@ -560,6 +560,9 @@ Each cited for a sentence or less, with attribution:
 ### On this site
 
 - [How to Read the Bible](how-to-read-the-bible.md) — the method this study follows.
+- [The Treasure and the Pearl](../salvation/the-treasure-and-the-pearl.md) — the two parables just
+  before this one, whose merchant is ἀνθρώπῳ ἐμπόρῳ, "a man, a merchant" (Matthew 13:45), in the
+  same construction as this verse's householder; both are pictures of the disciple.
 - [Original Language Data](original-language-data.md) — where the Greek and Hebrew data above
   comes from and how to query it yourself.
 - [Israel and the Church](../israel-and-church/israel-and-the-church.md) — the site's working-out
