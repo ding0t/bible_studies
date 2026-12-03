@@ -123,8 +123,10 @@ At the end of the thousand years the nations surround "the camp of the saints an
 reading this site holds, Ezekiel 40-48 describes the same city and its temple, with a river flowing
 east from the temple (Ezekiel 47:1-12) and "living waters" flowing from Jerusalem (Zechariah 14:8).
 John Walvoord keeps those rivers in the millennium and Revelation's river in the new creation
-(*Bible Knowledge Commentary*, on Revelation 22:1). Ezekiel's city has a temple at its centre. John's
-has none (Revelation 21:22). That difference is one reason to read them as two cities.
+(*Bible Knowledge Commentary*, on Revelation 22:1). Ezekiel's temple stands in the priests' portion,
+"with the sanctuary of the LORD in the midst of it" (Ezekiel 48:10, ESV), and his city has a strip of
+its own "for common use" (Ezekiel 48:15, ESV). John's city has no temple (Revelation 21:22). That
+difference is one reason to read them as two cities.
 [Ezekiel's Temple](ezekiels-temple.md) sets the two cities side by side, at one scale.
 
 ### The Jerusalem above
@@ -414,7 +416,8 @@ they may enter the city by the gates" (Revelation 22:14, ESV).
    people who have a share in it?
 2. Set Revelation 17:1-5, 18 beside Revelation 21:9-11 and Revelation 22:4. What does Babylon's being both a woman and a
    city show about how John means "the Bride" at Revelation 21:9?
-3. Ezekiel's city has a temple at its centre (Ezekiel 40-48); John's has none (Revelation 21:22).
+3. Ezekiel's temple stands in the priests' portion, outside his city (Ezekiel 48:10, 15); John's city
+   has no temple, for God and the Lamb are its temple (Revelation 21:22).
    What does each city say about how near God is to His people?
 4. The tribes are on the gates and the apostles on the foundations (Revelation 21:12-14). Read those
    names as two peoples, then as one. What changes, and what stays the same?
