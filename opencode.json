@@ -1,0 +1,11 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  // The same Bible references server Claude Code starts from .mcp.json; opencode doesn't read that file.
+  "mcp": {
+    "bible-references": {
+      "type": "local",
+      "command": ["uv", "run", "--directory", "references/build", "python", "mcp_server.py"],
+      "enabled": true
+    }
+  }
+}
