@@ -28,21 +28,24 @@ with them.
 > and give you peace. 27 "So shall they put my name upon the people of Israel, and I will bless
 > them."
 
-Luke's Gospel opens with a priest who came out of the temple and could not say it (Luke 1:22). It
+Luke's Gospel opens with a priest who came out of the temple and could not speak to the people
+waiting for him (Luke 1:21-22). It
 closes with Jesus lifting His hands and blessing His disciples (Luke 24:50).
 
 **In one sentence:** God gave Israel's priests His own words so that He could put His name on His
 people and turn His face toward them; in Jesus, the Priest who blessed with lifted hands, that face
-now shines on the Church, it will shine again on Israel, and Jude's "Him who is able to keep you"
+now shines on the Church, it will shine again on Israel, and Jude's "him who is able to keep you"
 promises that the blessing's "keep you" holds until you see His face.
+
+[![A one-minute comic in 5 panels. Panel 1 (Numbers 6:23-25): a priest in white linen with both hands lifted over a small crowd of Israelites. Caption: "God gives Aaron and his sons, Israel's priests, His own words to speak over His people." A priest says: "The LORD bless you and keep you; the LORD make his face to shine upon you". Panel 2 (Luke 1:21-22): Zechariah in priest's linen, his hands out as he makes signs, facing a waiting crowd. Caption: "Centuries later, the priest Zechariah comes out of the temple to the waiting people." Luke says: "when he came out, he was unable to speak to them,". Note: "Luke does not say what they waited for. Later Jewish writings put the blessing here." Panel 3 (Luke 24:50): Jesus on a hillside with both hands lifted over His disciples. Caption: "After He rose, Jesus leads His disciples out to Bethany." Luke says: "lifting up his hands he blessed them." Panel 4 (Luke 24:51): Jesus rising into a cloud above the disciples, hands still raised in blessing. Caption: "He is taken up with His hands still lifted." Luke says: "While he blessed them, he parted from them and was carried up into heaven." Panel 5 (Revelation 22:3-4): people in white robes before the throne of light, faces turned up toward it. Caption: "At the end: what the blessing asked for, given in full." Revelation says: "They will see his face, and his name will be on their foreheads." The point: God told the priests to bless His people with His name. Jesus lifted His hands and blessed His own, and He was still blessing them when He was taken up. So you live under that blessing until you see His face (Luke 24:51; Revelation 22:4).](../assets/img/comics/the-priestly-blessing.svg)](../assets/img/comics/the-priestly-blessing.svg)
 
 ## Key Takeaways
 
 ### Types & Prophecy
 
 - **Type.** Aaron finished the offerings, "lifted up his hands toward the people and blessed them"
-  (Leviticus 9:22, ESV). Jesus finished His one offering, "and lifting up his hands he blessed them"
-  (Luke 24:50, ESV). Hebrews calls the Aaronic service "a copy and shadow" (Hebrews 8:5, ESV); Jesus
+  (Leviticus 9:22, ESV). Jesus offered "a single sacrifice for sins" (Hebrews 10:12, ESV), and risen,
+  "lifting up his hands he blessed them" (Luke 24:50, ESV). Hebrews calls the Aaronic service "a copy and shadow" (Hebrews 8:5, ESV); Jesus
   is what it pictured.
 - **Prophecy.** God warned that Israel's unfaithfulness would make Him "hide my face from them"
   (Deuteronomy 31:17, ESV). He also promised the end of it: "I will not hide my face anymore from
@@ -92,8 +95,8 @@ face and bear Your name. In Jesus' name. Amen.
 
 ## Study outline
 
-1. [Where the blessing stands](#where-the-blessing-stands): Numbers 1-10, and the first time Aaron
-   spoke it.
+1. [Where the blessing stands](#where-the-blessing-stands): Numbers 1-10, and Aaron's first
+   blessing of the people.
 2. [A poem in three lines](#a-poem-in-three-lines): how it is built, and what the form adds.
 3. [Three lines, word by word](#three-lines-word-by-word): each Hebrew word read by its use elsewhere
    in Scripture.
@@ -105,6 +108,8 @@ face and bear Your name. In Jesus' name. Amen.
 7. [Does Jude's blessing align?](#does-judes-blessing-align): the Greek blessing in Jude 2 and 24.
 8. [Israel, the Church and you](#israel-the-church-and-you): one blessing, two peoples, and what you
    do with it.
+9. [Annex: the blessing outside the Bible](#annex-the-blessing-outside-the-bible): the Ketef Hinnom
+   amulets, Sirach 50 and the Mishnah.
 
 ## Where the blessing stands
 
@@ -135,6 +140,8 @@ The blessing is Hebrew poetry. Read it in the order the Hebrew gives it, right t
 | 25 | <span class="he-big" dir="rtl">יָאֵר יְהוָה פָּנָיו אֵלֶיךָ וִיחֻנֶּךָּ</span> | *ya-ER a-do-NAI pa-NAV e-LE-kha vi-khu-NE-ka* | may-He-make-shine, the LORD, His-face, toward-you, and-may-He-be-gracious-to-you |
 | 26 | <span class="he-big" dir="rtl">יִשָּׂא יְהוָה פָּנָיו אֵלֶיךָ וְיָשֵׂם לְךָ שָׁלוֹם</span> | *yis-SA a-do-NAI pa-NAV e-LE-kha ve-ya-SEM le-KHA sha-LOM* | may-He-lift-up, the LORD, His-face, toward-you, and-may-He-put, to-you, peace |
 
+[![The shape of the blessing: the fifteen Hebrew words of Numbers 6:24-26 on a grid read right to left, three lines of 3, 5 and 7 words. The name of the LORD is the second word of every line; "His face toward you" sits in the centre of lines two and three; six words end in -kha, "you"; the last word, shalom, has no "you".](../assets/img/israel-and-church/blessing-shape.svg)](../assets/img/israel-and-church/blessing-shape.svg)
+
 ### How it is built
 
 - **The lines grow.** Three words, then five, then seven: fifteen in all. The consonants grow the
@@ -148,8 +155,8 @@ The blessing is Hebrew poetry. Read it in the order the Hebrew gives it, right t
   <span dir="rtl">ךָ</span> (*-kha*, "you"), one person.
 - **Lines two and three share a frame.** Each runs: a verb, the LORD, "His face toward you", a second
   verb. The face sits at the centre of the poem.
-- **The sound breaks at the end.** Line one ends *ve-yish-me-RE-kha*, line two *vi-khu-NE-ka*.
-  Line three ends on a word with no "you" in it: *sha-LOM*.
+- **The rhyme stops at the end.** Lines one and two end on "you": *ve-yish-me-RE-kha*,
+  *vi-khu-NE-ka*. Line three ends on a word with no "you" in it: *sha-LOM*.
 - **The scribes set each line apart.** The Masoretic text marks a paragraph break,
   <span dir="rtl">ס</span>, after every line of the blessing (Numbers 6:23-26).
 
@@ -175,6 +182,8 @@ to know by heart. The psalmists carried it too. Psalm 4:6 prays its second and t
 of your face upon us, O LORD!" (ESV), and the psalm ends "In peace I will both lie down and sleep"
 (Psalm 4:8, ESV). Psalm 67:1 sings its first two lines.
 
+### The Trinity and the three lines
+
 **The three lines name one LORD.** Some Christians hear the Father, the Son and the Spirit in them.
 Numbers 6 gives one name three times, so that reading comes from later revelation. The New
 Testament's own threefold blessing names all three: "The grace of the Lord Jesus Christ and the love of God and the fellowship of
@@ -192,8 +201,8 @@ families of the earth shall be blessed" (Genesis 12:2-3, ESV). To bless is to gi
 fruitful.
 
 <span dir="rtl">שָׁמַר</span> (*shamar*, H8104, "keep, guard") is the verb of Psalm 121, a song
-pilgrims sang going up to the temple where the blessing was spoken. The psalm uses it six times, and
-always to a singular "you":
+pilgrims sang going up to the temple where the blessing was spoken. The psalm uses it six times: five times to a
+singular "you", and once of Israel (Psalm 121:4):
 
 > ✝️ Psalm 121:3-8 (ESV)
 >
@@ -203,11 +212,11 @@ always to a singular "you":
 > from all evil; he will keep your life. 8 The LORD will keep your going out and your coming in from
 > this time forth and forevermore.
 
-Psalm 121 is Scripture's own commentary on "keep you". Its Greek in verse 7 is the Greek Old
-Testament's phrase from the blessing, word for word: Κύριος φυλάξαι σε (*Kyrios phylaxai se*, "may the
-Lord keep you"). Hold on to that verb, φυλάσσω (*phylassō*, G5442). Jude uses it.
+Psalm 121 is Scripture's own commentary on "keep you". In the Greek Old Testament, which numbers it
+Psalm 120, verse 7 has the same three words as the blessing: Κύριος φυλάξαι σε (*Kyrios phylaxai se*,
+"may the Lord keep you"; Psalm 120:7, LXX). Hold on to that verb, φυλάσσω (*phylassō*, G5442). Jude uses it.
 
-### "Make His face to shine upon you and be gracious to you"
+### "Make his face to shine upon you and be gracious to you"
 
 <span dir="rtl">פָּנִים</span> (*panim*, H6440, "face") with <span dir="rtl">אוֹר</span> (*or*,
 H215, "shine") asks for God's open favour. Exodus 33-34 gives the background. "The LORD used to speak
@@ -220,7 +229,7 @@ will be gracious to whom I will be gracious" (Exodus 33:19, ESV), and called Him
 <span dir="rtl">חַנּוּן</span> (*channun*, H2587, "gracious"). So the second line asks God to be to
 Israel what He told Moses He is. The face Moses could not see is asked to shine on every Israelite.
 
-### "Lift up His countenance upon you and give you peace"
+### "Lift up his countenance upon you and give you peace"
 
 <span dir="rtl">נָשָׂא פָּנִים</span> (*nasa panim*, H5375 with H6440, "lift up the face") means to
 accept someone, to receive him with favour. Jacob sent gifts ahead to Esau, hoping, "perhaps he will
@@ -260,7 +269,7 @@ this verse.
 ## The blessing in Israel's story
 
 **Psalm 67 turns the blessing toward the nations.** "May God be gracious to us and bless us and make
-his face to shine upon us, that your way may be known on earth, your saving power among all nations"
+his face to shine upon us... that your way may be known on earth, your saving power among all nations"
 (Psalm 67:1-2, ESV). Israel was blessed so that the nations would come to fear God (Psalm 67:7), as
 Abraham was promised (Genesis 12:3).
 
@@ -328,7 +337,7 @@ is Melchizedek's, who "blessed him who had the promises", and "the inferior is b
 superior" (Hebrews 7:6-7, ESV). [The Melchizedek Priesthood](../jesus/melchizedek-priesthood.md)
 traces that order. Aaron's sons blessed in God's name; Jesus blesses as the Son.
 
-### The face shines
+### The face shines in Jesus
 
 John gathers the words of Exodus 33-34 (glory, grace, truth, the God no one can see) and says where
 they are now: "we have seen his glory... full of grace and truth... No one has ever seen God; the
@@ -355,24 +364,24 @@ The Greek Old Testament gives the last two gifts of the blessing as ἐλεήσ�
 on you", and δῴη σοι εἰρήνην, "may He give you peace" (Numbers 6:25-26, LXX). It uses the same verb,
 ἐλεέω (*eleeō*, G1653), for *chanan* where God proclaims His name: καὶ ἐλεήσω ὃν ἂν ἐλεῶ, "I will be
 gracious to whom I will be gracious" (Exodus 33:19, LXX). Jude's ἔλεος (*eleos*, G1656, "mercy")
-and εἰρήνη (*eirēnē*, G1515, "peace") are those two gifts, in that order. The NIV Biblical Theology
-Study Bible notes that Jude's is the only New Testament greeting without the word "grace". His
-"mercy" stands where the Greek Old Testament put God's grace.
+and εἰρήνη (*eirēnē*, G1515, "peace") are those two gifts, in that order. Of the New Testament
+letters that open with a wished blessing, Jude's alone leaves out "grace" (James 1:1 opens with a
+plain "Greetings"). His "mercy" stands where the Greek Old Testament put God's grace.
 
-Paul's "Grace to you and peace" (Romans 1:7, ESV) follows the Hebrew: χάρις (*charis*, G5485) is
+Paul's "Grace to you and peace" (Romans 1:7, ESV) likely follows the Hebrew: χάρις (*charis*, G5485) is
 the Greek Bible's word for <span dir="rtl">חֵן</span> (Genesis 6:8, LXX).
 
 ### Three gifts, wished
 
-Jude asks for three things, as the blessing has three lines. He asks in the optative, πληθυνθείη
-(*plēthyntheiē*, "may it be multiplied"), the mood of every line of the Greek blessing. "Be
+Jude asks for three things, and the blessing has three lines, though "love" is not among its gifts.
+He asks in the optative, πληθυνθείη (*plēthyntheiē*, G4129, "may it be multiplied"), the mood of every line of the Greek blessing. "Be
 multiplied" is a letter-opening of its own, from Daniel 4:1 to 1 Peter 1:2.
 
 ### "Keep you": the blessing's verb
 
 Jude praises "him who is able to keep you from stumbling" (Jude 1:24, ESV), τῷ δυναμένῳ φυλάξαι
-ὑμᾶς. The form φυλάξαι is spelled exactly as in the Greek blessing, καὶ φυλάξαι σε, "and may He keep
-you" (Numbers 6:24, LXX). Jude uses φυλάσσω only here. Everywhere else he says "kept" with τηρέω: the
+ὑμᾶς. The form φυλάξαι is spelled as in the Greek blessing, καὶ φυλάξαι σε, "and may He keep you"
+(Numbers 6:24, LXX). Jude's is an infinitive, "to keep"; the blessing's is a wish. Jude uses φυλάσσω only here. Everywhere else he says "kept" with τηρέω: the
 readers are "kept for Jesus Christ" (Jude 1:1), the rebel angels are "kept" for judgment (Jude 1:6),
 and the readers must "keep yourselves in the love of God" (Jude 1:21). At the doxology he changes to
 the blessing's verb. Psalm 121 joined keeping to feet that do not slip (Psalm 121:3, 7), and Jude
@@ -381,38 +390,43 @@ joins them too: keep you "from stumbling".
 ### Before His glory: the face
 
 The blessing asks for God's face to shine. Jude promises that God will present you "blameless before
-the presence of his glory with great joy" (Jude 1:24, ESV). Moses asked to see the glory and was
-refused (Exodus 33:18-20). Jude says you will stand in front of it.
+the presence of his glory with great joy" (Jude 1:24, ESV). Moses asked to see the glory; God let it
+pass by and kept His face hidden (Exodus 33:18-23). Jude says you will stand in front of it.
 
 ### A letter that reads Numbers
 
-Jude's warnings come from the wilderness. The Lord "saved a people out of the land of Egypt" and then
-"destroyed those who did not believe" (Jude 1:5, ESV; Numbers 14). The false teachers "perished in
+Jude's warnings come from the wilderness. Jesus "saved a people out of the land of Egypt" and then
+"destroyed those who did not believe" (Jude 1:5, ESV; some manuscripts read "the Lord"; Numbers 14). The false teachers "perished in
 Korah's rebellion" (Jude 1:11, ESV), and Korah rebelled against Aaron's priesthood, the priesthood
 that spoke this blessing (Numbers 16:3). They ran to "Balaam's error" (Jude 1:11, ESV), and Balaam
 was hired to curse Israel and could only bless: "he has blessed, and I cannot revoke it" (Numbers
 23:20, ESV). [The Donkey and Her Prophet](../biblical-figures/the-donkey-and-her-prophet.md) tells
-that story. They are "grumblers" (Jude 1:16, ESV), γογγυσταί, the Greek Old Testament's word for
-Israel in the wilderness (Numbers 14:27, LXX).
+that story. They are "grumblers" (Jude 1:16, ESV), γογγυσταί, from γογγύζω, the verb the Greek Old
+Testament uses for Israel's grumbling in the wilderness (Numbers 14:27, LXX).
 
 They are also θαυμάζοντες πρόσωπα (*thaumazontes prosōpa*, G2296 and G4383), "showing favoritism"
 (Jude 1:16, ESV), literally "admiring faces". That is the Greek Bible's phrase for the "lifting up the
 face" God refuses to do for a bribe (Deuteronomy 10:17, LXX: οὐ θαυμάζει πρόσωπον). The false
 teachers sell their favour to faces for profit. God lifts His face toward His people as a gift.
 
-### The verdict
+### The verdict: a likely echo
 
-Jude's blessings align with the priestly blessing in vocabulary (keep, mercy, peace), shape (three
-wished gifts) and goal (God's glorious presence). The case rests on the Greek words and on a letter
-that reads Numbers from verse 5 to verse 16.
+Jude's blessings likely echo the priestly blessing. No single step proves it, and the case is
+cumulative. The strongest evidence is Jude's change from τηρέω to the blessing's φυλάσσω at the
+doxology (Jude 1:24), mercy before peace (Jude 1:2), and a letter that reads Numbers from verse 5 to
+verse 16. The case against: mercy and peace were a common greeting pair (1 Timothy 1:2; 2 John 3),
+"be multiplied" is a stock letter opening (1 Peter 1:2), and φυλάσσω is the ordinary verb for
+guarding.
 
 One difference matters. The priestly blessing runs from God to the people: "the LORD bless you".
 Jude's doxology runs from the people to God: "to him... be glory". Jude closes with the reply, in the
-order of Psalm 67 and Luke 24: God blesses, and His people bless Him back (Psalm 67:7; Luke 24:53).
+order of Psalm 67 and Luke 24: God blesses, and His people bless Him back (Psalm 67:3, 5; Luke 24:53).
 [Saved as Through Fire](../salvation/saved-as-through-fire.md) reads the doxology as the letter's
 closing assurance.
 
 ## Israel, the Church and you
+
+[![The face and the name: from Sinai, where Moses is refused God's face, through the blessing, down two lanes. Israel: the face hidden in exile, prayed for, turned back when the Spirit is poured out, the name on the 144,000. The Church: Jesus blessing with lifted hands, God's glory in the face of Jesus Christ, a people for His name, the name written on the faithful. Both meet in Revelation 22:4: "They will see his face, and his name will be on their foreheads."](../assets/img/israel-and-church/face-and-name.svg)](../assets/img/israel-and-church/face-and-name.svg)
 
 ### Israel
 
@@ -420,6 +434,8 @@ God gave the blessing to Aaron for "the people of Israel" (Numbers 6:23, ESV), a
 back (Romans 11:29; Ezekiel 39:29). In Revelation the name is still on Israel: 144,000 "from
 every tribe of the sons of Israel" are sealed on their foreheads (Revelation 7:3-4, ESV), and they
 stand with the Lamb with "his Father's name written on their foreheads" (Revelation 14:1, ESV).
+Reading the 144,000 as Israel's tribes, and as one company in both chapters, is this site's
+dispensational reading; others take them as the whole Church.
 Numbers 6:27 is kept to the letter.
 
 ### The Church
@@ -486,7 +502,7 @@ Shema](../hebrew/the-shema.md).
 3. **The text in its context.** Aaron blessed the people after the sacrifices and before the glory
    appeared (Leviticus 9:22-23). Why does the order matter?
 4. **Christ.** Jesus left His disciples "while he blessed them" (Luke 24:51, ESV). How does it change
-   your week to know that the blessing He was giving was never finished?
+   your week to know that He left in the middle of a blessing?
 5. **The hard part.** God "does not lift up a face" for a bribe (Deuteronomy 10:17), and yet the
    blessing asks Him to lift His face toward Israel (Numbers 6:26). How do you hold these two together,
    and where is the line between God's favour and favouritism?
@@ -497,10 +513,11 @@ Shema](../hebrew/the-shema.md).
 
 These come after the Scripture and carry none of the argument.
 
-**The Ketef Hinnom amulets.** Two small silver scrolls found in 1979 in a burial cave at Ketef
-Hinnom, Jerusalem, dated by their script to the late seventh or early sixth century BC, before the
-Babylonian destruction. Each carries a form of the priestly blessing in the old Hebrew script. They
-are in the Israel Museum. See [Ancient Texts and
+**The Ketef Hinnom amulets.** Two small silver scrolls from a burial site at Ketef Hinnom, near
+Jerusalem, dated to the seventh or sixth century BC. The larger carries the blessing almost word for
+word, the smaller an abbreviated form, and both add other titles for the LORD. They hold the oldest
+occurrence of the name YHWH found in Jerusalem (ESV Study Bible, note on Numbers 6:22-27; NIV
+Cultural Backgrounds Study Bible, note on Numbers 6:24-26). See [Ancient Texts and
 Manuscripts](../scripture/ancient-texts-manuscripts.md).
 
 **Sirach 50:20-21** (about 180 BC; not Scripture). The high priest Simon "went down, and lifted up his
@@ -512,7 +529,10 @@ his lips, and to rejoice in his name. And they bowed themselves down to worship 
 was offered, the priests stood on the steps before the sanctuary and blessed the people (Tamid
 7:2). In the temple they said the divine name as it is written and raised their hands above
 their heads; elsewhere they used a substitute for the name and raised their hands to their shoulders
-(Sotah 7:6; Tamid 7:2). (Translations: Sefaria, William Davidson Edition.)
+(Sotah 7:6; Tamid 7:2). Rabbi Judah held that the high priest raised his hands above his head too,
+"since it says, 'And Aaron lifted up his hands toward the people and blessed them' (Leviticus 9:22)"
+(Tamid 7:2). Rabbi Judah read Aaron's first blessing as this one. (Translation: Joshua Kulp,
+*Mishnah Yomit*, Sefaria, CC BY.)
 
 ## References & Recommended Reading
 
@@ -520,10 +540,6 @@ their heads; elsewhere they used a substitute for the name and raised their hand
   the Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb); the Greek New Testament
   from the SBL Greek New Testament.
 - *ESV Study Bible* (Crossway), notes on Numbers 6:22-27, Jude 1-2 and 24-25, Luke 24:50-53.
-- *NIV Biblical Theology Study Bible* (Zondervan), note on Jude 2.
-- *NIV Cultural Backgrounds Study Bible* (Zondervan), note on Luke 24:50.
-- Mishnah Tamid 7:2; Sotah 7:6, William Davidson Edition (Sefaria, CC BY-NC).
+- *NIV Cultural Backgrounds Study Bible* (Zondervan), notes on Numbers 6:24-26 and Luke 24:50.
+- Mishnah Tamid 7:2; Sotah 7:6, Joshua Kulp, *Mishnah Yomit* (Sefaria, CC BY).
 - Sirach 50:20-21, King James Version Apocrypha (1611).
-- Gabriel Barkay, Marilyn J. Lundberg, Andrew G. Vaughn and Bruce Zuckerman, "The Amulets from Ketef
-  Hinnom: A New Edition and Evaluation," *Bulletin of the American Schools of Oriental Research* 334
-  (2004): 41-71.

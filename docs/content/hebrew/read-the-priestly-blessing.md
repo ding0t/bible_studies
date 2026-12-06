@@ -26,7 +26,7 @@ three lines, and after [the Shema](the-shema.md) you need only three new letters
 
 The LORD told Moses, "Speak to Aaron and his sons, saying, Thus you shall bless the people of Israel"
 (Numbers 6:23, ESV). The priests spoke these words over the people, and Jesus lifted His hands and
-blessed His disciples the same way (Luke 24:50). [The LORD Bless You and Keep
+blessed His disciples (Luke 24:50). [The LORD Bless You and Keep
 You](../israel-and-church/the-priestly-blessing.md) is the study behind this page.
 
 ## What is new since the Shema
@@ -49,7 +49,8 @@ Three more things are new:
 - **Qubuts** <span dir="rtl">ֻ</span>, three dots on a slant: *u* as in *food*.
 
 Learn one ending before you start: <span dir="rtl">ךָ</span>, *-kha*, means "you". It appears six
-times. Each time it is singular, one person, though the priests spoke it to the whole people.
+times. Each time it is singular, one person, though the priests spoke it to the whole people. The
+sixth, at the end of line two, has a dot in it and is said *-ka*.
 
 ## Line one: three words
 
@@ -98,7 +99,7 @@ ESV).
 | <span class="he-big" dir="rtl">אֵ</span> | alef | tsere | *e* |
 | <span class="he-big" dir="rtl">ר</span> | resh | none | *r* |
 
-The root is <span dir="rtl">אוֹר</span>, *or*, "light" (Genesis 1:3).
+It comes from the root of <span dir="rtl">אוֹר</span>, *or*, "light" (Genesis 1:3).
 
 ### 5. <span dir="rtl">יְהוָה</span>, read *a-do-NAI*
 

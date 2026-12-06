@@ -1,0 +1,110 @@
+# One-minute comic for docs/content/israel-and-church/the-priestly-blessing.md.
+# Drawn by: python3 utils/build_comics.py the-priestly-blessing
+# ESV wording checked with --verify against study-notes.db, 2026-12-06.
+#
+# The study's thesis: God gave Israel's priests His own words to put His name on His people and turn
+# His face toward them; in Jesus, the Priest who blessed with lifted hands, that face now shines, and
+# His servants will see it. A sequence, so the layout is five beats: the words given, the words
+# unsaid, the hands lifted, the blessing still being given as He goes, the face seen.
+# Panel 1: Numbers 6:23-25 commands the priests "you shall say to them", so a generic priest (one of
+# "Aaron and his sons", 6:23) speaks the words. Hands raised: Leviticus 9:22, "Aaron lifted up his
+# hands toward the people and blessed them". No single occasion is claimed.
+# Panel 2: Luke 1:21-22. Zechariah is reserved here (comic.py FIGURES). He has no words: "he was
+# unable to speak to them... and remained mute" (1:22), so the text box is Luke's. The aside marks
+# what Luke leaves unsaid, which the study's Luke 1 section and annex carry (Mishnah Tamid 7:2).
+# Panels 3-4: Luke 24:50-51. Luke records that He blessed them and gives no words, so Jesus has no
+# bubble; the comic must not put Numbers 6 in His mouth. Hands raised as in Leviticus 9:22 (the study
+# sets the Greek side by side). The gold burst is on the beat the point rests on: "while he blessed
+# them" (24:51, ἐν τῷ εὐλογεῖν).
+# Panel 5: Revelation 22:3-4. The throne is drawn as light (cast.md); the names on foreheads are
+# carried by the text box, not drawn.
+
+title = "The Blessing He Was Still Giving"
+subtitle = "From Aaron's lifted hands to the face of God"
+layout = [[300, 1, 1], [300, 1, 1], [300, 1]]
+note = "Luke records no words for Zechariah, who could not speak, or for Jesus at Bethany, so neither has a speech bubble."
+point = "God told the priests to bless His people with His name. Jesus lifted His hands and blessed His own, and He was still blessing them when He was taken up. So you live under that blessing until you see His face (Luke 24:51; Revelation 22:4)."
+
+[[panel]]
+ref = "Numbers 6:23-25"
+scene = "temple"
+sky = "day"
+caption = "God gives Aaron and his sons, Israel's priests, His own words to speak over His people."
+caption_w = 300
+shows = "a priest in white linen with both hands lifted over a small crowd of Israelites"
+cast = [
+  { who = "priest", id = "p", name = "a priest", x = 0.24, face = "right", pose = "praise" },
+  { who = "man", id = "m", name = "an Israelite", x = 0.70, face = "left", pose = "fold", tone = 1, s = 0.75 },
+  { who = "woman", id = "w", name = "an Israelite", x = 0.86, face = "left", pose = "fold", tone = 2, s = 0.75 },
+]
+say = [
+  { by = "p", text = "The LORD bless you and keep you; the LORD make *his face* to shine upon you", source = "esv", at = [0.62, 0.31], w = 215 },
+]
+
+[[panel]]
+ref = "Luke 1:21-22"
+scene = "temple"
+sky = "day"
+caption = "Centuries later, the priest Zechariah comes out of the temple to the waiting people."
+caption_w = 300
+aside = "Luke does not say what they waited for. Later Jewish writings put the blessing here."
+aside_w = 250
+shows = "Zechariah in priest's linen, his hands out as he makes signs, facing a waiting crowd"
+cast = [
+  { who = "zechariah", x = 0.18, face = "right", pose = "open", tag = "Zechariah" },
+  { who = "man", id = "crowd", name = "the waiting people", n = 3, x = 0.74, x2 = 0.92, face = "left", pose = ["stand", "fold", "stand"], s = 0.85 },
+]
+say = [
+  { by = "luke", name = "Luke", from = [1.05, 1.0], style = "text", text = "when he came out, he was *unable to speak* to them,", source = "esv", at = [0.50, 0.52], w = 125 },
+]
+
+[[panel]]
+ref = "Luke 24:50"
+scene = "hills"
+sky = "day"
+caption = "After He rose, Jesus leads His disciples out to Bethany."
+caption_w = 300
+shows = "Jesus on a hillside with both hands lifted over His disciples"
+cast = [
+  { who = "jesus", x = 0.26, face = "right", pose = "praise" },
+  { who = "disciple", id = "d", name = "the disciples", n = 3, x = 0.58, x2 = 0.86, face = "left", pose = ["fold", "look_up", "fold"] },
+]
+say = [
+  { by = "luke", name = "Luke", from = [1.05, 1.0], style = "text", text = "lifting up his hands he *blessed them.*", source = "esv", at = [0.70, 0.36], w = 150 },
+]
+
+[[panel]]
+ref = "Luke 24:51"
+scene = "hills"
+sky = "dawn"
+grade = "warm"
+caption = "He is taken up with His hands still lifted."
+caption_w = 300
+burst = { on = "jesus", color = "gold" }
+shows = "Jesus rising into a cloud above the disciples, hands still raised in blessing"
+cast = [
+  { who = "jesus", x = 0.46, face = "right", pose = "praise", s = 0.6, dy = -0.26, in_cloud = true },
+  { who = "disciple", id = "d", name = "the disciples", n = 3, x = 0.68, x2 = 0.92, face = "left", pose = ["look_up", "look_up", "praise"], s = 0.9 },
+]
+say = [
+  { by = "luke", name = "Luke", from = [1.05, 1.0], style = "text", text = "*While he blessed them,* he parted from them and was carried up into heaven.", source = "esv", at = [0.23, 0.53], w = 150 },
+]
+
+[[panel]]
+ref = "Revelation 22:3-4"
+scene = "vista"
+horizon = 0.66
+sky = "dawn"
+grade = "warm"
+caption = "At the end: what the blessing asked for, given in full."
+caption_w = 320
+shows = "people in white robes before the throne of light, faces turned up toward it"
+props = [
+  { what = "throne", x = 0.80, s = 1.0 },
+]
+cast = [
+  { who = "robed", id = "servants", name = "His servants", n = 4, x = 0.12, x2 = 0.52, face = "right", pose = ["praise", "look_up", "praise", "look_up"], s = 0.8 },
+]
+say = [
+  { by = "revelation", name = "Revelation", from = [1.05, 1.0], style = "text", text = "They will see *his face,* and his name will be on their foreheads.", source = "esv", at = [0.36, 0.27], w = 240 },
+]

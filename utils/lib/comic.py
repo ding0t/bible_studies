@@ -216,6 +216,13 @@ FIGURES = {
                       "green tunic and a plain pale head cloth are a fixed choice: the band is left off, so the cloth "
                       "never reads as the priest's blue-banded one. Abraham from Genesis 17:5: tag him with the name "
                       "the passage uses."),
+    "zechariah": dict(name="Zechariah", study="israel-and-church/the-priestly-blessing.md", robes=["#f4f0e6"],
+                      edge="#b9ab8c", mantle="hood", mantle_fill="#f4f0e6", band="#2f4f7f",
+                      hair_color=HAIR_GREY, beard="full",
+                      why="A priest of the division of Abijah, serving in the temple when he was chosen to burn incense "
+                          "(Luke 1:5, 8-9), so he wears the priest's linen and banded head cloth: the one reserved figure "
+                          "who shares the generic priest's colours, because the dress is his office's (Exodus 28:40-42). "
+                          "Told apart by grey hair and a full beard: \"I am an old man\" (Luke 1:18)."),
     "apollos": dict(name="Apollos", study="christian-life/is-christ-divided.md", robes=["#9a9aac"], mantle="stole",
                     mantle_fill="#4a3a2c", hair="short", beard=True, belt="#5a3d22",
                     why="\"A Jew named Apollos, a native of Alexandria ... an eloquent man\" (Acts 18:24). Scripture gives "

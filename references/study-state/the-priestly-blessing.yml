@@ -15,7 +15,7 @@ sibling_studies:
   - {slug: "israel-and-church/israel-and-the-church", role: none, use: "build-on", note: "two-peoples framework; this study applies it to one blessing"}
 genre: ["law", "epistle", "topical"]
 
-thesis: "God gave Israel's priests His own words so that He could put His name on His people and turn His face toward them; in Jesus, the Priest who blessed with lifted hands, that face now shines on the Church, it will shine again on Israel, and Jude's 'Him who is able to keep you' promises that the blessing's 'keep you' holds until we see His face."
+thesis: "God gave Israel's priests His own words so that He could put His name on His people and turn His face toward them; in Jesus, the Priest who blessed with lifted hands, that face now shines on the Church, it will shine again on Israel, and Jude's 'him who is able to keep you' promises that the blessing's 'keep you' holds until we see His face."
 outline:
   - {section: "Hook", says: "The oldest Scripture text found in the ground is this blessing (Ketef Hinnom); Luke's Gospel opens with a priest who could not say it."}
   - {section: "Key Takeaways", says: "Types & Prophecy, Lessons about Jesus, Memory verses, Be Transformed, Prayer"}
@@ -85,19 +85,18 @@ stages:
 prophecy_ledger: []
 open_questions:
   - "At publish, in one commit: draft: false on both pages; add read-the-priestly-blessing.md to hebrew/.pages after the-shema.md and as a step in hebrew/index.md (never before: Check 24); run utils/refresh_frontmatter_provenance.py; re-run commentary_index.py and section_index.py; set status: published."
-  - "Run read-bible-study in a fresh session, then review-bible-study before publishing. The weakest point for human review: the Jude section is a cumulative case from Greek wording alone; the author should judge whether it persuades."
-  - "Drawn-graphic candidate: the poem's shape (three lines widening, the Name in the same column, the face at the centre, the line ending on shalom)."
-  - "Ketef Hinnom: confirm from Barkay, Lundberg, Vaughn and Zuckerman, BASOR 334 (2004) whether KH2 gives the blessing in shortened form and what KH1 preserves. JSTOR and UChicago refused the fetch; Wikipedia says only 'a variation'. Until read, the draft says 'a form of the blessing' and makes no claim on wording."
-  - "Placement: israel-and-church/ (proposed) versus commentaries/04-numbers/. Author's call."
-  - "Companion page hebrew/the-priestly-blessing.md, 'Read Your Second Verse', after the Shema: 13 letters, 10 already met, new bet, kaf, pe. Separate page or a section of the study? Author's call."
+  - "Done 2026-12-06: read-bible-study (four heading changes, no sentences) and review-bible-study (report in session); every error and improvement it listed was applied the same day. The Jude verdict now reads 'a likely echo' with the case against. The author should still judge whether the cumulative case persuades."
+  - "Word budget: 4,198 read words after the review fixes (Check 23 warning, advisory). Run simplify-bible-study, or the author raises word_budget with a reason. Candidates the review named: 'What the form adds' with the Trinity subsection, or a trimmed Jude section."
+  - "Media done 2026-12-06: blessing-shape.svg and face-and-name.svg (utils/build_priestly_blessing_graphics.py), the one-minute comic (docs/data/comics/the-priestly-blessing.toml; Zechariah reserved in comic.py). Next: comic-video, once the author has seen the comic."
+  - "Sibling enrichment to offer: scripture/ancient-texts-manuscripts.md section 2 says Ketef Hinnom 'Contains Numbers 6:24-26 word-for-word'; the NIV Cultural Backgrounds note on Numbers 6:24-26 says the smaller scroll is abbreviated and both add titles for YHWH. Its quotation there is unlabelled (NIV wording)."
   - "Fork candidate: synagogue Birkat Kohanim today and the hand sign; left out of this draft."
   - "Galatians 6:16 'peace and mercy... upon the Israel of God': same pair as Jude 2 and the LXX's last two gifts. israel-and-the-church already treats the verse; link only."
 resources_consulted:
-  - {type: other, title: "Mishnah Tamid 5:1, 7:2; Sotah 7:6; Megillah 4:10", author: "Sefaria, William Davidson Edition (English, CC-BY-NC); Kehati (Hebrew)", note: "read via Sefaria API 2026-12-06"}
+  - {type: other, title: "Mishnah Tamid 5:1, 7:2; Sotah 7:6; Megillah 4:10", author: "Joshua Kulp, Mishnah Yomit (Sefaria, CC-BY), cited; William Davidson Edition (CC-BY-NC) read first; Kehati (Hebrew)", note: "Tamid 7:2 (Kulp): steps, the name as written, hands above the head, and Rabbi Judah citing Leviticus 9:22"}
   - {type: other, title: "Sirach 50:20-21", author: "KJV Apocrypha (references/open-data/scrollmapper-bible-databases-deuterocanonical); Brenton Greek (ebible-grcbrent)", note: "Simon the high priest's blessing"}
   - {type: other, title: "Targum Pseudo-Jonathan, Numbers 6:23-27", author: "trans. J. W. Etheridge (1862)", note: "late (7th c. or after); expansion only"}
-  - {type: other, title: "Ketef Hinnom scrolls", author: "Wikipedia; Barkay, Lundberg, Vaughn, Zuckerman, BASOR 334 (2004): 41-71 (not yet read)", note: "found 1979, Israel Museum, late 7th or early 6th century BC paleographically"}
+  - {type: other, title: "Ketef Hinnom scrolls", author: "ESV Study Bible note on Num 6:22-27; NIV Cultural Backgrounds Study Bible note on Num 6:24-26", note: "7th or 6th c. BC; larger nearly identical, smaller abbreviated, both add titles for YHWH. BASOR 334 (2004) not read, so not cited"}
   - {type: commentary, title: "ESV Study Bible notes on Num 6:22-27, 6:24; Jude 1-2, 24, 24-25; Luke 24:1-53, 24:50-53", author: "Crossway", note: "check only; none links Jude to Num 6"}
-  - {type: commentary, title: "NIV Biblical Theology Study Bible, Jude 2", author: "Zondervan", note: "Jude 2 the only NT greeting without 'grace', the only one with 'love'"}
+  - {type: commentary, title: "NIV Biblical Theology Study Bible, Jude 2", author: "Zondervan", note: "says Jude 2 is the only NT greeting without 'grace'; James 1:1 ('Greetings.') contradicts it, so the study states the narrower claim itself and no longer cites the note"}
   - {type: commentary, title: "NIV Cultural Backgrounds Study Bible, Luke 24:50", author: "Zondervan", note: "priests lifted hands to bless"}
 last_updated: "2026-12-06"
