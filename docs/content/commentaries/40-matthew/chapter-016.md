@@ -22,6 +22,7 @@ draft: false
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 16:21
 - [Jesus and Women](../../jesus/jesus-and-women.md) — 16:16
 - [Known Before, Seen After: Which Prophecies of Christ Were Understood, and When](../../jesus/known-before-seen-after.md) — 16:21-22
+- [The Mustard Seed and the Leaven: A Small Kingdom That Fills the Whole](../../last-things/the-mustard-seed-and-the-leaven.md) — 16:6-12
 - [Unleavened Bread: A New Lump](../../feasts/unleavened-bread.md) — 16:6-12
 - [Where Two or Three Are Gathered](../../israel-and-church/where-two-or-three-are-gathered.md) — 16:18-19
 <!-- commentary-index:auto-end -->

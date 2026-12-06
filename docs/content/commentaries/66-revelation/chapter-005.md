@@ -20,6 +20,7 @@ draft: false
 - [The Donkey and Her Prophet: How God Turned a Hired Curse into a Star](../../biblical-figures/the-donkey-and-her-prophet.md) — 5:5
 - [The Golden Altar of Incense](../../jesus/the-heavenly-pattern/incense-altar.md) — 5:8
 - [The Lampstand](../../jesus/the-heavenly-pattern/lampstand.md) — 5:6
+- [The Mustard Seed and the Leaven: A Small Kingdom That Fills the Whole](../../last-things/the-mustard-seed-and-the-leaven.md) — 5:5
 - [The Names of Jesus](../../jesus/names-of-jesus.md) — 5:5-6
 - [The New Jerusalem](../../last-things/new-jerusalem.md) — 5:9
 - [The Thousand Years: What the Saints Do When Christ Reigns](../../last-things/the-thousand-years.md) — 5:10

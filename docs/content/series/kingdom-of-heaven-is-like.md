@@ -10,8 +10,8 @@ series:
   sessions:
     - study: last-things/end-of-the-age.md
       why: "Matthew 13:24-30, 36-43, 47-50: the weeds and the net, the two parables Jesus explained Himself, and the harvest at the close of the age."
-    - planned: "The Mustard Seed and the Leaven"
-      why: "Matthew 13:31-33: a kingdom that starts small, and what leaven means everywhere else in Scripture."
+    - study: last-things/the-mustard-seed-and-the-leaven.md
+      why: "Matthew 13:31-33: a kingdom that starts small and hidden, traced to Ezekiel's cedar, and what leaven means everywhere else in Scripture."
     - study: salvation/the-treasure-and-the-pearl.md
       why: "Matthew 13:44-46: the one who finds Christ gives up everything gladly, and the Father did not spare His Son to make the pearl costly."
     - study: scripture/scribe-trained-for-the-kingdom.md
@@ -25,7 +25,7 @@ series:
     - study: last-things/olivet-discourse-parables.md
       why: "Matthew 25:1-13: the ten virgins, read with the other parables of watchfulness."
 date_created: 2026-12-03
-date_modified: 2026-12-03
+date_modified: 2026-12-06
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---

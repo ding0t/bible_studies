@@ -1675,6 +1675,183 @@ def prop_beam(x, y, s):
     return "".join(out)
 
 
+# --- the mustard seed and the leaven (Matthew 13:31-33; Ezekiel 17:22-24) ------------------------
+
+BIRD_KINDS = (("#6b5a46", "#c9a77a"), ("#3f4f63", "#d9d2c0"), ("#8a3a28", "#e2b48a"), ("#5c6b3a", "#d8cfa0"),
+              ("#2f2a26", "#a89a7a"))
+
+
+def _bird(x, y, k=0, flip=False, r=1.0):
+    """A small bird perched, facing right (or left with flip), in one of five plumages: Ezekiel's "every
+    kind of bird" (17:23) is drawn as birds that do not match."""
+    body, breast = BIRD_KINDS[k % len(BIRD_KINDS)]
+    m = -1 if flip else 1
+    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({m * r:.2f} {r:.2f})">'
+            f'<path d="M-9 -4 Q-6 -12 2 -11 Q7 -14 10 -10 L14 -9 L10 -7 Q8 -1 0 0 Q-6 0 -9 -4 Z" fill="{body}" stroke="#1e1a16" stroke-width="0.6"/>'
+            f'<path d="M-2 -6 Q4 -9 8 -6 Q6 -2 0 -2 Z" fill="{breast}"/>'
+            '<path d="M-9 -4 L-15 -2 L-10 -7 Z" fill="#1e1a16" opacity="0.7"/>'
+            '<circle cx="7.5" cy="-10" r="0.9" fill="#f4efe2"/></g>')
+
+
+def _nest(x, y, r=1.0):
+    return (f'<path d="M{x - 9 * r:.1f} {y - 4 * r:.1f} Q{x:.1f} {y + 5 * r:.1f} {x + 9 * r:.1f} {y - 4 * r:.1f} '
+            f'Q{x:.1f} {y - 1 * r:.1f} {x - 9 * r:.1f} {y - 4 * r:.1f} Z" fill="#8a6a42" stroke="#4e3822" stroke-width="0.7"/>'
+            f'<path d="M{x - 7 * r:.1f} {y - 2.5 * r:.1f} l4 2 M{x + 1 * r:.1f} {y - 1.5 * r:.1f} l5 -1.5" stroke="#5e4224" stroke-width="0.6"/>')
+
+
+def prop_seed(x, y, s):
+    """The mustard seed, "the smallest of all seeds" (Matthew 13:32): a tilled furrow with one dark seed
+    falling into it, too small to see, so a faint dashed ring shows where it is (as the speck in an eye).
+    Put it under a sower's hand with `y`."""
+    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})">'
+            '<path d="M-40 0 Q-20 -9 0 -9 Q20 -9 40 0 Z" fill="#7a5a3a" stroke="#4e3822" stroke-width="1"/>'
+            '<path d="M-28 -4 q5 -3 10 0 M-4 -6 q5 -3 10 0 M16 -4 q5 -3 10 0" fill="none" stroke="#4e3822" stroke-width="0.8"/>'
+            f'<circle cx="2" cy="-30" r="7" fill="none" stroke="{RED}" stroke-width="0.9" stroke-dasharray="1.6 1.4"/>'
+            '<circle cx="2" cy="-30" r="1.3" fill="#2f2418"/>'
+            '<path d="M2 -24 V-14" stroke="#4e3822" stroke-width="0.6" stroke-dasharray="1.5 2"/></g>')
+
+
+def prop_herbs(x, y, s):
+    """A garden plant, about knee-high: "larger than all the garden plants" (Matthew 13:32) needs the
+    garden plants beside it to measure by. No species: Matthew names none."""
+    out = [f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})">']
+    for dx, h, rot in ((-6, 22, -18), (0, 28, 0), (6, 20, 20), (-2, 16, -40), (3, 17, 42)):
+        out.append(f'<path d="M0 0 Q{dx * 0.5:.1f} {-h * 0.5:.1f} {dx:.1f} {-h:.1f}" fill="none" stroke="#4f7a2e" stroke-width="1.4"/>'
+                   f'<ellipse cx="{dx:.1f}" cy="{-h:.1f}" rx="3.2" ry="6" fill="#6f9a3e" stroke="#3f6a2a" stroke-width="0.6" '
+                   f'transform="rotate({rot} {dx:.1f} {-h:.1f})"/>')
+    out.append('</g>')
+    return "".join(out)
+
+
+def prop_nesting_tree(x, y, s):
+    """The mustard plant grown: "larger than all the garden plants and becomes a tree, so that the birds
+    of the air come and make nests in its branches" (Matthew 13:32). A many-stemmed garden plant become
+    a tree, with nests and birds of several kinds in it; two birds still coming. About 175 units tall,
+    170 wide; its foot sits on y."""
+    out = [f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})">',
+           '<path d="M-8 0 Q-6 -40 -10 -70 L-2 -74 Q2 -40 9 0 Z" fill="#6b5a34" stroke="#3e3218" stroke-width="1.1"/>']
+    for bx, by, ex, ey in ((-6, -50, -62, -92), (-4, -64, -40, -126), (2, -68, 4, -150), (4, -60, 44, -128), (6, -46, 66, -94)):
+        out.append(f'<path d="M{bx} {by} Q{(bx + ex) / 2 - 6:.0f} {(by + ey) / 2:.0f} {ex} {ey}" fill="none" stroke="#6b5a34" '
+                   'stroke-width="4.2" stroke-linecap="round"/>')
+    for cx, cy, r, fill in ((-60, -96, 26, EDEN_LEAF_DARK), (62, -98, 26, EDEN_LEAF_DARK), (-38, -128, 28, EDEN_LEAF),
+                            (40, -130, 28, EDEN_LEAF), (2, -150, 30, "#6a9a44")):
+        out.append(_canopy(cx, cy, r, fill, "#2f4f1f"))
+    for nx, ny in ((-50, -100), (46, -118), (-14, -150), (64, -86)):
+        out.append(_nest(nx, ny, 1.1))
+    for k, (bx, by, fl) in enumerate(((-50, -106, False), (46, -124, True), (-14, -156, False), (64, -92, True), (-30, -134, True))):
+        out.append(_bird(bx, by, k, fl, 1.0))
+    out.append('<path d="M86 -170 q6 -6 12 0 q6 -6 12 0 M108 -150 q5 -5 10 0 q5 -5 10 0" fill="none" stroke="#2f2a26" stroke-width="1.4"/>')
+    out.append('</g>')
+    return "".join(out)
+
+
+def _trough(inside):
+    """A kneading trough of wood, about 110 units wide and 26 deep, feet on y, with `inside` drawn
+    behind its front board."""
+    return (inside +
+            f'<path d="M-56 -26 H56 L48 -4 H-48 Z" fill="{WOOD}" stroke="{WOOD_EDGE}" stroke-width="1.2"/>'
+            f'<path d="M-50 -18 Q0 -21 50 -18 M-48 -11 Q0 -13 48 -11" fill="none" stroke="{WOOD_GRAIN}" stroke-width="0.8"/>'
+            f'<path d="M-44 -4 V0 M44 -4 V0" stroke="{WOOD_EDGE}" stroke-width="3"/>')
+
+
+def prop_trough(x, y, s):
+    """Three measures of flour in a kneading trough, the leaven just going into the middle one: "leaven
+    that a woman took and hid in three measures of flour" (Matthew 13:33). The three σάτα are drawn as
+    three heaps, a count drawn as that many."""
+    inside = ''.join(f'<path d="M{cx - 18} -24 Q{cx - 10} -44 {cx} -46 Q{cx + 10} -44 {cx + 18} -24 Z" fill="#f2ead6" '
+                     'stroke="#b9ab8c" stroke-width="0.9"/>' for cx in (-34, 0, 34))
+    inside += '<ellipse cx="2" cy="-44" rx="5" ry="3.4" fill="#c9a66a" stroke="#8d6a3e" stroke-width="0.8"/>'
+    return f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})">{_trough(inside)}</g>'
+
+
+def prop_trough_risen(x, y, s):
+    """The same trough "till it was all leavened" (Matthew 13:33): one dough risen over the rim, nothing
+    of the three heaps left unraised, the leaven nowhere to be seen."""
+    inside = ('<path d="M-58 -24 Q-60 -52 -30 -60 Q0 -72 30 -60 Q60 -52 58 -24 Z" fill="#efdcb0" stroke="#b39466" stroke-width="1.1"/>'
+              '<path d="M-36 -50 Q-20 -60 0 -60 M12 -56 Q30 -56 42 -46" fill="none" stroke="#ffffff90" stroke-width="2.2"/>')
+    for bx, by, r in ((-30, -42, 2.2), (-12, -50, 1.6), (8, -44, 2.4), (26, -50, 1.7), (40, -36, 2), (-44, -32, 1.6), (0, -32, 1.8)):
+        inside += f'<circle cx="{bx}" cy="{by}" r="{r}" fill="none" stroke="#b39466" stroke-width="0.7"/>'
+    return f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})">{_trough(inside)}</g>'
+
+
+def prop_cedar(x, y, s):
+    """The LORD's planting become "a noble cedar", with "every kind of bird" dwelling under it and nesting
+    in the shade of its branches (Ezekiel 17:23): a cedar of Lebanon's flat, tiered boughs, birds of
+    every plumage among them. About 160 units tall, 190 wide; its foot sits on y, so set y on a summit."""
+    out = [f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})">',
+           '<path d="M-7 0 Q-5 -60 -3 -150 H3 Q5 -60 7 0 Z" fill="#5e4428" stroke="#3a2816" stroke-width="1"/>']
+    for ty, half in ((-40, 95), (-72, 80), (-102, 62), (-128, 44), (-150, 26)):
+        out.append(f'<path d="M{-half} {ty + 6} Q{-half * 0.5:.0f} {ty - 12} 0 {ty - 14} Q{half * 0.5:.0f} {ty - 12} {half} {ty + 6} '
+                   f'Q{half * 0.4:.0f} {ty} 0 {ty + 2} Q{-half * 0.4:.0f} {ty} {-half} {ty + 6} Z" fill="#3f6a3a" stroke="#22401f" stroke-width="1"/>'
+                   f'<path d="M{-half * 0.8:.0f} {ty} Q0 {ty - 10} {half * 0.8:.0f} {ty}" fill="none" stroke="#ffffff25" stroke-width="2"/>')
+    for k, (bx, by, fl) in enumerate(((-70, -44, False), (60, -46, True), (-40, -76, False), (36, -106, True), (-18, -130, False),
+                                      (82, -42, True), (10, -78, True))):
+        out.append(_bird(bx, by, k, fl, 1.0))
+    out.append(_nest(-56, -38, 1.0) + _nest(22, -100, 1.0))
+    for bx, k in ((-46, 1), (-8, 3), (30, 4)):
+        out.append(_bird(bx, -2, k, bx > 0, 1.0))
+    out.append('</g>')
+    return "".join(out)
+
+
+def prop_wheat(x, y, s):
+    """A clump of wheat in the ear, for "let both grow together until the harvest" (Matthew 13:30)."""
+    out = [f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})">']
+    for dx, h, lean in ((-6, 50, -6), (0, 56, 0), (6, 48, 7), (-2, 44, -3), (3, 52, 3)):
+        tx, ty = dx + lean, -h
+        out.append(f'<path d="M{dx} 0 Q{dx + lean * 0.3:.1f} {-h * 0.5:.1f} {tx} {ty}" fill="none" stroke="#a88a3e" stroke-width="1.2"/>'
+                   f'<ellipse cx="{tx}" cy="{ty - 6}" rx="2.6" ry="8" fill="#d9b85a" stroke="#8d6a1a" stroke-width="0.6" '
+                   f'transform="rotate({lean * 2} {tx} {ty - 6})"/>')
+    out.append('</g>')
+    return "".join(out)
+
+
+def prop_weeds(x, y, s):
+    """A clump of weeds sown among the wheat (Matthew 13:25): ζιζάνια, darnel, which looks like wheat until
+    it heads. Drawn darker, with loose drooping heads, so the two can be told apart in a panel."""
+    out = [f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})">']
+    for dx, h, lean in ((-6, 48, -10), (0, 54, 4), (6, 46, 12), (-2, 42, -4)):
+        tx, ty = dx + lean, -h
+        out.append(f'<path d="M{dx} 0 Q{dx + lean * 0.2:.1f} {-h * 0.6:.1f} {tx} {ty}" fill="none" stroke="#4f5a34" stroke-width="1.2"/>')
+        for j in range(4):
+            out.append(f'<ellipse cx="{tx + (j % 2 * 2 - 1) * 3:.1f}" cy="{ty + j * 5:.1f}" rx="1.8" ry="3" fill="#5c5a3a" '
+                       f'stroke="#33331f" stroke-width="0.5" transform="rotate({(j % 2 * 2 - 1) * 35} {tx:.1f} {ty + j * 5:.1f})"/>')
+    out.append('</g>')
+    return "".join(out)
+
+
+def prop_felled_tree(x, y, s):
+    """Nebuchadnezzar's tree cut down: "Chop down the tree and lop off its branches… Let the beasts flee
+    from under it and the birds from its branches" (Daniel 4:14). A stump with its roots left in the
+    ground (4:15), the trunk felled beside it, lopped branches, and birds flying off. About 150 units
+    wide; the stump's foot sits on y."""
+    out = [f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})">',
+           '<path d="M-16 0 Q-14 -18 -12 -26 L12 -26 Q14 -18 16 0 Z" fill="#6b4a2a" stroke="#3e2a16" stroke-width="1.1"/>',
+           '<ellipse cx="0" cy="-26" rx="12" ry="4" fill="#c79b67" stroke="#5a3d22" stroke-width="0.9"/>',
+           '<path d="M-6 -26 a6 2 0 1 0 12 0 a3 1 0 1 0 -6 0" fill="none" stroke="#8a6a42" stroke-width="0.6"/>',
+           '<path d="M-16 0 q-10 2 -16 6 M16 0 q10 2 18 5" stroke="#3e2a16" stroke-width="2" fill="none"/>',
+           '<path d="M22 -4 L150 -14 L152 -2 L24 6 Z" fill="#6b4a2a" stroke="#3e2a16" stroke-width="1.1"/>',
+           '<ellipse cx="151" cy="-8" rx="3" ry="6.5" fill="#c79b67" stroke="#5a3d22" stroke-width="0.8"/>']
+    for bx, by, ex, ey in ((60, -8, 70, -30), (95, -11, 112, -34), (128, -13, 136, -30)):
+        out.append(f'<path d="M{bx} {by} L{ex} {ey}" stroke="#6b4a2a" stroke-width="2.4" stroke-linecap="round"/>')
+    for lx, ly in ((-48, 2), (-30, 5), (40, 8), (80, 7), (118, 6)):
+        out.append(f'<path d="M{lx} {ly} q4 -6 9 -2 q-3 5 -9 2 z" fill="{EDEN_LEAF_DARK}" stroke="#2f4f1f" stroke-width="0.5"/>')
+    for fx, fy, r in ((-14, -62, 1.2), (12, -80, 1.0), (36, -58, 1.1), (56, -76, 0.9), (-34, -78, 1.0)):
+        out.append(f'<path d="M{fx - 8 * r:.1f} {fy:.1f} q{4 * r:.1f} {-5 * r:.1f} {8 * r:.1f} 0 q{4 * r:.1f} {-5 * r:.1f} {8 * r:.1f} 0" '
+                   'fill="none" stroke="#2f2a26" stroke-width="1.5" stroke-linecap="round"/>')
+    out.append('</g>')
+    return "".join(out)
+
+
+def prop_leavened_loaf(x, y, s):
+    """A loaf "baked with leaven" (Leviticus 23:17): risen and domed, its crumb opened by the leaven,
+    to set against the flat loaf. A pair of them is the Feast of Weeks' "two loaves"."""
+    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})">'
+            '<path d="M-12 0 Q-13 -13 0 -14 Q13 -13 12 0 Z" fill="#d9a85e" stroke="#8d6a3e" stroke-width="1"/>'
+            '<path d="M-6 -10 Q0 -13 6 -10" fill="none" stroke="#f3d9a0" stroke-width="1.6"/>'
+            '<path d="M-5 -6 l3 -3 M2 -7 l3 -3" stroke="#8d6a3e" stroke-width="0.8"/></g>')
+
+
 PROPS = {"beam": prop_beam, "fruit_tree": prop_fruit_tree, "thicket": prop_thicket, "serpent": prop_serpent, "vine": prop_vine, "sheep": prop_sheep, "load": prop_load, "shaft": prop_shaft, "spring": prop_spring, "yoke": prop_yoke, "well": prop_well, "tomb_sealed": prop_tomb_sealed, "jar": prop_jar, "lampstand": prop_lampstand, "golden_lampstand": prop_golden_lampstand, "gift": prop_gift, "crosses": prop_crosses, "tomb": prop_tomb, "cloud": prop_cloud,
          "ruin": prop_ruin, "breath": prop_breath, "fire": prop_fire, "burning": prop_burning, "rooster": prop_rooster, "kophinos": prop_kophinos, "spyris": prop_spyris,
          "hull": prop_hull, "loaf": prop_loaf, "refined": prop_refined, "bema": prop_bema, "throne": prop_throne, "seat": prop_seat,
@@ -1682,7 +1859,10 @@ PROPS = {"beam": prop_beam, "fruit_tree": prop_fruit_tree, "thicket": prop_thick
          "ark": prop_ark, "tower": prop_tower, "tablets": prop_tablets, "rainbow": prop_rainbow,
          "statue": prop_statue, "stone": prop_stone, "chaff": prop_chaff, "mountain": prop_mountain, "bed": prop_bed,
          "donkey": prop_donkey, "donkey_down": prop_donkey_down, "angel_sword": prop_angel_sword, "fieldwall": prop_fieldwall,
-         "sprout": prop_sprout, "hoard": prop_hoard, "water": prop_water, "colt": prop_colt, "white_horse": prop_white_horse, "diadems": prop_diadems}
+         "sprout": prop_sprout, "hoard": prop_hoard, "water": prop_water, "colt": prop_colt, "white_horse": prop_white_horse, "diadems": prop_diadems,
+         "seed": prop_seed, "herbs": prop_herbs, "nesting_tree": prop_nesting_tree, "trough": prop_trough,
+         "trough_risen": prop_trough_risen, "cedar": prop_cedar, "wheat": prop_wheat, "weeds": prop_weeds,
+         "felled_tree": prop_felled_tree, "leavened_loaf": prop_leavened_loaf}
 
 
 SCENES = {

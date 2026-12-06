@@ -1,0 +1,162 @@
+slug: "the-mustard-seed-and-the-leaven"
+title: "The Mustard Seed and the Leaven"
+status: drafting # draft written 2026-12-05 (option 1, growth). Round 2 done 2026-12-05 at the author's request ("more original language and similar passage studies, context primary; then we will decide"). Verdict and thesis await the author.
+target_path: "docs/content/last-things/the-mustard-seed-and-the-leaven.md" # author 2026-12-05: "place as it fits topic wise best". The subject is the kingdom across the present age to the harvest (13:39-43), beside your-kingdom-come and end-of-the-age.
+
+primary_passage: "Matthew 13:31-33; Mark 4:30-32; Luke 13:18-21"
+supporting_passages:
+  - "Matthew 13:1-30, 34-52 (the discourse: the mysteries 13:11, the birds 13:4, 19, the weeds 13:24-30, 36-43, hidden things 13:35, 44)"
+  - "Matthew 16:5-12; Mark 8:15; Luke 12:1; 1 Corinthians 5:6-8; Galatians 5:9 (leaven elsewhere)"
+  - "Exodus 12:15; Leviticus 2:11; Leviticus 7:13; Leviticus 23:17; Amos 4:5 (leaven in the law)"
+  - "Ezekiel 17:22-24; Ezekiel 31:3-6; Daniel 4:10-12, 20-22 (the great tree and its birds)"
+  - "Genesis 18:6 (three seahs; LXX ἐγκρυφίας)"
+  - "Matthew 17:20 (faith as a mustard seed)"
+sibling_studies:
+  - {slug: "series/kingdom-of-heaven-is-like", role: primary, use: link, note: "Week 2 of the series; swap planned: for study: when published."}
+  - {slug: "salvation/the-treasure-and-the-pearl", role: primary, use: link, note: "Week before/after in the series; shares the 'hidden' thread (Matthew 13:44)."}
+  - {slug: "scripture/scribe-trained-for-the-kingdom", role: primary, use: link, note: "Matthew 13:52, the discourse's close."}
+  - {slug: "last-things/end-of-the-age", role: primary, use: link, note: "The weeds and the net: the mixed age this study's growth happens in."}
+  - {slug: "last-things/your-kingdom-come", role: cited, use: link, note: "Already/not yet; 13:11 mysteries as the present age."}
+  - {slug: "last-things/the-thousand-years", role: cited, use: enrich, note: "Line ~214 cites Matthew 13:33 as the POSTMILLENNIAL reading's argument (reporting a view, not the site's). No conflict either way; could add the premillennial reply (growth in the mystery age, beside the weeds). Author's call."}
+  - {slug: "feasts/unleavened-bread", role: cited, use: enrich, note: "Lines 145-148 lean on the ESV Study Bible note for 13:33; question 4 asks how to hold 13:33 with 16:6. This study can answer from the text (the genitive argument, Leviticus 23:17, Ignatius). Offer after publishing."}
+  - {slug: "last-things/olivet-discourse-parables", role: cited, use: none, note: ""}
+genre: [gospel, parable]
+
+thesis: "The kingdom of heaven begins as small and hidden as a mustard seed in a field and a pinch of leaven in a trough of flour, and God makes it grow until it shelters the nations and works through the whole, while this age stays a mixed field until Jesus returns."
+outline:
+  - {section: "Hook", says: "Two pictures from a garden and a kitchen, told to a crowd that expected the kingdom to arrive with a crash."}
+  - {section: "Key Takeaways", says: "Lessons about Jesus, memory verse, Be Transformed, prayer."}
+  - {section: "Where the pair sits", says: "Matthew 13 (mysteries to the disciples, the weeds before, hidden things after); Mark 4; Luke 13 after a healing, joined by 'therefore'."}
+  - {section: "The mustard seed", says: "Smallest seed, becomes a tree, birds nest: the great-tree picture of Ezekiel 17, 31 and Daniel 4, where the LORD makes the low tree tall."}
+  - {section: "The leaven", says: "A woman hides leaven in three seahs (Abraham's measure, Genesis 18:6) until all is leavened: small, hidden, through the whole."}
+  - {section: "Is the leaven corruption? (contested)", says: "Both cases from the text, the fathers and the dispensational commentators; verdict: growth is the stronger reading, held with stated confidence."}
+  - {section: "Growth in a mixed age", says: "The growth runs beside the weeds and the net until the end of the age: a premillennial reading, distinct from a world converted before Christ returns."}
+  - {section: "What the BSB hides", says: "ἐνέκρυψεν is 'hid' (ESV, NASB, LSB); the BSB, NIV and CSB have 'mixed into', losing the thread to 13:35 and 13:44."}
+  - {section: "Discussion questions / References", says: "Facets per discussion-questions.md."}
+word_budget: 4500
+word_budget_reason: "Author 2026-12-05, raised to 4500 after simplify (both cases at full strength plus the review's additions to the corruption case): weigh both readings openly and keep the Old Testament tracing (Ezekiel 17, 31, Daniel 4) in full; both cases plus the early-church table need the room. Same budget as the-treasure-and-the-pearl."
+
+stages:
+  scoping:
+    done: true
+    notes: "Backlog 2.6 is the brief (contested, say so; leaven elsewhere; birds 13:4/19; the frame and Luke 13; The Thousand Years; settle from text and fathers; which page changes is the author's call). No existing study on the passage."
+  exegesis:
+    historical_context:
+      done: true
+      notes: "Told by the Sea of Galilee to the crowd (13:2, 34). Mustard proverbially small (Matthew 17:20). A seah (σάτον, Aramaic loan) about 7-13 litres by estimate; three seahs is a very large batch and the exact phrase of Genesis 18:6 (Sarah's bread for the LORD's visit). ESVSB: about 39 litres / bread for 100 people (study note, estimate)."
+    literary_context:
+      done: true
+      notes: "Matthew: 3rd discourse; the crowd parables (sower, weeds, mustard, leaven), then 13:34-35 (Psalm 78:2, things hidden since the foundation), then the private explanation (13:36). Mark 4:30-32 pairs mustard with the seed growing by itself (4:26-29). Luke 13:18 Ἔλεγεν οὖν follows the healing of the woman Satan bound 18 years and the crowd rejoicing (13:17); Luke alone pairs both parables outside the discourse."
+    content_word_studies:
+      done: true
+      notes: "Every NT ζύμη outside this pair is negative or the proverb (Matthew 16:6, 11, 12; Mark 8:15; Luke 12:1; 1 Corinthians 5:6-8; Galatians 5:9), and each negative use carries a genitive or context naming the evil (of the Pharisees, of Herod, of malice). The dative of comparison in every Matthew 13 parable names God's side (a man who sowed good seed = the Son of Man 13:37; treasure; merchant; net); the enemy never takes it. Symbols shift inside the chapter: seed = the word (13:19) but the sons of the kingdom (13:38)."
+      terms:
+        - {word: "ζύμη", language: greek, transliteration: "zymē", strongs_id: "G2219", gloss: "leaven", notes: "13 NT occurrences (SBLGNT concordance)."}
+        - {word: "ζυμόω", language: greek, transliteration: "zymoō", strongs_id: "G2220", gloss: "leaven, cause to rise", notes: "Matthew 13:33; Luke 13:21; 1 Corinthians 5:6; Galatians 5:9."}
+        - {word: "ἐγκρύπτω", language: greek, transliteration: "enkryptō", strongs_id: "G1470", gloss: "hide in", notes: "Only Matthew 13:33 in the NT; Luke 13:21 has κρύπτω (G2928). Matthew's κρύπτω: 13:35, 13:44 (twice), 11:25. LXX Genesis 18:6 ἐγκρυφίας (cakes hidden in ashes) beside 'three measures': possible echo, mark as possible."}
+        - {word: "σίναπι", language: greek, transliteration: "sinapi", strongs_id: "G4615", gloss: "mustard", notes: "Matthew 13:31; 17:20; Mark 4:31; Luke 13:19; 17:6."}
+        - {word: "κατασκηνόω", language: greek, transliteration: "kataskēnoō", strongs_id: "G2681", gloss: "settle, nest, dwell", notes: "Matthew 13:32; Mark 4:32; Luke 13:19; Acts 2:26. Theodotion Daniel 4:12, 21 (κατεσκήνουν... τὰ ὄρνεα τοῦ οὐρανοῦ); Ezekiel 17:23 LXX uses ἀναπαύσεται."}
+        - {word: "μικρότερον ... μεῖζον", language: greek, transliteration: "mikroteron ... meizon", strongs_id: "G3398, G3173", gloss: "smaller ... greater", notes: "The same comparative pair as Matthew 11:11 (ὁ δὲ μικρότερος ἐν τῇ βασιλείᾳ τῶν οὐρανῶν μείζων αὐτοῦ ἐστιν). μικρός in Matthew otherwise is the disciples, 'these little ones' (10:42; 18:6, 10, 14). Matthew's kingdom reversal: small becomes great."}
+        - {word: "שָׁכַן / שְׁכַן", language: hebrew, transliteration: "shakan (Aramaic shekhan)", strongs_id: "H7931", gloss: "dwell, settle", notes: "Ezekiel 17:23 וְשָׁכְנוּ ... תִּשְׁכֹּנָּה (birds dwell under the LORD's cedar); Daniel 4:21 Aramaic יִשְׁכְּנָן צִפֲּרֵי שְׁמַיָּא; Psalm 104:12 יִשְׁכּוֹן. Ezekiel 31:6 has קִנְּנוּ (nested). The root of mishkan (tabernacle). κατασκηνόω is its usual LXX rendering, and in the LXX the verb is used of God dwelling in Zion (Joel 4:17, 21; Ezekiel 43:7, 9) and of the nations: 'many nations shall flee to the LORD ... and dwell (κατασκηνώσουσιν) in your midst' (LXX Zechariah 2:15 = English 2:11). Mark as an echo at most: the verb is common."}
+        - {word: "שְׂאֹר / חָמֵץ", language: hebrew, transliteration: "se'or / chametz", strongs_id: "H7603, H2557", gloss: "leaven (the starter) / leavened (bread)", notes: "se'or in 5 verses (Exodus 12:15, 19; 13:7; Leviticus 2:11; Deuteronomy 16:4), all Passover-week and offering prohibitions. chametz barred from what is burned on the altar (Leviticus 2:11; 6:17) yet commanded for the thank offering (Leviticus 7:13) and the Pentecost firstfruits loaves: חָמֵץ תֵּאָפֶינָה בִּכּוּרִים לַיהוָה (Leviticus 23:17). LXX: ζύμη (10x) is always the forbidden thing; ζυμόω (4x) includes Leviticus 23:17 ἐζυμωμένοι ... πρωτογεννημάτων τῷ Κυρίῳ. So: leaven never on the altar fire, but leavened bread brought to the LORD as firstfruits."}
+        - {word: "κεκρυμμένα", language: greek, transliteration: "kekrymmena", strongs_id: "G2928", gloss: "things hidden", notes: "Matthew 13:35 quotes Psalm 78:2 in his own wording: Hebrew חִידוֹת מִנִּי־קֶדֶם (riddles from of old), LXX φθέγξομαι προβλήματα ἀπ' ἀρχῆς, Matthew ἐρεύξομαι κεκρυμμένα ἀπὸ καταβολῆς. He chose 'hidden things' two verses after the leaven was 'hidden' (ἐνέκρυψεν) and nine before the treasure 'hidden' (13:44). (Tischendorf reads 'the prophet Isaiah' at 13:35 with Sinaiticus*; SBLGNT omits the name.)"}
+        - {word: "σάτον", language: greek, transliteration: "saton", strongs_id: "G4568", gloss: "seah, a dry measure", notes: "Matthew 13:33; Luke 13:21 only."}
+        - {word: "δένδρον", language: greek, transliteration: "dendron", strongs_id: "G1186", gloss: "tree", notes: "γίνεται δένδρον: a garden plant (λάχανον) becomes a tree."}
+  hermeneutics:
+    cultural_vs_transcultural:
+      done: false
+      notes: ""
+    theological_principle:
+      done: false
+      notes: "Draft: God's kingdom in this age starts small and hidden and grows by His power to fullness; it shelters the nations (Ezekiel 17:23-24) and works through the whole; it runs beside the weeds until the harvest (13:30, 39-43). Statement of faith (end times: dispensational, pretribulational, premillennial): consistent, provided the growth is not made a world converted before Christ returns."
+    application_draft:
+      done: false
+      notes: ""
+  cross_reference:
+    done: true
+    cross_refs:
+      - {ref: "Matthew 13:4 / 13:32", relation: "ἦλθεν τὰ πετεινά (came and devoured) / ἐλθεῖν τὰ πετεινὰ τοῦ οὐρανοῦ (come and nest): the verb links the two birds (the corruption case's best verbal point); the full phrase 'birds of the air' and the nesting link to the OT tree passages, Matthew 6:26 and 8:20 instead"}
+      - {ref: "Mark 4:32 / Ezekiel 17:23 LXX", relation: "ὑπὸ τὴν σκιὰν αὐτοῦ ... τὰ πετεινά: exact phrase with the LORD's cedar; Mark keeps it a garden plant with 'great branches'"}
+      - {ref: "Luke 13:19 / Ezekiel 17:23 LXX", relation: "ἐγένετο εἰς δένδρον / ἔσται εἰς κέδρον μεγάλην: the same εἰς-predicate idiom (likely echo)"}
+      - {ref: "Ezekiel 31:6", relation: "the text interprets its own birds: 'all the great nations lived in its shade' (Hebrew and LXX πᾶν πλῆθος ἐθνῶν)"}
+      - {ref: "Ezekiel 17:24; Daniel 4:17", relation: "the LORD 'makes the low tree tall'; the Most High sets over the kingdom 'the lowliest of men' (ἐξουδένωμα ἀνθρώπων): both tree passages end on God raising the small"}
+      - {ref: "Daniel 2:34-35", relation: "the stone becomes a great mountain and fills the whole earth, after it strikes: small-to-all by God's act, the filling at His intervention (premillennial frame)"}
+      - {ref: "Matthew 11:11; 18:1-6", relation: "μικρότερος / μείζων in the kingdom"}
+      - {ref: "Matthew 8:11; Luke 13:29", relation: "many from east and west at the kingdom's table; Luke puts it in the same chapter as his pair"}
+      - {ref: "Mark 4:26-29", relation: "the seed grows αὐτομάτη, 'by itself', the man knows not how: Mark's own neighbour to the mustard seed is growth by God's power"}
+      - {ref: "Luke 13:6-9, 10-17, 18-21, 22-30", relation: "Luke's sequence: barren fig tree to be cut down, a daughter of Abraham loosed from Satan, 'therefore' the two parables, then the narrow door and the nations at table"}
+      - {ref: "Genesis 18:6; Judges 6:19; 1 Samuel 1:24", relation: "three seahs / an ephah of flour: bread for the LORD's visit (Abraham), Gideon's unleavened offering (ἀλεύρου, Matthew's word), Hannah's gift at Shiloh. Trench says the LXX has τρία μέτρα at Judges 6:19 and 1 Samuel 1:24: FALSE in Brenton (οἰφί both); do not repeat. Ephah = 3 seahs needs a source before stating."}
+      - {ref: "Ezekiel 31:6", relation: "bible_trace quotation-greek, corroborated: τὰ πετεινὰ τοῦ οὐρανοῦ, birds nesting in Assyria's cedar"}
+      - {ref: "Daniel 4:12, 21", relation: "lead; Theodotion shares κατεσκήνουν, κλάδοις, ὄρνεα τοῦ οὐρανοῦ: Nebuchadnezzar's tree"}
+      - {ref: "Ezekiel 17:23-24", relation: "lead; the LORD's own sprig becomes a great cedar, birds rest in its shade (Mark 4:32 'its shade'); 'I make the low tree tall'"}
+      - {ref: "Leviticus 23:17; 7:13", relation: "leavened bread offered to the LORD (Pentecost firstfruits, thank offering); Leviticus 2:11 bars leaven from the altar fire"}
+      - {ref: "Matthew 13:4, 19", relation: "birds devour the seed = the evil one (the corruption reading's key link)"}
+    translations_compared: ["ESV", "NASB 1995", "NASB 2020", "LSB", "NKJV", "BSB", "NIV", "CSB", "NLT"]
+    divergences_noted: "ἐνέκρυψεν: 'hid' in ESV, NASB, LSB, NKJV; 'mixed into' in BSB, NIV, CSB; 'used' in NLT. The site's reading translation loses the hidden thread (13:33, 35, 44)."
+  drafting:
+    done: true
+    file: "docs/content/last-things/the-mustard-seed-and-the-leaven.md"
+  review:
+    done: false
+    validated: false
+
+prophecy_ledger: []
+open_questions:
+  - "Verdict settled by the author 2026-12-05: option 1, growth, held as contested, with the warning reading's truths kept ('a double understanding')."
+  - "Jerome, Commentarii in Matthaeum (PL 26 / CCSL 77): not obtained (archive.org failed). Trench reports Jerome and Ambrose: three measures = spirit, soul, body. Lead only."
+  - "Pentecost, Things to Come (1958) and Walvoord: copyrighted, not fetched. BKC stands for the modern dispensational spread."
+  - "Darby's earlier Brief Exposition of Matthew xiii (1845), cited by Trench as the reading's modern source: not obtained."
+  - "Scofield's Genesis 19:3 note (his OT evidence that leaven is 'always' evil): Bible Hub's page lacks it; needs a 1917 scan."
+  - "Gospel of Thomas 20, 96 also carry both parables: out of scope unless the author wants it."
+resources_consulted:
+  - {type: other, title: "passage_brief Matthew 13:31-35 (ESV, BSB; ULT and BSB interlinears; alignment differences; unfoldingWord translation notes)", author: "", note: "Translation notes give 'nest' as build or perch; 'smallest' as generalisation."}
+  - {type: commentary, title: "ESV Study Bible, notes on Matthew 13:31-32, 13:33", author: "Crossway", note: "Leaven 'usually' negative, here positive hidden permeation; mustard 8-12 ft; three measures about 39 litres."}
+  - {type: commentary, title: "The Bible Knowledge Commentary, Matthew 13:31-35", author: "Louis A. Barbieri, Jr.", note: "Birds may be unbelievers in Christendom or simply bounty; 'many expositors' read leaven as evil, but that would be redundant after the weeds, so 'dynamic character of yeast'; mystery period is not a universal triumph."}
+  - {type: commentary, title: "The Bible Knowledge Commentary, Mark 4:30-32", author: "John D. Grassmick", note: "Birds 'probably' the Gentiles' incorporation (Ezekiel 17:22-24; 31:6)."}
+  - {type: commentary, title: "The Bible Knowledge Commentary, Luke 13:18-21", author: "John A. Martin", note: "Both parables 'something undesirable': evil pervading the age, from Luke's setting after the synagogue leader's rejection."}
+  - {type: other, title: "Ignatius, To the Magnesians 10.2 (Lake's Greek; ANF 1)", author: "Ignatius of Antioch, c. AD 110", note: "'Put aside the evil leaven... and be changed into the new leaven, which is Jesus Christ': leaven used both ways, by what it is the leaven of."}
+  - {type: other, title: "Clement of Alexandria, Paedagogus 1.11; Stromata 5.12 (ANF 2)", author: "Clement of Alexandria", note: "Mustard seed = the Word; leaven 'shows concealment', the power of the word drawing secretly and invisibly."}
+  - {type: other, title: "Tertullian, Against Marcion 4.30 (ANF 3; CSEL 47)", author: "Tertullian", note: "Man = Christ, seed = the word of the gospel, garden = the world. Notes Marcion could make leaven point to a rival god; answers that leaven suits the Creator because the oven (judgment) follows."}
+  - {type: other, title: "Irenaeus, Fragment 31 (ANF 1; from a catena on Luke, authenticity uncertain)", author: "attributed to Irenaeus", note: "Mustard = heavenly doctrine; the tree's branches the apostles, a shelter for the nations as birds."}
+  - {type: other, title: "Irenaeus, Against Heresies 1.8.3 (ANF 1)", author: "Irenaeus", note: "Reports the Valentinians: woman = Sophia, three measures = three classes of men, leaven = the Saviour. Heretical reading, but positive about leaven."}
+  - {type: other, title: "John Chrysostom, Homilies on Matthew 46 (NPNF1 10, 1888)", author: "Chrysostom, c. AD 390", note: "Mustard = the gospel spread by the weakest of men; leaven = the disciples mingled with the multitude converting it; 'He said not, put, simply, but hid'; three measures = many. File: patristics/chrysostom-npnf1-10-homily46-matthew.txt."}
+  - {type: other, title: "Cyril of Alexandria, Commentary on Luke, Sermon 96 (Payne Smith 1859)", author: "Cyril, c. AD 430", note: "Reads Luke's setting: the crowd glad at His works, then the parables. Mustard = the gospel, few to all nations, sparrows = those who take refuge; leaven = the word making us holy, 'that by this ... pure leaven we may be found spiritually unleavened' (answers 13:33 vs 1 Corinthians 5 in one sentence). Trench notes Cyril elsewhere (Paschal Homily 19) says leaven is 'always' a type of sin. File: patristics/cyril-alexandria-luke-payne-smith-sermons89-98.txt."}
+  - {type: other, title: "Augustine, Quaestiones Evangeliorum 1.11-12 (PL 35 text)", author: "Augustine, c. AD 400", note: "Mustard = fervour of faith, greater than all 'herbs', i.e. the sects' dogmas; leaven = love (dilectio), which warms and stirs; woman = wisdom; three measures = heart, soul, mind (or 100/60/30, or Noah, Daniel, Job). File: patristics/augustine-quaestiones-evangeliorum-1-latin.txt."}
+  - {type: commentary, title: "Scofield Reference Bible (1917), notes on Matthew 13:31, 13:33 and 'Leaven'", author: "C. I. Scofield", note: "Mustard = 'rapid but unsubstantial growth of the mystery form of the kingdom'; birds from Daniel 4:20-22, 'how insecure was such a refuge'. Leaven: three 'fatal objections' (unvarying symbolic meaning; a converted world contradicted by the tares and net; extension is by sowing, not leaven); woman = religion out of place (Zechariah 5:6, Revelation 2:20); leaven 'always mentioned in the O.T. in an evil sense'. File: historic-commentary/scofield-1917-notes-matthew13.txt."}
+  - {type: commentary, title: "Synopsis of the Books of the Bible, Matthew 13", author: "J. N. Darby (1857-62)", note: "Tree = 'a great power in the earth' like the Assyrian, Pharaoh, Nebuchadnezzar; leaven = 'a system of doctrine', Christendom; 'leaven is always used in a bad sense'. File: historic-commentary/darby-synopsis-matthew13.txt."}
+  - {type: commentary, title: "The Annotated Bible, Matthew 13", author: "A. C. Gaebelein (1913-22)", note: "Calls the growth reading the error of 'most of the learned commentators of Christendom'; tree a 'monstrosity', Christendom since Constantine; 'Birds of heaven ... never mean anything good in Scripture' (Matthew 6:26 and Psalm 104:12 test this); meal from wheat, three measures = Christ (Genesis 18). File: historic-commentary/gaebelein-annotated-bible-matthew13.txt."}
+  - {type: commentary, title: "Notes on the Parables of Our Lord (7th ed., 1855), The Mustard Seed; The Leaven", author: "R. C. Trench", note: "History of the corruption reading: Gürtler, Teelman, Darby (1845); Vitringa gave both and decided neither. Answer: one figure need not always mean one thing (the lion: Satan 1 Peter 5:8, Christ Revelation 5:5); Ignatius uses leaven both ways. Expects a 'final complete triumph' (postmillennial tendency). File: historic-commentary/trench-notes-on-the-parables-1855.txt."}
+  - {type: other, title: "Plutarch, Roman Questions 109 (Loeb, Babbitt 1936, LacusCurtius)", author: "Plutarch, c. AD 100", note: "Why the Flamen Dialis may not touch yeast: 'Yeast is itself also the product of corruption, and produces corruption in the dough'. The Greco-Roman world shared the negative association: cultural context for the corruption reading."}
+  - {type: other, title: "Babylonian Talmud, Berakhot 17a (Sefaria, William Davidson ed., CC BY-NC)", author: "prayer of R. Alexandri (3rd c.); Talmud compiled c. AD 500", note: "'the yeast in the dough' = the evil inclination. Later than the NT; shows the rabbinic figure, not first-century usage."}
+  - {type: other, title: "Hippolytus, Refutation 5 (Naassenes) (ANF 5)", author: "Hippolytus", note: "Gnostic: the kingdom within as leaven hid in three measures. Not usable as witness beyond showing the positive reading's spread."}
+last_updated: "2026-12-05" # round 2
+# review 2026-12-05 (review-bible-study, report-only pass): evidence recorded below; findings went to the author.
+evidence:
+  - {id: mt13-31-33-esv, what: "ESV block quote Matthew 13:31-33", tool: study_verse, args: {book: Matt, chapter: 13, verse: 33, work_id: esv-study-bible}, expect_contains: "hid in three measures of flour, till it was all leavened", checked: 2026-12-05}
+  - {id: mt13-32-esv, what: "ESV 13:32 birds make nests in its branches", tool: study_verse, args: {book: Matt, chapter: 13, verse: 32, work_id: esv-study-bible}, expect_contains: "the birds of the air come and make nests in its branches", checked: 2026-12-05}
+  - {id: ezk17-23-esv, what: "ESV Ezekiel 17:23 every kind of bird", tool: study_verse, args: {book: Ezek, chapter: 17, verse: 23, work_id: esv-study-bible}, expect_contains: "under it will dwell every kind of bird", checked: 2026-12-05}
+  - {id: ezk17-24-esv, what: "ESV Ezekiel 17:24 memory verse", tool: study_verse, args: {book: Ezek, chapter: 17, verse: 24, work_id: esv-study-bible}, expect_contains: "I bring low the high tree, and make high the low tree", checked: 2026-12-05}
+  - {id: ezk31-6-esv, what: "ESV Ezekiel 31:6 birds, beasts and nations in three parallel lines", tool: study_verse, args: {book: Ezek, chapter: 31, verse: 6, work_id: esv-study-bible}, expect_contains: "under its shadow lived all great nations", checked: 2026-12-05}
+  - {id: mt16-6-esv, what: "ESV Matthew 16:6 opens 'Watch and beware'; the bare 'Beware of the leaven of the Pharisees and Sadducees' is 16:11", tool: study_verse, args: {book: Matt, chapter: 16, verse: 6, work_id: esv-study-bible}, expect_contains: "Watch and beware of the leaven", checked: 2026-12-05}
+  - {id: lev23-17-esv, what: "ESV Leviticus 23:17 baked with leaven as firstfruits", tool: study_verse, args: {book: Lev, chapter: 23, verse: 17, work_id: esv-study-bible}, expect_contains: "baked with leaven, as firstfruits to the LORD", checked: 2026-12-05}
+  - {id: mt13-4-sblgnt, what: "Matthew 13:4 SBLGNT reads the participle elthonta (Mark 4:4 has elthen)", tool: bible_verse, args: {book: Matt, chapter: 13, verse: 4, translation: sblgnt}, expect_contains: "ἐλθόντα τὰ πετεινὰ", checked: 2026-12-05}
+  - {id: lk8-5-sblgnt, what: "Luke's path birds are 'birds of the air' (same phrase as Luke 13:19)", tool: bible_verse, args: {book: Luke, chapter: 8, verse: 5, translation: sblgnt}, expect_contains: "τὰ πετεινὰ τοῦ οὐρανοῦ κατέφαγεν", checked: 2026-12-05}
+  - {id: mk4-32-lxx-ezk17-23, what: "LXX Ezekiel 17:23 hupo ten skian autou (Mark 4:32)", tool: bible_verse, args: {book: Ezek, chapter: 17, verse: 23, translation: ebible-grcbrent}, expect_contains: "ὑπὸ τὴν σκιὰν αὐτοῦ", checked: 2026-12-05}
+  - {id: dan4-21-theod, what: "Theodotion Daniel 4:21 kateskenoun ... en tois kladois autou (Matthew 13:32's wording), with ornea not peteina", tool: bible_verse, args: {book: Dan, chapter: 4, verse: 21, translation: ebible-grcbrent}, expect_contains: "ἐν τοῖς κλάδοις αὐτοῦ κατεσκήνουν τὰ ὄρνεα τοῦ οὐρανοῦ", checked: 2026-12-05}
+  - {id: zech2-15-lxx, what: "LXX Zechariah 2:15 (Eng 2:11) nations kataskenosousin", tool: bible_verse, args: {book: Zech, chapter: 2, verse: 15, translation: ebible-grcbrent}, expect_contains: "κατασκηνώσουσιν ἐν μέσῳ σου", checked: 2026-12-05}
+  - {id: lev23-17-lxx, what: "LXX Leviticus 23:17 ezumomenoi", tool: bible_verse, args: {book: Lev, chapter: 23, verse: 17, translation: ebible-grcbrent}, expect_contains: "ἐζυμωμένοι", checked: 2026-12-05}
+  - {id: g2219-count, what: "zume 13x in the SBLGNT", tool: bible_concordance, args: {strongs: G2219, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "\"count\": 13", checked: 2026-12-05}
+  - {id: g2220-count, what: "zumoo 4x", tool: bible_concordance, args: {strongs: G2220, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "\"count\": 4", checked: 2026-12-05}
+  - {id: g1470-count, what: "enkrupto only Matthew 13:33", tool: bible_concordance, args: {strongs: G1470, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "\"count\": 1", checked: 2026-12-05}
+  - {id: g4568-count, what: "saton 2x", tool: bible_concordance, args: {strongs: G4568, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "\"count\": 2", checked: 2026-12-05}
+  - {id: g3398-matt, what: "mikros 6x in Matthew", tool: bible_concordance, args: {strongs: G3398, work_id: macula-greek-sblgnt, book: Matt, count_only: true}, expect_contains: "\"count\": 6", checked: 2026-12-05}
+  - {id: h7603-count, what: "se'or 5x (Exod 12:15, 19; 13:7; Lev 2:11; Deut 16:4), not 10", tool: bible_concordance, args: {strongs: H7603, work_id: macula-hebrew-wlc, count_only: true}, expect_contains: "\"count\": 5", checked: 2026-12-05}
+  - {id: esvsb-mt13-33, what: "ESVSB 39 litres, a hundred people", tool: study_note, args: {book: Matt, chapter: 13, verse: 33, work_id: esv-study-bible}, expect_contains: "39 liters", checked: 2026-12-05}
+
+simplify_2026-12-05:
+  point: "The kingdom of heaven begins as small and hidden as a mustard seed and a little leaven, and God makes it grow until it shelters the nations and works through the whole, while this age stays a mixed field until Jesus returns."
+  words: "validator 4622 before (budget 4200); under the new budget of 4500 after (no Check 23 warning). Same-method count 4731 -> 4517 prose words (the validator counts about 110 fewer)."
+  forks: none (the leaven word study is the argument's core; the leaven of malice already has its sibling, feasts/unleavened-bread)
+  moves: "1 cut the opening's method sentence; 2 'The pair belong together' reduced to a pointer to Luke's setting; 3 the Matthew-branches/Mark-shade point kept in the Ezekiel 17 bullet only; 4 word-then-sons clause kept in the birds section only; 5 Augustine/Chrysostom on the flour cut (both remain in the early-church table); 6 Martin and Grassmick to a clause each; 7 the verdict's re-argued grounds to one sentence; 8 Ezekiel 17:24 inline quote in Lessons about Jesus to a citation (it is a memory verse); 9 the mikros occurrence recount trimmed"
+  budget: "author raised word_budget to 4500, 2026-12-05"
+  verified: "prose diff against the pre-simplify copy: every added line is a shortened sentence; nothing new"

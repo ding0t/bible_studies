@@ -124,6 +124,16 @@ The roles anyone may fill, varied by `tone` so a crowd is not clones:
   scenes: `bema` (a raised stone tribunal with steps; a figure on it takes `dy = -0.156 * s`),
   `throne` (a throne with the one seated on it drawn as light, since Revelation 4:2-3 and 20:11 give
   a presence and no form), `seat` (a seat at the throne's height in its white stone, for one seated "at the right hand of the throne", Hebrews 8:1; a figure on it takes `dy = -0.156 * s`), `books` (opened, Revelation 20:12), `crown` (a wreath laid down), and
+  For the kingdom parables of Matthew 13: `seed` (one mustard seed falling into a furrow inside a
+  dashed ring, too small to see, 13:32), `herbs` (a knee-high garden plant, to measure the tree by),
+  `nesting_tree` (the mustard plant grown into a tree, nests and birds of several kinds in it,
+  13:32), `trough` (a kneading trough holding three heaps of flour, the leaven going into the middle
+  one, 13:33) and `trough_risen` (the same, its dough risen over the rim), `cedar` (Ezekiel 17:23's
+  noble cedar, tiered boughs with "every kind of bird"; set its `y` on a `mountain`'s summit), and
+  `wheat` and `weeds` (13:30; the weeds darker, with drooping heads). `felled_tree` is Nebuchadnezzar's
+  tree chopped down, stump, felled trunk and birds flying off (Daniel 4:14), and `leavened_loaf` a
+  risen loaf for the Feast of Weeks' "two loaves… baked with leaven" (Leviticus 23:17); give it a `y`
+  to set it in a priest's raised hands. Also
   `refined`, the counterpart of `burning`: gold, silver and precious stones standing whole in the
   fire on the same foundation (1 Corinthians 3:12-14). Also `beam` (the timber of Matthew 7:5, laid down), `figleaves` (the sewn loincloths of
   Genesis 3:7, cast off on the ground), `fruit_tree` (a tree "good for food", Genesis 2:9, with

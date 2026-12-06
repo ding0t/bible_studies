@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Leviticus 23:6-8; Exodus 12:15-20; 1 Corinthians 5:6-8"
 bible_references: ["Exodus 12:15-20", "Exodus 12:34", "Exodus 12:39", "Exodus 13:3-10", "Deuteronomy 16:3-4", "Numbers 28:17-25", "Leviticus 2:11", "Leviticus 7:13", "Leviticus 23:17", "Luke 22:1", "Acts 12:3", "Acts 20:6", "Matthew 13:33", "Luke 13:21", "Matthew 16:6-12", "Mark 8:15", "Luke 12:1", "Galatians 5:2-3", "Galatians 5:7-9", "1 Corinthians 5:1-13", "1 Corinthians 6:11", "2 Corinthians 1:12", "2 Corinthians 5:21", "1 Peter 2:22", "Hebrews 4:15", "Acts 2:27", "Psalm 16:10", "Leviticus 23:11"]
 date_created: 2026-10-02
-date_modified: 2026-10-31
+date_modified: 2026-12-06
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -145,7 +145,8 @@ of Weeks Israel waved two loaves "baked with leaven, as firstfruits to the LORD"
 ESV). Jesus Himself said, "The kingdom of heaven is like leaven that a woman took and hid in three
 measures of flour, till it was all leavened" (Matthew 13:33, ESV). The ESV Study Bible observes that
 leaven usually carries a negative sense in Scripture, and that here Jesus uses it for the kingdom's
-hidden, spreading growth.
+hidden, spreading growth. [The Mustard Seed and the Leaven](../last-things/the-mustard-seed-and-the-leaven.md)
+weighs that reading against the case for corruption, from the text and the early church.
 
 ### What spreads
 

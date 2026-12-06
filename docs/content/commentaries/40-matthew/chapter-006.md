@@ -28,6 +28,7 @@ draft: false
 - [Salt, Light and the Aroma of Christ](../../christian-life/salt-light-and-aroma.md) — 6:1
 - [Take Up Your Cross](../../christian-life/take-up-your-cross.md) — 6:10
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 6:4
+- [The Mustard Seed and the Leaven: A Small Kingdom That Fills the Whole](../../last-things/the-mustard-seed-and-the-leaven.md) — 6:26
 - [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 6:19-21
 - [Verses Often Misquoted](../../scripture/verses-often-misquoted.md) — 6:16-18
 - [Walking in His Will](../../christian-life/walking-in-his-will.md) — 6:10

@@ -954,6 +954,19 @@ makes or checks:
 | `tertullian-csel47-latin.txt` | Tertullian (CSEL 47, Kroymann) | 1 John 5:7-8 — *Adv. Praxean* 25, *"qui tres unum sunt, non unus"* |
 | `apostolic-fathers-greek/` | 15 Apostolic Fathers, Greek (Lake) | 1 Clement 5.4 on Peter, Ignatius, Didache |
 
+Three more were added 2026-12-05 for Matthew 13:31-33 (the mustard seed and the leaven). CCEL now
+refuses scripted downloads, so they came from other hosts of the same texts (PROVENANCE.md):
+
+| Text | Covers | The claim it exists to settle |
+|---|---|---|
+| `chrysostom-npnf1-10-homily46-matthew.txt` | Chrysostom, *Homilies on Matthew* 46 (NPNF1 10) | How the leaven was read in the 4th century; "He said not, put, simply, but hid" |
+| `cyril-alexandria-luke-payne-smith-sermons89-98.txt` | Cyril of Alexandria, *Commentary on Luke*, Sermons 89-98 (Payne Smith, 1859) | Luke 13:18-21 in Luke's setting, Sermon 96 |
+| `augustine-quaestiones-evangeliorum-1-latin.txt` | Augustine, *Quaestiones Evangeliorum* 1 (PL 35 text) | 1.11 the mustard seed, 1.12 the leaven as love |
+
+The dispensational writers who read the leaven as corruption (Scofield 1917, Darby, Gaebelein) and
+Trench's *Notes on the Parables* (1855) are not fathers; they sit in
+`$BIBLE_MEDIA_ROOT/reference/historic-commentary/` (`[profiles.historic-commentary]`).
+
 **Jerome's Prologue to the Canonical Epistles is deliberately absent.** It was wanted for the claim
 that Jerome defended the Comma there. Migne PL 29 and PL 30 were both fetched and checked and carry
 no such prologue — PL 29 is the Old Testament half of the *Divina Bibliotheca* only. The one

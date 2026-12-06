@@ -690,6 +690,24 @@ limits = [
   "Not in either SQLite pipeline -- raw files on the media volume, so query.py and the MCP tools cannot see them.",
 ]
 
+[profiles.historic-commentary]
+kind = ["commentary"]
+era = "modern"
+language = "en"
+applies_to = ["historic-commentary"]
+tier = "open"
+location = "${media.reference}/historic-commentary/"   # public-domain texts, not ingested; PROVENANCE.md there names each
+purpose = "Public-domain commentaries of 1855-1922: Scofield's 1917 notes, Darby's Synopsis, Gaebelein's Annotated Bible, Trench's Notes on the Parables. Fetched per study, so the folder holds only the chapters a study needed."
+strengths = [
+  "The early dispensational writers in their own words (Scofield, Darby, Gaebelein) -- the check to run before a study says what 'classic dispensationalism' held, rather than asserting it from memory or a modern summary.",
+  "Trench surveys how a parable was read from the fathers to his day and names who first held each reading.",
+]
+limits = [
+  "One reader's judgement each, and old: their conclusions are the argument under test, not evidence for it.",
+  "Web transcriptions and OCR, not first editions: check a load-bearing quotation's wording against a scan.",
+  "Raw files on the media volume, not in either database; only the chapters fetched so far are there.",
+]
+
 [profiles.bible-knowledge-commentary]
 kind = ["commentary"]
 era = "modern"

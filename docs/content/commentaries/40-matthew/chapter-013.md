@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [The End of the Age](../../last-things/end-of-the-age.md) — 13:36-43 (primary passage)
+- [The Mustard Seed and the Leaven: A Small Kingdom That Fills the Whole](../../last-things/the-mustard-seed-and-the-leaven.md) — 13:31-33 (primary passage)
 - [The Scribe Trained for the Kingdom](../../scripture/scribe-trained-for-the-kingdom.md) — 13:51-52 (primary passage)
 - [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 13:44-46 (primary passage)
 - [First Take the Log Out](../../christian-life/first-take-the-log-out.md) — 13:55
@@ -22,7 +23,7 @@ draft: false
 - [Scribes and Pharisees: a Trade and a School](../../scripture/scribes-and-pharisees.md) — 13:52
 - [Six Days of History](../../last-things/six-days-of-history.md) — 13:47
 - [The Parables of the Olivet Discourse](../../last-things/olivet-discourse-parables.md) — 13:10-17
-- [The Thousand Years: What the Saints Do When Christ Reigns](../../last-things/the-thousand-years.md) — 13:33
+- [The Thousand Years: What the Saints Do When Christ Reigns](../../last-things/the-thousand-years.md) — 13:30
 - [Unleavened Bread: A New Lump](../../feasts/unleavened-bread.md) — 13:33
 - [Where Jesus Stopped Reading: Isaiah 61 in the Synagogue at Nazareth](../../jesus/where-jesus-stopped-reading.md) — 13:53-58
 - [Your Kingdom Come: The Kingdom Already Here and Not Yet Complete](../../last-things/your-kingdom-come.md) — 13:11

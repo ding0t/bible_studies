@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [The Mustard Seed and the Leaven: A Small Kingdom That Fills the Whole](../../last-things/the-mustard-seed-and-the-leaven.md) — 13:18-21 (primary passage)
 - [Christians and Deliverance Ministry](../../spiritual-beings/deliverance/christians-and-deliverance.md) — 13:10-17
 - [Forgive Us Our Debts](../../christian-life/forgiveness.md) — 13:3
 - [Jesus and Women](../../jesus/jesus-and-women.md) — 13:10-17

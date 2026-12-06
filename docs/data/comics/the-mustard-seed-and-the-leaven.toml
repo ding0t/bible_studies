@@ -1,0 +1,164 @@
+# One-minute comic for docs/content/last-things/the-mustard-seed-and-the-leaven.md.
+# Drawn by: python3 utils/build_comics.py the-mustard-seed-and-the-leaven
+# ESV wording verified against study-notes.db (esv-study-bible), 2026-12-05.
+#
+# The two parables side by side, beat for beat, under their headers: small and hidden (Matthew 13:31-33),
+# then grown and full (13:32-33). Row 3 gives each column its Old Testament root, in sepia for "long
+# before": under the mustard seed, Ezekiel 17's cedar, the LORD's own planting where "every kind of bird"
+# dwells (17:23-24; the study traces Mark's "in its shade" and Luke's "became a tree" here); under the
+# leaven, the Feast of Weeks' two loaves "baked with leaven, as firstfruits to the LORD" (Leviticus
+# 23:17), waved by the priest (23:20), the study's strongest answer to "leaven is always evil". Row 4 is
+# the double understanding: Matthew's "in its branches" is Daniel 4:21's wording for Nebuchadnezzar's
+# tree, chopped down (Daniel 4:14), so the great tree carries a warning; and the field the kingdom grows
+# in stays mixed, wheat and weeds together "until the harvest" (Matthew 13:30), "the end of the age"
+# (13:39).
+# The parables give their characters no words, so the parable panels carry Jesus' own telling in text
+# boxes, and Ezekiel's panel the LORD's voice. The three measures are drawn as three heaps (13:33,
+# σάτα). The seed is too small to see, so a dashed ring shows it, as the speck in first-take-the-log-out.
+# Both readings the study weighs are contested: the birds and the leaven each carry a dashed aside.
+# The watcher of Daniel 4:13 is "a holy one" from heaven and is not drawn: his words come as a voice.
+# Birds of several plumages: "every kind of bird" (Ezekiel 17:23).
+# The word thread under row 1 is Matthew's verb for what the woman did: ἐνέκρυψεν, from ἐγκρύπτω (G1470),
+# "hide in", used in the New Testament only at Matthew 13:33 (bible_concordance on macula-greek-sblgnt,
+# 2026-12-06); the chapter's other "hidden" things are κρύπτω (13:35, 44). The BSB, NIV and CSB render it
+# "mixed into", so the video's word card restores it.
+
+title = "The Mustard Seed and the Leaven"
+subtitle = "How can a kingdom so small and hidden fill the whole?"
+layout = [[290, 1, 1], [46, 1], [350, 1, 1], [330, 1, 1], [300, 1, 1]]
+headers = ["The mustard seed", "The leaven"]
+note = "The parables’ figures speak no words: Jesus’ telling is in the boxes. Ezekiel’s cedar is drawn from the LORD’s words (Ezekiel 17:23)."
+point = "God plants His kingdom small and hidden, and He makes it grow until it shelters the nations. So let His word work through the whole of you, until the harvest (Ezekiel 17:24; Matthew 13:33)."
+
+[[panel]]
+ref = "Matthew 13:31-32"
+scene = "plain"
+sky = "day"
+shows = "a man sows one mustard seed, too small to see, into a furrow in his field"
+props = [
+  { what = "seed", x = 0.60, s = 1.0 },
+]
+cast = [
+  { who = "man", id = "sower", name = "the sower", x = 0.40, face = "right", stance = "walk", pose = "offer" },
+]
+say = [
+  { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "The kingdom of heaven is like a grain of mustard seed that a man took and sowed in his field. It is the *smallest of all seeds*", source = "esv", at = [0.5, 0.12], w = 280 },
+]
+
+[[panel]]
+ref = "Matthew 13:33"
+scene = "room"
+sky = "day"
+shows = "a woman kneels at a kneading trough holding three heaps of flour, a lump of leaven going into the middle heap"
+props = [
+  { what = "trough", x = 0.64, s = 1.0 },
+]
+cast = [
+  { who = "woman", id = "baker", name = "the woman", x = 0.32, face = "right", stance = "kneel", pose = "offer" },
+]
+say = [
+  { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "The kingdom of heaven is like leaven that a woman took and *hid* in three measures of flour", source = "esv", at = [0.5, 0.12], w = 280 },
+]
+
+[[panel]]
+kind = "thread"
+text = "ἐνέκρυψεν, “hid”: used in the New Testament only here; the treasure too is “hidden” (13:44)"
+at = [0.75]
+
+[[panel]]
+ref = "Matthew 13:32"
+scene = "plain"
+sky = "day"
+aside = "Who are the birds? Contested (Ezekiel 31:6; Matthew 13:19)."
+aside_w = 250
+shows = "the mustard plant grown into a tree above the garden plants, birds of several kinds nesting in its branches"
+props = [
+  { what = "herbs", n = 3, x = 0.08, x2 = 0.24, s = 1.0 },
+  { what = "nesting_tree", x = 0.56, s = 0.61 },
+  { what = "herbs", n = 2, x = 0.86, x2 = 0.94, s = 1.0 },
+]
+say = [
+  { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "it is larger than all the garden plants and *becomes a tree*, so that the birds of the air come and make nests in its branches.", source = "esv", at = [0.5, 0.225], w = 300 },
+]
+
+[[panel]]
+ref = "Matthew 13:33"
+scene = "room"
+sky = "day"
+aside = "Leaven elsewhere is a warning (Matthew 16:6). Here the kingdom is like it. Contested."
+aside_w = 250
+shows = "the same trough, its dough risen over the rim; the woman stands beside it"
+props = [
+  { what = "trough_risen", x = 0.62, s = 1.0 },
+]
+cast = [
+  { who = "woman", id = "baker", name = "the woman", x = 0.26, face = "right", pose = "open" },
+]
+say = [
+  { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "till it was *all leavened*.", source = "esv", at = [0.5, 0.12], w = 200 },
+]
+
+[[panel]]
+ref = "Ezekiel 17:22-24"
+scene = "hills"
+sky = "dawn"
+flashback = true
+caption = "Long before, the LORD promised a cedar where every kind of bird would dwell."
+caption_w = 210
+shows = "a noble cedar on a mountain height, birds of every kind in its branches and at its foot"
+props = [
+  { what = "mountain", x = 0.30, s = 0.34 },
+  { what = "cedar", x = 0.30, y = 0.66, s = 0.42 },
+]
+say = [
+  { by = "lord", name = "the LORD", from = [0.92, -0.05], style = "voice", text = "I bring low the high tree, and *make high the low tree*", source = "esv", at = [0.74, 0.47], w = 150 },
+]
+
+[[panel]]
+ref = "Leviticus 23:17-20"
+scene = "temple"
+sky = "day"
+flashback = true
+caption = "And the law brought leavened bread to the LORD."
+caption_w = 200
+shows = "a priest lifts two risen loaves as a wave offering"
+props = [
+  { what = "leavened_loaf", n = 2, x = 0.37, x2 = 0.45, y = 0.335, s = 1.0 },
+]
+cast = [
+  { who = "priest", id = "priest", name = "the priest", x = 0.34, face = "right", pose = "raise" },
+]
+say = [
+  { by = "lord", name = "the LORD", from = [0.9, -0.05], style = "voice", text = "they shall be *baked with leaven*, as firstfruits to the LORD.", source = "esv", at = [0.72, 0.36], w = 150 },
+]
+
+[[panel]]
+ref = "Daniel 4:13-14"
+scene = "plain"
+sky = "storm"
+caption = "Matthew’s “in its branches” are Daniel’s words for a proud king’s tree."
+caption_w = 215
+aside = "A warning the growth reading keeps (Daniel 4:21)."
+aside_w = 200
+shows = "a great tree chopped down to its stump, its trunk felled and its birds flying off"
+props = [
+  { what = "felled_tree", x = 0.16, s = 1.35 },
+]
+say = [
+  { by = "watcher", name = "a holy one", from = [0.93, -0.05], style = "voice", text = "*Chop down the tree* and lop off its branches", source = "esv", at = [0.74, 0.50], w = 150 },
+]
+
+[[panel]]
+ref = "Matthew 13:30"
+scene = "plain"
+sky = "dawn"
+caption = "Until Jesus returns, the field it grows in holds wheat and weeds."
+caption_w = 260
+shows = "a field of wheat with darker weeds growing among it"
+props = [
+  { what = "wheat", n = 6, x = 0.05, x2 = 0.95, s = 1.0 },
+  { what = "weeds", n = 4, x = 0.13, x2 = 0.86, s = 1.0 },
+]
+say = [
+  { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "Let both *grow together* until the harvest", source = "esv", at = [0.5, 0.45], w = 200 },
+]

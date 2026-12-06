@@ -27,6 +27,7 @@ draft: false
 - [Submission in Context](../../christian-life/submission-in-context.md) — 5:11
 - [The Appointed Times](../../feasts/feasts.md) — 5:7-8
 - [The Lord's Supper: Do This in Remembrance of Me](../../feasts/lords-supper.md) — 5:7-8
+- [The Mustard Seed and the Leaven: A Small Kingdom That Fills the Whole](../../last-things/the-mustard-seed-and-the-leaven.md) — 5:6-8
 - [The Restrainer](../../last-things/the-restrainer.md) — 5:2
 - [Those Who Sigh and Groan: A Heart After God's Own](../../christian-life/those-who-sigh-and-groan.md) — 5:2
 - [Three Days and Three Nights](../../jesus/three-days-and-three-nights.md) — 5:7

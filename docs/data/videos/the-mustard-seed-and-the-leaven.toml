@@ -1,0 +1,162 @@
+# The video of docs/data/comics/the-mustard-seed-and-the-leaven.toml (comic-video skill; format in its script.md).
+# Built by: python3 utils/build_video.py the-mustard-seed-and-the-leaven
+#
+# [[panel]] `say` replaces each comic bubble, in order, with BSB wording; the build checks it against the
+# BSB of the panel's ref. [[beat]] is the order the video tells it in, which follows the study's argument:
+#   1. Two small pictures: the comic's first two rows as pairs (small and hidden, then great and full).
+#      The BSB has "mixed into" at Matthew 13:33, so the word card restores Matthew's ἐνέκρυψεν, "hid".
+#   2. Promise or warning?: the joining step the comic leaves to its asides. Two [[extra]] panels set
+#      Jesus' own warnings on the same two scenes: the path's birds (Matthew 13:4) explained as "the evil
+#      one" (13:19), and "beware of the leaven" (Matthew 16:11).
+#   3. What God planted: row 3, each parable's Old Testament root (Ezekiel 17:24; Leviticus 23:17), then a
+#      ledger weighing the two readings in each column, and the study's verdict.
+#   4. A warning kept: row 4, Daniel's felled tree and the mixed field (the study's "double understanding").
+#   5. What you do: one Be Transformed sentence, then the point and the question.
+# Chapter lines, `intro` joins, `after` lines and the ledger's `after` lines are sentences of the study
+# (docs/content/last-things/the-mustard-seed-and-the-leaven.md); the assessment checks that. The intro
+# signposts and the ledger rows are the video's own words, describing the verses. The question is the
+# study's discussion question 5, the Be transformed question, because the video's last movement is what
+# you do, and it picks up the word card's "hid".
+
+# The recorded video on R2, uploaded by utils/video/publish.py; hooks/videos.py plays it on the study page.
+video_url = "https://media.the-way.lewy.au/videos/the-mustard-seed-and-the-leaven.mp4"
+column_notes = ["a seed that grows", "leaven that spreads"]
+title_speak = "The Mustard Seed and the Leaven. How can a kingdom so small and hidden fill the whole?"
+point_speak = "God plants His kingdom small and hidden, and He makes it grow until it shelters the nations. So let His word work through the whole of you, until the harvest."
+
+[[beat]]
+kind = "title"
+
+[[beat]]
+kind = "chapter"
+title = "Two small pictures"
+line = "Jesus sat in a boat and spoke to a crowd on the shore."
+emblem = "seed"
+
+[[beat]]
+kind = "panels"
+show = [0, 1]
+intro = [
+  "On the left, a seed.",
+  "On the right, leaven.",
+  "God's kingdom starts small and stays hidden for a time.",
+]
+
+[[beat]]
+kind = "thread"
+panel = 2
+
+[[beat]]
+kind = "panels"
+show = [3, 4]
+after = "Small becoming great is how the kingdom works."
+
+[[beat]]
+kind = "chapter"
+title = "Promise or warning?"
+line = "So some readers hear a warning in these parables: a kingdom that grows into something unnatural, with corruption working through it."
+emblem = "trough"
+
+# Jesus' own warnings, on the same two scenes: the case for reading the pair as corruption.
+[[beat]]
+kind = "panels"
+show = [9, 10]
+after = "This is a contested reading, and both sides have textual reasons."
+
+[[beat]]
+kind = "chapter"
+title = "What God planted"
+line = "Jesus took the smallest seed in the garden and made it the tree of Ezekiel's promise."
+emblem = "cedar"
+emblem_scale = 3.2
+
+[[beat]]
+kind = "panels"
+show = [5, 6]
+after = "He promised Ezekiel a sprig that would shelter every kind of bird, and He planted it in His Son."
+
+# The two readings weighed, column by column, then the study's verdict in its own words.
+[[beat]]
+kind = "contrast"
+title = "The weight falls on growth"
+title_speak = "The weight falls on growth."
+rows = [
+  { cells = ["birds that snatch the seed", "leaven Jesus warned against"], speak = "As a warning: birds that snatch the seed, and leaven Jesus warned against." },
+  { cells = ["a cedar the LORD plants", "loaves baked with leaven"], key = true, speak = "From the prophets and the law: a cedar the LORD plants, and leavened loaves for the LORD." },
+  { cells = ["the kingdom is like the seed", "the kingdom is like the leaven"], greek = [["κόκκος σινάπεως", "kokkos sinapeōs"], ["ζύμη", "zymē"]], speak = "And Jesus says the kingdom is like the seed, and like the leaven." },
+]
+after = [
+  "The kingdom is never likened to the enemy's work.",
+  "So the parables show that God makes His kingdom grow from almost nothing to fill the whole.",
+]
+
+[[beat]]
+kind = "chapter"
+title = "A warning kept"
+line = "Scripture's great trees are judged when they grow proud."
+emblem = "felled_tree"
+
+[[beat]]
+kind = "panels"
+show = [7, 8]
+after = "The parable promises the tree God plants and warns every tree that grows proud."
+
+[[beat]]
+kind = "chapter"
+title = "What you do"
+line = "Measure what God is doing by His promise, and leave the size to Him."
+emblem = "sprout"
+
+[[beat]]
+kind = "point"
+
+[[beat]]
+kind = "end"
+question = "The leaven did its work hidden in the flour (Matthew 13:33). Where has God put you to be hidden leaven this week?"
+
+[[panel]]  # 0 Matthew 13:31-32
+say = ["The kingdom of heaven is like a mustard seed that a man took and planted in his field. Although it is the *smallest of all seeds*"]
+
+[[panel]]  # 1 Matthew 13:33
+say = ["The kingdom of heaven is like leaven that a woman took and *mixed into* three measures of flour"]
+
+[[panel]]  # 2 the word thread: the BSB's "mixed into" is Matthew's ἐνέκρυψεν, "hid"
+words = [
+  { text = "ἐνέκρυψεν", translit = "enekrypsen", gloss = "hid", lang = "el" },
+]
+line = "Matthew’s word is “hid”: out of sight, in the flour"
+speak = "Matthew's word is hid: out of sight, in the flour."
+
+[[panel]]  # 3 Matthew 13:32
+say = ["yet it grows into the largest of garden plants and *becomes a tree*, so that the birds of the air come and nest in its branches."]
+
+[[panel]]  # 4 Matthew 13:33
+say = ["until *all of it was leavened*."]
+
+[[panel]]  # 5 Ezekiel 17:22-24
+say = ["I bring the tall tree down and *make the low tree tall*."]
+
+[[panel]]  # 6 Leviticus 23:17-20
+say = ["*baked with leaven*, as the firstfruits to the LORD."]
+
+[[panel]]  # 7 Daniel 4:13-14
+say = ["*Cut down the tree* and chop off its branches"]
+
+[[panel]]  # 8 Matthew 13:30
+say = ["Let both *grow together* until the harvest."]
+
+# Panels the video adds, drawn on a comic panel's scene and cast (base = its index in the comic).
+[[extra]]  # 9: the birds as Jesus explains them, on the sower's field
+base = 0
+ref = "Matthew 13:4-19"
+say = [
+  { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "the birds came and devoured it.", at = [0.5, 0.06], w = 280 },
+  { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "the evil one comes and *snatches away* what was sown in his heart.", at = [0.5, 0.25], w = 280 },
+]
+
+[[extra]]  # 10: leaven as Jesus warns of it, on the woman's trough
+base = 1
+ref = "Matthew 16:11"
+say = [
+  { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "But *beware of the leaven* of the Pharisees and Sadducees.", at = [0.5, 0.12], w = 280 },
+]

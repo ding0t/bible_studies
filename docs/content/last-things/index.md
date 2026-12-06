@@ -4,7 +4,7 @@ category: "other"
 description: "End-times prophecy, read dispensationally."
 draft: false
 date_created: 2026-08-07
-date_modified: 2026-12-03
+date_modified: 2026-12-06
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -200,6 +200,14 @@ End-times prophecy, read dispensationally.
     Nebuchadnezzar's image and Daniel's four beasts as one prophecy: Babylon, Media-Persia, Greece and Rome, the ten kings and the little horn, the stone cut out by no human hand, and where the seventy weeks of Daniel 9 sit inside it.
 
     [:octicons-arrow-right-24: Read](the-image-and-the-kingdoms.md)
+
+-   __The Mustard Seed and the Leaven: A Small Kingdom That Fills the Whole__
+
+    ---
+
+    Matthew 13:31-33 — a seed becomes a tree where the birds nest, and a little leaven works through three measures of flour. Traced through Ezekiel 17, Ezekiel 31 and Daniel 4, weighed against leaven everywhere else in Scripture, and read with the early church: God makes His hidden kingdom grow until it fills the whole.
+
+    [:octicons-arrow-right-24: Read](the-mustard-seed-and-the-leaven.md)
 
 -   __The Restrainer__
 

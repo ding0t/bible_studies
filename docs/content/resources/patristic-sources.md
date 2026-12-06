@@ -6,7 +6,7 @@ tags: ["church-fathers", "early-church", "sources", "method/textual-criticism", 
 draft: false
 bible_references: ["Acts 1:21-22"]
 date_created: 2026-08-08
-date_modified: 2026-09-05
+date_modified: 2026-12-06
 ai_provider_models:
   - anthropic/claude-opus-5
 ---
@@ -157,6 +157,10 @@ them can support.**
 - **The *Ante-Nicene Fathers*, Vols. 1-10** — Roberts and Donaldson, in Coxe's American edition, from
   [CCEL](https://ccel.org/ccel/s/schaff/anf01). Public domain. Justin Martyr, Clement of Alexandria,
   Tertullian, Hippolytus, Cyprian, Lactantius, the apocryphal Acts, and Irenaeus.
+- **John Chrysostom, *Homilies on Matthew*** — Prevost and Riddle, *Nicene and Post-Nicene Fathers*
+  Series 1 Vol. 10 (1888), from [New Advent](https://www.newadvent.org/fathers/2001.htm). Public domain.
+- **Cyril of Alexandria, *Commentary on Luke*** — R. Payne Smith's translation from the Syriac (1859),
+  from [tertullian.org](https://www.tertullian.org/fathers/). Public domain.
 
 ### Originals — for anything that turns on the actual words
 
@@ -172,6 +176,7 @@ passage before being kept:
 | Cyprian, Latin | CSEL 3.1, ed. Hartel | 1 John 5:7-8 — *De unitate* 6 |
 | Victorinus of Pettau, Latin | CSEL 49, ed. Haussleiter | 2 Thessalonians 2:7, the restrainer |
 | Augustine, Latin | *Patrologia Latina* 40 | John 7:53-8:11 — *De coniugiis adulterinis* |
+| Augustine, Latin | *Quaestiones Evangeliorum* 1 (the Migne text, PL 35) | Matthew 13:31-33 — the mustard seed and the leaven |
 
 All are uncorrected OCR of public-domain print: reliable for locating a passage and quoting a
 phrase, not for a long quotation without checking the page images. Greek OCR of century-old print is

@@ -18,6 +18,7 @@ draft: false
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 8:31
 - [Run the Race: Come to Me, All Who Are Weary](../../christian-life/run-the-race.md) — 8:3
 - [Take Up Your Cross](../../christian-life/take-up-your-cross.md) — 8:33
+- [The Mustard Seed and the Leaven: A Small Kingdom That Fills the Whole](../../last-things/the-mustard-seed-and-the-leaven.md) — 8:15
 - [The Names of Jesus](../../jesus/names-of-jesus.md) — 8:29-31
 - [Unleavened Bread: A New Lump](../../feasts/unleavened-bread.md) — 8:15
 <!-- commentary-index:auto-end -->
