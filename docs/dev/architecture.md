@@ -153,6 +153,15 @@ short. `AGENTS.md` keeps the rules that break things if forgotten.
   six panels. A comic is data, `docs/data/comics/<slug>.toml`, drawn by `utils/build_comics.py` from
   the reusable cast, poses, scenes and layouts in `utils/lib/comic.py`; every bubble is the ESV's
   wording or marked "condensed" from the verses its panel names.
+- **Comic videos** (`.claude/skills/comic-video/SKILL.md`) animate a comic into a voiced video for a
+  room. The script, `docs/data/videos/<slug>.toml`, orders the story as an argument and gives each
+  bubble its BSB wording; `utils/build_video.py` draws each panel as layers by wrapping the comic
+  renderer at run time, speaks the lines with local open-weight voices (`docs/data/videos/voices.toml`),
+  and scores the build (`--assess`); `utils/video/capture.py` records it. Builds and MP4s go to the
+  gitignored `build/video/`. `utils/video/publish.py`, run locally, uploads the approved MP4 with WebVTT
+  subtitles and a poster to the R2 bucket `the-way-media` (served at `media.the-way.lewy.au`); a
+  script's `video_url` then makes `hooks/videos.py` put the player under the comic on its study, and
+  the deploy stops if that address does not answer.
 - **Youth pages** (`.claude/skills/youth-bible-study/SKILL.md`) cut a published study down for
   readers aged 8 to 16, under the rule **say nothing the study does not**. A youth page is data,
   `docs/data/youth/<slug>.toml`, which `hooks/youth.py` writes onto `docs/content/youth/<slug>.md`

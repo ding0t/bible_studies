@@ -1,0 +1,62 @@
+# Who speaks with which voice. Swap an engine or voice here; nothing else names them.
+#   kokoro      English, open weights (Apache-2.0): fine to publish. speed < 1 is slower; 0.76-0.85 gives
+#               the unhurried 3.3-3.8 syllables a second the assessment asks for (voices differ: measure).
+#               voice = "a,b" blends two voices (their average), which makes a voice no one else has.
+#   chatterbox  Greek and Hebrew (and 21 other languages), cloned from the speaker's English voice so a
+#               character sounds the same in every language. Pronunciation is the modern language's.
+# A cast member with no entry here falls back to `man` or `woman`.
+
+[voice.narrator]
+engine = "kokoro"
+voice = "bf_emma"            # female, British
+speed = 0.8
+
+[voice.jesus]
+engine = "kokoro"
+voice = "am_onyx,bm_lewis"   # a blend: deep and measured, His own (audition voice 6, chosen 2026-12-04)
+speed = 0.78
+
+[voice.peter]
+engine = "kokoro"
+voice = "am_puck"            # quicker, eager
+speed = 0.85
+
+[voice.matthew]
+engine = "kokoro"
+voice = "bm_lewis"           # distinct from Jesus' onyx+lewis blend, by ear (2026-12-04)
+speed = 0.82
+
+[voice.twelve]               # the disciples, speaking together
+engine = "kokoro"
+voice = "am_eric"
+speed = 0.82
+
+[voice.paul]
+engine = "kokoro"
+voice = "bm_daniel"
+speed = 0.76
+
+[voice.man]
+engine = "kokoro"
+voice = "am_michael"
+speed = 0.82
+
+[voice.woman]
+engine = "kokoro"
+voice = "af_heart"
+speed = 0.82
+
+[original]
+engine = "chatterbox"
+cfg_weight = 0.3     # lower is slower and more deliberate
+exaggeration = 0.4
+
+[voice.lord]                 # the LORD speaking in the Old Testament (Ezekiel 17; Leviticus 23)
+engine = "kokoro"
+voice = "bm_george,am_fenrir"  # audition_lord voice 3, chosen by the author 2026-12-06
+speed = 0.80
+
+[voice.watcher]              # the watcher, "a holy one" (Daniel 4:13-14)
+engine = "kokoro"
+voice = "am_echo"            # audition_watcher voice 2, chosen by the author 2026-12-06
+speed = 0.84

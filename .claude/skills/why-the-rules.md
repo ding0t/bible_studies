@@ -152,3 +152,20 @@ text on the dark theme. All five became `flowchart TD` on 2026-09-06:
 **Why `about-our-datasets.md` stays at 48%.** Collapsing its two databases into one cluster reached
 952px, but erased the trust-tier separation the page exists to state and moved TWOT into the
 restricted tier, which the page's own "TWOT: one source, split across two tiers" section contradicts.
+
+## Comic video
+
+**Order by the argument, not the page.** The first voiced video of `the-treasure-and-the-pearl`
+(2026-12-04) played the echo comic one panel at a time in page order: parable, young man, parable,
+young man. The author found it "a little disjointed" and said it "did not quite distinguish what god
+gave, vs what we should treasure of the kingdom". Playing each row as a pair, with chapters for what
+the finder gives, what God gave and what you give, fixed both. In the next round the author said it "takes a little bit to understand"
+that the two columns are parallel stories, and found the "so what" of the man who sold everything against the
+one who did not under-explained: the column labels, the first pair's introduction and the contrast
+ledger answer those, and the assessment checks for them.
+
+**Measure pace in syllables.** Romans 8:32 ("He who did not spare His own Son but gave Him up for us
+all") read at an even, unhurried pace measured 230-270 words a minute in every voice tried, against
+130-190 for the study's longer-worded sentences at the same settings. Words a minute flagged the
+calmest line as the fastest.
+

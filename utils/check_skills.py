@@ -56,6 +56,7 @@ ABSENT_PATHS = {
     "docs/content/assets/lang/": "export_connector.py output, gitignored (130 MB)",
     "app/dist/worker.js": "npm run build:worker output, gitignored",
     "out/bible-text.db": "build.py output, gitignored",
+    "build/video/": "utils/build_video.py output (audio, MP4s), gitignored",
     "references/build/out/bible-text.db": "build.py output, gitignored",
     "references/open-data/macula-greek/SBLGNT/tsv/macula-greek-SBLGNT.tsv": (
         "open-data submodule content; deploy.yml checks out without submodules"

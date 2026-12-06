@@ -22,6 +22,7 @@ frontmatter in [docs/CONTENT_GUIDE.md](docs/CONTENT_GUIDE.md).
 | Make one readable: headings, grouping, placement, changing no sentence | **read-bible-study** (run last, in a different session from the drafting) |
 | Shrink one that is too long, adding nothing | **simplify-bible-study** |
 | A comic of a study's point | **one-minute-comic** |
+| A voiced video of the comic, for a group | **comic-video** (scored for engaging, clear, useful before it is recorded) |
 | A page for readers aged 8-16 | **youth-bible-study** |
 
 The four study skills answer *build it / is it true? / can it be read? / is it the right size?*

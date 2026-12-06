@@ -23,6 +23,10 @@ references/build/.venv/
 references/build/cache/
 references/build/BibleOrgSysData/
 
+# Comic videos: voice cache, soundtracks and MP4s from utils/build_video.py. Regenerable, and too
+# large to commit.
+build/video/
+
 # Superpowers scratch
 .superpowers/
 

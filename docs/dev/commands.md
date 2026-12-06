@@ -33,6 +33,12 @@ dark-mode toggle without any component change. Add a colour there, not as a hex 
 The suites are plain `node:test` files, so a single one runs directly — `node --test
 scripts/build-events.test.js`, or `node src/utils/chronology.test.js` for the `src/utils/` ones
 (each is executable on its own; that's why `npm test` mixes both invocation styles).
+It ends with the Python tests in `tests/` (`uv run --no-project --with pytest --with pytest-timeout
+python -m pytest tests/ -q --timeout=30` from the root): `tests/test_build_video.py` keeps the
+comic-video builder's checks honest. Any one test past 30 seconds fails, so the deploy gate stays
+quick; the whole file runs in under a second.
+Its BSB tests need `references/build/out/bible-text.db`, so they skip in CI, where that database is
+not built.
 
 `npm run validate` (`app/scripts/validate-content.js`, run from `app/`) is the content linter, and
 **it is not wired into CI** — the deploy workflow runs `npm test` only, so validate has to be run

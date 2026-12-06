@@ -44,3 +44,4 @@ that no longer matches practice. Read the skills through:
 | simplify-bible-study | is it the right size? | add nothing |
 | youth-bible-study | can a child follow it? | say nothing the study does not |
 | one-minute-comic | can it be told in a minute? | every bubble is the ESV or marked condensed |
+| comic-video | can a room follow it? | the narration is the study's own sentences |

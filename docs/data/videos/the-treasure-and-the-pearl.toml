@@ -1,0 +1,135 @@
+# The video of docs/data/comics/the-treasure-and-the-pearl.toml (comic-video skill; format in its script.md).
+# Built by: python3 utils/build_video.py the-treasure-and-the-pearl
+#
+# [[panel]] `say` replaces each comic bubble, in order, with BSB wording; the build checks it against the
+# BSB of the panel's ref (unbroken = quoted, in order with a gap = condensed, tagged on the ref).
+# [[beat]] is the order the video tells the story in. The comic is an echo, so its rows play as pairs
+# and its two columns are introduced first. Every chapter line, `after` line and contrast `after` line
+# is a sentence of the study (docs/content/salvation/the-treasure-and-the-pearl.md); the assessment
+# checks that. The intro signposts and the contrast rows are the video's own words, describing the
+# verses. The end question is the study's discussion question 3, the Christ question, because the
+# video's turn is from what we give to what God gave.
+
+# The recorded video on R2, uploaded by utils/video/publish.py; hooks/videos.py plays it on the study page.
+video_url = "https://media.the-way.lewy.au/videos/the-treasure-and-the-pearl.mp4"
+column_notes = ["a story Jesus told", "a man Jesus met"]
+title_speak = "The Treasure and the Pearl. Who sells everything, and who paid for the pearl?"
+point_speak = "Christ is the treasure, and the Father did not spare His Son to make Him yours. When you find Him, let everything else go with joy."
+
+[[beat]]
+kind = "title"
+
+[[beat]]
+kind = "chapter"
+title = "What the finder gives"
+line = "The one who finds Him gladly gives up everything to have Him."
+emblem = "hoard"
+
+[[beat]]
+kind = "panels"
+show = [0, 1]
+# The two columns introduced before they play: the first two lines are the video's own signposts;
+# the third is the study's sentence ("The rich young man is the merchant in reverse").
+intro = [
+  "On the left, a story Jesus told.",
+  "On the right, a real man Jesus met.",
+  "Jesus asked a real man to do what the man in the parable did.",
+]
+
+[[beat]]
+kind = "thread"
+panel = 2
+
+[[beat]]
+kind = "panels"
+show = [3, 4]
+
+# The so-what of the two men: the study's comparison table in English, then its own sentences.
+[[beat]]
+kind = "contrast"
+title = "The merchant in reverse"
+title_speak = "The rich young man is the merchant in reverse."
+rows = [
+  { cells = ["found the treasure", "was offered treasure in heaven"], speak = "One found the treasure. The other was offered treasure in heaven." },
+  { cells = ["sold all he had", "had great wealth"], speak = "One sold all he had. The other had great wealth." },
+  { cells = ["went in his joy", "went away in sorrow"], key = true, greek = [["χαρά", "chara"], ["λυπούμενος", "lypoumenos"]], speak = "One went in his joy. The other went away in sorrow." },
+]
+after = [
+  "The young man went away, as the merchant did, but he went away grieving and kept what he had.",
+  "The treasure and the following are one offer, because the treasure is Christ.",
+  "He puts the same offer to you, and He tells you what it costs before you answer.",
+]
+
+# Matthew 19:25-26, between the young man leaving and Peter speaking: who can do this? God can.
+[[beat]]
+kind = "panels"
+show = [9]
+
+[[beat]]
+kind = "panels"
+show = [5, 6]
+
+[[beat]]
+kind = "chapter"
+title = "What God gave"
+line = "Before any man finds the treasure, the Father has gone out after the lost."
+emblem = "sheep"
+
+[[beat]]
+kind = "panels"
+show = [7, 8]
+after = "So the price and the pearl are one Person. The Father gave His Son."
+
+[[beat]]
+kind = "chapter"
+title = "What you give"
+line = "Your selling is the response of someone who has seen the worth of Christ. His death is the payment."
+emblem = "load"
+
+[[beat]]
+kind = "point"
+
+[[beat]]
+kind = "end"
+question = "How does knowing what the Father gave change the way you see the pearl?"
+
+[[panel]]  # 1 Matthew 13:44
+say = ["The kingdom of heaven is like *treasure* hidden in a field. When a man found it, he hid it again."]
+
+[[panel]]  # 2 Matthew 19:21
+say = ["go, sell your possessions and give to the poor, and you will have *treasure* in heaven. Then come, follow Me."]
+
+[[panel]]  # the word thread
+words = [
+  { text = "θησαυρός", translit = "thēsauros", gloss = "treasure", lang = "el" },
+  { text = "πωλέω", translit = "pōleō", gloss = "sell", lang = "el" },
+]
+line = "together in Matthew only at 13:44 and 19:21"
+speak = "Treasure, and sell. Together in Matthew only at chapter thirteen, verse forty-four, and chapter nineteen, verse twenty-one."
+
+[[panel]]  # 3 Matthew 13:44
+say = ["and *in his joy* he went and sold all he had and bought that field."]
+
+[[panel]]  # 4 Matthew 19:22
+say = ["When the young man heard this, he *went away in sorrow*, because he had great wealth."]
+
+[[panel]]  # 5 Matthew 13:45-46
+say = ["When he found *one very precious pearl*, he went away and sold all he had and bought it."]
+
+[[panel]]  # 6 Matthew 19:27
+say = ["Look, we have *left everything* to follow You."]
+
+[[panel]]  # 7 Matthew 18:12-14
+say = ["will he not leave the ninety-nine on the hills and go out *to search for* the one that is lost?"]
+
+[[panel]]  # 8 Romans 8:32
+say = ["He who did not spare *His own Son* but gave Him up for us all"]
+
+# Panels the video adds, drawn on a comic panel's scene and cast (base = its index in the comic).
+[[extra]]  # 9: Matthew 19:25-26, on the Peter panel's street
+base = 6
+ref = "Matthew 19:25-26"
+say = [
+  { by = "twelve", text = "Who then can be saved?", at = [0.2, 0.36], w = 120 },
+  { by = "jesus", text = "With man this is impossible, but with God *all things are possible*.", at = [0.68, 0.08], w = 180 },
+]

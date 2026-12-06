@@ -1,0 +1,6 @@
+/* The comic video under a study's comic (hooks/videos.py). */
+.comic-video { margin: 1em 0 1.5em; }
+.comic-video video { width: 100%; aspect-ratio: 16 / 9; background: #f8f4ea; border-radius: 4px; }
+.comic-video figcaption { font-size: 0.8em; color: var(--md-default-fg-color--light); }
+/* A printed page cannot play it; the comic above already carries the point. */
+@media print { .comic-video { display: none; } }

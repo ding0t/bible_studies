@@ -87,6 +87,9 @@ hooks:
   # A collapsed "How this study was checked" panel from each study's state file, before its
   # References. See hooks/study_checks.py.
   - hooks/study_checks.py
+  # A study's comic video, under its comic, once docs/data/videos/<slug>.toml sets video_url.
+  # See hooks/videos.py.
+  - hooks/videos.py
   # llms.txt, a markdown copy of every page, and the FAQ's list of questions the studies answer,
   # for AI assistants a reader points at the site. See hooks/llms.py.
   - hooks/llms.py
@@ -533,6 +536,7 @@ extra_css:
   - assets/stylesheets/tools.css
   - assets/stylesheets/popups.css
   - assets/stylesheets/new-pages.css
+  - assets/stylesheets/videos.css
   # Collapses Blog and About in the sidebar until the reader is inside one.
   - assets/stylesheets/nav.css
   - assets/stylesheets/video-embed.css
