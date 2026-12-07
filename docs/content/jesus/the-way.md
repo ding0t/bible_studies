@@ -5,9 +5,9 @@ description: "A New Testament concordance study of 'the way' (hodos): its Old Te
 tags: ["method/word-study", "christology", "acts", "john", "old-testament", "lang/greek", "lang/hebrew"]
 draft: false
 primary_passage: "John 14:6; Acts 9:2"
-bible_references: ["Isaiah 40:3", "Isaiah 35:8-10", "Psalm 1:1-6", "Jeremiah 6:16", "Deuteronomy 10:12-13", "Matthew 3:3", "Mark 1:2-3", "Luke 3:4-6", "John 1:23", "Matthew 7:13-14", "Matthew 21:32", "Luke 1:76-79", "John 13:36-14:14", "Hebrews 3:10", "Hebrews 9:8", "Hebrews 10:19-20", "Acts 4:12", "Acts 9:1-2", "Acts 11:19-26", "Acts 16:17", "Acts 18:24-26", "Acts 19:9", "Acts 19:23", "Acts 22:4", "Acts 24:5", "Acts 24:14", "Acts 24:22", "Acts 26:28", "Acts 28:22", "1 Peter 4:16", "Romans 3:16-17", "Romans 11:33", "1 Corinthians 4:17", "1 Corinthians 12:31", "2 Peter 2:2", "2 Peter 2:15", "2 Peter 2:21", "Jude 1:11", "James 1:8", "James 5:20"]
+bible_references: ["Isaiah 40:3", "Isaiah 35:8-10", "Psalm 1:1-6", "Jeremiah 6:16", "Deuteronomy 10:12-13", "Psalm 86:11", "Psalm 16:11", "Matthew 3:3", "Mark 1:2-3", "Luke 3:4-6", "John 1:23", "Matthew 7:13-14", "Matthew 21:32", "Luke 1:76-79", "John 13:36-14:14", "John 9:5", "John 11:25", "Acts 2:28", "Hebrews 3:10", "Hebrews 9:8", "Hebrews 10:19-20", "Acts 4:12", "Acts 9:1-2", "Acts 11:19-26", "Acts 16:17", "Acts 18:24-26", "Acts 19:9", "Acts 19:23", "Acts 22:4", "Acts 24:5", "Acts 24:14", "Acts 24:22", "Acts 26:28", "Acts 28:22", "1 Peter 4:16", "Romans 3:16-17", "Romans 11:33", "1 Corinthians 4:17", "1 Corinthians 12:31", "2 Peter 2:2", "2 Peter 2:15", "2 Peter 2:21", "Jude 1:11", "James 1:8", "James 5:20"]
 date_created: 2026-08-02
-date_modified: 2026-11-15
+date_modified: 2026-12-07
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -88,7 +88,7 @@ His blood gives. In Jesus' name. Amen.
 - [How this study is scoped](#before-christian-how-this-study-is-scoped). The figurative third of *hodos*'s uses, and the settings of John 14 and Acts.
 - [The Hebrew and Greek word](#the-hebrew-and-greek-word-derek-and-hodos). *Derek* and *hodos*, and three Old Testament uses of "way".
 - [Isaiah's forerunner text](#prepare-the-way-of-the-lord-isaiahs-forerunner-text). Isaiah 40:3 in all four Gospels, Isaiah 35:8's highway, and Zechariah's song.
-- [Jesus as the Way](#i-am-the-way-and-the-truth-and-the-life-jesus-as-the-way). John 14:6 in three parts: the way as destination, the curtain that barred access, and a personal exclusivity.
+- [Jesus as the Way](#i-am-the-way-and-the-truth-and-the-life-jesus-as-the-way). John 14:6 in six parts: the article in the "I am" sayings, way, truth and life in the Psalms, how the three nouns relate, the way as destination, the curtain that barred access, and a personal exclusivity.
 - [Walking in the way](#walking-in-the-way-the-moral-life-idiom-across-the-epistles). The moral-life idiom in Acts and the epistles: a way taught or lost, corrupted, revealing character, and God's own ways.
 - [The name before "Christian"](#any-who-belonged-to-the-way-the-name-before-christian). The six uses in Acts, Qumran's parallel, the accusers' "sect", and where "Christian" came from.
 - [A translation note](#a-translation-note-isaiahs-way-in-capital-letters). Why Isaiah 35:8 has a capital "Way" in the ESV and WEB.
@@ -199,7 +199,65 @@ is the incarnation. So when you come to Jesus, you meet the God Isaiah said was 
 
 Jesus's answer to Thomas repeats the definite article before each of the three predicate nouns:
 **ἐγώ εἰμι ἡ ὁδὸς καὶ ἡ ἀλήθεια καὶ ἡ ζωή**. "I am *the* way, and *the* truth, and *the* life."
-The grammar makes an exclusivity claim before the following sentence states one outright.
+The article marks each noun as one of a kind, and the next sentence makes the claim exclusive in
+words.
+
+### The article in John's "I am" sayings
+
+**The article can mark a noun as the only one of its kind.** The unfoldingWord *Greek Grammar*
+calls this the monadic use, with "the way of God" (Acts 18:26) as its example. It notes that the
+line between this and the *par excellence* use, "in a class by itself", is debated.[^ugg-article]
+All seven of John's well-known "I am" sayings carry the article. The table gives each where it
+first appears:
+
+| Reference | Greek (NA28) | ESV |
+|---|---|---|
+| John 6:35 | ἐγώ εἰμι **ὁ** ἄρτος τῆς ζωῆς | I am the bread of life |
+| John 8:12 | ἐγώ εἰμι **τὸ** φῶς τοῦ κόσμου | I am the light of the world |
+| John 10:7 | ἐγώ εἰμι **ἡ** θύρα τῶν προβάτων | I am the door of the sheep |
+| John 10:11 | ἐγώ εἰμι **ὁ** ποιμὴν **ὁ** καλός | I am the good shepherd |
+| John 11:25 | ἐγώ εἰμι **ἡ** ἀνάστασις καὶ **ἡ** ζωή | I am the resurrection and the life |
+| John 14:6 | ἐγώ εἰμι **ἡ** ὁδὸς καὶ **ἡ** ἀλήθεια καὶ **ἡ** ζωή | I am the way, and the truth, and the life |
+| John 15:1 | ἐγώ εἰμι **ἡ** ἄμπελος **ἡ** ἀληθινή | I am the true vine |
+
+John 14:6 is the sixth, and the only one with three nouns. The article is a tendency, and John can
+make the same claim without it. "I am the light of the world" (John 9:5, ESV) is φῶς εἰμι τοῦ
+κόσμου, with no article: the claim of John 8:12 again. So the article supports the claim, and the
+words themselves carry it.
+
+### Way, truth and life in the Psalms
+
+**The three words meet in the Psalms.** David prays, "Teach me your way, O LORD, that I may walk
+in your truth" (Psalm 86:11, ESV). The Hebrew asks the LORD (<span dir="rtl">יהוה</span>, *YHWH*)
+for His *derek* and His <span dir="rtl">אֱמֶת</span> (*emet*, H571; "EH-met"), His faithfulness,
+what is firm. The Septuagint renders both with the Greek words of John 14:6: ἐν τῇ ὁδῷ σου ... ἐν
+τῇ ἀληθείᾳ σου, "in your way ... in your truth" (Psalm 85:11 LXX). Psalm 16:11 supplies the third:
+"You make known to me the path of life" (ESV). The Septuagint has ὁδοὺς ζωῆς, "ways of life"
+(Psalm 15:11 LXX), and Peter quotes that line of the risen Jesus (Acts 2:28). John quotes neither
+psalm in chapter 14, so hold the link as a possible echo.
+
+A believer who prayed the Greek Psalter had asked God to lead him in His way and His truth, and
+had praised Him for making known the ways of life. In the Upper Room Jesus says "I am" all three.
+This shows that God reveals Himself in a person: His way, His truth and the life He makes known
+are given in His Son Jesus. So when you pray "Teach me your way, O LORD," the answer is someone
+you can know.
+
+### How the three nouns relate
+
+**How the three nouns relate is contested.** One reading makes "the way" the claim, and truth and
+life say why He is the way. Thomas asked about a route (John 14:5). The sentence after the three
+nouns is about a route too: "No one comes to the Father except through me." The *NIV Biblical
+Theology Study Bible* reads the verse this way: Jesus is the way to God "because Jesus so mediates
+God's truth and God's life."[^nivbtsb-john14]
+
+A second reading gives the three nouns equal weight. Each carries its own article. John has
+already given two of them claims of their own: the Word is "full of grace and truth" (John 1:14,
+ESV), and "I am the resurrection and the life" (John 11:25, ESV). The *ESV Study Bible* treats the
+three in turn without ranking them, with Old Testament background for each.[^esvsb-john14]
+
+The context leans to the first reading, because Thomas's question and Jesus's closing sentence are
+both about the road. Both readings say the same of Jesus: He is all three, and none of them is
+found apart from Him.
 
 ### The way as destination
 
@@ -432,12 +490,22 @@ following Jesus a road under a believer's feet. Paul's "still more excellent way
   parallel at Acts 9:2 and John 14:6, the "political nickname" reading of Χριστιανός at Acts 11:26,
   and the new-exodus background to Matthew 3:3's quotation of Isaiah 40:3.
 - ***NIV Biblical Theology Study Bible*** (Zondervan, 2018), gen. ed. D. A. Carson — the outsider origin of "Christian" at Acts 11:26 and noted Luke's own preference for
-  "the Way," "disciples," and "believers" over that label throughout Acts.
+  "the Way," "disciples," and "believers" over that label throughout Acts, and the reading of John
+  14:6 that makes "the way" the main claim, with truth and life as its grounds.
+- **unfoldingWord *Greek Grammar*** (CC BY-SA 4.0), queried via this repo's `bible-text.db` — the
+  article "Determiner article", for the monadic use of the article behind John 14:6.
+- **Brenton's Septuagint** (Greek text, public domain), queried via this repo's `bible-text.db` —
+  Psalm 85:11 and 15:11 LXX (English Psalm 86:11 and 16:11), for *hodos*, *alētheia* and *zōē* in
+  the Greek Psalter.
+- **NA28** (Deutsche Bibelgesellschaft) — the Greek of the seven "I am" sayings and John 9:5,
+  quoted briefly.
 - Related study on this site: [Jesus, Priest in the Order of Melchizedek](melchizedek-priesthood.md)
   — traces the same tabernacle-curtain access problem this study's Hebrews 10:19-20 section touches,
   in full.
 
 [^esvsb-john14]: *ESV Study Bible*, note on John 14:6.
+[^ugg-article]: unfoldingWord *Greek Grammar*, "Determiner article", the monadic and *par excellence* uses (CC BY-SA 4.0).
+[^nivbtsb-john14]: *NIV Biblical Theology Study Bible*, note on John 14:6.
 [^nkjvcbsb-john14]: *NKJV Cultural Backgrounds Study Bible*, note on John 14:6.
 [^nkjvcbsb-acts9]: *NKJV Cultural Backgrounds Study Bible*, note on Acts 9:2.
 [^esvsb-acts11]: *ESV Study Bible*, note on Acts 11:26.

@@ -26,6 +26,7 @@ draft: false
 - [The Appointed Times](../../feasts/feasts.md) — 2:1
 - [The Lord's Supper: Do This in Remembrance of Me](../../feasts/lords-supper.md) — 2:42-46
 - [The Names of the Holy Spirit](../../holy-spirit/names-of-the-holy-spirit.md) — 2:33
+- [The Way](../../jesus/the-way.md) — 2:28
 - [Three Days and Three Nights](../../jesus/three-days-and-three-nights.md) — 2:27
 - [True Worship](../../christian-life/true-worship.md) — 2:42
 - [Unleavened Bread: A New Lump](../../feasts/unleavened-bread.md) — 2:27

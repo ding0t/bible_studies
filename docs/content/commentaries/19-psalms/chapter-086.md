@@ -13,4 +13,5 @@ draft: false
 ## Studies referencing this chapter
 
 - [The New Jerusalem](../../last-things/new-jerusalem.md) — 86:9
+- [The Way](../../jesus/the-way.md) — 86:11
 <!-- commentary-index:auto-end -->
