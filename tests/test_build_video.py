@@ -76,7 +76,8 @@ def test_every_video_script_matches_its_comic():
         if path.stem != "voices":
             comic, _, checked, _ = bv.prepare(path.stem)
             spoken = [b for p in comic["panel"] for b in p.get("say", []) if b.get("style") != "fire"]
-            assert len(checked) == len(spoken), path.name
+            # A lines card's English is checked too, though shown and never spoken.
+            assert len([c for c in checked if c["panel"] != "lines"]) == len(spoken), path.name
 
 
 def test_a_missing_panel_entry_stops_the_build(tmp_path, monkeypatch):
@@ -98,6 +99,27 @@ def test_a_panel_shown_twice_stops_the_build(tmp_path, monkeypatch):
     write_script(tmp_path, monkeypatch, SCRIPT.replace("show = [3, 4]", 'show = [3, 4]\n\n[[beat]]\nkind = "panels"\nshow = [3]'))
     with pytest.raises(SystemExit, match=r"\[3\] shown in more than one beat"):
         bv.prepare(SLUG)
+
+
+BLESSING = "the-priestly-blessing"
+BLESSING_SCRIPT = (bv.SRC / f"{BLESSING}.toml").read_text(encoding="utf-8")
+
+
+@needs_bsb
+def test_a_contrast_on_a_comic_without_headers_needs_its_own_columns(tmp_path, monkeypatch):
+    (tmp_path / f"{BLESSING}.toml").write_text(BLESSING_SCRIPT.replace('columns = ["The blessing", "Jude"]\n', ""), encoding="utf-8")
+    monkeypatch.setattr(bv, "SRC", tmp_path)
+    with pytest.raises(SystemExit, match="needs `columns`"):
+        bv.prepare(BLESSING)
+
+
+@needs_bsb
+def test_the_english_under_original_lines_is_held_to_the_bsb(tmp_path, monkeypatch):
+    (tmp_path / f"{BLESSING}.toml").write_text(BLESSING_SCRIPT.replace("bless you and keep you\" }", "bless you and guard you\" }"),
+                                              encoding="utf-8")
+    monkeypatch.setattr(bv, "SRC", tmp_path)
+    with pytest.raises(SystemExit, match="not BSB wording"):
+        bv.prepare(BLESSING)
 
 
 # ---- the layers ------------------------------------------------------------------------------------------------

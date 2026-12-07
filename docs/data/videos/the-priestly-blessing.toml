@@ -1,0 +1,159 @@
+# The video of docs/data/comics/the-priestly-blessing.toml (comic-video skill; format in its script.md).
+# Built by: python3 utils/build_video.py the-priestly-blessing
+#
+# [[panel]] `say` replaces each comic bubble, in order, with BSB wording; the build checks it against the
+# BSB of the panel's ref. [[beat]] is the order the video tells it in, which follows the study's argument:
+#   1. God's own words: the priest speaks the blessing (panel 1), then the three Hebrew lines one at a
+#      time, so the ear hears them grow (the study's "A poem in three lines"), then Zechariah, who could
+#      not speak (panel 2).
+#   2. The Priest who blesses: Bethany and the ascension as a pair (panels 3-4), "while He was blessing".
+#   3. Keep you: Jude's greeting and doxology set against the Greek blessing, row by row, the verdict
+#      marked "likely" as the study marks it.
+#   4. His face: Revelation 22:4 (panel 5), then the point and the question.
+# Chapter lines, `after` lines, the lines card's sentences and the ledger's title and `after` lines are
+# sentences of the study (docs/content/israel-and-church/the-priestly-blessing.md); the assessment checks
+# that. The ledger rows are the video's own words, describing the verses. The Hebrew is spoken with the
+# Name read Adonai, as the study says it is read; the card shows יְהוָה. The question is the study's
+# discussion question 4, the Christ question, because the video's centre is Jesus blessing as He went.
+#
+# The Hebrew lines: Chatterbox's Hebrew takes vary, and unpointed text came out garbled, so each pointed
+# line was generated several times and the take Whisper (large-v3-turbo) transcribed as the right words
+# was copied into build/video/cache under the name the build gives that line (2026-12-06). A clean cache
+# makes fresh takes: listen to the three lines again before recording.
+# Voices new here (priest, luke, john, jude in voices.toml) were approved by the author on the
+# soundtrack, 2026-12-07.
+
+# The recorded video on R2, uploaded by utils/video/publish.py; hooks/videos.py plays it on the study page.
+video_url = "https://media.the-way.lewy.au/videos/the-priestly-blessing.mp4"
+title_speak = "The Blessing He Was Still Giving. What did the priests' blessing ask God for, and who gives it now?"
+point_speak = "God told the priests to bless His people with His name. Jesus lifted His hands and blessed His own, and He was still blessing them when He was taken up. So you live under that blessing until you see His face."
+
+[[beat]]
+kind = "title"
+
+[[beat]]
+kind = "chapter"
+title = "God's own words"
+line = "God gave Israel's priests His own words so that He could put His name on His people and turn His face toward them."
+emblem = "tablets"
+
+[[beat]]
+kind = "panels"
+show = [0]
+
+# The blessing's third line, then the LORD's own word on what it does (Numbers 6:26-27).
+[[beat]]
+kind = "panels"
+show = [5]
+after = "The poem is the act of putting the name on them."
+
+# The blessing in Hebrew, line by line: three words, five, seven, and the Name second in every line.
+[[beat]]
+kind = "lines"
+title = "Three lines that grow"
+ref = "Numbers 6:24-26"
+highlight = ["יְהוָה"]
+note = "Hebrew read with its modern pronunciation. The name in gold, YHWH, is read Adonai, as Jewish readers say it."
+lines = [
+  { label = "Line 1 · 3 words", lang = "he", text = "יְבָרֶכְךָ יְהוָה וְיִשְׁמְרֶךָ", speak = "יְבָרֶכְךָ אֲדֹנָי וְיִשְׁמְרֶךָ", translit = "ye-va-re-khe-KHA a-do-NAI ve-yish-me-RE-kha", english = "May the LORD bless you and keep you" },
+  { label = "Line 2 · 5 words", lang = "he", text = "יָאֵר יְהוָה פָּנָיו אֵלֶיךָ וִיחֻנֶּךָּ", speak = "יָאֵר אֲדֹנָי פָּנָיו אֵלֶיךָ וִיחֻנֶּךָּ", translit = "ya-ER a-do-NAI pa-NAV e-LE-kha vi-khu-NE-ka", english = "may the LORD cause His face to shine upon you and be gracious to you" },
+  { label = "Line 3 · 7 words", lang = "he", text = "יִשָּׂא יְהוָה פָּנָיו אֵלֶיךָ וְיָשֵׂם לְךָ שָׁלוֹם", speak = "יִשָּׂא אֲדֹנָי פָּנָיו אֵלֶיךָ וְיָשֵׂם לְךָ שָׁלוֹם", translit = "yis-SA a-do-NAI pa-NAV e-LE-kha ve-ya-SEM le-KHA sha-LOM", english = "may the LORD lift up His countenance toward you and give you peace" },
+]
+after = [
+  "Three words, then five, then seven: fifteen in all.",
+  "As the lines lengthen, the blessing comes nearer.",
+]
+
+[[beat]]
+kind = "panels"
+show = [1]
+after = "Luke's first scene ends with a priest at the moment of blessing, and no words."
+
+[[beat]]
+kind = "chapter"
+title = "The Priest who blesses"
+line = "He left the earth in the middle of a blessing."
+emblem = "cloud"
+
+[[beat]]
+kind = "panels"
+show = [2, 3]
+after = "The blessing was still being given when He was taken up."
+
+[[beat]]
+kind = "chapter"
+title = "Keep you"
+line = "Jude's greeting and doxology echo the priestly blessing in the form his readers knew it, the Greek Old Testament."
+emblem = "crown"
+
+# The Greek blessing (Numbers 6:24-26, LXX) beside Jude 2 and 24, the verb Jude changes to in red.
+# Jude's doxology, on the scene it promises: standing before His glory.
+[[beat]]
+kind = "panels"
+show = [6]
+
+[[beat]]
+kind = "contrast"
+title = "The blessing in Jude"
+title_speak = "Jude's blessings likely echo the priestly blessing."
+columns = ["The blessing", "Jude"]
+notes = ["Numbers 6, in Greek", "Jude 2 and 24"]
+rows = [
+  { cells = ["may He have mercy on you", "mercy"], greek = [["ἐλεήσαι σε", "eleēsai se"], ["ἔλεος", "eleos"]], speak = "May He have mercy on you. Jude: mercy." },
+  { cells = ["may He give you peace", "peace"], greek = [["δῴη σοι εἰρήνην", "dōē soi eirēnēn"], ["εἰρήνη", "eirēnē"]], speak = "May He give you peace. Jude: peace." },
+  { cells = ["may He keep you", "able to keep you"], key = true, greek = [["φυλάξαι σε", "phylaxai se"], ["φυλάξαι ὑμᾶς", "phylaxai hymas"]], speak = "May He keep you. Jude: able to keep you." },
+  { cells = ["His face toward you", "before His glory"], speak = "His face toward you. Jude: before His glory." },
+]
+after = [
+  "At the doxology he changes to the blessing's verb.",
+  "Jude says you will stand in front of it.",
+]
+
+[[beat]]
+kind = "chapter"
+title = "His face"
+line = "The blessing's two promises, the face and the name, are given in full."
+emblem = "throne"
+emblem_scale = 2.4
+
+[[beat]]
+kind = "panels"
+show = [4]
+
+[[beat]]
+kind = "point"
+
+[[beat]]
+kind = "end"
+question = "Jesus left His disciples \"while he blessed them\" (Luke 24:51, ESV). How does it change your week to know that He left in the middle of a blessing?"
+
+[[panel]]  # 0 Numbers 6:23-25
+say = ["May the LORD bless you and keep you; may the LORD cause *His face* to shine upon you"]
+
+[[panel]]  # 1 Luke 1:21-22
+say = ["When he came out and was *unable to speak* to them,"]
+
+[[panel]]  # 2 Luke 24:50
+say = ["He lifted up His hands and *blessed them.*"]
+
+[[panel]]  # 3 Luke 24:51
+say = ["*While He was blessing them,* He left them and was carried up into heaven."]
+
+[[panel]]  # 4 Revelation 22:3-4
+say = ["They will see *His face,* and His name will be on their foreheads."]
+
+# Panels the video adds, drawn on a comic panel's scene and cast (base = its index in the comic).
+[[extra]]  # 5: the blessing's third line, and the LORD's word on it, over the priest's scene
+base = 0
+ref = "Numbers 6:26-27"
+say = [
+  { by = "priest", text = "may the LORD lift up His countenance toward you and *give you peace.*", at = [0.62, 0.40], w = 215 },
+  { by = "lord", name = "the LORD", from = [0.6, -0.1], style = "voice", text = "So they shall put *My name* on the Israelites, and I will bless them.", at = [0.54, 0.05], w = 260 },
+]
+
+[[extra]]  # 6: Jude's doxology over the scene it promises
+base = 4
+ref = "Jude 1:24"
+say = [
+  { by = "jude", name = "Jude", from = [1.05, 1.0], style = "text", text = "Now to Him who is able to *keep you* from stumbling and to present you unblemished in His glorious presence, with great joy", at = [0.40, 0.05], w = 320 },
+]

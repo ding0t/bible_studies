@@ -158,8 +158,12 @@ def main(slug):
     # left to judge is each condensed line, listed for the author with the words it leaves out.
     cond = [c for c in info["checked"] if c["kind"] == "condensed"]
     bubbles = [ln for ln in said if ln["kind"] == "scripture"]
-    check("useful", "Scripture verified (BSB)", "pass" if len(info["checked"]) == len(bubbles) else "fail",
-          f"{len(info['checked'])} of {len(bubbles)} spoken Scripture lines checked; {len(cond)} condensed, listed below")
+    # A lines card's English is Scripture shown under the original, checked like a bubble but never spoken.
+    spoken_checks = [c for c in info["checked"] if c["panel"] != "lines"]
+    shown = len(info["checked"]) - len(spoken_checks)
+    check("useful", "Scripture verified (BSB)", "pass" if len(spoken_checks) == len(bubbles) else "fail",
+          f"{len(spoken_checks)} of {len(bubbles)} spoken Scripture lines checked"
+          + (f", and {shown} shown under the original language" if shown else "") + f"; {len(cond)} condensed, listed below")
 
     own, carried = [], []
     for ln in said:

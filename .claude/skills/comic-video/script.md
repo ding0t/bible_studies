@@ -34,7 +34,8 @@ build stops on a mismatch rather than speak the ESV unchecked. Each panel is sho
 | `chapter` | `title` (two to four words), `line` (a sentence of the study), `emblem` (a prop in `utils/lib/comic.py` `PROPS`: `hoard`, `sheep`, `load`, ...), and `emblem_scale` (default 5.5) for a tall prop that would run off the top, such as `cedar` at 3.2 |
 | `panels` | `show` (one panel index, or two for a pair; indices count the comic's panels from 0, thread included); `intro` (first pair only: one signpost per column, then the study's sentence that joins them); `after` (a study sentence shown and spoken below the panels) |
 | `thread` | `panel`: the thread's index |
-| `contrast` | `title`, `title_speak` (the study's sentence the title shortens); `rows`: `{ cells = [left, right], speak, key?, greek? = [[word, translit], [word, translit]] }`, `key = true` reddening the row the comparison turns on; `after`: the study's sentences, the last landing on "you" |
+| `contrast` | `title`, `title_speak` (the study's sentence the title shortens); `rows`: `{ cells = [left, right], speak, key?, greek? = [[word, translit], [word, translit]] }`, `key = true` reddening the row the comparison turns on; `after`: the study's sentences, the last landing on "you". On a comic with no `headers`, `columns` (a label for each side) and `notes` (a line under each) name the two sides |
+| `lines` | Whole lines in Hebrew or Greek, one at a time, for a poem's shape: `title`, `ref` (the BSB the English is checked against), `lines`: `{ label, lang, text, translit, english, speak? }` (`speak` is what the voice reads when it differs from what is shown: יְהוָה is read אֲדֹנָי), `highlight` (words drawn gold), `after` (the study's sentences on what the shape does), `note` (how the language is pronounced) |
 | `point` | none |
 | `end` | `question` (verbatim from the study's Discussion questions), `hold` (seconds the card stays after the question, default 6) |
 

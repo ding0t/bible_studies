@@ -33,12 +33,12 @@ caption = "God gives Aaron and his sons, Israel's priests, His own words to spea
 caption_w = 300
 shows = "a priest in white linen with both hands lifted over a small crowd of Israelites"
 cast = [
-  { who = "priest", id = "p", name = "a priest", x = 0.24, face = "right", pose = "praise" },
+  { who = "priest", id = "priest", name = "a priest", x = 0.24, face = "right", pose = "praise" },
   { who = "man", id = "m", name = "an Israelite", x = 0.70, face = "left", pose = "fold", tone = 1, s = 0.75 },
   { who = "woman", id = "w", name = "an Israelite", x = 0.86, face = "left", pose = "fold", tone = 2, s = 0.75 },
 ]
 say = [
-  { by = "p", text = "The LORD bless you and keep you; the LORD make *his face* to shine upon you", source = "esv", at = [0.62, 0.31], w = 215 },
+  { by = "priest", text = "The LORD bless you and keep you; the LORD make *his face* to shine upon you", source = "esv", at = [0.62, 0.31], w = 215 },
 ]
 
 [[panel]]
@@ -87,7 +87,7 @@ cast = [
   { who = "disciple", id = "d", name = "the disciples", n = 3, x = 0.68, x2 = 0.92, face = "left", pose = ["look_up", "look_up", "praise"], s = 0.9 },
 ]
 say = [
-  { by = "luke", name = "Luke", from = [1.05, 1.0], style = "text", text = "*While he blessed them,* he parted from them and was carried up into heaven.", source = "esv", at = [0.23, 0.53], w = 150 },
+  { by = "luke", name = "Luke", from = [1.05, 1.0], style = "text", text = "*While he blessed them,* he parted from them and was carried up into heaven.", source = "esv", at = [0.27, 0.46], w = 150 },
 ]
 
 [[panel]]
@@ -106,5 +106,5 @@ cast = [
   { who = "robed", id = "servants", name = "His servants", n = 4, x = 0.12, x2 = 0.52, face = "right", pose = ["praise", "look_up", "praise", "look_up"], s = 0.8 },
 ]
 say = [
-  { by = "revelation", name = "Revelation", from = [1.05, 1.0], style = "text", text = "They will see *his face,* and his name will be on their foreheads.", source = "esv", at = [0.36, 0.27], w = 240 },
+  { by = "john", name = "Revelation", from = [1.05, 1.0], style = "text", text = "They will see *his face,* and his name will be on their foreheads.", source = "esv", at = [0.36, 0.27], w = 240 },
 ]

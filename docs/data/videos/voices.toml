@@ -60,3 +60,24 @@ speed = 0.80
 engine = "kokoro"
 voice = "am_echo"            # audition_watcher voice 2, chosen by the author 2026-12-06
 speed = 0.84
+
+# For the-priestly-blessing: each an unused voice, approved by the author on its soundtrack, 2026-12-07.
+[voice.priest]               # a priest of Aaron's line speaking the blessing (Numbers 6:24-25)
+engine = "kokoro"
+voice = "am_liam"
+speed = 0.80
+
+[voice.luke]                 # Luke's own narration, in a text box (Luke 1; 24)
+engine = "kokoro"
+voice = "bm_fable"
+speed = 0.82
+
+[voice.john]                 # John, writing Revelation (Revelation 22:4)
+engine = "kokoro"
+voice = "am_adam"
+speed = 0.82
+
+[voice.jude]                 # Jude, in a text box (Jude 1:24)
+engine = "kokoro"
+voice = "bm_daniel,am_liam"
+speed = 0.80

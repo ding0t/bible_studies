@@ -372,13 +372,16 @@ class Film:
         fw, fh = self.fw, self.fh
         cid = f"c{n}"
         cols = [fw * 0.28, fw * 0.72]
+        # An echo comic's columns are its headers; any other comic names the two sides on the beat.
+        labels = b.get("columns") or self.headers
+        notes = b.get("notes") or self.script["column_notes"]
         svg = self.layer(f"{cid}_t", larkin.text(fw / 2, 104, b["title"], 56, "middle", "bold"), "step")
         steps = [{"pop": f"{cid}_t", "say": self.say("narrator", b["title_speak"], "narration", shown=b["title"])}]
         for col, cx in enumerate(cols):
-            label = self.headers[col].upper()
+            label = labels[col].upper()
             svg += (f'<g transform="translate({cx:.1f} 150) scale(1.7)">'
                     + "".join(larkin.banner(0, 0, len(label) * 9.8 + 44, label, fill=lib.INK, size=12)) + "</g>")
-            svg += larkin.text(cx, 226, self.script["column_notes"][col], 28, "middle", italic=True, fill=lib.MUTED)
+            svg += larkin.text(cx, 226, notes[col], 28, "middle", italic=True, fill=lib.MUTED)
         svg += (f'<line x1="{fw / 2}" y1="160" x2="{fw / 2}" y2="{290 + 112 * len(b["rows"])}" stroke="{lib.GOLD_EDGE}" '
                 f'stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>')
         for r, row in enumerate(b["rows"]):
@@ -400,6 +403,37 @@ class Film:
             svg += self.layer(f"{cid}_a{j}", g, "step")
             steps.append({"pop": f"{cid}_a{j}", "say": self.say("narrator", txt, "narration")})
         self.cards.append({"id": cid, "svg": svg, "steps": steps, "min_text": 28})
+
+    def lines(self, n, b):
+        """Whole lines in the original language, one at a time, so the ear hears a poem's shape: each
+        line read aloud with its transliteration and the BSB beneath, then the study's sentences on what
+        the shape does. `highlight` words are drawn in gold wherever they fall (the Name, in Numbers 6)."""
+        fw, fh = self.fw, self.fh
+        cid = f"l{n}"
+        hi = set(b.get("highlight", []))
+        svg = self.layer(f"{cid}_t", larkin.text(fw / 2, 96, b["title"], 52, "middle", "bold"), "step")
+        steps = [{"pop": f"{cid}_t", "hold": 0.6}]
+        right, gap = fw - 150, (fh - 400) / len(b["lines"])
+        for i, ln in enumerate(b["lines"]):
+            y = 210 + gap * i
+            words_ = "".join(f'<tspan fill="{lib.GOLD_EDGE if w in hi else lib.INK}">{larkin.esc(w)} </tspan>'
+                             for w in ln["text"].split())
+            # No bold and a font that carries the vowel points: synthetic bold misplaces niqqud.
+            g = (f'<text x="{right:.1f}" y="{y:.1f}" font-size="74" text-anchor="end" '
+                 f'font-family="\'Times New Roman\', \'Arial Hebrew\', serif">{words_}</text>'
+                 + larkin.text(right, y + 52, ln["translit"], 32, "end", italic=True, fill=lib.MUTED)
+                 + larkin.text(right, y + 96, f'“{ln["english"]}”', 32, "end")
+                 + larkin.text(150, y - 8, ln["label"], 30, "start", "bold", fill=lib.MUTED))
+            svg += self.layer(f"{cid}_{i}", g, "step")
+            steps.append({"pop": f"{cid}_{i}", "say": self.say("narrator", ln.get("speak", ln["text"]), "original", lang=ln["lang"],
+                                                               shown=f'{ln["text"]} ({ln["translit"]}), “{ln["english"]}”')})
+        y = 210 + gap * len(b["lines"]) + 10
+        for j, txt in enumerate(b.get("after", [])):
+            svg += self.layer(f"{cid}_a{j}", larkin.text(fw / 2, y + 54 * j, txt, 36, "middle", "bold" if j == len(b["after"]) - 1 else None,
+                                                         italic=j < len(b["after"]) - 1), "step")
+            steps.append({"pop": f"{cid}_a{j}", "say": self.say("narrator", txt, "narration")})
+        svg += larkin.text(fw / 2, fh - 36, b["note"], 26, "middle", italic=True, fill=lib.MUTED)
+        self.cards.append({"id": cid, "svg": svg, "steps": steps, "min_text": 26})
 
     def point(self, n, b):
         fw, fh = self.fw, self.fh
@@ -539,6 +573,16 @@ def prepare(slug):
         extra_base.append(ex["base"])
 
     beats = script["beat"]
+    for n, b in enumerate(beats):
+        if b["kind"] == "contrast" and not (b.get("columns") or comic.get("headers")):
+            raise SystemExit(f"beat {n}: a contrast card on a comic with no headers needs `columns` and `notes`, "
+                             "a label and a note for each side")
+        if b["kind"] == "lines":
+            for ln in b["lines"]:
+                if ln["lang"] not in ("he", "el"):
+                    raise SystemExit(f"beat {n}: lang {ln['lang']!r}; the original-language voice speaks 'he' or 'el'")
+            # The English under each line is Scripture on screen, so it is held to the BSB like a bubble.
+            verify("lines", {"ref": b["ref"]}, [{"text": ln["english"]} for ln in b["lines"]])
     shown = [k for b in beats for k in b.get("show", []) + ([b["panel"]] if b["kind"] == "thread" else [])]
     twice = sorted({k for k in shown if shown.count(k) > 1})
     if twice:
