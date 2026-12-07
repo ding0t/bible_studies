@@ -12,5 +12,6 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 13:14
 - [The Names of the Holy Spirit](../../holy-spirit/names-of-the-holy-spirit.md) — 13:14
 <!-- commentary-index:auto-end -->

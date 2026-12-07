@@ -13,4 +13,5 @@ draft: false
 ## Studies referencing this chapter
 
 - [The Ark of the Covenant](../../jesus/the-heavenly-pattern/ark.md) — 7:89
+- [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 7:1
 <!-- commentary-index:auto-end -->

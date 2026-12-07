@@ -21,6 +21,7 @@ draft: false
 - [The Angel of the LORD: God the Son Before Bethlehem](../../jesus/the-angel-of-the-lord.md) — 1:11
 - [The Bright Morning Star: How Scripture Uses 'Star'](../../jesus/the-bright-morning-star.md) — 1:78-79
 - [The Golden Altar of Incense](../../jesus/the-heavenly-pattern/incense-altar.md) — 1:8-13
+- [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 1:8-22
 - [The Names of Jesus](../../jesus/names-of-jesus.md) — 1:31-33
 - [The Two Witnesses](../../last-things/two-witnesses.md) — 1:17
 - [The Way](../../jesus/the-way.md) — 1:76-79

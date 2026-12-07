@@ -27,6 +27,7 @@ draft: false
 - [The Day of Atonement: Once a Year, Once for All](../../feasts/day-of-atonement.md) — 11:25-27
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 11:6
 - [The Kinsman Redeemer: Boaz, Ruth, and the Right to Buy Back](../../jesus/kinsman-redeemer.md) — 11:26
+- [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 11:29
 - [The Tribulation: Daniel's Seventieth Week, Year by Year](../../last-things/tribulation.md) — 11:25-26
 - [The Way](../../jesus/the-way.md) — 11:33
 - [The Wife of the Lamb](../../israel-and-church/wife-of-the-lamb.md) — 11:26

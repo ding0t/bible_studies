@@ -5,7 +5,7 @@ description: "A course in reading the Hebrew Bible, taken in order: the 22 lette
 tags: ["lang/hebrew", "learning"]
 draft: false
 date_created: 2026-10-17
-date_modified: 2026-10-19
+date_modified: 2026-12-07
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -37,7 +37,9 @@ below builds on the one before, so take them in order.
    writing them, including the names of God in all three.
 5. **[Read Your First Verse: the Shema](the-shema.md).** Deuteronomy 6:4, six words, letter by
    letter: the verse Jesus called the most important.
-6. **[Aleph with Beth](aleph-with-beth.md).** The free video course this site recommends for going
+6. **[Read the Priestly Blessing](read-the-priestly-blessing.md).** Numbers 6:24-26, fifteen words
+   in three growing lines, and only three letters you have not met in the Shema.
+7. **[Aleph with Beth](aleph-with-beth.md).** The free video course this site recommends for going
    on to read whole passages.
 
 Alongside these, the [Memory Verse Cards](../resources/memory-verses.md) print verses such as

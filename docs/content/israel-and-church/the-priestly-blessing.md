@@ -4,11 +4,11 @@ category: "theology"
 description: "Numbers 6:22-27 read as the Hebrew poem it is: three lines of three, five and seven words, the name of the LORD set on Israel three times, and a blessing that lands on peace. Traced through the Psalms, Luke's Gospel and Jude, and what it means for Israel, the Church and you."
 tags: ["numbers", "jude", "luke", "psalms", "blessing", "hebrew-poetry", "priesthood", "person/aaron", "septuagint", "dispensationalism", "method/word-study", "lang/hebrew", "lang/greek"]
 questions: ["What is the priestly blessing in Numbers 6?", "Why is the Aaronic blessing written in three lines?", "Can Christians use the priestly blessing today?", "Is the blessing at the end of Jude connected to the priestly blessing?"]
-draft: true
+draft: false
 primary_passage: "Numbers 6:22-27"
 bible_references: ["Numbers 6:1-27", "Numbers 7:1", "Leviticus 9:22-24", "Deuteronomy 10:8", "Deuteronomy 10:17", "Deuteronomy 12:5", "Deuteronomy 21:5", "Deuteronomy 23:5", "Deuteronomy 28:10", "Deuteronomy 31:17", "Genesis 6:8", "Genesis 12:2-3", "Genesis 32:20", "Genesis 32:26-30", "Exodus 33:11", "Exodus 33:18-20", "Exodus 34:5-7", "Numbers 14:27", "Numbers 16:3", "Numbers 23:20", "Psalm 4:6-8", "Psalm 67:1-7", "Psalm 80:3", "Psalm 121:1-8", "Psalm 122:6", "Ezekiel 39:29", "Zechariah 12:10", "Daniel 4:1", "Luke 1:8-22", "Luke 24:50-53", "John 1:14-18", "Acts 15:14-17", "Romans 1:7", "Romans 10:1", "Romans 11:29", "Romans 12:14", "2 Corinthians 4:6", "2 Corinthians 13:14", "Ephesians 1:3", "Ephesians 2:14-18", "Hebrews 7:6-7", "Hebrews 7:14", "Hebrews 7:24-25", "1 Peter 1:2", "1 Peter 3:9", "Jude 1:1-2", "Jude 1:5", "Jude 1:11", "Jude 1:16", "Jude 1:20-25", "1 Peter 2:9", "Leviticus 26:6", "Genesis 1:22-28", "Numbers 5:1-4", "Isaiah 57:19", "Hebrews 8:5", "Revelation 3:12", "Revelation 7:3-4", "Revelation 14:1", "Revelation 21:12-14", "Revelation 22:3-4"]
 date_created: 2026-12-06
-date_modified: 2026-12-06
+date_modified: 2026-12-07
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---

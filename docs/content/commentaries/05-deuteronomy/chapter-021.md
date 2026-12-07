@@ -13,4 +13,5 @@ draft: false
 ## Studies referencing this chapter
 
 - [The King on a Donkey: The Humble Beast from Abraham to the Triumphal Entry](../../jesus/the-king-on-a-donkey.md) — 21:3
+- [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 21:5
 <!-- commentary-index:auto-end -->

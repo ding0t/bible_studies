@@ -13,4 +13,5 @@ draft: false
 ## Studies referencing this chapter
 
 - [One Taken, One Left](../../last-things/one-taken-one-left.md) — 28:26
+- [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 28:10
 <!-- commentary-index:auto-end -->

@@ -18,6 +18,7 @@ draft: false
 - [The Cups Jesus Drank](../../jesus/the-cups-jesus-drank.md) — 14:10
 - [The Golden Altar of Incense](../../jesus/the-heavenly-pattern/incense-altar.md) — 14:18
 - [The Harlot and the Bride](../../last-things/the-harlot-and-the-bride.md) — 14:1
+- [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 14:1
 - [The Restrainer](../../last-things/the-restrainer.md) — 14:6
 - [The Tribulation: Daniel's Seventieth Week, Year by Year](../../last-things/tribulation.md) — 14:1-7
 - [Those Who Sigh and Groan: A Heart After God's Own](../../christian-life/those-who-sigh-and-groan.md) — 14:1

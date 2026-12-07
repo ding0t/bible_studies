@@ -37,6 +37,7 @@ draft: false
 - [The Appointed Times](../../feasts/feasts.md) — 1:14
 - [The Bride of Christ](../../israel-and-church/bride-of-christ.md) — 1:11
 - [The Fig Tree and This Generation](../../last-things/fig-tree-and-this-generation.md) — 1:48-50
+- [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 1:14-18
 - [The Lord's Prayer: What Jesus Taught Us About How to Pray](../../christian-life/lords-prayer.md) — 1:12
 - [The Names of God](../../god/names-of-god.md) — 1:29
 - [The Names of Jesus](../../jesus/names-of-jesus.md) — 1:1

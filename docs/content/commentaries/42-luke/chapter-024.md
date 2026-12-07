@@ -20,6 +20,7 @@ draft: false
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 24:21
 - [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 24:25-27
 - [Jesus and Women](../../jesus/jesus-and-women.md) — 24:10-11
+- [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 24:50-53
 - [The Lord's Supper: Do This in Remembrance of Me](../../feasts/lords-supper.md) — 24:30-35
 - [Three Days and Three Nights](../../jesus/three-days-and-three-nights.md) — 24:21
 - [Through a Glass, Darkly](../../christian-life/through-a-glass-darkly.md) — 24:16

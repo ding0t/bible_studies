@@ -13,4 +13,5 @@ draft: false
 ## Studies referencing this chapter
 
 - [Jesus and Women](../../jesus/jesus-and-women.md) — 121:1-2
+- [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 121:1-8
 <!-- commentary-index:auto-end -->

@@ -1,6 +1,6 @@
 slug: "the-priestly-blessing"
 title: "The LORD Bless You and Keep You: the Priestly Blessing"
-status: review # scoping | exegesis | hermeneutics | cross-reference | drafting | review | published
+status: published # scoping | exegesis | hermeneutics | cross-reference | drafting | review | published
 target_path: "docs/content/israel-and-church/the-priestly-blessing.md" # author approved 2026-12-06
 
 primary_passage: "Numbers 6:22-27"
@@ -99,4 +99,4 @@ resources_consulted:
   - {type: commentary, title: "ESV Study Bible notes on Num 6:22-27, 6:24; Jude 1-2, 24, 24-25; Luke 24:1-53, 24:50-53", author: "Crossway", note: "check only; none links Jude to Num 6"}
   - {type: commentary, title: "NIV Biblical Theology Study Bible, Jude 2", author: "Zondervan", note: "says Jude 2 is the only NT greeting without 'grace'; James 1:1 ('Greetings.') contradicts it, so the study states the narrower claim itself and no longer cites the note"}
   - {type: commentary, title: "NIV Cultural Backgrounds Study Bible, Luke 24:50", author: "Zondervan", note: "priests lifted hands to bless"}
-last_updated: "2026-12-06"
+last_updated: "2026-12-07"

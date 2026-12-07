@@ -3,11 +3,11 @@ title: "Read the Priestly Blessing"
 category: "other"
 description: "Numbers 6:24-26, the blessing God gave Aaron to speak over Israel, read letter by letter in Hebrew: fifteen words in three growing lines, three new letters after the Shema, and the little ending that means \"you\"."
 tags: ["lang/hebrew", "learning", "memorisation", "blessing", "numbers"]
-draft: true
+draft: false
 primary_passage: "Numbers 6:24-26"
 bible_references: ["Numbers 6:22-27", "Psalm 67:1", "Luke 24:50"]
 date_created: 2026-12-06
-date_modified: 2026-12-06
+date_modified: 2026-12-07
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---

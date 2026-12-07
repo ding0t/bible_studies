@@ -22,6 +22,7 @@ draft: false
 - [Salt, Light and the Aroma of Christ](../../christian-life/salt-light-and-aroma.md) — 1:22
 - [The Almond](../../jesus/the-heavenly-pattern/almond.md) — 1:4
 - [The Ark of the Covenant](../../jesus/the-heavenly-pattern/ark.md) — 1:13
+- [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 1:7
 - [Those Who Sigh and Groan: A Heart After God's Own](../../christian-life/those-who-sigh-and-groan.md) — 1:32
 - [Walking in His Will](../../christian-life/walking-in-his-will.md) — 1:28
 - [What World Population Declares: Biblical Chronology and the Arithmetic of Growth](../../chronology/world-population-declares-gods-creation-and-biblical-truth.md) — 1:20

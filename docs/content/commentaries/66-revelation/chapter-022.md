@@ -24,6 +24,7 @@ draft: false
 - [The Golden Altar of Incense](../../jesus/the-heavenly-pattern/incense-altar.md) — 22:4
 - [The Harlot and the Bride](../../last-things/the-harlot-and-the-bride.md) — 22:4
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 22:12-14
+- [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 22:3-4
 - [The Lampstand](../../jesus/the-heavenly-pattern/lampstand.md) — 22:5
 - [The Names of Jesus](../../jesus/names-of-jesus.md) — 22:16
 - [The Names of the Holy Spirit](../../holy-spirit/names-of-the-holy-spirit.md) — 22:17

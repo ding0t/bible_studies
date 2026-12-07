@@ -24,6 +24,7 @@ draft: false
 - [Simon Peter](../../biblical-figures/peter.md) — 2:21
 - [Submission in Context](../../christian-life/submission-in-context.md) — 2:21-23
 - [Take Up Your Cross](../../christian-life/take-up-your-cross.md) — 2:21
+- [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 2:9
 - [The Wife of the Lamb](../../israel-and-church/wife-of-the-lamb.md) — 2:9
 - [True Worship](../../christian-life/true-worship.md) — 2:5
 - [Unleavened Bread: A New Lump](../../feasts/unleavened-bread.md) — 2:22

@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Deuteronomy 6:4"
 bible_references: ["Deuteronomy 6:4-9", "Mark 12:29-30", "1 Corinthians 8:6", "Zechariah 14:9"]
 date_created: 2026-10-17
-date_modified: 2026-10-18
+date_modified: 2026-12-07
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -151,3 +151,5 @@ known, and He asks for your whole heart.
 - Write it out on the [writing sheets](writing-sheets.md): every letter in it is on the first three
   square-script sheets.
 - Say it when you wake up and before you sleep, as Deuteronomy 6:7 says.
+- Read the next verse: [the priestly blessing](read-the-priestly-blessing.md) (Numbers 6:24-26)
+  needs only three letters more.
