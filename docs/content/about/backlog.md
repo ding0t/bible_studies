@@ -5,7 +5,7 @@ description: "A public working list of study topics and research items still to 
 tags: ["backlog", "planning", "research", "development"]
 draft: false
 date_created: 2026-08-25
-date_modified: 2026-12-03
+date_modified: 2026-12-07
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -709,19 +709,22 @@ between a memorial and a ceremonial-cleansing reading, with a marked lean to cle
 
 The series page is live at [The Kingdom of Heaven Is Like…](../series/kingdom-of-heaven-is-like.md):
 Matthew's ten parables that open "the kingdom of heaven is like" (Matthew 13:24, 31, 33, 44, 45, 47;
-18:23; 20:1; 22:2; 25:1), with the scribe of Matthew 13:52 as an eleventh, in eight weeks. Four weeks
-are written (End of the Age, The Treasure and the Pearl, The Scribe Trained for the Kingdom, The
-Parables of the Olivet Discourse). Four are planned and need a study each; when one is published,
-swap its `planned:` line on the series page for `study:`.
+18:23; 20:1; 22:2; 25:1), with the scribe of Matthew 13:52 as an eleventh, in eight weeks. Five weeks
+are written (End of the Age, The Mustard Seed and the Leaven, The Treasure and the Pearl, The Scribe
+Trained for the Kingdom, The Parables of the Olivet Discourse). Three are planned and need a study
+each, next in Matthew's order the unforgiving servant; when one is published, swap its `planned:`
+line on the series page for `study:`.
 
-- **The mustard seed and the leaven (Matthew 13:31-33).** Contested, and say so. Leaven elsewhere
-  is corruption (Exodus 12:15; Matthew 16:6, 11-12; 1 Corinthians 5:6-8; Galatians 5:9), and the
-  birds in the mustard's branches meet the birds of Matthew 13:4, which Jesus explains as the evil
-  one (Matthew 13:19). The opposite case is the parables' own frame: each opens "the kingdom of heaven
-  is like", and Luke 13:18-21 sets the pair beside a healing. The Thousand Years already reads the
-  leaven as growth "till it was all leavened" (its "The kingdom grows until it fills the world"
-  line). Settle it from the text and the fathers; if the study disagrees, which page changes is the
-  author's call.
+Three of the ten open with ὡμοιώθη (*hōmoiōthē*, G3666), which the ESV renders "may be compared to"
+(Matthew 13:24; 18:23; 22:2): the weeds is written, and the other two are the unforgiving servant and
+the wedding feast. Weigh what the aorist adds in each, beside the present ὁμοία ἐστίν ("is like") of
+the others and the future ὁμοιωθήσεται ("will be like") of Matthew 25:1.
+
+- **The mustard seed and the leaven (Matthew 13:31-33).** Published 2026-12-06 as
+  [The Mustard Seed and the Leaven](../last-things/the-mustard-seed-and-the-leaven.md): growth,
+  held as contested, with the warning reading's truths kept (settled by the author 2026-12-05). The
+  Thousand Years cites Matthew 13:33 only as the postmillennial argument, so nothing conflicts. Open,
+  the author's call: add the premillennial reply there (growth in the mystery age, beside the weeds).
 - **The unforgiving servant (Matthew 18:23-35).** Ten thousand talents against a hundred denarii,
   the arithmetic verified from a primary source; "my heavenly Father" applies it (Matthew 18:35). The
   question it answers is Peter's (Matthew 18:21-22). Link
