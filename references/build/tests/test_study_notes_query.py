@@ -79,6 +79,17 @@ def test_non_osis_book_is_refused(conn):
         snq.lookup_verse(conn, "Jn", 6, 34)
 
 
+@pytest.mark.parametrize("lookup", [
+    lambda c: snq.lookup_verse(c, "Matt", 18, 23, work_id="esv"),
+    lambda c: snq.lookup_note(c, "Matt", 18, 23, work_id="esv"),
+    lambda c: snq.lookup_intro(c, "Matt", work_id="esv"),
+])
+def test_unknown_work_id_is_refused_with_the_valid_ids(conn, lookup):
+    """work_id="esv" once returned [] silently, and the ESV was reported as on an unmounted drive."""
+    with pytest.raises(ValueError, match="esv-study-bible"):
+        lookup(conn)
+
+
 def test_list_works_does_not_scan_by_default(conn):
     """The default path must stay on the 11-row works table.
 

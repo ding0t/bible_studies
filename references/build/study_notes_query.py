@@ -224,6 +224,20 @@ def _work_meta(conn: sqlite3.Connection) -> dict[str, dict]:
     }
 
 
+def _require_work(meta: dict[str, dict], work_id: str | None) -> None:
+    """Refuse a work_id the database does not hold.
+
+    An unknown id otherwise filters every row out, and the empty result reads as "no such verse"
+    or "source unavailable": on 2026-12-07 work_id="esv" did exactly that, and the ESV was
+    reported as needing an unmounted drive.
+    """
+    if work_id and work_id not in meta:
+        raise ValueError(
+            f"{work_id!r} is not a work_id in study-notes.db. Valid ids: {', '.join(sorted(meta))}. "
+            f"Omit work_id to get every work."
+        )
+
+
 def _stamp(record: dict, meta: dict[str, dict]) -> dict:
     """Attach licence and attribution to a record.
 
@@ -256,6 +270,8 @@ def lookup_verse(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
     passage costs one query rather than one per verse.
     """
     _require_indexed(book, chapter)
+    meta = _work_meta(conn)
+    _require_work(meta, work_id)
     sql = ("SELECT work_id, book, chapter, verse, text FROM verses "
            "WHERE book=? AND chapter=? AND verse BETWEEN ? AND ?")
     params: list = [book, chapter, verse, max(verse, verse_end or verse)]
@@ -263,7 +279,6 @@ def lookup_verse(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
         sql += " AND work_id=?"
         params.append(work_id)
     sql += " ORDER BY work_id, verse"
-    meta = _work_meta(conn)
     return [_stamp(dict(r), meta) for r in conn.execute(sql, params)]
 
 
@@ -360,6 +375,8 @@ def lookup_note(conn: sqlite3.Connection, book: str, chapter: int, verse: int | 
     for that.
     """
     _require_indexed(book, chapter)
+    meta = _work_meta(conn)
+    _require_work(meta, work_id)
     sql = ("SELECT work_id, book, chapter, verse_start, verse_end, note_type, text FROM notes "
            "WHERE book=? AND chapter=?")
     params: list = [book, chapter]
@@ -375,7 +392,6 @@ def lookup_note(conn: sqlite3.Connection, book: str, chapter: int, verse: int | 
     sql += " ORDER BY verse_start, work_id LIMIT ?"
     params.append(limit)
 
-    meta = _work_meta(conn)
     out = []
     for row in conn.execute(sql, params):
         rec = dict(row)
@@ -393,13 +409,14 @@ def lookup_intro(conn: sqlite3.Connection, book: str, work_id: str | None = None
     """
     if book and book not in _ALL_OSIS_BOOKS:
         raise ValueError(f"{book!r} is not an OSIS book code.")
+    meta = _work_meta(conn)
+    _require_work(meta, work_id)
     sql = "SELECT work_id, scope, book, section_name, title, text FROM introductions WHERE book=?"
     params: list = [book]
     if work_id:
         sql += " AND work_id=?"
         params.append(work_id)
     sql += " ORDER BY work_id, scope"
-    meta = _work_meta(conn)
     out = []
     for row in conn.execute(sql, params):
         rec = dict(row)

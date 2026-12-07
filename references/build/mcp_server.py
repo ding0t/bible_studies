@@ -682,7 +682,9 @@ def _study_notes(fn, *args, **kwargs):
     try:
         return fn(conn, *args, **kwargs)
     except ValueError as e:
-        return {"error": str(e), "hint": "pass at least book and chapter to use the index"}
+        # Each ValueError names its own remedy; one shared hint about the index misdirected the
+        # others (an unknown work_id, a non-OSIS book).
+        return {"error": str(e)}
     finally:
         conn.close()
 
