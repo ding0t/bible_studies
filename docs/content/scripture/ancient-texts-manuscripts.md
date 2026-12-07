@@ -5,7 +5,7 @@ description: "How Scripture compares to other ancient works on manuscript eviden
 tags: ["method/archaeology", "method/textual-criticism", "manuscripts", "inscriptions", "dead-sea-scrolls", "apologetics"]
 draft: false
 date_created: 2026-01-24
-date_modified: 2026-11-08
+date_modified: 2026-12-07
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -210,16 +210,22 @@ Rome, where it is kept, because where it was copied is unknown.
 **Significance:** Oldest known biblical text
 
 **Contents:**
-- Two tiny silver scrolls containing the Priestly Blessing
+- Two tiny silver scrolls, each carrying a form of the Priestly Blessing
 - Predates Dead Sea Scrolls by 400 years
 
 **Biblical Validation:**
-- Contains Numbers 6:24-26 word-for-word
-- Proves this text existed before Babylonian exile
+- The larger scroll carries Numbers 6:24-26 almost word for word; the smaller carries a shortened
+  form of its second and third lines. Both add other titles for the LORD (NIV Cultural Backgrounds
+  Study Bible, note on Numbers 6:24-26)
+- Holds the oldest occurrence of God's name, יהוה (YHWH), found in Jerusalem (ESV Study Bible, note
+  on Numbers 6:22-27)
+- Shows the blessing was in use before the Babylonian exile
 - Demonstrates early use of Scripture as blessing
+- The study [The LORD Bless You and Keep You](../israel-and-church/the-priestly-blessing.md) reads
+  the blessing line by line
 
 **Scripture Reference:**
-> "The LORD bless you and keep you; the LORD make his face shine on you and be gracious to you; the LORD turn his face toward you and give you peace." (Numbers 6:24-26)
+> "The LORD bless you and keep you; the LORD make his face to shine upon you and be gracious to you; the LORD lift up his countenance upon you and give you peace." (Numbers 6:24-26, ESV)
 
 **Time Period:** Late First Temple period (c. 600 BC)
 

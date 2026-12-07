@@ -8,7 +8,7 @@ supporting_passages: ["Leviticus 9:22-24", "Deuteronomy 10:8", "Deuteronomy 31:1
 sibling_studies:
   - {slug: "jesus/melchizedek-priesthood", role: cited, use: "link", note: "cites Numbers 6:23-27 for the priests' daily blessing; link for Jesus' priesthood"}
   - {slug: "scripture/verses-often-misquoted", role: cited, use: "link", note: "Numbers 6:27 under the third commandment: Israel carried the name"}
-  - {slug: "scripture/ancient-texts-manuscripts", role: prose, use: "enrich", note: "Ketef Hinnom entry says 'Contains Numbers 6:24-26 word-for-word'; Wikipedia says 'a variation'; KH1 breaks off after the second line's opening. Offer a correction once the 2004 edition is read."}
+  - {slug: "scripture/ancient-texts-manuscripts", role: prose, use: "enrich", note: "Ketef Hinnom entry says 'Contains Numbers 6:24-26 word-for-word'; Wikipedia says 'a variation'; KH1 breaks off after the second line's opening. Corrected 2026-12-07 at the author's request, from the ESV Study Bible and NIV Cultural Backgrounds notes; its quotation now the ESV, labelled."}
   - {slug: "hebrew/the-shema", role: none, use: "link", note: "the author's 'learn your first Hebrew' is the Shema (Deut 6:4), not the blessing. The blessing has 13 distinct letters, 10 already in the Shema (new: bet, kaf, pe): a natural 'second verse' page."}
   - {slug: "salvation/saved-as-through-fire", role: primary, use: "link", note: "treats Jude 24-25 as the closing assurance"}
   - {slug: "christian-life/test-the-spirits", role: cited, use: "none", note: "cites Jude 19-25 for discernment; no overlap with the blessing"}
@@ -88,7 +88,6 @@ open_questions:
   - "Done 2026-12-06: read-bible-study (four heading changes, no sentences) and review-bible-study (report in session); every error and improvement it listed was applied the same day. The Jude verdict now reads 'a likely echo' with the case against. The author should still judge whether the cumulative case persuades."
   - "Word budget: 4,198 read words after the review fixes (Check 23 warning, advisory). Run simplify-bible-study, or the author raises word_budget with a reason. Candidates the review named: 'What the form adds' with the Trinity subsection, or a trimmed Jude section."
   - "Media done 2026-12-06: blessing-shape.svg and face-and-name.svg (utils/build_priestly_blessing_graphics.py), the one-minute comic (docs/data/comics/the-priestly-blessing.toml; Zechariah reserved in comic.py). Next: comic-video, once the author has seen the comic."
-  - "Sibling enrichment to offer: scripture/ancient-texts-manuscripts.md section 2 says Ketef Hinnom 'Contains Numbers 6:24-26 word-for-word'; the NIV Cultural Backgrounds note on Numbers 6:24-26 says the smaller scroll is abbreviated and both add titles for YHWH. Its quotation there is unlabelled (NIV wording)."
   - "Fork candidate: synagogue Birkat Kohanim today and the hand sign; left out of this draft."
   - "Galatians 6:16 'peace and mercy... upon the Israel of God': same pair as Jude 2 and the LXX's last two gifts. israel-and-the-church already treats the verse; link only."
 resources_consulted:
