@@ -200,7 +200,7 @@ can: its author can't judge the composition order as a reader. Hand the user
 
   ```bash
   uvx --with mkdocs-material --with mkdocs-awesome-pages-plugin \
-      --with mkdocs-git-revision-date-localized-plugin --with mkdocs-redirects --with segno \
+      --with mkdocs-git-revision-date-localized-plugin --with mkdocs-redirects --with segno --with mkdocs-macros-plugin \
       mkdocs build --strict --site-dir /tmp/mkcheck
   ```
 

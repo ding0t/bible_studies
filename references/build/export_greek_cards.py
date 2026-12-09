@@ -1,7 +1,7 @@
 """Emit the Greek word cards to docs/data/greek-cards.json, from docs/data/greek-cards.toml.
 
-The Greek counterpart of export_hebrew_cards.py, rendered by hooks/greek_cards.py wherever a page
-carries `<!-- greek-cards: <deck> -->`. Committed for the same reason: neither database is
+The Greek counterpart of export_hebrew_cards.py, rendered by macros/greek_cards.py wherever a page
+carries `{{ greek_cards("<deck>") }}`. Committed for the same reason: neither database is
 reachable from the deploy workflow.
 
 Nothing in the TOML ships unchecked:

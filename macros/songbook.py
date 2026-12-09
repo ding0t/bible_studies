@@ -1,9 +1,9 @@
-"""Render the Songbook from docs/data/songbook.toml wherever a page carries one of its markers.
+"""The Songbook, from docs/data/songbook.toml, as macros on resources/songbook.md.
 
-- `<!-- songbook: <group> -->`  the songs of one group (israel, psalms, first-church, heaven,
-                                  early-church), as cards in file order.
-- `<!-- songbook-occasions -->`  "Sing it when": each occasion with the songs for it.
-- `<!-- songbook-jesus -->`      the songs Jesus sang, quoted, or had sung to Him.
+- `{{ songbook("<group>") }}`   the songs of one group (israel, psalms, first-church, heaven,
+                                 early-church), as cards in file order.
+- `{{ songbook_occasions() }}`  "Sing it when": each occasion with the songs for it.
+- `{{ songbook_jesus() }}`      the songs Jesus sang, quoted, or had sung to Him.
 
 Each card carries id="song-<id>", so a study links to one song as
 `../resources/songbook.md#song-<id>`. References are written as plain text so the site's verse
@@ -17,17 +17,12 @@ translation it used), or the song's own `words` where they are not in Scripture'
 from __future__ import annotations
 
 import json
-import logging
 import re
 import tomllib
 from html import escape
-from pathlib import Path
 
-log = logging.getLogger("mkdocs.hooks.songbook")
+from macros._data import DATA, log, read
 
-_GROUP = re.compile(r"<!--\s*songbook:\s*([\w-]+)\s*-->")
-_OCCASIONS = re.compile(r"<!--\s*songbook-occasions\s*-->")
-_JESUS = re.compile(r"<!--\s*songbook-jesus\s*-->")
 
 GROUPS = ("israel", "psalms", "first-church", "heaven", "early-church")
 
@@ -61,61 +56,51 @@ JESUS = {
     "sung-to": "Sung to Him",
 }
 
-_songs: list[dict] = []
-_words: dict[str, list[dict]] = {}
-# Which translation the hand-written first lines quote, and which the exported words are in.
-_sources: dict[str, str] = {"first_line": "", "words": ""}
+
+class Book:
+    """The songbook and its exported words, read once per change of either file."""
+
+    def __init__(self) -> None:
+        book = tomllib.loads(read(DATA / "songbook.toml"))
+        exported = json.loads(read(DATA / "songbook-words.json"))
+        self.songs: list[dict] = book["song"]
+        self.words: dict[str, list[dict]] = exported["songs"]
+        # Which translation the hand-written first lines quote, and which the exported words are in.
+        self.sources = {"first_line": book["first_line_source"], "words": exported["code"]}
+        for song in self.songs:
+            if song["group"] not in GROUPS:
+                log.warning("songbook: %s has unknown group %r", song["id"], song["group"])
+            for occasion in song["sing_when"]:
+                if occasion not in OCCASIONS:
+                    log.warning("songbook: %s has unknown occasion %r", song["id"], occasion)
+            if "words" not in song and song["id"] not in self.words:
+                log.warning("songbook: %s has no words -- run references/build/export_songbook.py", song["id"])
+            if song.get("jesus") and (song["jesus"] not in JESUS or not song.get("jesus_note")):
+                log.warning("songbook: %s needs jesus to be one of %s, with a jesus_note",
+                            song["id"], ", ".join(JESUS))
 
 
-def _toml_path(config) -> Path:
-    return Path(config.config_file_path).parent / "docs" / "data" / "songbook.toml"
+_book: tuple[tuple, Book] | None = None
 
 
-def on_serve(server, config, builder):  # noqa: ARG001 - hook signature
-    # Outside docs_dir, so `mkdocs serve` would otherwise keep showing the old songbook.
-    server.watch(str(_toml_path(config)))
-    server.watch(str(_toml_path(config).with_name("songbook-words.json")))
-    return server
+def _load() -> Book:
+    global _book
+    stamp = tuple((DATA / f).stat().st_mtime for f in ("songbook.toml", "songbook-words.json"))
+    if _book is None or _book[0] != stamp:
+        _book = (stamp, Book())
+    return _book[1]
 
 
-def on_config(config):
-    book = tomllib.loads(_toml_path(config).read_text(encoding="utf-8"))
-    exported = json.loads(_toml_path(config).with_name("songbook-words.json").read_text(encoding="utf-8"))
-    _songs.clear()
-    _songs.extend(book["song"])
-    _words.clear()
-    _words.update(exported["songs"])
-    _sources.update(first_line=book["first_line_source"], words=exported["code"])
-    for song in _songs:
-        if song["group"] not in GROUPS:
-            log.warning("songbook: %s has unknown group %r", song["id"], song["group"])
-        for occasion in song["sing_when"]:
-            if occasion not in OCCASIONS:
-                log.warning("songbook: %s has unknown occasion %r", song["id"], occasion)
-        if "words" not in song and song["id"] not in _words:
-            log.warning("songbook: %s has no words -- run references/build/export_songbook.py",
-                        song["id"])
-        if song.get("jesus") and (song["jesus"] not in JESUS or not song.get("jesus_note")):
-            log.warning("songbook: %s needs jesus to be one of %s, with a jesus_note",
-                        song["id"], ", ".join(JESUS))
-    return config
-
-
-def on_page_content(html, page, config, files):  # noqa: ARG001 - hook signature
-    html = _GROUP.sub(lambda m: _group(m[1], page.file.src_uri), html)
-    html = _OCCASIONS.sub(lambda m: _occasions(), html)
-    return _JESUS.sub(lambda m: _jesus(), html)
-
-
-def _group(group: str, src: str) -> str:
-    songs = [s for s in _songs if s["group"] == group]
+def songbook(group: str) -> str:
+    b = _load()
+    songs = [s for s in b.songs if s["group"] == group]
     if not songs:
-        log.warning("songbook: %s asks for group %r, which has no songs", src, group)
-    return f'<div class="sb-group">{"".join(_card(s) for s in songs)}</div>'
+        log.warning("songbook: a page asks for group %r, which has no songs", group)
+    return f'<div class="sb-group">{"".join(_card(b, s) for s in songs)}</div>'
 
 
-def _card(song: dict) -> str:
-    source = escape(song.get("source", _sources["first_line"]))
+def _card(b: Book, song: dict) -> str:
+    source = escape(song.get("source", b.sources["first_line"]))
     occasions = "".join(f'<a class="sb-tag" href="#sing-{o}">{escape(OCCASIONS.get(o, o))}</a>'
                         for o in song["sing_when"])
     tune = ""
@@ -137,24 +122,24 @@ def _card(song: dict) -> str:
   {tune}
   {jesus}
   <p class="sb-when"><b>Sing it when</b> {occasions}</p>
-  {_full(song)}
+  {_full(b, song)}
 </article>"""
 
 
-def _full(song: dict) -> str:
+def _full(b: Book, song: dict) -> str:
     """The whole song, folded away: verse by verse from the reading translation, under a heading
     for each chapter when it runs across several, or the song's own lines."""
     if "words" in song:
         body = "".join(f"<p>{escape(line)}</p>" for line in song["words"])
         source = song.get("source", "")
-    elif song["id"] in _words:
-        chapters = _words[song["id"]]
+    elif song["id"] in b.words:
+        chapters = b.words[song["id"]]
         book = re.match(r"(.+?)\s+\d", song["ref"])[1].removesuffix("s")
         body = "".join(
             (f'<p class="sb-ch">{escape(book)} {c["chapter"]}</p>' if len(chapters) > 1 else "")
             + "".join(f"<p><sup>{v}</sup> {escape(t)}</p>" for v, t in c["verses"])
             for c in chapters)
-        source = _sources["words"]
+        source = b.sources["words"]
     else:
         return ""
     return (f'<details class="sb-words"><summary>The words</summary>'
@@ -165,20 +150,22 @@ def _link(song: dict) -> str:
     return f'<a href="#song-{escape(song["id"])}">{escape(song["title"])}</a>'
 
 
-def _occasions() -> str:
+def songbook_occasions() -> str:
+    b = _load()
     rows = []
     for occasion, label in OCCASIONS.items():
-        songs = [s for s in _songs if occasion in s["sing_when"]]
+        songs = [s for s in b.songs if occasion in s["sing_when"]]
         if songs:
             rows.append(f'<dt id="sing-{occasion}">… {escape(label)}</dt>'
                         f'<dd>{" · ".join(_link(s) for s in songs)}</dd>')
     return f'<dl class="sb-index">{"".join(rows)}</dl>'
 
 
-def _jesus() -> str:
+def songbook_jesus() -> str:
+    b = _load()
     rows = []
     for kind, label in JESUS.items():
-        songs = [s for s in _songs if s.get("jesus") == kind]
+        songs = [s for s in b.songs if s.get("jesus") == kind]
         if songs:
             items = "".join(f'<li>{_link(s)} ({escape(s["ref"])}): {escape(s["jesus_note"])}</li>'
                             for s in songs)

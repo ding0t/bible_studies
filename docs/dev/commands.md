@@ -6,7 +6,7 @@ The full command reference, moved out of `AGENTS.md` on 2026-11-15 so the standi
 **Content site** (`docs/content/` — mkdocs-material, where nearly all writing happens):
 
 ```bash
-uvx --with mkdocs-material --with mkdocs-awesome-pages-plugin --with mkdocs-git-revision-date-localized-plugin --with mkdocs-redirects --with segno mkdocs serve
+uvx --with mkdocs-material --with mkdocs-awesome-pages-plugin --with mkdocs-git-revision-date-localized-plugin --with mkdocs-redirects --with segno --with mkdocs-macros-plugin mkdocs serve
 ```
 
 Hot-reload dev server at http://localhost:8000/. `docs_dir` is `docs/content` (see `mkdocs.yml`).
@@ -138,10 +138,10 @@ uv run python step_chronology_check.py  # this site's dates against STEP's chron
 uv run python build_study_notes.py --esv-tags  # add STEP's TTESV ESV word tags to the existing study-notes.db
 uv run python export_connector.py --publish  # the connector's Hebrew/Greek data -> docs/content/assets/lang/ (130 MB,
                                              # gitignored) and the `lang-data` release the deploy downloads
-uv run python export_memory_verses.py  # docs/data/memory-verses.toml -> .json for the printable cards (hooks/memory_verses.py);
+uv run python export_memory_verses.py  # docs/data/memory-verses.toml -> .json for the printable cards (macros/memory_verses.py);
                                        # re-run after adding a verse -- needs study-notes.db for the ESV
 uv run python export_songbook.py   # docs/data/songbook.toml -> songbook-words.json, each song's full WEB text
-                                   # for the Songbook (hooks/songbook.py); re-run after adding a song
+                                   # for the Songbook (macros/songbook.py); re-run after adding a song
 uv run python export_prophecies.py # prophecies-of-christ.toml -> .json: years written and fulfilled, Qumran
                                    # copies, for the reference page (hooks/prophecies.py) and the jesus/
                                    # charts; re-run after editing the ledger (check_prophecies.py fails if stale)

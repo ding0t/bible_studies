@@ -10,6 +10,8 @@ on:
       # hooks/draft_pages.py decides which pages reach the build at all, so a change to it
       # changes the published site even when no content file moves.
       - 'hooks/**'
+      # The macros pages call (the songbook, the cards, the subject wheel) render into the site.
+      - 'macros/**'
       # hooks/llms.py publishes the study skills at /skills/, and the connector serves them.
       - '.claude/skills/**'
       - 'wrangler.jsonc'
@@ -85,7 +87,7 @@ jobs:
           uvx --from mkdocs==1.6.1
           --with mkdocs-material==9.8.2 --with pymdown-extensions==13.1.2 --with markdown==3.11.4
           --with mkdocs-awesome-pages-plugin==2.10.1 --with mkdocs-git-revision-date-localized-plugin==1.8.0
-          --with mkdocs-redirects==1.2.3 --with segno==1.6.6
+          --with mkdocs-redirects==1.2.3 --with segno==1.6.6 --with mkdocs-macros-plugin==1.5.0
           mkdocs build --site-dir site
 
       # The connector (/mcp) against the site just built: the files the Worker will read.

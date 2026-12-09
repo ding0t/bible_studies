@@ -94,7 +94,7 @@ The full rules, with the corpus evidence behind each: `.claude/skills/develop-bi
 
 ```bash
 # Site (from the repo root)
-uvx --with mkdocs-material --with mkdocs-awesome-pages-plugin --with mkdocs-git-revision-date-localized-plugin --with mkdocs-redirects --with segno mkdocs serve
+uvx --with mkdocs-material --with mkdocs-awesome-pages-plugin --with mkdocs-git-revision-date-localized-plugin --with mkdocs-redirects --with segno --with mkdocs-macros-plugin mkdocs serve
 cd app && npm run build:tools   # the React bundles; run before mkdocs serve
 cd app && npm test              # also runs utils/check_skills.py
 cd app && npm run validate      # the content linter (26 checks; an error fails the deploy)

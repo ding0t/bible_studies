@@ -1,5 +1,5 @@
-// On-screen practice for the Hebrew and Greek word cards. hooks/hebrew_cards.py and
-// hooks/greek_cards.py render each deck with its cards as JSON in
+// On-screen practice for the Hebrew and Greek word cards. macros/hebrew_cards.py and
+// macros/greek_cards.py render each deck with its cards as JSON in
 // <script type="application/json" class="hc-data"> and an empty .hc-screen; this fills the
 // .hc-screen with one card at a time and a spaced-review session (utils/cardReview.js). A Greek
 // deck says so in its JSON (lang, dir, voice, store); a Hebrew deck predates those keys, so each

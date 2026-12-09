@@ -4,10 +4,11 @@ category: "other"
 description: "A body of psalms, hymns and spiritual songs to remember: the songs of Scripture, the songs Jesus sang and quoted, and the earliest Christian songs, with who first sang each and when to sing it."
 tags: ["psalms", "worship", "memorisation"]
 draft: false
+render_macros: true
 primary_passage: "Colossians 3:16"
 bible_references: ["Colossians 3:16", "Ephesians 5:19", "Deuteronomy 31:21", "James 5:13"]
 date_created: 2026-10-25
-date_modified: 2026-10-26
+date_modified: 2026-12-10
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -36,42 +37,42 @@ Bible (public domain) unless marked.
 James gives the rule: "Is anyone cheerful? Let him sing praise" (James 5:13, ESV). Scripture's
 songs were each sung at a particular moment, and the same moments still come.
 
-<!-- songbook-occasions -->
+{{ songbook_occasions() }}
 
 ## The songs Jesus knew
 
 Jesus grew up singing Israel's songs. The Gospels record Him singing once, and quoting the psalms
 at the turning points of His ministry. How sure each link is goes with it.
 
-<!-- songbook-jesus -->
+{{ songbook_jesus() }}
 
 ## Songs of Israel
 
 The songs outside the Psalter, from Moses to the prophets. The early church kept many of these in
 a book of *Odes* bound after the Psalms.
 
-<!-- songbook: israel -->
+{{ songbook("israel") }}
 
 ## From the Psalter
 
 Israel's songbook: 150 psalms in five books. A selection, with the collections Jesus sang at the
 feasts.
 
-<!-- songbook: psalms -->
+{{ songbook("psalms") }}
 
 ## Songs of the first church
 
 The songs Luke records at the birth of Jesus, and the passages in Paul's letters that have the shape
 of hymns. Which of those Paul wrote and which he quoted is debated, and each card says so.
 
-<!-- songbook: first-church -->
+{{ songbook("first-church") }}
 
 ## Songs of heaven
 
 The songs John heard around the throne in Revelation, sung to the One who sits on the throne and
 to the Lamb.
 
-<!-- songbook: heaven -->
+{{ songbook("heaven") }}
 
 ## Songs the early church wrote
 
@@ -82,7 +83,7 @@ brethren from the beginning," that "celebrate Christ the Word of God, speaking o
 (Eusebius, *Church History* 5.28.5, NPNF2 1). Only songs whose text survives in a source this site
 holds are listed.
 
-<!-- songbook: early-church -->
+{{ songbook("early-church") }}
 
 ## How they were sung
 

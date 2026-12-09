@@ -1,6 +1,6 @@
 # Greek word cards, checked and exported by references/build/export_greek_cards.py into
-# greek-cards.json, and rendered by hooks/greek_cards.py wherever a page carries
-# <!-- greek-cards: <deck> -->. Each word must be in the SBL Greek New Testament at `ref`, and each
+# greek-cards.json, and rendered by macros/greek_cards.py wherever a page calls
+# {{ greek_cards("<deck>") }}. Each word must be in the SBL Greek New Testament at `ref`, and each
 # quote in the ESV at `quote_ref` (default `ref`). `…` stands for words left out between two that
 # are in the verse. Cards are in teaching order: the export counts the letters each one adds.
 

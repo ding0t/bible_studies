@@ -1,10 +1,11 @@
 ---
+render_macros: true
 title: Home
 category: "other"
 description: "Personal Bible study notes: the Old and New Testaments read in context, with word studies in the original languages and every claim traceable to a source."
 draft: false
 date_created: 2026-07-10
-date_modified: 2026-11-27
+date_modified: 2026-12-10
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -43,7 +44,7 @@ through John 14:6 and into the book of Acts.
 
 ## What these studies cover
 
-<!-- subject-wheel -->
+{{ subject_wheel() }}
 
 These are personal Bible study notes — written to make sure I learn, and shared in case they help
 someone else. The Bible is one integrated message about God's dealings with humanity, and it repays

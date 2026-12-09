@@ -1,4 +1,4 @@
-"""Draw the subject wheel wherever a page carries `<!-- subject-wheel -->`.
+"""The subject wheel, as the macro `{{ subject_wheel() }}` on the home page.
 
 The home page's picture of what the site is about: the subject sections set around a clock face,
 each wedge's area in proportion to its number of published studies, each wedge a link to its
@@ -6,26 +6,23 @@ section. Counted at build time from the pages themselves, so the wheel can never
 site the way a committed SVG with typed-in numbers would after the next study ships.
 
 What counts: a page under one of `_SECTIONS` that is not the section's own `index.md`, not a
-generated landing or cross-reference page, and not `draft: true`. Drafts are checked here as well as dropped by
-draft_pages.py, because that hook keeps them under `mkdocs serve` and the local wheel should match
-the live one.
+generated landing or cross-reference page, and not `draft: true`. The pages are read from disk, since
+Zensical gives a macro no file list; drafts are skipped here, so a local preview (which shows drafts)
+draws the same wheel as the live site.
 
 Drawn in the Larkin hand of utils/lib/larkin.py (parchment, ink, ruled border) so it reads as one
-of the site's plates. The colours are repeated here rather than imported because hooks are loaded
-by path and utils/ is not on their import path.
+of the site's plates. The colours are repeated here rather than imported from utils/, which is not
+on the macros' import path.
 """
 
 from __future__ import annotations
 
-import logging
 import math
 import re
 from html import escape
-from pathlib import Path
 
-log = logging.getLogger("mkdocs.hooks.subject_wheel")
+from macros._data import ROOT
 
-_MARKER = re.compile(r"<!--\s*subject-wheel\s*-->")
 _DRAFT = re.compile(r"^draft:\s*true\s*$", re.MULTILINE)
 # Landing pages a script writes. A nested index.md without one is a study in its own right.
 _GENERATED = ("commentary-index:auto-start", "section-index:auto-start")
@@ -72,30 +69,26 @@ _counts: dict[str, int] = {}
 _descriptions: dict[str, str] = {}
 
 
-def on_files(files, config):  # noqa: ARG001 - hook signature
+def _count() -> None:
     _counts.clear()
     _descriptions.clear()
-    wanted = {slug for slug, _ in _SECTIONS}
-    for file in files.documentation_pages():
-        section, _, rest = file.src_uri.partition("/")
-        if section not in wanted or not rest:
-            continue
-        source = Path(file.abs_src_path).read_text(encoding="utf-8")
-        if rest == "index.md":
-            match = _DESCRIPTION.search(source)
-            _descriptions[section] = match[1] if match else ""
-            continue
-        if _DRAFT.search(source) or any(marker in source for marker in _GENERATED):
-            continue
-        _counts[section] = _counts.get(section, 0) + 1
-    return files
+    content = ROOT / "docs" / "content"
+    for section, _ in _SECTIONS:
+        for path in sorted((content / section).rglob("*.md")):
+            rest = path.relative_to(content / section).as_posix()
+            source = path.read_text(encoding="utf-8")
+            if rest == "index.md":
+                match = _DESCRIPTION.search(source)
+                _descriptions[section] = match[1] if match else ""
+                continue
+            if _DRAFT.search(source) or any(marker in source for marker in _GENERATED):
+                continue
+            _counts[section] = _counts.get(section, 0) + 1
 
 
-def on_page_content(html, page, config, files):  # noqa: ARG001 - hook signature
-    if not _MARKER.search(html):
-        return html
-    up = "../" * page.url.count("/")
-    return _MARKER.sub(lambda _: render(up), html)
+def subject_wheel(page_url: str) -> str:
+    _count()
+    return render("../" * page_url.count("/"))
 
 
 def _point(angle, r):

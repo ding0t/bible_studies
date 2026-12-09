@@ -1,7 +1,7 @@
 """Emit the Hebrew word cards to docs/data/hebrew-cards.json, from docs/data/hebrew-cards.toml.
 
-hooks/hebrew_cards.py renders the JSON into A4 flashcard sheets wherever a page carries
-`<!-- hebrew-cards: <deck> -->`. Committed, like export_memory_verses.py's output: neither
+macros/hebrew_cards.py renders the JSON into A4 flashcard sheets wherever a page carries
+`{{ hebrew_cards("<deck>") }}`. Committed, like export_memory_verses.py's output: neither
 database is reachable from the deploy workflow.
 
 The TOML is the only hand-written part, and nothing in it ships unchecked:

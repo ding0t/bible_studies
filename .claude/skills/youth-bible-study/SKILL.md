@@ -147,7 +147,7 @@ python3 utils/build_comics.py --verify <slug>-youth
 cd references/build && uv run python section_index.py && cd ../..
 python3 utils/refresh_frontmatter_provenance.py
 cd app && npm run validate && cd ..
-uvx --with mkdocs-material --with mkdocs-awesome-pages-plugin --with mkdocs-git-revision-date-localized-plugin --with mkdocs-redirects --with segno mkdocs build --strict
+uvx --with mkdocs-material --with mkdocs-awesome-pages-plugin --with mkdocs-git-revision-date-localized-plugin --with mkdocs-redirects --with segno --with mkdocs-macros-plugin mkdocs build --strict
 ```
 
 Then open the page under `mkdocs serve` in Playwright webkit (the author reads in Safari) at desktop

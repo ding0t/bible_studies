@@ -1,4 +1,5 @@
 ---
+render_macros: true
 title: "The Names of God: Word Cards"
 category: "other"
 description: "Twenty-one printable A4 flashcards of the names of God in Hebrew, ordered so each card adds a few new letters: the Hebrew, its Paleo-Hebrew form, the pronunciation, the meaning, the verse that reveals it, and the word in Hebrew today."
@@ -7,7 +8,7 @@ draft: false
 primary_passage: "Exodus 3:14-15"
 bible_references: ["Exodus 3:14-15", "Psalm 22:1", "Genesis 1:1", "Genesis 15:2", "Genesis 17:1", "Genesis 14:19", "Genesis 16:13", "Genesis 22:14", "Exodus 15:26", "Exodus 17:15", "Judges 6:24", "Isaiah 6:3", "Joshua 3:10", "Isaiah 7:14", "Isaiah 9:6", "Jeremiah 23:6", "Psalm 24:8", "Psalm 34:8", "Nehemiah 8:17", "Matthew 1:21"]
 date_created: 2026-10-17
-date_modified: 2026-10-18
+date_modified: 2026-12-10
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -86,7 +87,7 @@ cards for a name of your own.
 
 ## The cards
 
-<!-- hebrew-cards: names-of-god -->
+{{ hebrew_cards("names-of-god") }}
 
 ## Sources
 

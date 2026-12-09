@@ -1,6 +1,6 @@
 """Emit the full words of every song in the Songbook to docs/data/songbook-words.json.
 
-The song list is docs/data/songbook.toml; hooks/songbook.py folds each song's words into its card.
+The song list is docs/data/songbook.toml; macros/songbook.py folds each song's words into its card.
 Committed rather than generated in CI, like export_memory_verses.py: bible-text.db is not reachable
 from the deploy workflow.
 

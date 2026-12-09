@@ -1,4 +1,4 @@
-"""Render A4 Hebrew handwriting sheets wherever a page carries `<!-- hebrew-writing -->`.
+"""A4 Hebrew handwriting sheets, as the macro `{{ hebrew_writing() }}`.
 
 Five sets, one shown (and printed) at a time through a radio switch, CSS only:
 
@@ -17,15 +17,10 @@ are styled in hebrew.css.
 
 from __future__ import annotations
 
-import json
-import logging
-import re
 from html import escape
-from pathlib import Path
 
-log = logging.getLogger("mkdocs.hooks.hebrew_writing")
+from macros._data import data_json
 
-_MARKER = re.compile(r"<!--\s*hebrew-writing\s*-->")
 _ROWS_PER_SHEET = 9
 _TRACES = 3
 _BLANKS = 4
@@ -56,25 +51,10 @@ _NOTICE = ("the-way.lewy.au/hebrew/writing-sheets · Simple cursive: Playpen San
 _cards: list[dict] = []
 
 
-def _json_path(config) -> Path:
-    return Path(config.config_file_path).parent / "docs" / "data" / "hebrew-cards.json"
-
-
-def on_config(config):
+def hebrew_writing() -> str:
     _cards.clear()
-    try:
-        data = json.loads(_json_path(config).read_text(encoding="utf-8"))
-        _cards.extend(data["decks"]["names-of-god"]["cards"])
-    except FileNotFoundError:
-        log.info("hebrew_writing: hebrew-cards.json not found -- the names set will be empty")
-    return config
-
-
-def on_page_content(html, page, config, files):  # noqa: ARG001 - hook signature
-    return _MARKER.sub(lambda _: render(), html)
-
-
-def render() -> str:
+    decks = data_json("hebrew-cards.json", "references/build/export_hebrew_cards.py").get("decks", {})
+    _cards.extend(decks.get("names-of-god", {}).get("cards", []))
     letter_rows = {
         "square": [(c, n, s) for c, n, s in _LETTERS],
         "simple": [(c, n, s) for c, n, s in _LETTERS],

@@ -1,4 +1,4 @@
-# The Songbook: docs/content/resources/songbook.md, rendered by hooks/songbook.py.
+# The Songbook: docs/content/resources/songbook.md, rendered by macros/songbook.py.
 #
 # A body of psalms, hymns and spiritual songs (Ephesians 5:19) to remember and to point to from a
 # study. Read directly by the hook; no export step, because every field is typed here.
@@ -18,7 +18,7 @@
 #               Every other song's words are exported from the site's reading translation
 #               (references/sources.toml [reading_translation]) by
 #               references/build/export_songbook.py into docs/data/songbook-words.json.
-#   sing_when   Occasions from OCCASIONS in hooks/songbook.py. An unknown one is logged at build.
+#   sing_when   Occasions from OCCASIONS in macros/songbook.py. An unknown one is logged at build.
 #   jesus       Optional. sang | quoted | sung-to: how Jesus is connected to the song.
 #   jesus_note  Required with `jesus`. The verse that shows it, and how sure it is.
 

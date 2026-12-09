@@ -1,7 +1,7 @@
 """Emit the data behind the printable memory verse cards to docs/data/memory-verses.json.
 
-The verse list is docs/data/memory-verses.toml; hooks/memory_verses.py renders the JSON into
-A4 card sheets wherever a page carries a `<!-- memory-verses -->` marker. Committed rather than
+The verse list is docs/data/memory-verses.toml; macros/memory_verses.py renders the JSON into
+A4 card sheets wherever a page calls `{{ memory_verses() }}`. Committed rather than
 generated in CI, like export_popups.py: neither database is reachable from the deploy workflow.
 
 Per verse:

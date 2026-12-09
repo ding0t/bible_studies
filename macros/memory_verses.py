@@ -1,7 +1,7 @@
-"""Render printable memory verse cards wherever a page carries `<!-- memory-verses -->`.
+"""Printable memory verse cards, as the macro `{{ memory_verses() }}`.
 
-`<!-- memory-verses -->` renders every verse in docs/data/memory-verses.json;
-`<!-- memory-verses: foundations -->` renders one set. The JSON is written by
+`{{ memory_verses() }}` renders every verse in docs/data/memory-verses.json;
+`{{ memory_verses("foundations") }}` renders one set. The JSON is written by
 references/build/export_memory_verses.py from docs/data/memory-verses.toml.
 
 Each deck is a run of A4 sheets of eight 95 x 67.5 mm cards, in two layouts the reader picks
@@ -21,15 +21,11 @@ verse of your own on. A passage too long for one card (Ephesians 3:16-19) takes 
 
 from __future__ import annotations
 
-import json
-import logging
 import re
 from html import escape
-from pathlib import Path
 
-log = logging.getLogger("mkdocs.hooks.memory_verses")
+from macros._data import data_json, log
 
-_MARKER = re.compile(r"<!--\s*memory-verses(?::\s*([\w-]+))?\s*-->")
 _CARDS_PER_SHEET = 8
 # Past this length (_length) a dense2 card overflows; the verse takes a 2 x 2 large card instead.
 _LARGE = 48
@@ -52,39 +48,14 @@ def _notice() -> str:
             "TAHOT/TAGNT STEPBible.org CC BY")
 
 
-def _json_path(config) -> Path:
-    return Path(config.config_file_path).parent / "docs" / "data" / "memory-verses.json"
-
-
-def on_serve(server, config, builder):  # noqa: ARG001 - hook signature
-    # Outside docs_dir, so `mkdocs serve` would otherwise show stale cards after an export.
-    server.watch(str(_json_path(config)))
-    return server
-
-
-def on_config(config):
-    path = _json_path(config)
+def memory_verses(wanted: str | None = None) -> str:
     _data.update({"verses": [], "sources": {}, "reading": ""})
-    try:
-        _data.update(json.loads(path.read_text(encoding="utf-8")))
-    except FileNotFoundError:
-        log.info("memory_verses: %s not found -- run references/build/export_memory_verses.py", path.name)
-    return config
-
-
-def on_page_content(html, page, config, files):  # noqa: ARG001 - hook signature
-    count = 0
-
-    def deck(match: re.Match) -> str:
-        nonlocal count
-        count += 1
-        wanted = match[1]
-        verses = [v for v in _data["verses"] if not wanted or v["set"] == wanted]
-        if not verses:
-            log.warning("memory_verses: %s asks for set %r, which has no verses", page.file.src_uri, wanted)
-        return render_deck(verses, f"mv{count}")
-
-    return _MARKER.sub(deck, html)
+    _data.update(data_json("memory-verses.json", "references/build/export_memory_verses.py"))
+    verses = [v for v in _data["verses"] if not wanted or v["set"] == wanted]
+    if not verses:
+        log.warning("memory_verses: a page asks for set %r, which has no verses", wanted)
+    # The deck's radio buttons are named from this, so two decks on one page need two names.
+    return render_deck(verses, f"mv-{wanted}" if wanted else "mv1")
 
 
 def first_letters(text: str) -> str:
@@ -100,9 +71,11 @@ def render_deck(verses: list[dict], deck_id: str) -> str:
         _sheet("mv-front", [_front(v, n) for n, v in _numbered(sheets, i)], i, len(sheets), "fronts")
         + _sheet("mv-back", [_full(v, n) for n, v in _numbered(sheets, i)], i, len(sheets), "backs")
         for i in range(len(sheets)))
+    # The font link sits inside the deck: as a macro's output, the HTML must open on a block element,
+    # or Markdown wraps a leading <link> in a paragraph of its own.
     return f"""
-<link rel="stylesheet" href="{_FONTS}">
 <div class="mv-deck" data-no-popups>
+  <link rel="stylesheet" href="{_FONTS}">
   <form class="mv-controls" aria-label="Card layout">
     <fieldset>
       <legend>Print as</legend>

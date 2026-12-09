@@ -1,4 +1,4 @@
-# Hebrew word cards, printed from docs/content/hebrew/ pages with <!-- hebrew-cards: <deck> -->.
+# Hebrew word cards, printed from docs/content/hebrew/ pages with {{ hebrew_cards("<deck>") }}.
 #
 # After editing, from references/build run:
 #     uv run python export_hebrew_cards.py

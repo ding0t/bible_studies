@@ -1,4 +1,5 @@
 ---
+render_macros: true
 title: "Memory Verse Cards"
 category: "other"
 description: "Printable A4 sheets of Scripture memory cards: the Hebrew or Greek with transliteration and gloss, the ESV and the WEB."
@@ -7,7 +8,7 @@ draft: false
 primary_passage: "Psalm 119:11"
 bible_references: ["Psalm 119:11", "Exodus 2:2", "Genesis 1:1"]
 date_created: 2026-10-05
-date_modified: 2026-10-05
+date_modified: 2026-12-10
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -56,7 +57,7 @@ recall into long-term memory.
 
 ## The cards
 
-<!-- memory-verses -->
+{{ memory_verses() }}
 
 ## Sources
 

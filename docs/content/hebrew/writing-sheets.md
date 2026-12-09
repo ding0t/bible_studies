@@ -1,4 +1,5 @@
 ---
+render_macros: true
 title: "Writing Sheets"
 category: "other"
 description: "Printable A4 handwriting sheets for the Hebrew letters in square script, simple cursive, cursive and Paleo-Hebrew, with guide lines and letters to trace, and a sheet of the names of God to copy in all three scripts."
@@ -7,7 +8,7 @@ draft: false
 primary_passage: "Deuteronomy 6:6-9"
 bible_references: ["Deuteronomy 6:6-9"]
 date_created: 2026-10-17
-date_modified: 2026-11-09
+date_modified: 2026-12-10
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -46,7 +47,7 @@ Choose a set, then print at **A4, 100 % / actual size**, with **margins set to n
 footers off** and **background graphics on** (the guide lines are drawn as background). Only the
 set you have chosen prints.
 
-<!-- hebrew-writing -->
+{{ hebrew_writing() }}
 
 ## Sources
 
