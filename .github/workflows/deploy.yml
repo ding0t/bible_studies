@@ -75,8 +75,18 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
 
+      # Pinned on 2026-12-09 to the versions that built the live site that day. MkDocs 1.x is
+      # unmaintained and warns that a breaking "MkDocs 2.0" may take over `pip install mkdocs`;
+      # Material is in maintenance mode. Unpinned, the next deploy would take whatever those
+      # names resolve to. The site is moving to Zensical (docs/dev/zensical-migration.md); if a pin
+      # stops being enough first, ProperDocs builds this config with the hooks unchanged.
       - name: Build mkdocs content site
-        run: uvx --with mkdocs-material --with mkdocs-awesome-pages-plugin --with mkdocs-git-revision-date-localized-plugin --with mkdocs-redirects --with segno mkdocs build --site-dir site
+        run: >-
+          uvx --from mkdocs==1.6.1
+          --with mkdocs-material==9.8.2 --with pymdown-extensions==13.1.2 --with markdown==3.11.4
+          --with mkdocs-awesome-pages-plugin==2.10.1 --with mkdocs-git-revision-date-localized-plugin==1.8.0
+          --with mkdocs-redirects==1.2.3 --with segno==1.6.6
+          mkdocs build --site-dir site
 
       # The connector (/mcp) against the site just built: the files the Worker will read.
       - name: Test connector
