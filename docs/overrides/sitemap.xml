@@ -1,16 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-{#- Overrides mkdocs' sitemap for two reasons. Its <lastmod> is the build date for every page, so
-    each deploy claimed all ~950 pages changed and Google learns to ignore the field; this uses the
-    page's last commit from git-revision-date-localized instead. And the generated chapter pages
-    (commentaries/<book>/chapter-NNN.md) are left out: they are link lists, marked noindex in
-    main.html, and a sitemap should not offer a page the page itself tells crawlers to skip. -#}
+{#- Overrides the theme's sitemap for two reasons. Its <lastmod> is missing or the build date, so
+    each deploy claimed every page changed and Google learns to ignore the field; this uses the
+    page's last commit (git-revision-date-localized), or its date_modified provenance field. And the
+    generated chapter pages (commentaries/<book>/chapter-NNN.md) are left out: they are link lists,
+    marked noindex in main.html, and a sitemap should not offer a page the page itself tells crawlers
+    to skip. Written for both builders: MkDocs passes files (file.page), Zensical passes pages. -#}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-{%- for file in pages -%}
-    {%- set src = file.page.file.src_uri -%}
-    {% if not file.page.is_link and (file.page.abs_url or file.page.canonical_url) and not (src.startswith('commentaries/') and '/chapter-' in src) %}
+{%- for item in pages -%}
+    {%- set p = item.page if item.page is defined else item -%}
+    {%- set url = p.url if p.url is defined and p.url else "" -%}
+    {%- set chapter = 'commentaries/' in url and '/chapter-' in url -%}
+    {%- set is_link = p.is_link is defined and p.is_link -%}
+    {%- set loc = p.canonical_url if p.canonical_url is defined and p.canonical_url else (p.abs_url if p.abs_url is defined else none) -%}
+    {%- set meta = p.meta if p.meta is defined and p.meta else {} -%}
+    {%- set lastmod = meta.git_revision_date_localized_raw_iso_date if meta.git_revision_date_localized_raw_iso_date is defined else (meta.date_modified if meta.date_modified is defined else none) -%}
+    {% if loc and not is_link and not chapter %}
     <url>
-         <loc>{% if file.page.canonical_url %}{{ file.page.canonical_url|e }}{% else %}{{ file.page.abs_url|e }}{% endif %}</loc>
-         {% if file.page.meta.git_revision_date_localized_raw_iso_date %}<lastmod>{{ file.page.meta.git_revision_date_localized_raw_iso_date }}</lastmod>{% endif %}
+         <loc>{{ loc|replace("&", "&amp;") }}</loc>
+         {% if lastmod %}<lastmod>{{ lastmod }}</lastmod>{% endif %}
     </url>
     {%- endif -%}
 {% endfor %}

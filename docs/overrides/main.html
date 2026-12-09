@@ -3,7 +3,8 @@
 {% block extrahead %}
   {#- The generated chapter pages are link lists for browsing, about 45% of the site by count. Kept
       out of Google's index so search sends readers to the studies; also dropped from sitemap.xml. -#}
-  {%- set chapter_page = page and page.file.src_uri.startswith('commentaries/') and '/chapter-' in page.file.src_uri %}
+  {#- page.url, which both MkDocs and Zensical give a template (Zensical has no page.file). -#}
+  {%- set chapter_page = page and 'commentaries/' in page.url and '/chapter-' in page.url %}
   {%- if chapter_page %}
   <meta name="robots" content="noindex, follow">
   {%- endif %}
@@ -12,9 +13,10 @@
       a picture, where before it showed a bare URL. The picture is the site's banner,
       assets/img/og-the-way.png (1200 x 630, drawn from about/the-way.svg, since messaging apps
       do not render SVG); a page can name its own with `image:` in its frontmatter. -#}
-  {%- if page %}
-  {%- set og_title = page.meta.title or page.title or config.site_name %}
-  {%- set og_description = page.meta.description or config.site_description or "" %}
+  {#- The 404 page has no metadata under Zensical, and an undefined value there stops its build. -#}
+  {%- if page and page.meta is defined %}
+  {%- set og_title = page.meta.title or (page.title if page.title is defined else none) or config.site_name %}
+  {%- set og_description = page.meta.description or (config.site_description if config.site_description is defined else none) or "" %}
   {%- set og_image = config.site_url ~ (page.meta.image or "assets/img/og-the-way.png") %}
   <meta property="og:site_name" content="{{ config.site_name }}">
   <meta property="og:type" content="{{ 'website' if page.is_homepage else 'article' }}">
@@ -36,7 +38,7 @@
 
   {#- The page's markdown source, with absolute links, for an AI assistant reading the page; and the
       site map written for them. Both are written by hooks/llms.py. -#}
-  {%- if page and page.meta.llms != false %}
+  {%- if page and page.meta is defined and page.meta.llms is not false %}
   <link rel="alternate" type="text/markdown" href="{{ page.canonical_url }}index.md">
   {%- endif %}
   <link rel="help" type="text/plain" href="{{ config.site_url }}llms.txt">
@@ -53,9 +55,14 @@
   <script type="application/ld+json">
   {{ {"@context": "https://schema.org", "@type": "WebSite", "name": config.site_name, "url": config.site_url, "description": page.meta.description or ""} | tojson }}
   </script>
-  {%- elif page and page.meta.date_modified and not chapter_page %}
-  {%- set ld = {"@context": "https://schema.org", "@type": "Article", "headline": og_title, "description": og_description, "url": page.canonical_url, "image": og_image, "inLanguage": "en", "dateModified": page.meta.date_modified | string, "publisher": {"@type": "Organization", "name": config.site_name, "url": config.site_url}} %}
-  {%- if page.meta.date_published %}{% set _ = ld.update({"datePublished": page.meta.date_published}) %}{% endif %}
+  {%- elif page and page.meta is defined and page.meta.date_modified and not chapter_page %}
+  {#- Two literals where ld.update() was: Zensical's MiniJinja calls no Python methods. -#}
+  {%- set publisher = {"@type": "Organization", "name": config.site_name, "url": config.site_url} %}
+  {%- if page.meta.date_published %}
+  {%- set ld = {"@context": "https://schema.org", "@type": "Article", "headline": og_title, "description": og_description, "url": page.canonical_url, "image": og_image, "inLanguage": "en", "dateModified": page.meta.date_modified | string, "datePublished": page.meta.date_published, "publisher": publisher} %}
+  {%- else %}
+  {%- set ld = {"@context": "https://schema.org", "@type": "Article", "headline": og_title, "description": og_description, "url": page.canonical_url, "image": og_image, "inLanguage": "en", "dateModified": page.meta.date_modified | string, "publisher": publisher} %}
+  {%- endif %}
   <script type="application/ld+json">
   {{ ld | tojson }}
   </script>

@@ -1,0 +1,11 @@
+# Reading order: what is fixed, then each stretch counted back from it, then the whole line.
+nav:
+  - index.md
+  - chronology-anchors.md
+  - dating-the-cross.md
+  - four-hundred-and-eighty-years.md
+  - why-not-4004-bc.md
+  - flood-and-the-king-lists.md
+  - genealogy-times.md
+  - combined-timeline.md
+  - "*"
