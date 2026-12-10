@@ -8,7 +8,7 @@ draft: false
 primary_passage: "Matthew 6:9-13; Luke 11:2-4"
 bible_references: ["Matthew 6:5-15", "Matthew 6:25-34", "John 1:12", "Galatians 4:4-6", "Psalm 27:10", "Ecclesiastes 5:2", "Ezekiel 36:20-22", "1 Peter 3:15", "John 17:6", "John 12:28", "Matthew 4:1-4", "John 6:35", "Habakkuk 3:17-18", "Philippians 4:11-12", "Colossians 2:13-14", "Matthew 18:21-35", "Luke 23:34", "Hebrews 4:15", "John 17:15", "Luke 22:31-32", "1 Corinthians 10:13", "John 14:13", "Luke 11:1-13", "Isaiah 63:16", "Isaiah 64:8", "Ezekiel 36:23", "Exodus 16:4", "Exodus 16:19-26", "Proverbs 30:8-9", "Deuteronomy 15:1-2", "James 1:13-14", "Matthew 6:33", "1 Kings 18:26-29", "Luke 5:33", "Daniel 2:44", "1 Chronicles 29:11", "Matthew 12:28", "Luke 11:20", "Matthew 25:34", "Acts 1:6-7", "Matthew 26:41", "Revelation 3:10", "Ephesians 4:32", "1 Peter 5:7", "1 Thessalonians 5:17"]
 date_created: 2026-07-22
-date_modified: 2026-11-04
+date_modified: 2026-12-10
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -275,9 +275,16 @@ again tomorrow, and that He means to provide.
 The same sermon goes on to read like this petition preached. A few verses on, Jesus says: "do not be
 anxious, saying, 'What shall we eat?'… your heavenly Father knows that you need them all" (Matthew
 6:31-32, ESV). The birds and the lilies of Matthew 6:25-30 make the same point.
-Jesus lived it first, answering the tempter with what Moses said of the manna (Matthew 4:4;
-Deuteronomy 8:3), and the day after feeding five thousand He said, "I am the bread of life" (John
-6:35, ESV). [Prayer as Communion](prayer-as-communion.md#daily-bread) works through the manna; [Bread of
+
+The bread is food first, as those verses show. From the manna on, Scripture ties it to a second
+bread. God fed Israel "that he might
+make you know that man does not live by bread alone, but man lives by every word that comes from the
+mouth of the LORD" (Deuteronomy 8:3, ESV), and the hungry Jesus answered the tempter with that verse
+(Matthew 4:4). The day after feeding five thousand He said, "I am the bread of life" (John 6:35,
+ESV). So daily bread is both: food for the body today, and the Father's word, and His Son, for the soul.
+Cyprian of Carthage read it this way in the 250s: the petition "may be understood both spiritually
+and literally… For Christ is the bread of life" (*On the Lord's Prayer* 18, ANF 5).
+[Prayer as Communion](prayer-as-communion.md#daily-bread) works through the manna; [Bread of
 Life](../jesus/bread-of-life-feeding-the-multitudes.md#daily-bread) traces the line from the manna
 to Him, and [In Humility](humility.md#daily-bread) shows why depending on God one day at a time is
 itself humbling.
@@ -289,8 +296,8 @@ no food… yet I will rejoice in the LORD" (Habakkuk 3:17-18, ESV), and Paul had
 of facing plenty and hunger" (Philippians 4:12, ESV). The petition asks for bread and trusts the
 Father with the answer.
 
-**Pray it:** *"Father, give us what we need for today, and show us who we can share it with. We
-trust You with tomorrow."*
+**Pray it:** *"Father, give us what we need for today, and feed us on Your word and on Jesus, the
+bread of life. Show us who we can share it with. We trust You with tomorrow."*
 
 ### Forgive us our debts
 

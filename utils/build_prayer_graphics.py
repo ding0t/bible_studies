@@ -602,7 +602,7 @@ WEEKS = [
      "a mountain under a cloud"),
     ("Your kingdom come, your will be done, on earth as it is in heaven.", "6:10",
      "God is King, Jesus is coming back to reign, and God's way is best.", crown_glyph, "a crown"),
-    ("Give us this day our daily bread,", "6:11", "God gives us what we need, one day at a time.", loaf_glyph,
+    ("Give us this day our daily bread,", "6:11", "God gives us what we need, body and soul, one day at a time.", loaf_glyph,
      "a loaf"),
     ("and forgive us our debts, as we also have forgiven our debtors.", "6:12",
      "God forgives us because Jesus paid what we owed, so we forgive each other.", ledger_glyph,

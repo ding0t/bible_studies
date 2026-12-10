@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Matthew 6:9-13; Deuteronomy 6:6-7"
 bible_references: ["Luke 11:1", "Deuteronomy 6:20-21", "Deuteronomy 8:3", "Luke 15:11-32", "Ezekiel 36:17-20", "John 6:22-35", "Acts 27:35", "Philippians 4:11", "Hebrews 4:15-16", "John 17:15", "1 Thessalonians 5:23-24", "Ephesians 3:20-21", "James 1:13", "Matthew 6:15", "1 Chronicles 29:11", "1 Corinthians 3:6", "Psalm 78:4", "Ephesians 6:4", "2 Timothy 3:15", "Luke 15:20", "John 1:12", "Ephesians 3:14-15", "Exodus 34:6", "Psalm 34:3", "2 Thessalonians 1:11-12", "Matthew 26:39", "Revelation 22:20", "Colossians 1:9-13", "Exodus 16:4-18", "Philippians 4:19", "Matthew 18:21-35", "Ephesians 4:32", "Colossians 1:14", "Matthew 4:1-11", "1 Corinthians 10:13", "2 Thessalonians 3:3", "2 Corinthians 1:20"]
 date_created: 2026-10-04
-date_modified: 2026-10-31
+date_modified: 2026-12-10
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -124,7 +124,7 @@ a week of attention before the next.
 The card below has each week's line, its picture and its sentence for children. Print it for the
 fridge.
 
-[![The Prayer in Seven Pictures, a card for the fridge: Week 1, a house with its door open: 'Our Father in heaven,' (6:9), 'God is our Father, because Jesus made us His children.'; Week 2, a mountain under a cloud: 'hallowed be your name.' (6:9), 'God's name is who He is, and He is holy.'; Week 3, a crown: 'Your kingdom come, your will be done, on earth as it is in heaven.' (6:10), 'God is King, Jesus is coming back to reign, and God's way is best.'; Week 4, a loaf: 'Give us this day our daily bread,' (6:11), 'God gives us what we need, one day at a time.'; Week 5, a ledger struck through: 'and forgive us our debts, as we also have forgiven our debtors.' (6:12), 'God forgives us because Jesus paid what we owed, so we forgive each other.'; Week 6, a path: 'And lead us not into temptation, but deliver us from evil.' (6:13), 'God is stronger than the devil, and He keeps His children.'; Week 7, a gold seal reading Amen: 'Amen.' (2 Corinthians 1:20), 'Every promise God makes is “Yes” in Jesus.'. Below: pray the whole prayer together every day, and in your own words in four steps: Our Father, Your will, Today, Forgive and keep.](../assets/img/prayer/seven-pictures.svg)](../assets/img/prayer/seven-pictures.svg)
+[![The Prayer in Seven Pictures, a card for the fridge: Week 1, a house with its door open: 'Our Father in heaven,' (6:9), 'God is our Father, because Jesus made us His children.'; Week 2, a mountain under a cloud: 'hallowed be your name.' (6:9), 'God's name is who He is, and He is holy.'; Week 3, a crown: 'Your kingdom come, your will be done, on earth as it is in heaven.' (6:10), 'God is King, Jesus is coming back to reign, and God's way is best.'; Week 4, a loaf: 'Give us this day our daily bread,' (6:11), 'God gives us what we need, body and soul, one day at a time.'; Week 5, a ledger struck through: 'and forgive us our debts, as we also have forgiven our debtors.' (6:12), 'God forgives us because Jesus paid what we owed, so we forgive each other.'; Week 6, a path: 'And lead us not into temptation, but deliver us from evil.' (6:13), 'God is stronger than the devil, and He keeps His children.'; Week 7, a gold seal reading Amen: 'Amen.' (2 Corinthians 1:20), 'Every promise God makes is “Yes” in Jesus.'. Below: pray the whole prayer together every day, and in your own words in four steps: Our Father, Your will, Today, Forgive and keep.](../assets/img/prayer/seven-pictures.svg)](../assets/img/prayer/seven-pictures.svg)
 
 ### Different ages
 
@@ -234,7 +234,7 @@ Come](../last-things/your-kingdom-come.md), [The Rapture of the Church](../last-
 
 ![Week 4: a loaf](../assets/img/prayer/week-4.svg){ align=right width=72 }
 
-**What it shows about God.** *God gives us what we need, one day at a time.*
+**What it shows about God.** *God gives us what we need, body and soul, one day at a time.*
 
 **Story.** The manna (Exodus 16). God said, "I am about to rain bread from heaven for you, and the
 people shall go out and gather a day's portion every day" (Exodus 16:4, ESV). Those who gathered
@@ -242,10 +242,12 @@ much "had nothing left over, and whoever gathered little had no lack" (Exodus 16
 kept overnight went bad, except before the Sabbath (Exodus 16:19-26). Moses later told Israel why:
 "that he might make you know that man does not live by bread alone, but man lives by every word that
 comes from the mouth of the LORD" (Deuteronomy 8:3, ESV). Then tell how Jesus fed five thousand, and
-the next day said, "I am the bread of life" (John 6:35, ESV).
+the next day said, "I am the bread of life" (John 6:35, ESV). So daily bread is both: the food God
+gives our bodies, and His word and His Son, who feed our souls. Jesus answered the devil with Moses'
+words while He was hungry (Matthew 4:4).
 
 **For children.** Why do you think God sent manna one day at a time instead of a whole year at once?
-What did we eat today that came from God?
+What did we eat today that came from God? What does God give to feed the inside of you?
 
 **For adults.** Where do you want security for months ahead instead of trusting God for today? And
 the prayer says *our* bread: who near you has less?
