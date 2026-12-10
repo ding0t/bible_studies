@@ -8,7 +8,7 @@ draft: false
 primary_passage: "Ezekiel 40:1-48:35"
 bible_references: ["Ezekiel 8:1-11:25", "Ezekiel 16:62-63", "Ezekiel 20:40-41", "Ezekiel 34:11-24", "Ezekiel 36:22-28", "Ezekiel 37:22-28", "Ezekiel 39:28-29", "Zechariah 6:12-13", "Zechariah 14:4-9", "Zechariah 14:16", "Haggai 2:3-9", "Ezra 3:12", "Ezra 6:3", "Ezra 6:18", "Isaiah 9:6", "Daniel 9:25", "Isaiah 61:1-2", "Luke 4:16-21", "Hosea 5:15", "Jeremiah 30:9", "Leviticus 16:34", "Numbers 6:13-14", "Numbers 28:11", "Matthew 23:37-24:3", "Luke 19:37-44", "Luke 19:10", "Luke 20:35-36", "Luke 22:15-16", "John 1:14", "John 7:37-39", "John 10:11-16", "Acts 1:9-12", "Acts 5:31", "Acts 21:23-26", "2 Corinthians 6:16-7:1", "Hebrews 9:7", "Hebrews 9:13", "Hebrews 10:4", "Hebrews 10:18", "Revelation 1:15", "Revelation 11:1-2", "Revelation 20:1-9", "Revelation 21:1-4", "Revelation 21:10-27", "Revelation 22:1-4"]
 date_created: 2026-11-25
-date_modified: 2026-12-03
+date_modified: 2026-12-10
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -322,16 +322,21 @@ places this vision has been said to be fulfilled.
 
 | Detail | Reference | Second temple | Christ and the church | The thousand years | The new Jerusalem |
 |---|---|---|---|---|---|
-| Built to Ezekiel's plan | Ezekiel 43:10-11 | fails (Ezra 6:3, 18) | fails | meets | fails (Revelation 21:22) |
-| The glory enters and fills it | Ezekiel 43:2-5 | fails | partly (John 1:14) | meets | meets (Revelation 21:11) |
+| Built to Ezekiel's plan | Ezekiel 43:10-11 | fails (Ezra 6:3, 18) | fails | meets (Zechariah 6:12-13) | fails (Revelation 21:22) |
+| The glory enters and fills it | Ezekiel 43:2-5 | fails | partly (John 1:14) | meets (Isaiah 24:23) | meets (Revelation 21:11) |
 | On a very high mountain | Ezekiel 40:2 | fails | fails | meets (Isaiah 2:2) | meets (Revelation 21:10) |
-| No exile left among the nations | Ezekiel 39:28 | fails | fails | meets | meets |
-| A river freshens the Dead Sea, marshes left for salt | Ezekiel 47:8-11 | fails | partly (John 7:38) | meets | fails (Revelation 21:1) |
+| No exile left among the nations | Ezekiel 39:28 | fails | fails | meets (Isaiah 11:11-12) | meets |
+| A river freshens the Dead Sea, marshes left for salt | Ezekiel 47:8-11 | fails | partly (John 7:38) | meets (Zechariah 14:8) | fails (Revelation 21:1) |
 | Priests marry and mourn their dead | Ezekiel 44:22, 25 | meets | fails | meets (Isaiah 65:20) | fails (Revelation 21:4) |
-| Offerings for one who sins by error | Ezekiel 45:20 | meets | fails | meets | fails (Revelation 21:27) |
-| A prince with sons and an inheritance | Ezekiel 46:16-18 | fails | fails | meets | fails |
-| Twelve tribes in strips, sojourners inheriting | Ezekiel 47:13-48:29 | fails | fails | meets | partly (Revelation 21:12) |
-| The LORD dwells there forever | Ezekiel 43:7; 48:35 | fails | partly (2 Corinthians 6:16) | meets | meets (Revelation 21:3) |
+| Offerings for one who sins by error | Ezekiel 45:20 | meets | fails | meets (Zechariah 14:21) | fails (Revelation 21:27) |
+| A prince with sons and an inheritance | Ezekiel 46:16-18 | fails | fails | meets (unspecified) | fails |
+| Twelve tribes in strips, sojourners inheriting | Ezekiel 47:13-48:29 | fails | fails | meets (Matthew 19:28) | partly (Revelation 21:12) |
+| The LORD dwells there forever | Ezekiel 43:7; 48:35 | fails | partly (2 Corinthians 6:16) | meets (Zechariah 8:3) | meets (Revelation 21:3) |
+
+In the thousand-years column, each reference is another text giving that kingdom the same detail.
+Zechariah gives the house its builder, the Branch; its plan is in Ezekiel alone. No other text gives
+the kingdom a prince with sons, so that cell reads "unspecified": the kingdom meets it because nothing
+in that kingdom rules it out.
 
 ### The second temple
 
