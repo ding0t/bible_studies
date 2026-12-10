@@ -81,3 +81,19 @@ speed = 0.82
 engine = "kokoro"
 voice = "bm_daniel,am_liam"
 speed = 0.80
+
+# For the-unforgiving-servant: each an unused voice, to be auditioned and approved by the author.
+[voice.king]                 # the king in Jesus' parable (Matthew 18:32-33)
+engine = "kokoro"
+voice = "bm_george"
+speed = 0.78
+
+[voice.servant]              # the servant who owed ten thousand talents (Matthew 18:26, 28)
+engine = "kokoro"
+voice = "am_fenrir"
+speed = 0.84
+
+[voice.fellow]               # his fellow servant, who owed a hundred denarii (Matthew 18:29)
+engine = "kokoro"
+voice = "am_santa,am_michael"
+speed = 0.82

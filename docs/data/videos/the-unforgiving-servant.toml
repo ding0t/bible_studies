@@ -1,0 +1,158 @@
+# The video of docs/data/comics/the-unforgiving-servant.toml (comic-video skill; format in its script.md).
+# Built by: python3 utils/build_video.py the-unforgiving-servant
+#
+# [[panel]] `say` replaces each comic bubble, in order, with BSB wording; the build checks it against the
+# BSB of the panel's ref. [[beat]] is the order the video tells the story in. Peter's question plays
+# alone; then the parable's mirrored rows play as pairs (the servant before the king on the left, the
+# fellow servant before the servant on the right), with a contrast card on the two debts after the
+# first pair, from the study's own arithmetic. The movements keep God's work and the reader's apart:
+# two debts, what the King gave, what it cost the King, what you do. Every chapter line, `after` line
+# and contrast `after` line is a sentence of the study (docs/content/salvation/the-unforgiving-servant.md);
+# the intro signposts and contrast rows are the video's own words, restating the verses and the
+# study's figures. The extra panel (index 10) redraws the verdict's scene with Jesus' application,
+# Matthew 18:35. The end question is the study's discussion question 5, the Be Transformed one, since
+# the last movement is what you do.
+
+column_notes = ["the King's mercy", "the servant's demand"]
+title_speak = "The Unforgiving Servant. How often must I forgive my brother?"
+point_speak = "The King has cancelled a debt you could never pay, and His Son's blood paid it. Forgive your brother from your heart, and stop counting."
+
+[[beat]]
+kind = "title"
+
+[[beat]]
+kind = "panels"
+show = [0]
+after = "Jesus takes the same number and counts out forgiveness without limit."
+
+[[beat]]
+kind = "chapter"
+title = "Two debts"
+line = "So Jesus' hearers knew this was a debt no servant could pay."
+emblem = "books"
+
+[[beat]]
+kind = "panels"
+show = [1, 2]
+intro = [
+  "On the left, the servant before the king.",
+  "On the right, the same servant before a fellow servant.",
+  "The story turns on the gap.",
+]
+
+[[beat]]
+kind = "contrast"
+title = "Two debts, to scale"
+title_speak = "One debt is six hundred thousand times the other."
+rows = [
+  { cells = ["ten thousand talents", "a hundred denarii"], speak = "One owed ten thousand talents. The other owed a hundred denarii." },
+  { cells = ["about 192,000 years of work", "about four months"], key = true, speak = "About a hundred and ninety-two thousand years of work, against about four months." },
+]
+after = [
+  "This shows that God measures your sin against Him by His holiness, at a size you could never repay, and that He cancelled it all.",
+]
+
+[[beat]]
+kind = "panels"
+show = [3, 4]
+
+[[beat]]
+kind = "thread"
+panel = 5
+
+[[beat]]
+kind = "chapter"
+title = "What the King gave"
+line = "This shows that God answers a sinner's plea with more than the sinner knows to ask."
+emblem = "gift"
+
+[[beat]]
+kind = "panels"
+show = [6, 7]
+after = "The servant had heard his own prayer in another man's mouth and refused it."
+
+[[beat]]
+kind = "panels"
+show = [8]
+after = "Mercy received is the measure of mercy owed."
+
+[[beat]]
+kind = "panels"
+show = [10]
+after = "Both cases agree that someone who goes on refusing mercy will meet the Father as the servant met the king."
+
+[[beat]]
+kind = "chapter"
+title = "What it cost the King"
+line = "This is redemption: God released His people from a debt by paying it Himself, with the blood of His Son."
+emblem = "crosses"
+emblem_scale = 3.2
+
+[[beat]]
+kind = "panels"
+show = [9]
+
+[[beat]]
+kind = "chapter"
+title = "What you do"
+line = "The King has already forgiven you more than anyone will ever owe you."
+emblem = "load"
+
+[[beat]]
+kind = "point"
+
+[[beat]]
+kind = "end"
+question = "Who owes you a hundred denarii, and what would it take to forgive them this week?"
+
+[[panel]]  # 0 Matthew 18:21-22
+say = [
+  "Lord, how many times shall I forgive my brother who sins against me? Up to *seven times*?",
+  "I tell you, not just seven times, but *seventy-seven times*!",
+]
+
+[[panel]]  # 1 Matthew 18:24
+say = ["a debtor owing *ten thousand talents* was brought to him."]
+
+[[panel]]  # 2 Matthew 18:28
+say = [
+  "one of his fellow servants who owed him *a hundred denarii*",
+  "*Pay back what you owe me!*",
+]
+
+[[panel]]  # 3 Matthew 18:26
+say = ["Have patience with me, and I will pay back *everything*."]
+
+[[panel]]  # 4 Matthew 18:29
+say = ["Have patience with me, and I will pay you back."]
+
+[[panel]]  # 5 the word thread
+words = [
+  { text = "μακροθύμησον", translit = "makrothymēson", gloss = "have patience", lang = "el" },
+  { text = "πάντα", translit = "panta", gloss = "everything", lang = "el" },
+]
+line = "the same prayer both times; only the first adds “everything”"
+speak = "Have patience, both times. Only the first servant adds, everything."
+
+[[panel]]  # 6 Matthew 18:27
+say = ["His master had compassion on him, *forgave his debt, and released him*."]
+
+[[panel]]  # 7 Matthew 18:30
+say = ["But he refused. Instead, he went and had the man thrown into prison *until he could pay his debt*."]
+
+[[panel]]  # 8 Matthew 18:31-34
+say = [
+  "You wicked servant! I forgave *all your debt*",
+  "Shouldn’t you have had mercy on your fellow servant, *just as I had on you*?",
+]
+
+[[panel]]  # 9 Matthew 26:28
+say = ["This is My blood of the covenant, which is poured out for many for the *forgiveness of sins*."]
+
+# Panels the video adds, drawn on a comic panel's scene and cast (base = its index in the comic).
+[[extra]]  # 10: Matthew 18:34-35, Jesus' application over the verdict's scene
+base = 8
+ref = "Matthew 18:34-35"
+say = [
+  { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "That is how My heavenly Father will treat each of you unless you forgive your brother *from your heart*.", at = [0.5, 0.12], w = 300 },
+]

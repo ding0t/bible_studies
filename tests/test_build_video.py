@@ -144,6 +144,30 @@ def test_every_comic_panel_layers_cleanly():
                 assert layer[layer.index(">") + 1: -len("</g>")] != empty, f"{where}: bubble {j} drew nothing"
 
 
+def test_column_banners_stand_only_over_the_headed_rows():
+    """header_row puts a comic's column headers over a later row: the full-width setting and verdict panels
+    play without a banner, and the boxes leave the headers' space above the headed row."""
+    comic = build_comics.load("the-unforgiving-servant")
+    film = bv.Film(comic, {}, 1920, 1080)
+    assert {1, 2, 3, 4, 6, 7} <= film.headed
+    assert not {0, 5, 8, 9} & film.headed
+    assert film.boxes[1][1] - (film.boxes[0][1] + film.boxes[0][3]) > 40
+
+
+def test_original_words_on_a_thread_card_never_overlap():
+    words = ["μακροθύμησον", "πάντα"]
+    xs = bv.thread_xs(words, 1920)
+    half = [bv.larkin.width_of(w, 88, True) / 2 for w in words]
+    assert xs[1] - xs[0] > half[0] + half[1]
+
+
+def test_a_long_line_under_the_panels_wraps_inside_the_frame():
+    line = "Both cases agree that someone who goes on refusing mercy will meet the Father as the servant met the king."
+    rows = bv.after_rows(line, 1920)
+    assert len(rows) == 2 and all(bv.larkin.width_of(r, 38, True) <= 1920 - 160 for r in rows)
+    assert bv.after_rows("Mercy received is the measure of mercy owed.", 1920) == ["Mercy received is the measure of mercy owed."]
+
+
 # ---- subtitles ---------------------------------------------------------------------------------------------------
 def test_subtitle_cues_fit_two_lines_of_42():
     text = "When the young man heard this, he went away in sorrow, because he had great wealth. " * 3

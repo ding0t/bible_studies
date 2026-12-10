@@ -212,6 +212,22 @@ def seconds(wav):
 
 
 # ---- the cards ------------------------------------------------------------------------------------------------
+def thread_xs(texts, fw, size=88, gap=180):
+    """Centres for the original-language words on a thread card: 420 apart, or further where a long word
+    (μακροθύμησον) would run into its neighbour, the row centred on the card."""
+    half = [larkin.width_of(t, size, True) / 2 for t in texts]
+    xs = [0.0]
+    for i in range(1, len(texts)):
+        xs.append(xs[-1] + max(420, half[i - 1] + half[i] + gap))
+    shift = fw / 2 - (xs[0] + xs[-1]) / 2
+    return [x + shift for x in xs]
+
+
+def after_rows(text, fw, size=38):
+    """The study's sentence under the panels, wrapped to the card so a long one never runs off its edges."""
+    return larkin.wrap(text, size, fw - 160, bold=True)
+
+
 class Film:
     """The cards, the layers the player animates, and each card's steps in order.
 
@@ -227,8 +243,20 @@ class Film:
         self.cards, self.layers = [], []
         rows = lib.LAYOUTS[comic["layout"]] if isinstance(comic["layout"], str) else comic["layout"]
         self.headers = comic.get("headers", [])
-        self.boxes, _ = lib.panel_boxes(rows, 108 + (40 if self.headers else 0) + (16 if comic.get("subheaders") else 0))
+        # The same boxes the comic draws, header_row included (headers over a later row).
+        head_space = (40 if self.headers else 0) + (16 if comic.get("subheaders") else 0)
+        header_row = comic.get("header_row", 0)
+        self.boxes, _ = lib.panel_boxes(rows, 108 + (head_space if header_row == 0 else 0),
+                                        {header_row: head_space} if header_row else None)
         self.col_of = [c for row in rows for c in range(len(row) - 1)]
+        # The panels the column banners stand over: rows from header_row on with one panel per header.
+        # A full-width setting or verdict panel in the same comic plays without a banner.
+        self.headed, k = set(), 0
+        for r, row in enumerate(rows):
+            for _ in row[1:]:
+                if self.headers and r >= header_row and len(row) - 1 == len(self.headers):
+                    self.headed.add(k)
+                k += 1
 
     def layer(self, lid, svg, kind):
         self.layers.append({"id": lid, "kind": kind})
@@ -263,8 +291,9 @@ class Film:
         sp = self.script["panel"][k]
         fw, fh = self.fw, self.fh
         parts, steps = [], []
+        xs = thread_xs([wd["text"] for wd in sp["words"]], fw)
         for i, wd in enumerate(sp["words"]):
-            cx = fw / 2 + (i - (len(sp["words"]) - 1) / 2) * 420
+            cx = xs[i]
             g = (larkin.text(cx, fh * 0.4, wd["text"], 88, "middle", "bold")
                  + larkin.text(cx, fh * 0.4 + 62, wd["translit"], 34, "middle", italic=True, fill=lib.MUTED)
                  + larkin.text(cx, fh * 0.4 + 112, f'“{wd["gloss"]}”', 32, "middle"))
@@ -319,9 +348,11 @@ class Film:
     def panels(self, n, b):
         show = b["show"]
         fw, fh = self.fw, self.fh
-        notes = self.script.get("column_notes") if self.headers else None
-        top = (166 if notes else 128) if self.headers else 50
-        bottom = 150 if b.get("after") else 50
+        headed = any(k in self.headed for k in show)
+        notes = self.script.get("column_notes") if headed else None
+        top = (166 if notes else 128) if headed else 50
+        rows_after = after_rows(b["after"], fw) if b.get("after") else []
+        bottom = 150 + 46 * (len(rows_after) - 1) if rows_after else 50
         gap = 56
         slot_w = (fw - gap * (len(show) + 1)) / len(show)
         svg, steps, walkers, shades, intro, scales = "", [], [], [], [], []
@@ -333,7 +364,7 @@ class Film:
             fx, fy = cx - w * s / 2, top + (fh - top - bottom - h * s) / 2
             parts, st, wk = self.panel_layers(k)
             svg += f'<g transform="translate({fx - x * s:.2f} {fy - y * s:.2f}) scale({s:.4f})">{"".join(parts)}</g>'
-            if self.headers:
+            if k in self.headed:
                 col = self.col_of[k]
                 label = self.headers[col].upper()
                 svg += (f'<g transform="translate({cx:.1f} {top - (112 if notes else 74)}) scale(2)">'
@@ -362,7 +393,8 @@ class Film:
             after.append({"unshade": True, "pulse_all": [f"p{k}_say{j}" for k in show for j, _ in enumerate(self.comic["panel"][k].get("say", []))], "hold": 1.6})
         if b.get("after"):
             lid = f"b{n}_after"
-            svg += self.layer(lid, larkin.text(fw / 2, fh - 62, b["after"], 38, "middle", "bold"), "step")
+            svg += self.layer(lid, "".join(larkin.text(fw / 2, fh - 62 - 46 * (len(rows_after) - 1 - r), row, 38, "middle", "bold")
+                                           for r, row in enumerate(rows_after)), "step")
             after.append({"pop": lid, "say": self.say("narrator", b["after"], "narration")})
         self.cards.append({"id": f"b{n}", "svg": svg, "steps": intro + steps + after, "walkers": walkers, "shades": shades,
                            "min_text": 12 * min(scales)})  # the ref tag, the comic's smallest lettering
@@ -603,6 +635,8 @@ def build(slug):
     for base in extra_base:
         film.boxes.append(film.boxes[base])
         film.col_of.append(film.col_of[base])
+        if base in film.headed:
+            film.headed.add(len(film.boxes) - 1)
     for n, b in enumerate(beats):
         getattr(film, b["kind"])(n, b)
     speak_all()
