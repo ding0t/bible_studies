@@ -1,0 +1,162 @@
+# One-minute comic for docs/content/salvation/the-unforgiving-servant.md.
+# Drawn by: python3 utils/build_comics.py the-unforgiving-servant
+# ESV wording verified against study-notes.db (esv-study-bible), 2026-12-07.
+#
+# An echo, because the parable is one: the servant before the king down the left, the fellow servant
+# before the servant down the right, beat for beat (Matthew 18:24-30). Row 1 is Peter's question
+# (18:21-22). Row 2 is the two debts, ten thousand talents (18:24) and a hundred denarii (18:28). Row
+# 3 is the two prayers; the word thread under it is the study's verified finding: Μακροθύμησον ἐπʼ
+# ἐμοί stands in 18:26 and 18:29, and only 18:26 adds πάντα (SBLGNT). Row 4 is the two answers,
+# release (18:27) and prison (18:30). Then the verdict (18:32-33), with the fellow servants who "were
+# greatly distressed" (18:31, the sigh) and the king "in anger" (18:34, the ember). The last panel
+# crosses to what the release cost: "my blood of the covenant … for the forgiveness of sins" (26:28),
+# over empty crosses.
+# The king is a figure in Jesus' story, generic and faceless; Jesus applies him to "my heavenly
+# Father" (18:35). The servants are unnamed: generic men, told apart by robe and nameplate. The prison
+# is drawn as a barred window because 18:30 says "prison" and gives it no form. The choking is 18:28's
+# "seizing him, he began to choke him".
+
+title = "The Unforgiving Servant"
+subtitle = "How often must I forgive my brother?"
+layout = [[290, 1], [300, 1, 1], [300, 1, 1], [46, 1], [300, 1, 1], [320, 1], [300, 1]]
+headers = ["Before the king", "Before the servant"]
+header_row = 1
+note = "The king is a figure in Jesus' story; Jesus applies him to \"my heavenly Father\" (Matthew 18:35). The servants are unnamed; their dress is a fixed choice."
+point = "The King has cancelled a debt you could never pay, and His Son's blood paid it. Forgive your brother from your heart, and stop counting (Matthew 18:33, 35)."
+
+[[panel]]
+ref = "Matthew 18:21-22"
+scene = "street"
+sky = "day"
+shows = "Peter, with two disciples behind him, asks Jesus a question, and Jesus answers"
+cast = [
+  { who = "peter", x = 0.22, face = "right", pose = "open", tag = "Peter" },
+  { who = "disciple", id = "twelve", name = "the disciples", n = 2, x = 0.05, x2 = 0.11, face = "right", s = 0.85 },
+  { who = "jesus", x = 0.78, face = "left", pose = "open" },
+]
+say = [
+  { by = "peter", text = "Lord, how often will my brother sin against me, and I forgive him? As many as *seven times*?", source = "esv", at = [0.30, 0.10], w = 230 },
+  { by = "jesus", text = "I do not say to you seven times, but *seventy-seven times*.", source = "esv", at = [0.72, 0.30], w = 190 },
+]
+
+[[panel]]
+ref = "Matthew 18:24"
+scene = "colonnade"
+sky = "day"
+shows = "a king seated on a raised seat; a servant is brought before him"
+props = [
+  { what = "seat", x = 0.78, s = 0.9 },
+]
+cast = [
+  { who = "king", id = "king", name = "the king", x = 0.78, face = "left", stance = "sit", pose = "open", dy = -0.14, s = 0.9 },
+  { who = "man", id = "servant", name = "the servant", x = 0.36, face = "right", pose = "fold", tone = 0, tag = "Servant" },
+]
+say = [
+  { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "one was brought to him who owed him *ten thousand talents*.", source = "esv", at = [0.42, 0.12], w = 230 },
+]
+
+[[panel]]
+ref = "Matthew 18:28"
+scene = "street"
+sky = "day"
+shows = "the servant seizes a fellow servant by the throat"
+cast = [
+  { who = "man", id = "fellow", name = "the fellow servant", x = 0.36, face = "right", pose = "open", tone = 3, tag = "Fellow servant" },
+  { who = "man", id = "servant", name = "the servant", x = 0.62, face = "left", pose = "offer", tone = 0 },
+]
+say = [
+  { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "one of his fellow servants who owed him *a hundred denarii*", source = "esv", at = [0.24, 0.08], w = 140 },
+  { by = "servant", text = "*Pay what you owe.*", source = "esv", at = [0.76, 0.24], w = 140 },
+]
+
+[[panel]]
+ref = "Matthew 18:26"
+scene = "colonnade"
+sky = "day"
+shows = "the servant on his knees before the seated king"
+props = [
+  { what = "seat", x = 0.78, s = 0.9 },
+]
+cast = [
+  { who = "king", id = "king", name = "the king", x = 0.78, face = "left", stance = "sit", pose = "stand", dy = -0.14, s = 0.9 },
+  { who = "man", id = "servant", name = "the servant", x = 0.42, face = "right", stance = "kneel", pose = "beg", tone = 0 },
+]
+say = [
+  { by = "servant", text = "Have patience with me, and I will pay you *everything*.", source = "esv", at = [0.36, 0.14], w = 190 },
+]
+
+[[panel]]
+ref = "Matthew 18:29"
+scene = "street"
+sky = "day"
+shows = "the fellow servant on his knees before the servant, who stands over him"
+cast = [
+  { who = "man", id = "servant", name = "the servant", x = 0.74, face = "left", pose = "fold", tone = 0 },
+  { who = "man", id = "fellow", name = "the fellow servant", x = 0.40, face = "right", stance = "kneel", pose = "beg", tone = 3 },
+]
+say = [
+  { by = "fellow", text = "Have patience with me, and I will pay you.", source = "esv", at = [0.36, 0.14], w = 170 },
+]
+
+[[panel]]
+kind = "thread"
+text = "Μακροθύμησον ἐπʼ ἐμοί both times; only the first adds πάντα, “everything”"
+at = [0.25, 0.75]
+
+[[panel]]
+ref = "Matthew 18:27"
+scene = "colonnade"
+sky = "dawn"
+shows = "the king stands and lifts the servant to his feet; the servant walks free"
+cast = [
+  { who = "king", id = "king", name = "the king", x = 0.70, face = "left", pose = "offer" },
+  { who = "man", id = "servant", name = "the servant", x = 0.40, face = "right", pose = "open", tone = 0 },
+]
+say = [
+  { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "out of pity for him, the master of that servant *released him and forgave him the debt*.", source = "esv", at = [0.5, 0.10], w = 250 },
+]
+
+[[panel]]
+ref = "Matthew 18:30"
+scene = "street"
+sky = "dusk"
+shows = "the fellow servant behind the bars of a prison window; the servant walks away"
+props = [
+  { what = "prison", x = 0.66, s = 0.95, front = true },
+]
+cast = [
+  { who = "man", id = "fellow", name = "the fellow servant", x = 0.66, face = "left", pose = "stand", tone = 3, dy = -0.02 },
+  { who = "man", id = "servant", name = "the servant", x = 0.22, face = "left", stance = "walk", tone = 0 },
+]
+say = [
+  { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "He refused and went and put him in prison *until he should pay the debt*.", source = "esv", at = [0.5, 0.10], w = 250 },
+]
+
+[[panel]]
+ref = "Matthew 18:31-34"
+scene = "colonnade"
+sky = "storm"
+shows = "the king, standing and angry, faces the servant, who stands with folded arms; two fellow servants watch, grieved"
+cast = [
+  { who = "king", id = "king", name = "the king", x = 0.18, face = "right", pose = "point", marks = ["ember"], tag = "The king" },
+  { who = "man", id = "servant", name = "the servant", x = 0.64, face = "left", pose = "fold", tone = 0 },
+  { who = "man", id = "watchers", name = "the fellow servants", n = 2, x = 0.86, x2 = 0.95, face = "left", tone = 1, s = 0.85, marks = ["sigh"] },
+]
+say = [
+  { by = "king", text = "You wicked servant! I forgave you *all that debt*", source = "esv", at = [0.16, 0.12], w = 150 },
+  { by = "king", text = "should not you have had mercy on your fellow servant, *as I had mercy on you*?", source = "esv", at = [0.42, 0.34], w = 200 },
+]
+
+[[panel]]
+ref = "Matthew 26:28"
+scene = "hills"
+sky = "storm"
+caption = "What the release cost the King."
+caption_w = 240
+shows = "three empty crosses on a hill under a dark sky"
+props = [
+  { what = "crosses", x = 0.5, s = 0.75 },
+]
+say = [
+  { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "this is my blood of the covenant, which is poured out for many for the *forgiveness of sins*.", source = "esv", at = [0.68, 0.24], w = 230 },
+]

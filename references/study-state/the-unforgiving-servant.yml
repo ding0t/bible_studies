@@ -1,0 +1,123 @@
+slug: "the-unforgiving-servant"
+title: "The Unforgiving Servant: A Debt No Servant Could Pay"
+status: review # thesis and outline approved by the author 2026-12-07; drafted (draft: true); next: read-bible-study in a fresh session, then review-bible-study
+target_path: "docs/content/salvation/the-unforgiving-servant.md" # salvation/: the parable's weight is the King's cancelling of an unpayable debt and the Father's judgment on one who refuses mercy (redemption, grace, the security question). forgiveness.md in christian-life/ keeps the practice of forgiving; the two divide the ground. Series weeks also sit in salvation/ (treasure and pearl) and last-things/.
+
+primary_passage: "Matthew 18:21-35"
+supporting_passages: ["Matthew 18:1-20", "Matthew 17:24-27", "Matthew 19:1", "Genesis 4:23-24", "Deuteronomy 15:1-3", "Exodus 34:6-7", "Exodus 38:25-26", "Matthew 20:2", "Matthew 5:25-26", "Matthew 6:12-15", "Matthew 7:21-23", "Matthew 24:45-51", "Matthew 13:24-30", "Matthew 22:1-14", "Matthew 26:28", "Matthew 9:6", "Luke 7:41-47", "Luke 17:3-4", "Colossians 2:13-14", "Colossians 3:13", "Ephesians 4:32", "James 2:13", "Romans 8:1", "John 5:24", "Hebrews 10:17-18"]
+# Backlog 2.6 is the brief (docs/content/about/backlog.md). Requirements: arithmetic from a primary
+# source; Peter's question in the whole fourth discourse; what "have patience with me" borrows;
+# "my heavenly Father"; revocation question with marked confidence, checked against the statement
+# of faith (bring a conflict to the author); weigh hōmoiōthē; link forgiveness.md and
+# where-two-or-three-are-gathered.md and back-link both on publish; swap the series page's planned
+# line for study: on publish.
+sibling_studies:
+  - {slug: "christian-life/forgiveness", role: cited, use: build-on, note: "Holds two readings of Matthew 6:15 and files this parable under reading two ('an unforgiving heart shows an unforgiven one'). This study works that reading out from the parable's own words. Enrich back: its talent arithmetic rests on three study notes (ESV SB, NIV BTSB, NIV CBSB 'Herod ~800 talents'); offer primary figures (Festus; Josephus Ant. 17.11.4 gives 600+200+100 for Herod's heirs). Back-link on publish (the brief)."}
+  - {slug: "israel-and-church/where-two-or-three-are-gathered", role: primary, use: link, note: "Treats Matthew 18:15-20, the church's process with a brother who sins, which Peter's question follows. Back-link on publish (the brief)."}
+  - {slug: "scripture/verses-often-misquoted", role: primary, use: link, note: "Its Matthew 18:34 entry answers 'delivered to the tormentors' as demonic access; says 'Settled: the sentence is final. Argued: whom the servant stands for'. Consistent with this exegesis. Link it for the misuse; don't repeat. Enrich: arithmetic from a study note."}
+  - {slug: "christian-life/lords-prayer", role: cited, use: link, note: "Matthew 6:12 'debts'; cites the parable with the ESV SB talent note. Enrich: primary arithmetic."}
+  - {slug: "last-things/olivet-discourse-parables", role: cited, use: enrich, note: "Uses Matthew 18:24 for the talent's scale via ESV SB. Enrich: Festus figure."}
+  - {slug: "last-things/end-of-the-age", role: primary, use: link, note: "Series week 1; the weeds (13:24) opens with the same ὡμοιώθη; the mixed field is this study's case for reading the servant."}
+  - {slug: "salvation/the-treasure-and-the-pearl", role: cited, use: link, note: "Series sibling; uses 18:12-14 (the seeking shepherd), the paragraph before Peter's question."}
+  - {slug: "christian-life/first-take-the-log-out", role: cited, use: none, note: "Cites 18:33-35 and James 2:13 in passing; consistent."}
+  - {slug: "christian-life/teaching-the-lords-prayer-at-home", role: cited, use: none, note: "Story telling of the parable for children."}
+  - {slug: "christian-life/hurt-by-the-church", role: cited, use: none, note: "18:15, 21-22 in passing."}
+genre: [gospel, parable]
+
+thesis: "God the King has cancelled, at the cost of His Son's blood, a debt you could never have paid, so forgive your brother from the heart and stop counting; the one who takes the King's mercy and refuses it to a fellow servant will meet the Father as that servant met the king."
+outline:
+  - {section: "Hook, passage, In one sentence, Key Takeaways (Lessons about Jesus, Memory verses, Be Transformed, Prayer), Study outline", says: "Peter offers seven; Jesus answers with a story about a debt of sixty million days' wages."}
+  - {section: "Peter's question in the fourth discourse", says: "Matthew 18 moves from the child and the little ones, through the Father who seeks the stray (18:14) and the brother who sins (18:15-20), to Peter's 'seven times?'. Seventy-seven reverses Lamech's vengeance word for word (Genesis 4:24 LXX); Deuteronomy 15:1-2 already released a brother's debt every seventh year in the same Greek words. Just before, kings collect from others and 'the sons are free' (Matthew 17:25-26)."}
+  - {section: "'May be compared to': what the aorist adds", says: "ὡμοιώθη in 13:24, 18:23, 22:2 beside ὁμοία ἐστίν and the future of 25:1 (and 7:24, 26). Read as 'has become like': the kingdom has taken this likeness now that the King who has 'authority on earth to forgive sins' (Matthew 9:6) is here; the future keeps what waits for His coming. Contested: a timeless (gnomic) aorist gives no difference. Short."}
+  - {section: "Ten thousand talents and a hundred denarii", says: "The arithmetic from primary sources, in the reader's terms: 60 million denarii against 100; at a denarius a day (Matthew 20:2) about 190,000 years of six-day weeks against four months; 50 years of all Antipas drew from Galilee and Perea; more than eleven years of every tax paid to Herod's three heirs; the very sum Rome took from the nation after Pompey. By the Hebrew reckoning it doubles. Sold with wife and children (2 Kings 4:1; Nehemiah 5:5)."}
+  - {section: "'Have patience with me'", says: "μακροθυμέω is the verb of μακρόθυμος, the Greek Old Testament's word for the LORD's own name, 'slow to anger' (Exodus 34:6; אֶרֶךְ אַפַּיִם). Sirach uses the same verb and construction of God (Sirach 18:11) and of a lender to the poor (Sirach 29:8), and Sirach 28:2-4 had joined forgiving a neighbour to praying for one's own sins. He asked for time and promised everything; the king, moved with pity, gave release. The fellow servant prays his own prayer back to him, word for word but 'everything'."}
+  - {section: "'As I had mercy on you'", says: "The hinge (Matthew 18:32-33): mercy received is the measure of mercy owed. The release cost the King: 'my blood of the covenant, which is poured out for many for the forgiveness [ἄφεσιν] of sins' (Matthew 26:28); 'canceling the record of debt … nailing it to the cross' (Colossians 2:14). Luke's two debtors (Luke 7:41-47) read in their own setting: the forgiven love."}
+  - {section: "Delivered to the jailers: can forgiveness be revoked?", says: "What the words say (βασανισταί, 'until he should pay all', never, Matthew 5:25-26). Settled: a real, final judgment that Jesus applies with οὕτως. The case that forgiveness was revoked, at full strength (v32 'I forgave you all that debt'; Chrysostom; the schoolmen via Trench). The case that the refusal exposed a heart the mercy never reached (the parable's genre; 'from your heart'; his prayer of repayment; Matthew's mixed field and the other σύνδουλοι servant, 24:48-51; 'I never knew you', 7:23; the tree and its fruit). The verdict: weight on the second, held as contested; Exodus 34:6-7, the God who forgives and will by no means clear the guilty. Link Verses Often Misquoted for the 'tormentors' misuse."}
+  - {section: "'My heavenly Father … from your heart'", says: "The application (Matthew 18:35): 'my' Father, 'every one of you', 'your brother', 'from your heart'. The church-age restatement keeps the parable's order (Ephesians 4:32; Colossians 3:13). Link Forgive Us Our Debts for how to forgive and Where Two or Three Are Gathered for the church's process."}
+  - {section: "Discussion questions; References & Recommended Reading", says: "Facets mirroring Key Takeaways; the language question on μακροθυμέω."}
+word_budget: 4500
+word_budget_reason: "Same as the series weeks (The Mustard Seed and the Leaven 4,500; The Treasure and the Pearl 4,200): the revocation question needs both cases at full strength, and the brief asks for the arithmetic, the discourse context, the borrowed prayer and the aorist each to be treated."
+
+stages:
+  scoping:
+    done: true
+    notes: "Backlog 2.6 read; series page and both published weeks read for shape (Key Takeaways with Lessons about Jesus / Memory verses / Be Transformed / Prayer, Study outline, sections of 2-5 subheadings, contested question given its own section with both cases and a verdict). passage_brief run 2026-12-07."
+  exegesis:
+    historical_context:
+      done: true
+      notes: "Money: Festus, De verborum significatu s.v. Talentorum: 'Atticum est sex milium denarium' (p. 359 Müller; p. 542 Thewrewk de Ponor 1889, archive.org deverborumsignif00festuoft, read 2026-12-07). Denarius = a day's wage (Matthew 20:2). Josephus Ant. 17.11.4 (Whiston): Galilee and Perea paid Antipas 200 talents a year, Philip 100, Archelaus 600 (Gutenberg #2848, read 2026-12-07). Ant. 14.4.5: 'the Romans exacted of us, in a little time, above ten thousand talents'. Ant. 3.8.2: shekel 'equal to four Athenian drachmae'. Exodus 38:25-26: 603,550 half-shekels = 100 talents + 1,775 shekels, so talent = 3,000 shekels; Matthew 17:27 one shekel pays two two-drachma taxes. Plutarch Solon 15.4: mina of 100 drachmas (Thayer/Loeb, verified by fetcher). Arithmetic: 10,000 x 6,000 = 60,000,000 denarii; ratio 600,000:1; 60,000,000 / 312 working days = ~192,000 years; 100 denarii = ~3.8 months of six-day weeks. Hebrew reckoning: 3,000 x 4 = 12,000 drachmas a talent, double. Selling a debtor's family: 2 Kings 4:1, Nehemiah 5:5 (verify ESV at drafting). Torturing debtors: Trench cites Livy 2.23 (verify before use or leave out)."
+    literary_context:
+      done: true
+      notes: "Fourth discourse 18:1-35, closed by 'when Jesus had finished these sayings' (19:1). Movement: greatest/child (1-5), causing little ones to stumble (6-9), the Father seeks the stray, 'not the will of my Father' (10-14), the brother who sins (15-20), Peter's question and the parable (21-35). Διὰ τοῦτο (18:23) ties the parable to 'seventy-seven'. Preceded by the temple tax (17:24-27): kings take tax from others, 'the sons are free', Peter pays with one shekel. Parallels: Luke 17:3-4 (seven times a day; STEP lists); Luke 7:41-43 (two debtors, a different scene; read in its own setting). σύνδουλος only Matthew 18:28-33 and 24:49. Genesis 4:24 LXX ἑβδομηκοντάκις ἑπτά is corroborated (bible_trace strength 15.4). Deuteronomy 15:2 LXX: ἀφήσεις πᾶν χρέος … ὃ ὀφείλει … τὸν ἀδελφόν σου οὐκ ἀπαιτήσεις, every seven years."
+    content_word_studies:
+      done: true
+      notes: "ὡμοιώθη: MACULA glosses all three aorists (13:24; 18:23; 22:2) 'has become like'; future ὁμοιωθήσεται at 7:24, 26; 25:1. UGG on the aorist gives the default sense only; the gnomic reading is the alternative. Mark contested."
+      terms:
+        - {word: "ὡμοιώθη", language: greek, transliteration: "hōmoiōthē", strongs_id: "G3666", gloss: "has been likened / has become like", notes: "aorist passive of ὁμοιόω; 3 of 8 Matthew uses"}
+        - {word: "μακροθύμησον", language: greek, transliteration: "makrothymēson", strongs_id: "G3114", gloss: "have patience", notes: "NT 10x incl. 18:26, 29; LXX Prov 19:11, Job 7:16, Sir 2:4; 18:11; 29:8; 35:19, Bar 4:25. Adjective μακρόθυμος renders אֶרֶךְ אַפַּיִם in Exodus 34:6 (Brenton LXX checked). Construction μακροθυμέω ἐπί + dative also Sirach 18:11; 29:8."}
+        - {word: "μυρίων ταλάντων", language: greek, transliteration: "myriōn talantōn", strongs_id: "G3463 / G5007", gloss: "ten thousand talents", notes: "μύριοι: NT only Matthew 18:24; 1 Corinthians 4:15; 14:19"}
+        - {word: "δάνειον", language: greek, transliteration: "daneion", strongs_id: "G1156", gloss: "loan", notes: "NT hapax (18:27); LXX Deuteronomy 15:8, 10; 24:11"}
+        - {word: "σπλαγχνισθείς", language: greek, transliteration: "splanchnistheis", strongs_id: "G4697", gloss: "moved with pity", notes: "Matthew uses it otherwise only of Jesus (9:36; 14:14; 15:32; 20:34)"}
+        - {word: "ἀφῆκεν", language: greek, transliteration: "aphēken", strongs_id: "G863", gloss: "released, forgave", notes: "18:21, 27, 32, 35; Matthew 6:12, 14-15; ἄφεσις Matthew 26:28; Deuteronomy 15:1-2 LXX"}
+        - {word: "βασανισταῖς", language: greek, transliteration: "basanistais", strongs_id: "G930", gloss: "jailers, torturers", notes: "NT hapax; βασανίζω in Matthew 8:6, 29; 14:24"}
+        - {word: "ἀπὸ τῶν καρδιῶν ὑμῶν", language: greek, transliteration: "apo tōn kardiōn hymōn", strongs_id: "G2588", gloss: "from your hearts", notes: "18:35"}
+  hermeneutics:
+    cultural_vs_transcultural:
+      done: true
+      notes: "Debt slavery and the jail are the story's world; the principle (mercy received obliges mercy given, and the Father judges a merciless heart) is restated for the church in Ephesians 4:32; Colossians 3:13; James 2:13."
+    theological_principle:
+      done: true
+      notes: "Settled: the King's forgiveness comes first and is free; it obliges forgiveness without counting; the Father will judge one who will not forgive from the heart, and the judgment is final (until he pays all = never; Chrysostom Hom. 61.4 'that is, for ever; for he will never repay'). Contested: whether the reversal pictures a true believer's justification revoked. Weight on: the refusal exposes a heart the mercy never reached (Matthew's mixed field; 7:21-23; 24:48-51; the fruit and the tree; 'from your heart'; his own prayer of repayment, which Trench reads as self-righteousness), set beside John 5:24; Romans 8:1, 33-34; Hebrews 10:17-18. Case for revocation stated at full strength: v32; Chrysostom Hom. 61.4 ('revoking the sentence and the gift'; 'the graces and the gifts are without repentance, but wickedness has had such power as to set aside even this law'); Aquinas ST III q.88 and Cajetan via Trench; Trench's own forgiveness conditional on abiding (John 15:6). Statement of faith check: consistent (justification 'neither improves nor erodes with my performance'; Romans 8:1; Romans 8:30). No conflict to bring to the author; the revocation case is presented as the other side of a contested reading."
+    application_draft:
+      done: true
+      notes: "In the draft's last section: go back to the king's room, release the debt, stop counting, let it go from the heart; Ephesians 4:32 and Colossians 3:13 keep the parable's order for the church."
+  cross_reference:
+    done: false
+    cross_refs:
+      - {ref: "Genesis 4:24", relation: "seventy-seven, Lamech's vengeance reversed (quotation of LXX wording)"}
+      - {ref: "Deuteronomy 15:1-2", relation: "release of a brother's debt every seventh year, same Greek words (likely echo)"}
+      - {ref: "Exodus 34:6-7", relation: "μακρόθυμος, the LORD's name; forgives and will by no means clear the guilty"}
+      - {ref: "Matthew 5:25-26", relation: "prison until the last penny"}
+      - {ref: "Matthew 6:12, 14-15", relation: "debts; the same warning"}
+      - {ref: "Matthew 26:28", relation: "blood poured out for ἄφεσις of sins: what the release cost"}
+      - {ref: "Luke 7:41-47", relation: "two debtors; the forgiven love"}
+    translations_compared: ["ESV", "BSB"]
+    divergences_noted: "18:22 seventy-seven (ESV) vs seventy times seven (BSB margin, Genesis 4:24 LXX); 18:34 TR 'all that was due to him' vs CT 'all his debt'; 18:35 CT omits 'their trespasses'. None changes the reading."
+  drafting:
+    done: true
+    file: "docs/content/salvation/the-unforgiving-servant.md"
+    notes: "Drafted 2026-12-07 at 4,5xx words under the 4,500 budget (validator). Every ESV quotation verified with study_verse. Graphics: drawn plate salvation/two-debts-to-scale.svg (utils/build_salvation_graphics.py; pattern kind, every figure computed from the sourced constants); one-minute comic docs/data/comics/the-unforgiving-servant.toml (echo layout under a full-width setting panel: new header_row key, generic `king` role and `prison` prop added to utils/lib/comic.py); comic video docs/data/videos/the-unforgiving-servant.toml (built and assessed, not recorded: awaiting the author's approval of the voices king/servant/fellow, the four own-words lines, chapter titles and question). Discussion question 5 reworded so the video can quote it whole."
+  review:
+    done: false
+    validated: false
+
+prophecy_ledger: []
+open_questions:
+  - "On publish (the brief): back-links from christian-life/forgiveness.md and israel-and-church/where-two-or-three-are-gathered.md; swap the series page's planned line for study: salvation/the-unforgiving-servant.md; re-run commentary_index.py and section_index.py."
+  - "Video: audition the three new voices (voices.toml king, servant, fellow) and record with capture.py once the author approves; 4:22 runs over the 3-minute target (warn to 5)."
+  - "Rabbinic 'three times' (BKC; forgiveness.md via ESV SB on Luke 17:3-4): primary is b. Yoma 86b (R. Jose b. Judah, from Amos 1:3; 2:6). Check on Sefaria before use; date it (Talmud is later than the NT)."
+  - "Scofield 1917 on Matthew 6:12 ('legal ground'; under grace forgive because forgiven, Ephesians 4:32): fetch if the draft cites what classic dispensationalism held. BKC (Barbieri) on 18:23-35 is silent on the revocation question; it says 'a talent was probably a measure of gold', which the parable doesn't say."
+  - "Matthew 18:14: ESV 'my Father', BSB/SBLGNT 'your Father': a variant, so the draft cites 18:10, 19, 35 for 'my Father' and leaves 18:14 out. Settled."
+  - "Chrysostom on 'my Father' (Hom. 61.4: 'not your Father, but my Father … not meet for God to be called the Father of such a one'); Trench disputes it from 18:19. Use only with both."
+  - "Drawn graphic: the two debts to scale (pattern kind). A one-minute comic after the thesis is settled."
+  - "Herod the Great's revenue: forgiveness.md says about 800 talents (NIV CBSB); Josephus Ant. 17.11.4 gives the heirs 900 between them. Offer the primary figure back; author's call."
+resources_consulted:
+  - {type: other, title: "De verborum significatu, s.v. Talentorum", author: "Sextus Pompeius Festus, ed. Thewrewk de Ponor (Budapest, 1889)", note: "archive.org/details/deverborumsignif00festuoft; p. 542 (p. 359 Müller): Attic talent = 6,000 denarii"}
+  - {type: other, title: "Antiquities of the Jews 3.8.2; 14.4.5; 17.11.4", author: "Flavius Josephus, tr. Whiston", note: "Project Gutenberg #2848"}
+  - {type: other, title: "Life of Solon 15.4", author: "Plutarch, tr. Perrin (Loeb, 1914)", note: "penelope.uchicago.edu Thayer"}
+  - {type: commentary, title: "Homilies on Matthew, Homily 61", author: "John Chrysostom (NPNF1 vol. 10)", note: "newadvent.org/fathers/200161.htm; §1, §4"}
+  - {type: commentary, title: "Notes on the Parables of Our Lord, VIII The Unmerciful Servant", author: "R. C. Trench (1855)", note: "$BIBLE_MEDIA_ROOT historic-commentary; the debt, the prayer, the tormentors, Utrum peccata semel dimissa redeant"}
+  - {type: commentary, title: "The Bible Knowledge Commentary, Matthew", author: "Louis A. Barbieri Jr.", note: "18:21-35; silent on revocation"}
+  - {type: other, title: "Sirach 18:11; 28:1-7; 29:1-8 (LXX, Brenton Greek)", author: "", note: "background: μακροθυμέω ἐπί; forgive your neighbour and your sins will be released"}
+evidence:
+  - {id: mt18-23-esv, what: "may be compared to a king", tool: study_verse, args: {book: Matt, chapter: 18, verse: 23, work_id: esv-study-bible}, expect_contains: "may be compared to a king who wished to settle accounts", checked: 2026-12-07}
+  - {id: mt18-34-esv, what: "delivered him to the jailers", tool: study_verse, args: {book: Matt, chapter: 18, verse: 34, work_id: esv-study-bible}, expect_contains: "delivered him to the jailers, until he should pay all his debt", checked: 2026-12-07}
+  - {id: mt20-2-esv, what: "a denarius a day", tool: study_verse, args: {book: Matt, chapter: 20, verse: 2, work_id: esv-study-bible}, expect_contains: "a denarius a day", checked: 2026-12-07}
+  - {id: ex38-25-esv, what: "100 talents and 1,775 shekels", tool: study_verse, args: {book: Exod, chapter: 38, verse: 25, work_id: esv-study-bible}, expect_contains: "a hundred talents and 1,775 shekels", checked: 2026-12-07}
+  - {id: mt18-aorist, what: "hōmoiōthē at 13:24, 18:23, 22:2", tool: bible_word, args: {strongs: G3666, book: Matt}, expect_contains: "ὡμοιώθη", checked: 2026-12-07}
+  - {id: makrothymeo-sir29, what: "μακροθυμέω in Sirach 29:8", tool: bible_word, args: {strongs: G3114}, expect_contains: "\"book\": \"Sir\"", checked: 2026-12-07}
+  - {id: basanistes-hapax, what: "βασανιστής only Matthew 18:34", tool: bible_word, args: {strongs: G930}, expect_contains: "βασανισταῖς", checked: 2026-12-07}
+  - {id: chrys-hom61, what: "Chrysostom on 'for ever; for he will never repay'", tool: web, args: {url: "https://www.newadvent.org/fathers/200161.htm"}, expect_contains: "that is, for ever; for he will never repay", checked: 2026-12-07}
+  - {id: josephus-tribute, what: "Antipas 200, Philip 100, Archelaus 600 talents", tool: web, args: {url: "https://www.gutenberg.org/cache/epub/2848/pg2848.txt"}, expect_contains: "amounted annually to two hundred talents", checked: 2026-12-07}
+  - {id: mt18-26-gk, what: "πάντα in 18:26 only", tool: bible_passage, args: {book: Matt, chapter: 18, verse_start: 26, verse_end: 26, translation: SBLGNT}, expect_contains: "πάντα", checked: 2026-12-07}
+last_updated: "2026-12-07"

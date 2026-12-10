@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1784" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t d">
+<title id="t">Two debts, to scale: ten thousand talents and a hundred denarii</title>
+<desc id="d">Two grids to one scale. The upper grid is the servant's debt of 10,000 talents, a hundred squares by a hundred, one square a talent. (1) One square, in red: one talent is 6,000 denarii (Festus), about 19 years of work. (2) The bottom two rows, in blue: 200 talents, one year of the tax Galilee and Perea paid Antipas (Josephus, Antiquities 17.11.4); the whole grid is 50 such years. (3) The bottom nine rows, outlined: 900 talents, one year of the tax paid to all three of Herod's heirs. (4) The whole debt: 60,000,000 denarii, about 192,000 years of work at 312 days a year. The lower grid opens out the red square: 6,000 dots, one denarius each. (5) Its first row, in red, is the fellow servant's debt of 100 denarii, about 4 months of work. One debt is 600,000 times the other. Dashed: by the Hebrew reckoning, a talent of 3,000 shekels at four drachmae, the sum doubles. Closing verse: Matthew 18:33.</desc>
+<rect width="720" height="1784" fill="#faf6ec"/>
+<rect x="8" y="8" width="704" height="1768" fill="none" stroke="#3b2f1e" stroke-width="2.5"/>
+<rect x="14" y="14" width="692" height="1756" fill="none" stroke="#3b2f1e" stroke-width="0.8"/>
+<text x="360.0" y="40.0" font-size="26" fill="#3b2f1e" text-anchor="middle" font-weight="bold" letter-spacing="2">TWO DEBTS, TO SCALE</text>
+<text x="360.0" y="68.0" font-size="15" fill="#6b5a3e" text-anchor="middle" font-style="italic">Matthew 18:24, 28, reckoned from Festus, Josephus and Matthew 20:2</text>
+<path d="M210.0 82 H510.0" stroke="#3b2f1e" stroke-width="0.8"/>
+<circle cx="360.0" cy="82" r="3" fill="#3b2f1e"/>
+<text x="60.0" y="122.0" font-size="17" fill="#3b2f1e" font-weight="bold">The servant's debt: 10,000 talents</text>
+<text x="660.0" y="122.0" font-size="13" fill="#6b5a3e" text-anchor="end" font-style="italic">one square = one talent</text>
+<defs><pattern id="p-talent" width="6" height="6" patternUnits="userSpaceOnUse" x="60" y="134"><rect x="0.5" y="0.5" width="5" height="5" fill="#f6ecd0" stroke="#a67c3d" stroke-width="0.9"/></pattern></defs>
+<rect x="60" y="134" width="600" height="600" fill="url(#p-talent)" stroke="#3b2f1e" stroke-width="1.2"/>
+<rect x="60" y="722" width="600" height="12" fill="#2f4f7f" fill-opacity="0.55" stroke="#2f4f7f" stroke-width="1.2"/>
+<rect x="57" y="679" width="606" height="58" fill="none" stroke="#2f4f7f" stroke-width="2"/>
+<rect x="60" y="134" width="6" height="6" fill="#8b1e1e"/>
+<circle cx="82" cy="152" r="11" fill="#f1dcd4" stroke="#3b2f1e" stroke-width="1.6"/>
+<text x="82.0" y="156.5" font-size="13" fill="#3b2f1e" text-anchor="middle" font-weight="bold">1</text>
+<path d="M66 140 L74 145" stroke="#8b1e1e" stroke-width="1.5"/>
+<circle cx="640" cy="704" r="11" fill="#faf6ec" stroke="#3b2f1e" stroke-width="1.6"/>
+<text x="640.0" y="708.5" font-size="13" fill="#3b2f1e" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="640" cy="662" r="11" fill="#faf6ec" stroke="#3b2f1e" stroke-width="1.6"/>
+<text x="640.0" y="666.5" font-size="13" fill="#3b2f1e" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="360.0" cy="394.0" r="11" fill="#faf6ec" stroke="#3b2f1e" stroke-width="1.6"/>
+<text x="360.0" y="398.5" font-size="13" fill="#3b2f1e" text-anchor="middle" font-weight="bold">4</text>
+<rect x="86.0" y="752.0" width="574.0" height="48.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="93.0" y="772.3" font-size="13.5" fill="#3b2f1e">One talent: 6,000 denarii. "The Attic is six thousand denarii" (Festus, De</text>
+<text x="93.0" y="789.3" font-size="13.5" fill="#3b2f1e">verborum significatu). At a denarius a day, about 19 years of work.</text>
+<circle cx="68" cy="776.0" r="11" fill="#f1dcd4" stroke="#3b2f1e" stroke-width="1.6"/>
+<text x="68.0" y="780.5" font-size="13" fill="#3b2f1e" text-anchor="middle" font-weight="bold">1</text>
+<rect x="86.0" y="808.0" width="574.0" height="65.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="93.0" y="828.3" font-size="13.5" fill="#3b2f1e">200 talents: one year of the tax Galilee and Perea paid Antipas, who ruled Galilee</text>
+<text x="93.0" y="845.3" font-size="13.5" fill="#3b2f1e">when Jesus told the story (Josephus, Antiquities 17.11.4). The whole grid is 50</text>
+<text x="93.0" y="862.3" font-size="13.5" fill="#3b2f1e">such years.</text>
+<circle cx="68" cy="840.5" r="11" fill="#faf6ec" stroke="#3b2f1e" stroke-width="1.6"/>
+<text x="68.0" y="845.0" font-size="13" fill="#3b2f1e" text-anchor="middle" font-weight="bold">2</text>
+<rect x="86.0" y="881.0" width="574.0" height="48.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="93.0" y="901.3" font-size="13.5" fill="#3b2f1e">900 talents: one year of every tax paid to all three of Herod's heirs (the same</text>
+<text x="93.0" y="918.3" font-size="13.5" fill="#3b2f1e">chapter). The debt is more than 11 years of it.</text>
+<circle cx="68" cy="905.0" r="11" fill="#faf6ec" stroke="#3b2f1e" stroke-width="1.6"/>
+<text x="68.0" y="909.5" font-size="13" fill="#3b2f1e" text-anchor="middle" font-weight="bold">3</text>
+<rect x="86.0" y="937.0" width="574.0" height="48.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="93.0" y="957.3" font-size="13.5" fill="#3b2f1e">10,000 talents: 60,000,000 denarii, about 192,000 years of a labourer's days at</text>
+<text x="93.0" y="974.3" font-size="13.5" fill="#3b2f1e">312 a year.</text>
+<circle cx="68" cy="961.0" r="11" fill="#faf6ec" stroke="#3b2f1e" stroke-width="1.6"/>
+<text x="68.0" y="965.5" font-size="13" fill="#3b2f1e" text-anchor="middle" font-weight="bold">4</text>
+<path d="M63.0 140 C30 434 30 955 60 1007" fill="none" stroke="#8b1e1e" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="60.0" y="1015.0" font-size="17" fill="#3b2f1e" font-weight="bold">Square 1 enlarged a hundred times: one talent</text>
+<text x="660.0" y="1015.0" font-size="13" fill="#6b5a3e" text-anchor="end" font-style="italic">one dot = one denarius, a day's wage</text>
+<defs><pattern id="p-denarius" width="6" height="6" patternUnits="userSpaceOnUse" x="60" y="1027"><circle cx="3.0" cy="3.0" r="2.0" fill="#a89f8c"/></pattern></defs>
+<rect x="60" y="1027" width="600" height="360" fill="url(#p-denarius)" stroke="#3b2f1e" stroke-width="1.2"/>
+<rect x="60" y="1027" width="600" height="6" fill="#8b1e1e"/>
+<circle cx="360.0" cy="1049" r="11" fill="#f1dcd4" stroke="#3b2f1e" stroke-width="1.6"/>
+<text x="360.0" y="1053.5" font-size="13" fill="#3b2f1e" text-anchor="middle" font-weight="bold">5</text>
+<rect x="86.0" y="1405.0" width="574.0" height="48.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="93.0" y="1425.3" font-size="13.5" fill="#3b2f1e">The fellow servant's debt: 100 denarii, the first row of this one square. About 4</text>
+<text x="93.0" y="1442.3" font-size="13.5" fill="#3b2f1e">months of work (Matthew 18:28; 20:2).</text>
+<circle cx="68" cy="1429.0" r="11" fill="#f1dcd4" stroke="#3b2f1e" stroke-width="1.6"/>
+<text x="68.0" y="1433.5" font-size="13" fill="#3b2f1e" text-anchor="middle" font-weight="bold">5</text>
+<rect x="60.0" y="1477.0" width="600.0" height="72.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="360.0" y="1501.0" font-size="14" fill="#8b1e1e" text-anchor="middle" font-weight="bold">One debt is 600,000 times the other.</text>
+<text x="360.0" y="1518.3" font-size="13.5" fill="#3b2f1e" text-anchor="middle">Drawn at one scale, the hundred denarii is a sixtieth of one square among ten</text>
+<text x="360.0" y="1535.3" font-size="13.5" fill="#3b2f1e" text-anchor="middle">thousand.</text>
+<rect x="60.0" y="1559.0" width="600.0" height="48.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="360.0" y="1579.5" font-size="13" fill="#6b5a3e" text-anchor="middle">By the Hebrew reckoning the sum doubles: a talent of 3,000 shekels (Exodus 38:25-26) at</text>
+<text x="360.0" y="1595.5" font-size="13" fill="#6b5a3e" text-anchor="middle">four drachmae a shekel (Antiquities 3.8.2) is 12,000 drachmas.</text>
+<rect x="120" y="1625" width="34" height="18" rx="3" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="162.0" y="1639.0" font-size="13" fill="#3b2f1e">Stated in a source</text>
+<rect x="311.0" y="1625" width="34" height="18" rx="3" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="353.0" y="1639.0" font-size="13" fill="#3b2f1e">Reckoned from the sources</text>
+<path d="M210.0 1663 H510.0" stroke="#a67c3d" stroke-width="0.8"/>
+<text x="360.0" y="1687.0" font-size="16" fill="#3b2f1e" text-anchor="middle" font-style="italic">“Should not you have had mercy on your fellow servant, as I had mercy on</text>
+<text x="360.0" y="1709.0" font-size="16" fill="#3b2f1e" text-anchor="middle" font-style="italic">you?”</text>
+<text x="360.0" y="1731.0" font-size="13" fill="#6b5a3e" text-anchor="middle" font-style="italic">Matthew 18:33 (ESV)</text>
+<text x="696.0" y="1762.0" font-size="11" fill="#6b5a3e" text-anchor="end" font-style="italic">After the manner of Clarence Larkin · the-way.lewy.au</text>
+</svg>
