@@ -52,6 +52,7 @@ The roles anyone may fill, varied by `tone` so a crowd is not clones:
 | `bride` | Bright white linen and a white veil: the Bride as Revelation pictures God's people (19:7-8). Say in the caption that it is John's picture |
 | `harlot` | Royal purple, a scarlet veil and a gold girdle, "arrayed in purple and scarlet, and adorned with gold" (Revelation 17:4); `holds = "cup"` for the golden cup. Babylon as John pictures her, a city (17:18): say so in the caption or `note`, and do not draw the beast or name the city |
 | `egyptian` | An Egyptian woman of rank: pleated white linen, a black shoulder-length wig, a gold broad collar, bare-headed. Drawn for Potiphar's wife, whom Scripture leaves unnamed; the dress is period background, so the comic's `note` says so. `holds = "garment"` for Joseph's garment (Genesis 39:12) |
+| `king` | A king in one of Jesus' parables (Matthew 18:23; 22:2): a gold circlet over short hair and a full beard, a slate-indigo robe and a purple stole (kings' purple, Judges 8:26). Generic and unnamed; the parables give no dress, so it is a fixed choice. Seat him with the `seat` prop, `stance = "sit"`, `dy = -0.14 * s` |
 | `robed` | A white robe and pale stole, no head cloth: one clothed in the robe "made white in the blood of the Lamb" (Revelation 7:14). Brighter than the priest's linen, so it reads as a gift and not an office |
 
 ## Poses, panels and props
@@ -135,6 +136,7 @@ The roles anyone may fill, varied by `tone` so a crowd is not clones:
   tree chopped down, stump, felled trunk and birds flying off (Daniel 4:14), and `leavened_loaf` a
   risen loaf for the Feast of Weeks' "two loaves… baked with leaven" (Leviticus 23:17); give it a `y`
   to set it in a priest's raised hands. Also
+  `prison`, a barred window in a stone wall (Matthew 18:30): give it `front = true` and stand a figure at its `x` so he shows between the bars. Also
   `refined`, the counterpart of `burning`: gold, silver and precious stones standing whole in the
   fire on the same foundation (1 Corinthians 3:12-14). Also `beam` (the timber of Matthew 7:5, laid down), `figleaves` (the sewn loincloths of
   Genesis 3:7, cast off on the ground), `fruit_tree` (a tree "good for food", Genesis 2:9, with
@@ -164,6 +166,10 @@ The roles anyone may fill, varied by `tone` so a crowd is not clones:
   row, and `subheaders` a small italic line under each (the span of each day, in three-days).
   `first_column_past = true` colours the first column sepia, to match `flashback = true` on its
   panels.
+- **`header_row = 1`** sets the column headers over a later row, for a comic that opens on one
+  full-width setting panel and then runs in two columns (`the-unforgiving-servant`: Peter's question,
+  then the servant before the king beside the fellow servant before the servant). The headers' space
+  moves to above that row, and the video plays the full-width panels without a banner.
 - **A time gap** is a panel with `kind = "gap"`, `text` and `ref`, on its own short row (`[46, 1]`):
   no frame, a dotted rule across the page and the span on a ribbon. It is not counted or numbered.
 - **A word thread** is a panel with `kind = "thread"`, `text` and `at` (fractions of the page width),

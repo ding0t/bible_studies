@@ -104,6 +104,12 @@ CAST = {
     # linen and gold at Joseph's own rise (41:42). Bare-headed, set apart from the veiled cast.
     "egyptian": dict(name="an Egyptian woman", robes=["#f6f1e2"], edge="#a99f88", mantle=None, hair="wig",
                      hair_color="#15110d", collar=True, pleated=True, beard=False),
+    # A king in one of Jesus' parables (Matthew 18:23; 22:2), unnamed and generic: a gold circlet over
+    # short hair and a full beard, a slate-indigo robe and a purple stole, the colour of kings' dress
+    # (Judges 8:26). The parables give no detail of his dress, so it is a fixed choice, kept apart from
+    # Nebuchadnezzar's tall Babylonian cap and every reserved tunic colour.
+    "king": dict(name="a king", robes=["#3a3f6e"], mantle="stole", mantle_fill="#6b2d6b", hair="short",
+                 beard="full", circlet=True, belt=GOLD),
     "robed": dict(name="a believer in a white robe", robes=["#fdfbf5", "#f9f6ee"], edge="#a99f88",
                   mantle="stole", mantle_fill="#f4ecd6", hair="short", beard=True),
 }
@@ -497,6 +503,10 @@ def figure(who, x, y, s=1.0, face=1, pose="stand", stance="stand", holds=None, t
         # A broad collar of gold and coloured beads across the shoulders.
         top.append(f'<path d="M-13 -78 Q2 -66 15 -78 L15 -73 Q2 -60 -13 -73 Z" fill="{GOLD}" stroke="{GOLD_EDGE}" stroke-width="0.8"/>'
                    f'<path d="M-11 -75 Q2 -66 13 -75" fill="none" stroke="#2f6f8f" stroke-width="1.4"/>')
+    if c.get("circlet"):
+        # A plain gold circlet with three low points, for a parable's king.
+        top.append(f'<path d="M-11 -99 L-11 -104 L-6 -101 L2 -108 L10 -101 L15 -104 L15 -98 Q2 -95 -11 -99 Z" '
+                   f'fill="{GOLD}" stroke="{GOLD_EDGE}" stroke-width="0.9"/>')
     if c.get("phylactery"):
         top.append(f'<rect x="7" y="-106" width="7" height="6" fill="#1f1810" transform="rotate(18 10 -103)"/>')
     if c.get("beard") == "full":
@@ -1859,7 +1869,27 @@ def prop_leavened_loaf(x, y, s):
             '<path d="M-5 -6 l3 -3 M2 -7 l3 -3" stroke="#8d6a3e" stroke-width="0.8"/></g>')
 
 
-PROPS = {"beam": prop_beam, "fruit_tree": prop_fruit_tree, "thicket": prop_thicket, "serpent": prop_serpent, "vine": prop_vine, "sheep": prop_sheep, "load": prop_load, "shaft": prop_shaft, "spring": prop_spring, "yoke": prop_yoke, "well": prop_well, "tomb_sealed": prop_tomb_sealed, "jar": prop_jar, "lampstand": prop_lampstand, "golden_lampstand": prop_golden_lampstand, "gift": prop_gift, "crosses": prop_crosses, "tomb": prop_tomb, "cloud": prop_cloud,
+def prop_prison(x, y, s):
+    """A prison's barred window in a stone wall (Matthew 18:30: "put him in prison"), drawn with
+    `front = true` over a figure standing behind it, who shows between the bars."""
+    w, h, ow, oh, oy = 150, 120, 74, 64, -102
+    hole = f"M{-ow / 2} {oy} h{ow} v{oh} h{-ow} Z"
+    out = [f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})">',
+           f'<path d="M{-w / 2} {-h} h{w} v{h} h{-w} Z {hole}" fill="{STONE}" fill-rule="evenodd" '
+           f'stroke="{STONE_EDGE}" stroke-width="1.4"/>']
+    for row in range(5):
+        yy = -h + row * h / 5
+        out.append(f'<path d="M{-w / 2} {yy:.1f} H{-ow / 2} M{ow / 2} {yy:.1f} H{w / 2}" stroke="{STONE_EDGE}" stroke-width="0.6"/>')
+    out.append(f'<path d="M{-w / 2} {oy + oh} H{w / 2}" stroke="{STONE_EDGE}" stroke-width="0.6"/>')
+    for k in range(1, 6):
+        bx = -ow / 2 + k * ow / 6
+        out.append(f'<path d="M{bx:.1f} {oy} V{oy + oh}" stroke="#2a2420" stroke-width="3.2"/>')
+    out.append(f'<path d="M{-ow / 2} {oy + oh / 2} H{ow / 2}" stroke="#2a2420" stroke-width="2.4"/>')
+    out.append('</g>')
+    return "".join(out)
+
+
+PROPS = {"prison": prop_prison, "beam": prop_beam, "fruit_tree": prop_fruit_tree, "thicket": prop_thicket, "serpent": prop_serpent, "vine": prop_vine, "sheep": prop_sheep, "load": prop_load, "shaft": prop_shaft, "spring": prop_spring, "yoke": prop_yoke, "well": prop_well, "tomb_sealed": prop_tomb_sealed, "jar": prop_jar, "lampstand": prop_lampstand, "golden_lampstand": prop_golden_lampstand, "gift": prop_gift, "crosses": prop_crosses, "tomb": prop_tomb, "cloud": prop_cloud,
          "ruin": prop_ruin, "breath": prop_breath, "fire": prop_fire, "burning": prop_burning, "rooster": prop_rooster, "kophinos": prop_kophinos, "spyris": prop_spyris,
          "hull": prop_hull, "loaf": prop_loaf, "refined": prop_refined, "bema": prop_bema, "throne": prop_throne, "seat": prop_seat,
          "books": prop_books, "crown": prop_crown, "figleaves": prop_figleaves, "hand": prop_hand, "wall": prop_wall, "idol": prop_idol,
@@ -2273,9 +2303,11 @@ def problem(msg):
     PROBLEMS.append(msg)
 
 
-def panel_boxes(rows, top):
+def panel_boxes(rows, top, gaps=None):
+    """gaps: {row index: extra space above that row}, for column headers set over a later row."""
     boxes, y = [], top
-    for row in rows:
+    for r, row in enumerate(rows):
+        y += (gaps or {}).get(r, 0)
         h, weights = row[0], row[1:]
         total = sum(weights)
         avail = W - 2 * MARGIN - GUTTER * (len(weights) - 1)
@@ -2694,7 +2726,10 @@ def describe(comic):
     if comic.get("headers"):
         hs = comic["headers"]
         names = ", ".join(hs[:-1]) + " and " + hs[-1] if len(hs) > 1 else hs[0]
-        parts.append(f"{['', 'One column', 'Two columns', 'Three columns', 'Four columns'][len(hs)]} side by side: {names}, row for row.")
+        cols = ['', 'One column', 'Two columns', 'Three columns', 'Four columns'][len(hs)]
+        if comic.get("header_row"):
+            cols = f"After the first {['', '', 'two', 'three', 'four'][comic['header_row']] or 'row'}{' rows' if comic['header_row'] > 1 else ''}, " + cols.lower()
+        parts.append(f"{cols} side by side: {names}, row for row.")
     for i, p in enumerate(comic["panel"]):
         if p.get("kind") == "thread":
             parts.append(f'A strip joins the panels above: {p["text"]}.')
@@ -2770,7 +2805,13 @@ def render(comic):
     rows = LAYOUTS[layout] if isinstance(layout, str) else layout
     headers = comic.get("headers", [])
     subheaders = comic.get("subheaders", [])
-    boxes, bottom = panel_boxes(rows, 108 + (40 if headers else 0) + (16 if subheaders else 0))
+    # header_row: the row the column headers stand over. 0 is the first; a later one (a setting panel
+    # across the page, then the columns) gets the headers' space above it instead of at the top.
+    header_row = comic.get("header_row", 0)
+    head_space = (40 if headers else 0) + (16 if subheaders else 0)
+    boxes, bottom = panel_boxes(rows, 108 + (head_space if header_row == 0 else 0),
+                                {header_row: head_space} if header_row else None)
+    header_boxes = boxes[sum(len(r) - 1 for r in rows[:header_row]):]
     if len(boxes) != len(comic["panel"]):
         raise SystemExit(f'{comic["slug"]}: layout has {len(boxes)} panels, file has {len(comic["panel"])}')
 
@@ -2784,10 +2825,10 @@ def render(comic):
     out.append(DEFS)
     out += heading(comic["title"], comic.get("subtitle", ""), size=26 if W > PHONE_W else 20)
     # Column headers name what each column of panels is, when the columns run in parallel.
-    for (bx, by_, bw_, _), label in zip(boxes, headers):
+    for (bx, by_, bw_, _), label in zip(header_boxes, headers):
         out += banner(bx + bw_ / 2, by_ - 34 - (16 if subheaders else 0), min(bw_ - 40, len(label) * 9 + 20), label.upper(),
                       fill=SEPIA if label == headers[0] and comic.get("first_column_past") else INK, size=12)
-    for (bx, by_, bw_, _), sub in zip(boxes, subheaders):
+    for (bx, by_, bw_, _), sub in zip(header_boxes, subheaders):
         out.append(text(bx + bw_ / 2, by_ - 6, sub, 11.5, "middle", fill=MUTED, italic=True))
     num = 0
     for i, (box, p) in enumerate(zip(boxes, comic["panel"])):
