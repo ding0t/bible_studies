@@ -1,13 +1,13 @@
 ---
 title: "Walking in His Will"
 category: "spiritual-disciplines"
-description: "God has a will for every person, a will for His people and a work prepared for each of you. A study of Romans 12:1-2 in five movements: submitting your will, knowing His, seeking it, testing and approving it with a renewed mind, and walking in it."
+description: "God wills every person saved, and His plan for your life is a heart handed to Him and a mind He renews, in whatever work He gives you. A study of Romans 12:1-2 in five movements: submitting your will, knowing His, seeking it, testing and approving it with a renewed mind, and walking in it."
 tags: ["romans", "colossians", "ephesians", "john", "psalms", "will-of-god", "discipleship", "prayer", "method/word-study", "lang/greek", "lang/hebrew"]
 draft: false
 primary_passage: "Romans 12:1-2"
-bible_references: ["Romans 1:28", "Romans 2:17-23", "Romans 6:13-19", "Romans 9:11-18", "Romans 9:20-24", "Romans 9:30-31", "Proverbs 3:5-6", "Proverbs 16:9", "Psalm 32:8", "Acts 15:28", "1 Corinthians 16:7", "Titus 3:5", "1 John 4:1", "Romans 12:3-8", "Romans 14:22", "Colossians 1:9-10", "Colossians 4:12", "Ephesians 2:10", "Ephesians 5:8-17", "Philippians 1:9-10", "Philippians 2:13", "Deuteronomy 29:29", "Micah 6:8", "1 Thessalonians 4:3", "1 Thessalonians 5:18", "1 Timothy 2:4", "2 Peter 3:9", "Matthew 18:14", "John 6:40", "1 Corinthians 1:1", "1 Corinthians 12:11", "Jeremiah 1:5", "Jeremiah 18:6-10", "Psalm 139:16", "Galatians 1:15-16", "2 Timothy 2:20-21", "Matthew 6:10", "Matthew 26:39-42", "Luke 22:42", "John 4:34", "John 5:30", "John 6:38", "John 7:17", "James 1:5", "James 4:13-15", "Psalm 143:10", "Psalm 40:8", "Hebrews 10:5-10", "Hebrews 13:20-21", "Acts 16:6-10", "1 John 2:17", "1 Peter 1:14", "2 Corinthians 3:18"]
+bible_references: ["Romans 1:28", "Romans 2:17-23", "Romans 6:13-19", "Proverbs 3:5-6", "Proverbs 16:9", "Psalm 32:8", "Acts 15:28", "1 Corinthians 16:7", "Titus 3:5", "1 John 4:1", "Romans 12:3-8", "Romans 14:22", "Colossians 1:9-10", "Colossians 4:12", "Ephesians 2:1-2", "Ephesians 2:10", "Ephesians 5:2", "Ephesians 5:8-17", "Ephesians 6:5-8", "Colossians 3:22-24", "1 Corinthians 7:17-24", "1 Corinthians 7:37-39", "Romans 8:29", "Psalm 32:8-9", "Acts 13:2", "Acts 22:14-15", "Philippians 1:9-10", "Philippians 2:13", "Deuteronomy 29:29", "Micah 6:8", "1 Thessalonians 4:3", "1 Thessalonians 5:18", "1 Timothy 2:4", "2 Peter 3:9", "Matthew 18:14", "John 6:40", "1 Corinthians 1:1", "1 Corinthians 12:11", "Jeremiah 1:5", "Psalm 139:16", "Galatians 1:15-16", "2 Timothy 2:20-21", "Matthew 6:10", "Matthew 26:39-42", "Luke 22:42", "John 4:34", "John 5:30", "John 6:38", "John 7:17", "James 1:5", "James 4:13-15", "Psalm 143:10", "Psalm 40:8", "Hebrews 10:5-10", "Hebrews 13:20-21", "Acts 16:6-10", "1 John 2:17", "1 Peter 1:14", "2 Corinthians 3:18"]
 date_created: 2026-11-04
-date_modified: 2026-11-15
+date_modified: 2026-12-14
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -25,9 +25,9 @@ church in Rome what to do with their lives.
 > this world, but be transformed by the renewal of your mind, that by testing you may discern what
 > is the will of God, what is good and acceptable and perfect.
 
-**In one sentence:** God has made His will known in His word and in His Son, and as you hand Him
-your will, He renews your mind to test and approve it and works in you to walk in it (Romans 12:1-2;
-Hebrews 13:21).
+**In one sentence:** God's plan for your life is a heart handed to Him and a mind He renews, made
+known in His word and in His Son; you do His will "from the heart" in whatever work He gives you, and
+He works in you to walk in it (Romans 12:1-2; Ephesians 6:6; Hebrews 13:21).
 
 ## Key Takeaways
 
@@ -64,11 +64,17 @@ Hebrews 13:21).
 > 10 For we are his workmanship, created in Christ Jesus for good works, which God prepared
 > beforehand, that we should walk in them.
 
+> ✝️ Colossians 3:23-24 (ESV)
+>
+> 23 Whatever you do, work heartily, as for the Lord and not for men, 24 knowing that from the Lord
+> you will receive the inheritance as your reward. You are serving the Lord Christ.
+
 ### Be Transformed
 
 - **Think.** God has a will for you, and He has shown you most of it already. He wants you saved
   (1 Timothy 2:4), made holy (1 Thessalonians 4:3) and thankful (1 Thessalonians 5:18), and He
-  prepared good works for you before you were born again (Ephesians 2:10).
+  prepared a way of life in good works for you to walk in (Ephesians 2:10). In your work, His will is
+  a heart that serves Christ in it (Colossians 3:23-24).
 - **Attitude.** Hold your plans with an open hand, the way James teaches: "If the Lord wills, we
   will live and do this or that" (James 4:15, ESV).
 - **Do.** This week, pray Colossians 1:9-10 by name for one person you are praying about a decision
@@ -81,8 +87,8 @@ Father, your will is good, pleasing and perfect, and you have made it known to y
 want every person to come to you, and you sent your Son Jesus, who delighted to do your will and
 offered His body for us. We present ourselves to you now, body and mind. Not our will, but yours,
 be done. Teach us to do your will, and let your good Spirit lead us on level ground. Renew our
-minds, so that we can test and approve what you want. Show us the good works you prepared for us,
-and give us strength to walk in them.
+minds, so that we can test and approve what you want. Make our hearts yours in the work you give
+us, and give us strength to walk in the good works you prepared for us.
 
 In Jesus' name. Amen.
 
@@ -93,11 +99,11 @@ In Jesus' name. Amen.
 - [Submitting your will](#submitting-your-will). Presenting yourself to God, and Jesus in
   Gethsemane.
 - [Knowing His will](#knowing-his-will). What God has revealed: His will for every person, for His
-  people, and for you.
+  people, and for your life and work.
 - [Seeking His will](#seeking-his-will). Jesus seeking His Father's will, and how Scripture tells
   you to ask.
 - [Testing and approving His will](#testing-and-approving-his-will). The renewed mind, and how a
-  believer discerns the choices Scripture does not name.
+  believer makes the choices Scripture does not name.
 - [Following His will](#following-his-will). The walk, and the God who equips you for it.
 - [Discussion questions](#discussion-questions). Six, for a group or on your own.
 
@@ -211,27 +217,61 @@ Romans 12:3-15:13 is a long list of the same kind. Most of what God wills for yo
 on the page. A believer who is praying about a job and stealing from the current one has the
 question the wrong way round.
 
-### His will for you
+### His will for your life
 
-God also has work for each person by name. "For we are his workmanship, created in Christ Jesus for
-good works, which God prepared beforehand, that we should walk in them" (Ephesians 2:10, ESV).
-"Workmanship" is ποίημα (*poiēma*, POY-ay-mah, G4161), a thing made. "Prepared beforehand" is
-προητοίμασεν (*proētoimasen*, pro-ay-TOY-mah-sen, G4282). God made you, and He made the works ready before you arrived
-at them.
+Many believers ask what God's plan for their life is. Scripture's answer is a person made like His
+Son: "those whom he foreknew he also predestined to be conformed to the image of his Son" (Romans
+8:29, ESV). Romans 12:1-2 asks for it in two acts: your body presented and your mind renewed.
 
-Scripture shows this will at work in particular lives:
+#### Your work, done from the heart
 
-- **Before birth.** "Before I formed you in the womb I knew you… I appointed you a prophet to the
-  nations" (Jeremiah 1:5, ESV). "In your book were written, every one of them, the days that were
-  formed for me" (Psalm 139:16, ESV). Paul says God "set me apart before I was born" to preach to
-  the Gentiles (Galatians 1:15-16, ESV).
-- **A calling.** Paul was "called by the will of God to be an apostle of Christ Jesus" (1
-  Corinthians 1:1, ESV).
-- **Gifts.** Straight after Romans 12:2, Paul says each believer has "gifts that differ according to
-  the grace given to us" (Romans 12:6, ESV). The Spirit "apportions to each one individually as he
-  wills" (1 Corinthians 12:11, ESV).
-- **A route.** In Acts 16:6-10 the Holy Spirit closed Asia and Bithynia to Paul, and a vision
-  called him to Macedonia.
+Paul made the case most plainly to slaves, who had chosen neither their work nor their master. They
+were to serve "as bondservants of Christ, doing the will of God from the heart, rendering service
+with a good will as to the Lord and not to man" (Ephesians 6:6-7, ESV). "From the heart" is ἐκ ψυχῆς
+(*ek psychēs*, ek psoo-KHAYS, G5590), "from the soul", and Colossians uses the same words to the same
+people: "Whatever you do, work heartily, as for the Lord and not for men… You are serving the Lord
+Christ" (Colossians 3:23-24, ESV). The will of God was done in a job the worker never chose, by the
+heart he brought to it.
+
+Paul gave a rule for "all the churches": "let each person lead the life that the Lord has assigned
+to him, and to which God has called him" (1 Corinthians 7:17, ESV). The station is God's to assign,
+and what counts in it is "keeping the commandments of God" (1 Corinthians 7:19, ESV). A slave who
+could gain his freedom was to take it (1 Corinthians 7:21), so a station may change. In whatever
+condition, "there let him remain with God" (1 Corinthians 7:24, ESV).
+
+This shows that God's plan for your life is Christ formed in you, in the place He has put you, and
+it is the same plan for the cleaner, the farmer and the surgeon.
+
+#### The works prepared for you
+
+"For we are his workmanship, created in Christ Jesus for good works,
+which God prepared beforehand, that we should walk in them" (Ephesians 2:10, ESV). "Workmanship" is
+ποίημα (*poiēma*, POY-ay-mah, G4161), a thing made. "Prepared beforehand" is προητοίμασεν
+(*proētoimasen*, pro-ay-TOY-mah-sen, G4282). The works are there to walk in, and Paul uses "walk",
+περιπατέω, eight times in Ephesians, each time for a way of life: once "in the trespasses and sins"
+(Ephesians 2:1-2), now "in love" (Ephesians 5:2) and "as children of light" (Ephesians 5:8). The
+Berean Standard Bible translates the clause "which God prepared in advance as our way of life". The
+"we" is everyone created in Christ Jesus.
+
+#### Callings God announced
+
+God has chosen particular people for particular work. "Before I formed
+you in the womb I knew you… I appointed you a prophet to the nations" (Jeremiah 1:5, ESV). Paul was
+"called by the will of God to be an apostle of Christ Jesus" (1 Corinthians 1:1, ESV). Each time,
+God said so. Ananias told Paul, "The God of our fathers appointed you to know his will… for you will
+be a witness for him to everyone" (Acts 22:14-15, ESV), and at Antioch the Holy Spirit said, "Set
+apart for me Barnabas and Saul for the work to which I have called them" (Acts 13:2, ESV). These are
+prophets and apostles, and the call came to them unasked. Scripture gives no instruction to search
+for a call of this kind. It gives every believer the will of Ephesians 6:6.
+
+#### Gifts and steps
+
+Each believer has "gifts that differ according to the grace given to us"
+(Romans 12:6, ESV), apportioned by the Spirit "to each one individually as he wills" (1 Corinthians
+12:11, ESV), for serving the body (Romans 12:6-8). God also governs each step: "The heart of man
+plans his way, but the LORD establishes his steps" (Proverbs 16:9, ESV), and every day was written
+in His book before it came (Psalm 139:16). That is His sovereign will. You rest in it and learn it as
+it unfolds, saying "If the Lord wills" (James 4:15, ESV).
 
 ### Vessels for honourable use
 
@@ -246,28 +286,6 @@ honorable use, some for dishonorable" (2 Timothy 2:20, ESV). Then he says who be
 "Ready" is ἡτοιμασμένον (*hētoimasmenon*, hay-toy-maz-MEN-on, G2090), from the same root as Ephesians 2:10's "prepared".
 God prepares the works, and He prepares the vessel for them. The door into honourable use is open
 to "anyone".
-
-#### The potter in Romans 9, a contested reading
-
-Romans 9:21 uses the same picture: "Has the potter no right over the clay, to make out of the same
-lump one vessel for honorable use and another for dishonorable use?" (ESV). What it is about is
-contested, and the text gives reasons on both sides.
-
-- **Persons, to mercy or to wrath.** Paul's examples are individuals: Jacob and Esau, chosen
-  "though they were not yet born" (Romans 9:11-13, ESV), and Pharaoh, raised up "for this very
-  purpose" (Romans 9:17, ESV). His conclusion is "he has mercy on whomever he wills, and he hardens
-  whomever he wills" (Romans 9:18, ESV), and the vessels of mercy are "us whom he has called"
-  (Romans 9:24, ESV). The *ESV Study Bible* reads the two vessels as the saved and the unsaved (note
-  on Romans 9:20-21).
-- **Peoples, in God's plan.** Paul's question is about Israel and the Gentiles (Romans 9:24; 9:30-31),
-  and the potter comes from Jeremiah 18, where the clay is "the house of Israel" and the outcome
-  turns on whether a nation repents (Jeremiah 18:6-10).
-
-Either reading has to account for Romans 9:23: the vessels of mercy are ones God "prepared
-beforehand for glory" (ESV). The verb is προητοίμασεν, the same verb as Ephesians 2:10's good works
-"prepared beforehand", and those are its only two uses in the New Testament. Both readings affirm
-what the verse says plainly: God is the potter, He has the right to shape each vessel for a use,
-and no clay may answer back.
 
 ## Seeking His will
 
@@ -295,8 +313,7 @@ shows how seeking His will first shapes everything else you ask, and
 ### Seek in the word, and keep walking
 
 "Knowledge" in Colossians 1:9 is ἐπίγνωσις (*epignōsis*, ep-IG-no-sis, G1922), knowledge that has
-taken hold. Paul prays for it in a letter written against teachers who offered a higher knowledge
-(Colossians 2:4, 8). The knowledge of God's will grows where His word is read. "Your word is a lamp
+taken hold. The knowledge of God's will grows where His word is read. "Your word is a lamp
 to my feet and a light to my path" (Psalm 119:105, ESV). A lamp lights the next step.
 
 Acts 16 shows a seeker on the move. Paul tried Asia and was stopped; he tried Bithynia and was
@@ -311,8 +328,7 @@ and Scripture never promises you a vision for a decision.
 ### Transformed
 
 Romans 12:2 uses two rare verbs. "Be conformed" is συσχηματίζω (*syschēmatizō*, soos-khay-mah-TID-zo, G4964), to be
-pressed into a pattern. It occurs twice in the New Testament, here and in 1 Peter 1:14, "do not be
-conformed to the passions of your former ignorance" (ESV). "This world" is αἰών (*aiōn*, eye-OHN, G165),
+pressed into a pattern. It occurs twice in the New Testament, here and in 1 Peter 1:14. "This world" is αἰών (*aiōn*, eye-OHN, G165),
 "this age"; [The End of the Age](../last-things/end-of-the-age.md) traces that word.
 
 "Be transformed" is μεταμορφόω (*metamorphoō*, met-ah-mor-FO-o, G3339). Besides Romans 12:2 it occurs
@@ -346,10 +362,6 @@ The *ESV Study Bible* says the verb often means finding out the worth of somethi
 use or testing it in actual practice" (note on Romans 12:2). Testing God's will happens in a life
 that is doing it. You try what God has said, find it good, and hold it fast.
 
-The English versions show the verb two ways. The ESV divides it into two verbs, "by testing you may
-discern". The NIV and BSB keep both halves: "test and approve". Read the NIV or BSB beside the ESV
-here, and you will see that Paul's word ends in approval.
-
 ### When Scripture names no choice: two views
 
 Most of God's will is written. Some choices are not: which job, which city, whom to marry among
@@ -359,8 +371,7 @@ you discern His direction.
 - **One view** holds that God has a specific choice for each decision and leads you to it, by
   Scripture, prayer, circumstances and the inward witness of the Holy Spirit. It points to Proverbs
   3:5-6, "In all your ways acknowledge him, and he will make straight your paths" (ESV), to Acts
-  16:6-10, to Ephesians 2:10's works "prepared beforehand", and to Psalm 32:8, "I will instruct you
-  and teach you in the way you should go" (ESV).
+  16:6-10, to Ephesians 2:10's works "prepared beforehand", and to Psalm 32:8.
 - **Another view** holds that God's will has two parts, His sovereign will, which governs all
   things, and His moral will, which Scripture reveals. Inside the moral will He gives you freedom,
   and calls you to choose with wisdom, asked for in prayer (James 1:5). On this view there is no
@@ -372,8 +383,22 @@ you discern His direction.
 
 Both views stand on the same ground: God's sovereign will governs each life, the written word
 governs every choice, and wisdom is asked of God. They differ on what to expect along the way. This
-study holds that God has particular work for each person (Ephesians 2:10), and that Scripture
-leaves room in how He shows it.
+study holds the second view, for three reasons in the text:
+
+- **Every command names the heart.** Wherever the New Testament tells believers to know or do God's
+  will, the will it names is holiness, thanks, doing good, endurance and service from the heart (1
+  Thessalonians 4:3; 5:18; 1 Peter 2:15; Hebrews 10:36; Ephesians 6:6).
+- **Paul left choices to the heart.** A widow "is free to be married to whom she wishes, only in the
+  Lord" (1 Corinthians 7:39, ESV). Of a man deciding whether to marry, Paul says he "has determined
+  this in his heart… he will do well" (1 Corinthians 7:37, ESV), and either choice is good (1
+  Corinthians 7:38).
+- **God guides by giving understanding.** Psalm 32:8's "I will instruct you and teach you in the way
+  you should go" (ESV) goes on: "Be not like a horse or a mule, without understanding, which must be
+  curbed with bit and bridle" (Psalm 32:9, ESV).
+
+So choose the job, the city and the spouse with a renewed mind, inside His commands, and trust Him
+with the steps (Proverbs 16:9). Whatever you choose, the will He has given you to do is the same:
+work "from the heart, as for the Lord" (Ephesians 6:6; Colossians 3:23).
 
 ## Following His will
 
@@ -386,7 +411,6 @@ uses it at every turn:
 
 - Knowledge of His will is "so as to walk in a manner worthy of the Lord, fully pleasing to him:
   bearing fruit in every good work" (Colossians 1:10, ESV).
-- The works God prepared are there "that we should walk in them" (Ephesians 2:10, ESV).
 - "Look carefully then how you walk, not as unwise but as wise, making the best use of the time,
   because the days are evil. Therefore do not be foolish, but understand what the will of the Lord
   is" (Ephesians 5:15-17, ESV).
@@ -409,9 +433,8 @@ his good pleasure" (Philippians 2:13, ESV). Hebrews closes with a blessing over 
 
 This shows that God equips the people He commands. He raised Jesus from the dead, and He works His
 will in you through Jesus. The doctrine is sanctification, and the statement
-of faith on this site puts it plainly: "this is the will of God, your sanctification" (1
-Thessalonians 4:3, ESV), and "He who calls you is faithful; he will surely do it" (1 Thessalonians
-5:24, ESV).
+of faith on this site puts it plainly (1 Thessalonians 4:3): "He who calls you is faithful; he will
+surely do it" (1 Thessalonians 5:24, ESV).
 
 ### It lasts
 
@@ -430,10 +453,9 @@ be standing in the next. So present yourself to Him today, and walk.
 3. **Christ.** Jesus prayed "your will be done" in Matthew 6:10 and again in Gethsemane (Matthew
    26:42). What did it cost Him to pray it the second time, and what did His praying it give you
    (Hebrews 10:10)?
-4. **The hard part.** Ephesians 2:10 says God prepared good works for you beforehand, and the
-   apostles decided with "it has seemed good to the Holy Spirit and to us" (Acts 15:28, ESV). How
-   do you hold God's prepared works and your own wise choices together in a decision you are
-   facing?
+4. **The hard part.** Paul told slaves, who chose neither their work nor their master, to do "the
+   will of God from the heart" (Ephesians 6:6, ESV). What would doing God's will from the heart look
+   like in the work you have this week, before you know what work comes next?
 5. **Seeking.** Jesus said, "If anyone's will is to do God's will, he will know" (John 7:17, ESV).
    Which part of God's written will are you waiting to understand better before you obey it?
 6. **Be transformed.** Paul prayed Colossians 1:9-10 for a church he had never met. Whom will you
@@ -447,8 +469,7 @@ be standing in the next. So present yourself to Him today, and walk.
   μεταμορφόω four times, θέλημα 62 times); Westminster Leningrad Codex for Psalm 143:10, Micah 6:8
   and Deuteronomy 29:28; the Septuagint's θέλημα at Psalm 143:10 and Psalm 40:8 (LXX 142:10;
   39:9), from the repo's LXX lemma data.
-- *ESV Study Bible* (Crossway): introduction to Romans; notes on Romans 12:1-2, Romans 9:20-21 and
-  Ephesians 5:10.
+- *ESV Study Bible* (Crossway): introduction to Romans; notes on Romans 12:1-2 and Ephesians 5:10.
 - *NIV Biblical Theology Study Bible* (Zondervan): notes on Romans 12:2, Colossians 1:9 and
   Ephesians 2:10.
 - *NIV Cultural Backgrounds Study Bible* (Zondervan): note on Romans 12:2.

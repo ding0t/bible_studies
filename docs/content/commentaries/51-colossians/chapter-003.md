@@ -26,4 +26,5 @@ draft: false
 - [They Were Given White Robes](../../last-things/they-were-given-white-robes.md) — 3:12
 - [Through a Glass, Darkly](../../christian-life/through-a-glass-darkly.md) — 3:1-2
 - [True Worship](../../christian-life/true-worship.md) — 3:16
+- [Walking in His Will](../../christian-life/walking-in-his-will.md) — 3:22-24
 <!-- commentary-index:auto-end -->

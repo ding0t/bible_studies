@@ -17,4 +17,5 @@ draft: false
 - [Scribes and Pharisees: a Trade and a School](../../scripture/scribes-and-pharisees.md) — 22:3
 - [Submission in Context](../../christian-life/submission-in-context.md) — 22:2
 - [The Way](../../jesus/the-way.md) — 22:4
+- [Walking in His Will](../../christian-life/walking-in-his-will.md) — 22:14-15
 <!-- commentary-index:auto-end -->

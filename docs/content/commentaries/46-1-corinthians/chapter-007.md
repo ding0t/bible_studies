@@ -16,4 +16,5 @@ draft: false
 - [Heaven and Earth Will Pass Away](../../last-things/heaven-and-earth-will-pass-away.md) — 7:31
 - [Sin and Sexual Immorality](../../sin/sexual-immorality.md) — 7:2-4
 - [Submission in Context](../../christian-life/submission-in-context.md) — 7:3-5
+- [Walking in His Will](../../christian-life/walking-in-his-will.md) — 7:17-24
 <!-- commentary-index:auto-end -->

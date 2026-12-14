@@ -35,7 +35,8 @@ sibling_studies:
   - {slug: "sin/pride.md", role: cited, use: none, note: "James 4:16 boasting; passing"}
 genre: [epistle, gospel, topical]
 
-thesis: "God has made His will known in His word and in His Son, and as you hand Him your will, He renews your mind to test and approve it and works in you to walk in it (Romans 12:1-2; Hebrews 13:21)."
+thesis: "God's plan for your life is a heart handed to Him and a mind He renews, made known in His word and in His Son; you do His will \"from the heart\" in whatever work He gives you, and He works in you to walk in it (Romans 12:1-2; Ephesians 6:6; Hebrews 13:21)."
+# Revised 2026-12-10 at the author's word: "God's plan for your life is the attitude of your heart, the transforming of your mind. Not a specific career." Previous thesis: "God has made His will known in His word and in His Son, and as you hand Him your will, He renews your mind to test and approve it and works in you to walk in it."
 outline:
   - {section: "Key Takeaways / Study outline", says: "the five movements and the one sentence"}
   - {section: "Romans 12:1-2 in its place", says: "'therefore' after Romans 1-11: the will of God is walked in by people who have received mercy; the dokimazo arc 1:28 -> 2:18 -> 12:2"}
@@ -98,14 +99,15 @@ stages:
     validated: true # npm run validate: provenance warnings only (pre-commit); link targets and anchors confirmed in built site
 
 open_questions:
-  - "Contested: is there an individual, specific will of God for each decision (traditional view) or the moral will plus freedom and wisdom within it (Garry Friesen, Decision Making and the Will of God)? Present both sides with textual reasons; Rom 12:2's will is defined by 12:3-15:13 (moral), but Acts 16 and James 4:15 show God directing particulars."
+  - "SETTLED 2026-12-10 (author): the study now holds the second view (moral will, wisdom and freedom under His sovereign will), giving the first its texts. Was -- Contested: is there an individual, specific will of God for each decision (traditional view) or the moral will plus freedom and wisdom within it (Garry Friesen, Decision Making and the Will of God)? Present both sides with textual reasons; Rom 12:2's will is defined by 12:3-15:13 (moral), but Acts 16 and James 4:15 show God directing particulars."
   - "Run bible_trace on Rom 12:2 and Col 1:9 in Phase 6."
+  - "PENDING LINK (simplify 2026-12-14): '#### The potter in Romans 9, a contested reading' forked to docs/content/salvation/the-potter-and-the-clay.md (draft). When it is published, add a one-line pointer and link under '### Vessels for honourable use' and in On this site; until then no link (Check 24)."
 resources_consulted:
   - {type: commentary, title: "ESV Study Bible", author: "Crossway", note: "Rom intro (date/place); Rom 12:1, 12:1-2, 12:2 (dokimazo 'putting it to use', contrast 1:28 -- confirmed the arc already found in the concordance); Col 1:9; Eph 5:10"}
   - {type: commentary, title: "NIV Biblical Theology Study Bible", author: "Zondervan", note: "Rom 12:2 aion list and 'depraved mind' (1:28) link; Col 1:9 'pleasing God' list"}
   - {type: commentary, title: "NIV/NKJV Cultural Backgrounds Study Bible", author: "Zondervan / Thomas Nelson", note: "Rom 12:2: philosophers vs Paul's end-time perspective; Col 1:9 piled terms"}
   - {type: other, title: "LSB footnotes", author: "Lockman", note: "Rom 12:2 'Or age', 'Or complete'; Eph 5:10 'Lit proving what'; Col 1:9 'Or true knowledge'"}
-last_updated: "2026-11-03"
+last_updated: "2026-12-14"
 
 evidence:
   - {id: dokimazo-count, what: "δοκιμάζω 23x in the NT", tool: bible_concordance, args: {strongs: G1381, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "23", checked: 2026-11-03}
@@ -114,7 +116,6 @@ evidence:
   - {id: metamorphoo-count, what: "μεταμορφόω 4x (Matt 17:2; Mark 9:2; Rom 12:2; 2 Cor 3:18)", tool: bible_concordance, args: {strongs: G3339, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "4", checked: 2026-11-03}
   - {id: thelema-count, what: "θέλημα 62x in the NT", tool: bible_concordance, args: {strongs: G2307, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "62", checked: 2026-11-03}
   - {id: paristemi-romans, what: "παρίστημι 5x in Rom 6 (6:13 x2, 6:16, 6:19 x2), then 12:1", tool: bible_concordance, args: {strongs: G3936, work_id: macula-greek-sblgnt, book: Rom}, expect_contains: "to present", checked: 2026-11-03}
-  - {id: proetoimazo-occ, what: "προετοιμάζω only Eph 2:10 and Rom 9:23", tool: bible_concordance, args: {strongs: G4282, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "2", checked: 2026-11-03}
   - {id: rom12-2-esv, what: "ESV Rom 12:2 block quote and memory verse", tool: study_verse, args: {book: Rom, chapter: 12, verse: 2, work_id: esv-study-bible}, expect_contains: "that by testing you may discern what is the will of God", checked: 2026-11-03}
   - {id: rom12-2-niv, what: "NIV Rom 12:2 'test and approve'", tool: study_verse, args: {book: Rom, chapter: 12, verse: 2, work_id: niv-biblical-theology-study-bible}, expect_contains: "test and approve", checked: 2026-11-03}
   - {id: rom12-2-bsb, what: "BSB Rom 12:2 'test and approve'", tool: bible_verse, args: {book: Rom, chapter: 12, verse: 2, translation: berean-bsb}, expect_contains: "test and approve", checked: 2026-11-03}
@@ -125,10 +126,26 @@ evidence:
   - {id: 2tim2-21-esv, what: "ESV 2 Tim 2:21 block quote", tool: study_verse, args: {book: 2Tim, chapter: 2, verse: 21, work_id: esv-study-bible}, expect_contains: "ready for every good work", checked: 2026-11-03}
   - {id: heb13-21-esv, what: "ESV Heb 13:21 block quote", tool: study_verse, args: {book: Heb, chapter: 13, verse: 21, work_id: esv-study-bible}, expect_contains: "equip you with everything good that you may do his will", checked: 2026-11-03}
   - {id: esvsb-rom12-2, what: "ESVSB note on Rom 12:2 'by putting it to use or testing it in actual practice'", tool: study_note, args: {book: Rom, chapter: 12, verse: 2, work_id: esv-study-bible}, expect_contains: "by putting it to use or testing it in actual practice", checked: 2026-11-03}
-  - {id: esvsb-rom9-21, what: "ESVSB note on Rom 9:20-21 reads vessels as saved and unsaved", tool: study_note, args: {book: Rom, chapter: 9, verse: 21, work_id: esv-study-bible}, expect_contains: "those who are saved and unsaved", checked: 2026-11-03}
   - {id: lsb-eph5-10, what: "LSB footnote on Eph 5:10 'Lit proving what'", tool: study_note, args: {book: Eph, chapter: 5, verse: 10, work_id: lsb-2021, note_type: footnote}, expect_contains: "Lit proving what", checked: 2026-11-03}
   - {id: ps143-10-ratson, what: "Ps 143:10 'your will' is ratson H7522", tool: bible_interlinear, args: {book: Ps, chapter: 143, verse: 10}, expect_contains: "H7522", checked: 2026-11-03}
   - {id: mic6-8-higgid, what: "Mic 6:8 'He has told you' is H5046", tool: bible_interlinear, args: {book: Mic, chapter: 6, verse: 8}, expect_contains: "H5046", checked: 2026-11-03}
+  - {id: thelema-commands, what: "Every NT command to know or do God's will names conduct or the heart (1 Thess 4:3; 5:18; 1 Pet 2:15; 4:2; Heb 10:36; Eph 6:6); specific callings are announced by God (Acts 13:2; 22:14)", tool: bible_concordance, args: {strongs: G2307, work_id: macula-greek-sblgnt}, expect_contains: "Eph", checked: 2026-12-10}
+  - {id: peripateo-eph, what: "περιπατέω 8x in Ephesians (2:2, 2:10, 4:1, 4:17 x2, 5:2, 5:8, 5:15), each a way of life", tool: bible_concordance, args: {strongs: G4043, work_id: macula-greek-sblgnt, book: Eph}, expect_contains: "walk", checked: 2026-12-10}
+  - {id: eph2-10-bsb, what: "BSB Eph 2:10 'prepared in advance as our way of life'", tool: bible_verse, args: {book: Eph, chapter: 2, verse: 10, translation: berean-bsb}, expect_contains: "prepared in advance as our way of life", checked: 2026-12-10}
+  - {id: eph6-6-esv, what: "ESV Eph 6:6 'doing the will of God from the heart'", tool: study_verse, args: {book: Eph, chapter: 6, verse: 6, work_id: esv-study-bible}, expect_contains: "doing the will of God from the heart", checked: 2026-12-10}
+  - {id: eph6-6-psyche, what: "Eph 6:6 and Col 3:23 both ἐκ ψυχῆς (G5590)", tool: bible_interlinear, args: {book: Col, chapter: 3, verse: 23}, expect_contains: "ψυχῆς", checked: 2026-12-10}
+  - {id: col3-23-esv, what: "ESV Col 3:23-24 memory verse", tool: study_verse, args: {book: Col, chapter: 3, verse: 23, verse_end: 24, work_id: esv-study-bible}, expect_contains: "Whatever you do, work heartily", checked: 2026-12-10}
+  - {id: 1cor7-17-esv, what: "ESV 1 Cor 7:17 'the life that the Lord has assigned to him'", tool: study_verse, args: {book: 1Cor, chapter: 7, verse: 17, work_id: esv-study-bible}, expect_contains: "the life that the Lord has assigned to him", checked: 2026-12-10}
+  - {id: 1cor7-39-esv, what: "ESV 1 Cor 7:39 'free to be married to whom she wishes, only in the Lord'", tool: study_verse, args: {book: 1Cor, chapter: 7, verse: 39, work_id: esv-study-bible}, expect_contains: "free to be married to whom she wishes, only in the Lord", checked: 2026-12-10}
+  - {id: ps32-9-esv, what: "ESV Ps 32:9 horse and mule without understanding", tool: study_verse, args: {book: Ps, chapter: 32, verse: 9, work_id: esv-study-bible}, expect_contains: "without understanding", checked: 2026-12-10}
+  - {id: rom8-29-esv, what: "ESV Rom 8:29 'conformed to the image of his Son'", tool: study_verse, args: {book: Rom, chapter: 8, verse: 29, work_id: esv-study-bible}, expect_contains: "conformed to the image of his Son", checked: 2026-12-10}
+  - {id: acts22-14-esv, what: "ESV Acts 22:14-15 Paul appointed to know His will", tool: study_verse, args: {book: Acts, chapter: 22, verse: 14, verse_end: 15, work_id: esv-study-bible}, expect_contains: "appointed you to know his will", checked: 2026-12-10}
+  - {id: acts13-2-esv, what: "ESV Acts 13:2 'Set apart for me Barnabas and Saul'", tool: study_verse, args: {book: Acts, chapter: 13, verse: 2, work_id: esv-study-bible}, expect_contains: "Set apart for me Barnabas and Saul", checked: 2026-12-10}
+
+revision_2026-12-10:
+  asked: "God's plan for your life is the attitude of your heart, the transforming of your mind. Not a specific career. (Author chose: revise this study rather than write a second one.)"
+  changed: "description; In one sentence; memory verses (+ Colossians 3:23-24); Be Transformed Think; Prayer's last line; outline lines; '### His will for you' rewritten as '### His will for your life' (Romans 8:29; Ephesians 6:6-7; Colossians 3:23-24; 1 Corinthians 7:17-24; Eph 2:10 read as a way of life; callings God announced (Jeremiah 1:5; Acts 13:2; 22:14-15); gifts and steps); 'two views' now holds the second with three textual reasons; discussion Q4; bible_references (+ Eph 2:1-2, 5:2, 6:5-8; Col 3:22-24; 1 Cor 7:17-24, 37-39; Rom 8:29; Ps 32:8-9; Acts 13:2; 22:14-15)."
+  word_count: "4300 against the 4000 budget after the revision: for the author (simplify, or raise the budget with a reason)."
 
 review_2026-11-03:
   skill: review-bible-study (phases 1-8)
@@ -177,3 +194,18 @@ followups_2026-11-04:
   kept:
     - "Discussion Q5 label 'Seeking.': discussion-questions.md allows a sixth question its own label when the set closes on Be transformed."
     - "'Seek in the word, and keep walking' not split (the read pass said only if the Acts 16 caution grows)."
+
+simplify_2026-12-14:
+  skill: simplify-bible-study
+  words: "4,300 before; budget 4,000"
+  point: "Unchanged: the In one sentence line."
+  fork:
+    - "'#### The potter in Romans 9, a contested reading' (248 words) -> docs/content/salvation/the-potter-and-the-clay.md, draft, moved verbatim from this file as of b09f17ba. Romans 9:11-18, 9:20-24, 9:30-31 and Jeremiah 18:6-10 left bible_references with it; evidence proetoimazo-occ and esvsb-rom9-21 moved to its state file; ESV Study Bible note on Romans 9:20-21 dropped from this References list."
+  merged:
+    - "'Walk' bullet on Ephesians 2:10 dropped: '#### The works prepared for you' makes the point."
+    - "'One view' bullet cites Psalm 32:8 bare; the third reason quotes it."
+    - "'He works in you' cites 1 Thessalonians 4:3 bare; '### His will for His people' quotes it."
+  tightened:
+    - "Cut the paragraph on ESV vs NIV/BSB renderings of dokimazo (the definition under 'Romans 12:1-2 in its place' and discussion Q1 carry it)."
+    - "Cut 'Paul prays for it in a letter written against teachers who offered a higher knowledge (Colossians 2:4, 8).'"
+    - "1 Peter 1:14 reduced to its citation."

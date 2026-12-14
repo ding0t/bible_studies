@@ -20,6 +20,7 @@ draft: false
 - [Sin and Sorcery](../../sin/sorcery.md) — 13:4-12
 - [The Thousand Years: What the Saints Do When Christ Reigns](../../last-things/the-thousand-years.md) — 13:33
 - [Those Who Sigh and Groan: A Heart After God's Own](../../christian-life/those-who-sigh-and-groan.md) — 13:22
+- [Walking in His Will](../../christian-life/walking-in-his-will.md) — 13:2
 - [When Love Grows Cold: The Falling Away and the Remnant](../../christian-life/when-love-grows-cold.md) — 13:13
 - [Where Jesus Stopped Reading: Isaiah 61 in the Synagogue at Nazareth](../../jesus/where-jesus-stopped-reading.md) — 13:15
 <!-- commentary-index:auto-end -->

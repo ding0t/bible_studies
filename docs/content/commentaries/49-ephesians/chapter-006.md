@@ -20,4 +20,5 @@ draft: false
 - [Teaching the Lord's Prayer at Home](../../christian-life/teaching-the-lords-prayer-at-home.md) — 6:4
 - [The Bride of Christ](../../israel-and-church/bride-of-christ.md) — 6:20
 - [Those Called Gods: Judges, Angels and the Powers Over the Nations](../../spiritual-beings/those-called-gods.md) — 6:10-13
+- [Walking in His Will](../../christian-life/walking-in-his-will.md) — 6:5-8
 <!-- commentary-index:auto-end -->

@@ -35,6 +35,7 @@ draft: false
 - [Those Who Sigh and Groan: A Heart After God's Own](../../christian-life/those-who-sigh-and-groan.md) — 8:26
 - [Through a Glass, Darkly](../../christian-life/through-a-glass-darkly.md) — 8:29
 - [Verses Often Misquoted](../../scripture/verses-often-misquoted.md) — 8:11
+- [Walking in His Will](../../christian-life/walking-in-his-will.md) — 8:29
 - [We Shall All Be Changed](../../last-things/we-shall-all-be-changed.md) — 8:11
 - [Weeks: Fifty Days to Pentecost](../../feasts/weeks.md) — 8:23
 - [Where Two or Three Are Gathered](../../israel-and-church/where-two-or-three-are-gathered.md) — 8:26-27
