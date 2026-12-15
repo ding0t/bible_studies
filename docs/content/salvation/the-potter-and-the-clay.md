@@ -6,7 +6,7 @@ tags: ["genesis", "jeremiah", "isaiah", "romans", "sovereignty-of-god", "electio
 questions: ["What does the potter and the clay mean in Jeremiah 18?", "What does Romans 9:21 mean by vessels for honorable and dishonorable use?", "Who prepared the vessels of wrath in Romans 9:22?", "What is the connection between the potter and Genesis 2:7?"]
 draft: true
 primary_passage: "Romans 9:19-24"
-bible_references: ["Romans 9:6-33", "Romans 2:4", "Romans 10:12-13", "Romans 11:16-23", "Jeremiah 18:1-12", "Jeremiah 19:1-11", "Isaiah 29:15-16", "Isaiah 43:1-7", "Isaiah 45:9-13", "Isaiah 64:8-9", "Genesis 1:31", "Genesis 2:7-8", "Genesis 3:19", "Genesis 6:11-12", "Job 10:8-9", "1 Timothy 2:13", "Ephesians 1:4-5", "Ephesians 2:10", "2 Timothy 2:20-21", "2 Corinthians 4:6-7", "1 Corinthians 15:47-49"]
+bible_references: ["Romans 9:6-33", "Romans 2:4", "Romans 10:12-13", "Romans 11:16-23", "Jeremiah 18:1-12", "Jeremiah 19:1-11", "Isaiah 29:15-24", "Isaiah 43:1-7", "Isaiah 45:9-13", "Isaiah 45:22", "Isaiah 64:8-9", "Genesis 1:31", "Genesis 2:7-8", "Genesis 3:19", "Genesis 6:11-12", "Job 10:8-9", "1 Timothy 2:13", "Ephesians 1:4-5", "Ephesians 2:10", "2 Timothy 2:20-21", "2 Corinthians 4:6-7", "1 Corinthians 15:47-49"]
 date_created: 2026-12-14
 date_modified: 2026-12-15
 ai_provider_models:
@@ -85,15 +85,18 @@ In Jesus' name. Amen.
 ## Study outline
 
 - [In the beginning, the Potter](#in-the-beginning-the-potter). Genesis 2:7 and the Hebrew and Greek
-  words for forming, and the love Isaiah joins to them.
+  words for forming, the love Isaiah joins to them, and the vessel marred (Genesis 3:19; 6:11).
 - [At the potter's house](#at-the-potters-house). Jeremiah 18-19: the spoiled vessel reworked, the
   nation that turns, and the flask that cannot be mended.
-- [The clay that talks back](#the-clay-that-talks-back). Isaiah 29 and 45.
+- [The clay that talks back](#the-clay-that-talks-back). Isaiah 29 and 45: the clay that says its
+  maker has no understanding, and the clay that objects to Cyrus.
 - [The potter in Romans 9](#the-potter-in-romans-9). Paul's answer to "Why does he still find
-  fault?", and the contested reading of the two kinds of vessel.
-- [Where Paul's chapter lands](#where-pauls-chapter-lands). Righteousness by faith, and the stone in
-  Zion.
-- [The clay that prays](#the-clay-that-prays). Isaiah 64, and the vessel made useful.
+  fault?" in Isaiah's words, the one lump and its two uses, and the vessels of wrath and of mercy,
+  then [the contested reading](#persons-or-peoples-a-contested-reading) of the two kinds of vessel.
+- [The stone in Zion, and everyone who calls](#the-stone-in-zion-and-everyone-who-calls).
+  Righteousness by faith, and the branches grafted in again (Romans 9:30-11:23).
+- [The clay that prays](#the-clay-that-prays). Isaiah 64, the vessel made useful, and the treasure
+  in jars of clay.
 - [Discussion questions](#discussion-questions). Six, for a group or on your own.
 
 ## In the beginning, the Potter
@@ -101,7 +104,7 @@ In Jesus' name. Amen.
 ### Formed from the dust
 
 "Formed" in Genesis 2:7 is <span dir="rtl">יָצַר</span> (*yatsar*, yah-TSAR, H3335). Its participle,
-<span dir="rtl">יוֹצֵר</span> (*yotser*, yo-TSARE), "one who forms", is the Old Testament's word for
+<span dir="rtl">יוֹצֵר</span> (*yotser*, yo-TSARE, H3335a), "one who forms", is the Old Testament's word for
 a potter: Jeremiah 18 uses it six times for the man at the wheel (Jeremiah 18:2, 3, 4, 6). So the
 first picture of God making a man is a potter at work. He shaped the man from dust, <span
 dir="rtl">עָפָר</span> (*afar*, ah-FAR, H6083), breathed into him, and then "planted a garden in Eden,
@@ -113,7 +116,7 @@ you return me to the dust?" (Job 10:9, ESV). His word is <span dir="rtl">חֹמ�
 KHO-mer, H2563), the clay on Jeremiah's wheel (Jeremiah 18:4, 6) and in Isaiah's prayer (Isaiah
 64:8). The Greek Old Testament translates Genesis 2:7's "formed" ἔπλασεν, from πλάσσω (*plassō*,
 PLAS-so, G4111), and the New Testament uses that verb twice: "Adam was formed first" (1 Timothy
-2:13, ESV), and the clay's question to "him who formed it" (Romans 9:20). Paul's potter in Romans 9
+2:13, ESV), and the question of "what is molded" to "its molder" (Romans 9:20, ESV). Paul's potter in Romans 9
 is the Maker of Genesis 2.
 
 ### Formed in love
@@ -125,17 +128,18 @@ you" (Isaiah 43:4, ESV), with <span dir="rtl">אָהַב</span> (*ahav*, ah-HAV,
 people He formed are "everyone who is called by my name, whom I created for my glory, whom I formed
 and made" (Isaiah 43:7, ESV).
 
-Paul says the same of the church: "In love he predestined us for adoption to himself as sons through
+Paul speaks of the church's election in the same terms of love: "In love he predestined us for adoption to himself as sons through
 Jesus Christ, according to the purpose of his will" (Ephesians 1:4-5, ESV). "Purpose" is εὐδοκία
 (*eudokia*, yoo-doh-KEE-ah, G2107), "good pleasure".
 
 This shows that God made you on purpose and with love. The Potter's hands that shaped the dust in
-Eden belong to the Father who calls His people by name.
+Eden belong to the Father who called Israel by name (Isaiah 43:1) and chose the church in His Son
+(Ephesians 1:4).
 
 ### Marred
 
 The vessel was soon marred. "You are dust, and to dust you shall return" (Genesis 3:19,
-ESV). Within a few generations "the earth was corrupt in God's sight" (Genesis 6:11), and the verb
+ESV). Within a few generations "the earth was corrupt in God's sight" (Genesis 6:11, ESV), and the verb
 there, <span dir="rtl">שָׁחַת</span> (*shachat*, shah-KHAHT, H7843), is the one Jeremiah uses for the
 vessel "spoiled in the potter's hand" (Jeremiah 18:4, ESV). The rest of the potter texts are about
 what the Potter does with clay that has gone wrong.
@@ -192,6 +196,12 @@ counsel… and who say, 'Who sees us? Who knows us?'" (Isaiah 29:15, ESV). Then 
 > has no understanding"?
 
 Here the clay denies its maker and judges His wisdom. Isaiah calls it turning things upside down.
+The same oracle ends with the LORD's answer to that clay: "those who go astray in spirit will come
+to understanding, and those who murmur will accept instruction" (Isaiah 29:24, ESV).
+
+This shows that God sees the counsel His people hide from Him, and meets the clay that accuses Him
+with patient teaching. When you keep a plan from God, or doubt that He knows what He is doing, bring
+it to Him. The Maker the clay accused of having no understanding is the One who gives it.
 
 ### Isaiah 45: "What are you making?"
 
@@ -203,14 +213,20 @@ In Isaiah 45 the LORD names a Gentile king, Cyrus, as the one who will free His 
 > 9 "Woe to him who strives with him who formed him, a pot among earthen pots! Does the clay say to
 > him who forms it, 'What are you making?' or 'Your work has no handles'?
 
-The LORD answers as Maker of all: "I made the earth and created man on it… I have stirred him up in
-righteousness… he shall build my city and set my exiles free" (Isaiah 45:12-13, ESV). Israel was
-offended that God would save His people through a Gentile. In each of the prophets' potter texts
-the clay is Israel, and in this one the clay's complaint is about God's way of saving.
+The LORD answers as "the Holy One of Israel, and the one who formed him" (Isaiah 45:11, ESV), so
+the clay that objects is Israel, offended that God would free His people through a Gentile. As
+Maker of all He says: "I made the earth and created man on it… I have stirred him up in
+righteousness… he shall build my city and set my exiles free" (Isaiah 45:12-13, ESV). A few verses
+on, the same Maker calls the nations: "Turn to me and be saved, all the ends of the earth! For I am
+God, and there is no other" (Isaiah 45:22, ESV).
+
+This shows that God is free to save in a way His people did not expect, and that His way of saving
+reaches the ends of the earth. When His way with you is one you would not have chosen, the clay's
+place is to trust the hands that formed it.
 
 ## The potter in Romans 9
 
-### The question
+### "Why does he still find fault?"
 
 Romans 9-11 answers a grief Paul carried for his own people (Romans 9:1-3): most of Israel had not
 believed in the Messiah, while Gentiles had. "It is not as though the word of God has failed" (Romans
@@ -233,10 +249,12 @@ Paul hears the objection coming: "Why does he still find fault? For who can resi
 
 "Will what is molded say to its molder" is μὴ ἐρεῖ τὸ πλάσμα τῷ πλάσαντι, word for word the Greek
 Old Testament of Isaiah 29:16. "Answer back", ἀνταποκρίνομαι (*antapokrinomai*, an-tah-po-KREE-no-mai,
-G470), echoes the Greek of Isaiah 45:9, "shall the thing formed answer back to the one who formed
-it?" (our translation) Paul's "potter" and "clay", κεραμεύς (*kerameus*, keh-rah-MYOOS, G2763) and πηλός (*pēlos*,
-pay-LOS, G4081), are the words of the Greek Jeremiah 18:6. Every source Paul draws on is a text about
-Israel objecting to God.
+G470), echoes ἀποκριθήσεται in the Greek of Isaiah 45:9: "shall the thing formed answer the one who
+formed it?" (our translation). Paul's "potter" and "clay", κεραμεύς (*kerameus*, keh-rah-MYOOS, G2763) and πηλός (*pēlos*,
+pay-LOS, G4081), are the words of the Greek Jeremiah 18:6. In all three texts Paul draws on, the clay is
+Israel.
+
+### One lump, two uses
 
 "The same lump" is φύραμα (*phyrama*, FOO-rah-mah, G5445), a lump of clay or of dough. A Jewish book
 written before Paul, the Wisdom of Solomon, uses nearly the same words of a human potter: "from the
@@ -264,7 +282,7 @@ Three things in these verses are plain.
 - **God endured the vessels of wrath "with much patience".** The noun is μακροθυμία (*makrothymia*,
   mah-kro-thoo-MEE-ah, G3115), and Romans uses it twice. The other is Romans 2:4: "do you presume on
   the riches of his kindness and forbearance and patience, not knowing that God's kindness is meant
-  to lead you to repentance?" (ESV). Both verses also speak of God's "riches". The patience Paul
+  to lead you to repentance?" (ESV). Both passages also speak of God's "riches" (Romans 2:4; 9:23). The patience Paul
   names in Romans 9 is the patience that in Romans 2 leads to repentance.
 - **God prepared the vessels of mercy.** "Which he has prepared beforehand" is προητοίμασεν
   (*proētoimasen*, pro-ay-TOY-mah-sen, G4282), active, with God as its subject. The verb occurs once
@@ -306,9 +324,9 @@ Either reading has to account for Romans 9:23: the vessels of mercy are ones God
 beforehand for glory" (ESV). Both readings affirm what the verse says plainly: God is the potter, He
 has the right to shape each vessel for a use, and no clay may answer back.
 
-## Where Paul's chapter lands
+## The stone in Zion, and everyone who calls
 
-Paul turns at once from the potter to how anyone becomes a vessel of mercy:
+After the Hosea and Isaiah quotations, Paul turns from the potter to how anyone becomes a vessel of mercy:
 
 > ✝️ Romans 9:30-33 (ESV)
 >
@@ -328,7 +346,7 @@ continue in their unbelief, will be grafted in, for God has the power to graft t
 (Romans 11:23, ESV). As in Jeremiah 18, the clay's future is open to its turning.
 
 This shows that the Potter's freedom and His invitation are one message. He has the right to make
-what He wills, and what He wills is that "everyone who calls" be saved.
+what He wills, and what He wills is that "everyone who calls" be saved (Romans 10:13).
 
 ## The clay that prays
 
@@ -343,8 +361,8 @@ Isaiah 64 gives the clay's right answer. It is a prayer of Israel after judgment
 > please look, we are all your people.
 
 The clay that argued said, "He has no understanding" (Isaiah 29:16, ESV). The clay that prays says,
-"you are our Father". Its one claim on the potter is that it is His work, and it asks for mercy on
-that ground.
+"you are our Father" (Isaiah 64:8, ESV). Its claim on the potter is that it is His work and His
+people (Isaiah 64:8-9), and it asks for mercy on that ground.
 
 ### The vessel made useful
 

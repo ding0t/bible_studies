@@ -68,15 +68,55 @@ stages:
     done: true
     file: "docs/content/salvation/the-potter-and-the-clay.md"
   review:
-    done: false
-    validated: false
+    done: true
+    validated: true # npm run validate 2026-12-15: no error or warning on this file; verify_claims --only-evidence 27 ok, 0 failing, 0 unverified
+    review_2026-12-15:
+      phase1_scripture: "Every ESV quotation re-queried in study-notes.db (esv-study-bible): Gen 1:31; 2:7-8; 3:19; 6:11; Job 10:9; Jer 18:3-12; 19:11; Isa 29:15-16; 43:1, 4, 7; 45:9, 12-13; 64:8-9; Rom 2:4; 9:6-33; 10:12-13; 11:16, 23; 1 Cor 15:49; 2 Cor 4:6-7; Eph 1:4-5; 2:10; 1 Tim 2:13; 2 Tim 2:20-21. All verbatim except one: 'the clay's question to \"him who formed it\" (Romans 9:20)' put Isa 29:16 / WEB wording under Romans 9:20 with no label (ESV reads 'what is molded ... its molder') -- FIXED. Gen 6:11 quotation lacked its translation label -- FIXED."
+      phase2_citations: "Links resolve (israel-and-the-church, walking-in-his-will#vessels-for-honourable-use, key-takeaways); no draft linked. ESVSB notes on Rom 9:20-21 and Jer 18:6 exist and say what is claimed. NIV Cultural Backgrounds SB note on Rom 9:22 exists (God endured them for the sake of those to be saved, as with Pharaoh) but is listed in References without use in the body -- left. ESV quotation share is well under 50%. strongs_suggest: yotser was ambiguous H3335/H3335a -- tagged H3335a."
+      phase3_words: "Counts re-run: plasso G4111 2 (Rom 9:20; 1 Tim 2:13); kerameus 3; phyrama 5; makrothymia 2 in Romans (2:4; 9:22); proetoimazo 2 (Rom 9:23; Eph 2:10); antapokrinomai 2 (Luke 14:6; Rom 9:20); yotser 'potter' 6x in Jer 18:2-6 (morphhb: 18:2, 3, 4 x2, 6 x2) plus 18:11; shachat at Gen 6:11 and Jer 18:4; chomer Job 10:9, Jer 18:4, 6, Isa 64:7 Heb; eudokia Eph 1:5; katertismena V-RPM/P-ANP. Rom 9:20 clause = LXX Isa 29:16 word for word (LXX adds auto after plasanti). LXX Isa 45:9 has apokrithesetai, 'answer' -- the study's 'answer back' gloss overtranslated it -- FIXED. Wisdom 15:7 Greek matches the study's rendering. No ESV footnotes on Romans 9. alignment_ranking: H3335 and G2309 flagged interpretive with no word-renderings.toml decision -- proposed to author, not edited."
+      phase4_synthetic: "CRITICAL fixed: 'In each of the prophets' potter texts the clay is Israel' is false -- Isa 41:25 has the potter treading clay for rulers. Cut; Isa 45's objector is now grounded as Israel in Isa 45:11, and 'Every source Paul draws on is a text about Israel objecting to God' (Jer 18:6 is not an objection; Wisdom 15:7 is about idol-makers) replaced with 'In all three texts Paul draws on, the clay is Israel'. 'Both verses also speak of God's riches' was wrong for Rom 9:22 (the riches are 9:23) -- FIXED to 'Both passages ... (Romans 2:4; 9:23)'. 'Its one claim on the potter' (Isa 64:8-9 also claims 'Father' and 'your people') -- FIXED. 'Paul turns at once' skipped 9:25-29 -- FIXED. Israel as the objector in Isa 45:9 was stated flat -- grounded in Isa 45:11. Verified true: yotser six times; Jer 18:11 'shaping' = yotser; Gen 6:11 shachat = Jer 18:4; Rom 9:20 = LXX Isa 29:16; makrothymia twice in Romans; proetoimazo only Rom 9:23 and Eph 2:10; plasso only Rom 9:20 and 1 Tim 2:13."
+      phase5_commentary: "NIV Biblical Theology SB on Rom 9:22 (not cited) reads the vessels of wrath as persons destined for condemnation: confirms the 'persons' side the study already gives; no change. ESVSB Isa 45:9-13 and NIVBTSB 45:9-19 confirm the Cyrus frame. ESVSB Jer 18:6 confirms."
+      phase6_context: "Genre covered; occasion covered (Jeremiah, Isaiah 45 Cyrus, Romans 9-11); literary context covered; original language covered; cultural/transcultural partial (stated in the state file, implicit in prose); principle elsewhere covered. Statement of faith: consistent -- creation literal (Gen 2:7), salvation by grace through faith (Rom 9:30-33; 10:13), Rom 8:29-30 chain; the statement is silent on reprobation, and the persons/peoples reading stays contested with textual reasons on both sides. Dispensational line kept: Isaiah 43 stays God's word to Israel, Ephesians 1 to the church (the 'calls His people by name' sentence, which blurred them, now names each). bible_trace: Rom 9:20 quotes Isa 29:16 (strength 12, corroborated); Isa 45:9 only a lead; Rom 9:21 and Jer 18:6 no textual links. review_gaps: Rom 9's own quotations (Hos 1:10/2:23, Exod 9:16, Isa 1:9, Mal 1:2-3, Gen 25:23) unnamed -- left, since the study summarises Rom 9:6-18 and links israel-and-the-church for the argument. cross_study_claims Romans 9: 8 siblings, no disagreement."
+      phase8_style: "No 'X, not Y' construction in our prose; Godhead pronouns capitalised in prose. Isaiah 29 and 45 sections had no theology addressed to the reader -- ADDED a 'This shows that God' paragraph to each, from Isa 29:24 and Isa 45:11, 22. 'everyone who calls' and 'you are our Father' lacked references -- ADDED. Prayer addresses God as lowercase 'you' (corpus is mixed; style-guide rule 8 covers He/Him/His) -- left."
+      size: "2,953 -> ~3,160 words (validator counting) against 4,000."
+  readability:
+    done: true # read-bible-study 2026-12-15 (agent pass, separate session from the drafting and the review); no sentence changed
+    notes: >-
+      Before: 29 sections, 17 with prose, median 111 words, longest 232 (Paul answers in Isaiah's
+      words), 0 over 400, 0 walls. After: 30 sections, 18 with prose, median 111, longest 222
+      (Formed from the dust), 0 over 400, 0 walls. The draft already had the thesis line, a Study
+      outline and content-named sub-headings, so the pass was light. Changes: (1) '### The question'
+      renamed '### "Why does he still find fault?"' (names its content; matches the Isaiah
+      headings' quoted form); (2) '### One lump, two uses' added inside 'The potter in Romans 9',
+      splitting the phyrama / Wisdom 15:7 and eis timen / eis atimian paragraphs (Romans 9:21) off
+      'Paul answers in Isaiah's words' (Romans 9:20's LXX echoes), so that heading now covers only
+      what it names; (3) "## Where Paul's chapter lands" renamed '## The stone in Zion, and
+      everyone who calls' (the section runs Romans 9:30-11:23; no inbound links, draft page);
+      (4) Study outline: bullets updated for the renamed heading, the Isaiah bullet annotated, the
+      Romans 9 bullet now names the lump and the two kinds of vessel and links the contested
+      reading directly, the Genesis bullet names 'Marred', the last bullet names 'Treasure in jars
+      of clay'. All annotations descriptive; no evaluative note written. Prose identity, against a
+      copy saved before the pass (HEAD lacks the review's uncommitted edits): clean, removed 0,
+      added_unexpected 0, 'no sentence changed'. Anchors: all 8 in-page hrefs match the ids
+      rendered by python-markdown's toc (mkdocs default slugify); not checked on a full site
+      build. validate: passed, no error or warning on this file.
+    not_applied: >-
+      Need a sentence changed, for the author or a develop/review pass: (a) 'Formed from the dust'
+      opens inside the word study ("'Formed' in Genesis 2:7 is yatsar") and its topic sentence, "So
+      the first picture of God making a man is a potter at work", sits mid-paragraph (rule 7);
+      leading with it means dropping the 'So'. (b) The study's closing appeal ("So come to the
+      Potter as clay...") sits at the end of '### Treasure in jars of clay', so the whole study's
+      landing reads as part of the 2 Corinthians 4 sub-section; a heading of its own was
+      considered and left, since a two-sentence section under a new heading would add little. (c)
+      Optional evaluative outline notes (which section carries the main point) are the author's
+      to write. This pass verified nothing: accuracy rests on review_2026-12-15.
 
 open_questions:
   - "Fork candidate, left out: the potter's field (Matthew 27:7-10; Zechariah 11:12-13; Jeremiah 19; 32) -- judas-iscariot.md touches it."
-  - "Phase 6 still to run on the draft: bible_trace on Romans 9:20-21 and Jeremiah 18:6, bible_variants on Jeremiah 18:4, 6, 11 and Isaiah 64:8, review_gaps."
+  - "Review 2026-12-15: propose word-renderings.toml entries for H3335 (ULT 'fashioner' / BSB 'formed'; this study follows 'formed' for the verb and 'potter' for the participle) and G2309 (θέλων in Rom 9:22, 'desiring' -- causal or concessive, left open in the study)."
   - "Author asked 2026-12-15 about overlap with Proverbs 5:15 (cistern) and being filled with the Spirit: answered no textual overlap (Prov 5:15-20 is marriage; no potter text speaks of filling). 'Being filled with the Spirit' offered as a separate study (no site study exists); awaiting the author's answer on adding it to the backlog."
   - "When published: add the pointer and link from walking-in-his-will '### Vessels for honourable use' (pending link recorded there); re-run commentary_index.py and section_index.py."
-  - "Check against the statement of faith on election once the exegesis is done."
+  - "Statement of faith on election checked in review 2026-12-15: consistent (see review_2026-12-15.phase6_context)."
 last_updated: "2026-12-15"
 
 evidence:
@@ -94,3 +134,17 @@ evidence:
   - {id: makrothymia-rom, what: "μακροθυμία twice in Romans (2:4; 9:22)", tool: bible_concordance, args: {strongs: G3115, work_id: macula-greek-sblgnt, book: Rom}, expect_contains: "Rom", checked: 2026-12-15}
   - {id: jer18-4-esv, what: "ESV Jer 18:4 'reworked it into another vessel'", tool: study_verse, args: {book: Jer, chapter: 18, verse: 4, work_id: esv-study-bible}, expect_contains: "reworked it into another vessel", checked: 2026-12-15}
   - {id: jer19-11-esv, what: "ESV Jer 19:11 'so that it can never be mended'", tool: study_verse, args: {book: Jer, chapter: 19, verse: 11, work_id: esv-study-bible}, expect_contains: "so that it can never be mended", checked: 2026-12-15}
+  # added by review 2026-12-15
+  - {id: yotser-jer18-six, what: "yotser 'potter' six times in Jer 18:2-6 (18:2, 3, 4 x2, 6 x2) plus 18:11", tool: bible_concordance, args: {strongs: H3335, work_id: morphhb-wlc, book: Jer}, expect_contains: "\"chapter\": 18, \"verse\": 6", checked: 2026-12-15}
+  - {id: shachat-gen6-jer18, what: "shachat in Gen 6:11 and Jer 18:4 ('spoiled')", tool: bible_concordance, args: {strongs: H7843, work_id: morphhb-wlc, book: Jer}, expect_contains: "\"chapter\": 18, \"verse\": 4", checked: 2026-12-15}
+  - {id: chomer-isa41-25, what: "Isa 41:25 is a potter text where the clay is rulers (why 'every prophetic potter text: clay is Israel' was cut)", tool: study_verse, args: {book: Isa, chapter: 41, verse: 25, work_id: esv-study-bible}, expect_contains: "as the potter treads clay", checked: 2026-12-15}
+  - {id: rom9-20-esv, what: "ESV Rom 9:20 'Will what is molded say to its molder'", tool: study_verse, args: {book: Rom, chapter: 9, verse: 20, work_id: esv-study-bible}, expect_contains: "Will what is molded say to its molder", checked: 2026-12-15}
+  - {id: lxx-isa45-9, what: "LXX Isa 45:9 'μὴ ἀποκριθήσεται τὸ πλάσμα πρὸς τὸν πλάσαντα αὐτό' (answer, the root of Rom 9:20's antapokrinomai)", tool: bible_verse, args: {book: Isa, chapter: 45, verse: 9, translation: ebible-grcbrent}, expect_contains: "μὴ ἀποκριθήσεται τὸ πλάσμα πρὸς τὸν πλάσαντα αὐτό", checked: 2026-12-15}
+  - {id: antapokrinomai-nt, what: "ἀνταποκρίνομαι twice in the NT (Luke 14:6; Rom 9:20)", tool: bible_concordance, args: {strongs: G470, work_id: macula-greek-sblgnt}, expect_count: 2, checked: 2026-12-15}
+  - {id: isa45-11-esv, what: "ESV Isa 45:11 'the Holy One of Israel, and the one who formed him' (the objecting clay is Israel)", tool: study_verse, args: {book: Isa, chapter: 45, verse: 11, work_id: esv-study-bible}, expect_contains: "the Holy One of Israel, and the one who formed him", checked: 2026-12-15}
+  - {id: isa45-22-esv, what: "ESV Isa 45:22 'Turn to me and be saved, all the ends of the earth!'", tool: study_verse, args: {book: Isa, chapter: 45, verse: 22, work_id: esv-study-bible}, expect_contains: "Turn to me and be saved, all the ends of the earth!", checked: 2026-12-15}
+  - {id: isa29-24-esv, what: "ESV Isa 29:24 'those who murmur will accept instruction'", tool: study_verse, args: {book: Isa, chapter: 29, verse: 24, work_id: esv-study-bible}, expect_contains: "and those who murmur will accept instruction", checked: 2026-12-15}
+  - {id: katertismena-rom9-22, what: "Rom 9:22 κατηρτισμένα parsed perfect middle/passive", tool: bible_interlinear, args: {book: Rom, chapter: 9, verse: 22, interlinear: bsb}, expect_contains: "V-RPM/P-ANP", checked: 2026-12-15}
+  - {id: makrothymia-rom-count, what: "μακροθυμία exactly twice in Romans (2:4; 9:22)", tool: bible_concordance, args: {strongs: G3115, work_id: macula-greek-sblgnt, book: Rom}, expect_count: 2, checked: 2026-12-15}
+  - {id: rom2-4-esv, what: "ESV Rom 2:4 'riches of his kindness and forbearance and patience'", tool: study_verse, args: {book: Rom, chapter: 2, verse: 4, work_id: esv-study-bible}, expect_contains: "riches of his kindness and forbearance and patience", checked: 2026-12-15}
+  - {id: eudokia-eph1-5, what: "εὐδοκία at Eph 1:5", tool: bible_concordance, args: {strongs: G2107, work_id: macula-greek-sblgnt, book: Eph}, expect_contains: "\"verse\": 5", checked: 2026-12-15}
