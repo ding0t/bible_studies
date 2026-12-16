@@ -13,4 +13,5 @@ draft: false
 ## Studies referencing this chapter
 
 - [Before Aaron: Who Offered Sacrifice?](../../jesus/priesthood-before-sinai.md) — 41:45
+- [Dating the Nativity: 3/2 BC](../../chronology/dating-the-nativity.md) — 41:46
 <!-- commentary-index:auto-end -->

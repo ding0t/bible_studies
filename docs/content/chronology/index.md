@@ -4,7 +4,7 @@ category: "other"
 description: "Dating biblical history -- what can be fixed to a year, how the numbers in Scripture add up, and the one timeline this site works to."
 draft: false
 date_created: 2026-10-08
-date_modified: 2026-11-26
+date_modified: 2026-12-17
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -92,6 +92,14 @@ Other studies use these dates for their own subjects:
     Creation to the present on a single line, showing where the biblical timeline is rigid and where it stretches — the manuscript variants diverge by 1,466 years at creation and converge on Abraham to the year.
 
     [:octicons-arrow-right-24: Read](combined-timeline.md)
+
+-   __Dating the Nativity: 3/2 BC__
+
+    ---
+
+    When was Jesus born? Scripture dates the birth by Herod, Augustus and Tiberius, never by a year number. Luke's 'about thirty', the earliest Christian writers and a total eclipse in January 1 BC point to 3/2 BC, with Herod's death in early 1 BC; the common 4 BC rests on one contested reading of Josephus. Zechariah's priestly course and the season make mid-April 2 BC the likeliest date. Both cases, weighed.
+
+    [:octicons-arrow-right-24: Read](dating-the-nativity.md)
 
 -   __What Languages Declare: Babel and the Arithmetic of Tongues__
 

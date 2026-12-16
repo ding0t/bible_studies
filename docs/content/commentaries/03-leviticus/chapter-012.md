@@ -13,4 +13,5 @@ draft: false
 ## Studies referencing this chapter
 
 - [A New Heaven and a New Earth](../../last-things/new-heaven-and-new-earth.md) — 12:3
+- [Dating the Nativity: 3/2 BC](../../chronology/dating-the-nativity.md) — 12:2-4
 <!-- commentary-index:auto-end -->

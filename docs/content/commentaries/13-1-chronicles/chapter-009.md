@@ -12,5 +12,6 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Dating the Nativity: 3/2 BC](../../chronology/dating-the-nativity.md) — 9:25
 - [The Table and the Bread of the Presence](../../jesus/the-heavenly-pattern/table.md) — 9:32
 <!-- commentary-index:auto-end -->

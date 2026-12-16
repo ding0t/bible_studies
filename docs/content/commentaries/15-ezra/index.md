@@ -20,4 +20,5 @@ draft: false
 - [Chapter 7](chapter-007.md) — 6 study(ies)
 - [Chapter 8](chapter-008.md) — 1 study(ies)
 - [Chapter 9](chapter-009.md) — 1 study(ies)
+- [Chapter 10](chapter-010.md) — 1 study(ies)
 <!-- commentary-index:auto-end -->

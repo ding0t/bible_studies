@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Dating the Nativity: 3/2 BC](../../chronology/dating-the-nativity.md) — 2:1-2 (primary passage)
 - [Chronology Anchors: What Can Actually Be Dated, and How Tightly](../../chronology/chronology-anchors.md) — 2:1-7
 - [Fasting](../../christian-life/fasting.md) — 2:37
 - [Grace](../../salvation/grace.md) — 2:52

@@ -4,11 +4,11 @@ category: "chronology"
 description: "When was Jesus born? Scripture dates the birth by Herod, Augustus and Tiberius, never by a year number. Luke's 'about thirty', the earliest Christian writers and a total eclipse in January 1 BC point to 3/2 BC, with Herod's death in early 1 BC; the common 4 BC rests on one contested reading of Josephus. Zechariah's priestly course and the season make mid-April 2 BC the likeliest date. Both cases, weighed."
 tags: ["chronology", "nativity", "matthew", "luke", "herod", "josephus", "eclipses", "church-fathers", "method/word-study", "lang/greek"]
 questions: ["What year was Jesus born?", "Was Jesus born in 4 BC or 2 BC?", "When did Herod the Great die?", "What does 'about thirty years of age' in Luke 3:23 mean for the date of Jesus' birth?", "What did the early church say about the year of Jesus' birth?"]
-draft: true
+draft: false
 primary_passage: "Matthew 2:1-22; Luke 2:1-2; Luke 3:1-23"
 bible_references: ["Matthew 2:1-22", "Luke 1:1-4", "Luke 2:1-2", "Luke 3:1-2", "Luke 3:23", "Luke 9:28", "Mark 9:2", "Luke 1:5-36", "Luke 2:22", "Leviticus 12:2-4", "1 Chronicles 24:7-19", "1 Chronicles 9:25", "Leviticus 23:24", "John 1:29", "Luke 2:3", "Luke 2:8", "Ezra 10:9-13", "Jeremiah 36:22", "Matthew 24:20", "Song of Solomon 2:11", "Matthew 2:13-15", "Numbers 4:3", "Genesis 41:46", "2 Samuel 5:4", "Galatians 4:4-5", "Micah 5:2"]
 date_created: 2026-12-16
-date_modified: 2026-12-16
+date_modified: 2026-12-17
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---

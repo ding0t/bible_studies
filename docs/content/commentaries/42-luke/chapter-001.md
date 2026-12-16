@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [A New Heaven and a New Earth](../../last-things/new-heaven-and-new-earth.md) — 1:33
+- [Dating the Nativity: 3/2 BC](../../chronology/dating-the-nativity.md) — 1:1-4
 - [Grace](../../salvation/grace.md) — 1:30
 - [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 1:32-33
 - [Know the Truth](../../christian-life/know-the-truth.md) — 1:4

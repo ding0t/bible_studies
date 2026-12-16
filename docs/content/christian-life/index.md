@@ -4,7 +4,7 @@ category: "other"
 description: "Prayer, fasting, and the disciplines of walking with Christ."
 draft: false
 date_created: 2026-08-07
-date_modified: 2026-11-30
+date_modified: 2026-12-17
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -197,7 +197,7 @@ Prayer, fasting, and the disciplines of walking with Christ.
 
     ---
 
-    God has a will for every person, a will for His people and a work prepared for each of you. A study of Romans 12:1-2 in five movements: submitting your will, knowing His, seeking it, testing and approving it with a renewed mind, and walking in it.
+    God wills every person saved, and His plan for your life is a heart handed to Him and a mind He renews, in whatever work He gives you. A study of Romans 12:1-2 in five movements: submitting your will, knowing His, seeking it, testing and approving it with a renewed mind, and walking in it.
 
     [:octicons-arrow-right-24: Read](walking-in-his-will.md)
 

@@ -13,7 +13,7 @@ draft: false
 ## Chapters with linked studies
 
 - [Chapter 1](chapter-001.md) — 14 study(ies)
-- [Chapter 2](chapter-002.md) — 13 study(ies)
+- [Chapter 2](chapter-002.md) — 14 study(ies)
 - [Chapter 3](chapter-003.md) — 4 study(ies)
 - [Chapter 4](chapter-004.md) — 21 study(ies)
 - [Chapter 5](chapter-005.md) — 18 study(ies)
@@ -35,7 +35,7 @@ draft: false
 - [Chapter 21](chapter-021.md) — 11 study(ies)
 - [Chapter 22](chapter-022.md) — 10 study(ies)
 - [Chapter 23](chapter-023.md) — 17 study(ies)
-- [Chapter 24](chapter-024.md) — 30 study(ies)
+- [Chapter 24](chapter-024.md) — 31 study(ies)
 - [Chapter 25](chapter-025.md) — 15 study(ies)
 - [Chapter 26](chapter-026.md) — 23 study(ies)
 - [Chapter 27](chapter-027.md) — 12 study(ies)

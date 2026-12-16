@@ -16,6 +16,7 @@ draft: false
 - [Bartholomew (Nathanael)](../../biblical-figures/bartholomew.md) — 1:45-51 (primary passage)
 - [A New Heaven and a New Earth](../../last-things/new-heaven-and-new-earth.md) — 1:14
 - [A Thousand Years in Your Sight](../../last-things/a-thousand-years-in-your-sight.md) — 1:14
+- [Dating the Nativity: 3/2 BC](../../chronology/dating-the-nativity.md) — 1:29
 - [Ezekiel's Temple: The Glory Comes Back to Stay](../../last-things/ezekiels-temple.md) — 1:14
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 1:29-34
 - [Grace](../../salvation/grace.md) — 1:14-18
