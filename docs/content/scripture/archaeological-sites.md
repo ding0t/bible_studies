@@ -5,7 +5,7 @@ description: "Archaeological sites that validate Scripture"
 tags: ["method/archaeology", "biblical-sites", "jerusalem", "excavations", "apologetics"]
 draft: false
 date_created: 2026-01-24
-date_modified: 2026-10-06
+date_modified: 2026-12-16
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -335,7 +335,7 @@ Every numbered site below is on this map, with the Sea of Galilee and Jerusalem 
 - Luke 4:16 - "He went to Nazareth, where he had been brought up, and on the Sabbath day he went into the synagogue, as was his custom"
 - John 1:46 - "Nazareth! Can anything good come from there?"
 
-**Time Period:** First century AD (Jesus' childhood, c. 4 BC - AD 26)
+**Time Period:** First century AD (Jesus' childhood, c. 2 BC - AD 26)
 
 ---
 

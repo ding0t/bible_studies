@@ -1809,7 +1809,7 @@
      "two years old and under"
     ]
    ],
-   "reading": "Jesus is born under Herod, up to two years before Herod's order against the boys of Bethlehem, and Herod died in 4 BC.",
+   "reading": "Jesus is born under Herod, up to two years before Herod's order against the boys of Bethlehem. This site dates Herod's death to early 1 BC and the birth to 3/2 BC, most likely about mid-April 2 BC.",
    "feeds": [
     "anchor_37"
    ],
@@ -1822,7 +1822,7 @@
     }
    ],
    "argued_in": "chronology/chronology-anchors#the-nativity-bracket",
-   "contested": "Herod's death: 4 BC is the majority view; a minority argues 1 BC."
+   "contested": "Herod's death: most modern historians date it to 4 BC (the partial eclipse of 13 March 4 BC), which puts the birth in 6-5 BC; this site follows the eclipse of 10 January 1 BC and the early church's 3/2 BC."
   },
   {
    "id": "forty-six-years",
@@ -1876,7 +1876,7 @@
      "Jesus Himself was about thirty years old when He began His ministry"
     ]
    ],
-   "reading": "Jesus was \"about thirty\" when He began; on a 5 BC birth and an AD 29 start He was 32 or 33.",
+   "reading": "Jesus was \"about thirty\" when He began; on a 2 BC birth and an AD 29 start He was 30.",
    "feeds": [],
    "intervals": [
     {
@@ -1884,7 +1884,7 @@
      "to": "anchor_39",
      "years": 30,
      "tolerance": 3,
-     "why": "\"about\"; the page notes that Luke 3:23 pulls the birth later"
+     "why": "\"about\": Luke's ὡσεί covers Mark's six days as eight (Luke 9:28; Mark 9:2)"
     }
    ],
    "argued_in": "chronology/chronology-anchors#the-nativity-bracket"

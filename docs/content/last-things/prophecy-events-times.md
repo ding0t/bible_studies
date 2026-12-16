@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Daniel 9:24-27"
 bible_references: ["1 Kings 16:29", "2 Kings 4:23", "2 Kings 18:13-19:37", "2 Kings 24:10-17", "2 Kings 25:27-30", "Ezra 1:1-4", "Nehemiah 2:1-8", "Joshua 10:12-14", "Amos 8:5", "Amos 8:9", "Hosea 2:11", "Isaiah 1:13-14", "Daniel 9:24-27", "Matthew 21:1-11", "Luke 19:41-44"]
 date_created: 2024-10-20
-date_modified: 2026-11-23
+date_modified: 2026-12-16
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -362,8 +362,8 @@ reads it as God's sign. Those who look for a natural event propose a planetary c
 occultation, which sits on much weaker scholarly ground than anything above. Michael Molnar argued for a double occultation of Jupiter by
 the moon in Aries in 6 BC. The more popular candidate is the Jupiter-Regulus-Venus conjunctions of
 3-2 BC. Both have real astronomical substance, and neither commands anything like consensus. The 3-2
-BC dating also sits awkwardly against Herod's death in 4 BC, the majority date, though a minority
-argues for 1 BC.
+BC dating also sits awkwardly against Herod's death in 4 BC, the majority date, and fits the 1 BC
+date this site follows ([Chronology Anchors](../chronology/chronology-anchors.md#the-nativity-bracket)).
 
 ## Pivoting backward from the anchors
 

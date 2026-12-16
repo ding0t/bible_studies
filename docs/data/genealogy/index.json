@@ -177,7 +177,7 @@
         "year_6000_falls": "AD 1997",
         "for": [
           "Reproduced every zadok_year published before 2026-10-01, when the site moved to a_prime.",
-          "Zadok 4000 lands at 4 BC, inside the 6-4 BC Nativity bracket, so the 'four thousand years to Christ' correspondence holds."
+          "Zadok 4000 lands at 4 BC, inside the 6-2 BC Nativity bracket, so the 'four thousand years to Christ' correspondence holds."
         ],
         "against": [
           "1491 BC is Ussher's Exodus, reached before the Assyrian synchronism was available. The site itself uses 1446 BC in prophecy-events-times.md and ancient-texts-manuscripts.md, so the repo is internally inconsistent on this number.",

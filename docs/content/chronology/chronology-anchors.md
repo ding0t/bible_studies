@@ -7,7 +7,7 @@ draft: false
 primary_passage: "1 Kings 6:1"
 bible_references: ["Joshua 10:12-14", "1 Kings 5:1-12", "1 Kings 6:1", "1 Kings 6:38", "1 Kings 11:42-43", "1 Kings 14:25-26", "2 Chronicles 12:2", "2 Kings 1:1", "2 Kings 3:4-5", "2 Kings 9:24-27", "2 Kings 17:6", "2 Kings 18:13", "2 Kings 24:12", "2 Kings 25:8-9", "2 Chronicles 36:21-23", "Ezra 1:1", "Ezra 3:8", "Ezra 4:24", "Ezra 6:15", "Ezra 7:7-8", "Nehemiah 2:1", "Jeremiah 25:11-12", "Jeremiah 46:2", "Jeremiah 52:28", "Ezekiel 40:1", "Exodus 12:2-3", "Daniel 1:1", "Daniel 5:30-31", "Daniel 9:2", "Daniel 9:24-25", "Haggai 1:1", "Leviticus 25:8-10", "Daniel 8:5-14", "Daniel 8:20-25", "Daniel 11:2-4", "Daniel 11:15-16", "Daniel 11:21-22", "Daniel 11:31", "Malachi 1:1", "John 10:22", "Matthew 2:1", "Luke 2:1-7", "Luke 3:1-2", "Luke 3:23", "John 2:20", "Nehemiah 1:1", "Ezra 7:9", "Ezra 7:11-27", "Isaiah 36:1", "Isaiah 44:28", "2 Kings 18:10", "Jeremiah 52:12", "Jeremiah 52:29", "Jeremiah 34:7", "Leviticus 26:34-35", "Zechariah 1:12", "Zechariah 7:5", "Luke 2:2", "Acts 5:37", "John 2:13", "Acts 18:12"]
 date_created: 2026-08-22
-date_modified: 2026-11-27
+date_modified: 2026-12-16
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -113,15 +113,15 @@ are set out in [Genealogy and Times](genealogy-times.md#where-year-0-sits).
 | 34 | [Herod appointed king by Rome](#rome-herods-eclipse-pilate-and-gallio-fix-confirm) · [timeline](/timeline/#event=anchor_34) | — | 40 BC | Fixed | ±1 | 3919 |
 | 35 | [Sabbatical year — Herod takes Jerusalem](#the-sabbatical-cycle-anchored-by-three-sieges) · [timeline](/timeline/#event=anchor_35) | Josephus, *Ant.* 14.475 | 37 BC | Fixed | ±1 | 3922 |
 | 36 | [Herod begins the temple](#the-forty-six-years-passover-bracket) · [timeline](/timeline/#event=anchor_36) | Josephus, *Ant.* 15.380 | 20 BC | Bracketed | 20-16 BC | 3939 |
-| 37 | [Nativity](#the-nativity-bracket) · [timeline](/timeline/#event=anchor_37) | Matthew 2:1, 16; Luke 2:1-2 | 5 BC | Bracketed | 6-4 BC | 3954 |
-| 38 | [Herod dies](#rome-herods-eclipse-pilate-and-gallio-fix-confirm) · [timeline](/timeline/#event=anchor_38) | Josephus, *Ant.* 17.167, 191 | 4 BC | Anchored | ±1 | 3955 |
+| 37 | [Nativity](#the-nativity-bracket) · [timeline](/timeline/#event=anchor_37) | Matthew 2:1, 16; Luke 2:1-2 | 2 BC | Bracketed | 6-2 BC | 3957 |
+| 38 | [Herod dies](#rome-herods-eclipse-pilate-and-gallio-fix-confirm) · [timeline](/timeline/#event=anchor_38) | Josephus, *Ant.* 17.167, 191 | 1 BC | Bracketed | 4-1 BC | 3958 |
 | 39 | [John's ministry begins](#rome-herods-eclipse-pilate-and-gallio-fix-confirm) · [timeline](/timeline/#event=anchor_39) | Luke 3:1-2 | AD 29 | Anchored | ±1 | 3987 |
 | 40 | [Temple "forty-six years" Passover](#the-forty-six-years-passover-bracket) · [timeline](/timeline/#event=anchor_40) | John 2:13, 20 | AD 30 | Bracketed | AD 27-30 | 3988 |
 | 41 | [**Crucifixion and Resurrection**](dating-the-cross.md) · [timeline](/timeline/#event=anchor_41) | the Gospels | **AD 33** | **Anchored** | **0** | 3991 |
 
-Twenty-five Fixed, twelve Anchored, four Bracketed. Tier and precision are not the same axis: thirty-one entries carry an error bar of a year or less, which includes seven Anchored entries at ±1 or better and excludes one Fixed entry at ±2.
+Twenty-five Fixed, eleven Anchored, five Bracketed. Tier and precision are not the same axis: thirty entries carry an error bar of a year or less, which includes six Anchored entries at ±1 or better and excludes one Fixed entry at ±2.
 
-**Where the date itself is disputed.** Seven entries rest on a question scholars still argue, and the ± column is sized to hold it. Samaria (#8): 2 Kings 17:6 and the Babylonian Chronicle credit Shalmaneser V, and Sargon II claims the capture for himself. Jerusalem's fall (#12): 587 or 586 BC. No Babylonian chronicle survives for that year, so the date is argued from biblical synchronisms; this page follows Thiele's 586, and the *ESV Study Bible* uses 587. Ezekiel's vision (#13) moves with it: 573 BC on the Nisan reading, 574 on the jubilee reading set out below. Nehemiah 2:1 (#20): 445 or 444 BC, taken up below. Herod's death (#38): 4 BC is the majority view, and a minority argues for 1 BC. The crucifixion (#41): AD 30 or AD 33, argued out below. Shishak (#4) depends on identifying him with Shoshenq I, which is widely held; its year comes from 1 Kings 14:25 counted from Thiele's 931 BC, so it carries that date's ±5, since the Bubastite Portal lists the campaign's towns and carries no date.
+**Where the date itself is disputed.** Eight entries rest on a question scholars still argue, and the ± column is sized to hold it. Samaria (#8): 2 Kings 17:6 and the Babylonian Chronicle credit Shalmaneser V, and Sargon II claims the capture for himself. Jerusalem's fall (#12): 587 or 586 BC. No Babylonian chronicle survives for that year, so the date is argued from biblical synchronisms; this page follows Thiele's 586, and the *ESV Study Bible* uses 587. Ezekiel's vision (#13) moves with it: 573 BC on the Nisan reading, 574 on the jubilee reading set out below. Nehemiah 2:1 (#20): 445 or 444 BC, taken up below. Herod's death (#38): 4 BC is the majority view, and this page follows the case for 1 BC, set out below; the Nativity (#37) moves with it. The crucifixion (#41): AD 30 or AD 33, argued out below. Shishak (#4) depends on identifying him with Shoshenq I, which is widely held; its year comes from 1 Kings 14:25 counted from Thiele's 931 BC, so it carries that date's ±5, since the Bubastite Portal lists the campaign's towns and carries no date.
 { #where-the-date-is-disputed }
 
 ### The rail, drawn to scale
@@ -176,9 +176,9 @@ Second Chronicles 36:21 supplies the reason for the number: the land was repayin
 
 ### The Nativity bracket
 
-**The Nativity bracket, 6-4 BC (#37).** Matthew 2:1 places the birth "in the days of Herod the king," and Matthew 2:16's order against boys "two years old or under" suggests a gap of up to two years before Herod's death. Luke 3:23's "about thirty years of age" at the start of the ministry pulls the other way, toward a later birth. The bracket holds both; a single year would not.
+**The Nativity, 3/2 BC (#37).** Matthew 2:1 places the birth "in the days of Herod the king," and Matthew 2:16's order against boys "two years old or under" puts it at most about two years before Herod's death. Luke 3:23's "about thirty years of age" in Tiberius's fifteenth year (AD 28/29) gives 3/2 BC most naturally, and Irenaeus, Clement of Alexandria, Tertullian and Eusebius all date the birth there. The likeliest season is about mid-April 2 BC: Zechariah's priestly course of Abijah (Luke 1:5; 1 Chronicles 24:10), counted back from the temple's fall in AD 70, offers it, and it fits Tertullian's twenty-eighth year after Cleopatra and a birth after the winter rains; late October 3 BC is a close second. The row is plotted at 2 BC, and its bracket, 6-2 BC, also holds 6-5 BC, the birth year if Herod died in 4 BC.
 
-**Herod's death, 4 BC (#38).** Josephus records an eclipse of the moon shortly before Herod died (*Antiquities* 17.167), and gives his reign as thirty-four years from the death of Antigonus in 37 BC and thirty-seven from his appointment in 40 BC (17.191). Both counts end in 4 BC, and the eclipse of 13 March 4 BC fits them. The minority date of 1 BC rests on the eclipse of 10 January 1 BC and on counting Herod's years differently.
+**Herod's death, 1 BC (#38).** Josephus records an eclipse of the moon shortly before Herod died (*Antiquities* 17.167), and gives his reign as thirty-four years from the death of Antigonus and thirty-seven from his appointment (17.191). The majority dates the death to 4 BC: the partial eclipse of 13 March 4 BC, the reign counted from 37 and 40 BC, and Herod's sons' reigns, which Josephus counts from 4 BC (17.342; 18.106). This page follows the case for 1 BC: the total eclipse of 10 January 1 BC leaves about three months for the events Josephus narrates before Passover (17.168-213), where the 4 BC eclipse leaves about four weeks, and the reign can be counted to 1 BC from a later start (W. E. Filmer, 1966; Andrew Steinmann, 2009). The bracket, 4-1 BC, holds both.
 
 **Quirinius.** Luke dates the birth by a census: "This was the first registration when Quirinius was governor of Syria" (Luke 2:2, ESV). Josephus has Quirinius governing Syria and taking a census in AD 6 (*Antiquities* 18.1-2), the census Luke himself mentions at Acts 5:37, "in the days of the census", and that is ten years after Herod's death. Luke knew of both, and his care with names and titles elsewhere (Luke 3:1-2) tells against a slip. The answers on offer are three, none of them settled:
 
@@ -186,7 +186,7 @@ Second Chronicles 36:21 supplies the reason for the number: the land was repayin
 - **Quirinius in charge of it.** The participle ἡγεμονεύοντος (*hēgemoneuontos*, G2230) is a general word for ruling, so Quirinius may have administered the earlier census without being the governor proper.
 - **Two terms in Syria.** Quirinius governed Syria twice, the second time in AD 6. This lacks confirming evidence.
 
-The bracket does not depend on which answer is right, because Matthew 2:1 already puts the birth under Herod.
+None of the three settles the year, because Matthew 2:1 already puts the birth under Herod, and each answer fits a Herod who died in 4 BC or in 1 BC.
 
 ### The "forty-six years" Passover bracket
 
@@ -391,8 +391,9 @@ row 27).
 Texts](../scripture/ancient-texts-manuscripts.md#19-the-pontius-pilate-stone-c-ad-26-36).*
 
 From Pompey on, Roman dates run by the consuls' years and then the emperors', and Josephus dates
-Judea's events by them. Herod's death is fixed by an eclipse of the moon Josephus records just before
-it (*Antiquities* 17.167; row 38). The Pilate Stone, a dedication to Tiberius found at Caesarea in
+Judea's events by them. Herod's death is dated by an eclipse of the moon Josephus records just before
+it (*Antiquities* 17.167; row 38), and which eclipse he means, 13 March 4 BC or 10 January 1 BC, is
+disputed ([the Nativity bracket](#the-nativity-bracket)). The Pilate Stone, a dedication to Tiberius found at Caesarea in
 1961, names "[Pon]tius Pilatus, [praef]ectus Iuda[ea]e", the office Luke gives him in Tiberius's
 fifteenth year (Luke 3:1). It confirms the man and his title, and gives no year. The **Gallio
 inscription** at Delphi, a letter of the emperor Claudius dated by his twenty-sixth acclamation, AD 52,
@@ -414,7 +415,7 @@ gives the one fixed point in Paul's chronology ([Dating the Cross](dating-the-cr
 | Ptolemy's Canon; Elephantine papyri | 520-444 BC | Fix |
 | Astronomical diaries | 331; 323 BC | Fix |
 | 1 and 2 Maccabees (Seleucid era) | 175-142 BC | Fix |
-| Josephus (Herod's eclipse) | 4 BC | Fix |
+| Josephus (Herod's eclipse) | 1 BC (4 BC on the majority reading) | Fix |
 | Pilate Stone; Gallio inscription | AD 26-36; AD 52 | Confirm; fix |
 
 Before Solomon there is no outside record that fixes a year. The Exodus, the patriarchs and the

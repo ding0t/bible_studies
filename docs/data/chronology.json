@@ -1141,12 +1141,12 @@
       "id": "anchor_37",
       "label": "Nativity",
       "scripture": "Matthew 2:1, 16; Luke 2:1-2",
-      "gregorian_year": -5,
+      "gregorian_year": -2,
       "tier": "Bracketed",
-      "error": "6-4 BC",
+      "error": "6-2 BC",
       "core": true,
       "study_ref": "chronology/chronology-anchors#the-nativity-bracket",
-      "evidence": "Matthew 2:1 and 2:16 against Herod's death; Luke 3:23 pulls later. The bracket holds both.",
+      "evidence": "Matthew 2:1, 16, 19: born under Herod, at most about two years before his death. Luke 3:1, 23: 'about thirty' in Tiberius's fifteenth year (AD 28/29) gives 3/2 BC most naturally. Irenaeus, Clement, Tertullian and Eusebius all give 3/2 BC. Most likely about mid-April 2 BC: Zechariah's course of Abijah (Luke 1:5), counted back from AD 70, offers it, and it fits Tertullian's 28th year after Cleopatra, the months before Herod's death and a season after the rains; late October 3 BC is a close second. Plotted at 2 BC; the bracket holds 6-5 BC, the birth year if Herod died in 4 BC.",
       "people": [
         "joseph",
         "mary",
@@ -1159,12 +1159,12 @@
       "id": "anchor_38",
       "label": "Herod dies",
       "scripture": "Josephus, *Ant.* 17.167, 191",
-      "gregorian_year": -4,
-      "tier": "Anchored",
-      "error": "±1",
+      "gregorian_year": -1,
+      "tier": "Bracketed",
+      "error": "4-1 BC",
       "core": false,
       "study_ref": "chronology/chronology-anchors#rome-herods-eclipse-pilate-and-gallio-fix-confirm",
-      "evidence": "Josephus, Antiquities 17.167: a lunar eclipse shortly before Herod's death, usually the eclipse of 13 March 4 BC; 17.191: he reigned 34 years from Antigonus's death (37 BC) and 37 from his appointment (40 BC). 4 BC is the majority view; a minority argues 1 BC from the eclipse of 10 January 1 BC.",
+      "evidence": "Josephus, Antiquities 17.167: a lunar eclipse shortly before Herod's death; 17.191: 34 years from Antigonus's death and 37 from his appointment. This site reads the total eclipse of 10 January 1 BC, which leaves about three months for the events Josephus narrates before Passover (17.168-213); the majority reads the partial eclipse of 13 March 4 BC, with Herod's sons' reigns counted from 4 BC (17.342; 18.106).",
       "dated_by": "rome",
       "witnesses": [
         {
@@ -4377,7 +4377,7 @@
     {
       "id": "joseph_espousal_to_mary",
       "label": "Espousal to Mary",
-      "gregorian": -6,
+      "gregorian": -3,
       "description": "Betrothed to Mary of Nazareth (Matthew 1:18)",
       "people": [
         "joseph"
@@ -4386,7 +4386,7 @@
     {
       "id": "joseph_dream_of_angel",
       "label": "Dream of Angel",
-      "gregorian": -6,
+      "gregorian": -3,
       "description": "Angel revealed Mary's pregnancy; told him Jesus's purpose (Matthew 1:20-21)",
       "people": [
         "joseph"
@@ -4396,7 +4396,7 @@
       "id": "flight",
       "label": "The flight to Egypt",
       "refs": "Matthew 2:13-18",
-      "gregorian": -5,
+      "gregorian": -2,
       "description": "Fled with Jesus to Egypt to escape Herod (Matthew 2:13-15)",
       "people": [
         "joseph",
@@ -4408,7 +4408,7 @@
       "id": "nazareth",
       "label": "Return to Nazareth after Herod's death",
       "refs": "Matthew 2:19-23; Luke 2:39-40",
-      "gregorian": -4,
+      "gregorian": -1,
       "description": "Settled in Nazareth after Herod's death; raised Jesus in carpenter's trade (Matthew 2:19-23)",
       "people": [
         "joseph",
@@ -4419,7 +4419,7 @@
       "id": "temple_at_12",
       "label": "Jesus in the temple at twelve",
       "refs": "Luke 2:41-52",
-      "gregorian": 8,
+      "gregorian": 12,
       "description": "Present at the Passover visit when Jesus was 12 (Luke 2:41-50); Scripture never mentions him again, and he is notably absent when Jesus is crucified (John 19:26-27 entrusts Mary to John instead) -- the traditional inference is that Joseph died sometime before Jesus's public ministry. Death year not recorded; estimated here.",
       "note": "Joseph's last appearance in the Gospels.",
       "people": [
@@ -4440,8 +4440,8 @@
       "id": "annunciation",
       "label": "The annunciation, and Jesus conceived",
       "refs": "Luke 1:26-38; Matthew 1:18-25",
-      "gregorian": -6,
-      "description": "Angel Gabriel announced she would bear the Son of God (Luke 1:26-38)",
+      "gregorian": -3,
+      "description": "Angel Gabriel announced she would bear the Son of God (Luke 1:26-38); about July 3 BC on this site's dating",
       "people": [
         "mary",
         "jesus"
@@ -4451,8 +4451,8 @@
       "id": "presentation",
       "label": "Jesus presented in the temple",
       "refs": "Luke 2:22-38",
-      "gregorian": -5,
-      "description": "Presented Jesus in Temple; prophecy of sword piercing soul (Luke 2:22-35)",
+      "gregorian": -2,
+      "description": "Presented Jesus in Temple; prophecy of sword piercing soul (Luke 2:22-35); about late May 2 BC, forty days after a mid-April birth",
       "people": [
         "mary",
         "jesus"
@@ -4472,7 +4472,7 @@
       "id": "magi",
       "label": "The wise men",
       "refs": "Matthew 2:1-12",
-      "gregorian": -5,
+      "gregorian": -2,
       "description": "Magi visited bearing gifts; Jesus presented as King to nations (Matthew 2:1-12)",
       "people": [
         "jesus"
@@ -4481,7 +4481,7 @@
     {
       "id": "jesus_circumcision",
       "label": "Circumcision",
-      "gregorian": -5,
+      "gregorian": -2,
       "description": "Circumcised on eighth day; named Jesus (Luke 2:21)",
       "people": [
         "jesus"

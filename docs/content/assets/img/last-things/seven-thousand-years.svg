@@ -113,9 +113,9 @@
 <path d="M388.6 630 V626" stroke="#3b2f1e" stroke-width="1"/>
 <circle cx="388.6" cy="644" r="4" fill="#3b2f1e" stroke="#faf6ec"/>
 <text x="392.6" y="622.0" font-size="12.5" fill="#3b2f1e" stroke="#faf6ec" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Cyrus's decree · 538 BC</text>
-<path d="M667.9 658 V660" stroke="#3b2f1e" stroke-width="1"/>
-<circle cx="667.9" cy="644" r="4" fill="#3b2f1e" stroke="#faf6ec"/>
-<text x="663.9" y="672.0" font-size="12.5" fill="#3b2f1e" text-anchor="end" stroke="#faf6ec" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Nativity · 5 BC</text>
+<path d="M669.5 658 V660" stroke="#3b2f1e" stroke-width="1"/>
+<circle cx="669.5" cy="644" r="4" fill="#3b2f1e" stroke="#faf6ec"/>
+<text x="665.5" y="672.0" font-size="12.5" fill="#3b2f1e" text-anchor="end" stroke="#faf6ec" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Nativity · 2 BC</text>
 <path d="M687.3 630 V626" stroke="#8b1e1e" stroke-width="1"/>
 <circle cx="687.3" cy="644" r="4" fill="#8b1e1e" stroke="#faf6ec"/>
 <text x="683.3" y="622.0" font-size="12.5" fill="#8b1e1e" text-anchor="end" font-weight="bold" stroke="#faf6ec" stroke-width="5" stroke-linejoin="round" paint-order="stroke">The cross · AD 33</text>

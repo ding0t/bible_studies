@@ -7,7 +7,7 @@ draft: false
 primary_passage: "1 Kings 15:25-28"
 bible_references: ["1 Kings 6:1", "1 Kings 14:20-21", "1 Kings 15:1-2", "1 Kings 15:9-10", "1 Kings 15:33", "1 Kings 16:8-10", "1 Kings 16:23", "1 Kings 16:29", "1 Kings 22:41-42", "1 Kings 22:51", "2 Kings 3:1", "2 Kings 1:17", "2 Kings 8:17", "2 Kings 8:25-26", "2 Kings 9:24-27", "2 Kings 15:5", "2 Kings 25:27", "Genesis 15:13-16", "Genesis 46:11", "Exodus 1:7", "Exodus 1:12", "Exodus 6:16-20", "Exodus 7:7", "Exodus 12:40-41", "Numbers 26:59", "Acts 7:6", "Galatians 3:17", "Psalm 119:160", "Galatians 4:4", "2 Kings 18:1", "2 Kings 18:9-10", "2 Kings 18:13", "2 Kings 20:6"]
 date_created: 2026-10-08
-date_modified: 2026-11-03
+date_modified: 2026-12-16
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -36,7 +36,7 @@ book of Kings itself, checked by an Assyrian eclipse, shows how Israel's scribes
 Ussher's scheme put Christ's birth four thousand years after creation, in 5 BC, just before
 Herod's death in 4 BC. That round number was partly expected before he counted: four thousand
 years from Adam to Christ was a widely held scheme in his day. On the corrected line Jesus is born
-about AM 3954 and crucified in AM 3991, dates that rest on Herod's death, Daniel's seventy weeks
+about AM 3957 and crucified in AM 3991, dates that rest on Herod's death, Daniel's seventy weeks
 and Luke's Roman regnal year (see [Chronology Anchors](chronology-anchors.md)). God sent His Son "when the fullness of time had come"
 (Galatians 4:4, ESV), and Scripture's own evidence is what places that time.
 

@@ -1,5 +1,5 @@
 {
- "inputs_sha256": "d16d299b4c9d2490fb5c2f626dc7f49e7b87082c9bcfd1c6aba29a1a14577098",
+ "inputs_sha256": "1024f3a311abd4973a5bac44a7436662204c309a8acd9f03bbc96085a287dc57",
  "note": "Written by references/build/export_prophecies.py; do not edit by hand.",
  "prophecies": [
   {
@@ -7,8 +7,8 @@
    "prophecy": "Micah 5:2",
    "written_traditional": -700,
    "written_critical": null,
-   "fulfilled": -5,
-   "years_ahead_traditional": 695,
+   "fulfilled": -2,
+   "years_ahead_traditional": 698,
    "years_ahead_critical": null,
    "verses": [
     "Mic 5:2"
@@ -53,7 +53,7 @@
     ]
    },
    "existed_by": -132,
-   "years_ahead_at_least": 127,
+   "years_ahead_at_least": 130,
    "qumran": [
     "4Q81"
    ],
@@ -64,9 +64,9 @@
    "prophecy": "Isaiah 7:14",
    "written_traditional": -681,
    "written_critical": -700,
-   "fulfilled": -5,
-   "years_ahead_traditional": 676,
-   "years_ahead_critical": 695,
+   "fulfilled": -2,
+   "years_ahead_traditional": 679,
+   "years_ahead_critical": 698,
    "verses": [
     "Isa 7:14"
    ],
@@ -975,8 +975,8 @@
    "prophecy": "Psalm 40:6-8",
    "written_traditional": -450,
    "written_critical": null,
-   "fulfilled": -5,
-   "years_ahead_traditional": 445,
+   "fulfilled": -2,
+   "years_ahead_traditional": 448,
    "years_ahead_critical": null,
    "verses": [
     "Ps 40:6",
@@ -1864,9 +1864,9 @@
    "prophecy": "Isaiah 11:1",
    "written_traditional": -681,
    "written_critical": -700,
-   "fulfilled": -5,
-   "years_ahead_traditional": 676,
-   "years_ahead_critical": 695,
+   "fulfilled": -2,
+   "years_ahead_traditional": 679,
+   "years_ahead_critical": 698,
    "verses": [
     "Isa 11:1"
    ],
@@ -1992,8 +1992,8 @@
    "prophecy": "Isaiah 60:3-6; Psalm 72:10-11",
    "written_traditional": -681,
    "written_critical": null,
-   "fulfilled": -5,
-   "years_ahead_traditional": 676,
+   "fulfilled": -2,
+   "years_ahead_traditional": 679,
    "years_ahead_critical": null,
    "verses": [
     "Isa 60:3",
@@ -2053,8 +2053,8 @@
    "prophecy": "Hosea 11:1",
    "written_traditional": -715,
    "written_critical": null,
-   "fulfilled": -5,
-   "years_ahead_traditional": 710,
+   "fulfilled": -2,
+   "years_ahead_traditional": 713,
    "years_ahead_critical": null,
    "verses": [
     "Hos 11:1"
@@ -2085,7 +2085,7 @@
     ]
    },
    "existed_by": -132,
-   "years_ahead_at_least": 127,
+   "years_ahead_at_least": 130,
    "qumran": [],
    "manuscript_before": false
   },
@@ -2094,8 +2094,8 @@
    "prophecy": "Jeremiah 31:15",
    "written_traditional": -550,
    "written_critical": null,
-   "fulfilled": -5,
-   "years_ahead_traditional": 545,
+   "fulfilled": -2,
+   "years_ahead_traditional": 548,
    "years_ahead_critical": null,
    "verses": [
     "Jer 31:15"
@@ -2126,7 +2126,7 @@
     ]
    },
    "existed_by": -132,
-   "years_ahead_at_least": 127,
+   "years_ahead_at_least": 130,
    "qumran": [],
    "manuscript_before": false
   },
@@ -2135,9 +2135,9 @@
    "prophecy": "Isaiah 11:1",
    "written_traditional": -681,
    "written_critical": -700,
-   "fulfilled": -4,
-   "years_ahead_traditional": 677,
-   "years_ahead_critical": 696,
+   "fulfilled": -1,
+   "years_ahead_traditional": 680,
+   "years_ahead_critical": 699,
    "verses": [
     "Isa 11:1"
    ],
@@ -2177,8 +2177,8 @@
    "prophecy": "Psalm 22:9-10",
    "written_traditional": -450,
    "written_critical": null,
-   "fulfilled": -5,
-   "years_ahead_traditional": 445,
+   "fulfilled": -2,
+   "years_ahead_traditional": 448,
    "years_ahead_critical": null,
    "verses": [
     "Ps 22:9",
@@ -5141,9 +5141,9 @@
    "prophecy": "Isaiah 49:6; 42:6",
    "written_traditional": -681,
    "written_critical": -540,
-   "fulfilled": -5,
-   "years_ahead_traditional": 676,
-   "years_ahead_critical": 535,
+   "fulfilled": -2,
+   "years_ahead_traditional": 679,
+   "years_ahead_critical": 538,
    "verses": [
     "Isa 49:6",
     "Isa 42:6"

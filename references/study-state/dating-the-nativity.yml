@@ -1,0 +1,136 @@
+slug: "dating-the-nativity"
+title: "Dating the Nativity: 3/2 BC"
+status: review # drafted 2026-12-15 at the author's request ("Create a study on our logic and then update our dates accordingly"); draft: true until the author has read it
+target_path: "docs/content/chronology/dating-the-nativity.md"
+
+primary_passage: "Matthew 2:1-22; Luke 2:1-2; Luke 3:1-23"
+supporting_passages: ["Luke 1:1-4", "Luke 9:28", "Mark 9:2", "Numbers 4:3", "Genesis 41:46", "2 Samuel 5:4", "Galatians 4:4-5", "Micah 5:2"]
+sibling_studies:
+  - {slug: "chronology-anchors", role: primary, use: build-on, note: "Rows 37 (Nativity) and 38 (Herod dies) and '### The Nativity bracket' revised 2026-12-15 to this study's verdict. When this study is published, link it from that section and from row 37's study_ref/argued_in."}
+  - {slug: "dating-the-cross", role: cited, use: link, note: "Tiberius's fifteenth year (AD 28/29); AD 33 does not depend on the birth year."}
+genre: [gospel, topical]
+
+thesis: "Scripture dates Jesus' birth by Herod, Augustus and Tiberius, and read with Josephus, the eclipse record and the earliest Christian writers, those markers point most naturally to 3/2 BC, with Herod's death in early 1 BC; the common 4 BC rests on one reading of Josephus that is itself contested."
+# The author asked (2026-12-15): "what year do we pin Jesus birth. 4bc or 2bc. Chuck missler calls out 4bc as erroneous due to josephus misalignment. Look at the data in scripture." Answered in conversation, then: "Create a study on our logic and then update our dates accordingly". Missler is not cited in the study; it rests on the primary sources.
+outline:
+  - {section: "What Scripture gives", says: "Matthew 2:1, 7, 16, 19-22; Luke 2:1-2; Luke 3:1, 23 -- three markers, no year number"}
+  - {section: "Counting back from Luke 3", says: "Tiberius 15 = AD 28/29; no year zero; ages table; hosei elastic (Luke 9:28 vs Mark 9:2); thirty as an age of office"}
+  - {section: "When Herod died", says: "Josephus Ant 17.166-213, 17.191, 17.342, 18.106; NASA eclipses; case for 4 BC; case for 1 BC (Filmer, Steinmann, Beyer)"}
+  - {section: "The oldest Christian witnesses", says: "Irenaeus, Clement, Tertullian, Eusebius: 3/2 BC; Clement's dependence on Luke 3"}
+  - {section: "Weighing it", says: "site holds 3/2 BC and 1 BC; 4 BC defensible; AD 33 unchanged"}
+word_budget: 4000
+word_budget_reason: ""
+
+stages:
+  scoping:
+    done: true
+    notes: "Chronology section (docs/content/chronology/). Site position before: Nativity bracket 6-4 BC plotted 5 BC, Herod 4 BC Anchored ±1 (chronology-anchors rows 37-38)."
+  drafting:
+    done: true
+    file: "docs/content/chronology/dating-the-nativity.md"
+  review:
+    done: true # review_2026-12-16; draft: true kept until the author reads it
+    validated: true
+
+data_update_2026-12-15:
+  - "chronology.json anchor_table: anchor_37 -5 -> -2, error 6-4 BC -> 6-2 BC; anchor_38 -4 -> -1, Anchored ±1 -> Bracketed 4-1 BC; evidence rewritten."
+  - "chronology.json life_events: joseph_espousal_to_mary, joseph_dream_of_angel, annunciation -6 -> -3; jesus_circumcision -5 -> -2; flight, presentation, magi -5 -> -2; nazareth -4 -> -1; temple_at_12 AD 8 -> AD 11."
+  - "genealogy/second-temple.json jesus: born -5 -> -2, lifespan 37 -> 34 (CRLF kept)."
+  - "dating-texts.json: nativity reading/contested; about-thirty reading and interval why."
+  - "chronology-anchors.md: rows 37-38, tier counts (25/11/5; thirty entries at a year or less, six Anchored), disputed-entries paragraph (eight), Nativity and Herod paragraphs, Quirinius closing line, witness table row."
+  - "what-literary-criticism-declares.md: Micah 5:2 and Isaiah 7:14 fulfilled c. 2 BC, 698 years ahead."
+  - "prophecies-of-christ.json re-exported (export_prophecies.py); SVGs rebuilt: the-rail, what-dates-what, prophets-view-historys-view, changed-seed, dwellings-across-the-ages, seven-thousand-years. build_archaeology_graphics.py hung (0% CPU) and was stopped; it draws no nativity date."
+
+abijah_2026-12-15:
+  asked: "Author (2026-12-15), with slides from Chuck Missler's Christmas series: 'We can get more correlation from tertullian dates too and cleopatra. And we can get more specific aligning the birth of john from when his father was serving in the temple and his family line'."
+  tertullian: "ANF 3 Adv. Jud. 8 read in full ($BIBLE_MEDIA_ROOT/reference/patristics/ante-nicene-fathers/anf03.txt ~line 14188): Augustus 13 years jointly with Cleopatra + 43 after = 56; born in the 41st year = 28th after Cleopatra; Augustus survived 15 years. Same chapter: passion under consuls Rubellius Geminus and Fufius Geminus (AD 29), 'being about xxx years of age when he suffered' -- so his birth year is Luke 3:23 counted back, one-year ministry."
+  anchor: "b. Ta'anit 29a (Sefaria API v3, William Davidson, CC-BY-NC): first temple destroyed 9 Av, conclusion of Shabbat, year after sabbatical, watch of Jehoiarib; 'likewise, the same happened when the Second Temple was destroyed'. Josephus War 6.250 (Gutenberg #2850): 'the tenth day of the month Lous'. Ant 7.365 (Gutenberg #2848): 'eight days, from sabbath to sabbath'."
+  method: "Months by first crescent from Jerusalem, reusing utils/compute_nisan_14.py first_crescent/THRESHOLDS (usual 20h/45min); Nisan = first month whose 15th is on/after the vernal equinox; daylight of day n = civil date of the sighting sunset + n. Dates handled as Julian day numbers (PyEphem's negative years are historical, -4 = 4 BC, so never pass year tuples). 9 Av AD 70 = Sun 5 Aug (usual and late thresholds; early gives Sat 4 Aug). Jehoiarib from Sat 4 Aug AD 70; Abijah = +49 days, every 168 days back; John = service end + 280; Jesus = service end + 165 + 280. Scratch script was /private/tmp/claude-501/s/708333083415/scratchpad/abijah/{cal,calc2,courses}.py (not kept)."
+  results: "Abijah 6-13 Jul 3 BC -> John 19 Apr 2 BC (14 Nisan 2 BC is Sun 20 Apr, beginning the evening of 19 Apr) -> Jesus ~1 Oct 2 BC (1 Tishri 2 BC Wed 1 Oct by sighting; Missler says 29 Sep). Matches Missler exactly. Other turns: 2-9 Oct 6 BC -> Jesus 27 Dec 5 BC; 4-11 Aug 4 BC -> 30 Oct 3 BC; 19-26 Jan 3 BC -> 16 Apr 2 BC; 21-28 Dec 3 BC -> 17 Mar 1 BC."
+  marginal: "Nisan 2 BC: had 1 Nisan been ~8 March, 15 Nisan would fall one day before the equinox; this site's rule pushes Nisan to April, so Passover 2 BC = 20 April. A court that did not intercalate would give ~21 March."
+  verdict: "The course fixes a season once the year is chosen and cannot choose the year (two turns a year). Autumn 2 BC held as a likely reading on the continuous-rotation reckoning; not put into the data (year granularity already 2 BC)."
+
+winter_2026-12-16:
+  asked: "Author: 'the december date is likely out due to it being mid winter - and unlikely to have a census in mid-winter by scripture and external sources?'"
+  found: "For: Ezra 10:9, 13 (ninth month, heavy rain, cannot stand in the open); Jeremiah 36:22 (ninth month, winter house, fire); Matthew 24:20; Luke 2:3, 8. Against: Edersheim, Life and Times Book II ch. 6 (media volume, ~line 11318), from m. Shekalim 7:4 (Sefaria, William Davidson; R. Yehuda: a stray fit for Passover within thirty days before the festival) -- temple flocks out all year, so he held 25 December. No ancient source found that sets the season of a Roman census; said so in the study."
+  verdict: "Winter less likely, cumulative, not excluded. Added '### Was it winter?' and a weighing-table row."
+
+open_questions:
+  - "Beyer's pre-1544 editions are seen only through Finegan as quoted by Steinmann (JGRChJ) and secondary reports; check a primary source before leaning harder on it."
+  - "Filmer 1966 and Steinmann 2009 are cited for their conclusions from abstracts and secondary summaries; read the articles before review."
+  - "RESOLVED 2026-12-16 (review): 14 Nisan 4 BC = Wed 11 April (29 days after 13 March); 14 Nisan 1 BC = Thu 8 April (88 days after 10 January); same on all three crescent thresholds. Now stated in the study."
+  - "On publish: link this study from chronology-anchors '### The Nativity bracket' and point anchor_37's study_ref and dating-texts 'nativity'/'about-thirty' argued_in here; re-run section_index.py."
+resources_consulted:
+  - {type: primary, title: "Josephus, Antiquities (Whiston, Project Gutenberg #2848)", note: "17.166-167 eclipse and fast; 17.168-213 events to Passover; 17.191 reign 34/37 years; 17.342 Archelaus tenth year; 18.106 Philip twentieth year of Tiberius, 37 years. Whiston's own note dates the eclipse to 13 March 4 BC."}
+  - {type: data, title: "NASA Five Millennium Canon of Lunar Eclipses, LE-0099-0000", author: "Espenak and Meeus", note: "-0004 Mar 23 T 1.8080; -0004 Sep 15 T 1.7163; -0003 Mar 13 P 0.3577; 0000 Jan 10 T 1.7825; 0000 Dec 29 P 0.5695 (astronomical year 0 = 1 BC)"}
+  - {type: patristic, title: "ANF 1 (Irenaeus AH 3.21.3), ANF 2 (Clement Strom. 1.21), ANF 3 (Tertullian Adv. Jud. 8), NPNF2 1 (Eusebius HE 1.5.2)", note: "all checked in $BIBLE_MEDIA_ROOT/reference/patristics"}
+  - {type: secondary, title: "Steinmann, NovT 51 (2009); Filmer, JTS 17 (1966); Beyer (SBL 1995) via Finegan", note: "via web search summaries 2026-12-15"}
+last_updated: "2026-12-16"
+
+evidence:
+  - {id: matt2-16-esv, what: "ESV Matt 2:16 'two years old or under'", tool: study_verse, args: {book: Matt, chapter: 2, verse: 16, work_id: esv-study-bible}, expect_contains: "two years old or under", checked: 2026-12-15}
+  - {id: luke3-23-esv, what: "ESV Luke 3:23 'about thirty years of age'", tool: study_verse, args: {book: Luke, chapter: 3, verse: 23, work_id: esv-study-bible}, expect_contains: "about thirty years of age", checked: 2026-12-15}
+  - {id: luke3-23-greek, what: "SBLGNT Luke 3:23 'ὡσεὶ ἐτῶν τριάκοντα'", tool: bible_verse, args: {book: Luke, chapter: 3, verse: 23, translation: sblgnt}, expect_contains: "ὡσεὶ ἐτῶν τριάκοντα", checked: 2026-12-15}
+  - {id: luke9-28-esv, what: "ESV Luke 9:28 'about eight days'", tool: study_verse, args: {book: Luke, chapter: 9, verse: 28, work_id: esv-study-bible}, expect_contains: "about eight days", checked: 2026-12-15}
+  - {id: mark9-2-esv, what: "ESV Mark 9:2 'after six days'", tool: study_verse, args: {book: Mark, chapter: 9, verse: 2, work_id: esv-study-bible}, expect_contains: "after six days", checked: 2026-12-15}
+  - {id: luke2-2-esv, what: "ESV Luke 2:2 'first registration when Quirinius'", tool: study_verse, args: {book: Luke, chapter: 2, verse: 2, work_id: esv-study-bible}, expect_contains: "first registration when Quirinius", checked: 2026-12-15}
+  - {id: gal4-4-esv, what: "ESV Gal 4:4 'fullness of time'", tool: study_verse, args: {book: Gal, chapter: 4, verse: 4, work_id: esv-study-bible}, expect_contains: "when the fullness of time had come", checked: 2026-12-15}
+  - {id: luke1-5-esv, what: "ESV Luke 1:5 'division of Abijah'", tool: study_verse, args: {book: Luke, chapter: 1, verse: 5, work_id: esv-study-bible}, expect_contains: "of the division of Abijah", checked: 2026-12-15}
+  - {id: luke1-24-esv, what: "ESV Luke 1:24 'After these days'", tool: study_verse, args: {book: Luke, chapter: 1, verse: 24, work_id: esv-study-bible}, expect_contains: "After these days his wife Elizabeth conceived", checked: 2026-12-15}
+  - {id: luke1-36-esv, what: "ESV Luke 1:36 'sixth month with her'", tool: study_verse, args: {book: Luke, chapter: 1, verse: 36, work_id: esv-study-bible}, expect_contains: "this is the sixth month with her who was called barren", checked: 2026-12-15}
+  - {id: chr24-10-esv, what: "ESV 1 Chr 24:10 'the eighth to Abijah'", tool: study_verse, args: {book: 1Chr, chapter: 24, verse: 10, work_id: esv-study-bible}, expect_contains: "the eighth to Abijah", checked: 2026-12-15}
+  - {id: chr9-25-esv, what: "ESV 1 Chr 9:25 'every seven days'", tool: study_verse, args: {book: 1Chr, chapter: 9, verse: 25, work_id: esv-study-bible}, expect_contains: "every seven days, in turn", checked: 2026-12-15}
+  - {id: john1-29-esv, what: "ESV John 1:29 'Lamb of God'", tool: study_verse, args: {book: John, chapter: 1, verse: 29, work_id: esv-study-bible}, expect_contains: "the Lamb of God, who takes away the sin of the world", checked: 2026-12-15}
+  - {id: luke3-2-esv, what: "ESV Luke 3:2 'word of God came to John'", tool: study_verse, args: {book: Luke, chapter: 3, verse: 2, work_id: esv-study-bible}, expect_contains: "the word of God came to John the son of Zechariah in the wilderness", checked: 2026-12-15}
+  - {id: ezra10-13-esv, what: "ESV Ezra 10:13 'time of heavy rain'", tool: study_verse, args: {book: Ezra, chapter: 10, verse: 13, work_id: esv-study-bible}, expect_contains: "it is a time of heavy rain; we cannot stand in the open", checked: 2026-12-16}
+  - {id: luke2-8-esv, what: "ESV Luke 2:8 shepherds in the field", tool: study_verse, args: {book: Luke, chapter: 2, verse: 8, work_id: esv-study-bible}, expect_contains: "out in the field, keeping watch over their flock by night", checked: 2026-12-16}
+  - {id: jer36-22-esv, what: "ESV Jer 36:22 winter house", tool: study_verse, args: {book: Jer, chapter: 36, verse: 22, work_id: esv-study-bible}, expect_contains: "sitting in the winter house", checked: 2026-12-16}
+  - {id: num4-3-esv, what: "ESV Num 4:3 'from thirty years old'", tool: study_verse, args: {book: Num, chapter: 4, verse: 3, work_id: esv-study-bible}, expect_contains: "from thirty years old", checked: 2026-12-15}
+  - {id: chr9-22-esv-gatekeepers, what: "ESV 1 Chr 9:22 -- the weekly rota of 9:25 is the gatekeepers'", tool: study_verse, args: {book: 1Chr, chapter: 9, verse: 22, work_id: esv-study-bible}, expect_contains: "chosen as gatekeepers at the thresholds", checked: 2026-12-16}
+  - {id: matt2-22-esv, what: "ESV Matt 2:22 Archelaus", tool: study_verse, args: {book: Matt, chapter: 2, verse: 22, work_id: esv-study-bible}, expect_contains: "Archelaus was reigning over Judea in place of his father Herod", checked: 2026-12-16}
+  - {id: matt2-7-esv, what: "ESV Matt 2:7", tool: study_verse, args: {book: Matt, chapter: 2, verse: 7, work_id: esv-study-bible}, expect_contains: "ascertained from them what time the star had appeared", checked: 2026-12-16}
+  - {id: luke3-1-esv, what: "ESV Luke 3:1", tool: study_verse, args: {book: Luke, chapter: 3, verse: 1, work_id: esv-study-bible}, expect_contains: "In the fifteenth year of the reign of Tiberius Caesar", checked: 2026-12-16}
+  - {id: luke1-23-esv, what: "ESV Luke 1:23", tool: study_verse, args: {book: Luke, chapter: 1, verse: 23, work_id: esv-study-bible}, expect_contains: "when his time of service was ended, he went to his home", checked: 2026-12-16}
+  - {id: luke1-8-esv, what: "ESV Luke 1:8", tool: study_verse, args: {book: Luke, chapter: 1, verse: 8, work_id: esv-study-bible}, expect_contains: "while he was serving as priest before God when his division was on duty", checked: 2026-12-16}
+  - {id: luke2-3-esv, what: "ESV Luke 2:3", tool: study_verse, args: {book: Luke, chapter: 2, verse: 3, work_id: esv-study-bible}, expect_contains: "each to his own town", checked: 2026-12-16}
+  - {id: ezra10-9-esv, what: "ESV Ezra 10:9", tool: study_verse, args: {book: Ezra, chapter: 10, verse: 9, work_id: esv-study-bible}, expect_contains: "trembling because of this matter and because of the heavy rain", checked: 2026-12-16}
+  - {id: matt24-20-esv, what: "ESV Matt 24:20", tool: study_verse, args: {book: Matt, chapter: 24, verse: 20, work_id: esv-study-bible}, expect_contains: "may not be in winter", checked: 2026-12-16}
+  - {id: song2-11-esv, what: "ESV Song 2:11", tool: study_verse, args: {book: Song, chapter: 2, verse: 11, work_id: esv-study-bible}, expect_contains: "the winter is past; the rain is over and gone", checked: 2026-12-16}
+  - {id: gen41-46-esv, what: "ESV Gen 41:46", tool: study_verse, args: {book: Gen, chapter: 41, verse: 46, work_id: esv-study-bible}, expect_contains: "Joseph was thirty years old when he entered the service of Pharaoh", checked: 2026-12-16}
+  - {id: 2sam5-4-esv, what: "ESV 2 Sam 5:4", tool: study_verse, args: {book: 2Sam, chapter: 5, verse: 4, work_id: esv-study-bible}, expect_contains: "David was thirty years old when he began to reign", checked: 2026-12-16}
+  - {id: luke1-4-esv, what: "ESV Luke 1:4", tool: study_verse, args: {book: Luke, chapter: 1, verse: 4, work_id: esv-study-bible}, expect_contains: "have certainty concerning the things you have been taught", checked: 2026-12-16}
+  - {id: luke9-14-greek, what: "SBLGNT Luke 9:14 hosei", tool: bible_verse, args: {book: Luke, chapter: 9, verse: 14, translation: sblgnt}, expect_contains: "ὡσεὶ ἄνδρες πεντακισχίλιοι", checked: 2026-12-16}
+  - {id: acts19-7-greek, what: "SBLGNT Acts 19:7 hosei", tool: bible_verse, args: {book: Acts, chapter: 19, verse: 7, translation: sblgnt}, expect_contains: "ὡσεὶ", checked: 2026-12-16}
+
+review_2026-12-16:
+  scope: "review-bible-study on the draft, plus the uncommitted date change it drives (chronology-anchors.md, chronology.json, dating-texts.json, genealogy/second-temple.json, what-literary-criticism-declares.md)."
+  verified:
+    - "ESV: every quotation re-queried with study_verse work_id esv-study-bible (Matt 2:1, 7, 16, 19, 22; 24:20; Luke 1:4, 5, 8, 23-24, 26, 36; 2:1-3, 8, 22; 3:1-2, 23; 9:28; Mark 9:2; Gal 4:4-5; Num 4:3; Gen 41:46; 2 Sam 5:4; 1 Chr 24:10; 9:25; John 1:29; Ezra 10:9, 13; Jer 36:22; Song 2:11; Lev 12:2-4; 23:24). All verbatim. SBLGNT ὡσεί at Luke 3:23; 9:14, 28; Acts 2:41; 19:7."
+    - "Patristics ($BIBLE_MEDIA_ROOT/reference/patristics): Irenaeus AH 3.21.3 (anf01 ~42870), Clement Strom. 1.21 (anf02 ~31658, quotes Luke 3:1 and 3:23 next), Tertullian Adv. Jud. 8 (anf03 ~14210: 13 jointly, 43 after, 56 in all; 41st year = 28th after Cleopatra; survived xv years; ~14256 'being about xxx years of age when he suffered'; ~14283 consuls Rubellius and Fufius Geminus), Eusebius HE 1.5.2 (npnf2-01 ~6224). All quotations verbatim."
+    - "Josephus, Whiston (Gutenberg #2848, #2850, fetched 2026-12-16): Ant 17.164-167 (fast-day, burning, eclipse), 17.191 (34/37 years), 17.213 ('upon the approach of that feast of unleavened bread'), 17.342 ('tenth year of Archelaus's government'), 18.106 (Philip, twentieth year of Tiberius, thirty-seven years), 7.365 ('eight days, from sabbath to sabbath'), War 6.250 ('the tenth day of the month Lous, [Ab,]'). Whiston's own note (on Ant 14 Pleiades) says the Herod eclipse is the only one in Josephus."
+    - "NASA LE-0099-0000 (fetched 2026-12-16): -0004 Mar 23 T 1.8080; -0004 Sep 15 T 1.7163; -0003 Mar 13 P 0.3577; 0000 Jan 10 T 1.7825; 0000 Dec 29 P 0.5695. Other umbral eclipses in the window (-0003 Sep 05, -0001 Jan 20, -0001 Jul 17, 0000 Jul 05) fall in Jerusalem daylight after subtracting Delta T (~2h56m) and adding 2h21m local; the five listed are the visible ones."
+    - "Abijah table re-derived with independent Julian-day arithmetic (scratch jdn.py): Jehoiarib Sat 4 Aug AD 70; Abijah +49, -168k; all five original rows reproduce exactly. 9 Av AD 70 = Sun 5 Aug (usual/late; early Sat 4 Aug); 14 Nisan 2 BC = Sun 20 Apr (early: Sat 19 Apr); 1 Tishri 2 BC daylight = Wed 1 Oct (began evening 30 Sep; late threshold Thu 2 Oct); 14 Nisan AD 33 = Fri 3 Apr (calibration)."
+    - "Talmud Ta'anit 29a and Mishnah Shekalim 7:4 re-fetched (Sefaria API v3, William Davidson, CC-BY-NC); quotations verbatim. The Shekalim ruling is Rabbi Yehuda's."
+    - "chronology-anchors tier counts re-counted from the table: 25 Fixed, 11 Anchored, 5 Bracketed; 30 at a year or less; 6 Anchored at ±1 or better; 1 Fixed at ±2. Disputed-entries paragraph names eight. AM 3957/3958 consistent with AD 1 = AM 3959. second-temple.json still CRLF (414 CRLF, 0 bare LF)."
+  findings_fixed:
+    - "Critical (Phase 4, count): the course gives FOUR candidate births inside 3/2 BC, not three -- Abijah 17-24 Feb 4 BC gives John ~1 Dec 4 BC and Jesus ~15 May 3 BC. Row added to both tables; 'three' -> 'four' in four places; 'fourth row' -> 'fifth row'."
+    - "Critical (Phase 4, count): 'Five lunar eclipses fall in the window' -> five visible from Jerusalem (nine umbral eclipses fall in 5-1 BC)."
+    - "Critical (Phase 4, arithmetic): Cleopatra's death to Augustus's is forty-three years (Tertullian's own xliii; 28 + 15), not forty-four."
+    - "Moderate (Phase 4, arithmetic): 'twelve at the Passover of AD 11' -- on a 16 April 2 BC birth, 14 Nisan AD 11 (Tue 7 Apr) fell nine days before His twelfth birthday; the Passover at twelve is AD 12 (Sat 26 Mar). Clause removed (every candidate meets Luke 2:42 at some Passover, so it was no test); Luke 2:41-42 dropped from bible_references."
+    - "Moderate (Phase 4): time before Herod's death given as a point -- death fell between the 10 Jan eclipse plus the narrated weeks and the 8 April Passover, so 16 Apr 2 BC gives nine to eleven months, 30 Oct 3 BC fifteen to seventeen."
+    - "Moderate (Phase 2): Josephus misread -- Herod deposed Matthias partly over the eagle sedition; the fast-day was an earlier single-day replacement. Bullet rewritten; reference widened to Ant 17.164-167."
+    - "Moderate (Phase 2): 1 Chronicles 9:25's 'every seven days, in turn' is the Levite gatekeepers' rota (1 Chr 9:22-26). Now said so."
+    - "Minor: 1 Tishri wording ('when ... began' -> 'on 1 Tishri'); Beyer's editions in the British Library (was British Museum); Rabbi Yehuda named for m. Shekalim 7:4; Passover intervals given in days; line wraps."
+    - "Siblings: AM 3954 -> 3957 in why-not-4004-bc.md, six-days-of-history.md, day-is-a-thousand-years.md; prophecy-events-times.md no longer says the 3-2 BC star sits awkwardly with the site (now fits the 1 BC date this site follows); chronology-anchors 'Herod's death is fixed by an eclipse' -> dated by an eclipse, which one disputed; genealogy/index.json '6-4 BC Nativity bracket' -> 6-2 BC."
+  unresolved:
+    - "chronology.json life_events temple_at_12 is AD 11 (year arithmetic from 2 BC); on the study's mid-April birth the Passover at twelve is AD 12. Author's call."
+    - "Most-likely-date choice: 30 October 3 BC passes every test the table sets (inside Tertullian's year, 15-17 months before Herod's death, outside winter); the study separates it from 16 April 2 BC only by 'this site's plotting year', which is a convention. The case for April over October 3 BC needs a reason from evidence (e.g. autumn rains) or a plain statement that the two are near-equal."
+    - "Rows 34-35 (Herod appointed 40 BC, takes Jerusalem 37 BC, Fixed ±1) stand beside a row 38 that follows Filmer/Steinmann's later start (39/36 BC). ±1 absorbs it, but row 36 (temple begun 20 BC, counted from 37 BC) and the sabbatical-year row 35 rest on the consensus start."
+    - "Steinmann/Filmer still cited from summaries; Beyer still seen only through Finegan (open questions above stand)."
+    - "Edersheim Book II ch. 6 not re-read in this review (winter block says it was)."
+    - "archaeological-sites.md line 338 'Jesus' childhood, c. 4 BC - AD 26' is loosely stale."
+    - "date_created on the untracked study was reset to 2026-12-16 by refresh_frontmatter_provenance.py (its rule for untracked pages). patristic-sources.md had a pre-existing uncommitted edit; the script added its provenance."
+  commentary_crosscheck: "ESV Study Bible on Luke 1:5 (each division served 'a week, twice a year', all divisions at the three pilgrim feasts) -- complicates the continuous rotation; the study already names it as assumption one (festival weeks included, no Nisan restart). ESVSB/NIV BTSB on Matt 2:1 and Luke 1:5 give Herod 37-4 BC -- the study sets out that case. NIV BTSB and Cultural Backgrounds on Luke 3:23 (thirty as an age of office, Gen 41:46; 2 Sam 5:4) -- confirms."
+  context: "Genre (gospel narrative + chronology method): covered. Historical occasion: covered. Literary context: partial (Luke 1-3 order covered; Matthew 17:1's 'after six days' unnamed beside Mark 9:2). Original language: covered (hosei). Cultural/transcultural: covered (courses, census, season). Principle elsewhere: covered (Gal 4:4). Statement of faith: consistent; nothing touched."
+  size: "5,506 words with frontmatter (budget 4,000; was 5,367 before the review, +139). Over budget: the 'Zechariah's course' section (~1,500 words) is the fork candidate for simplify-bible-study."
+  tests: "npm run validate: passed, 97 warnings, none on this study. npm test: pass (exit 0). verify_claims --only-evidence: 33 entries, 0 failing, 0 unverified."
