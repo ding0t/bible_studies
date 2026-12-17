@@ -656,6 +656,25 @@ limits = [
   "Aramaic from Sefaria's Mikraot Gedolot (public domain); English only where the file is Public Domain or CC0: Etheridge 1862 (Pseudo-Jonathan, Fragment), Pauli 1871 (Isaiah) and Sefaria's Community Translation (CC0, partial). Most of the Prophets and Writings have no open English here -- translate from the Aramaic and say so. Cook's Psalms Targum (licence unknown), the Brill Targum of Samuel (CC BY-NC) and Neofiti (unknown) are left out; read them on sefaria.org.",
 ]
 
+[profiles.rabbinic]
+kind = ["translation"]
+edition = "translation"
+era = "ancient"
+language = "en"
+applies_to = ["sefaria-*"]
+tier = "restricted-nc"   # William Davidson Edition, CC BY-NC; this site is non-commercial
+purpose = "The Mishnah and the Babylonian Talmud in Sefaria's William Davidson Edition (Koren-Steinsaltz), read through the Sefaria API: the rabbinic record of temple practice, the priestly courses and the feasts."
+strengths = [
+  "Preserves temple practice nowhere else written down: the watch of Jehoiarib serving when both temples fell (b. Ta'anit 29a), the Passover flocks (m. Shekalim 7:4).",
+  "The Hebrew and Aramaic are public domain, so a reading can always be checked against the original on the same page.",
+]
+limits = [
+  "Licence: CC BY-NC. Quote briefly, name the William Davidson Edition and Sefaria with the licence, and replace the quotations if the site ever becomes commercial (Rodkinson's 1903 Talmud is public domain).",
+  "Compiled after the New Testament (Mishnah c. AD 200, Babylonian Talmud c. AD 500). It dates a tradition's reception; a saying ascribed to an earlier rabbi is an attribution, never a date, and the Ta'anit 29a baraita says the same of both temples, which may be pattern rather than record.",
+  "In the Talmud the edition gives the literal translation in bold (<b> in the API) and Steinsaltz's elucidation in plain type. A quotation offered as the Talmud's own words keeps to the bold, or marks the elucidation.",
+  "Not in either database: fetch each passage from the Sefaria API (v3 texts, version 'William Davidson Edition - English') and record the fetch as evidence. Other versions on Sefaria carry their own licences; see docs/content/resources/jewish-sources.md.",
+]
+
 [profiles.edersheim]
 kind = ["commentary", "index"]
 era = "modern"
