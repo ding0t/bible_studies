@@ -1092,12 +1092,13 @@
       "id": "anchor_34",
       "label": "Herod appointed king by Rome",
       "scripture": null,
-      "gregorian_year": -40,
-      "tier": "Fixed",
+      "gregorian_year": -39,
+      "tier": "Anchored",
       "error": "±1",
       "core": false,
       "study_ref": "chronology/chronology-anchors#rome-herods-eclipse-pilate-and-gallio-fix-confirm",
-      "dated_by": "rome"
+      "dated_by": "rome",
+      "evidence": "Josephus, Antiquities 14.389 dates the appointment by the consuls of 40 BC, but they were appointed only after the Treaty of Brundisium in October 40 and Herod sailed for Rome in winter (14.376); Appian, Civil Wars 5.75, sets it in 39 BC. This site follows late 39 BC (Filmer 1966; Steinmann 2009), the start its 1 BC date for Herod's death needs; 40 BC is the majority's."
     },
     {
       "n": 35,
@@ -1109,7 +1110,7 @@
       "error": "±1",
       "core": false,
       "study_ref": "chronology/chronology-anchors#the-sabbatical-cycle-anchored-by-three-sieges",
-      "evidence": "Josephus, Antiquities 14.475: Herod and Sossius take Jerusalem in a sabbatical year, 37/36 BC on Wacholder's cycle (38/37 on Zuckermann's).",
+      "evidence": "Josephus, Antiquities 14.475: Herod and Sossius take Jerusalem in a sabbatical year, 37/36 BC on Wacholder's cycle (38/37 on Zuckermann's). The capture fell on the fast day: Tishri 37 BC, at the sabbatical year's start, on the majority reading; Tishri 36 BC, at its hungry end and twenty-seven years after Pompey (14.487-488), on Filmer and Steinmann's, which this site follows for Herod's death.",
       "dated_by": "rome",
       "witnesses": [
         {

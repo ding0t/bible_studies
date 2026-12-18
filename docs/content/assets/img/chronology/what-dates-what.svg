@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1629" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t d">
 <title id="t">What dates what</title>
-<desc id="d">Five outside records, from the top: Assyria, dated by The Assyrian eponym list and fixed by Solar eclipse, 15 June 763 BC (Bur-Sagale), which dates rows 1, 2, 3, 4, 5, 6, 7, 8, 9; Babylon, dated by The Babylonian Chronicle and fixed by VAT 4956: about thirty moon and planet positions, 568/567 BC, which dates rows 10, 11, 12, 13, 14; Persia, dated by Ptolemy's Canon and the Elephantine papyri and fixed by Lunar eclipses Ptolemy dates by Persian kings' years (Cambyses 7, Darius I 20 and 31), which dates rows 15, 16, 17, 18, 19, 20, 21; The Greeks, dated by The Babylonian astronomical diaries and the Seleucid era and fixed by Lunar eclipse, 20 September 331 BC, eleven days before Gaugamela, which dates rows 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32; Rome, dated by The consuls' and emperors' years, which dates rows 33, 34, 35, 36, 37, 38, 39, 40, 41. 25 of the 41 rows are Fixed. Above them all, dashed, the elastic zone counted back from row 1: the Exodus in 1446 BC and creation in 3959 BC. Each row lists the witnesses that bear on it and the job each does.</desc>
+<desc id="d">Five outside records, from the top: Assyria, dated by The Assyrian eponym list and fixed by Solar eclipse, 15 June 763 BC (Bur-Sagale), which dates rows 1, 2, 3, 4, 5, 6, 7, 8, 9; Babylon, dated by The Babylonian Chronicle and fixed by VAT 4956: about thirty moon and planet positions, 568/567 BC, which dates rows 10, 11, 12, 13, 14; Persia, dated by Ptolemy's Canon and the Elephantine papyri and fixed by Lunar eclipses Ptolemy dates by Persian kings' years (Cambyses 7, Darius I 20 and 31), which dates rows 15, 16, 17, 18, 19, 20, 21; The Greeks, dated by The Babylonian astronomical diaries and the Seleucid era and fixed by Lunar eclipse, 20 September 331 BC, eleven days before Gaugamela, which dates rows 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32; Rome, dated by The consuls' and emperors' years, which dates rows 33, 34, 35, 36, 37, 38, 39, 40, 41. 24 of the 41 rows are Fixed. Above them all, dashed, the elastic zone counted back from row 1: the Exodus in 1446 BC and creation in 3959 BC. Each row lists the witnesses that bear on it and the job each does.</desc>
 <rect width="720" height="1629" fill="#faf6ec"/>
 <rect x="8" y="8" width="704" height="1613" fill="none" stroke="#3b2f1e" stroke-width="2.5"/>
 <rect x="14" y="14" width="692" height="1601" fill="none" stroke="#3b2f1e" stroke-width="0.8"/>
@@ -215,9 +215,9 @@
 <text x="268.0" y="1281.5" font-size="12" fill="#6b5a3e">33</text>
 <text x="290.0" y="1281.5" font-size="13" fill="#3b2f1e" font-weight="bold">63 BC</text>
 <text x="356.0" y="1281.5" font-size="13" fill="#3b2f1e">Pompey takes Jerusalem; Rome rules Judea</text>
-<circle cx="256.0" cy="1296.5" r="4.2" fill="#3b2f1e"/>
+<circle cx="256.0" cy="1296.5" r="4.2" fill="#faf6ec" stroke="#3b2f1e" stroke-width="1.6"/>
 <text x="268.0" y="1300.5" font-size="12" fill="#6b5a3e">34</text>
-<text x="290.0" y="1300.5" font-size="13" fill="#3b2f1e" font-weight="bold">40 BC</text>
+<text x="290.0" y="1300.5" font-size="13" fill="#3b2f1e" font-weight="bold">39 BC</text>
 <text x="356.0" y="1300.5" font-size="13" fill="#3b2f1e">Herod appointed king by Rome</text>
 <circle cx="256.0" cy="1315.5" r="4.2" fill="#3b2f1e"/>
 <text x="268.0" y="1319.5" font-size="12" fill="#6b5a3e">35</text>

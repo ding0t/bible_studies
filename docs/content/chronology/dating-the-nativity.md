@@ -8,7 +8,7 @@ draft: false
 primary_passage: "Matthew 2:1-22; Luke 2:1-2; Luke 3:1-23"
 bible_references: ["Matthew 2:1-22", "Luke 1:1-4", "Luke 2:1-2", "Luke 3:1-2", "Luke 3:23", "Luke 9:28", "Mark 9:2", "Luke 1:5-36", "Luke 2:22", "Leviticus 12:2-4", "1 Chronicles 24:7-19", "1 Chronicles 9:25", "Leviticus 23:24", "John 1:29", "Luke 2:3", "Luke 2:8", "Ezra 10:9-13", "Jeremiah 36:22", "Matthew 24:20", "Song of Solomon 2:11", "Matthew 2:13-15", "Numbers 4:3", "Genesis 41:46", "2 Samuel 5:4", "Galatians 4:4-5", "Micah 5:2"]
 date_created: 2026-12-16
-date_modified: 2026-12-17
+date_modified: 2026-12-18
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -194,8 +194,8 @@ April 1 BC: twenty-nine days and eighty-eight days after the eclipses.
 ### The case for 4 BC
 
 - **The reign counts.** Herod was declared king in 40 BC and took Jerusalem from Antigonus in 37 BC.
-  Thirty-seven and thirty-four years from those dates, counted the way Roman and Jewish scribes
-  usually counted a king's years, both end in 4 BC.
+  Thirty-seven and thirty-four years from those dates, counted inclusively (a part-year at each end
+  as a whole), both end in 4 BC.
 - **The sons.** Philip's thirty-seven years ending in Tiberius's twentieth year (AD 33/34) begin in 4
   BC, and Archelaus's ten years ending at Quirinius's census in AD 6 begin in 4 BC. Three reigns
   agreeing on 4 BC is the strongest point in this case.
@@ -209,19 +209,20 @@ April 1 BC: twenty-nine days and eighty-eight days after the eclipses.
   to Callirrhoe and back, an execution, a death, a funeral procession, seven days of mourning and
   public assemblies. The total eclipse of 10 January 1 BC leaves about three months.
 - **The reign counts.** W. E. Filmer (*Journal of Theological Studies*, 1966) and Andrew Steinmann
-  (*Novum Testamentum*, 2009) argue that Rome's appointment and the capture of Jerusalem fell a year
-  later than the consensus puts them, and that Josephus counted the years inclusively; on those
-  premises thirty-seven and thirty-four years end in 1 BC.
-- **The sons.** Steinmann argues that Herod's sons dated their reigns from 4 BC, when Antipater fell
-  and Herod named them heirs, while their father still lived.
+  (*Novum Testamentum*, 2009) argue that Josephus's two consular dates are each a year early. Appian
+  puts the appointment in 39 BC; Josephus puts the capture of Jerusalem on the fast day
+  twenty-seven years after Pompey's in 63 BC (*Antiquities* 14.487-488), which is 36 BC. Counted
+  in whole years from the autumn after each, thirty-seven and thirty-four years both end in 1 BC.
+- **The sons.** Steinmann argues that Herod's sons backdated their reigns to 4 BC, when Antipater fell
+  and Archelaus was named heir, a little over two years before their father died.
 - **The text of Josephus.** David Beyer reported to the Society of Biblical Literature in 1995 that
-  the editions of *Antiquities* printed before 1544 that he examined in the British Library give
+  the editions of *Antiquities* printed before 1544 that he examined in the British Museum give
   Philip's death in Tiberius's *twenty-second* year, which would start Philip's reign, and end
   Herod's, in 1 BC. This site has seen Beyer's finding only as others report it (Jack Finegan,
   *Handbook of Biblical Chronology*, quoted by Steinmann), and has not checked the editions.
+  Steinmann himself sets it aside, keeping Philip's twentieth year as backdated like his brothers'.
 
-Both cases are made by careful scholars, and Josephus can be read either way. The question is
-contested.
+Careful scholars make both cases, and the question is contested.
 
 ## The oldest Christian witnesses
 
@@ -293,9 +294,9 @@ Sabbath.
 ### The anchor in AD 70
 
 To turn a roster into dates you need one week whose course is known. The Talmud preserves an older
-tradition (a *baraita*) that when the temple fell, "it was the conclusion of Shabbat... and it was the
-week of the priestly watch of Jehoiarib", the first course, "and likewise, the same happened when the
-Second Temple was destroyed" (Babylonian Talmud, Ta'anit 29a, William Davidson translation). The
+tradition (a *baraita*) that when the first temple fell, "it was the conclusion of Shabbat... and it was the
+week of the priestly watch of Jehoiarib", the first course, and adds of the Second Temple's fall, "And
+likewise" (Babylonian Talmud, Ta'anit 29a, William Davidson translation). The
 Talmud keeps the fast on the ninth of Av; Josephus says the fire took hold on "the tenth day of the
 month Lous" (*Jewish War* 6.250, Whiston), Lous being the Macedonian name for Av.
 
@@ -370,7 +371,7 @@ time (Luke 2:4-6). Both sit more easily outside the rains.
 Neither excludes winter. Alfred Edersheim, who held to 25 December, argued from the Mishnah that the
 flocks kept near Bethlehem for the temple's sacrifices stayed out all year: Rabbi Yehuda's ruling
 there presumes a lamb found straying between Jerusalem and Migdal Eder "within thirty days before
-the Festival of Passover" to be a Passover lamb (Mishnah Shekalim 7:4, William Davidson
+the Festival" of Passover to be a Passover lamb (Mishnah Shekalim 7:4, William Davidson
 translation), which puts flocks in the fields in February, the rainiest month (*Life and Times of
 Jesus the Messiah*, Book II, chapter 6). Luke does not say these were temple flocks, and the Mishnah's rule concerns a stray, so the inference is
 Edersheim's. No ancient source this study has found sets the season of a Roman census, so the
@@ -484,7 +485,7 @@ mark.
 - Chuck Missler, Christmas teaching series (Koinonia House), for the reckoning from the course of
   Abijah reproduced and tested in this study.
 - W. E. Filmer, "The Chronology of the Reign of Herod the Great", *Journal of Theological Studies*
-  n.s. 17 (1966): 283-298.
+  n.s. 17 (1966): 283-298, as set out and cited by Steinmann.
 - Andrew E. Steinmann, "When Did Herod the Great Reign?", *Novum Testamentum* 51 (2009): 1-29.
 - David W. Beyer, "Josephus Reexamined: Unraveling the Twenty-Second Year of Tiberius", paper to the
   Society of Biblical Literature (1995), as reported in Jack Finegan, *Handbook of Biblical

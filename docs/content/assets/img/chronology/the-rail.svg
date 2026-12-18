@@ -242,36 +242,36 @@
 <text x="280.0" y="1421.2" font-size="11" fill="#6b5a3e" text-anchor="end">33</text>
 <text x="284.0" y="1421.2" font-size="12.5" fill="#3b2f1e" font-weight="bold">63 BC</text>
 <text x="346.0" y="1421.2" font-size="12.5" fill="#3b2f1e">Pompey takes Jerusalem; Rome rules Judea  ±0</text>
-<path d="M236 1448.8 V1451.2" stroke="#a67c3d" stroke-width="7" opacity="0.9"/>
-<circle cx="236.0" cy="1450.0" r="3.6" fill="#3b2f1e"/>
-<path d="M242 1450.0 L260 1450.0 L276 1446.0" fill="none" stroke="#6b5a3e" stroke-width="0.6"/>
-<text x="280.0" y="1450.0" font-size="11" fill="#6b5a3e" text-anchor="end">34</text>
-<text x="284.0" y="1450.0" font-size="12.5" fill="#3b2f1e" font-weight="bold">40 BC</text>
-<text x="346.0" y="1450.0" font-size="12.5" fill="#3b2f1e">Herod appointed king by Rome  ±1</text>
+<path d="M236 1450.0 V1452.5" stroke="#a67c3d" stroke-width="7" opacity="0.9"/>
+<circle cx="236.0" cy="1451.2" r="3.6" fill="#faf6ec" stroke="#3b2f1e" stroke-width="1.6"/>
+<path d="M242 1451.2 L260 1451.2 L276 1447.2" fill="none" stroke="#6b5a3e" stroke-width="0.6"/>
+<text x="280.0" y="1451.2" font-size="11" fill="#6b5a3e" text-anchor="end">34</text>
+<text x="284.0" y="1451.2" font-size="12.5" fill="#3b2f1e" font-weight="bold">39 BC</text>
+<text x="346.0" y="1451.2" font-size="12.5" fill="#3b2f1e">Herod appointed king by Rome  ±1</text>
 <path d="M236 1452.5 V1455.0" stroke="#a67c3d" stroke-width="7" opacity="0.9"/>
 <circle cx="236.0" cy="1453.8" r="3.6" fill="#3b2f1e"/>
-<path d="M242 1453.8 L260 1453.8 L276 1462.0" fill="none" stroke="#6b5a3e" stroke-width="0.6"/>
-<text x="280.0" y="1466.0" font-size="11" fill="#6b5a3e" text-anchor="end">35</text>
-<text x="284.0" y="1466.0" font-size="12.5" fill="#3b2f1e" font-weight="bold">37 BC</text>
-<text x="346.0" y="1466.0" font-size="12.5" fill="#3b2f1e">Sabbatical year — Herod takes Jerusalem  ±1</text>
+<path d="M242 1453.8 L260 1453.8 L276 1463.2" fill="none" stroke="#6b5a3e" stroke-width="0.6"/>
+<text x="280.0" y="1467.2" font-size="11" fill="#6b5a3e" text-anchor="end">35</text>
+<text x="284.0" y="1467.2" font-size="12.5" fill="#3b2f1e" font-weight="bold">37 BC</text>
+<text x="346.0" y="1467.2" font-size="12.5" fill="#3b2f1e">Sabbatical year — Herod takes Jerusalem  ±1</text>
 <path d="M236 1475.0 V1480.0" stroke="#a67c3d" stroke-width="7" stroke-dasharray="3 2" opacity="0.9"/>
 <rect x="232.4" y="1471.4" width="7.2" height="7.2" fill="#faf6ec" stroke="#3b2f1e" stroke-width="1.4" stroke-dasharray="2.5 2"/>
-<path d="M242 1475.0 L260 1475.0 L276 1478.0" fill="none" stroke="#6b5a3e" stroke-width="0.6"/>
-<text x="280.0" y="1482.0" font-size="11" fill="#6b5a3e" text-anchor="end">36</text>
-<text x="284.0" y="1482.0" font-size="12.5" fill="#3b2f1e" font-weight="bold">20 BC</text>
-<text x="346.0" y="1482.0" font-size="12.5" fill="#3b2f1e">Herod begins the temple  20-16 BC</text>
+<path d="M242 1475.0 L260 1475.0 L276 1479.2" fill="none" stroke="#6b5a3e" stroke-width="0.6"/>
+<text x="280.0" y="1483.2" font-size="11" fill="#6b5a3e" text-anchor="end">36</text>
+<text x="284.0" y="1483.2" font-size="12.5" fill="#3b2f1e" font-weight="bold">20 BC</text>
+<text x="346.0" y="1483.2" font-size="12.5" fill="#3b2f1e">Herod begins the temple  20-16 BC</text>
 <path d="M236 1492.5 V1497.5" stroke="#a67c3d" stroke-width="7" stroke-dasharray="3 2" opacity="0.9"/>
 <rect x="232.4" y="1493.9" width="7.2" height="7.2" fill="#faf6ec" stroke="#3b2f1e" stroke-width="1.4" stroke-dasharray="2.5 2"/>
-<path d="M242 1497.5 L260 1497.5 L276 1494.0" fill="none" stroke="#6b5a3e" stroke-width="0.6"/>
-<text x="280.0" y="1498.0" font-size="11" fill="#6b5a3e" text-anchor="end">37</text>
-<text x="284.0" y="1498.0" font-size="12.5" fill="#3b2f1e" font-weight="bold">2 BC</text>
-<text x="346.0" y="1498.0" font-size="12.5" fill="#3b2f1e">Nativity  6-2 BC</text>
+<path d="M242 1497.5 L260 1497.5 L276 1495.2" fill="none" stroke="#6b5a3e" stroke-width="0.6"/>
+<text x="280.0" y="1499.2" font-size="11" fill="#6b5a3e" text-anchor="end">37</text>
+<text x="284.0" y="1499.2" font-size="12.5" fill="#3b2f1e" font-weight="bold">2 BC</text>
+<text x="346.0" y="1499.2" font-size="12.5" fill="#3b2f1e">Nativity  6-2 BC</text>
 <path d="M236 1495.0 V1498.8" stroke="#a67c3d" stroke-width="7" stroke-dasharray="3 2" opacity="0.9"/>
 <rect x="232.4" y="1495.2" width="7.2" height="7.2" fill="#faf6ec" stroke="#3b2f1e" stroke-width="1.4" stroke-dasharray="2.5 2"/>
-<path d="M242 1498.8 L260 1498.8 L276 1510.0" fill="none" stroke="#6b5a3e" stroke-width="0.6"/>
-<text x="280.0" y="1514.0" font-size="11" fill="#6b5a3e" text-anchor="end">38</text>
-<text x="284.0" y="1514.0" font-size="12.5" fill="#3b2f1e" font-weight="bold">1 BC</text>
-<text x="346.0" y="1514.0" font-size="12.5" fill="#3b2f1e">Herod dies  4-1 BC</text>
+<path d="M242 1498.8 L260 1498.8 L276 1511.2" fill="none" stroke="#6b5a3e" stroke-width="0.6"/>
+<text x="280.0" y="1515.2" font-size="11" fill="#6b5a3e" text-anchor="end">38</text>
+<text x="284.0" y="1515.2" font-size="12.5" fill="#3b2f1e" font-weight="bold">1 BC</text>
+<text x="346.0" y="1515.2" font-size="12.5" fill="#3b2f1e">Herod dies  4-1 BC</text>
 <path d="M236 1533.8 V1536.2" stroke="#a67c3d" stroke-width="7" opacity="0.9"/>
 <circle cx="236.0" cy="1535.0" r="3.6" fill="#faf6ec" stroke="#3b2f1e" stroke-width="1.6"/>
 <path d="M242 1535.0 L260 1535.0 L276 1531.0" fill="none" stroke="#6b5a3e" stroke-width="0.6"/>

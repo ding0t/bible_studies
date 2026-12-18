@@ -56,16 +56,18 @@ winter_2026-12-16:
   verdict: "Winter less likely, cumulative, not excluded. Added '### Was it winter?' and a weighing-table row."
 
 open_questions:
-  - "Beyer's pre-1544 editions are seen only through Finegan as quoted by Steinmann (JGRChJ) and secondary reports; check a primary source before leaning harder on it."
-  - "Filmer 1966 and Steinmann 2009 are cited for their conclusions from abstracts and secondary summaries; read the articles before review."
+  - "Beyer's pre-1544 editions are seen only through Finegan (Handbook rev. ed. 301, §518) as quoted by Steinmann 2009 p. 23 n. 73; Steinmann himself does not rely on them (keeps Philip's 20th year, backdated). Check a primary source before leaning harder on it."
+  - "Filmer 1966 is known only as Steinmann 2009 sets it out and cites it (pp. 3, 5-11, 23, 26); read JTS n.s. 17 directly if the study ever leans on a point Steinmann does not repeat."
+  - "Chronology Anchors line 193 counts Herod's eighteenth year from 37 BC (20/19 BC); Steinmann counts it from the appointment (21/20 BC, Table 4). Row 36 (20 BC, Bracketed 20-16) holds both; left as is."
   - "RESOLVED 2026-12-16 (review): 14 Nisan 4 BC = Wed 11 April (29 days after 13 March); 14 Nisan 1 BC = Thu 8 April (88 days after 10 January); same on all three crescent thresholds. Now stated in the study."
   - "On publish: link this study from chronology-anchors '### The Nativity bracket' and point anchor_37's study_ref and dating-texts 'nativity'/'about-thirty' argued_in here; re-run section_index.py."
 resources_consulted:
   - {type: primary, title: "Josephus, Antiquities (Whiston, Project Gutenberg #2848)", note: "17.166-167 eclipse and fast; 17.168-213 events to Passover; 17.191 reign 34/37 years; 17.342 Archelaus tenth year; 18.106 Philip twentieth year of Tiberius, 37 years. Whiston's own note dates the eclipse to 13 March 4 BC."}
   - {type: data, title: "NASA Five Millennium Canon of Lunar Eclipses, LE-0099-0000", author: "Espenak and Meeus", note: "-0004 Mar 23 T 1.8080; -0004 Sep 15 T 1.7163; -0003 Mar 13 P 0.3577; 0000 Jan 10 T 1.7825; 0000 Dec 29 P 0.5695 (astronomical year 0 = 1 BC)"}
   - {type: patristic, title: "ANF 1 (Irenaeus AH 3.21.3), ANF 2 (Clement Strom. 1.21), ANF 3 (Tertullian Adv. Jud. 8), NPNF2 1 (Eusebius HE 1.5.2)", note: "all checked in $BIBLE_MEDIA_ROOT/reference/patristics"}
-  - {type: secondary, title: "Steinmann, NovT 51 (2009); Filmer, JTS 17 (1966); Beyer (SBL 1995) via Finegan", note: "via web search summaries 2026-12-15"}
-last_updated: "2026-12-16"
+  - {type: secondary, title: "Steinmann, 'When Did Herod the Great Reign?', NovT 51 (2009) 1-29", note: "read in full 2026-12-18 from the copy at https://www.rcyoung.org/articles/When_Did_Herod_the_Great_Reign.pdf (ATLAS reprint)"}
+  - {type: secondary, title: "Filmer, JTS 17 (1966); Beyer (SBL 1995) via Finegan", note: "through Steinmann 2009 only"}
+last_updated: "2026-12-18"
 
 evidence:
   - {id: matt2-16-esv, what: "ESV Matt 2:16 'two years old or under'", tool: study_verse, args: {book: Matt, chapter: 2, verse: 16, work_id: esv-study-bible}, expect_contains: "two years old or under", checked: 2026-12-15}
@@ -101,6 +103,8 @@ evidence:
   - {id: luke1-4-esv, what: "ESV Luke 1:4", tool: study_verse, args: {book: Luke, chapter: 1, verse: 4, work_id: esv-study-bible}, expect_contains: "have certainty concerning the things you have been taught", checked: 2026-12-16}
   - {id: luke9-14-greek, what: "SBLGNT Luke 9:14 hosei", tool: bible_verse, args: {book: Luke, chapter: 9, verse: 14, translation: sblgnt}, expect_contains: "ὡσεὶ ἄνδρες πεντακισχίλιοι", checked: 2026-12-16}
   - {id: acts19-7-greek, what: "SBLGNT Acts 19:7 hosei", tool: bible_verse, args: {book: Acts, chapter: 19, verse: 7, translation: sblgnt}, expect_contains: "ὡσεὶ", checked: 2026-12-16}
+  - {id: taanit29a-bold, what: "Ta'anit 29a (William Davidson): only 'And likewise' / 'when the Second' are the Talmud's own words", tool: web, args: {url: "https://www.sefaria.org/api/v3/texts/Taanit.29a?version=english%7CWilliam%20Davidson%20Edition%20-%20English"}, expect_contains: "And likewise,</b> the same happened <b>when the Second</b>", checked: 2026-12-18}
+  - {id: shekalim7-4-bold, what: "m. Shekalim 7:4 (William Davidson): bold ends at 'the Festival'", tool: web, args: {url: "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.7.4?version=english%7CWilliam%20Davidson%20Edition%20-%20English"}, expect_contains: "within thirty days before the Festival</b> of Passover", checked: 2026-12-18}
 
 review_2026-12-16:
   scope: "review-bible-study on the draft, plus the uncommitted date change it drives (chronology-anchors.md, chronology.json, dating-texts.json, genealogy/second-temple.json, what-literary-criticism-declares.md)."
@@ -134,3 +138,18 @@ review_2026-12-16:
   context: "Genre (gospel narrative + chronology method): covered. Historical occasion: covered. Literary context: partial (Luke 1-3 order covered; Matthew 17:1's 'after six days' unnamed beside Mark 9:2). Original language: covered (hosei). Cultural/transcultural: covered (courses, census, season). Principle elsewhere: covered (Gal 4:4). Statement of faith: consistent; nothing touched."
   size: "5,506 words with frontmatter (budget 4,000; was 5,367 before the review, +139). Over budget: the 'Zechariah's course' section (~1,500 words) is the fork candidate for simplify-bible-study."
   tests: "npm run validate: passed, 97 warnings, none on this study. npm test: pass (exit 0). verify_claims --only-evidence: 33 entries, 0 failing, 0 unverified."
+steinmann_2026-12-18:
+  source: "Steinmann, NovT 51 (2009), read in full (pdftotext of the rcyoung.org copy)."
+  found:
+    - "Reckoning: the Schürer consensus counts INCLUSIVELY (pp. 2 n. 8, 5); Filmer/Steinmann count actual years with an accession year from Tishri. The study had this backwards ('Josephus counted the years inclusively'); corrected."
+    - "Appointment late 39 BC (Appian, Civil Wars 5.8.75; Ant 14.376 winter voyage; consuls appointed after Brundisium, Oct 40), first regnal year Tishri 38 (pp. 7, 26-27, Table 5)."
+    - "Capture 10 Tishri 36 BC: 27 years after Pompey's 63 BC (Ant 14.487-488); Hyrcanus 24 yrs + Antigonus 3y3m/3y6m from Tishri 63; Dio 49.23 (Sossius idle in 37); sabbatical Tishri 37-Elul 36 on Wacholder's cycle, siege in its hungry summer (pp. 9-11). First Jerusalem year Tishri 35."
+    - "Herod dies first quarter 1 BC; eclipse 10 Jan 1 BC, 92 days to Passover; 4 BC partial 36.7%, 29 days; 41-day minimum tally, 62 likely (pp. 12-17, Tables 1-2)."
+    - "Sons: Archelaus named heir in 4 BC after Pheroras's murder and Antipater's fall, 'a little over two years' before Herod died, de facto co-regent, backdated (pp. 20-22); Antipas possibly from Pheroras's death (p. 22); Philip: Steinmann agrees with Schürer against Filmer -- 20th year of Tiberius, 37 years, first three backdated (pp. 23-25)."
+    - "Beyer: 46 pre-1700 editions in the British Museum, 27 read 22nd year, none before 1544 reads 20th (study's 'British Library' restored to the source's 'British Museum'); 5 more in the Library of Congress; quoted from Finegan 301 §518 (p. 23). Latin version reads 22nd (Niese 4.160)."
+  applied:
+    - "Study: 4 BC reign-count bullet now says 'counted inclusively'; 1 BC reign-count bullet rewritten (consular dates a year early, Appian, 27 years after Pompey = 36 BC, whole years from the autumn after, sabbatical point left to Chronology Anchors for the word budget); sons bullet (Archelaus named heir, backdated); Beyer bullet adds that Steinmann sets the reading aside; Filmer reference marked 'as set out and cited by Steinmann'."
+    - "Row 34 -> 39 BC, Anchored, ±1, AM 3920, with evidence; row 35 keeps the sabbatical year 37/36 BC (Fixed ±1) and its evidence now gives both captures (Tishri 37 majority / Tishri 36 Filmer-Steinmann). Anchors tier counts 24/12/5, seven Anchored at ±1. Herod's death paragraph names the later start."
+  sefaria_bold:
+    - "Ta'anit 29a (API v3, William Davidson): bold = 'And likewise,' / 'when the Second'; 'the same happened' and 'Temple was destroyed' are Steinsaltz's elucidation. Study now quotes only 'And likewise' and says 'when the first temple fell'."
+    - "m. Shekalim 7:4: bold ends 'within thirty days before the Festival'; 'of Passover' is elucidation, now outside the quotation marks."
