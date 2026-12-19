@@ -6,9 +6,10 @@ tags: ["church-fathers", "early-church", "sources", "method/textual-criticism", 
 draft: false
 bible_references: ["Acts 1:21-22"]
 date_created: 2026-08-08
-date_modified: 2026-12-06
+date_modified: 2026-12-18
 ai_provider_models:
   - anthropic/claude-opus-5
+  - anthropic/claude-opus-5.5
 ---
 
 # Patristic sources
