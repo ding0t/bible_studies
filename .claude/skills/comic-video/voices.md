@@ -30,6 +30,23 @@ are not in the pipeline.
   `$VIDEO_TTS_ROOT/.venv-kokoro/bin/python utils/video/audition.py jesus` (edit its `CANDIDATES` and
   `LINE` first). The author chose Jesus' voice from such a reel, by number.
 
+## The narrator in the author's voice
+
+Chatterbox clones a voice from a recording, so the narrator can be the author. The author reads
+`utils/video/narrator-reading.md` once (about five minutes, a two-second pause between paragraphs),
+and `utils/video/narrator_voice.py` does the rest:
+
+```bash
+$VIDEO_TTS_ROOT/.venv/bin/python utils/video/narrator_voice.py cut <recording>   # one piece per paragraph
+$VIDEO_TTS_ROOT/.venv/bin/python utils/video/narrator_voice.py reel              # build/video/audition_narrator.wav
+$VIDEO_TTS_ROOT/.venv/bin/python utils/video/narrator_voice.py use <N>           # reel voice N becomes the reference
+```
+
+Chatterbox hears only the first ten seconds of its reference, so the piece chosen decides the voice,
+and the reel plays the author's own reading of a test line before each clone's. Every piece, clone and
+the chosen reference stay under `$VIDEO_TTS_ROOT/voices/`, outside the public repo: ten seconds of a
+voice is enough to clone it. A full reel takes about fifteen minutes (some 45 seconds a clone).
+
 ## Setting up the environments
 
 Both need Python 3.11, and both download their model weights from Hugging Face on first use.
