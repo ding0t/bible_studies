@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Ancient Texts and Manuscripts](../../scripture/ancient-texts-manuscripts.md) — 36:22-23
 - [Chronology Anchors: What Can Actually Be Dated, and How Tightly](../../chronology/chronology-anchors.md) — 36:21-23
 - [Foretold Long Ago: Why Fulfilled Prophecy Proves Jesus Is the Christ](../../jesus/foretold-long-ago.md) — 36:21-22
 - [What the Scripture Links Reveal](../../scripture/what-the-links-reveal.md) — 36:22-23

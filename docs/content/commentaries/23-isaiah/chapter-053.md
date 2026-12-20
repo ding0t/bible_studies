@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Ancient Texts and Manuscripts](../../scripture/ancient-texts-manuscripts.md) — 53:1-12
 - [Bible Prophecy Essentials](../../last-things/prophecy-essentials.md) — 53:5
 - [Foretold Long Ago: Why Fulfilled Prophecy Proves Jesus Is the Christ](../../jesus/foretold-long-ago.md) — 53:5
 - [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 53:7-8

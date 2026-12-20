@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Ancient Texts and Manuscripts](../../scripture/ancient-texts-manuscripts.md) — 27:2
 - [Bible Prophecy Essentials](../../last-things/prophecy-essentials.md) — 27:57-60
 - [Dreams and Visions: Godly and Otherwise](../../holy-spirit/dreams-and-visions/index.md) — 27:19
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 27:62

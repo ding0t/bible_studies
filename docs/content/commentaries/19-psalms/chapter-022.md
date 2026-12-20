@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Ancient Texts and Manuscripts](../../scripture/ancient-texts-manuscripts.md) — 22:16
 - [Bible Prophecy Essentials](../../last-things/prophecy-essentials.md) — 22:16-18
 - [Known Before, Seen After: Which Prophecies of Christ Were Understood, and When](../../jesus/known-before-seen-after.md) — 22:18
 - [Psalms, Hymns and Spiritual Songs](../../christian-life/psalms-hymns-and-spiritual-songs.md) — 22:22

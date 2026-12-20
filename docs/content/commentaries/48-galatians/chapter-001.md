@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Ancient Texts and Manuscripts](../../scripture/ancient-texts-manuscripts.md) — 1:19
 - [Be Prepared: A Reason for the Hope That Is in You](../../christian-life/be-prepared.md) — 1:14
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 1:18
 - [Hurt by the Church: Wolves, Weeds and the Good Shepherd](../../christian-life/hurt-by-the-church.md) — 1:6-9

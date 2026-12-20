@@ -4,7 +4,7 @@ category: "other"
 description: "End-times prophecy, read dispensationally."
 draft: false
 date_created: 2026-08-07
-date_modified: 2026-12-06
+date_modified: 2026-12-20
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -125,7 +125,7 @@ End-times prophecy, read dispensationally.
 
     ---
 
-    Four men asked Jesus for a sign. He refused to give them a checklist, warned them four times about anyone who offered one, and named a single sign — his own return. A dispensational reading of Matthew 24, Mark 13 and Luke 21, from the disciples' question to the command to stay awake.
+    Four men asked Jesus for a sign. He refused to give them a checklist, warned them four times about anyone who offered one, and named a single sign — His own return. A dispensational reading of Matthew 24, Mark 13 and Luke 21, from the disciples' question to the command to stay awake.
 
     [:octicons-arrow-right-24: Read](olivet-discourse.md)
 

@@ -12,5 +12,6 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Ancient Texts and Manuscripts](../../scripture/ancient-texts-manuscripts.md) — 32:2-4
 - [Pride](../../sin/pride.md) — 32:25-26
 <!-- commentary-index:auto-end -->

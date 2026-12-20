@@ -13,4 +13,5 @@ draft: false
 ## Studies referencing this chapter
 
 - [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 5:1-4
+- [The Woman Who Touched the Fringe: Uncleanness Running Backwards](../../jesus/woman-with-the-issue-of-blood.md) — 5:2
 <!-- commentary-index:auto-end -->

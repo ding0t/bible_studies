@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Ancient Texts and Manuscripts](../../scripture/ancient-texts-manuscripts.md) — 11:49-50
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 11:55
 - [How God Answers Prayer](../../christian-life/how-god-answers-prayer.md) — 11:41-42
 - [Jesus and Women](../../jesus/jesus-and-women.md) — 11:25-27

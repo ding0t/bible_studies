@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 6:22-27 (primary passage)
+- [Ancient Texts and Manuscripts](../../scripture/ancient-texts-manuscripts.md) — 6:24-26
 - [Ezekiel's Temple: The Glory Comes Back to Stay](../../last-things/ezekiels-temple.md) — 6:13-14
 - [Jesus, Priest in the Order of Melchizedek](../../jesus/melchizedek-priesthood.md) — 6:23-27
 - [Verses Often Misquoted](../../scripture/verses-often-misquoted.md) — 6:27

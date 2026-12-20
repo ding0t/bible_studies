@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [Foretold Long Ago: Why Fulfilled Prophecy Proves Jesus Is the Christ](../../jesus/foretold-long-ago.md) — 45:21 (primary passage)
+- [Ancient Texts and Manuscripts](../../scripture/ancient-texts-manuscripts.md) — 45:1-4
 - [In Humility](../../christian-life/humility.md) — 45:22-23
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 45:23
 - [The Names of God](../../god/names-of-god.md) — 45:23

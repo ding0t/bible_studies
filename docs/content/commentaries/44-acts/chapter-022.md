@@ -14,6 +14,7 @@ draft: false
 
 - [Be Prepared: A Reason for the Hope That Is in You](../../christian-life/be-prepared.md) — 22:1
 - [Jesus and Women](../../jesus/jesus-and-women.md) — 22:3
+- [Paul: Apostle to the Gentiles](../../biblical-figures/paul.md) — 22:3-8
 - [Scribes and Pharisees: a Trade and a School](../../scripture/scribes-and-pharisees.md) — 22:3
 - [Submission in Context](../../christian-life/submission-in-context.md) — 22:2
 - [The Way](../../jesus/the-way.md) — 22:4

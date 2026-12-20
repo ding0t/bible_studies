@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [Dating the Nativity: 3/2 BC](../../chronology/dating-the-nativity.md) — 3:1-23 (primary passage)
+- [Ancient Texts and Manuscripts](../../scripture/ancient-texts-manuscripts.md) — 3:1
 - [Chronology Anchors: What Can Actually Be Dated, and How Tightly](../../chronology/chronology-anchors.md) — 3:1-2
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 3:1-2
 - [Genealogy and Times: From Creation to Christ](../../chronology/genealogy-times.md) — 3:23-38

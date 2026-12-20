@@ -4,7 +4,7 @@ category: "other"
 description: "The Bible about itself -- canon, manuscripts, translation, and the archaeology behind the text."
 draft: false
 date_created: 2026-08-07
-date_modified: 2026-11-27
+date_modified: 2026-12-20
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -21,7 +21,7 @@ The Bible about itself -- canon, manuscripts, translation, and the archaeology b
 
     ---
 
-    How Scripture compares to other ancient works on manuscript evidence, what textual criticism actually shows, and the record of a text that survived deliberate campaigns to destroy it -- with 24 corroborating artifacts.
+    How Scripture compares to other ancient works on manuscript evidence, what textual criticism actually shows, and the record of a text that survived deliberate campaigns to destroy it -- with 25 corroborating witnesses.
 
     [:octicons-arrow-right-24: Read](ancient-texts-manuscripts.md)
 
