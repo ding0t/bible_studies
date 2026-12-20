@@ -8,7 +8,7 @@ draft: false
 primary_passage: "1 Corinthians 10:14-22"
 bible_references: ["Colossians 3:1-6", "Ephesians 5:5", "1 Corinthians 8:4-6", "Deuteronomy 32:15-21", "Deuteronomy 8:11-19", "Leviticus 17:7", "Psalm 106:19-20", "Psalm 106:35-38", "Psalm 96:5", "Psalm 115:3-8", "Isaiah 44:9-20", "Jeremiah 2:11-13", "Jeremiah 10:5", "Jeremiah 17:5-8", "Ezekiel 14:1-8", "Ezekiel 28:2", "Exodus 20:3-6", "Romans 1:21-25", "Job 31:24-28", "Habakkuk 1:11-16", "Matthew 6:24", "Luke 12:15-21", "1 Timothy 6:9-10", "1 Timothy 6:17", "1 Samuel 15:22-23", "Galatians 4:8-9", "Ephesians 2:1-3", "James 3:14-16", "James 4:1-7", "Revelation 9:20", "1 Thessalonians 1:9-10", "1 John 5:20-21", "Isaiah 43:7", "Colossians 1:16", "Revelation 4:11", "Acts 17:16-29", "Ecclesiastes 3:11", "John 4:23-24"]
 date_created: 2025-04-24
-date_modified: 2026-10-31
+date_modified: 2026-12-20
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -102,7 +102,7 @@ In Jesus' name. Amen.
 
 ## What idolatry is
 
-The first commandment forbids two things, and they describe idolatry exactly: "You shall not bow
+The first commandment forbids two things, and they describe idolatry: "You shall not bow
 down to them or serve them, for I the LORD your God am a jealous God" (Exodus 20:5, ESV). Bowing is
 worship. Serving is the life that follows it.
 
@@ -117,42 +117,36 @@ ESV). Jeremiah sets the two trusts side by side:
 
 Paul sums up the whole human story the same way: people "exchanged the truth about God for a lie and
 worshiped and served the creature rather than the Creator" (Romans 1:25, ESV). His verb for "served"
-is λατρεύω (*latreuō*, G3000), the word for religious service. So idolatry is giving a created thing
-the trust, worship and service that belong to the God who made it. The created thing may be an image,
-a power, money or a man. In every case the heart has turned toward it and away from the LORD.
+is λατρεύω (*latreuō*, lah-TRYOO-oh, G3000), the word for religious service. So idolatry is giving a
+created thing the trust, worship and service that belong to the God who made it. The created thing
+may be an image, a power, money or a man. In every case the heart has turned toward it and away from
+the LORD.
 
 ## Made to worship
 
-God made you for Himself. He speaks of His people as "everyone who is called by my name, whom I
-created for my glory" (Isaiah 43:7, ESV). Of His Son, Paul writes, "all things were created through
-him and for him" (Colossians 1:16, ESV). Heaven's worship gives the same reason: "Worthy are you,
-our Lord and God, to receive glory and honor and power, for you created all things" (Revelation
-4:11, ESV).
+God made you for Himself. His people are "everyone who is called by my name, whom I created for my
+glory" (Isaiah 43:7, ESV). Of His Son, Paul writes, "all things were created through him and for
+him" (Colossians 1:16, ESV). Heaven's worship gives the same reason: "Worthy are you, our Lord and
+God, to receive glory and honor and power, for you created all things" (Revelation 4:11, ESV).
 
-Refusing God does not switch that design off. Paul traces what happens instead. "Although they knew
-God, they did not honor him as God or give thanks to him" (Romans 1:21, ESV). Four verses later the
-same people "worshiped and served the creature rather than the Creator" (Romans 1:25, ESV). The
-worship they withheld from God went to something He made. Jeremiah draws the same picture. A people
-who forsake "the fountain of living waters" go on drinking: they hew out "broken cisterns that can
-hold no water" (Jeremiah 2:13, ESV). The thirst stays, so they dig.
+Refusing God does not switch that design off. "Although they knew God, they did not honor him as God
+or give thanks to him" (Romans 1:21, ESV). Four verses later the same people worshiped and served
+the creature (Romans 1:25). Jeremiah's people forsook the fountain and dug broken cisterns (Jeremiah
+2:13). The thirst stays, so they dig.
 
-Paul saw it in Athens. "His spirit was provoked within him as he saw that the city was full of idols"
-(Acts 17:16, ESV). He told the Athenians they were "very religious" and pointed to their altar "To
-the unknown god" (Acts 17:22-23, ESV). Then he told them why: God made every nation "that they should
-seek God, and perhaps feel their way toward him and find him. Yet he is actually not far from each
-one of us" (Acts 17:27, ESV). A city full of idols was a city full of people looking for God in the
-wrong places.
+In Athens Paul's "spirit was provoked within him as he saw that the city was full of idols" (Acts
+17:16, ESV). He told the Athenians they were "very religious" and pointed to their altar "To the
+unknown god" (Acts 17:22-23, ESV). God made every nation "that they should seek God, and perhaps
+feel their way toward him and find him. Yet he is actually not far from each one of us" (Acts 17:27,
+ESV). A city full of idols was a city full of people looking for God in the wrong places.
 
-Scripture states the two ends plainly: God created you for His glory, and those who refuse Him
-worship the creature. The step between them, that the need to worship is built into every person
-and is always filled with something, is how the church has long read these texts. Augustine opened
-his *Confessions* by telling God that He made us for Himself and that our heart is restless until it
-rests in Him (*Confessions* 1.1). Ecclesiastes says God "has put eternity into man's heart"
-(Ecclesiastes 3:11, ESV).
+That the need to worship is built into every person, and is always filled with something, is how the
+church has long read these texts. Augustine opened his *Confessions* by telling God that He made us
+for Himself and that our heart is restless until it rests in Him (*Confessions* 1.1). Ecclesiastes
+says God "has put eternity into man's heart" (Ecclesiastes 3:11, ESV).
 
 This shows that God made you to find your joy in Him. Every idol is that design misdirected, a thirst
-for the fountain carried to a cistern. So the answer to idolatry is more than giving the idol up. It
-is coming back to the worship you were made for.
+for the fountain carried to a cistern.
 
 ## The made god is nothing
 
@@ -181,9 +175,9 @@ pun beside the other names Scripture gives the gods of the nations.
 
 ### The exchange
 
-Israel's first idol shows what an idol costs the worshipper. At Sinai "they made a calf in Horeb and
+Israel's golden calf shows what an idol costs the worshipper. At Sinai "they made a calf in Horeb and
 worshiped a metal image. They exchanged the glory of God for the image of an ox that eats grass"
-(Psalm 106:19-20, ESV). The verb is <span dir="rtl">מוּר</span> (*mur*, H4171), "exchange", and
+(Psalm 106:19-20, ESV). The verb is <span dir="rtl">מוּר</span> (*mur*, MOOR, H4171), "exchange", and
 Jeremiah uses it twice in one verse: "Has a nation changed its gods, even though they are no gods? But
 my people have changed their glory for that which does not profit" (Jeremiah 2:11, ESV). Then he
 names the two evils: "they have forsaken me, the fountain of living waters, and hewed out cisterns for
@@ -203,12 +197,12 @@ trade of that glory for something smaller, something you can hold.
 ### Paul's two statements
 
 In 1 Corinthians Paul writes to Christians in a city where meat was sacrificed in temples, sold in
-the market and eaten in temple dining rooms (1 Corinthians 8:10). He makes two statements about
+the market and eaten in temple dining rooms (1 Corinthians 8:10; 10:25). He makes two statements about
 idols, two chapters apart, in one argument.
 
 The first agrees with the Corinthians: "we know that 'an idol has no real existence,' and that 'there
 is no God but one'" (1 Corinthians 8:4, ESV). The Greek is plainer: οὐδὲν εἴδωλον ἐν κόσμῳ, "an
-idol is nothing in the world" (*eidōlon*, G1497).
+idol is nothing in the world" (*eidōlon*, AY-doh-lon, G1497).
 
 The second comes when he turns to the temple meal itself:
 
@@ -220,19 +214,20 @@ The second comes when he turns to the temple meal itself:
 > cannot partake of the table of the Lord and the table of demons. 22 Shall we provoke the Lord to
 > jealousy? Are we stronger than he?
 
-Paul holds both. The image is nothing. The sacrifice is real, and it reaches someone:
-δαιμονίοις καὶ οὐ θεῷ, "to demons and not to God" (*daimonion*, dai-MON-ee-on, G1140). A worshipper
-who eats at that table becomes a κοινωνός (*koinōnos*, G2844), a "participant" or partner, with
-demons, the same word Paul has just used of Israel's priests and the altar (1 Corinthians 10:18).
-[The Lord's Supper](../feasts/lords-supper.md) sets out what the other table, the Lord's, shares.
+Paul holds both. The image is nothing. The sacrifice is real, and it reaches someone: δαιμονίοις καὶ
+οὐ θεῷ, "to demons and not to God" (*daimonion*, dai-MON-ee-on, G1140). A worshipper who eats at
+that table becomes a κοινωνός (*koinōnos*, koy-noh-NOS, G2844), a "participant" (the ESV's word, and
+this study's) with demons, the same word Paul has just used of Israel's priests and the altar (1
+Corinthians 10:18). [The Lord's Supper](../feasts/lords-supper.md) sets out what the other table,
+the Lord's, shares.
 
 ### The Song of Moses
 
 Paul is quoting. "To demons and not to God" is the Septuagint of Deuteronomy 32:17 word for word:
-ἔθυσαν δαιμονίοις καὶ οὐ θεῷ, "they sacrificed to demons and not to God". His next question,
-"Shall we provoke the Lord to jealousy?", takes the verb παραζηλόω (*parazēloō*, G3863) from four
-verses later, where God says, "They have made me jealous with what is no god" (Deuteronomy 32:21,
-ESV). Paul reads the Corinthian temple through the Song of Moses.
+ἔθυσαν δαιμονίοις καὶ οὐ θεῷ, "they sacrificed to demons and not to God". His next question, "Shall
+we provoke the Lord to jealousy?", takes the verb παραζηλόω (*parazēloō*, pah-rah-zay-LOH-oh, G3863)
+from four verses later, where God says, "They have made me jealous with what is no god" (Deuteronomy
+32:21, ESV). Paul reads the Corinthian temple through the Song of Moses.
 
 > ✝️ Deuteronomy 32:16-17 (ESV)
 >
@@ -240,19 +235,21 @@ ESV). Paul reads the Corinthian temple through the Song of Moses.
 > 17 They sacrificed to demons that were no gods, to gods they had never known, to new gods that
 > had come recently, whom your fathers had never dreaded.
 
-The Hebrew word is <span dir="rtl">שֵׁדִים</span> (*shedim*, shay-DEEM, H7700), and it occurs
-twice in the Old Testament, here and in Psalm 106:37: "They sacrificed their sons and their
-daughters to the demons." The next verse calls the same victims sacrificed "to the idols of Canaan"
-(Psalm 106:38, ESV), so the psalm names the idol and the demon in one act. The law had already
-forbidden Israel to "sacrifice their sacrifices to goat demons, after whom they whore" (Leviticus
-17:7, ESV), where "goat demons" is <span dir="rtl">שְׂעִירִם</span> (*seʿirim*, H8163), "hairy
-ones".
+The Hebrew word is <span dir="rtl">שֵׁדִים</span> (*shedim*, shay-DEEM, H7700), and it occurs twice
+in the Old Testament, here and in Psalm 106:37: "They sacrificed their sons and their daughters to
+the demons." The next verse calls the same victims sacrificed "to the idols of Canaan" (Psalm
+106:38, ESV), so the psalm names the idol and the demon in one act. The law had already forbidden
+Israel to "sacrifice their sacrifices to goat demons, after whom they whore" (Leviticus 17:7, ESV),
+where "goat demons", the ESV's rendering and this study's, is <span dir="rtl">שְׂעִירִם</span>
+(*seʿirim*, seh-ee-REEM, H8163), literally "hairy ones".
 
 One modern study Bible reads the *shedim* of Deuteronomy 32:17 as minor gods of the region, beings
 whose moral nature cannot be determined, and concludes they "would not have been considered demons"
 (*NIV Cultural Backgrounds Study Bible*, note on Deuteronomy 32:17). Paul read the verse in Greek as
 δαιμόνια and built his warning to the church on it, and the Septuagint translators had read it that
-way before him. The apostle's reading of Moses carries the argument here.
+way before him. Their Greek of Psalm 96:5, which the Septuagint numbers 95:5, reads πάντες οἱ θεοὶ
+τῶν ἐθνῶν δαιμόνια, "all the gods of the nations are demons". The apostle's reading of Moses carries
+the argument here.
 
 ### Where Scripture puts the demons
 
@@ -267,9 +264,9 @@ god**:
 | 1 Corinthians 10:20 | "what pagans sacrifice" | "demons and not … God" |
 | Revelation 9:20 | worship | "demons and idols of gold and silver" |
 
-None of them speaks of covetousness or pride. So the statement this study can defend is precise:
-**where a god is worshipped in the LORD's place, the worship goes to demons.** Scripture does not say
-that a demon stands behind every desire that takes God's place in the heart.
+None of them speaks of greed or pride. **Where a god is worshipped in the LORD's place, the worship
+goes to demons.** Scripture does not say that a demon stands behind every desire that takes God's
+place in the heart.
 
 The devil is in the background of all sin in a different way. Before Christ every believer walked
 "following the prince of the power of the air, the spirit that is now at work in the sons of
@@ -288,10 +285,11 @@ Paul's list in Colossians 3:5 runs from the body to the heart: sexual immorality
 evil desire, "and covetousness, which is idolatry" (Colossians 3:5, ESV). The Greek singles out the
 last item. It has the article, τὴν πλεονεξίαν, and the relative ἥτις ἐστὶν εἰδωλολατρία, "the very
 thing that is idolatry". The word is πλεονεξία (*pleonexia*, pleh-oh-nex-EE-ah, G4124), "wanting
-more". Ephesians 5:5 says it again: "everyone who … is covetous (that is, an idolater), has no
-inheritance in the kingdom of Christ and God" (ESV). εἰδωλολατρία (*eidōlolatria*, G1495) occurs four
-times in the New Testament (1 Corinthians 10:14; Galatians 5:20; Colossians 3:5; 1 Peter 4:3), and
-greed is the only sin it is used to define.
+more". The ESV renders it "covetousness"; this study calls it greed. Ephesians 5:5 says it again:
+"everyone who … is covetous (that is, an idolater), has no inheritance in the kingdom of Christ and
+God" (ESV). εἰδωλολατρία (*eidōlolatria*, ay-doh-loh-lah-TREE-ah, G1495) occurs four times in the
+New Testament (1 Corinthians 10:14; Galatians 5:20; Colossians 3:5; 1 Peter 4:3), and greed is the
+only sin it is used to define.
 
 ### Job's gold and the Babylonian's net
 
@@ -316,10 +314,10 @@ of his wealth, and he worships it.
 ### Two masters
 
 Jesus puts money in God's place by name: "No one can serve two masters … You cannot serve God and
-money" (Matthew 6:24, ESV). His verb is δουλεύω (*douleuō*, G1398), to serve as a slave serves. It is
-the word Paul uses when the Thessalonians "turned to God from idols to serve the living and true God"
-(1 Thessalonians 1:9, ESV). Money is a master that takes a slave's service, and the only alternative
-Jesus offers is the living God.
+money" (Matthew 6:24, ESV). His verb is δουλεύω (*douleuō*, dool-YOO-oh, G1398), to serve as a slave
+serves. It is the word Paul uses when the Thessalonians "turned to God from idols to serve the
+living and true God" (1 Thessalonians 1:9, ESV). Money is a master that takes a slave's service, and
+the only alternative Jesus offers is the living God.
 
 He told a parable to show where the service ends. A rich man with a full harvest builds bigger barns
 and says to his soul, "Soul, you have ample goods laid up for many years; relax, eat, drink, be
@@ -331,7 +329,7 @@ Greed is idolatry because money is trusted to do what only God does. Paul tells 
 the rich "not to be haughty, nor to set their hopes on the uncertainty of riches, but on God, who
 richly provides us with everything to enjoy" (1 Timothy 6:17, ESV). Hope, security and provision are
 the things money promises, and they belong to God. This shows that God is the giver. He "richly
-provides", and the covetous heart takes the gift and forgets the hand.
+provides", and the greedy heart takes the gift and forgets the hand.
 
 ## Pride, the door to the idol
 
@@ -349,27 +347,27 @@ what wealth will do:
 > forget the LORD your God and go after other gods and serve them and worship them, I solemnly warn
 > you today that you shall surely perish.
 
-The order is wealth, a lifted heart, forgetting God, and then other gods. The Song of Moses tells the
-same story after it happened: "Jeshurun grew fat, and kicked … then he forsook God who made him …
-They sacrificed to demons that were no gods" (Deuteronomy 32:15, 17, ESV). Self-sufficiency is the
-door. The idol comes through it.
+The order is wealth, a lifted heart, forgetting God, and then other gods. The Song of Moses tells it
+afterwards: "Jeshurun grew fat, and kicked … then he forsook God who made him … They sacrificed to
+demons that were no gods" (Deuteronomy 32:15, 17, ESV). Self-sufficiency is the door. The idol comes
+through it.
 
 ### "Idolatry of self"
 
 Scripture never calls pride idolatry. The nearest verse is Samuel's rebuke of Saul: "presumption is
 as iniquity and idolatry" (1 Samuel 15:23, ESV). "Idolatry" there is <span dir="rtl">תְרָפִים</span>
-(*teraphim*, H8655), household idols, and the sentence is a comparison: stubborn self-will before
-God's word is *as* serious as the idols Israel knew it must not keep.
+(*teraphim*, teh-rah-FEEM, H8655), the "household gods" Rachel stole (Genesis 31:19, ESV), the
+rendering this study uses. The sentence is a comparison: stubborn self-will before God's word is
+*as* serious as the household gods Israel knew it must not keep.
 
-What Scripture does describe is the proud heart claiming God's place. To the prince of Tyre God says,
-"Because your heart is proud, and you have said, 'I am a god' … yet you are but a man, and no god"
-(Ezekiel 28:2, ESV), and the man of lawlessness ends the story "proclaiming himself to be God" (2
-Thessalonians 2:4, ESV). Paul's list of the last days opens with "lovers of self, lovers of money"
-and closes with "lovers of pleasure rather than lovers of God" (2 Timothy 3:2, 4, ESV).
+The proud heart claims God's place. To the prince of Tyre God says, "Because your heart is proud,
+and you have said, 'I am a god' … yet you are but a man, and no god" (Ezekiel 28:2, ESV), and the
+man of lawlessness ends the story "proclaiming himself to be God" (2 Thessalonians 2:4, ESV). Paul's
+list of the last days opens with "lovers of self, lovers of money" and closes with "lovers of
+pleasure rather than lovers of God" (2 Timothy 3:2, 4, ESV).
 
-So "idolatry of self" is a teaching phrase. It describes something true, the self put where God
-belongs, but it is not a term the Bible uses. The Bible's name for that sin is pride, and
-[Pride](pride.md) is the study of it on this site. Used carefully, the two studies fit: pride is the
+So "idolatry of self" is a teaching phrase for something true, the self put where God belongs.
+Scripture's name for that sin is pride, the subject of [Pride](pride.md). Pride is the
 self-sufficient heart, greed is that heart's trust in what it owns, and the carved god is where both
 end when they are left alone.
 
@@ -390,10 +388,10 @@ what He saw:
 > idols, and turn away your faces from all your abominations.
 
 The Hebrew is <span dir="rtl">הֶעֱלוּ גִלּוּלֵיהֶם עַל־לִבָּם</span> (*heʿelu gilluleyhem ʿal
-libbam*), "they have brought up their idols onto their heart". *Gillulim* (*gillulim*, gil-loo-LEEM,
-H1544) is Ezekiel's word: 39 of its 48 occurrences are in his book. It is most likely formed from a
-word for dung, so the prophet's name for the gods of Babylon is close to "dung pellets". That
-derivation is widely held but not certain.
+libbam*, H5927), "they have brought up their idols onto their heart".
+<span dir="rtl">גִּלּוּלִים</span> (*gillulim*, gil-loo-LEEM, H1544) is Ezekiel's word: 39 of its 48
+occurrences are in his book. It is most likely formed from a word for dung, so the prophet's name
+for the gods of Babylon is close to "dung pellets". That derivation is widely held but not certain.
 
 One study Bible suggests the elders wore amulets of Babylonian gods on their chests (*NIV Cultural
 Backgrounds Study Bible*, note on Ezekiel 14:3). That may be part of it. God's own answer points
@@ -417,10 +415,10 @@ ESV). The Song of Moses tells it as grief: "They stirred him to jealousy with st
 (James 4:4, ESV).
 
 The jealousy is a husband's. God bound Israel to Himself by covenant (Jeremiah 2:2), and the church
-is betrothed to Christ (2 Corinthians 11:2). An idol is another lover, and God will not share His people with it. This shows that God
-loves exclusively. His jealousy is the measure of His love: He wants all of you because He has given
-all of Himself, and the same verse that warns of His jealousy promises "steadfast love to thousands
-of those who love me and keep my commandments" (Exodus 20:6, ESV).
+is betrothed to Christ (2 Corinthians 11:2). An idol is another lover, and God will not share His
+people with it. This shows that God loves exclusively. His jealousy is the measure of His love: He
+wants all of you because He has given all of Himself, and the same verse that warns of His jealousy
+promises "steadfast love to thousands of those who love me and keep my commandments" (Exodus 20:6, ESV).
 
 ## Three questions for your heart
 
@@ -442,17 +440,17 @@ an idol when it is trusted and served in God's place.
 ## Turning back
 
 God's command and His promise come together. "Repent and turn away from your idols" (Ezekiel 14:6,
-ESV). The Thessalonians did exactly that: they "turned to God from idols to serve the living and true
-God, and to wait for his Son from heaven, whom he raised from the dead, Jesus who delivers us from the
+ESV). The Thessalonians did that: they "turned to God from idols to serve the living and true God,
+and to wait for his Son from heaven, whom he raised from the dead, Jesus who delivers us from the
 wrath to come" (1 Thessalonians 1:9-10, ESV). The turning has a direction. It is toward a living
 God, a Son who rose, and a deliverance He has already won.
 
-The worship the idol took comes home. Jesus told a woman at a well, beside a cistern, "the true
+The worship the idol took comes home. Jesus told a woman beside a well (John 4:6, 11), "the true
 worshipers will worship the Father in spirit and truth, for the Father is seeking such people to
 worship him" (John 4:23, ESV). [The Woman at the Well](../jesus/woman-at-well.md) follows that
-conversation from Jeremiah's broken cisterns to the spring Jesus gives, and
-[True Worship](../christian-life/true-worship.md) sets out the worship you were made for: what it
-is, how it looked before and since Jesus, and why it belongs to God alone.
+conversation from Jeremiah's broken cisterns to the spring Jesus gives, and [True
+Worship](../christian-life/true-worship.md) sets out the worship you were made for: what it is, how
+it looked before and since Jesus, and why it belongs to God alone.
 
 Paul grounds the command to put greed to death in what Christ has done:
 
@@ -468,9 +466,14 @@ nothing left to offer you. This is the gospel at work: God forgives the idolater
 His Son, unites him to Christ in His resurrection, and gives him a new heart to seek the things above.
 
 John's letter ends on the same ground. "He is the true God and eternal life. Little children, keep
-yourselves from idols" (1 John 5:20-21, ESV). The true God has come in His Son Jesus Christ, and you
-are in Him. So you may keep yourself from every idol, the carved and the uncarved, because you have
-been given the one they all imitate.
+yourselves from idols" (1 John 5:20-21, ESV). Who "He" is, οὗτος (*houtos*, HOO-tos, G3778), is
+contested. The case for the Son: the nearest name is "his Son Jesus Christ", and John calls the Word
+God (John 1:1, 18) and records Thomas's "My Lord and my God!" (John 20:28, ESV). The case for the
+Father: "him who is true" in the same verse is the Father, and Jesus called the Father "the only
+true God" (John 17:3, ESV). This study reads "He" as the Son, in line with the [Statement of
+Faith](../about/statement-of-faith.md#god-the-son). The true God has come in His Son Jesus Christ,
+and you are in Him. So you may keep yourself from every idol, the carved and the uncarved, because
+you have been given the one they all imitate.
 
 ## Discussion questions
 

@@ -8,7 +8,7 @@ draft: false
 primary_passage: "Mark 15:42"
 bible_references: ["Galatians 4:4-5", "Exodus 12:2", "Exodus 12:6", "Leviticus 23:5-6", "Deuteronomy 16:1", "Psalm 104:19", "Mark 15:42", "Luke 23:54", "John 19:14", "John 19:31", "John 19:42", "Matthew 27:62", "Matthew 12:40", "Luke 24:21", "Matthew 16:21", "Matthew 17:23", "Matthew 20:19", "Luke 9:22", "Luke 18:33", "Luke 24:7", "Luke 24:46", "Acts 10:40", "1 Corinthians 15:4", "Mark 8:31", "Mark 9:31", "Mark 10:34", "Matthew 27:63-64", "Genesis 1:5", "Leviticus 23:32", "Luke 23:56", "Mark 16:1-2", "Luke 3:1-2", "John 1:29-34", "John 2:12-13", "John 2:20", "John 5:1", "John 6:4", "John 11:55", "John 19:12", "Daniel 9:25-27", "Nehemiah 1:1", "Nehemiah 2:1-8", "Ezra 7:27", "Revelation 11:2-3", "Acts 18:12", "Galatians 1:18", "Galatians 2:1", "Matthew 27:45", "Matthew 27:51", "Mark 15:33", "Luke 23:44-45", "Joel 2:31", "Acts 2:20", "1 Corinthians 5:7", "Mark 7:3-4", "Romans 5:6", "John 13:1", "Jonah 1:17", "John 2:19", "Matthew 26:61", "Matthew 27:40", "Mark 14:58", "Mark 15:29", "Mark 11:15-17", "Luke 19:45-46"]
 date_created: 2026-11-23
-date_modified: 2026-11-24
+date_modified: 2026-12-20
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -324,8 +324,8 @@ given. The grammar leans that way without settling it.
 The Gallio inscription puts Gallio's proconsulship of Achaia (Acts 18:12) at AD 51/52. Galatians
 1:18 and 2:1 give three years and then fourteen after Paul's conversion. Where that lands depends on
 which Jerusalem visit Galatians 2:1 describes, and on whether the two spans overlap. The *ESV Study
-Bible* puts the conversion about AD 33, "an approximate date", and the Galatians 1:18 visit about
-AD 36. That leaves little room after an AD 33 crucifixion for the events of Acts 1-8, and advocates
+Bible* puts the conversion about AD 33, "an approximate date", in its note on Galatians 1:18 (c. AD
+33-34 in its note on Acts 9), and the Galatians 1:18 visit about AD 36. That leaves little room after an AD 33 crucifixion for the events of Acts 1-8, and advocates
 of AD 30 press the point. Other reconstructions place the conversion a year or two later.
 
 ### The sky that day

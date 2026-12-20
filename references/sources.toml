@@ -262,7 +262,7 @@ strengths = [
   "Carries the Masoretes' own vowel pointing and accentuation, so the reading tradition is visible.",
 ]
 limits = [
-  "The Leningrad Codex is AD 1008 -- a thousand years after the latest OT book, so it is the best witness, not the earliest.",
+  "The Leningrad Codex is AD 1008 -- about 1,400 years after the latest OT book, so it is the best witness, not the earliest.",
   "Where it differs from the Septuagint or a Dead Sea Scroll, being the default does not make it right. Check bible_variants before resting an argument on a disputed wording.",
 ]
 
@@ -341,7 +341,7 @@ edition = "translation"
 era = "modern"
 language = "en"
 applies_to = ["ebible-eng-web"]
-purpose = "This repo's default English text: public domain, quotable at any length, no permissions question."
+purpose = "A public-domain English text, quotable at any length with no permissions question: the open cross-check beside the BSB, which is the site's reading translation (see [reading_translation])."
 strengths = ["Modern English, formal-equivalent, in the public domain -- the only English text here with no reproduction limit at all."]
 limits = ["Little-used outside open projects, so a reader may not recognise it. Where a study's wording matters to a general audience, quote the ESV as well and label both."]
 
@@ -635,6 +635,7 @@ limits = [
   "quotation-only: a sentence or two with attribution in a committed file. Unrestricted for lookup.",
   "A study note is one scholar's compressed judgement with the argument omitted. Never let a modern note outrank Scripture's own terms plus the ancient reading.",
   "NKJV notes are usable, but its verse text rests on the KJV's late Greek -- consult the notes, do not quote the text for study.",
+  "esv-study-bible carries the ESV 2016 text. The site verifies every ESV quotation against it and stays on the 2016 text, by the author's decision (2026-12-20), until a 2025 edition is on hand; the 2025 update changed 42 verses (Genesis 3:16 among them), so a quotation of one of those carries the 2016 wording.",
 ]
 
 [profiles.targums]

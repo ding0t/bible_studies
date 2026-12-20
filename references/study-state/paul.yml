@@ -60,11 +60,12 @@ stages:
           language: greek
           transliteration: "hypotyposis (hoo-po-TIP-oh-sis)"
           strongs_id: "G5296"
-          gloss: "pattern, example, prototype/sketch"
+          gloss: "pattern, example (from its two NT uses, 1 Tim 1:16; 2 Tim 1:13)"
           range_of_meanings: ["an outline or sketch used as a model", "a moral/behavioral pattern to be imitated (1 Tim 1:16, 2 Tim 1:13 -- its only 2 NT occurrences)"]
           notes: >
             Distinct word from typos (tupos, the term for a formal OT type, e.g. Rom 5:14 of
-            Adam). Hypotyposis is "under-sketch" -- a rough model, used in 1 Tim 1:16 of Paul
+            Adam). Hypotyposis means "pattern, example" by its usage (the hypo + typos etymology is a
+            secondary note only, applied 2026-12-20), used in 1 Tim 1:16 of Paul
             himself as the pattern of how grace reaches "the foremost of sinners." ESV Study
             Bible section heading confirms this is about the gospel's transforming effect in
             general, not Gentile inclusion specifically. This is the key finding against
@@ -120,8 +121,9 @@ stages:
     done: true
     file: "docs/content/biblical-figures/paul.md"
   review:
-    done: false
-    validated: true # npm run validate: no errors/warnings on paul.md; mkdocs build --strict: no broken links
+    done: true
+    date: 2026-12-20
+    validated: true # npm run validate 2026-12-20: passed, no errors or warnings on paul.md
 
 open_questions:
   - "Acts 9:15's order (Gentiles, kings, then children of Israel) noted but deliberately not overread as a theological sequence -- Acts itself shows Paul going to the synagogue first in every city."
@@ -149,3 +151,85 @@ read_2026-09-26:
     - "Several thesis-antithesis constructions ('not my church', 'not incidental', 'not a stated type but a shared shape', 'not the manner of the calling but its source')."
     - "Prayer closes 'Amen.' without 'In Jesus' name' (AGENTS.md rule)."
     - "review.done is false -- this pass verifies nothing."
+review_2026-12-20:
+  skill: review-bible-study
+  status_at_review: "draft: false (live)"
+  word_count: "3,833 -> 3,857 body words (budget 4,000)"
+  checked:
+    - "Phase 1: every ESV quotation re-queried against study-notes.db esv-study-bible (Acts 1:3; 1:21-22; 5:34; 7:58; 8:1-3; 9:3-6, 15-16; 22:3-8, 20, 28; 26:14-18; Rom 5:14; 9:22-24; 11:13, 24; 1 Cor 12:27; 15:8-10; 2 Cor 4:7; Gal 1:12-16; 2:7-9; Phil 3:5-6; 1 Tim 1:12-16; 2 Tim 1:13; Matt 16:18; 18:17)."
+    - "Phase 3: concordance re-run for G1461 (6x NT, all Rom 11:17-24; LXX once, Wis 16:11), G1626 (1 Cor 15:8 only in NT; LXX Num 12:12, Job 3:16, Eccl 6:3), G5296 (1 Tim 1:16; 2 Tim 1:13 only), G1589 (Acts 9:15; Rom 9:11; 11:5, 7, 28; 1 Thess 1:4; 2 Pet 1:10). Greek forms checked: Acts 9:4 με διώκεις; 1 Tim 1:15 πρῶτός εἰμι; 2 Cor 4:7 ὀστρακίνοις σκεύεσιν."
+    - "Phase 4: chronology checked against dating-the-cross.md (cross AD 33; ESVSB conversion c. AD 33-34; Gal 1:18; 2:1) and chronology-anchors.md (Gallio AD 51/52). The study names no Gallio date and no Galatians spans; its two 'years' phrases disagreed with the site's AD 33 cross and were fixed."
+    - "Phase 5: ESVSB 1 Tim 1:12-17 heading and NIVBTSB 1 Tim 1:16 quotation confirmed verbatim; NIVCBSB note on Rom 11:17-24 contradicted the study's account of it (fixed)."
+    - "Phase 6: review_gaps, cross_study_claims for Acts 9, Romans 11, 1 Timothy 1, 1 Corinthians 15; statement-of-faith (Salvation, Justification, End times) consistent."
+  fixed:
+    - "Critical: NIVCBSB misattributed. Study said ancient grafting 'normally ran the opposite direction' and Paul chose 'the less horticulturally sensible image'; the note says wild shoots were grafted onto an unproductive domestic tree to strengthen it, a graft considered 'contrary to nature'. Paragraph and References entry rewritten to the source."
+    - "Critical: 'the body He had not yet named the church' (twice) is false: Jesus says 'my church' (Matthew 16:18; 18:17). Now 'His people, whom Paul would later call the body of Christ (1 Corinthians 12:27)'."
+    - "Critical: 'Paul makes the point once, here, and does not return to it elsewhere' is false: Paul repeats the question in Acts 22:7-8 and 26:14-15. Replaced with that fact."
+    - "Critical: 'coinage-in-context' for ἐγκεντρίζω: the verb predates Paul (LXX Wisdom 16:11, another sense). Replaced with the Wisdom occurrence."
+    - "Moderate (chronology): 'ascended years earlier' and 'an appearance ... years after the others' disagree with the site's AD 33 cross and the ESVSB c. AD 33-34 conversion. Now 'no more than a year or two before' (linked to dating-the-cross) and 'after His ascension, when the forty days of appearances had ended (Acts 1:3, 9)'."
+    - "Misquotations: Romans 9:24 'including us' -> 'even us'; 2 Timothy 1:13 'the pattern of sound words' -> 'the pattern of the sound words'; Acts 26:16-17 quoted out of order with 'a servant and a witness' -> re-quoted in order as Acts 26:16-18."
+    - "Wrong placement: 'A few chapters earlier in the same letter' (Romans 9 is inside Romans 9-11; the section is about Acts 9) -> 'In the same section of that letter'; ἐκλογή 'same root' -> 'same noun' with its Romans references."
+    - "Style (rule 5): seven antithesis constructions rewritten affirmatively (Lessons bullets 1-3, 'present tense, not was', prayer 'not by résumé', 'Jesus does not say...', 'not to Saul directly but through Ananias', 'rather than by choosing', 'not the manner of the calling but its source')."
+    - "Added transliteration for παρὰ φύσιν and ἐλέους; tagged ἐνεκεντρίζοντο G1461."
+  for_the_author:
+    - "Acts 22 is quoted and cited but missing from bible_references (review_gaps: BSB parallel to Acts 9 and 26). Add 'Acts 22:3-21', then re-run commentary_index.py."
+    - "Remaining antithesis constructions (about eight) sit inside the study's thesis that Paul is a pattern and not a type; rule 5's narrow exception may cover them."
+    - "hypotyposis 'Literally it is an under-sketch, the preliminary outline an artist lays down' leans on etymology (root fallacy risk); usage in 1 Tim 1:16 and 2 Tim 1:13 is 'pattern, example'."
+    - "'Two claims, kept separate' still opens on method (the study talking about itself)."
+    - "'thirty years carrying' the gospel: no Scripture fixes Paul's death; c. AD 33/34 to c. AD 64-67 is tradition."
+    - "G4632 skeuos has no word-renderings.toml decision (ULT 'container', BSB 'jar'); propose 'vessel/container' from the study's own argument."
+    - "Sibling: dating-the-cross.md says the ESVSB puts the conversion 'about AD 33'; the ESVSB note on Acts 9:1-31 says 'c. A.D. 33-34'."
+applied_2026-12-20:
+  skill: review-bible-study (author-approved recommendations from review_2026-12-20)
+  changes:
+    - "bible_references: added 'Acts 22:3-8' and 'Acts 22:28' (the Acts 22 verses quoted or cited). commentary_index.py left for the author."
+    - "hypotyposis: 'It is built from hypo and typos... Literally it is an under-sketch, the preliminary outline an artist lays down...' -> gloss rests on the two uses (1 Tim 1:16 'example'; 2 Tim 1:13 'the pattern of the sound words', now quoted in full), etymology kept as a parenthetical; Types & Prophecy 'pattern or working sketch' -> 'pattern or example'."
+    - "'Two claims, kept separate' now opens on the claims: 'Scripture says two things about Paul, each in its own words and its own passages. He is the pattern of grace to the foremost of sinners (1 Timothy 1:16), and he is the apostle Christ sent to the Gentiles (Romans 11:13).'"
+    - "'spent thirty years carrying' -> 'carried, for the rest of his life'; added 2 Tim 4:6 as Scripture's last word, and tradition named for his death: 1 Clement 5.5-7 (martyrdom; names neither Rome nor manner) and Eusebius, Church History 2.25.5 (beheaded at Rome under Nero), 'some thirty years after the road'."
+    - "Antitheses rewritten affirmatively (8): Do bullet ('could have gatekept... instead'); 'is not softened anywhere in the record' -> 1 Tim 1:13 quotation; 'what it carries is not' -> 'the power it carries belongs to God' (2 Cor 4:7); 'did not simply tolerate this; they ratified' -> 'ratified'; 'not a stated type but a shared shape' -> 'What joins the two claims is a shared shape'; enkentrizo 'nowhere outside... Paul uses it nowhere else' -> 'all in this one passage'; ektroma 'He did not arrive... as the Eleven had' -> 'The Eleven came... Paul arrived'; References 'credited as its source rather than presented as...' -> 'credited here as its source'."
+    - "Antitheses kept under rule 5's narrow exception (they carry the pattern-and-type distinction): Types & Prophecy 'never calls Paul a type... sinners rather than Gentile inclusion'; 'not a claim about Gentiles as a category'; 'Where Scripture stops' paragraph; 'two arguments, not one declared type'; Theological principle 'never fuses them into a formal type'; ESVSB and Israel-and-the-Church reference lines."
+    - "G4632 skeuos: study renders it 'vessel' (gloss 'an ordinary household word for a container'); word-renderings.toml not edited, reported to the author."
+evidence:
+  - {id: acts9-4-esv, what: "ESV Acts 9:4", tool: study_verse, args: {book: Acts, chapter: 9, verse: 4, work_id: esv-study-bible}, expect_contains: "Saul, Saul, why are you persecuting me?", checked: 2026-12-20}
+  - {id: acts9-15-esv, what: "ESV Acts 9:15 memory verse", tool: study_verse, args: {book: Acts, chapter: 9, verse: 15, work_id: esv-study-bible}, expect_contains: "he is a chosen instrument of mine to carry my name before the Gentiles and kings and the children of Israel", checked: 2026-12-20}
+  - {id: acts9-16-esv, what: "ESV Acts 9:16", tool: study_verse, args: {book: Acts, chapter: 9, verse: 16, work_id: esv-study-bible}, expect_contains: "how much he must suffer for the sake of my name", checked: 2026-12-20}
+  - {id: 1tim1-15-esv, what: "ESV 1 Tim 1:15", tool: study_verse, args: {book: 1Tim, chapter: 1, verse: 15, work_id: esv-study-bible}, expect_contains: "to save sinners, of whom I am the foremost", checked: 2026-12-20}
+  - {id: 1tim1-16-esv, what: "ESV 1 Tim 1:16", tool: study_verse, args: {book: 1Tim, chapter: 1, verse: 16, work_id: esv-study-bible}, expect_contains: "might display his perfect patience as an example to those who were to believe in him for eternal life", checked: 2026-12-20}
+  - {id: phil3-6-esv, what: "ESV Phil 3:6", tool: study_verse, args: {book: Phil, chapter: 3, verse: 6, work_id: esv-study-bible}, expect_contains: "as to zeal, a persecutor of the church; as to righteousness under the law, blameless.", checked: 2026-12-20}
+  - {id: acts22-4-esv, what: "ESV Acts 22:4", tool: study_verse, args: {book: Acts, chapter: 22, verse: 4, work_id: esv-study-bible}, expect_contains: "I persecuted this Way to the death, binding and delivering to prison both men and women", checked: 2026-12-20}
+  - {id: acts22-7-esv, what: "Paul repeats the question in his first retelling", tool: study_verse, args: {book: Acts, chapter: 22, verse: 7, work_id: esv-study-bible}, expect_contains: "Saul, Saul, why are you persecuting me?", checked: 2026-12-20}
+  - {id: acts26-14-esv, what: "Paul repeats the question in his second retelling", tool: study_verse, args: {book: Acts, chapter: 26, verse: 14, work_id: esv-study-bible}, expect_contains: "Saul, Saul, why are you persecuting me?", checked: 2026-12-20}
+  - {id: gal1-13-esv, what: "ESV Gal 1:13", tool: study_verse, args: {book: Gal, chapter: 1, verse: 13, work_id: esv-study-bible}, expect_contains: "I persecuted the church of God violently and tried to destroy it", checked: 2026-12-20}
+  - {id: gal1-12-esv, what: "ESV Gal 1:12", tool: study_verse, args: {book: Gal, chapter: 1, verse: 12, work_id: esv-study-bible}, expect_contains: "For I did not receive it from any man, nor was I taught it, but I received it through a revelation of Jesus Christ", checked: 2026-12-20}
+  - {id: 2cor4-7-esv, what: "ESV 2 Cor 4:7", tool: study_verse, args: {book: 2Cor, chapter: 4, verse: 7, work_id: esv-study-bible}, expect_contains: "we have this treasure in jars of clay, to show that the surpassing power belongs to God and not to us", checked: 2026-12-20}
+  - {id: rom9-24-esv, what: "ESV Rom 9:24 reads 'even us'", tool: study_verse, args: {book: Rom, chapter: 9, verse: 24, work_id: esv-study-bible}, expect_contains: "even us whom he has called, not from the Jews only but also from the Gentiles", checked: 2026-12-20}
+  - {id: rom9-23-esv, what: "ESV Rom 9:23", tool: study_verse, args: {book: Rom, chapter: 9, verse: 23, work_id: esv-study-bible}, expect_contains: "vessels of mercy, which he has prepared beforehand for glory", checked: 2026-12-20}
+  - {id: rom11-13-esv, what: "ESV Rom 11:13", tool: study_verse, args: {book: Rom, chapter: 11, verse: 13, work_id: esv-study-bible}, expect_contains: "Inasmuch then as I am an apostle to the Gentiles, I magnify my ministry", checked: 2026-12-20}
+  - {id: rom11-24-esv, what: "ESV Rom 11:24", tool: study_verse, args: {book: Rom, chapter: 11, verse: 24, work_id: esv-study-bible}, expect_contains: "grafted, contrary to nature, into a cultivated olive tree", checked: 2026-12-20}
+  - {id: acts26-16-esv, what: "ESV Acts 26:16 'servant and witness'", tool: study_verse, args: {book: Acts, chapter: 26, verse: 16, work_id: esv-study-bible}, expect_contains: "to appoint you as a servant and witness", checked: 2026-12-20}
+  - {id: acts26-17-esv, what: "ESV Acts 26:17", tool: study_verse, args: {book: Acts, chapter: 26, verse: 17, work_id: esv-study-bible}, expect_contains: "delivering you from your people and from the Gentiles— to whom I am sending you", checked: 2026-12-20}
+  - {id: acts26-18-esv, what: "ESV Acts 26:18 opens 'to open their eyes'", tool: study_verse, args: {book: Acts, chapter: 26, verse: 18, work_id: esv-study-bible}, expect_contains: "to open their eyes", checked: 2026-12-20}
+  - {id: gal2-8-esv, what: "ESV Gal 2:8", tool: study_verse, args: {book: Gal, chapter: 2, verse: 8, work_id: esv-study-bible}, expect_contains: "he who worked through Peter for his apostolic ministry to the circumcised worked also through me for mine to the Gentiles", checked: 2026-12-20}
+  - {id: gal2-9-esv, what: "ESV Gal 2:9", tool: study_verse, args: {book: Gal, chapter: 2, verse: 9, work_id: esv-study-bible}, expect_contains: "they gave the right hand of fellowship to Barnabas and me, that we should go to the Gentiles and they to the circumcised.", checked: 2026-12-20}
+  - {id: 1cor15-8-esv, what: "ESV 1 Cor 15:8", tool: study_verse, args: {book: 1Cor, chapter: 15, verse: 8, work_id: esv-study-bible}, expect_contains: "Last of all, as to one untimely born, he appeared also to me.", checked: 2026-12-20}
+  - {id: 1cor15-10-esv, what: "ESV 1 Cor 15:10", tool: study_verse, args: {book: 1Cor, chapter: 15, verse: 10, work_id: esv-study-bible}, expect_contains: "But by the grace of God I am what I am, and his grace toward me was not in vain.", checked: 2026-12-20}
+  - {id: rom5-14-esv, what: "ESV Rom 5:14 Adam a type", tool: study_verse, args: {book: Rom, chapter: 5, verse: 14, work_id: esv-study-bible}, expect_contains: "who was a type of the one who was to come", checked: 2026-12-20}
+  - {id: 2tim1-13-esv, what: "ESV 2 Tim 1:13 'the pattern of the sound words'", tool: study_verse, args: {book: 2Tim, chapter: 1, verse: 13, work_id: esv-study-bible}, expect_contains: "Follow the pattern of the sound words", checked: 2026-12-20}
+  - {id: 1cor12-27-esv, what: "ESV 1 Cor 12:27 body of Christ", tool: study_verse, args: {book: 1Cor, chapter: 12, verse: 27, work_id: esv-study-bible}, expect_contains: "Now you are the body of Christ", checked: 2026-12-20}
+  - {id: matt16-18-esv, what: "Jesus names 'my church' before Acts 9", tool: study_verse, args: {book: Matt, chapter: 16, verse: 18, work_id: esv-study-bible}, expect_contains: "I will build my church", checked: 2026-12-20}
+  - {id: acts1-3-esv, what: "forty days of appearances", tool: study_verse, args: {book: Acts, chapter: 1, verse: 3, work_id: esv-study-bible}, expect_contains: "appearing to them during forty days", checked: 2026-12-20}
+  - {id: g1461-nt, what: "enkentrizo 6x in the NT", tool: bible_concordance, args: {strongs: G1461, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "\"count\": 6", checked: 2026-12-20}
+  - {id: g1461-lxx, what: "enkentrizo once in the LXX, Wisdom 16:11", tool: bible_concordance, args: {strongs: G1461}, expect_contains: "\"book\": \"Wis\"", checked: 2026-12-20}
+  - {id: g1626-nt, what: "ektroma once in the NT", tool: bible_concordance, args: {strongs: G1626, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "\"count\": 1", checked: 2026-12-20}
+  - {id: g1626-lxx, what: "ektroma in LXX Num 12:12, Job 3:16, Eccl 6:3", tool: bible_concordance, args: {strongs: G1626, work_id: lxx-lemmas, count_only: true}, expect_contains: "\"count\": 3", checked: 2026-12-20}
+  - {id: g5296-nt, what: "hypotyposis 2x in the NT", tool: bible_concordance, args: {strongs: G5296, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "\"count\": 2", checked: 2026-12-20}
+  - {id: esvsb-1tim-heading, what: "ESVSB heading over 1 Tim 1:12-17", tool: study_note, args: {book: 1Tim, chapter: 1, verse: 12, work_id: esv-study-bible}, expect_contains: "Paul: An Example of the Effect of the True Gospel", checked: 2026-12-20}
+  - {id: nivbt-1tim1-16, what: "NIVBTSB quotation at 1 Tim 1:16", tool: study_note, args: {book: 1Tim, chapter: 1, verse: 16, work_id: niv-biblical-theology-study-bible}, expect_contains: "If Paul could be saved, anyone could.", checked: 2026-12-20}
+  - {id: nivcb-rom11-graft, what: "NIVCBSB: wild shoots grafted onto an unproductive domestic tree, 'contrary to nature'", tool: study_note, args: {book: Rom, chapter: 11, verse: 17, work_id: niv-cultural-backgrounds-study-bible}, expect_contains: "Sometimes shoots from a wild olive tree would be grafted onto a domestic olive tree", checked: 2026-12-20}
+  - {id: esvsb-conversion-date, what: "ESVSB conversion c. AD 33-34", tool: study_note, args: {book: Acts, chapter: 9, verse: 1, work_id: esv-study-bible}, expect_contains: "a reasonable estimate is c. A.D. 33–34", checked: 2026-12-20}
+  - {id: 2tim4-6-esv, what: "ESV 2 Tim 4:6 time of departure", tool: study_verse, args: {book: 2Tim, chapter: 4, verse: 6, work_id: esv-study-bible}, expect_contains: "the time of my departure has come", checked: 2026-12-20}
+  - {id: 1tim1-13-esv, what: "ESV 1 Tim 1:13 former self", tool: study_verse, args: {book: 1Tim, chapter: 1, verse: 13, work_id: esv-study-bible}, expect_contains: "a blasphemer, persecutor, and insolent opponent", checked: 2026-12-20}
+  - {id: 2tim1-13-full-esv, what: "ESV 2 Tim 1:13 quoted in full clause", tool: study_verse, args: {book: 2Tim, chapter: 1, verse: 13, work_id: esv-study-bible}, expect_contains: "Follow the pattern of the sound words that you have heard from me", checked: 2026-12-20}
+  - {id: acts22-3-esv, what: "ESV Acts 22:3 Gamaliel", tool: study_verse, args: {book: Acts, chapter: 22, verse: 3, work_id: esv-study-bible}, expect_contains: "educated at the feet of Gamaliel", checked: 2026-12-20}
+  - {id: 1clem-5-paul, what: "1 Clement 5.5-7: Paul's martyrdom (μαρτυρήσας ἐπὶ τῶν ἡγουμένων), names neither Rome nor manner of death", tool: manual, args: {source: "$BIBLE_MEDIA_ROOT/reference/patristics/apostolic-fathers-greek/001-i_clement.txt 5.5-7; ANF 1 (anf01.txt) 'suffered martyrdom under the prefects'"}, checked: 2026-12-20}
+  - {id: eusebius-he-2-25-5, what: "Eusebius, Church History 2.25.5: 'Paul was beheaded in Rome itself' under Nero", tool: manual, args: {source: "$BIBLE_MEDIA_ROOT/reference/patristics/eusebius-npnf2-01-church-history.txt, Book II ch. XXV.5 (NPNF2 1)"}, checked: 2026-12-20}

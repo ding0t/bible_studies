@@ -5,7 +5,7 @@ description: "A public working list of study topics and research items still to 
 tags: ["backlog", "planning", "research", "development"]
 draft: false
 date_created: 2026-08-25
-date_modified: 2026-12-07
+date_modified: 2026-12-20
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -117,7 +117,7 @@ What the pop-ups (0.1 and 0.2) left undone.
 
 ### 0.7 Review the older studies
 
-About 70 hand-written studies are live, and 21 have had a review-bible-study pass since
+About 70 hand-written studies are live, and 29 have had a review-bible-study pass since
 2026-09-24 (The Rapture of the Church on 2026-09-28, Genealogy and Times on 2026-09-30,
 Melchizedek on 2026-10-02 after its rewrite, Six Days of History and A Thousand Years in Your
 Sight on 2026-10-20). Nearly every page lists `anthropic/claude-opus-5.5` in its provenance, but that
@@ -125,23 +125,14 @@ records the site-wide sweeps (pop-ups, Key Takeaways) rather than reviews. A rev
 is recorded as a dated `review_` block in the study's state file. Work through the list in batches
 of about four, and record each review in the state file.
 
-- **Priority 1: changed or published since 2026-09-24 with no review since.** Silent doctrinal or
-  chronology drift is the risk here.
-  - [The Olivet Discourse](../last-things/olivet-discourse.md): regrouped 2026-09-28. Last reviewed
-    2026-09-04.
-- **Priority 2: long, and never reviewed by any model.**
-  - [Bible Translations & Source Texts](../scripture/translations.md): the `source_profile` data was distilled from it,
-    so an error here reaches every study's choice of translation.
-  - [Ancient Texts and Manuscripts](../scripture/ancient-texts-manuscripts.md).
-  - [The Woman Who Touched the Fringe](../jesus/woman-with-the-issue-of-blood.md).
-  - [Paul](../biblical-figures/paul.md) and the ten short apostle pages.
-  - [Sin and Idolatry](../sin/idolatry.md): once a stub, now about 5,700 words, with no review
-    recorded.
-- **Priority 2b: published since 2026-10-10 with no review recorded in the state file** (checked
-  2026-12-02): [Saved as Through Fire](../salvation/saved-as-through-fire.md),
-  [What the Scripture Links Reveal](../scripture/what-the-links-reveal.md),
-  [What Literary Criticism Declares](../scripture/what-literary-criticism-declares.md) and
-  [First Take the Log Out](../christian-life/first-take-the-log-out.md).
+- **Reviewed 2026-12-20, fixes applied:** The Olivet Discourse, Bible Translations & Source Texts,
+  Ancient Texts and Manuscripts, The Woman Who Touched the Fringe, Paul, Sin and Idolatry, Saved as
+  Through Fire and First Take the Log Out. Each has `review_2026-12-20` and `applied_2026-12-20`
+  blocks in its state file. Bible Translations (about 6,900 words) and Ancient Texts (about 6,500)
+  are over the 4,000 budget and wait on a simplify-bible-study split.
+- **Still to review:** the ten short apostle pages,
+  [What the Scripture Links Reveal](../scripture/what-the-links-reveal.md) and
+  [What Literary Criticism Declares](../scripture/what-literary-criticism-declares.md).
 - **Priority 3: reviewed before 2026-09-24 and stable since.** The Way, The Trumpet Call of God,
   The Twelve, Assurance of Salvation and Three Days and Three Nights.
 

@@ -44,8 +44,8 @@ outline:
   - {section: "Why you cannot see your own log", says: "βλέπω vs κατανοέω; the same verb in James 1:23-24's mirror; hidden faults (Psalm 19:12); 'hypocrite' turns from 'them' (Matthew 6) to 'you' (7:5, the only singular in Matthew)."}
   - {section: "You are the man", says: "Nathan and David: a perfect eye for a stolen lamb, blind to Bathsheba and Uriah. Judah and Tamar. Romans 2:1: 'the very same things'. Inference marked: the speck you see best is often cut from your own beam."}
   - {section: "First, then", says: "Order, not prohibition: πρῶτον ... τότε (5:24; 7:5). Psalm 51:10-13 is the sequence lived. διαβλέπω: clear sight is what Jesus' touch gives (Mark 8:25). Eye surgery needs gentle hands (Galatians 6:1); the goal is to gain your brother (Matthew 18:15)."}
-  - {section: "When God hands you the gavel", says: "Added at the author's request 2026-11-15. What Scripture gives believers to judge now: sin inside the church (1 Corinthians 5:12; Matthew 18:15-17), disputes between brothers (1 Corinthians 6:1-5), teachers and spirits (1 John 4:1; 1 Thessalonians 5:21), fruit (Matthew 7:16; John 7:24). What it keeps for God: outsiders (1 Corinthians 5:13), the heart's purposes before the time (1 Corinthians 4:5), another master's servant (Romans 14:4). And later: the saints judge the world and angels (1 Corinthians 6:2-3; Daniel 7:22; Matthew 19:28; Revelation 20:4). Links: where-two-or-three-are-gathered, hurt-by-the-church, test-the-spirits, your-kingdom-come, judgment-seat-of-christ."}
-  - {section: "Authority, a lowly heart, and wisdom from above", says: "What makes the difference. Authority is given, never taken: Deuteronomy 1:17 'the judgment is God's'; 2 Chronicles 19:6; even the Son judges by given authority and seeking the Father's will (John 5:22, 27, 30); Revelation 20:4 κρίμα ἐδόθη. Heart: Corinth 'puffed up' (φυσιόω) when it should have mourned (1 Corinthians 5:2); gentleness and self-watch (Galatians 6:1; 2 Timothy 2:24-25); stricter judgment for teachers (James 3:1). Wisdom: Solomon 'a little child' asks for a discerning heart (1 Kings 3:7-9, 28); the Messiah judges not by sight, with the Spirit of wisdom (Isaiah 11:2-4); 1 Corinthians 6:5 'wise enough'; James 3:13-17, wisdom from above is ἀδιάκριτος (impartial, from the κρίνω family) and ἀνυπόκριτος (without hypocrisy), the word that answers 'You hypocrite' (Matthew 7:5)."}
+  - {section: "When God hands you the gavel", says: "Added at the author's request 2026-11-15. What Scripture gives believers to judge now: sin inside the church (1 Corinthians 5:12; Matthew 18:15-17), disputes between brothers (1 Corinthians 6:1-5), teachers and spirits (1 John 4:1; 1 Thessalonians 5:21), fruit (Matthew 7:16; John 7:24). What it keeps for God: outsiders (1 Corinthians 5:13), the heart's purposes before the time (1 Corinthians 4:5), another master's servant (Romans 14:4). And later: the saints judge the world and angels (1 Corinthians 6:2-3; Matthew 19:28; Revelation 20:4); Daniel 7:22 marked contested, ESV 'for' (vindication) vs LXX 'τὸ κρίμα ἔδωκεν ἁγίοις' (given to). Links: where-two-or-three-are-gathered, hurt-by-the-church, test-the-spirits, your-kingdom-come, judgment-seat-of-christ."}
+  - {section: "Authority, a lowly heart, and wisdom from above", says: "What makes the difference. Authority is given, never taken: Deuteronomy 1:17 'the judgment is God's'; 2 Chronicles 19:6; even the Son judges by given authority and seeking the Father's will (John 5:22, 27, 30); Revelation 20:4 κρίμα ἐδόθη. Heart: Corinth 'puffed up' (φυσιόω) when it should have mourned (1 Corinthians 5:2); gentleness and self-watch (Galatians 6:1; 2 Timothy 2:24-25); stricter judgment for teachers (James 3:1). Wisdom: Solomon 'a little child' asks for a discerning heart (1 Kings 3:7-9, 28); the Messiah judges not by sight, with the Spirit of wisdom (Isaiah 11:2-4); 1 Corinthians 6:5 'wise enough'; James 3:13-17, wisdom from above is ἀδιάκριτος (both senses given, 'impartial' and 'unwavering'; follows 'impartial' from James 2:4) and ἀνυπόκριτος (without hypocrisy), the word that answers 'You hypocrite' (Matthew 7:5)."}
   - {section: "What this shows about God", says: "God is Judge and Surgeon; Jesus bore the judgment; so you measure with mercy."}
   - {section: "Discussion questions", says: "Facet-labelled set."}
   - {section: "References & Recommended Reading", says: ""}
@@ -118,19 +118,63 @@ stages:
     done: true
     file: "docs/content/christian-life/first-take-the-log-out.md"
   review:
-    done: false
-    validated: false
+    done: true
+    validated: true
+    notes: "review-bible-study 2026-12-20; see review_2026-12-20."
+
+review_2026-12-20:
+  scope: >-
+    review-bible-study, all eight phases. Every ESV quotation (block and inline) re-queried from
+    study-notes.db (esv-study-bible) and compared verbatim; translation claims at Matthew 7:3
+    (ESV/NASB/LSB, BSB, KJV, CSB, NIV) re-queried; every word-study count re-run with
+    bible_concordance; NIV CBSB and ESVSB notes re-read; Brenton LXX for Genesis 8:11, 2 Kings 6:5,
+    Song 1:17, Daniel 7:22; siblings via cross_study_claims.py "Matthew 7" and "Luke 6";
+    review_gaps; alignment_ranking; strongs_suggest; statement of faith.
+  fixed:
+    - "Misquotation: Matthew 6:14 quoted as 'your heavenly Father will forgive you'; ESV has 'will also forgive you'."
+    - "Bare reference: '\"looks\" in 1:24' -> 'in James 1:24' (formatting.md, every reference names its book)."
+    - "Negative definition: 'The second does not threaten anyone who is truly in Christ; it warns the person ...' -> 'The second warns the person whose harshness shows they have never come to Him; over anyone truly in Christ, Romans 8:1 stands.'"
+  verified_clean:
+    - "All other ESV quotations verbatim, including the blocks (Matthew 7:3-5, 7:5; Luke 6:37-38; James 1:23-25; 2 Samuel 12:5-7; Galatians 6:1; John 5:30; Isaiah 11:2-4; James 3:17)."
+    - "Counts: κάρφος 6 NT + 1 LXX (Genesis 8:11) = 7; δοκός 6 NT, only Matthew 7:3-5 / Luke 6:41-42; διαβλέπω 3; ὑποκριτής 13 in Matthew, 7:5 the only singular; κατανοέω 14; κρίνω 115; ἀδιάκριτος once (James 3:17); τέκτων 2."
+    - "Translation table at Matthew 7:3 correct (ESV/NASB/LSB speck/log; BSB beam; KJV mote/beam, 'considerest not'; CSB splinter/beam of wood; NIV speck of sawdust/plank)."
+    - "'Judge not' is not bent past its context: Matthew 7:6, 7:16, John 7:24 and 1 Corinthians 5:12 are all quoted and the table of what believers are told to judge follows."
+  commentary_cross_check: "NLT Life Application Study Bible on Matthew 7:1 and 7:1-5 (not previously cited): confirms (not a blanket ban; false prophets 7:15-23; church discipline 1 Corinthians 5; God the final judge 1 Corinthians 4:3-5); also confirms the marked inference that the faults we see in others are often our own."
+  context_coverage: {genre: covered, occasion: covered, literary: covered, original_language: covered, cultural_vs_transcultural: "partial (covered after applied_2026-12-20)", principle_elsewhere: covered, statement_of_faith: "consistent (judgment seat for reward, Romans 8:1; premillennial reign)"}
+  siblings: >-
+    Agree: test-the-spirits.md (Judge not beside 7:15, links here), where-two-or-three-are-gathered.md
+    (7:5 before Matthew 18:15), hurt-by-the-church.md, judgment-seat-of-christ.md. Draft
+    salvation/the-unforgiving-servant.md uses Matthew 7:2 and James 2:13 the same way; not linked
+    (draft). No disagreement found.
+  for_the_author:
+    - "Daniel 7:22 is cited flat as the saints judging ('Daniel saw it'). Every modern version (ESV 'for', NASB/LSB/NIV/CSB/NKJV 'in favor of') reads vindication; the Greek (Brenton/Theodotion 'τὸ κρίμα ἔδωκεν ἁγίοις') and Revelation 20:4's 'κρίμα ἐδόθη αὐτοῖς' support 'given to'. Mark it contested with both cases, or lean on Matthew 19:28 and 1 Corinthians 6:2-3."
+    - "ἀδιάκριτος (James 3:17) glossed 'judging without favouritism'; the διακρίνω family in James also means 'doubting' (James 1:6) and 'made distinctions' (James 2:4), so 'unwavering' is a live reading. Consider marking it."
+    - "κατανοέω has no entry in docs/data/word-renderings.toml (alignment_ranking: 'differs 50% of 14'). The study says it follows 'look closely and consider'; propose an entry (other file, not edited)."
+    - "Cultural-vs-transcultural line is implicit (the beam image vs the principle); one sentence would make it explicit."
+    - "Discussion questions quote without '(…, ESV)' labels; this follows the corpus convention for question sets."
+  size: "4,519 counted words (validator Check 23) against the recorded budget of 5,000 (default 4,000); 6,220 words in all. Fixes add +1 net word. If the author wants 4,000: fork 'When Scripture tells you to judge' + 'Authority, a lowly heart, and wisdom from above' (~1,420 words) into its own study; tighten 'What English versions do with it' and 'The saints who will judge the world and angels' (the latter overlaps the-thousand-years.md)."
+
+applied_2026-12-20:
+  approved_by: "author, 2026-12-20 (apply the review's recommendations)"
+  changes:
+    - "Daniel 7:22: removed 'Daniel saw it: \"judgment was given for the saints ...\" (Daniel 7:22, ESV)' from The saints who will judge the world and angels; added a paragraph marking it contested. ESV 'for', NASB/LSB/NIV/CSB 'in favor of' (vindication); Aramaic לְ 'for' or 'to'; LXX τὸ κρίμα ἔδωκεν ἁγίοις ὑψίστου and Revelation 20:4 (given to). The point rests on Matthew 19:28 and 1 Corinthians 6:2-3."
+    - "ἀδιάκριτος (James 3:17): 'built from the κρίνω family: judging without favouritism' -> both senses. ESV/NIV/NASB 2020 'impartial', NKJV 'without partiality'; NASB 1995/CSB 'unwavering', LSB 'without doubting'. διακρίνω = 'doubts' (James 1:6), 'made distinctions ... judges' (James 2:4). Follows 'impartial' because James 2:4 uses the verb of judges; notes the other sense fits James 1:5-6."
+    - "Cultural vs transcultural: one sentence added at the end of A carpenter's joke (the timber-and-tools image is the setting's; 'deal with your own sin first' carries to every reader, Matthew 7:1-5). context_coverage.cultural_vs_transcultural now covered."
+    - "κατανοέω (G2657): no edit to docs/data/word-renderings.toml. The study renders it 'look closely and consider' (ESV 'notice' at Matthew 7:3; 'Consider' at Luke 12:24); reported to the author to record."
+    - "The Unforgiving Servant (draft): not linked; pending link recorded in open_questions."
+  not_changed: "bible_references left as is (James 1:6 and 2:4 are cited inline, not added) so commentary_index.py and section_index.py need no re-run."
 
 open_questions:
   - "Fork candidate: the old Jewish reading that David's 'fourfold' (2 Samuel 12:6) was paid in four sons. Not verified; left out of this study."
   - "τέκτων: carpenter or builder. Marked as likely background; the joke stands on the size contrast either way."
+  - "Pending link (2026-12-20): when salvation/the-unforgiving-servant.md is published, link it from 'What \"you will be judged\" means for a believer' (the unforgiving-servant bullet, Matthew 18:33-35), and add a back-link there on Matthew 7:2 and James 2:13. Draft now; linking a draft ships a 404 (validator Check 24)."
 resources_consulted:
   - {type: commentary, title: "ESV Study Bible", author: "Crossway", note: "Notes on Matthew 7:1-2, 7:1-12, 7:3-5, Luke 6:41-42. Confirmed: hyperbole; not all evaluation forbidden; Galatians 6:1. Contributed: the carpenter background marked 'may have'."}
   - {type: commentary, title: "NIV Cultural Backgrounds Study Bible", author: "Zondervan", note: "Matthew 7:3-5: the image would likely draw laughter; ancient eye surgery was delicate. Contributed the eye-surgery background."}
   - {type: commentary, title: "NIV Biblical Theology Study Bible", author: "Zondervan", note: "Matthew 7:1: κρίνω as condemn; 7:5 one who has dealt with his sin can and must help. Confirmed the reading."}
   - {type: other, title: "Mishnah Sotah 1:7; Babylonian Talmud Arakhin 16b", author: "Sefaria (William Davidson Edition; Torat Emet)", note: "Verified 2026-11-14 via Sefaria API."}
   - {type: other, title: "Irenaeus, Against Heresies 4.30.3", author: "ANF vol. 1", note: "Quotes Matthew 7:5 against accusers. Not used."}
-last_updated: "2026-11-15"
+last_updated: "2026-12-20"
 
 # Re-checkable with: uv run python verify_claims.py first-take-the-log-out --only-evidence
 evidence:
@@ -153,3 +197,23 @@ evidence:
   - {id: jn5-30-esv, what: "ESV John 5:30", tool: study_verse, args: {book: John, chapter: 5, verse: 30, work_id: esv-study-bible}, expect_contains: "As I hear, I judge, and my judgment is just", checked: 2026-11-15}
   - {id: rev20-4-esv, what: "ESV Revelation 20:4", tool: study_verse, args: {book: Rev, chapter: 20, verse: 4, work_id: esv-study-bible}, expect_contains: "those to whom the authority to judge was committed", checked: 2026-11-15}
   - {id: gal6-1-esv, what: "ESV Galatians 6:1 memory verse", tool: study_verse, args: {book: Gal, chapter: 6, verse: 1, work_id: esv-study-bible}, expect_contains: "restore him in a spirit of gentleness", checked: 2026-11-15}
+  - {id: mt6-14-esv, what: "ESV Matthew 6:14 'will also forgive you' (fixed 2026-12-20)", tool: study_verse, args: {book: Matt, chapter: 6, verse: 14, work_id: esv-study-bible}, expect_contains: "your heavenly Father will also forgive you", checked: 2026-12-20}
+  - {id: karphos-all, what: "κάρφος 7 in all: 6 NT + Genesis 8:11 LXX, the one Septuagint use", tool: bible_concordance, args: {strongs: G2595, count_only: true}, expect_contains: "\"count\": 7", checked: 2026-12-20}
+  - {id: kjv-mt7-3, what: "KJV Matthew 7:3 'mote', 'considerest not the beam'", tool: bible_verse, args: {book: Matt, chapter: 7, verse: 3, translation: kjv}, expect_contains: "considerest not the beam", checked: 2026-12-20}
+  - {id: bsb-mt7-3, what: "BSB Matthew 7:3 'beam'", tool: bible_verse, args: {book: Matt, chapter: 7, verse: 3, translation: berean-bsb}, expect_contains: "the beam in your own eye", checked: 2026-12-20}
+  - {id: csb-mt7-3, what: "CSB Matthew 7:3 'splinter' / 'beam of wood'", tool: study_verse, args: {book: Matt, chapter: 7, verse: 3, work_id: csb-ancient-faith-study-bible}, expect_contains: "beam of wood", checked: 2026-12-20}
+  - {id: niv-mt7-3, what: "NIV Matthew 7:3 'speck of sawdust' / 'plank'", tool: study_verse, args: {book: Matt, chapter: 7, verse: 3, work_id: niv-cultural-backgrounds-study-bible}, expect_contains: "speck of sawdust", checked: 2026-12-20}
+  - {id: nivcbsb-laughter, what: "NIV CBSB note Matthew 7:3-5 'would likely draw laughter—and provoke thought'; eye surgery", tool: study_note, args: {book: Matt, chapter: 7, verse: 3, work_id: niv-cultural-backgrounds-study-bible}, expect_contains: "would likely draw laughter", checked: 2026-12-20}
+  - {id: esvsb-carpenter, what: "ESVSB note Matthew 7:3-5 'may have drawn on his background as a carpenter'", tool: study_note, args: {book: Matt, chapter: 7, verse: 3, work_id: esv-study-bible}, expect_contains: "may have drawn on his background as a carpenter", checked: 2026-12-20}
+  - {id: dan7-22-lxx, what: "Greek Daniel 7:22 'τὸ κρίμα ἔδωκεν ἁγίοις' (Daniel 7:22 marked contested, applied 2026-12-20)", tool: bible_verse, args: {book: Dan, chapter: 7, verse: 22, translation: ebible-grcbrent}, expect_contains: "τὸ κρίμα ἔδωκεν ἁγίοις", checked: 2026-12-20}
+  - {id: hypokrites-mt7-5-singular, what: "Matthew 7:5 ὑποκριτά, vocative singular", tool: bible_verse, args: {book: Matt, chapter: 7, verse: 5, translation: macula-greek-sblgnt}, expect_contains: "ὑποκριτά", checked: 2026-12-20}
+  - {id: dan7-22-esv, what: "ESV Daniel 7:22 'judgment was given for the saints' (contested: vindication)", tool: study_verse, args: {book: Dan, chapter: 7, verse: 22, work_id: esv-study-bible}, expect_contains: "judgment was given for the saints of the Most High", checked: 2026-12-20}
+  - {id: dan7-22-lsb, what: "LSB Daniel 7:22 'in favor of the saints'", tool: study_verse, args: {book: Dan, chapter: 7, verse: 22, work_id: lsb-2021}, expect_contains: "judgment was given in favor of the saints", checked: 2026-12-20}
+  - {id: dan7-22-niv, what: "NIV Daniel 7:22 'in favor of'", tool: study_verse, args: {book: Dan, chapter: 7, verse: 22, work_id: niv-biblical-theology-study-bible}, expect_contains: "pronounced judgment in favor of", checked: 2026-12-20}
+  - {id: jas1-6-esv, what: "ESV James 1:6 'with no doubting', 'the one who doubts' (διακρίνω)", tool: study_verse, args: {book: Jas, chapter: 1, verse: 6, work_id: esv-study-bible}, expect_contains: "with no doubting, for the one who doubts is like a wave of the sea", checked: 2026-12-20}
+  - {id: jas2-4-esv, what: "ESV James 2:4 'made distinctions ... judges' (διακρίνω)", tool: study_verse, args: {book: Jas, chapter: 2, verse: 4, work_id: esv-study-bible}, expect_contains: "have you not then made distinctions among yourselves and become judges with evil thoughts?", checked: 2026-12-20}
+  - {id: jas3-17-nasb95, what: "NASB 1995 James 3:17 'unwavering'", tool: study_verse, args: {book: Jas, chapter: 3, verse: 17, work_id: nasb-1995}, expect_contains: "unwavering, without hypocrisy", checked: 2026-12-20}
+  - {id: jas3-17-csb, what: "CSB James 3:17 'unwavering'", tool: study_verse, args: {book: Jas, chapter: 3, verse: 17, work_id: csb-ancient-faith-study-bible}, expect_contains: "unwavering, without pretense", checked: 2026-12-20}
+  - {id: jas3-17-lsb, what: "LSB James 3:17 'without doubting'", tool: study_verse, args: {book: Jas, chapter: 3, verse: 17, work_id: lsb-2021}, expect_contains: "without doubting, without hypocrisy", checked: 2026-12-20}
+  - {id: jas3-17-nkjv, what: "NKJV James 3:17 'without partiality'", tool: study_verse, args: {book: Jas, chapter: 3, verse: 17, work_id: nkjv-cultural-backgrounds-study-bible}, expect_contains: "without partiality and without hypocrisy", checked: 2026-12-20}
+  - {id: jas3-17-nasb20, what: "NASB 2020 James 3:17 'impartial'", tool: study_verse, args: {book: Jas, chapter: 3, verse: 17, work_id: nasb-2020}, expect_contains: "impartial, free of hypocrisy", checked: 2026-12-20}

@@ -1,11 +1,13 @@
 ---
 title: "Ancient Texts and Manuscripts"
 category: "archaeology"
-description: "How Scripture compares to other ancient works on manuscript evidence, what textual criticism actually shows, and the record of a text that survived deliberate campaigns to destroy it -- with 24 corroborating artifacts."
+description: "How Scripture compares to other ancient works on manuscript evidence, what textual criticism actually shows, and the record of a text that survived deliberate campaigns to destroy it -- with 25 corroborating witnesses."
 tags: ["method/archaeology", "method/textual-criticism", "manuscripts", "inscriptions", "dead-sea-scrolls", "apologetics"]
+primary_passage: "Jeremiah 36:23-32"
+bible_references: ["Jeremiah 36:23-32", "Psalm 145:13", "Psalm 22:16", "Luke 22:19-20", "Revelation 13:18", "Isaiah 53:1-12", "Numbers 6:24-26", "2 Kings 3:4-5", "1 Kings 16:23-28", "2 Kings 8:7-15", "Isaiah 44:28", "Isaiah 45:1-4", "Ezra 1:1-4", "2 Chronicles 36:22-23", "2 Kings 24:10-17", "Jeremiah 34:7", "2 Kings 18:13-16", "2 Kings 19:35-36", "2 Kings 20:20", "2 Chronicles 32:2-4", "2 Chronicles 32:30", "Joshua 10:1-5", "Judges 1:21", "2 Samuel 5:6-9", "Numbers 22:5", "Numbers 22:18", "Joshua 13:22", "Jeremiah 36:4", "Jeremiah 36:10", "John 18:31-38", "1 Corinthians 15:3-4", "John 1:1", "Matthew 27:2", "Luke 3:1", "1 Timothy 6:13", "Matthew 26:3", "John 11:49-50", "Galatians 1:19", "Acts 18:2", "Acts 20:7", "1 Corinthians 16:2", "Colossians 3:16", "Matthew 12:24", "John 19:14", "Psalm 119:89"]
 draft: false
 date_created: 2026-01-24
-date_modified: 2026-12-07
+date_modified: 2026-12-20
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -13,14 +15,14 @@ ai_provider_models:
   - anthropic/claude-sonnet-5
 ---
 
-# Ancient Texts, Manuscripts, and Inscriptions Validating Scripture
+# Ancient Texts, Manuscripts, and Inscriptions Bearing Witness to Scripture
 
 Sun Tzu wrote *The Art of War* around the fifth century BC. Until 1972, the earliest copy anyone had
 was a Song dynasty compilation from about AD 1080 — a gap of roughly sixteen centuries between the
 writing and the oldest surviving witness to it. Nobody treats that as a reason to doubt the book.
 
 The New Testament was written between roughly AD 50 and AD 95. A fragment of John's Gospel survives
-that was copied within about a generation of the ink drying on the original, and around 5,800 Greek
+that was probably copied within about a generation of the ink drying on the original, and around 5,800 Greek
 manuscripts of the New Testament survive in total. No other work from the ancient world is attested
 anything like this well — and none of them was actively hunted.
 
@@ -28,21 +30,40 @@ That is the double claim this study is about: Scripture is preserved far better 
 texts we accept without argument, *and* it was preserved through centuries of deliberate attempts to
 destroy it.
 
+## Study outline
+
+- [What the evidence shows](#what-the-evidence-shows). The six things the catalogue establishes.
+- [How the Bible compares to other ancient works](#how-the-bible-compares-to-other-ancient-works).
+  Copies and gaps for the New Testament, Sun Tzu, Homer, Tacitus and Shakespeare.
+- [Textual criticism: how we actually know](#textual-criticism-how-we-actually-know). What the
+  variants are, and four cases worked elsewhere on this site.
+- [Persecuted and preserved](#persecuted-and-preserved). Jehoiakim, Antiochus, Diocletian and the
+  English translators.
+- [The catalogue](#the-catalogue). A map of where each numbered text was found.
+- [Old Testament Texts and Inscriptions](#old-testament-texts-and-inscriptions). Entries 1-13:
+  scrolls, stelae, chronicles, letters and seals.
+- [New Testament Manuscripts and Inscriptions](#new-testament-manuscripts-and-inscriptions).
+  Entries 14-20: papyri, codices, the Pilate stone and the Caiaphas ossuary.
+- [Extra-Biblical Historical Sources](#extra-biblical-historical-sources). Entries 21-25:
+  Josephus, Tacitus, Pliny, Suetonius and the Talmud.
+- [Conclusion](#conclusion). What the entries amount to.
+- [Further reading on this site](#further-reading-on-this-site). Related pages.
+
 ## What the evidence shows
 
-The catalogue below runs to twenty-four artifacts. Six things come out of it:
+The catalogue below runs to twenty-five entries. Six things come out of it:
 
 1. **Textual reliability.** Manuscripts show the biblical text transmitted accurately across centuries.
 2. **Historical accuracy.** Extra-biblical sources corroborate biblical accounts — including hostile and neutral witnesses with no interest in helping.
-3. **Early dating.** Early papyri (P52, P46, P66) place the New Testament in the first and second centuries, not a later legendary period.
-4. **Widespread knowledge.** Multiple independent sources mention Christ, showing he registered on people who were not his followers.
+3. **Early dating.** Early papyri (P52, P46, P66) show the New Testament books being copied within a few generations of their writing.
+4. **Widespread knowledge.** Multiple independent sources mention Christ, showing He registered on people who were not His followers.
 5. **Prophetic fulfilment.** The Dead Sea Scrolls put messianic prophecies in writing demonstrably before Christ.
 6. **Historical figures.** Inscriptions confirm biblical kings, priests and officials — David, Hezekiah, Pilate, Caiaphas.
 
-The pattern holds across categories: the Dead Sea Scrolls validate Old Testament textual accuracy,
+The pattern holds across categories: the Dead Sea Scrolls show the Old Testament text copied accurately,
 early papyri establish New Testament dating, inscriptions confirm named individuals, and hostile
-sources such as Tacitus and the Talmud concede Jesus's existence while disputing everything else
-about him.
+sources take Jesus's existence and execution for granted while scorning His followers (Tacitus
+calls the faith "a most mischievous superstition"; Sanhedrin 43a calls Him a sorcerer).
 
 ## How the Bible compares to other ancient works
 
@@ -62,35 +83,35 @@ Two honest caveats, because this comparison is often pushed further than it will
 **The playing field isn't level, and that cuts both ways.** The New Testament was copied by a
 religious community with enormous motive and reach; Tacitus was copied by a handful of monks who
 found him useful. More copies is a real advantage for reconstructing a text, but it is partly a fact
-about Christianity's spread, not only about the text's quality.
+about Christianity's spread as well as about the text's quality.
 
-**Shakespeare is the interesting case, not the easy one.** He is four centuries old and was
+**Shakespeare is the interesting case.** He is four centuries old and was
 *printed* rather than hand-copied, and editors still argue over genuine textual cruxes — the quarto
 and folio texts of *Hamlet* and *King Lear* differ substantially, and famous lines rest on editorial
 emendation. If a printed English text from 1623 needs this kind of reconstruction, the discipline
-applied to Scripture is not special pleading. It is the ordinary work of establishing any old text,
+applied to Scripture is the ordinary work of establishing any old text,
 carried out on the best-attested one we have.
 
 ## Textual criticism: how we actually know
 
 Textual criticism is the discipline of comparing surviving manuscripts to recover what the original
-said. It is not a threat to Scripture's reliability; it is the method by which that reliability is
-demonstrated. Understanding how it works comes before trusting or dismissing its results.
+said. It is the method by which Scripture's reliability is demonstrated. Understanding how it works comes before trusting or dismissing its results.
 
-**The problem is an embarrassment of riches, not a shortage.** Because so many manuscripts survive,
+**The problem is an embarrassment of riches.** Because so many manuscripts survive,
 scholars catalogue several hundred thousand points of variation between them. That number sounds
 alarming until you see what it consists of. The overwhelming majority are spelling differences and
 word-order changes that make no difference in translation — Greek word order is flexible, so
 "Jesus loves Paul" and "Paul, Jesus loves" are the same sentence and count as a variant. A very
 small fraction are both meaningful and genuinely viable as the original reading.
 
-Even Bart Ehrman, the best-known popular sceptic on this subject, concedes the point in the appendix
-to *Misquoting Jesus*: "essential Christian beliefs are not affected by textual variants in the
+Even Bart Ehrman, the best-known popular sceptic on this subject, says in the appendix to
+*Misquoting Jesus* that his position "does not actually stand at odds with" his teacher Bruce
+Metzger's, "that essential Christian beliefs are not affected by textual variants in the
 manuscript tradition of the New Testament."
 
-**Fewer manuscripts would mean fewer known variants and less certainty, not more.** Tacitus has
+**Fewer manuscripts would mean fewer known variants and less certainty.** Tacitus has
 almost no variants recorded for *Annals* 1-6 — because there is only one manuscript to disagree
-with. Silence there is ignorance, not accuracy.
+with. Silence there records ignorance: no second copy exists to disagree.
 
 ### This site works these cases rather than asserting them
 
@@ -115,7 +136,7 @@ what the manuscript situation actually looks like up close.
 
 ## Persecuted and preserved
 
-What makes the survival remarkable is not merely age. It is that the text was repeatedly and
+What makes the survival remarkable, beyond its age, is that the text was repeatedly and
 deliberately targeted for destruction — and Scripture records the first attempt itself.
 
 **Jehoiakim burns Jeremiah's scroll (c. 604 BC).** The king of Judah has the prophet's scroll read
@@ -139,20 +160,21 @@ The burned scroll came back longer.
 
 **Antiochus IV Epiphanes (c. 167 BC).** In the Seleucid persecution that provoked the Maccabean
 revolt, copies of the Torah were torn up and burned, and possession of a scroll was made a capital
-offence. The Dead Sea Scrolls — hidden in caves by a community under pressure — are part of how the
-text came through that era, and they are the single most important witness to the accuracy of Old
+offence (1 Maccabees 1:56-57). Many of the Dead Sea Scrolls were copied in and after that era and hidden in caves around
+AD 68, as Rome put down the Jewish revolt; they are part of how the text came through, and they are the single most important witness to the accuracy of Old
 Testament transmission.
 
 **Diocletian's edict (AD 303).** The Great Persecution ordered Christian scriptures surrendered and
 burned across the empire. It was systematic, imperial, and specifically aimed at the books.
 Within a generation, Constantine was commissioning fifty copies of the scriptures for the churches
-of Constantinople — the codices Sinaiticus and Vaticanus in the catalogue below date from roughly
+of Constantinople (Eusebius, *Life of Constantine* 4.36) — the codices Sinaiticus and Vaticanus in the catalogue below date from roughly
 this period.
 
 **The translators (14th-16th centuries).** John Wycliffe's bones were exhumed and burned in 1428,
 decades after his death, for the offence of putting Scripture into English. William Tyndale was
 strangled and burned in 1536 for the same work. Within four years of Tyndale's execution, an English
-Bible drawing heavily on his translation was licensed by the same crown that killed him.
+Bible drawing heavily on his translation was licensed by Henry VIII, the king whose bishops had
+burned Tyndale's New Testaments.
 
 The pattern repeats: the text is attacked, and comes out the other side more widely copied than
 before. That is the claim the artifacts below are evidence for.
@@ -184,16 +206,16 @@ Rome, where it is kept, because where it was copied is unknown.
   - Fragments of all other OT books
   - Community rules and sectarian documents
 
-**Biblical Validation:**
+**What it shows:**
 - Confirms remarkable accuracy of Masoretic Text
 - Isaiah scroll is 1,000 years older than previously known manuscripts
 - Shows minimal textual variation over centuries
-- Validates prophecies written before Christ (Isaiah 53, Daniel's prophecies)
+- Shows Isaiah 53 and Daniel's prophecies were in writing before Christ
 
-**Key Scriptures Validated:**
+**Key Scriptures Attested:**
 - Isaiah 53:1-12 (Suffering Servant prophecy - written c. 700 BC, confirmed by DSS c. 125 BC)
-- Daniel 9:24-27 (70 Weeks prophecy)
-- Psalm 22 (Crucifixion psalm)
+- Daniel (eight copies from Qumran; none preserves Daniel 9:24-27, the 70 Weeks prophecy)
+- Psalm 22 (parts survive in 4QPs<sup>f</sup> (4Q88) and in a Psalms scroll from Nahal Hever, 5/6HevPs)
 - All major prophetic texts
 
 **Time Period:** Second Temple Judaism (516 BC - AD 70)
@@ -211,9 +233,9 @@ Rome, where it is kept, because where it was copied is unknown.
 
 **Contents:**
 - Two tiny silver scrolls, each carrying a form of the Priestly Blessing
-- Predates Dead Sea Scrolls by 400 years
+- Predates the oldest Dead Sea Scrolls by about 350 years
 
-**Biblical Validation:**
+**What it shows:**
 - The larger scroll carries Numbers 6:24-26 almost word for word; the smaller carries a shortened
   form of its second and third lines. Both add other titles for the LORD (NIV Cultural Backgrounds
   Study Bible, note on Numbers 6:24-26)
@@ -249,13 +271,13 @@ Rome, where it is kept, because where it was copied is unknown.
 - Mentions "House of David" (debated reading)
 - References Israelite towns and Yahweh
 
-**Biblical Validation:**
+**What it shows:**
 - Confirms 2 Kings 3:4-27 (Moabite rebellion)
-- Validates existence of King Omri and his dynasty
+- Names Omri king of Israel and "his son" who succeeded him
 - Corroborates biblical account from Moabite perspective
 
 **Scripture References:**
-- 2 Kings 3:4-5 - "Now Mesha king of Moab raised sheep, and he had to pay the king of Israel a tribute... But after Ahab died, the king of Moab rebelled against the king of Israel."
+- 2 Kings 3:4-5 - "Now Mesha king of Moab was a sheep breeder, and he had to deliver to the king of Israel 100,000 lambs and the wool of 100,000 rams. But when Ahab died, the king of Moab rebelled against the king of Israel." (ESV)
 - 1 Kings 16:23-28 (Omri's reign, 885-874 BC)
 
 **Time Period:** Divided Kingdom (c. 840 BC)
@@ -272,12 +294,12 @@ Rome, where it is kept, because where it was copied is unknown.
 **Significance:** First archaeological evidence of King David outside the Bible
 
 **Contents:**
-- Aramaic inscription by Hazael, king of Damascus
+- Aramaic inscription of a king of Damascus, most likely Hazael (his name does not survive on the fragments)
 - Contains phrase "House of David" (<span dir="rtl">בית דוד</span> - *beit david*)
 - Describes victory over kings of Israel and Judah
 
-**Biblical Validation:**
-- Proves David was a historical figure
+**What it shows:**
+- Names David's dynasty little more than a century after his death, as a house known abroad
 - Confirms Davidic dynasty
 - Corroborates conflicts between Israel and Aram
 
@@ -304,15 +326,15 @@ Rome, where it is kept, because where it was copied is unknown.
 - Declares policy of returning displaced peoples to homelands
 - Allows restoration of temples and religious practices
 
-**Biblical Validation:**
+**What it shows:**
 - Confirms Ezra 1:1-4 (Cyrus's decree allowing Jews to return)
-- Validates Persian policy mentioned in 2 Chronicles 36:22-23
+- Records the policy of return that 2 Chronicles 36:22-23 describes
 - Corroborates Isaiah's prophecy about Cyrus
 
 **Scripture References:**
-- Isaiah 44:28 - "who says of Cyrus, 'He is my shepherd and will accomplish all that I please; he will say of Jerusalem, "Let it be rebuilt," and of the temple, "Let its foundations be laid."'" (Written c. 700 BC, fulfilled 539 BC)
+- Isaiah 44:28 - "who says of Cyrus, 'He is my shepherd, and he shall fulfill all my purpose'; saying of Jerusalem, 'She shall be built,' and of the temple, 'Your foundation shall be laid.'" (ESV; written c. 700 BC, fulfilled 539 BC)
 - Isaiah 45:1-4 - God calls Cyrus by name before his birth
-- Ezra 1:1-4 - Cyrus's decree allowing Jewish return (539 BC)
+- Ezra 1:1-4 - Cyrus's decree allowing Jewish return (538 BC)
 - 2 Chronicles 36:22-23 - Parallel account
 
 **Time Period:** Persian period (539 BC)
@@ -331,19 +353,17 @@ Rome, where it is kept, because where it was copied is unknown.
 **Contents:**
 - Cuneiform tablets recording Babylonian history
 - Documents Nebuchadnezzar II's campaigns
-- Records fall of Jerusalem (597 BC and 586 BC)
+- Records the capture of Jerusalem in 597 BC; the surviving tablets break off after 594 BC, so the
+  fall of 586 BC is not among them
 - Chronicles fall of Nineveh (612 BC)
 
-**Biblical Validation:**
+**What it shows:**
 - Confirms 2 Kings 24:10-17 (597 BC siege)
-- Validates 2 Kings 25:1-21 (586 BC destruction)
-- Corroborates dates and events of Judah's fall
+- Corroborates the date of Jehoiachin's surrender
 - Confirms Nebuchadnezzar as historical figure
 
 **Scripture References:**
-- 2 Kings 24:10-12 - "Jehoiachin king of Judah...surrendered to him. It was the eighth year of the reign of the king of Babylon" (March 16, 597 BC)
-- 2 Kings 25:1-2 - "So in the ninth year of Zedekiah's reign, on the tenth day of the tenth month, Nebuchadnezzar...marched against Jerusalem" (588-586 BC)
-- Jeremiah 39:1-2 - Parallel account with precise dates
+- 2 Kings 24:12 - "and Jehoiachin the king of Judah gave himself up to the king of Babylon, himself and his mother and his servants and his officials and his palace officials. The king of Babylon took him prisoner in the eighth year of his reign" (ESV; the Chronicle dates it 2 Adar, 15/16 March 597 BC)
 - Nahum 1-3 (Prophecy against Nineveh, fulfilled 612 BC)
 
 **Time Period:** Neo-Babylonian Empire (626-539 BC)
@@ -361,18 +381,18 @@ Rome, where it is kept, because where it was copied is unknown.
 
 **Contents:**
 - 21 ostraca (pottery shards with ink inscriptions)
-- Letters from military commander to governor
-- References signal fires going out in nearby cities
+- Letters mostly from Hoshaiah, an officer at an outpost, to Yaush, his commander at Lachish
+- Letter 4 watches for the fire-signals of Lachish "because we cannot see Azekah"
 - Mentions "the prophet" (possibly Jeremiah)
 
-**Biblical Validation:**
+**What it shows:**
 - Confirms Jeremiah 34:7 (Lachish and Azekah last cities standing)
-- Validates historical setting of Jeremiah's ministry
+- Shows Judah's last months before the fall as Jeremiah describes them
 - Shows Hebrew script of that period
 - Demonstrates literacy in ancient Judah
 
 **Scripture References:**
-- Jeremiah 34:7 - "while the army of the king of Babylon was fighting against Jerusalem and the other cities of Judah that were still holding out—Lachish and Azekah. These were the only fortified cities left in Judah."
+- Jeremiah 34:7 - "when the army of the king of Babylon was fighting against Jerusalem and against all the cities of Judah that were left, Lachish and Azekah, for these were the only fortified cities of Judah that remained." (ESV)
 - 2 Kings 18:13-14 (Earlier Assyrian siege of Lachish, 701 BC)
 
 **Time Period:** Late First Temple period (588-586 BC)
@@ -395,15 +415,15 @@ Rome, where it is kept, because where it was copied is unknown.
 - Describes siege of Jerusalem: "I shut up Hezekiah like a bird in a cage"
 - Lists tribute received from Hezekiah
 
-**Biblical Validation:**
+**What it shows:**
 - Confirms 2 Kings 18-19 and Isaiah 36-37
-- Validates Hezekiah as historical king
+- Names Hezekiah of Judah from the Assyrian side
 - Notably DOES NOT claim capturing Jerusalem (confirming biblical account of deliverance)
 - Corroborates tribute payment (2 Kings 18:14-16)
 
 **Scripture References:**
 - 2 Kings 18:13-16 - Sennacherib invades Judah, Hezekiah pays tribute
-- 2 Kings 19:35-36 - "That night the angel of the LORD went out and put to death a hundred and eighty-five thousand in the Assyrian camp...So Sennacherib king of Assyria broke camp and withdrew"
+- 2 Kings 19:35-36 - "And that night the angel of the LORD went out and struck down 185,000 in the camp of the Assyrians. ... Then Sennacherib king of Assyria departed and went home and lived at Nineveh." (ESV)
 - Isaiah 37:36-37 - Parallel account
 
 **Time Period:** Neo-Assyrian Empire (701 BC)
@@ -421,7 +441,7 @@ Rome, where it is kept, because where it was copied is unknown.
 
 **Contents:**
 - Inscription carved into tunnel wall
-- Describes how two teams of workers dug from opposite ends and met in the middle
+- Describes how two teams of workers dug from opposite ends and broke through to each other
 - Written in ancient Hebrew script
 - Engineering achievement documented
 
@@ -430,8 +450,8 @@ Rome, where it is kept, because where it was copied is unknown.
 - 2 Chronicles 32:30 - Blocking Gihon spring and channeling water
 
 **Scripture References:**
-- 2 Chronicles 32:2-4 - "When Hezekiah saw that Sennacherib had come...he consulted with his officials and military staff about blocking off the water from the springs outside the city"
-- 2 Chronicles 32:30 - "He blocked the upper outlet of the Gihon spring and channeled the water down to the west side of the City of David"
+- 2 Chronicles 32:2-3 - "And when Hezekiah saw that Sennacherib had come and intended to fight against Jerusalem, he planned with his officers and his mighty men to stop the water of the springs that were outside the city" (ESV)
+- 2 Chronicles 32:30 - "This same Hezekiah closed the upper outlet of the waters of Gihon and directed them down to the west side of the city of David." (ESV)
 
 **Time Period:** Late First Temple period (c. 701 BC)
 
@@ -453,16 +473,17 @@ Rome, where it is kept, because where it was copied is unknown.
 - References Jerusalem and other biblical cities
 - Shows political situation in Canaan
 
-**Biblical Validation:**
-- Confirms existence of Jerusalem in pre-Israelite period
+**What it shows:**
+- Shows Jerusalem (Urusalim) ruled by its own Canaanite king, still outside Israel's hands, as
+  Judges 1:21 has it until David took it (2 Samuel 5:6-9)
 - Documents Canaanite city-states mentioned in Joshua
 - May reference Israelite conquest period
-- Validates biblical geography
+- Names cities the Bible names (Jerusalem, Lachish, Gezer)
 
 **Scripture References:**
 - Joshua 10:1-5 (Jerusalem allied with other Canaanite cities)
-- Joshua 10:3 - "So Adoni-Zedek king of Jerusalem appealed to Hoham king of Hebron, Piram king of Jarmuth, Japhia king of Lachish and Debir king of Eglon"
-- Judges 1:21 - "The Benjamites, however, did not drive out the Jebusites, who were living in Jerusalem"
+- Joshua 10:3 - "So Adoni-zedek king of Jerusalem sent to Hoham king of Hebron, to Piram king of Jarmuth, to Japhia king of Lachish, and to Debir king of Eglon" (ESV)
+- Judges 1:21 - "But the people of Benjamin did not drive out the Jebusites who lived in Jerusalem" (ESV)
 
 **Time Period:** Late Bronze Age (c. 1400-1300 BC)
 
@@ -483,14 +504,14 @@ Rome, where it is kept, because where it was copied is unknown.
 **Contents:**
 - Victory stele of Pharaoh Merneptah
 - Contains line: "Israel is laid waste; his seed is no more"
-- Refers to Israel as a people (not a place)
+- Writes Israel with the sign Egyptian scribes used for a people
 - Dated to 5th year of Merneptah's reign
 
-**Biblical Validation:**
+**What it shows:**
 - Confirms Israel existed as distinct people by 1208 BC
 - Places Israel in Canaan during Judges period
 - Earliest secular reference to Israel
-- Validates biblical chronology of conquest/settlement
+- Shows Israel settled in Canaan before c. 1208 BC, as the biblical chronology requires
 
 **Scripture References:**
 - Judges 3:12-30 (Oppression by Moab, c. 1200s BC)
@@ -511,13 +532,15 @@ identification)
 **Contents:**
 - Fragments of a text written in black and red ink on the white plaster of a wall, brought down by an
   earthquake; now in Amman
-- Its first line names "Balaam the son of Beor ... the man who was a seer of the gods" (as the *ESV
-  Study Bible* note on Numbers 22:1-6 quotes it)
+- Its first line, as the editors restore it, names "Balaam the son of Beor ... the man who was a seer
+  of the gods" (as the *ESV Study Bible* note on Numbers 22:1-6 quotes it). In that line most of
+  the name is restored ("[Ba]laam [son of Beo]r"); further down the same text "Balaam son of Beor"
+  survives whole.
 - The fragments are broken and pieced together into two main groups; their reading, their language
   (an early Aramaic or a local dialect of the region) and their exact date are debated. Estimates run
   from the ninth to the eighth century BC.
 
-**Biblical Validation:**
+**What it shows:**
 - Numbers names Balaam the same way, "Balaam son of Beor" (Numbers 22:5; 24:3; Deuteronomy 23:4;
   2 Peter 2:15), and calls him a diviner (Joshua 13:22).
 - Some centuries after Numbers, a scribe in the Jordan Valley, the region where Balaam blessed Israel,
@@ -554,14 +577,16 @@ Numbers 22-24.
 **Bulla of Baruch son of Neriah** (c. 587 BC)
 - Jeremiah's scribe
 - Inscription: "Belonging to Baruch, son of Neriah, the scribe"
-- Scripture: Jeremiah 36:4 - "So Jeremiah called Baruch son of Neriah, and while Jeremiah dictated all the words the LORD had spoken to him, Baruch wrote them on the scroll"
+- Bought on the antiquities market with no recorded findspot. Its authenticity is contested: Goren
+  and Arie (2014) argued it is a modern forgery; van der Veen, Deutsch and Barkay (2016) replied
+- Scripture: Jeremiah 36:4 - "Then Jeremiah called Baruch the son of Neriah, and Baruch wrote on a scroll at the dictation of Jeremiah all the words of the LORD that he had spoken to him." (ESV)
 
 **Bulla of Gemariah son of Shaphan** (c. 587 BC)
 - Royal official mentioned in Jeremiah
-- Scripture: Jeremiah 36:10 - "Baruch read to all the people...the words of Jeremiah from the scroll in the room of Gemariah son of Shaphan the secretary"
+- Scripture: Jeremiah 36:10 - "Then, in the hearing of all the people, Baruch read the words of Jeremiah from the scroll, in the house of the LORD, in the chamber of Gemariah the son of Shaphan the secretary" (ESV)
 
 **Bulla of King Hezekiah** (c. 727-698 BC)
-- Discovered 2015, published 2018
+- Excavated on the Ophel in the 2009 season; identified and published in 2015
 - Inscription: "Belonging to Hezekiah, [son of] Ahaz, king of Judah"
 - Features winged sun disk (Egyptian symbol) with *ankh* (life symbol)
 - Scripture: 2 Kings 18-20 (Hezekiah's reign)
@@ -589,14 +614,16 @@ Numbers 22-24.
 - Both sides of papyrus preserved
 - Greek text
 
-**Biblical Validation:**
-- Proves John's Gospel circulated widely by early 2nd century
-- Only 30-60 years after traditional date of composition
-- Demolishes late-dating theories
+**What it shows:**
+- Shows John's Gospel had reached Egypt by the time it was copied
+- Dated by handwriting alone, which is contested: most editors place it in the first half of the
+  second century, 30-60 years after John wrote; Brent Nongbri (2005) argues that comparable
+  hands run into the early third century
+- On the usual dating, tells against theories that put John's Gospel late in the second century
 - Confirms textual reliability
 
-**Scripture Text:**
-- John 18:37-38 - "'You are a king, then!' said Pilate. Jesus answered, 'You say that I am a king. In fact, the reason I was born and came into the world is to testify to the truth. Everyone on the side of truth listens to me.' 'What is truth?' retorted Pilate."
+**Scripture Text** (the passage the back of the fragment comes from; it preserves only parts of each line):
+- John 18:37-38 - "Then Pilate said to him, 'So you are a king?' Jesus answered, 'You say that I am a king. For this purpose I was born and for this purpose I have come into the world— to bear witness to the truth. Everyone who is of the truth listens to my voice.' Pilate said to him, 'What is truth?'" (ESV)
 
 **Time Period:** Early 2nd century AD
 
@@ -617,18 +644,16 @@ Numbers 22-24.
   - Romans 5:17-6:14, 8:15-15:9, 15:11-16:27
   - 1-2 Corinthians (nearly complete)
   - Ephesians, Galatians, Philippians, Colossians
-  - 1-2 Thessalonians, Hebrews
+  - Hebrews, and parts of 1 Thessalonians (2 Thessalonians stood on the lost final leaves)
 - Romans and Hebrews placed prominently
 
-**Biblical Validation:**
+**What it shows:**
 - Confirms Paul's letters as collected corpus by AD 200
 - Shows textual stability across centuries
-- Validates authenticity of Pauline epistles
-- Contains Romans 5:1 affirming justification by faith
+- Places Hebrews among Paul's letters, after Romans
 
 **Scripture Highlights:**
-- Romans 5:1 - "Therefore, since we have been justified through faith, we have peace with God through our Lord Jesus Christ"
-- 1 Corinthians 15:3-4 - "For what I received I passed on to you as of first importance: that Christ died for our sins according to the Scriptures, that he was buried, that he was raised on the third day"
+- 1 Corinthians 15:3-4 - "For I delivered to you as of first importance what I also received: that Christ died for our sins in accordance with the Scriptures, that he was buried, that he was raised on the third day in accordance with the Scriptures" (ESV)
 
 **Time Period:** Late 2nd / early 3rd century AD
 
@@ -644,18 +669,19 @@ Numbers 22-24.
 **Significance:** Early, nearly complete Gospel of John
 
 **Contents:**
-- Contains John 1:1-6:11, 6:35-14:26, 14:29-30, 15:2-26, 16:2-4, 16:6-7, fragments to chapter 21
-- 104 leaves
+- Contains John 1:1-6:11 and 6:35-14:26 nearly whole, then 14:29-30, 15:2-26, 16:2-4, 6-7 and
+  16:10-21:9 with growing gaps, and scraps of chapter 21
+- Made of 39 sheets folded into 78 leaves (156 pages)
 - Shows early Christian belief in Jesus' deity
 
-**Biblical Validation:**
-- Confirms John 1:1 "the Word was God" (not "a god")
-- Validates key Christological passages
+**What it shows:**
+- Carries John 1:1 as every later manuscript has it, *kai theos ēn ho logos*, "and the Word was God"
+- Carries the Gospel's Christological passages (John 1:1-18; 8:58)
 - Demonstrates textual reliability
 
 **Scripture Highlights:**
-- John 1:1 - "In the beginning was the Word, and the Word was with God, and the Word was God"
-- John 3:16 - "For God so loved the world that he gave his one and only Son"
+- John 1:1 - "In the beginning was the Word, and the Word was with God, and the Word was God." (ESV)
+- John 3:16 - "For God so loved the world, that he gave his only Son" (ESV)
 - John 20:31 - Purpose statement of John's Gospel
 
 **Time Period:** Late 2nd century AD
@@ -679,9 +705,9 @@ P52, P46, and P66 above are three of the 83 known New Testament manuscripts date
 - Entire NT in Greek
 - Large portions of OT (Septuagint)
 - Written in uncial script on vellum
-- 347 surviving leaves
+- About 400 surviving leaves, 347 of them in the British Library
 
-**Biblical Validation:**
+**What it shows:**
 - Complete witness to NT text
 - Confirms canonical books
 - Shows textual transmission
@@ -691,26 +717,27 @@ P52, P46, and P66 above are three of the 83 known New Testament manuscripts date
 
 ---
 
-#### 18. Codex Vaticanus (c. AD 300-325)
+#### 18. Codex Vaticanus (c. AD 300-350)
 
 ![A parchment page in three columns of Greek capitals, with a decorated headpiece and a note in the margin](../assets/img/archaeology/codex-vaticanus.jpg){ loading=lazy }
 *Codex Vaticanus at the end of 2 Thessalonians and the opening of Hebrews, Vatican Library. The note in the margin at Hebrews 1:3 is a later scribe's rebuke of one who had altered the text: "Fool and knave, leave the old reading, don't change it!" Image: [Vatican Library](https://commons.wikimedia.org/wiki/File:Codex_Vaticanus_B,_2Thess._3,11-18,_Hebr._1,1-2,2.jpg), public domain, via Wikimedia Commons.*
 
 **Location:** Vatican Library
-**Known Since:** At least 1475 in Vatican catalog
+**Known Since:** Listed in the Vatican Library's catalogue of 1481, probably already in that of 1475
 **Significance:** Oldest nearly complete Bible
 
 **Contents:**
-- Complete OT and NT (missing Hebrews 9:14-13:25, Pastoral epistles, Philemon, Revelation)
+- Most of the OT and NT. Lost: Genesis 1:1-46:28, Psalm 105:27-137:6 (Septuagint numbering) and
+  everything after Hebrews 9:14 (the rest of Hebrews, 1-2 Timothy, Titus, Philemon, Revelation)
 - Written on vellum
 - Exceptionally high quality text
 
-**Biblical Validation:**
+**What it shows:**
 - One of most important witnesses to biblical text
 - Shows remarkable consistency with other early manuscripts
 - Used in modern critical editions
 
-**Time Period:** Early 4th century AD
+**Time Period:** 4th century AD
 
 ---
 
@@ -723,23 +750,24 @@ P52, P46, and P66 above are three of the 83 known New Testament manuscripts date
 
 **Location:** Caesarea Maritima
 **Discovery Date:** 1961
-**Significance:** Only archaeological evidence of Pontius Pilate
+**Significance:** The only known inscription giving Pontius Pilate's name and title
 
 **Contents:**
-- Latin inscription reading "Pontius Pilatus, Prefect of Judea"
-- Part of dedication to Tiberius Caesar
+- Latin inscription reading "[Ponti]us Pilatus [praef]ectus Iuda[ea]e", "Pontius Pilate, prefect
+  of Judea" (the bracketed letters are restored)
+- Records the dedication of a *Tiberieum*, a building honouring the emperor Tiberius
 - Confirms Pilate's title and historical existence
 
-**Biblical Validation:**
+**What it shows:**
 - Confirms all four Gospel accounts of Pilate
-- Validates his title as "Prefect" (Latin: *praefectus*)
+- Gives his title as prefect (Latin *praefectus*)
 - Places him in correct location and time period
 
 **Scripture References:**
-- Matthew 27:2 - "They bound him, led him away and handed him over to Pilate the governor"
-- Luke 3:1 - "In the fifteenth year of the reign of Tiberius Caesar—when Pontius Pilate was governor of Judea" (AD 29)
+- Matthew 27:2 - "And they bound him and led him away and delivered him over to Pilate the governor." (ESV)
+- Luke 3:1 - "In the fifteenth year of the reign of Tiberius Caesar, Pontius Pilate being governor of Judea" (ESV; AD 29)
 - John 18:28-19:16 (Extended trial narrative before Pilate)
-- 1 Timothy 6:13 - "Christ Jesus, who while testifying before Pontius Pilate made the good confession"
+- 1 Timothy 6:13 - "Christ Jesus, who in his testimony before Pontius Pilate made the good confession" (ESV)
 
 **Time Period:** Roman period (AD 26-36, Pilate's tenure)
 
@@ -760,15 +788,15 @@ P52, P46, and P66 above are three of the 83 known New Testament manuscripts date
 - Contained bones of six individuals
 - Found in family tomb
 
-**Biblical Validation:**
+**What it shows:**
 - Confirms Caiaphas as historical figure
 - Matches time period of Jesus' ministry
-- Validates Gospel accounts of high priest
+- Names a Caiaphas family in Jerusalem in the Gospels' generation
 
 **Scripture References:**
-- Matthew 26:3 - "Then the chief priests and the elders of the people assembled in the palace of the high priest, whose name was Caiaphas"
+- Matthew 26:3 - "Then the chief priests and the elders of the people gathered in the palace of the high priest, whose name was Caiaphas" (ESV)
 - Matthew 26:57-68 - Jesus' trial before Caiaphas
-- John 11:49-50 - "Then one of them, named Caiaphas, who was high priest that year, spoke up, 'You know nothing at all! You do not realize that it is better for you that one man die for the people'"
+- John 11:49-50 - "But one of them, Caiaphas, who was high priest that year, said to them, 'You know nothing at all. Nor do you understand that it is better for you that one man should die for the people'" (ESV)
 - John 18:13-14 - Jesus taken to Caiaphas
 - Acts 4:6 - Mentions Caiaphas in early church period
 
@@ -782,30 +810,32 @@ P52, P46, and P66 above are three of the 83 known New Testament manuscripts date
 
 #### 21. Josephus' Antiquities (c. AD 93-94)
 **Author:** Flavius Josephus (Jewish historian)
-**Significance:** Contemporary historical account mentioning Jesus, John the Baptist, James
+**Significance:** First-century Jewish account mentioning Jesus, John the Baptist, James
 
 **Key Passages:**
 
 **Testimonium Flavianum (Antiquities 18.3.3):**
 "At this time there was a wise man called Jesus, and his conduct was good, and he was known to be virtuous. Many people among the Jews and the other nations became his disciples. Pilate condemned him to be crucified and to die. But those who had become his disciples did not abandon his discipleship. They reported that he had appeared to them three days after his crucifixion and that he was alive."
-(Reconstructed text removing likely Christian interpolations)
+(Shlomo Pines's 1971 translation of the tenth-century Arabic version preserved by Agapius of
+Hierapolis, which lacks the lines most scholars judge to be Christian additions to the Greek; the
+extant Greek reads differently)
 
 **James the Brother of Jesus (Antiquities 20.9.1):**
-"[Ananus] assembled the Sanhedrin of judges, and brought before them the brother of Jesus, who was called Christ, whose name was James, and some others; and when he had formed an accusation against them as breakers of the law, he delivered them to be stoned."
+"[Ananus] assembled the Sanhedrin of judges, and brought before them the brother of Jesus, who was called Christ, whose name was James, and some others; and when he had formed an accusation against them as breakers of the law, he delivered them to be stoned." (trans. William Whiston)
 
 **John the Baptist (Antiquities 18.5.2):**
 References John's baptism and execution by Herod Antipas
 
-**Biblical Validation:**
+**What it shows:**
 - Confirms Jesus as historical figure
-- Validates execution under Pilate
+- Records Jesus' execution under Pilate (in the Testimonium, whose wording is disputed)
 - Corroborates NT accounts of John the Baptist
 - Confirms James as Jesus' brother and leader in Jerusalem
 
 **Scripture References:**
 - Matthew 14:1-12 (John the Baptist's death)
 - Acts 12:17, 15:13, 21:18 (James as Jerusalem church leader)
-- Galatians 1:19 - "I saw none of the other apostles—only James, the Lord's brother"
+- Galatians 1:19 - "But I saw none of the other apostles except James the Lord's brother." (ESV)
 
 **Time Period:** Written AD 93-94, covering events of AD 30s
 
@@ -820,16 +850,17 @@ References John's baptism and execution by Herod Antipas
 **Significance:** Roman historical record of Christ and Christianity
 
 **Key Passage (Annals 15.44):**
-"Nero fastened the guilt and inflicted the most exquisite tortures on a class hated for their abominations, called Christians by the populace. Christus, from whom the name had its origin, suffered the extreme penalty during the reign of Tiberius at the hands of one of our procurators, Pontius Pilatus, and a most mischievous superstition, thus checked for the moment, again broke out not only in Judaea, the first source of the evil, but even in Rome."
+"Nero fastened the guilt and inflicted the most exquisite tortures on a class hated for their abominations, called Christians by the populace. Christus, from whom the name had its origin, suffered the extreme penalty during the reign of Tiberius at the hands of one of our procurators, Pontius Pilatus, and a most mischievous superstition, thus checked for the moment, again broke out not only in Judaea, the first source of the evil, but even in Rome." (trans. Alfred
+John Church and William Jackson Brodribb)
 
-**Biblical Validation:**
+**What it shows:**
 - Confirms Christ's execution under Pilate during Tiberius's reign
-- Validates rapid spread of Christianity
+- Records that the movement had reached Rome by AD 64
 - Corroborates persecution of Christians under Nero (AD 64)
 - Independent Roman confirmation of Gospel accounts
 
 **Scripture References:**
-- Luke 3:1 - "In the fifteenth year of the reign of Tiberius Caesar—when Pontius Pilate was governor of Judea"
+- Luke 3:1 - "In the fifteenth year of the reign of Tiberius Caesar, Pontius Pilate being governor of Judea" (ESV)
 - Acts 28:14-31 - Paul in Rome
 - 2 Timothy 4:16-17 - Paul's first Roman defense (possibly before Nero)
 
@@ -843,19 +874,21 @@ References John's baptism and execution by Herod Antipas
 **Significance:** Roman official documentation of Christian practices
 
 **Key Passage (Epistle 10.96):**
-"They were in the habit of meeting on a certain fixed day before it was light, when they sang in alternate verses a hymn to Christ, as to a god, and bound themselves by a solemn oath, not to any wicked deeds, but never to commit any fraud, theft or adultery, never to falsify their word, nor deny a trust when they should be called upon to deliver it up; after which it was their custom to separate, and then reassemble to partake of food—but food of an ordinary and innocent kind."
+"They were in the habit of meeting on a certain fixed day before it was light, when they sang in alternate verses a hymn to Christ, as to a god, and bound themselves by a solemn oath, not to any wicked deeds, but never to commit any fraud, theft or adultery, never to falsify their word, nor deny a trust when they should be called upon to deliver it up; after which it was their custom to separate, and then reassemble to partake of food—but food of an ordinary and innocent kind." (adapted from William Melmoth's translation, revised by
+F. C. T. Bosanquet, with the hymn and meal clauses rendered closer to the Latin)
 
-**Biblical Validation:**
-- Confirms early Christian worship of Jesus as God
+**What it shows:**
+- Records Christians singing "a hymn to Christ, as to a god" (*carmen Christo quasi deo*)
 - Describes early Christian ethical standards
-- References Sunday worship ("fixed day")
-- Mentions communion ("partake of food")
+- Records a meeting "on a certain fixed day"; Pliny does not name the day, which Acts 20:7
+  suggests was the first day of the week
+- Records that they reassembled "to partake of food", which may be the Lord's Supper or a shared meal
 - Documents geographical spread (Bithynia, modern Turkey)
 
 **Scripture References:**
-- Acts 20:7 - "On the first day of the week we came together to break bread"
-- 1 Corinthians 16:2 - Sunday worship pattern
-- Colossians 3:16 - "Sing psalms, hymns, and songs from the Spirit"
+- Acts 20:7 - "On the first day of the week, when we were gathered together to break bread" (ESV)
+- 1 Corinthians 16:2 - "On the first day of every week, each of you is to put something aside" (ESV)
+- Colossians 3:16 - "singing psalms and hymns and spiritual songs" (ESV)
 - Philippians 2:6-11 - Early hymn to Christ
 
 **Time Period:** c. AD 112
@@ -864,18 +897,19 @@ References John's baptism and execution by Herod Antipas
 
 #### 24. Suetonius' Lives of the Twelve Caesars (c. AD 121)
 **Author:** Gaius Suetonius Tranquillus (Roman historian)
-**Significance:** Roman documentation of Christ and Christian disturbances
+**Significance:** Roman record of disturbances among Rome's Jews "at the instigation of Chrestus",
+probably a garbled reference to Christ
 
 **Key Passage (Claudius 25.4):**
-"Since the Jews constantly made disturbances at the instigation of Chrestus, he [Claudius] expelled them from Rome."
+"Since the Jews constantly made disturbances at the instigation of Chrestus, he [Claudius] expelled them from Rome." (trans. J. C. Rolfe)
 
-**Biblical Validation:**
+**What it shows:**
 - Likely refers to Christ (Chrestus/Christus confusion was common)
 - Confirms Acts 18:2 (expulsion of Jews from Rome under Claudius)
 - Documents early Christian-Jewish tensions in Rome
 
 **Scripture Reference:**
-- Acts 18:2 - "There he met a Jew named Aquila, a native of Pontus, who had recently come from Italy with his wife Priscilla, because Claudius had ordered all Jews to leave Rome"
+- Acts 18:2 - "And he found a Jew named Aquila, a native of Pontus, recently come from Italy with his wife Priscilla, because Claudius had commanded all the Jews to leave Rome." (ESV)
 
 **Time Period:** Event c. AD 49, written c. AD 121
 
@@ -887,18 +921,18 @@ References John's baptism and execution by Herod Antipas
 
 **Key References:**
 - Sanhedrin 43a mentions execution of "Yeshu" (Jesus) on Passover eve
-- References to "that man" and his disciples
+- References to "that man" and His disciples
 - Accuses Jesus of sorcery and leading Israel astray
 
-**Biblical Validation:**
+**What it shows:**
 - Hostile Jewish sources confirm Jesus' existence
-- Acknowledge his miracles (though attributed to sorcery)
+- Call His deeds sorcery (Sanhedrin 43a), a charge that assumes there were deeds to explain
 - Confirm execution around Passover
 - Show Jesus was significant enough to warrant rabbinic response
 
 **Scripture References:**
-- Matthew 12:24 - Pharisees accuse Jesus: "It is only by Beelzebul, the prince of demons, that this fellow drives out demons"
-- John 19:14 - "It was the day of Preparation of the Passover"
+- Matthew 12:24 - Pharisees accuse Jesus: "It is only by Beelzebul, the prince of demons, that this man casts out demons." (ESV)
+- John 19:14 - "Now it was the day of Preparation of the Passover." (ESV)
 
 **Time Period:** Describes events of AD 30-33, written AD 200-500
 
@@ -906,7 +940,7 @@ References John's baptism and execution by Herod Antipas
 
 ## Conclusion
 
-The evidence set out at the top of this page is what these twenty-four artifacts amount to: a text
+The evidence set out at the top of this page is what these twenty-five entries amount to: a text
 attested earlier, more often, and across more independent lines of transmission than any comparable
 work from the ancient world, and one that survived deliberate campaigns to erase it.
 
@@ -925,4 +959,4 @@ substantially what its authors wrote is not.
 
 ---
 
-*"Your word, LORD, is eternal; it stands firm in the heavens" (Psalm 119:89). The ancient texts bear witness to the enduring truth of God's Word.*
+*"Forever, O LORD, your word is firmly fixed in the heavens" (Psalm 119:89, ESV). The ancient texts bear witness to the enduring truth of God's Word.*

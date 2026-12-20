@@ -6,7 +6,7 @@ tags: ["lang/hebrew", "lang/greek", "method/textual-criticism", "sources", "data
 draft: false
 bible_references: ["Genesis 1:1", "John 1:1"]
 date_created: 2026-09-05
-date_modified: 2026-10-09
+date_modified: 2026-12-20
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -47,7 +47,7 @@ A lemma attached to a single manuscript is a lemma for that manuscript's reading
 | **SBLGNT** — SBL Greek New Testament | Eclectic edition, 2010, compiled from earlier critical editions | **None** — Greek, in Greek. The default Greek in this site's database | **Eclectic: no single manuscript reads exactly this.** It is a reasoned synthesis of earlier critical editions, so the annotation describes an edition rather than any surviving copy |
 | **Brenton Septuagint** | Edition of an **ancient translation**, Vaticanus-based, 1851 | **Yes, twice** — the Septuagint renders Hebrew into Greek before Christ; Brenton then renders that into English alongside it | **A translation, so it witnesses its Hebrew source at one remove** — and translators interpret. Brenton follows Vaticanus, one Septuagint tradition among several that diverge |
 | **UHB / UGNT** | Derived texts — UHB from the WLC tradition, UGNT following the Bunning Heuristic Prototype | **None** in the texts themselves; the ULT aligned to them is an English translation | **UGNT is a heuristic text**, not a committee edition, and differs from SBLGNT in roughly one verse in six. Alignment data resolves against *it*, so check which Greek a wording came from |
-| **Dead Sea Scrolls** | Manuscripts — actual surviving copies, not an edition | **None** — Hebrew, in Hebrew | **Neither complete nor uniform.** 31.8% of words carry an editorial mark, so a bracketed reading is a modern reconstruction; and the scrolls are textually plural — some proto-Masoretic, some behind the Septuagint, some independent. "The scrolls read X" is usually "one scroll reads X" |
+| **Dead Sea Scrolls** | Manuscripts — actual surviving copies, not an edition | **None** — Hebrew, in Hebrew | **Neither complete nor uniform.** The editors' brackets mark 31.8% of words, 67% carry at least one reconstructed or uncertain letter, and a bracketed reading is a modern reconstruction; and the scrolls are textually plural — some proto-Masoretic, some behind the Septuagint, some independent. "The scrolls read X" is usually "one scroll reads X" |
 
 The pattern across that column is the honest limit of everything on this
 page: **annotation is only ever as good as the text it sits on, and none of these texts is neutral.**

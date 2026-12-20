@@ -8,7 +8,7 @@ draft: false
 primary_passage: "Matthew 7:1-5; Luke 6:37-42"
 bible_references: ["Matthew 5:1-4", "Matthew 5:23-24", "Matthew 6:2-16", "Matthew 6:22-23", "Matthew 7:6", "Matthew 7:15-23", "Matthew 13:55", "Matthew 18:15-18", "Matthew 18:33-35", "Matthew 19:28", "Matthew 23:24-26", "Mark 6:3", "Mark 8:22-26", "Luke 4:20", "Luke 6:20-49", "Luke 12:24", "John 5:22-30", "John 7:24", "Genesis 8:11", "Genesis 38:24-26", "Deuteronomy 1:16-17", "2 Samuel 11:1-27", "2 Samuel 12:1-13", "1 Kings 3:7-9", "1 Kings 3:28", "2 Kings 6:1-7", "2 Chronicles 19:6-7", "Psalm 19:12", "Psalm 51:1-13", "Psalm 139:23-24", "Song of Songs 1:17", "Isaiah 11:2-4", "Daniel 7:22", "Romans 2:1-4", "Romans 2:21", "Romans 8:1", "Romans 14:4", "Romans 14:10-13", "1 Corinthians 4:3-5", "1 Corinthians 5:1-13", "1 Corinthians 6:1-7", "1 Corinthians 11:31-32", "2 Corinthians 5:10", "2 Corinthians 5:21", "Galatians 6:1-4", "1 Thessalonians 5:21", "2 Timothy 2:24-26", "James 1:5", "James 1:22-25", "James 2:13", "James 3:1", "James 3:13-18", "James 4:11-12", "1 John 1:9", "1 John 4:1", "2 Peter 2:4", "Jude 1:6", "Revelation 20:4"]
 date_created: 2026-11-15
-date_modified: 2026-11-16
+date_modified: 2026-12-20
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -157,8 +157,8 @@ and the remedy is to be trained by the Teacher until you see as He sees.
 "For with the judgment you pronounce you will be judged, and with the measure you use it will be
 measured to you" (Matthew 7:2, ESV). Both verbs are passive, and the sermon names who acts. Your
 Father "who sees in secret will reward you" (Matthew 6:4, ESV; 6:6, 18), and "your heavenly Father
-will forgive you" (Matthew 6:14, ESV). The Judge of Matthew 7:2 is God. James says it outright:
-"There is only one lawgiver and judge, he who is able to save and to destroy. But who are you to
+will also forgive you" (Matthew 6:14, ESV). The Judge of Matthew 7:2 is God. James says it
+outright: "There is only one lawgiver and judge, he who is able to save and to destroy. But who are you to
 judge your neighbor?" (James 4:12, ESV).
 
 μέτρον (*metron*, G3358) is a measure, the container a merchant filled with grain. Jesus says God
@@ -192,8 +192,8 @@ This is where readers disagree, and the texts give reasons on both sides.
   at all. Matthew 7:21-23 describes people who said "Lord, Lord" and were never known by Him.
 
 The two readings agree that God is the Judge and that harshness toward a brother is serious. The
-second does not threaten anyone who is truly in Christ; it warns the person whose harshness shows
-they have never come to Him. [Forgive Us Our Debts](forgiveness.md) works through the debt God
+second warns the person whose harshness shows they have never come to Him; over anyone truly in
+Christ, Romans 8:1 stands. [Forgive Us Our Debts](forgiveness.md) works through the debt God
 cancels and why the forgiven forgive.
 
 ## A carpenter's joke
@@ -223,7 +223,9 @@ The people of Nazareth called Jesus "the carpenter" (Mark 6:3, ESV), τέκτω�
 builder in wood or stone, and "the carpenter's son" (Matthew 13:55, ESV). A builder knows what a
 roof beam weighs and what a splinter costs. That Jesus took the picture from the workshop is likely;
 the *ESV Study Bible* says He "may have" (note on Matthew 7:3-5). The joke works on size whether He
-did or not.
+did or not. The speck and the beam belong to a world of timber roofs and hand tools; the command
+inside the picture belongs to every reader: deal with your own sin first, then help your brother
+with his, because God judges you both (Matthew 7:1-5).
 
 ### The rabbis' splinter and beam
 
@@ -262,8 +264,8 @@ James uses the same verb for a man in front of a mirror:
 > like. 25 But the one who looks into the perfect law, the law of liberty, and perseveres, being no
 > hearer who forgets but a doer who acts, he will be blessed in his doing.
 
-"Looks intently" in James 1:23 and "looks" in 1:24 are κατανοέω. The ESV's three English verbs
-(notice, looks intently, looks) hide that Matthew and James use one word. James gives the cure for the
+"Looks intently" in James 1:23 and "looks" in James 1:24 are κατανοέω. The ESV's three English
+verbs (notice, looks intently, looks) hide that Matthew and James use one word. James gives the cure for the
 unnoticed log: keep looking into the word, and do what it shows you.
 
 A log cannot be found by the eye it is in. David knew it: "Who can discern his errors? Declare me
@@ -385,9 +387,7 @@ he went further: "Why not rather suffer wrong? Why not rather be defrauded?" (1 
 
 ### The saints who will judge the world and angels
 
-Paul's "Do you not know" assumes a teaching the church already had. Daniel saw it: "judgment was
-given for the saints of the Most High, and the time came when the saints possessed the kingdom"
-(Daniel 7:22, ESV). Jesus promised the Twelve, "in the new world, when the Son of Man will sit on his
+Paul's "Do you not know" assumes a teaching the church already had. Jesus promised the Twelve, "in the new world, when the Son of Man will sit on his
 glorious throne, you who have followed me will also sit on twelve thrones, judging the twelve tribes
 of Israel" (Matthew 19:28, ESV). John saw "thrones, and seated on them were those to whom the
 authority to judge was committed" (Revelation 20:4, ESV), and they "reigned with Christ for a
@@ -395,6 +395,14 @@ thousand years". This site reads that as Christ's reign on the earth after His r
 Come](../last-things/your-kingdom-come.md#not-yet-complete) sets out the case, and [The Thousand
 Years](../last-things/the-thousand-years.md#what-the-saints-do) lists every task Scripture gives the
 saints in that reign, marking which are stated and which inferred.
+
+Daniel 7:22 may be a third witness, and how to read it is contested. The ESV has "judgment was
+given for the saints of the Most High" (Daniel 7:22, ESV), and the NASB, LSB, NIV and CSB have "in
+favor of". On that reading God gives His verdict in the saints' favour, and they receive the
+kingdom. The Aramaic preposition <span dir="rtl">לְ</span> (*lə*) can mean "for" or "to". The
+Septuagint takes it as "to": τὸ κρίμα ἔδωκεν ἁγίοις ὑψίστου, "He gave judgment to the saints of the
+Most High". Revelation 20:4 then shows judgment given to saints seated on thrones. The promise
+itself rests on Matthew 19:28 and 1 Corinthians 6:2-3, which say it plainly.
 
 Paul does not say which angels. The fallen angels whom God is keeping "until the judgment" (2 Peter
 2:4, ESV; Jude 6) are the likeliest reading, and the text leaves it there.
@@ -473,8 +481,15 @@ James describes that wisdom, and its last two words answer Matthew 7:
 > 17 But the wisdom from above is first pure, then peaceable, gentle, open to reason, full of mercy
 > and good fruits, impartial and sincere.
 
-"Impartial" is ἀδιάκριτος (*adiakritos*, G87), built from the κρίνω family: judging without
-favouritism. James 3:17 is its only New Testament use. "Sincere" is ἀνυπόκριτος (*anypokritos*,
+"Impartial" is ἀδιάκριτος (*adiakritos*, G87), built from the κρίνω family, and James 3:17 is its
+only New Testament use. It has two senses. The ESV, NIV and NASB 2020 print "impartial" and the NKJV
+"without partiality": judging without favouritism. The NASB 1995 and CSB print "unwavering", and the
+LSB "without doubting". James uses the related verb διακρίνω (*diakrinō*, G1252) both ways: "the one
+who doubts is like a wave of the sea" (James 1:6, ESV), and "have you not then made distinctions
+among yourselves and become judges with evil thoughts?" (James 2:4, ESV). This study follows
+"impartial", because James 2:4 uses the verb of judges, and judging is this passage's subject. The
+other sense fits James too: God gives wisdom to the one who asks "with no doubting" (James 1:6, ESV),
+so the wisdom He gives is single-minded as well. "Sincere" is ἀνυπόκριτος (*anypokritos*,
 G505), literally "without hypocrisy". The wisdom God gives is judging with the log already out.
 
 And God gives it to anyone who asks: "If any of you lacks wisdom, let him ask God, who gives

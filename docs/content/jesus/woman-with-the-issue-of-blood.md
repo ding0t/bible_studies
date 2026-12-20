@@ -1,15 +1,15 @@
 ---
 title: "The Woman Who Touched the Fringe: Uncleanness Running Backwards"
 category: "theology"
-description: "Twelve years unclean, she touched Jesus in a crowd and the flow of defilement reversed — plus what Matthew and Luke saw that Mark did not: she grabbed the tassel God commanded Israel to wear"
+description: "Twelve years unclean, she touched Jesus in a crowd and the flow of defilement reversed — plus what Matthew and Luke saw that Mark did not: what she touched was most likely the tassel God commanded Israel to wear"
 tags: ["gospels", "mark", "matthew", "luke", "faith", "healing", "uncleanness", "messianic-prophecy", "method/word-study", "lang/greek", "lang/hebrew", "synoptics"]
 draft: false
 primary_passage: "Mark 5:25-34; Matthew 9:20-22; Luke 8:43-48"
-bible_references: ["Mark 5:21-43", "Matthew 9:18-26", "Luke 8:40-56", "Leviticus 15:19-30", "Leviticus 15:25-27", "Numbers 15:37-41", "Numbers 19:11-13", "Deuteronomy 22:12", "Malachi 4:2", "Zechariah 8:23", "Isaiah 53:4", "Matthew 8:17", "Matthew 23:5", "Mark 1:40-42", "Mark 6:56", "Mark 10:46-52", "Luke 1:78-79", "Haggai 2:11-13"]
+bible_references: ["Mark 5:21-43", "Matthew 9:18-26", "Luke 8:40-56", "Leviticus 15:19-30", "Leviticus 15:25-27", "Numbers 15:37-41", "Numbers 19:11-13", "Deuteronomy 22:12", "Malachi 4:2", "Zechariah 8:23", "Isaiah 53:4", "Matthew 8:17", "Matthew 14:36", "Matthew 23:5", "Numbers 5:2", "Mark 1:40-42", "Mark 6:56", "Mark 10:46-52", "Luke 1:78-79", "Haggai 2:11-13"]
 zadok_year: 3990
 gregorian_year: 32
 date_created: 2026-08-23
-date_modified: 2026-11-30
+date_modified: 2026-12-20
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -22,14 +22,14 @@ For twelve years this woman had been bleeding, and under the law of Moses that m
 Anyone who touched what she had touched became unclean, and had to wash and wait until evening.
 Twelve years of that meant no temple, no ordinary family life, and no touching anyone without
 passing the condition on. Then Jesus came through her town in a crowd, and she reached out from
-behind and took hold of His clothes.
+behind and touched His clothes.
 
 **Under that law, uncleanness travelled one way: out from her, onto whatever she touched. At that
 moment it ran backwards. Nothing unclean passed from her to Jesus; power passed from Jesus to her,
 and the bleeding stopped.** Mark tells it as a reversal of the purity rules. Matthew and Luke add one
-detail Mark leaves out, and it changes what her reach means: what she grabbed was the *fringe*,
-the tassel God had commanded every Israelite man to wear on the corners of his garment as a
-reminder to keep the whole law.
+detail Mark leaves out, and it changes what her reach means: what she touched was the *fringe*,
+most likely the tassel God had commanded the people of Israel to wear on the corners of their
+garments as a reminder to keep the whole law (Numbers 15:38-39).
 
 ## Key Takeaways
 
@@ -37,21 +37,22 @@ reminder to keep the whole law.
 
 ### Types & Prophecy
 
-**Type.** Israel wore tassels "that you may see it, and remember all Yahweh's commandments, and do
-them" (Numbers 15:39, WEB). The woman, disqualified by the law from touching anyone, takes hold of
-the law's own emblem on the one man who fulfilled the law perfectly. The woman's healing, and ours,
-comes by holding onto the only way we meet the righteous requirements of the law: the true fulfilment
-of the law, Jesus Christ. "For the law of the Spirit of life has set you free in Christ Jesus from
-the law of sin and death" (Romans 8:2, ESV).
+**Picture.** Israel wore tassels "that you may see it, and remember all Yahweh's commandments, and do
+them" (Numbers 15:39, WEB). The woman, disqualified by the law from touching anyone, reaches for
+the law's own emblem on the one man who fulfilled the law perfectly. That is an analogy, and it
+pictures the gospel: her healing, and ours, comes from the only one in whom the law's demands are
+met, Jesus Christ. God sent His own Son and "condemned sin in the flesh, in order that the
+righteous requirement of the law might be fulfilled in us" (Romans 8:3-4, ESV).
 
 **Prophecy.** Matthew states the prophetic frame for Jesus's healings himself, one chapter before
 this scene, with his standard fulfilment formula: the healings happened "that it might be fulfilled
 which was spoken through Isaiah the prophet, saying, 'He took our infirmities and bore our diseases'"
 (Matthew 8:17, WEB, citing Isaiah 53:4).
 
-**Not prophecy, though it is often taught as such: Malachi 4:2.** See
-[the Malachi question](#the-malachi-question-a-real-pun-and-an-overreach) below. The Hebrew wordplay
-is real; the fulfilment claim built on it is not one Scripture makes.
+**Echoes, often taught as prophecy: Malachi 4:2 and Zechariah 8:23.** See
+[Malachi and Zechariah](#malachi-and-zechariah-two-echoes-and-an-overreach) below. Malachi shares a
+Hebrew word with the tassel command and Zechariah shares the Gospels' Greek word, and Scripture
+leaves both as echoes: no biblical writer claims either as fulfilled here.
 
 ### Lessons about Jesus
 
@@ -95,7 +96,7 @@ is real; the fulfilment claim built on it is not one Scripture makes.
 ### Prayer
 
 Father, you gave a law that told your people what defilement is and how far it spreads, and you were
-right about all of it. Then your Son Jesus let an unclean woman take hold of His clothes, and what came
+right about all of it. Then your Son Jesus let an unclean woman touch His clothes, and what came
 back down her arm was healing. Nothing in us is too far gone to touch you, and nothing in us is
 strong enough to make you unclean. Teach us to stop hiding, and to come out and tell you the whole
 truth as she did. In Jesus' name. Amen.
@@ -142,14 +143,14 @@ in his characteristic sandwich pattern (a story opened, interrupted by a second 
 
 Mark uses this structure so the two halves comment on each other.
 Twelve years of illness meets a girl twelve years old. Both are hopeless by ordinary means. Both
-involve the two great sources of ritual defilement in the Torah: chronic discharge (Leviticus 15)
+involve two of the three conditions Numbers 5:2 puts outside the camp: chronic discharge (Leviticus 15)
 and contact with a corpse (Numbers 19:11-13). In both, Jesus makes contact and is not defiled.
 And the two people could hardly be further apart socially: a named official's daughter with a father
 who can petition Jesus publicly, and an unnamed, bankrupt, ceremonially untouchable woman who cannot
 ask at all.
 
-Access to Jesus does not run through
-standing.
+Access to Jesus is open to the person with
+no standing at all.
 
 ## What each Gospel actually says
 
@@ -168,7 +169,7 @@ preserve a specific Jewish detail that a reader of the Greek Old Testament would
 Mark knows the word: one chapter later the sick beg "that they might just touch the fringe of his
 garment" (Mark 6:56, WEB), κρασπέδου in the Greek.
 
-## The fringe: what she actually grabbed
+## The fringe: what she actually touched
 
 > ✝️ Numbers 15:38-39 (WEB)
 >
@@ -193,22 +194,26 @@ Greek:
 
 Matthew 9:20 and Luke 8:44 use the same word, κράσπεδον. So when those two Gospels say she
 touched the κράσπεδον of His ἱμάτιον, they are using the Greek Old Testament's own term for the
-commanded tassel, not a general word for a hem. The *NIV Cultural Backgrounds Study Bible* reaches
+commanded tassel, and the tassel is most likely what they mean. The word can also mean a garment's
+edge: the Septuagint uses it for <span dir="rtl">כָּנָף</span> itself at Deuteronomy 22:12 and
+Zechariah 8:23. The *NIV Cultural Backgrounds Study Bible* reaches
 the same conclusion independently, with a hedge: the phrase "may refer to Jesus'
 Jewish tassels," pointing the reader to the Septuagint of Numbers 15:38-39 and Deuteronomy 22:12.
 
-Jesus wore them, as an observant Jewish man would; He criticised only the practice of lengthening
+The command is to "the people of Israel" (Numbers 15:38, ESV); limiting it to men is later Jewish
+practice. Jesus wore them, as an observant Jewish man would; He criticised only the practice of lengthening
 them for display (Matthew 23:5). So the woman, whom the law had shut out, reached for the part of
 His clothing that existed to say *this man is bound to keep every commandment*. What came back
 was healing.
 
-## The Malachi question: a real pun, and an overreach
+## Malachi and Zechariah: two echoes and an overreach
 
 A widely taught claim runs like this: Malachi
 prophesied "healing in his wings," *kānāp̄* means both wing and garment-corner, and therefore the
-woman touching the tassel is the literal fulfilment of Malachi 4:2.
+woman touching the tassel is the literal fulfilment of Malachi 4:2. Two verses are in play, and each
+links to the scene through a different language.
 
-The wordplay is there:
+**The Hebrew link is Malachi.** The wordplay is there:
 
 > ✝️ Malachi 4:2 (WEB)
 >
@@ -216,39 +221,51 @@ The wordplay is there:
 > will go out and leap like calves of the stall.
 
 The Hebrew is <span dir="rtl">וּמַרְפֵּא בִּכְנָפֶיהָ</span> (*ū-marpēʾ bi-ḵnāp̄ehā*), "and healing
-in her wings"; the word is the same *kānāp̄*, H3671, as Numbers 15:38 (in Hebrew Bibles this verse is numbered
-Malachi 3:20). And the word is used unambiguously of a garment corner elsewhere in a messianic-era
-promise: "ten men from the nations of every tongue shall take hold of the *kānāp̄* of a Jew, saying,
-'Let us go with you, for we have heard that God is with you'" (Zechariah 8:23, my rendering of the
-Hebrew term; ESV has "robe," WEB "skirt"). Zechariah has Gentiles gripping the garment-corner of a
-Jew because God is with him, a near-picture of what this woman does.
+in her wings"; the word is the same *kānāp̄*, H3671, as the garment's corners in Numbers 15:38 (in
+Hebrew Bibles this verse is numbered Malachi 3:20). The link stops at the Hebrew. The Septuagint
+renders Malachi's wings πτέρυξιν (*pteryxin*), the word behind the πτερύγια, the "corners," of
+Numbers 15:38; the tassel word κράσπεδον, the one Matthew and Luke use, is absent.
 
-**But the fulfilment claim does not stand, for three reasons.**
+**The Greek link is Zechariah.** There the same Hebrew word is plainly a garment's corner, in a
+promise for the days to come: "ten men from the nations of every tongue shall take hold of the
+*kānāp̄* of a Jew, saying, 'Let us go with you, for we have heard that God is with you'"
+(Zechariah 8:23, ESV, with the Hebrew term in place of its "robe"; WEB has "skirt"). The Septuagint
+has τοῦ κρασπέδου ἀνδρὸς Ἰουδαίου, "the fringe of a Jewish man," the exact form of Matthew 9:20 and
+Luke 8:44. Gentiles reach for a Jew's garment because God is with him: a near-picture of this woman.
+The verb differs. Zechariah's men "take hold," <span dir="rtl">חָזַק</span> (*ḥāzaq*, H2388; the
+Septuagint's ἐπιλαμβάνομαι, *epilambanomai*), a firm grip; every Gospel account says she "touched"
+(ἅπτω). And Zechariah's seekers are the nations, where she is a daughter of Israel.
 
-1. **In Malachi the wings are the sun's, not a garment's.** The subject is "the sun of
-   righteousness," and *kānāp̄* there is the standard image of the sun's spreading rays. Commentators
-   read it that way with near-unanimity: the *NIV* and *NKJV Cultural Backgrounds Study Bibles* both
-   suggest the image derives from the winged sun disk common in ancient Near Eastern art, and the
-   *ESV Study Bible* reads it as sunrise dispelling gloom, pointing to Luke 1:78-79 for the New
-   Testament's own use of the sunrise image. None of the commentaries consulted connects Malachi 4:2
-   to this healing at all.
-2. **No Gospel writer makes the link.** Matthew is the evangelist
-   most given to saying "this happened to fulfil what the prophet spoke". He does it at Matthew 1:22, 2:15,
+**Neither verse is fulfilled in this scene, for three reasons.**
+
+1. **In Malachi the wings belong to the sun.** The subject is "the sun of
+   righteousness," and *kānāp̄* there is the standard image of the sun's spreading rays. All four
+   study Bibles consulted read it that way: the *NIV* and *NKJV Cultural Backgrounds Study Bibles*
+   suggest the image derives from the winged sun disk common in ancient Near Eastern art, the
+   *NIV Biblical Theology Study Bible* reads "sun of righteousness" as a solar title for Yahweh
+   (Psalm 84:11), and the *ESV Study Bible* reads it as sunrise dispelling gloom, pointing to
+   Luke 1:78-79 for the New Testament's own use of the sunrise image. None of the four connects
+   Malachi 4:2 to this healing.
+2. **No Gospel writer makes either link.** Matthew is the evangelist
+   most given to saying that an event happened to fulfil what a prophet spoke. He does it at Matthew 1:22, 2:15,
    2:17, 2:23, 4:14, 8:17, 12:17, 13:35, 21:4 and 27:9. He records the fringe detail at Matthew 9:20 and
-   attaches no formula to it.
+   attaches no formula to it, naming neither Malachi nor Zechariah.
 3. **Matthew supplies a different prophecy for the same subject.** At Matthew 8:17 he does what the
    popular reading wants him to do here: quotes Isaiah, by name, with a fulfilment formula, about
-   Jesus's healings: "He took our infirmities and bore our diseases" (Isaiah 53:4).
+   Jesus's healings: "He took our infirmities and bore our diseases" (Matthew 8:17, WEB, citing Isaiah 53:4).
 
-What survives: *kānāp̄* carries both senses; the
-Septuagint's κράσπεδον/πτερύγια rendering keeps both available in Greek; Matthew and Luke use that
-exact word; and a reader steeped in the Greek Old Testament could hear the resonance. That is an
-echo a first-century reader might catch. It is not a prediction being ticked off.
+What survives is two echoes of different strength. A reader of the Hebrew could hear Malachi: one
+word names the sun's wings and the garment's corners, though Malachi's subject is the sunrise. A
+reader of the Greek Old Testament could hear Zechariah: the same κράσπεδον, on a Jew the nations seek
+out, though the verb and the seekers differ. Each is a probable resonance for a first-century reader,
+and each rests on shared vocabulary alone, so it can illustrate the scene and should carry no
+doctrine.
 
 ## Word study
 
-- **κράσπεδον** (*kraspedon*, G2899, Louw-Nida domain 6.180) — "tassel, fringe." In Matthew 9:20 and
-  Luke 8:44; absent from Mark 5:27, though Mark uses it at 6:56 (as Matthew does at Matthew 14:36) for
+- **κράσπεδον** (*kraspedon*, G2899, Louw-Nida domain 6.180) — "tassel, fringe," and also a garment's
+  edge. In Matthew 9:20 and
+  Luke 8:44; absent from Mark 5:27, though Mark uses it at Mark 6:56 (as Matthew does at Matthew 14:36) for
   the sick who touch the fringe. Its Septuagint use at Numbers 15:38 for *tsitsit* is what ties
   the Gospel detail to the commandment.
 - **ἅπτω** (*haptō*, G680) — "touch." She touches (Mark 5:27), plans to touch (Mark 5:28), and Jesus asks who
@@ -265,14 +282,15 @@ echo a first-century reader might catch. It is not a prediction being ticked off
   Testament verb for salvation, which invites over-reading. MACULA's
   Louw-Nida tagging in this project's `bible-text.db` puts both occurrences in domain **23.136**,
   physical healing, the same domain as ἰάομαι (*iaomai*, G2390), the unambiguously physical healing verb
-  Mark uses two verses earlier at Mark 5:29. Physical healing is the controlling sense here. That said,
+  Mark uses between the two, at Mark 5:29. Physical healing is the controlling sense here. That said,
   the exact phrase "your faith has made you well" (ἡ πίστις σου σέσωκέν σε) recurs word for word at
   Mark 10:52 to blind Bartimaeus, so Mark is at least linking his faith-and-healing scenes
   deliberately, and the word's wider currency in the same Gospel (Mark 8:35; 10:26; 13:13) stays audible
   without the text making the larger claim outright.
 - **θυγάτηρ** (*thygatēr*, G2364) — "daughter." She is the only woman Jesus addresses individually
   with this word, in all three accounts of the scene (Mark 5:34; Matthew 9:22; Luke 8:48). Luke 23:28
-  has the plural, "Daughters of Jerusalem".
+  has the plural, "Daughters of Jerusalem". [Jesus and Women](jesus-and-women.md) sets this
+  scene among His other dealings with women.
 
 ## Theological principle
 
@@ -287,8 +305,9 @@ denied; what changes is which party is stronger at the point of contact.
   how long, which washing is required) was ceremonial law given to Israel under the old covenant,
   and is not binding on believers now. So is the tassel itself, commanded to Israel (Numbers 15:38)
   and nowhere laid on the church.
-- **Transcultural.** The Gospels teach, in more scenes than this one, that disqualification by sin, shame,
-  status or condition does not block a person's access to Christ, and that He is not diminished by
+- **Transcultural.** The Gospels teach, with the leper Jesus touched (Mark 1:40-42), the sinful woman at
+  the Pharisee's table (Luke 7:36-50) and blind Bartimaeus whom the crowd rebuked (Mark 10:46-52) as
+  well as this woman, that disqualification by sin, shame, status or condition does not block a person's access to Christ, and that He is not diminished by
   contact with what is unclean.
 - **A caution for reading.** A prophecy claim built on the *kānāp̄* pun persuades because the wordplay is
   real, yet no biblical writer makes it. A true observation about a word is not yet an argument about a text.
@@ -296,7 +315,7 @@ denied; what changes is which party is stronger at the point of contact.
 ## Discussion questions
 
 1. **The language.** Matthew 9:20 and Luke 8:44 say she touched the κράσπεδον (*kraspedon*) of His
-   garment, the word the Septuagint uses at Numbers 15:38 for the commanded tassel, צִיצִת
+   garment, the word the Septuagint uses at Numbers 15:38 for the commanded tassel, <span dir="rtl">צִיצִת</span>
    (*tsitsit*). What does a reader lose about her reach when a translation renders it "hem"?
 2. **The text in its context.** Mark tells the fullest version of this story and omits the fringe
    (Mark 5:27); Matthew and Luke compress the story and keep it (Matthew 9:20; Luke 8:44). What does
@@ -307,12 +326,12 @@ denied; what changes is which party is stronger at the point of contact.
 4. **Christ.** The bleeding stopped before Jesus turned or spoke (Mark 5:29), and then He stopped a
    crowd to find her and called her "Daughter" (Mark 5:34). Read against the twelve years of
    untouchability behind her, what is He giving her that the healing by itself did not?
-5. **The hard part.** The *kānāp̄* wordplay between Malachi 4:2, Zechariah 8:23 and Numbers 15:38 is
-   real, but no New Testament writer uses it, and Matthew records the fringe at 9:20 with no
-   fulfilment formula. How would you decide when a verbal link is a deliberate echo and when it is a
+5. **The hard part.** Malachi 4:2 shares a Hebrew word with Numbers 15:38 (*kānāp̄*), and the
+   Septuagint of Zechariah 8:23 shares a Greek word with Matthew 9:20 (κράσπεδον). No New Testament
+   writer cites either, and Matthew records the fringe with no fulfilment formula. How would you decide when a verbal link is a deliberate echo and when it is a
    coincidence of vocabulary?
 6. **Be transformed.** She "came in fear and trembling and fell down before him and told him the
-   whole truth" (Mark 5:33). What have you kept hidden from Jesus that you need to bring to Him in
+   whole truth" (Mark 5:33, ESV). What have you kept hidden from Jesus that you need to bring to Him in
    the same plain words?
 
 ## References & Recommended Reading

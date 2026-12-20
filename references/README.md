@@ -36,7 +36,7 @@ A fifth, `references/build/section_index.py`, fixes a real site bug rather than 
 | Fee & Stuart methodology, Stevens word-study method | Locally-synthesized into the skill files themselves | n/a | Already rewritten in our own words — cite the skill, not the source, for the *method*; don't reproduce the original PDFs' text |
 | TWOT word-study entries | `references/build/twot/twot_strongs_map.json` (committed) for id/lemma/gloss; full discussion prose is local-only, uncommitted OCR work | ids/glosses: open-ish (bare facts); prose: quotation-only | Cite the TWOT root number and gloss freely; quote a sentence of discussion with attribution, don't reproduce a whole entry |
 | Dispensational commentary (*The Bible Knowledge Commentary*, Walvoord & Zuck, eds., 2 vols) | `$BIBLE_MEDIA_ROOT/reference/The Bible Knowledge Commentary (2 Vols).epub` (external, local disk) — **raw EPUB only**, not in either database, so `query.py` and the MCP tools cannot see it | **quotation-only** | Quote a sentence or two with attribution, naming the contributor of the book (Revelation: John F. Walvoord). Profile in `sources.toml`: `bible-knowledge-commentary` |
-| Commercial study Bibles and translations (ESV Study Bible, both Cultural Backgrounds Study Bibles, NIV Biblical Theology, CSB Ancient Faith, NLT Life Application, NLT Christian Basics, NASB 1995/2020, **LSB 2021**, NA28 Greek NT) | `study-notes.db` (external, see above) | **quotation-only** | Quote a sentence or two with attribution in a study's References section; never reproduce a full note. Per-work caps differ and are recorded in the db's `works.license` column — **read that column, don't recall the number**. The LSB's is the strictest: 1,000 verses / 50% of the quoting work, no complete book |
+| Commercial study Bibles and translations (ESV Study Bible, both Cultural Backgrounds Study Bibles, NIV Biblical Theology, CSB Ancient Faith, NLT Life Application, NLT Christian Basics, NASB 1995/2020, **LSB 2021**, NA28 Greek NT) | `study-notes.db` (external, see above) | **quotation-only** | Quote a sentence or two with attribution in a study's References section; never reproduce a full note. Per-work caps differ and are recorded in the db's `works.license` column — **read that column, don't recall the number** (the NASB rows there are stale; see the permissions table below). The NIV's and NLT's are the strictest: 500 verses / 25% of the quoting work |
 
 Everything except "open" and "restricted-nc" in that table is **not committed to this repo**.
 
@@ -825,7 +825,10 @@ lookups — use this URI form and it works as an ordinary sandboxed read. The sa
 only. The `verses` table also holds each edition's full Bible text — including the **ESV**
 (`work_id='esv-study-bible'`), NIV, NKJV, CSB, NLT (`nlt-life-application-study-bible` /
 `nlt-christian-basics-bible`), and NASB (`nasb-1995` / `nasb-2020`), none of which are in
-`bible-text.db`. This is the place to verify an ESV quotation instead of trusting recall:
+`bible-text.db`. This is the place to verify an ESV quotation instead of trusting recall. The ESV here
+is the **2016 text**, and the site verifies every ESV quotation against it and stays on it until a
+2025 edition is on hand (the author's decision, 2026-12-20). The 2025 update changed 42 verses,
+Genesis 3:16 among them, so a quotation of one of those carries the 2016 wording:
 
 ```sql
 sqlite3 "file:$BIBLE_MEDIA_ROOT/local-only-build/study-notes.db?immutable=1" \
@@ -867,7 +870,8 @@ from memory — the numbers are easy to misremember and one of these is commonly
 | **NKJV** (Thomas Nelson) | **1,000** (printed) | 50% of a complete book *and* 50% of your work | Quotations must conform exactly to the NKJV text |
 | **NIV** (Zondervan/Biblica) | **500** | 25% of your work; never a complete book | Copyright notice required; separate easier terms for church bulletins |
 | **NLT** (Tyndale House) | **500** | 25% of your work; never a complete book | Copyright notice required on the copyright/title page; "NLT" initials alone suffice in nonsalable media (bulletins, newsletters) |
-| **NASB** (Lockman) | **none stated in this edition** | — | The epub's notice says quotation/reprint requests "must be directed to and approved in writing by The Lockman Foundation." Don't assume a threshold; check lockman.org |
+| **NASB** (Lockman) | **1,000** | 50% of your work; never a complete book; no more than 1,000 verses stored in an electronic retrieval system | From lockman.org's permission page (checked 2026-12-20); the epub's own notice states no threshold and says requests "must be directed to and approved in writing by The Lockman Foundation." The lockman.org terms govern |
+| **LSB** (Lockman) | **1,000** | 50% of your work; never a complete book; no more than 1,000 verses stored in an electronic retrieval system | From lsbible.org/permission-to-quote-the-lsb/ (2026-09-01, recorded in `works.license`); the same terms as the NASB |
 | **NA28 Greek** (Deutsche Bibelgesellschaft) | none stated | — | "Used by permission" to Crossway for that parallel edition; that grant isn't ours to inherit |
 
 **For this repo the binding constraint is the percentage, not the verse count.** No single study is
@@ -877,10 +881,10 @@ If a study is mostly quotation with a little commentary, that's the rule it trip
 the study is thin anyway. Note also the ESV's 50% is measured against *the work in which they are
 quoted*; whether that means one page or the whole site is not something this README can settle, so
 keep individual studies comfortably clear of it rather than relying on a favourable reading.
-**NASB is not covered by this reasoning at all** — there's no percentage or verse ceiling to stay
-clear of because there's no stated allowance in the first place; treat `nasb-1995`/`nasb-2020` as
-verify-only (checking a quotation you already have some other reason to trust) rather than a source
-to quote from directly the way ESV/CSB/NKJV/NIV/NLT can be.
+**The NASB is covered by the same reasoning**: Lockman's permission page allows 1,000 verses and
+50% of the work. It also caps electronic storage at 1,000 verses, which the full-text `nasb-1995`,
+`nasb-2020` and `lsb-2021` copies in `study-notes.db` exceed: they stay local-only verification
+copies, never redistributed and never committed.
 
 **Attribution is an obligation, not a courtesy.** ESV, CSB, NKJV, NIV and NLT all require a copyright
 notice where their text is quoted. Naming the translation inline — "(ESV)" after a quote, as
@@ -1059,6 +1063,6 @@ That doesn't mean these sources can't be *cited*. **They should be** — citing 
 - *How to Read the Bible for All Its Worth* (Fee & Stuart, 4th ed.) — the methodology behind the develop-bible-study skill. Source PDF + a full local markdown extraction live next to each other on the media volume, for personal reference only. The site's own public write-up of these principles, for readers rather than for the skill tooling, is [docs/content/scripture/how-to-read-the-bible.md](../docs/content/scripture/how-to-read-the-bible.md).
 - Gerald L. Stevens, "Word Study Guide — New Testament" (seminary course handout) — the methodology behind [word-study-method.md](../.claude/skills/develop-bible-study/word-study-method.md). Source PDF at `$BIBLE_MEDIA_ROOT/resources/NTWordStudyGuide.pdf`; the skill file is an original synthesis of the method, not a reproduction.
 - *ESV Study Bible* (Crossway, 2016), *NIV Cultural Backgrounds Study Bible* and *NKJV Cultural Backgrounds Study Bible* (Zondervan, ed. John H. Walton & Craig S. Keener), *NIV Biblical Theology Study Bible* (Zondervan), *CSB Ancient Faith Study Bible* (Holman), *NLT Life Application Study Bible, Third Edition* (Tyndale House, 2019) and *NLT Christian Basics Bible* (Tyndale House, ed. Mike Beaumont & Martin Manser, 2017) — all queryable via `study-notes.db` above.
-- *NASB 1995 Update* and *NASB 2020 Text Edition* (The Lockman Foundation) — verse text only, no notes; queryable via `study-notes.db` for verification, but see the permissions table above before quoting directly (no stated threshold, unlike the study Bibles listed here).
+- *NASB 1995 Update* and *NASB 2020 Text Edition* (The Lockman Foundation) — verse text only, no notes; queryable via `study-notes.db` for verification; see the permissions table above for Lockman's terms (1,000 verses, 50% of the work).
 - *The Bible Knowledge Commentary* (ed. John F. Walvoord & Roy B. Zuck, Victor Books, 1983-85) — the dispensational commentary; EPUB on the media volume's `reference/`, read raw (see the table above).
 - Any other commentary consulted for a study should be recorded per-study in that study's `resources_consulted` field *and* named in the study's own References section — not duplicated here.

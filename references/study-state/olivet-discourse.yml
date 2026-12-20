@@ -604,3 +604,179 @@ read_2026-09-26:
 
 site_position_2026-09-28: "Author decision: Matthew 24 has a near fulfilment in AD 70 (Rome; Luke 21:20-24 records it; Daniel 9:26 places it between the 69th and 70th weeks) that is also a type of the far one; the far fulfilment is Daniel's seventieth week, opening at Matt 24:4 (birth pains; cf. Rev 6 seals, written c. AD 95 as still future, Rev 4:1) with the abomination at 24:15 as midpoint. The abomination is a repeating pattern: Antiochus 167 BC (1 Macc 1:54), Rome AD 70, the man of lawlessness (2 Thess 2:4). Sources: ESV SB on Matt 24:15 (complete fulfilment in AD 70 and the Antichrist) and Luke 21:5-24 (type); BKC Barbieri on Matt 24:4-8 (first half of the week), Grassmick on Mark 13:14-23 ('near' foreshadowed 'far'), Martin on Luke 21:20-24 (times of the Gentiles 586 BC to the tribulation)."
 near_far_edit_2026-09-28: "Abomination section: 24:4-14 now read as the week's opening birth pains as well as marks of the age; Antiochus/Rome/final pattern; links to immediately-after, fig-tree and heaven-and-earth replace the (in preparation) pointers."
+
+# ---------------------------------------------------------------------------
+review_2026-12-20:
+  skill: review-bible-study
+  reviewer: anthropic/claude-opus-5.5
+  trigger: "Backlog of older studies; last review 2026-09-04. Looked for doctrinal/chronology drift since the 2026-09-28 near/far regrouping."
+  scope: >
+    Phase 1 all 60 ESV quotations re-queried (study-notes.db) by script; Phase 2 every study-note
+    quotation re-queried (ESV SB, NIV CBSB, NIV BTSB), Jubilees/2 Baruch against the scrollmapper raw
+    files, m. Sotah 9:15 against the Kulp cache; Phase 3 counts re-run (planao, odin, gregoreo,
+    episynago, parousia, hetoimos, mesonyktion) and the four-watches lemmas/LN codes; Phase 4 claims
+    extracted and checked; Phase 5 ESV SB Luke 21:5-24 and Mark 13:4-37 and NLT Mark 13:3-37;
+    Phase 6 review_gaps + cross_study_claims "Matthew 24"; statement-of-faith lines 249-255.
+    Josephus and Eusebius not re-fetched (2026-08-29 WebFetch stands; NIV CBSB itself cites Wars 4.433).
+  scripture_accuracy: >
+    All ESV wording verbatim. Matthew 24:23-26 block quote promotes the ESV's nested single quotes to
+    double (the outer speech mark is outside the block) -- accepted convention, not changed.
+  fixed:
+    - {severity: critical, phase: 4, old: "Clouds, universal visibility, mourning tribes, in that order.", new: "Clouds, universal visibility, mourning tribes: Revelation keeps all three of Matthew's, in reverse order.", why: "Matt 24:30 runs mourn -> see -> clouds; Rev 1:7 runs clouds -> see -> wail (checked in SBLGNT/ESV)."}
+    - {severity: critical, phase: 4, old: "Same author, same mountain, three times over: the discourse, the departure, and the promise of the return.", new: "Same mountain, three times over: the discourse (Matthew 24:3; Mark 13:3), the departure, and the promise of the return.", why: "Luke sets his discourse in the temple (Luke 21:5, 37-38; ESV SB note on Luke 21:5-24: 'The teaching of Jesus in the temple begun in 19:45 now concludes'); only Matthew and Mark put it on the mount."}
+    - {severity: critical, phase: 4, old: "The three accounts are one conversation recorded three times, with the same illustrations in the same order.", new: "... and the material they share runs in the same order.", why: "The study's own table shows Noah/taken-left, lightning, carcass and the thief absent from Mark and Luke; the shared material (deception, wars, earthquakes/famine, persecution, abomination/armies, flight, cosmic signs, Son of Man, fig tree, this generation, heaven and earth, watch) does run in one order."}
+    - {severity: moderate, phase: 4, old: "Hours, not years, separate the command from the failure.", new: "Two days separate the command from the failure (Matthew 26:2; Mark 14:1).", why: "chronology drift: the study itself says 'two days after hearing (Matthew 26:1-2; Mark 14:1)' and fig-tree-and-this-generation.md sets the discourse on Tuesday; heading 'tested that same night' -> 'tested in Gethsemane' (no inbound anchor) and 'obey it that same night' -> 'that night' for the same reason."}
+    - {severity: moderate, phase: 4, old: "Jesus had used that same verb, twice in one sentence, weeping over the city a day or two before:", new: "... lamenting over the city in the temple just before He left it (Matthew 24:1):", why: "Matt 23:37-39 runs straight into 24:1, the same scene; Matthew records no weeping (that is Luke 19:41, a different day)."}
+    - {severity: moderate, phase: 4, old: "and Luke had recorded the same prophecy in plainer terms days earlier, weeping as he approached the city", new: "and Luke records Him giving the same prophecy in plainer terms days earlier, weeping as He approached the city", why: "the sentence made Luke the one weeping and recording 'days earlier'."}
+    - {severity: minor, old: "Twice in Matthew:", new: "Two scenes in Matthew:", why: "episynago is three times in Matthew (23:37 x2, 24:31); 'twice' contradicted the preceding 'twice in one sentence'."}
+    - {severity: minor, old: "insolence will increase", new: "insolence (hutzpah) will increase", why: "m. Sotah 9:15 Kulp text carries the parenthesis; it had been dropped without an ellipsis."}
+    - {severity: minor, old: "(12:11)", new: "(Daniel 12:11)", why: "bare reference"}
+    - {severity: minor, old: "at 25:10", new: "at Matthew 25:10", why: "bare reference"}
+    - {severity: minor, old: "a settled disposition, not anxious watching for signs.", new: "a settled disposition, kept day by day.", why: "X, not Y"}
+    - {severity: minor, old: "the seventh-century Dome of the Rock, not Herod's temple;", new: "the seventh-century Dome of the Rock, built some six centuries after Herod's temple fell;", why: "X, not Y (AD 691 vs AD 70)"}
+    - {severity: minor, old: "*beware* (27.58) rather than ordinary seeing.", new: "*beware* (27.58), where Mark 13:2's βλέπεις is ordinary seeing (24.7).", why: "X rather than Y; LN 24.7 verified for 13:2"}
+    - {severity: minor, old: "found *doing the job*, not found looking out of a window.", new: "found *doing the job*.", why: "X, not Y with a straw foil"}
+    - {severity: minor, old: "The midnight watch is positional rather than verbal", new: "The midnight watch matches by position only", why: "X rather than Y"}
+    - {severity: minor, what: "28 lowercase he/him/his/himself for Jesus in the study's own prose (description, body, caption, heading 'The mountain He was sitting on', discussion questions) capitalised; quotations, the quoted NIV CBSB note and the Mark/man/master referents left lowercase. Heading slug unchanged."}
+  for_author:
+    - >
+      One conversation or two? Luke's discourse is in the temple (Luke 21:5, 21:37-38; ESV SB on Luke
+      21:5-24), Matthew's and Mark's on the Mount of Olives after leaving it. The study states "one
+      conversation recorded three times" flat and puts Luke in a table column as the same event. The
+      2026-08-29 open question raised this and was never closed. Either mark it as the usual
+      harmonisation (Luke compresses the setting) or say the settings differ.
+    - >
+      Key Takeaways (Types & Prophecy) says the seventieth week "remains unstarted, and the distress of
+      Matthew 24:15-28 sits inside it". Since 2026-09-28 the body (and immediately-after.md) put
+      24:4-14 in its final form inside the week too, with 24:15 its midpoint. Consistent but narrower;
+      the takeaway may want to say "Matthew 24:4-28".
+    - >
+      "tracks Isaiah's oracle against Babylon almost word for word (Isaiah 13:10)" holds for the sun and
+      moon (LXX Isa 13:10: skotisthesetai ... he selene ou dosei to phos autes); the falling stars and
+      shaken powers are Isaiah 34:4. Suggest adding Isaiah 34:4.
+    - >
+      Remaining antitheses kept under the narrow exception (reader arrives with the wrong version):
+      "whose the date is, not about what the Son is capable of knowing" (Christology, 2026-09-01
+      correction), "readiness is a record, not a posture", "not a date, and not really an argument. It
+      is a job", "the opposite of a timetable". ~4 in ~5,240 words, under the drift rate; author's call.
+    - >
+      References list still carries material forked out in 2026-09-26 and no longer cited in the body:
+      ESV SB notes on Mark 11:12-21 and Matt 24:36, NLT LASB on Mark 13:32, m. Rosh Hashanah 2:6-7, NIV
+      CBSB notes on 24:28/24:31/24:41, and MACULA data for parerchomai/kleptes/genea/paralambano/aphiemi.
+      Trim or keep as further reading.
+    - >
+      Josephus citation system is mixed: Wars 6.4.5 and 7.1.1 (Whiston sections) beside Wars 4.433
+      (Niese numbering; Whiston 4.7.5). Pick one.
+    - >
+      "the discourse and its test happen on the same hill, one at the top and one at the foot" -- Mark
+      13:3 says only "on the Mount of Olives opposite the temple"; "at the top" is unsourced.
+  siblings:
+    - "christian-life/when-love-grows-cold.md (published, primary on Matthew 24:9-13) is never linked from 'To the disciples, in the second person'. Suggest a one-line link."
+    - "last-things/end-of-the-age.md (published, primary on Matthew 24:3, synteleia) is never linked from 'The three questions'. Suggest a link."
+    - "No contradiction found with fig-tree-and-this-generation, immediately-after, one-taken-one-left, heaven-and-earth-will-pass-away, olivet-discourse-parables or the-day-no-one-knows."
+  statement_of_faith: "Consistent: literal seven-year tribulation = Daniel 9:27's week (lines 249-253), visible return (Acts 1:11, line 73); the study keeps the pretrib case in rapture.md and does not argue it from 24:40-41."
+  commentary_crosscheck: "CONFIRMS near/far: ESV SB Mark 13:4-37 (AD 70 'functions as a type'), ESV SB Luke 21:20 ('first fulfillment ... may also foreshadow'), NLT LASB Mark 13:3-37 ('near and distant events without putting them in chronological order'). COMPLICATES 'one conversation': ESV SB Luke 21:5-24 (temple setting)."
+  review_gaps: "119 gaps, none a quotation. Parallels unnamed: Luke 12:35-48 (faithful servant; belongs to the parables study), Matt 26:36-46/Luke 22:39-46 (Gethsemane parallels; the study stays with Mark deliberately), Luke 13:34-35 (lament parallel). None bears on the argument."
+  size: "5,241 words (validator Check 23) against word_budget 5200; about 5,220 before this review (already over), fixes net +21 words. Check 23 warns; author to raise the budget or trim."
+
+applied_2026-12-20:
+  skill: review-bible-study (applying review_2026-12-20; author approved all recommendations)
+  applier: anthropic/claude-opus-5.5
+  changes:
+    - {item: key-takeaway, old: "the distress of Matthew 24:15-28 sits inside it.", new: "the distress of Matthew 24:4-28 sits inside it.", why: "matches the body and immediately-after.md (24:4-14 opens the week)"}
+    - item: one-conversation-or-two
+      old: "The three accounts are one conversation recorded three times, and the material they share runs in the same order. What differs is what each writer's readers needed:"
+      new: "The three accounts most likely record one occasion, since the material they share runs in the same order. The settings differ, so this is contested: Matthew and Mark set it on the Mount of Olives (Matthew 24:3; Mark 13:3), and Luke in the temple, in the days when Jesus taught there by day and lodged on the Mount of Olives by night (Luke 21:5, 37-38). Each writer shaped the rest for his readers:"
+      also: "Study outline: 'and one conversation recorded by Matthew, Mark and Luke' -> 'and the conversation as Matthew, Mark and Luke record it'. Closes open question of 2026-08-29 as marked-contested."
+    - item: isaiah-34-4
+      old: "\"the sun will be darkened, and the moon will not give its light, and the stars will fall from heaven\" (Matthew 24:29) tracks Isaiah's oracle against Babylon almost word for word (Isaiah 13:10) and Joel's \"the sun shall be turned ...\" (Joel 2:31)"
+      new: "\"The sun will be darkened, and the moon will not give its light\" (Matthew 24:29, ESV) is Isaiah's oracle against Babylon almost word for word (Isaiah 13:10). \"The stars will fall from heaven\" answers Isaiah 34:4, \"All their host shall fall\" (ESV), where the Septuagint has \"all the stars shall fall\" (πάντα τὰ ἄστρα πεσεῖται). Joel has \"the sun shall be turned ...\" (Joel 2:31, ESV)"
+    - item: references-trim
+      what: "Removed (checked absent from the body): ESV SB notes on Mark 11:12-21 and Matthew 24:36; NLT LASB on Mark 13:32; m. Rosh Hashanah 2:6-7; NIV CBSB notes on 24:28, 24:31, 24:41; MACULA parerchomai, kleptes, genea, paralambano, aphiemi. Corrected to what the body cites: ESV SB notes now Matthew 24:15, 24:15-31, Mark 13:33-37, Luke 21:5-24, Matthew 26:36; MACULA list adds parousia, hetoimos, mesonyktion (counted in the body)."
+    - item: josephus-numbering
+      what: "Niese/Loeb section numbers throughout (Whiston translation): Wars 6.4.5 -> 6.250; Wars 7.1.1 -> 7.1-3; Wars 4.433 -> 4.433-435 (the flood is 4.433, the killing at the river 4.434-435). Verified on lexundria's sectioned Whiston text."
+    - item: josephus-quotation-referent
+      old: "\"gave orders that they should now demolish the entire city and temple,\" which was \"so thoroughly laid even with the ground ...\""
+      new: "\"gave orders that they should now demolish the entire city and temple,\" and the rest of the wall was \"so thoroughly laid even with the ground ...\""
+      why: "found while renumbering: War 7.3's subject is 'all the rest of the wall' (Whiston), after the towers and west wall spared in 7.1-2"
+    - {item: at-the-top, old: "the discourse and its test happen on the same hill, one at the top and one at the foot.", new: "the discourse and its test happen on the same hill.", why: "Mark 13:3 says only 'on the Mount of Olives opposite the temple'; the ESV SB note places Gethsemane 'on the Mount of Olives'"}
+    - item: links
+      what: "'love will cool' -> [love will cool](../christian-life/when-love-grows-cold.md) (To the disciples, Matthew 24:9-13); 'the end of the age turns out' -> '[the end of the age](end-of-the-age.md) turns out' (The three questions, Matthew 24:3). Both draft: false. Back-links already present in both siblings (when-love-grows-cold.md lines 127, 473; end-of-the-age.md lines 244, 408), so the siblings were not edited."
+    - item: discussion-questions
+      what: "Labels: Q1 Christ., Q2 The hard part., Q3 The text in its context., Q4 The text in its context.; Q5 added: **Be transformed.** The servant is blessed \"whom his master will find so doing when he comes\" (Matthew 24:46, ESV). What work has Jesus put in your hands this week that you want to be found doing?"
+  shortened:
+    - {old: "They were asking a question their own world had a standard answer to: a list. ... and the lists are strikingly consistent — see [What They Expected](...) for the texts.", new: "Their own world had a standard answer: a list. ... and the lists agree closely (see [What They Expected](...))."}
+    - {old: "That is how Matthew and Mark both build it, and it holds ... the distress that ends it, and the arrival no one will need pointing out.", new: "Matthew and Mark both build it so, and it holds ... the distress that ends it, and the arrival."}
+    - {old: "Jesus gives His disciples something to do about the future, and arithmetic is not on the list — stay awake (...), ... (Matthew 24:45-46). Every imperative is about conduct in the meantime.", new: "Every one is about conduct in the meantime: stay awake (...), ... (Matthew 24:45-46)."}
+    - {old: "The temple's fall He had already answered before they asked it — \"there will not be left here one stone upon another\" — and Luke records ...", new: "The temple's fall He had already answered before they asked it (Matthew 24:2), and Luke records ..."}
+    - {old: "and Matthew's account is correspondingly the one that runs on into chapter 25's parables.", new: "and Matthew's is the account that runs on into chapter 25's parables."}
+    - {old: "A flight out of the city has its own record. Eusebius reports that \"the people ...", new: "Eusebius records a flight out of the city: \"the people ..."}
+    - {old: "the list would have sounded entirely familiar to the four men listening.", new: "the four men listening would have known the list."}
+    - {old: "The metaphor does exactly the work Jesus needs. Labour pains are ...", new: "Labour pains are ..."}
+    - {old: "That is the epistemic position He puts His disciples in, and it is the opposite of a timetable.", new: "That is where He puts His disciples, and it is the opposite of a timetable."}
+    - {old: "Alongside Scripture, and clearly distinct from it, sits a body of **Jewish writing that is not Scripture** but tells ...", new: "Alongside Scripture sits **Jewish writing that is not Scripture** but tells ..."}
+    - {old: "Two details earn their place. *2 Baruch*'s order ...", new: "*2 Baruch*'s order ..."}
+    - {old: "(ESV). The disciples asked about the calendar and Jesus answered about their own coming suffering.", new: "(ESV).", why: "restated the paragraph's own conclusion"}
+    - {old: "Mark builds his whole account on this. βλέπετε (...) is Mark's structural spine", new: "βλέπετε (...) is Mark's structural spine"}
+    - {old: "Then the instructions, which are startlingly practical:", new: "Then the instructions:"}
+    - {old: "Each line is culturally loaded, and the *NIV Cultural Backgrounds Study Bible* unpacks them:", new: "The *NIV Cultural Backgrounds Study Bible* explains each line:"}
+    - {old: "(Exodus 22:27, ESV). It is the last possession the Torah guarantees a poor man. Jesus says leave it in the field.", new: "(Exodus 22:27, ESV). Jesus says leave it in the field.", why: "same fact stated in 'First-century furniture' and discussion question 3"}
+    - {old: "Jesus is speaking to first-century men in the furniture of their own world, and the substance", new: "Jesus speaks in the furniture of His hearers' world, and the substance"}
+    - {old: "Jesus draws the conclusion Himself. He follows this verse with Noah, with the two in the field, and then with the imperative", new: "Jesus follows this verse with Noah, the two in the field, and then the imperative"}
+    - {old: "rests on other texts entirely —", new: "rests on other texts —"}
+    - {old: "are worked through in a separate study, [One Taken, One Left](one-taken-one-left.md).", new: "are worked through in [One Taken, One Left](one-taken-one-left.md)."}
+    - {old: "Jesus lists them because the point is that any one of them will do; a doorkeeper does not get to pick which watch to be awake for.", new: "Jesus lists them because any one of them will do; a doorkeeper does not pick which watch to be awake for."}
+    - {old: "Then Mark does something with those four watches. Within a chapter, his own narrative walks through all four, in order — and at each one, the men who were told to stay awake do not.", new: "Within a chapter, Mark's own narrative walks through all four watches in order, and at each one the men told to stay awake do not."}
+    - {old: "Same men: Mark 13:3 named Peter, James, John and Andrew as the ones who asked the question, and Mark 14:33", new: "Same men: Mark 13:3 named Peter, James, John and Andrew, and Mark 14:33"}
+    - {old: "ready when the master arrived; those are treated in [The Parables of the Olivet Discourse](olivet-discourse-parables.md). Luke", new: "ready when the master arrived. Luke", why: "the same link stands at the end of 'What ready actually means'"}
+  size: "5,241 -> 5,187 words (validator Check 23, same counting rule) against word_budget 5200."
+
+evidence:
+  - {id: matt24-3-esv, what: "three-part question", tool: study_verse, args: {book: Matt, chapter: 24, verse: 3, work_id: esv-study-bible}, expect_contains: "what will be the sign of your coming and of the end of the age?", checked: 2026-12-20}
+  - {id: matt24-8-esv, what: "beginning of the birth pains", tool: study_verse, args: {book: Matt, chapter: 24, verse: 8, work_id: esv-study-bible}, expect_contains: "these are but the beginning of the birth pains", checked: 2026-12-20}
+  - {id: mark13-32-esv, what: "Lessons about Jesus quotation", tool: study_verse, args: {book: Mark, chapter: 13, verse: 32, work_id: esv-study-bible}, expect_contains: "no one knows, not even the angels in heaven, nor the Son, but only the Father", checked: 2026-12-20}
+  - {id: mark13-37-esv, what: "memory verse", tool: study_verse, args: {book: Mark, chapter: 13, verse: 37, work_id: esv-study-bible}, expect_contains: "And what I say to you I say to all: Stay awake.", checked: 2026-12-20}
+  - {id: matt24-35-esv, what: "memory verse", tool: study_verse, args: {book: Matt, chapter: 24, verse: 35, work_id: esv-study-bible}, expect_contains: "Heaven and earth will pass away, but my words will not pass away.", checked: 2026-12-20}
+  - {id: luke19-43-esv, what: "siege prophecy", tool: study_verse, args: {book: Luke, chapter: 19, verse: 43, work_id: esv-study-bible}, expect_contains: "set up a barricade around you and surround you and hem you in on every side", checked: 2026-12-20}
+  - {id: matt24-24-esv, what: "false christs block", tool: study_verse, args: {book: Matt, chapter: 24, verse: 24, work_id: esv-study-bible}, expect_contains: "so as to lead astray, if possible, even the elect", checked: 2026-12-20}
+  - {id: matt24-16-esv, what: "flight block", tool: study_verse, args: {book: Matt, chapter: 24, verse: 16, work_id: esv-study-bible}, expect_contains: "then let those who are in Judea flee to the mountains", checked: 2026-12-20}
+  - {id: exod22-27-esv, what: "cloak law", tool: study_verse, args: {book: Exod, chapter: 22, verse: 27, work_id: esv-study-bible}, expect_contains: "in what else shall he sleep?", checked: 2026-12-20}
+  - {id: matt23-37-esv, what: "hen gathers her brood", tool: study_verse, args: {book: Matt, chapter: 23, verse: 37, work_id: esv-study-bible}, expect_contains: "as a hen gathers her brood under her wings", checked: 2026-12-20}
+  - {id: zech14-4-esv, what: "feet on the Mount of Olives", tool: study_verse, args: {book: Zech, chapter: 14, verse: 4, work_id: esv-study-bible}, expect_contains: "day his feet shall stand on the Mount of Olives that lies before Jerusalem on the east", checked: 2026-12-20}
+  - {id: acts1-7-esv, what: "Father has fixed", tool: study_verse, args: {book: Acts, chapter: 1, verse: 7, work_id: esv-study-bible}, expect_contains: "times or seasons that the Father has fixed by his own authority", checked: 2026-12-20}
+  - {id: mark13-35-esv, what: "four watches", tool: study_verse, args: {book: Mark, chapter: 13, verse: 35, work_id: esv-study-bible}, expect_contains: "in the evening, or at midnight, or when the rooster crows, or in the morning", checked: 2026-12-20}
+  - {id: mark14-37-esv, what: "found them sleeping", tool: study_verse, args: {book: Mark, chapter: 14, verse: 37, work_id: esv-study-bible}, expect_contains: "And he came and found them sleeping", checked: 2026-12-20}
+  - {id: luke21-28-esv, what: "straighten up", tool: study_verse, args: {book: Luke, chapter: 21, verse: 28, work_id: esv-study-bible}, expect_contains: "straighten up and raise your heads, because your redemption is drawing near", checked: 2026-12-20}
+  - {id: rev1-7-esv, what: "Rev 1:7 order clouds-see-wail", tool: study_verse, args: {book: Rev, chapter: 1, verse: 7, work_id: esv-study-bible}, expect_contains: "he is coming with the clouds, and every eye will see him", checked: 2026-12-20}
+  - {id: matt24-30-esv, what: "Matt 24:30 order mourn-see-clouds", tool: study_verse, args: {book: Matt, chapter: 24, verse: 30, work_id: esv-study-bible}, expect_contains: "all the tribes of the earth will mourn, and they will see the Son of Man coming on the clouds of heaven", checked: 2026-12-20}
+  - {id: matt26-2-esv, what: "two days to Passover after the discourse", tool: study_verse, args: {book: Matt, chapter: 26, verse: 2, work_id: esv-study-bible}, expect_contains: "after two days the Passover is coming", checked: 2026-12-20}
+  - {id: esvsb-luke21-temple, what: "Luke's discourse is in the temple", tool: study_note, args: {book: Luke, chapter: 21, verse: 5, work_id: esv-study-bible}, expect_contains: "The teaching of Jesus in the temple begun in 19:45 now concludes", checked: 2026-12-20}
+  - {id: esvsb-luke21-type, what: "AD 70 a pattern or type", tool: study_note, args: {book: Luke, chapter: 21, verse: 20, work_id: esv-study-bible}, expect_contains: "a pattern or a", checked: 2026-12-20}
+  - {id: esvsb-matt24-15, what: "AD 70 and the Antichrist", tool: study_note, args: {book: Matt, chapter: 24, verse: 15, work_id: esv-study-bible}, expect_contains: "the image of the Antichrist being set up in the last days", checked: 2026-12-20}
+  - {id: esvsb-mark13-33, what: "on guard (vv. 5, 9, 23)", tool: study_note, args: {book: Mark, chapter: 13, verse: 33, work_id: esv-study-bible}, expect_contains: "Instead of speculating about the specific timing of end-time events, all disciples are to be vigilant", checked: 2026-12-20}
+  - {id: nivcb-matt24-6, what: "Jewish birth-pang lists", tool: study_note, args: {book: Matt, chapter: 24, verse: 6, work_id: niv-cultural-backgrounds-study-bible}, expect_contains: "with a single sign at his coming (v. 30)", checked: 2026-12-20}
+  - {id: nivcb-matt24-16, what: "flee to the mountains", tool: study_note, args: {book: Matt, chapter: 24, verse: 16, work_id: niv-cultural-backgrounds-study-bible}, expect_contains: "During invasions, people usually crowded", checked: 2026-12-20}
+  - {id: nivcb-matt24-20, what: "winter, Jordan, Wars 4.433", tool: study_note, args: {book: Matt, chapter: 24, verse: 20, work_id: niv-cultural-backgrounds-study-bible}, expect_contains: "Wars 4.433", checked: 2026-12-20}
+  - {id: nivbt-mark13-35, what: "Roman night watches", tool: study_note, args: {book: Mark, chapter: 13, verse: 35, work_id: niv-biblical-theology-study-bible}, expect_contains: "The four three-hour periods into which the Romans divided the night", checked: 2026-12-20}
+  - {id: planao-matt-8, what: "planao 8x in Matthew", tool: bible_concordance, args: {strongs: G4105, book: Matt, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "\"count\": 8", checked: 2026-12-20}
+  - {id: odin-nt-4, what: "odin 4x in the NT", tool: bible_concordance, args: {strongs: G5604, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "\"count\": 4", checked: 2026-12-20}
+  - {id: gregoreo-mark-6, what: "gregoreo 6x in Mark", tool: bible_concordance, args: {strongs: G1127, book: Mark, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "\"count\": 6", checked: 2026-12-20}
+  - {id: episynago-matt-3, what: "episynago 3x in Matthew (23:37 twice, 24:31)", tool: bible_concordance, args: {strongs: G1996, book: Matt, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "\"count\": 3", checked: 2026-12-20}
+  - {id: mesonyktion-mark-1, what: "mesonyktion once in Mark", tool: bible_concordance, args: {strongs: G3317, book: Mark, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "\"count\": 1", checked: 2026-12-20}
+  - {id: parousia-matt-4, what: "parousia 4x in Matthew", tool: bible_concordance, args: {strongs: G3952, book: Matt, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "\"count\": 4", checked: 2026-12-20}
+  - {id: parousia-mark-0, what: "parousia absent from Mark", tool: bible_concordance, args: {strongs: G3952, book: Mark, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "\"count\": 0", checked: 2026-12-20}
+  - {id: parousia-luke-0, what: "parousia absent from Luke", tool: bible_concordance, args: {strongs: G3952, book: Luke, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "\"count\": 0", checked: 2026-12-20}
+  - {id: isa34-4-esv, what: "falling stars: Isaiah 34:4", tool: study_verse, args: {book: Isa, chapter: 34, verse: 4, work_id: esv-study-bible}, expect_contains: "All their host shall fall, as leaves fall from the vine", checked: 2026-12-20}
+  - {id: isa34-4-lxx, what: "LXX Isaiah 34:4 all the stars shall fall", tool: bible_verse, args: {book: Isa, chapter: 34, verse: 4, translation: ebible-grcbrent}, expect_contains: "πάντα τὰ ἄστρα πεσεῖται", checked: 2026-12-20}
+  - {id: isa13-10-esv, what: "sun and moon: Isaiah 13:10", tool: study_verse, args: {book: Isa, chapter: 13, verse: 10, work_id: esv-study-bible}, expect_contains: "the moon will not shed its light", checked: 2026-12-20}
+  - {id: matt24-29-esv, what: "sun darkened, moon, stars fall", tool: study_verse, args: {book: Matt, chapter: 24, verse: 29, work_id: esv-study-bible}, expect_contains: "the sun will be darkened, and the moon will not give its light, and the stars will fall from heaven", checked: 2026-12-20}
+  - {id: joel2-31-esv, what: "Joel's sun and moon", tool: study_verse, args: {book: Joel, chapter: 2, verse: 31, work_id: esv-study-bible}, expect_contains: "The sun shall be turned to darkness, and the moon to blood, before the great and awesome day of the LORD comes.", checked: 2026-12-20}
+  - {id: luke21-5-esv, what: "Luke's setting: speaking of the temple", tool: study_verse, args: {book: Luke, chapter: 21, verse: 5, work_id: esv-study-bible}, expect_contains: "some were speaking of the temple", checked: 2026-12-20}
+  - {id: luke21-37-esv, what: "taught in the temple by day, lodged on Olivet by night", tool: study_verse, args: {book: Luke, chapter: 21, verse: 37, work_id: esv-study-bible}, expect_contains: "every day he was teaching in the temple, but at night he went out and lodged on the mount called Olivet", checked: 2026-12-20}
+  - {id: mark13-3-esv, what: "Mark's setting, no 'top' of the hill", tool: study_verse, args: {book: Mark, chapter: 13, verse: 3, work_id: esv-study-bible}, expect_contains: "as he sat on the Mount of Olives opposite the temple", checked: 2026-12-20}
+  - {id: matt24-46-esv, what: "discussion question 5", tool: study_verse, args: {book: Matt, chapter: 24, verse: 46, work_id: esv-study-bible}, expect_contains: "whom his master will find so doing when he comes", checked: 2026-12-20}
+  - {id: josephus-war-6-250, what: "temple burnt on 10 Lous is War 6.250", tool: web, args: {url: "https://lexundria.com/j_bj/6.250/wst"}, expect_contains: "tenth day of the month Lous", checked: 2026-12-20}
+  - {id: josephus-war-7-1, what: "demolition order is War 7.1", tool: web, args: {url: "https://lexundria.com/j_bj/7.1/wst"}, expect_contains: "demolish the entire city and temple", checked: 2026-12-20}
+  - {id: josephus-war-7-3, what: "'laid even with the ground' is War 7.3, of the rest of the wall", tool: web, args: {url: "https://lexundria.com/j_bj/7.3/wst"}, expect_contains: "so thoroughly laid even with the ground", checked: 2026-12-20}
+  - {id: josephus-war-4-433, what: "Jordan in flood is War 4.433", tool: web, args: {url: "https://lexundria.com/j_bj/4.433/wst"}, expect_contains: "augmented lately by rains", checked: 2026-12-20}
+  - {id: josephus-war-4-435, what: "the slaughter at the Jordan is War 4.435", tool: web, args: {url: "https://lexundria.com/j_bj/4.435/wst"}, expect_contains: "fifteen thousand of them were slain", checked: 2026-12-20}

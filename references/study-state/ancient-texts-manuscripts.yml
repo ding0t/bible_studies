@@ -1,0 +1,171 @@
+# Created 2026-12-20 at the page's first review (review-bible-study). The page was drafted before
+# state files existed, so no develop-bible-study phases are backfilled here.
+
+slug: "ancient-texts-manuscripts"
+title: "Ancient Texts and Manuscripts"
+status: published # scoping | exegesis | hermeneutics | cross-reference | drafting | review | published
+target_path: "docs/content/scripture/ancient-texts-manuscripts.md"
+
+primary_passage: "Jeremiah 36:23-32"
+supporting_passages: []
+sibling_studies:
+  - {slug: "early-new-testament-manuscripts", role: prose, use: link, note: "Linked. Dates Sinaiticus and Vaticanus both c. AD 350; Vaticanus here was c. 300-325 until this review."}
+  - {slug: "translations", role: prose, use: link, note: "Linked under Further reading."}
+  - {slug: "chronology-anchors", role: prose, use: link, note: "Dates Cyrus's decree 538 BC (row 15); this page said 539 until this review."}
+  - {slug: "prophecy-essentials", role: prose, use: link, note: "Works Psalm 22:16; linked."}
+genre: [topical]
+
+thesis: ""
+outline: []
+word_budget: 4000 # validator Check 23 reads this. Raise it only with a reason on the next line.
+word_budget_reason: ""
+
+stages:
+  scoping:
+    done: false
+    notes: "Not tracked; the page predates state files."
+  exegesis:
+    historical_context:
+      done: false
+      notes: ""
+    literary_context:
+      done: false
+      notes: ""
+    content_word_studies:
+      done: false
+      notes: ""
+      terms: []
+  hermeneutics:
+    cultural_vs_transcultural:
+      done: false
+      notes: ""
+    theological_principle:
+      done: false
+      notes: ""
+    application_draft:
+      done: false
+      notes: ""
+  cross_reference:
+    done: false
+    cross_refs: []
+    translations_compared: ["ESV", "NIV", "BSB"]
+    divergences_noted: ""
+  drafting:
+    done: true
+    file: "docs/content/scripture/ancient-texts-manuscripts.md"
+  review:
+    done: true
+    validated: true # npm run validate: no errors on this file (2026-12-20)
+
+prophecy_ledger: []
+open_questions: []
+resources_consulted:
+  - {type: other, title: "Wikipedia: Papyrus 46", author: "", note: "Romans 5:17 onward; 1 Thessalonians partial; 2 Thessalonians on lost leaves; 86 of 104 leaves"}
+  - {type: other, title: "Wikipedia: Papyrus 66", author: "", note: "39 sheets = 78 leaves / 156 pages; contents list; Bodmer Library"}
+  - {type: other, title: "Wikipedia: Codex Sinaiticus", author: "", note: "British Library 346 1/2 folios, Leipzig 43; c. 325-360"}
+  - {type: other, title: "Wikipedia: Codex Vaticanus", author: "", note: "Lacunae Genesis 1:1-46:28, Psalm 105:27-137:6 (LXX), after Hebrews 9:14; c. 300-350; catalogue 1475 (possibly), 1481 (certainly)"}
+  - {type: other, title: "Wikipedia: Pilate stone", author: "", note: "Latin text with restorations [PONTI]VS PILATVS [PRAEF]ECTVS IVDA[EA]E; Tiberieum"}
+  - {type: other, title: "Wikipedia: Deir Alla Inscription", author: "", note: "Combination I line 1 '[Ba]laam [son of Beo]r'; line 4 'Balaam, son of Beor' unbracketed"}
+  - {type: other, title: "Hebrew University / Israel MFA release, 2 Dec 2015", author: "", note: "Hezekiah bulla from the 2009 Ophel season, identified and published 2015"}
+  - {type: other, title: "Goren & Arie, BASOR 372 (2014); van der Veen, Deutsch & Barkay, Antiguo Oriente (2016)", author: "", note: "Berekhyahu (Baruch) bullae: forgery argued and rebutted; unprovenanced"}
+  - {type: other, title: "Whealey, on Pines's translation of Agapius", author: "", note: "The page's 'reconstructed' Testimonium is Pines's 1971 English of the Arabic version"}
+last_updated: "2026-12-20"
+
+review_2026-12-20:
+  scope: >-
+    First review (review-bible-study). Every Scripture quotation re-queried against study-notes.db
+    (ESV, 2016 text) and bible-text.db (BSB); the Ketef Hinnom and Deir Alla study-note citations
+    re-read; Dead Sea Scroll claims checked with bible_variants, bible_verse (dss-*) and dss_text;
+    manuscript dates, contents, leaf counts, discoveries and inscriptions checked against the holding
+    institutions' published data and standard references (see resources_consulted); internal links
+    and anchors confirmed; no linked page is a draft. review_gaps: the page has neither
+    primary_passage nor bible_references, so it is invisible to that check.
+  fixed:
+    - "Entry count: 'twenty-four artifacts' (description, intro, conclusion) -> twenty-five entries (numbered 1-25)."
+    - "31 Scripture quotations were NIV wording with no label (one, John 18:37-38, presented as P52's text); all replaced with verified ESV text and labelled; Psalm 119:89 closing line likewise."
+    - "P46 'Contains Romans 5:1' and its Romans 5:1 highlight removed: P46's Romans begins at 5:17, as the entry's own contents list says. '1-2 Thessalonians' -> parts of 1 Thessalonians (2 Thessalonians on the lost leaves)."
+    - "P66 '104 leaves' -> 39 sheets / 78 leaves (156 pages); contents list gained the omitted 16:10-21:9; 'Confirms John 1:1 ... (not \"a god\")' -> carries John 1:1 as every later manuscript does (a manuscript cannot settle a translation question)."
+    - "P52: 'Scripture Text' now says the fragment preserves only parts of each line of John 18:37-38 (same error class as 4Q2: a full text presented as what the witness reads)."
+    - "Deir Alla: 'Its first line names Balaam son of Beor' -> in line 1 the name is mostly the editors' restoration ([Ba]laam [son of Beo]r); it survives whole further down."
+    - "Pilate stone: restored letters shown ([Ponti]us, [praef]ectus); 'Only archaeological evidence' -> only known inscription giving his name and title; 'dedication to Tiberius Caesar' -> dedication of a Tiberieum."
+    - "Babylonian Chronicles: claimed to record the fall of Jerusalem in 586 BC; the series breaks off after 594 BC. Contents, validation bullets and the 2 Kings 25 / Jeremiah 39 references removed or corrected."
+    - "Tel Dan: 'by Hazael' -> most likely Hazael (the name does not survive)."
+    - "Lachish: 'military commander to governor' -> Hoshaiah to Yaush; 'signal fires going out in nearby cities' -> Letter 4's 'we cannot see Azekah'."
+    - "Hezekiah bulla: 'Discovered 2015, published 2018' -> excavated 2009, identified and published 2015."
+    - "Baruch bulla: added that it is unprovenanced and its authenticity contested (Goren & Arie 2014; reply 2016)."
+    - "Sinaiticus '347 surviving leaves' -> about 400, 347 in the British Library. Vaticanus c. 300-325 -> c. 300-350; 'Complete OT and NT (missing ... Pastoral epistles ...)' -> its actual lacunae; catalogue 1481 (probably 1475)."
+    - "DSS: 'Daniel 9:24-27 validated' -> no Qumran Daniel copy preserves 9:24-27; Psalm 22 bullet names 4Q88 and 5/6HevPs."
+    - "Josephus: 'Contemporary' -> first-century; the 'reconstructed text' of the Testimonium is Pines's translation of Agapius's Arabic version, now labelled so. Whiston, Church & Brodribb, Rolfe named for the James, Tacitus and Suetonius quotations."
+    - "Tyndale: 'licensed by the same crown that killed him' -> he was executed in the Low Countries under imperial authority; now 'Henry VIII, the king whose bishops had burned Tyndale's New Testaments'."
+    - "Citations added: 1 Maccabees 1:56-57 (Antiochus), Eusebius Life of Constantine 4.36 (fifty copies). Ezra decree 539 -> 538 BC (site's chronology-anchors row 15). Ketef Hinnom 'by 400 years' -> about 350."
+    - "Foils rewritten affirmatively (nine 'X, not Y' lines); He/His capitalised for Christ in four places; Merneptah '(not a place)' and Siloam 'met in the middle' corrected."
+  for_author:
+    - "Word budget: 6,224 counted words against 4,000 (Check 23). Natural split along its own divisions: (a) the argument (comparison table, textual criticism, persecution) as one page; (b) the catalogue split by kind of witness: Old Testament manuscripts and inscriptions (1-13), New Testament manuscripts and inscriptions (14-20), and non-Christian writers (21-25), the last overlapping archaeological-sites.md and chronology-anchors.md."
+    - "P52 dating: page states c. AD 125-150 flat and calls it 'within about a generation', 'proves ... circulated widely', 'demolishes late-dating theories'. Palaeographic dating is contested (Nongbri 2005 widens the range into the third century); early-new-testament-manuscripts.md already says so. Recommend marking the confidence."
+    - "Frontmatter has neither primary_passage nor bible_references (Major in Phase 7): invisible to review_gaps and the commentary index. A catalogue may reasonably have none; author's call."
+    - "Pliny 10.96 quotation: translation not named. The wording appears to be Melmoth's translation as revised by Bosanquet (Harvard Classics), but this was not confirmed against a copy."
+    - "Ehrman quotation: the sentence states Metzger's position, which Ehrman says his own 'does not stand at odds with'. Fair use of his words, but 'concedes' slightly overstates; consider quoting the whole sentence."
+    - "Amarna 'pre-Israelite Jerusalem': on the 1446 BC exodus this page itself uses (Merneptah entry), the Amarna letters fall in the Judges period, when Jerusalem was still Jebusite (Judges 1:21). Wording 'pre-Israelite' conflicts with the early-date chronology."
+    - "Overclaims left as written: Pliny 'Sunday worship' and 'communion' (Pliny names neither), Talmud 'acknowledge His miracles' (Sanhedrin 43a says sorcery), 'Tacitus and the Talmud ... disputing everything else about Him', Suetonius 'Roman documentation of Christ' (the Chrestus identification is itself marked 'likely')."
+    - "Antiochus paragraph implies the scrolls were hidden in that era; they were hidden c. AD 68."
+    - "Style: the catalogue's 'Biblical Validation' bullets are pervasive grader language ('Proves', 'Validates', 'Confirms'); no Key Takeaways, prayer or second-person landing. Hand to simplify/read passes."
+
+applied_2026-12-20:
+  approved_by: author (via coordinator), after review_2026-12-20
+  changes:
+    - "P52: intro 'copied within about a generation' -> 'probably copied'; 'Proves ... circulated widely', 'Only 30-60 years', 'Demolishes late-dating theories' -> reached Egypt by the copy's date; dating by handwriting contested (Nongbri 2005, HTR 98); on the usual dating tells against a late-second-century John."
+    - "Frontmatter: primary_passage Jeremiah 36:23-32 (the page's one worked Scripture narrative); bible_references lists the 45 passages the page quotes or cites. Coordinator to run commentary_index.py."
+    - "Pliny: Melmoth/Bosanquet (Gutenberg #2811) checked; it reads 'addressed a form of prayer to Christ, as to a divinity' and 'to eat in common a harmless meal', so the page's wording is an adaptation; labelled 'adapted from William Melmoth's translation, revised by F. C. T. Bosanquet, with the hymn and meal clauses rendered closer to the Latin'."
+    - "Ehrman: 'concedes the point' -> says his position 'does not actually stand at odds with' Metzger's (appendix wording per secondary citations, pp. 252-253 of the 2005 edition; not checked against the book)."
+    - "Amarna: 'pre-Israelite period' -> Jerusalem under its own Canaanite king, outside Israel's hands until David (Judges 1:21; 2 Samuel 5:6-9)."
+    - "Overclaims: 'Tacitus and the Talmud concede ... disputing everything else' -> take existence and execution for granted while scorning His followers (quotes Tacitus, cites Sanhedrin 43a); Pliny 'Sunday worship' / 'communion' -> 'a certain fixed day' (unnamed; Acts 20:7) and 'to partake of food' (Lord's Supper or shared meal); 1 Corinthians 16:2 quoted (ESV); Pliny 'worship of Jesus as God' -> quotes 'a hymn to Christ, as to a god'; Talmud 'acknowledge His miracles' -> call His deeds sorcery; Suetonius 'documentation of Christ' -> disturbances 'at the instigation of Chrestus', probably a garbled reference to Christ."
+    - "Antiochus: scrolls now 'copied in and after that era and hidden in caves around AD 68'."
+    - "Grader words: 'Biblical Validation' label (23) -> 'What it shows'; 17 'Validates'/'Proves' bullets rewritten as what each witness shows; H1 'Validating Scripture' -> 'Bearing Witness to Scripture'; 'Key Scriptures Validated' -> 'Attested'."
+    - "Added '## Study outline' after the intro, one line per ## section."
+  checks: "npm run validate: no errors or outline warning on this file (6,504 words vs 4,000 budget; split deferred to a separate pass). The run fails on translations.md Line 345 (another agent's concurrent edit), not this page. verify_claims --only-evidence: see below."
+
+evidence:
+  - {id: esv-jer36-23, what: "ESV Jeremiah 36:23", tool: study_verse, args: {book: Jer, chapter: 36, verse: 23, work_id: esv-study-bible}, expect_contains: "the king would cut them off with a knife", checked: 2026-12-20}
+  - {id: esv-jer36-32, what: "ESV Jeremiah 36:32", tool: study_verse, args: {book: Jer, chapter: 36, verse: 32, work_id: esv-study-bible}, expect_contains: "And many similar words were added to them.", checked: 2026-12-20}
+  - {id: esv-num6-25, what: "ESV Numbers 6:25", tool: study_verse, args: {book: Num, chapter: 6, verse: 25, work_id: esv-study-bible}, expect_contains: "the LORD make his face to shine upon you and be gracious to you;", checked: 2026-12-20}
+  - {id: esv-2kgs3-4, what: "ESV 2 Kings 3:4", tool: study_verse, args: {book: 2Kgs, chapter: 3, verse: 4, work_id: esv-study-bible}, expect_contains: "was a sheep breeder, and he had to deliver to the king of Israel 100,000 lambs", checked: 2026-12-20}
+  - {id: esv-isa44-28, what: "ESV Isaiah 44:28", tool: study_verse, args: {book: Isa, chapter: 44, verse: 28, work_id: esv-study-bible}, expect_contains: "He is my shepherd, and he shall fulfill all my purpose", checked: 2026-12-20}
+  - {id: esv-2kgs24-12, what: "ESV 2 Kings 24:12", tool: study_verse, args: {book: 2Kgs, chapter: 24, verse: 12, work_id: esv-study-bible}, expect_contains: "The king of Babylon took him prisoner in the eighth year of his reign", checked: 2026-12-20}
+  - {id: esv-jer34-7, what: "ESV Jeremiah 34:7", tool: study_verse, args: {book: Jer, chapter: 34, verse: 7, work_id: esv-study-bible}, expect_contains: "for these were the only fortified cities of Judah that remained", checked: 2026-12-20}
+  - {id: niv-jer34-7, what: "The page's old Jeremiah 34:7 wording was the NIV's", tool: study_verse, args: {book: Jer, chapter: 34, verse: 7, work_id: niv-cultural-backgrounds-study-bible}, expect_contains: "that were still holding out", checked: 2026-12-20}
+  - {id: esv-2kgs19-35, what: "ESV 2 Kings 19:35", tool: study_verse, args: {book: 2Kgs, chapter: 19, verse: 35, work_id: esv-study-bible}, expect_contains: "struck down 185,000 in the camp of the Assyrians", checked: 2026-12-20}
+  - {id: esv-2chr32-3, what: "ESV 2 Chronicles 32:3", tool: study_verse, args: {book: 2Chr, chapter: 32, verse: 3, work_id: esv-study-bible}, expect_contains: "he planned with his officers and his mighty men to stop the water of the springs", checked: 2026-12-20}
+  - {id: esv-2chr32-30, what: "ESV 2 Chronicles 32:30", tool: study_verse, args: {book: 2Chr, chapter: 32, verse: 30, work_id: esv-study-bible}, expect_contains: "This same Hezekiah closed the upper outlet of the waters of Gihon", checked: 2026-12-20}
+  - {id: esv-josh10-3, what: "ESV Joshua 10:3", tool: study_verse, args: {book: Josh, chapter: 10, verse: 3, work_id: esv-study-bible}, expect_contains: "So Adoni-zedek king of Jerusalem sent to Hoham king of Hebron", checked: 2026-12-20}
+  - {id: esv-judg1-21, what: "ESV Judges 1:21", tool: study_verse, args: {book: Judg, chapter: 1, verse: 21, work_id: esv-study-bible}, expect_contains: "But the people of Benjamin did not drive out the Jebusites who lived in Jerusalem", checked: 2026-12-20}
+  - {id: esv-jer36-4, what: "ESV Jeremiah 36:4", tool: study_verse, args: {book: Jer, chapter: 36, verse: 4, work_id: esv-study-bible}, expect_contains: "Baruch wrote on a scroll at the dictation of Jeremiah", checked: 2026-12-20}
+  - {id: esv-jer36-10, what: "ESV Jeremiah 36:10", tool: study_verse, args: {book: Jer, chapter: 36, verse: 10, work_id: esv-study-bible}, expect_contains: "in the chamber of Gemariah the son of Shaphan the secretary", checked: 2026-12-20}
+  - {id: esv-john18-37, what: "ESV John 18:37", tool: study_verse, args: {book: John, chapter: 18, verse: 37, work_id: esv-study-bible}, expect_contains: "Everyone who is of the truth listens to my voice.", checked: 2026-12-20}
+  - {id: esv-1cor15-3, what: "ESV 1 Corinthians 15:3", tool: study_verse, args: {book: 1Cor, chapter: 15, verse: 3, work_id: esv-study-bible}, expect_contains: "For I delivered to you as of first importance what I also received", checked: 2026-12-20}
+  - {id: esv-john1-1, what: "ESV John 1:1", tool: study_verse, args: {book: John, chapter: 1, verse: 1, work_id: esv-study-bible}, expect_contains: "and the Word was God.", checked: 2026-12-20}
+  - {id: esv-john3-16, what: "ESV John 3:16", tool: study_verse, args: {book: John, chapter: 3, verse: 16, work_id: esv-study-bible}, expect_contains: "that he gave his only Son", checked: 2026-12-20}
+  - {id: esv-matt27-2, what: "ESV Matthew 27:2", tool: study_verse, args: {book: Matt, chapter: 27, verse: 2, work_id: esv-study-bible}, expect_contains: "delivered him over to Pilate the governor", checked: 2026-12-20}
+  - {id: esv-luke3-1, what: "ESV Luke 3:1", tool: study_verse, args: {book: Luke, chapter: 3, verse: 1, work_id: esv-study-bible}, expect_contains: "Pontius Pilate being governor of Judea", checked: 2026-12-20}
+  - {id: esv-1tim6-13, what: "ESV 1 Timothy 6:13", tool: study_verse, args: {book: 1Tim, chapter: 6, verse: 13, work_id: esv-study-bible}, expect_contains: "who in his testimony before Pontius Pilate made the good confession", checked: 2026-12-20}
+  - {id: esv-matt26-3, what: "ESV Matthew 26:3", tool: study_verse, args: {book: Matt, chapter: 26, verse: 3, work_id: esv-study-bible}, expect_contains: "gathered in the palace of the high priest, whose name was Caiaphas", checked: 2026-12-20}
+  - {id: esv-john11-50, what: "ESV John 11:50", tool: study_verse, args: {book: John, chapter: 11, verse: 50, work_id: esv-study-bible}, expect_contains: "it is better for you that one man should die for the people", checked: 2026-12-20}
+  - {id: esv-gal1-19, what: "ESV Galatians 1:19", tool: study_verse, args: {book: Gal, chapter: 1, verse: 19, work_id: esv-study-bible}, expect_contains: "But I saw none of the other apostles except James the Lord's brother.", checked: 2026-12-20}
+  - {id: esv-acts20-7, what: "ESV Acts 20:7", tool: study_verse, args: {book: Acts, chapter: 20, verse: 7, work_id: esv-study-bible}, expect_contains: "On the first day of the week, when we were gathered together to break bread", checked: 2026-12-20}
+  - {id: esv-col3-16, what: "ESV Colossians 3:16", tool: study_verse, args: {book: Col, chapter: 3, verse: 16, work_id: esv-study-bible}, expect_contains: "singing psalms and hymns and spiritual songs", checked: 2026-12-20}
+  - {id: esv-acts18-2, what: "ESV Acts 18:2", tool: study_verse, args: {book: Acts, chapter: 18, verse: 2, work_id: esv-study-bible}, expect_contains: "because Claudius had commanded all the Jews to leave Rome", checked: 2026-12-20}
+  - {id: esv-matt12-24, what: "ESV Matthew 12:24", tool: study_verse, args: {book: Matt, chapter: 12, verse: 24, work_id: esv-study-bible}, expect_contains: "that this man casts out demons", checked: 2026-12-20}
+  - {id: esv-john19-14, what: "ESV John 19:14", tool: study_verse, args: {book: John, chapter: 19, verse: 14, work_id: esv-study-bible}, expect_contains: "Now it was the day of Preparation of the Passover.", checked: 2026-12-20}
+  - {id: esv-ps119-89, what: "ESV Psalm 119:89", tool: study_verse, args: {book: Ps, chapter: 119, verse: 89, work_id: esv-study-bible}, expect_contains: "Forever, O LORD, your word is firmly fixed in the heavens.", checked: 2026-12-20}
+  - {id: bsb-num22-5, what: "BSB Numbers 22:5", tool: bible_verse, args: {book: Num, chapter: 22, verse: 5, translation: berean-bsb}, expect_contains: "he sent messengers to summon Balaam son of Beor at Pethor, which is by the Euphrates in the land of his people", checked: 2026-12-20}
+  - {id: bsb-josh13-22, what: "BSB Joshua 13:22", tool: bible_verse, args: {book: Josh, chapter: 13, verse: 22, translation: berean-bsb}, expect_contains: "The Israelites also killed the diviner Balaam son of Beor", checked: 2026-12-20}
+  - {id: bsb-num22-18, what: "BSB Numbers 22:18 'the LORD my God'", tool: bible_verse, args: {book: Num, chapter: 22, verse: 18, translation: berean-bsb}, expect_contains: "the command of the LORD my God", checked: 2026-12-20}
+  - {id: esv-note-num6-ketef, what: "ESV Study Bible note on Numbers 6:22-27: oldest YHWH in Jerusalem", tool: study_note, args: {book: Num, chapter: 6, verse: 24, work_id: esv-study-bible}, expect_contains: "The earliest archaeological discovery containing the covenantal name of God (Yahweh) in Jerusalem", checked: 2026-12-20}
+  - {id: cbsb-note-num6-ketef, what: "NIV CBSB note: larger scroll nearly identical, smaller abbreviated", tool: study_note, args: {book: Num, chapter: 6, verse: 24, work_id: niv-cultural-backgrounds-study-bible}, expect_contains: "an abbreviated version of the second and third blessings is written on the smaller", checked: 2026-12-20}
+  - {id: esv-note-num22-deiralla, what: "ESV Study Bible note on Numbers 22:1-6 quotes the Deir Alla line", tool: study_note, args: {book: Num, chapter: 22, verse: 5, work_id: esv-study-bible}, expect_contains: "the man who was a seer of the gods", checked: 2026-12-20}
+  - {id: dss-4q116-dan9-25, what: "4QDan-e (4Q116) has no Daniel 9:25", tool: bible_verse, args: {book: Dan, chapter: 9, verse: 25, translation: dss-4Q116}, expect_contains: "but not at the chapter/verse given", checked: 2026-12-20}
+  - {id: dss-4q112-dan9-25, what: "4QDan-a (4Q112) has no Daniel 9:25", tool: bible_verse, args: {book: Dan, chapter: 9, verse: 25, translation: dss-4Q112}, expect_contains: "but not at the chapter/verse given", checked: 2026-12-20}
+  - {id: dss-6q7-dan9-25, what: "pap6QDan (6Q7) has no Daniel 9:25", tool: bible_verse, args: {book: Dan, chapter: 9, verse: 25, translation: dss-6Q7}, expect_contains: "but not at the chapter/verse given", checked: 2026-12-20}
+  - {id: dss-ps22-scrolls, what: "Psalm 22 survives in 4Q88 and 5/6HevPs", tool: bible_variants, args: {book: Ps, chapter: 22}, expect_contains: "dss-5/6hev1b", checked: 2026-12-20}
+  - {id: dss-isa53-1qisaa, what: "Isaiah 53 in 1QIsa-a", tool: bible_variants, args: {book: Isa, chapter: 53}, expect_contains: "dss-1Qisaa", checked: 2026-12-20}
+  - {id: esv-1cor16-2, what: "ESV 1 Corinthians 16:2", tool: study_verse, args: {book: 1Cor, chapter: 16, verse: 2, work_id: esv-study-bible}, expect_contains: "On the first day of every week, each of you is to put something aside", checked: 2026-12-20}
+  - {id: esv-2sam5-7, what: "2 Samuel 5:6-9: David takes Jebusite Jerusalem", tool: study_verse, args: {book: 2Sam, chapter: 5, verse: 7, work_id: esv-study-bible}, expect_contains: "David took the stronghold of Zion", checked: 2026-12-20}

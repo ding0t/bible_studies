@@ -1,6 +1,6 @@
 slug: "woman-with-the-issue-of-blood"
 title: "The Woman Who Touched the Fringe: Uncleanness Running Backwards"
-status: review
+status: published # corrected 2026-12-20: page frontmatter is draft: false and the page is live
 target_path: "docs/content/jesus/woman-with-the-issue-of-blood.md"
 
 primary_passage: "Mark 5:25-34; Matthew 9:20-22; Luke 8:43-48"
@@ -93,7 +93,7 @@ stages:
       - {ref: "Numbers 15:38-39", relation: "the tassel command; LXX kraspeda/pterygia -- the bridge to Matt/Luke"}
       - {ref: "Deuteronomy 22:12", relation: "second tassel command, cited by CBSB alongside Num 15"}
       - {ref: "Matthew 8:17 / Isaiah 53:4", relation: "Matthew's OWN fulfilment formula for the healing ministry, one chapter before 9:20 -- replaces the retired study's unsupported Isaiah 53:5 assertion"}
-      - {ref: "Zechariah 8:23", relation: "Gentiles grip the kanaph of a Jew because God is with him -- nearest OT picture of the act, though not cited by any evangelist"}
+      - {ref: "Zechariah 8:23", relation: "Gentiles grip the kanaph of a Jew because God is with him -- the Greek link: LXX tou kraspedou, the exact form of Matt 9:20 / Luke 8:44. Verb differs (chazaq / epilambanomai vs hapto); not cited by any evangelist"}
       - {ref: "Haggai 2:11-13", relation: "the holiness/uncleanness contagion asymmetry, stated formally"}
       - {ref: "Mark 10:52", relation: "he pistis sou sesoken se verbatim to Bartimaeus"}
       - {ref: "Matthew 23:5", relation: "Jesus criticises lengthened tassels -- so he wore them"}
@@ -107,27 +107,53 @@ stages:
     done: true
     file: "docs/content/jesus/woman-with-the-issue-of-blood.md"
   review:
-    done: false
+    done: true # review-bible-study 2026-12-20; see review_2026-12-20
     validated: true # npm run validate clean on this file; mkdocs build --strict passes; anchor + mermaid verified in built HTML
 
 evidence:
-  - {id: mt9-22-web, what: "Jesus calls her 'Daughter' in Matthew's account too", tool: bible_verse, args: {book: Matt, chapter: 9, verse: 22}, path: text, expect_contains: "Daughter, cheer up!", checked: 2026-10-09}
-  - {id: lk8-48-web, what: "Jesus calls her 'Daughter' in Luke's account too", tool: bible_verse, args: {book: Luke, chapter: 8, verse: 48}, path: text, expect_contains: "Daughter, cheer up.", checked: 2026-10-09}
-  - {id: lk23-28-web, what: "Luke 23:28 plural 'Daughters of Jerusalem'", tool: bible_verse, args: {book: Luke, chapter: 23, verse: 28}, path: text, expect_contains: "Daughters of Jerusalem", checked: 2026-10-09}
-  - {id: mk6-56-web, what: "Mark 6:56 sick touch the fringe (WEB wording quoted)", tool: bible_verse, args: {book: Mark, chapter: 6, verse: 56}, path: text, expect_contains: "that they might just touch the fringe of his garment", checked: 2026-10-09}
+  - {id: mt9-22-web, what: "Jesus calls her 'Daughter' in Matthew's account too", tool: bible_verse, args: {book: Matt, chapter: 9, verse: 22, translation: WEB}, path: text, expect_contains: "Daughter, cheer up!", checked: 2026-10-09}
+  - {id: lk8-48-web, what: "Jesus calls her 'Daughter' in Luke's account too", tool: bible_verse, args: {book: Luke, chapter: 8, verse: 48, translation: WEB}, path: text, expect_contains: "Daughter, cheer up.", checked: 2026-10-09}
+  - {id: lk23-28-web, what: "Luke 23:28 plural 'Daughters of Jerusalem'", tool: bible_verse, args: {book: Luke, chapter: 23, verse: 28, translation: WEB}, path: text, expect_contains: "Daughters of Jerusalem", checked: 2026-10-09}
+  - {id: mk6-56-web, what: "Mark 6:56 sick touch the fringe (WEB wording quoted)", tool: bible_verse, args: {book: Mark, chapter: 6, verse: 56, translation: WEB}, path: text, expect_contains: "that they might just touch the fringe of his garment", checked: 2026-10-09}
   - {id: kraspedon-nt, what: "kraspedon G2899 in 5 NT verses incl. Mark 6:56, Matt 14:36", tool: bible_concordance, args: {strongs: G2899, work_id: macula-greek-sblgnt}, expect_contains: "\"chapter\": 6, \"verse\": 56", checked: 2026-10-09}
-  - {id: hapto-mark-3-10, what: "Mark 3:10 the diseased press on Him to touch Him", tool: bible_verse, args: {book: Mark, chapter: 3, verse: 10}, path: text, expect_contains: "pressed on him that they might touch him", checked: 2026-10-09}
+  - {id: hapto-mark-3-10, what: "Mark 3:10 the diseased press on Him to touch Him", tool: bible_verse, args: {book: Mark, chapter: 3, verse: 10, translation: WEB}, path: text, expect_contains: "pressed on him that they might touch him", checked: 2026-10-09}
   - {id: hapto-mark-count, what: "haptō G680 in Mark: 11 occurrences (1:41; 3:10; 5:27,28,30,31; 6:56 x2; 7:33; 8:22; 10:13)", tool: bible_concordance, args: {strongs: G680, book: Mark, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "\"count\": 11", checked: 2026-10-09}
+  - {id: rom8-3-esv, what: "Romans 8:3 ESV, Key Takeaways Picture (replaces Romans 8:2)", tool: study_verse, args: {book: Rom, chapter: 8, verse: 3, work_id: esv-study-bible}, expect_contains: "he condemned sin in the flesh,", checked: 2026-12-20}
+  - {id: rom8-4-esv, what: "Romans 8:4 ESV, Key Takeaways Picture", tool: study_verse, args: {book: Rom, chapter: 8, verse: 4, work_id: esv-study-bible}, expect_contains: "in order that the righteous requirement of the law might be fulfilled in us", checked: 2026-12-20}
+  - {id: mk5-33-esv, what: "Mark 5:33 ESV, Be Transformed and Q6", tool: study_verse, args: {book: Mark, chapter: 5, verse: 33, work_id: esv-study-bible}, expect_contains: "came in fear and trembling and fell down before him and told him the whole truth", checked: 2026-12-20}
+  - {id: mk5-34-esv, what: "Mark 5:34 ESV 'go in peace'", tool: study_verse, args: {book: Mark, chapter: 5, verse: 34, work_id: esv-study-bible}, expect_contains: "go in peace", checked: 2026-12-20}
+  - {id: zech8-23-esv, what: "Zechariah 8:23 wording is the ESV's, with kanaph for its 'robe'", tool: study_verse, args: {book: Zech, chapter: 8, verse: 23, work_id: esv-study-bible}, expect_contains: "ten men from the nations of every tongue shall take hold of the robe of a Jew, saying, ‘Let us go with you, for we have heard that God is with you.", checked: 2026-12-20}
+  - {id: num15-39-web, what: "Numbers 15:39 WEB, Key Takeaways", tool: bible_verse, args: {book: Num, chapter: 15, verse: 39, translation: WEB}, path: text, expect_contains: "that you may see it, and remember all Yahweh’s commandments, and do them", checked: 2026-12-20}
+  - {id: mt8-17-web, what: "Matthew 8:17 WEB, the Isaiah quotation is Matthew's wording", tool: bible_verse, args: {book: Matt, chapter: 8, verse: 17, translation: WEB}, path: text, expect_contains: "He took our infirmities and bore our diseases", checked: 2026-12-20}
+  - {id: mal4-2-web, what: "Malachi 4:2 WEB block quote", tool: bible_verse, args: {book: Mal, chapter: 4, verse: 2, translation: WEB}, path: text, expect_contains: "shall the sun of righteousness arise with healing in its wings", checked: 2026-12-20}
+  - {id: mal4-2-heb, what: "Hebrew of Malachi 4:2 (MT 3:20): u-marpe bi-knapheha", tool: bible_verse, args: {book: Mal, chapter: 4, verse: 2, translation: ebible-heb}, path: text, expect_contains: "ומרפא בכנפיה", checked: 2026-12-20}
+  - {id: num15-38-lxx, what: "LXX Num 15:38 kraspeda epi ta pterygia", tool: bible_verse, args: {book: Num, chapter: 15, verse: 38, translation: ebible-grcbrent}, path: text, expect_contains: "κράσπεδα ἐπὶ τὰ πτερύγια τῶν ἱματίων αὐτῶν", checked: 2026-12-20}
+  - {id: zech8-23-lxx, what: "LXX Zech 8:23 renders kanaph with kraspedon (finding for the author)", tool: bible_verse, args: {book: Zech, chapter: 8, verse: 23, translation: ebible-grcbrent}, path: text, expect_contains: "τοῦ κρασπέδου ἀνδρὸς Ἰουδαίου", checked: 2026-12-20}
+  - {id: mal3-20-lxx, what: "LXX Mal 3:20 uses pteryx for the sun's wings, not kraspedon", tool: bible_verse, args: {book: Mal, chapter: 3, verse: 20, translation: ebible-grcbrent}, path: text, expect_contains: "ἴασις ἐν ταῖς πτέρυξιν αὐτοῦ", checked: 2026-12-20}
+  - {id: num5-2-web, what: "Numbers 5:2 names three conditions put outside the camp", tool: bible_verse, args: {book: Num, chapter: 5, verse: 2, translation: WEB}, path: text, expect_contains: "every leper, everyone who has a discharge, and whoever is unclean by a corpse", checked: 2026-12-20}
+  - {id: num15-38-esv, what: "Tassel command is to 'the people of Israel' (ESV), no restriction to men", tool: study_verse, args: {book: Num, chapter: 15, verse: 38, work_id: esv-study-bible}, expect_contains: "Speak to the people of Israel, and tell them to make tassels on the corners of their garments", checked: 2026-12-20}
+  - {id: zech8-23-lxx-verb, what: "LXX Zech 8:23 verb is epilambanomai 'take hold', with kraspedon", tool: bible_verse, args: {book: Zech, chapter: 8, verse: 23, translation: ebible-grcbrent}, path: text, expect_contains: "ἐπιλάβωνται τοῦ κρασπέδου", checked: 2026-12-20}
+  - {id: zech8-23-heb-verb, what: "Hebrew Zech 8:23 verb is chazaq 'take hold' on the kanaph", tool: bible_verse, args: {book: Zech, chapter: 8, verse: 23, translation: ebible-heb}, path: text, expect_contains: "והחזיקו בכנף איש יהודי", checked: 2026-12-20}
+  - {id: deut22-12-lxx, what: "LXX Deut 22:12 renders kanaph (corners) with kraspedon, so the word can mean edge/corner", tool: bible_verse, args: {book: Deut, chapter: 22, verse: 12, translation: ebible-grcbrent}, path: text, expect_contains: "τεσσάρων κρασπέδων τῶν περιβολαίων", checked: 2026-12-20}
+  - {id: mt14-36-web, what: "Matthew 14:36 the sick touch the fringe", tool: bible_verse, args: {book: Matt, chapter: 14, verse: 36, translation: WEB}, path: text, expect_contains: "that they might just touch the fringe of his garment", checked: 2026-12-20}
+  - {id: mal4-2-btsb, what: "NIV Biblical Theology SB reads 'sun of righteousness' as a solar epithet for Yahweh (fourth study Bible named)", tool: study_note, args: {book: Mal, chapter: 4, verse: 2}, expect_contains: "Usually understood as a solar epithet for Yahweh (cf. Ps 84:11", checked: 2026-12-20}
+  - {id: kraspedon-nt-count, what: "kraspedon G2899 in 5 NT verses (Matt 9:20; 14:36; 23:5; Mark 6:56; Luke 8:44)", tool: bible_concordance, args: {strongs: G2899, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "\"count\": 5", checked: 2026-12-20}
 
 open_questions:
-  - "AWAITING USER REVIEW -- draft: true. Do not flip to false or run commentary_index.py /
+  - "STALE (review 2026-12-20: the page is draft: false, live, and already in the commentary index). AWAITING USER REVIEW -- draft: true. Do not flip to false or run commentary_index.py /
      section_index.py until reviewed (both generators skip drafts anyway)."
-  - "Disposition of the two retired files. Options: mkdocs-redirects entries pointing both old URLs
+  - "RESOLVED (seen 2026-12-20: both retired files are gone and mkdocs.yml redirects all four old URLs to this page). Disposition of the two retired files. Options: mkdocs-redirects entries pointing both old URLs
      at the new one (plugin already configured in mkdocs.yml), or delete. Both are currently
      draft: false and live, and both are still linked from jesus/index.md and from each other.
      Whichever is chosen, jesus/index.md and the References section of the new study need updating
      in the same commit. USER'S CALL -- not done."
-  - "Not chased: whether any patristic writer makes the kanaph/tzitzit-to-Malachi link. If an early
+  - "PARTLY CHASED 2026-12-20, no citation found, so the study says nothing about it. Searched $BIBLE_MEDIA_ROOT/reference/patristics
+     (ANF 1-9, Eusebius NPNF, Chrysostom Hom. Matt. 46): no father links Malachi 4:2 to the fringe. Hippolytus,
+     On Christ and Antichrist 61 (anf05) reads Malachi's wings as Christ's hands outstretched on the cross; Origen,
+     Comm. Matt. (anf09) discusses the 'border of His garment' with no Malachi; no issue-of-blood passage in ANF or
+     Eusebius has Malachi within 25 lines. Not searched: NPNF1 Chrysostom on Matthew 31 (Matt 9:20), Ambrose,
+     Jerome on Malachi (not on the volume). Original note follows.
+     Not chased: whether any patristic writer makes the kanaph/tzitzit-to-Malachi link. If an early
      source does make it, the Malachi section's 'no one makes this connection' framing would need
      softening to 'no biblical writer, and no modern commentary consulted'. references/patristic-sources.md
      may have a lead."
@@ -139,4 +165,61 @@ resources_consulted:
   - {type: lexicon, title: "MACULA Greek (SBLGNT) / MACULA Hebrew (WLC)", author: "Clear Bible", note: "All morphology and Louw-Nida domains; the Mark-vs-Matt/Luke kraspedon finding came from here."}
   - {type: other, title: "Brenton Septuagint", author: "public domain", note: "Num 15:38 kraspeda/pterygia -- the load-bearing bridge."}
   - {type: dictionary, title: "TWOT", author: "Harris, Archer & Waltke (Moody)", note: "naga #1293, tame #809."}
-last_updated: "2026-08-17"
+last_updated: "2026-12-20"
+
+review_2026-12-20:
+  skill: review-bible-study
+  page_state: "draft: false (live). The open question 'AWAITING USER REVIEW -- draft: true' was stale and is marked so; the retired-files question is resolved (files gone, mkdocs.yml redirects)."
+  size: "3,669 words before fixes, budget 4,000; fixes net about +10 words"
+  checked: >
+    Every ESV quotation against study_verse (Rom 8:2, Mark 5:33, 5:34, Zech 8:23); every WEB quotation
+    against bible-text.db (Num 15:38-39, Lev 15:25-27, Mark 5:25-34, 6:56, Matt 8:17, Mal 4:2, Luke 23:28);
+    LXX (Brenton) Num 15:38, Deut 22:12, Zech 8:23, Mal 3:20; Hebrew Mal 4:2 [MT 3:20], Num 15:38;
+    Strong's G2899, G680, G1411, G4982, G2390, G2364, H6734, H3671, H5060, H2930; Louw-Nida 6.180 and
+    23.136 (sozo at Mark 5:28, 5:34, 10:52; iaomai at 5:29); TWOT 1293 and 809; haptō count in Mark (11);
+    thygatēr vocative in the Gospels (only Matt 9:22, Mark 5:34, Luke 8:48 to an individual woman);
+    Matthew's ten fulfilment formulas (G4137); NIV CBSB note at Matt 9:20 (quote verified); review_gaps;
+    cross_study_claims for Mark 5, Numbers 15, Malachi 4, Zechariah 8, Matthew 9. No rabbinic source is
+    cited by the study, so none needed checking.
+  fixed:
+    - "Zechariah 8:23 labelled 'my rendering' -> labelled ESV with kanaph in place of 'robe' (the wording is the ESV's)"
+    - "'He took our infirmities...' cited as (Isaiah 53:4) -> (Matthew 8:17, WEB, citing Isaiah 53:4); WEB Isaiah 53:4 reads differently"
+    - "Pseudo-quotation of Matthew's formula in quote marks -> paraphrase without quote marks"
+    - "'the two great sources of ritual defilement' -> 'two of the three conditions Numbers 5:2 puts outside the camp' (Num 5:2 also names leprosy)"
+    - "iaomai 'two verses earlier at Mark 5:29' -> 'between the two, at Mark 5:29' (5:29 sits between sozo at 5:28 and 5:34)"
+    - "Bare references 'at 6:56' and 'at 9:20' given their books (the second would have resolved to Numbers 9:20)"
+    - "Hebrew tsitsit in discussion Q1 wrapped in span dir=rtl"
+    - "Mark 5:33 in Q6 labelled ESV (the WEB reads 'fearing and trembling')"
+    - "Two 'X, not Y' constructions: 'not a general word for a hem' dropped (also an overclaim: LXX uses kraspedon for kanaph at Deut 22:12 and Zech 8:23); 'the sun's, not a garment's' -> 'belong to the sun'"
+  for_author:
+    - "LXX Zech 8:23 has tou kraspedou andros Ioudaiou, the exact word of Matt 9:20 / Luke 8:44, and LXX Mal 3:20 has pteryx, not kraspedon. The Greek echo runs to Zechariah, not Malachi; the 'What survives' paragraph and the Zechariah 'near-picture' could say so."
+    - "kraspedon in the LXX renders tsitsit (Num 15:38-39) and kanaph (Deut 22:12; Zech 8:23), so 'tassel' over 'edge' is likely but not settled; CBSB hedges 'may refer'. Consider matching that hedge in 'The fringe' section."
+    - "'every Israelite man' (opening): Num 15:38 says 'the children of Israel'; restricting the command to men is later rabbinic practice (women exempt from time-bound commands)."
+    - "'grabbed' / 'took hold of' (description, opening, heading 'what she actually grabbed'): every account has hapto, 'touched'. Zech 8:23's 'take hold' is a different verb (chazaq / epilambanomai), which weakens the near-picture."
+    - "Key Takeaways 'Type.': the woman reaching for the tassel is an analogy rather than an OT type; Romans 8:3-4 ('the righteous requirement of the law') fits the sentence better than Romans 8:2."
+    - "'Commentators read it that way with near-unanimity' rests on four study Bibles."
+    - "Remaining antitheses across sentences: 'the fulfilment claim built on it is not one Scripture makes'; 'It is not a prediction being ticked off'; 'Access to Jesus does not run through standing.'"
+    - "Application 'Transcultural' bullet says 'in more scenes than this one' without naming them (Mark 1:40-42 is the one named elsewhere)."
+    - "Frontmatter: Matthew 14:36 and Numbers 5:2 are cited in prose but missing from bible_references (re-run commentary_index.py if added)."
+  context_coverage: {genre: covered, historical_occasion: partial (Levitical background full; Mark's audience/date not given), literary_context: covered, original_language: covered, cultural_vs_transcultural: covered, principle_elsewhere: partial, statement_of_faith: "missing, no conflict"}
+  siblings: "jesus/jesus-and-women.md links here; no link back (suggestion). last-things/six-days-of-history.md reads Mal 4:2 as the sun of righteousness, consistent."
+  severity: "No Critical findings. Fixed items were Minor-to-Moderate citation and labelling errors."
+
+applied_2026-12-20:
+  approved_by: author ("use both if relevant"; ESV 2016 text)
+  changes:
+    - "Malachi/Zechariah: section renamed 'The Malachi question: a real pun, and an overreach' -> 'Malachi and Zechariah: two echoes and an overreach' (only link to the anchor was the study's own Key Takeaways, updated). Hebrew link = Malachi (kanaph; LXX pteryx, kraspedon absent); Greek link = Zechariah (LXX tou kraspedou; verb chazaq/epilambanomai vs hapto; nations vs a daughter of Israel). Three reasons now cover both; 'What survives' rewritten as two echoes of different strength, probable as resonance, no doctrine."
+    - "Key Takeaways 'Not prophecy ... the fulfilment claim built on it is not one Scripture makes' -> 'Echoes, often taught as prophecy: Malachi 4:2 and Zechariah 8:23' with both links and 'Scripture leaves both as echoes'."
+    - "Tassel or edge: added 'the tassel is most likely what they mean. The word can also mean a garment's edge' (LXX Deut 22:12, Zech 8:23); word study gloss adds 'and also a garment's edge'."
+    - "'every Israelite man to wear on the corners of his garment' -> 'the people of Israel to wear on the corners of their garments ... (Numbers 15:38-39)'; added 'The command is to \"the people of Israel\" (Numbers 15:38, ESV); limiting it to men is later Jewish practice.'"
+    - "'grabbed' / 'took hold' -> 'touched' in description, opening, heading ('what she actually grabbed' -> 'what she actually touched'; no inbound anchor links) and prayer."
+    - "'Type.' -> 'Picture.', called an analogy; Romans 8:2 -> Romans 8:3-4 (ESV) 'condemned sin in the flesh, in order that the righteous requirement of the law might be fulfilled in us'."
+    - "'Commentators read it that way with near-unanimity' -> 'All four study Bibles consulted', naming NIV CBSB, NKJV CBSB, NIV BTSB, ESV SB."
+    - "Antitheses: 'It is not a prediction being ticked off' removed in the rewrite; 'Access to Jesus does not run through standing.' -> 'Access to Jesus is open to the person with no standing at all.'"
+    - "Transcultural bullet names the leper (Mark 1:40-42), the sinful woman (Luke 7:36-50) and Bartimaeus (Mark 10:46-52)."
+    - "Discussion Q5 rewritten for the two links."
+    - "bible_references: + Matthew 14:36, Numbers 5:2 (commentary_index.py not run; author to run)."
+    - "Link out to jesus-and-women.md added in the thygater word study. jesus-and-women.md already links here twice (lines 248, 414), so it was left unchanged."
+  patristic_question: "Searched; no citation found; left in open_questions with what was searched."
+  checks: "verify_claims --only-evidence: 27 entries, 0 failing, 0 unverified. npm run validate: passed, 0 errors; one advisory warning on this page (no Study outline, 3328 words, 11 sections). Validator word count 3328 of 4000."
+

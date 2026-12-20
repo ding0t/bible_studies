@@ -163,7 +163,7 @@ def ot_three_lines():
         ("THE SCROLLS", LEAF, True, [
             ([("The Dead Sea Scrolls", "title"), ("c. 200 BC", "ref")], False),
             ([("“Uncorrupted” but fragmentary", "title"), ("published AD 1990s", "ref"),
-              ("31.8% of words carry an editorial mark", "muted")], True)],
+              ("brackets mark 31.8% of words; 67% have a reconstructed or uncertain letter", "muted")], True)],
          grades(True, True, "“Dates sound” rests on one verse of Genesis 5 and none of Genesis 11")),
     ]
 
@@ -171,7 +171,8 @@ def ot_three_lines():
         s, h = node(40, y, W - 80, [
             ("What checks out here", "title"),
             ("Genesis 5:3: Brenton's Septuagint reads 230 years to Seth's birth where the Hebrew reads 130. "
-             "Genesis 5:13: 4Q2 reads eight hundred and forty with the Masoretic, against the Septuagint's 740.",
+             "Genesis 5:13: 4Q2 preserves a damaged Kenan; the eight hundred and forty after it is the editor's "
+             "bracketed reconstruction, following the Masoretic against the Septuagint's 740.",
              "body")], icon="magnifier", icon_size=34, stroke=LEAF)
         out += s
         return y + h + 20
@@ -186,9 +187,11 @@ def ot_three_lines():
         "Paul, dates unsound. The Masoretic Text (c. AD 700; corrupted in the 700s, published in the 1800s): "
         "disagrees with Paul, dates sound. The Dead Sea Scrolls, the line he prefers, drawn heavy (c. 200 BC; "
         "published in the 1990s): agrees with Paul and dates sound, with dashed cautions that the scrolls are "
-        "fragmentary, 31.8% of their words carry an editorial mark, and the dates verdict rests on one verse of "
+        "fragmentary (the editors' brackets mark 31.8% of their words, and 67% carry at least one reconstructed or "
+        "uncertain letter), and the dates verdict rests on one verse of "
         "Genesis 5 and none of Genesis 11. What checks out: at Genesis 5:3 the Septuagint has 230 to the "
-        "Hebrew's 130, and at Genesis 5:13 4Q2 sides with the Masoretic, 840 against 740.",
+        "Hebrew's 130, and at Genesis 5:13 4Q2 preserves only a damaged Kenan, its 840 (against the Septuagint's "
+        "740) an editor's bracketed reconstruction that follows the Masoretic.",
         tail)
 
 

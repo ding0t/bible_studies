@@ -1,0 +1,121 @@
+# State file created 2026-12-20 for the first review of an existing reference page. The page was
+# drafted before study-state tracking began, so no develop-bible-study phases are backfilled here.
+
+slug: "translations"
+title: "Bible Translations & Source Texts"
+status: published
+target_path: "docs/content/scripture/translations.md"
+
+primary_passage: "" # a reference page about texts and translations; no passage of its own
+supporting_passages: ["Song 8:6", "John 6:53-58", "Genesis 5:3", "Genesis 5:13", "Isaiah 61:1", "Isaiah 53:1", "Isaiah 7:14", "Deuteronomy 32:8", "Deuteronomy 32:43", "Hebrews 1:6"]
+sibling_studies:
+  - {slug: "scripture/original-language-data", role: prose, use: link, note: "linked; carries the same 31.8% DSS figure"}
+  - {slug: "chronology/genealogy-times", role: prose, use: link, note: "linked for the Genesis 5/11 numbers"}
+genre: [topical]
+
+thesis: ""
+outline: []
+word_budget: 4000
+word_budget_reason: ""
+
+stages:
+  scoping: {done: false, notes: "not tracked; page predates study-state"}
+  review:
+    done: true
+    validated: true
+
+open_questions: []
+resources_consulted:
+  - {type: other, title: "Crossway, 'ESV Bible Translation Update' (11 February 2025)", author: "Crossway", note: "36 passages, 42 verses, 68 word changes; Genesis 3:16 'contrary to' back to 'for'"}
+  - {type: other, title: "Christianity Today, 'Crossway reverses decision' (September 2016)", author: "", note: "the 2016 Permanent Text announcement withdrawn 28 September 2016"}
+  - {type: other, title: "Lockman Foundation, Permission to Quote (lockman.org)", author: "The Lockman Foundation", note: "NASB: 1,000 verses, 50% of the work, no complete book, no more than 1,000 verses stored electronically"}
+  - {type: other, title: "berean.bible/terms.htm", author: "Bible Hub", note: "BSB dedicated to the public domain 2023-04-30"}
+last_updated: "2026-12-20"
+
+review_2026-12-20:
+  scope: >-
+    First review (review-bible-study). Every quotation in the two worked examples re-queried
+    (study-notes.db for ESV/NASB/LSB/NIV/NKJV/CSB/NLT; bible-text.db for WEB/ASV/YLT/JPS/BSB/Geneva),
+    the LSB/CSB/NIV footnotes at Song 8:6, the John 6 verb counts and Louw-Nida codes in
+    macula-greek-sblgnt, the DSS claims (262 works, 36 books, Genesis 5/11 coverage, 4Q2 at Genesis 5:13,
+    Isaiah 61:1, 53:1, 7:14, Deuteronomy 32:8/43), Brenton Genesis 5:3 and Daniel 1:3, the LXX
+    versification claims (query.py align), Salkinson/Delitzsch Romans 1:17, UGNT/SBLGNT John 1:34,
+    internal links, and the page against references/sources.toml (check_sources.py: 0 undocumented,
+    0 drift; every one of the 341 works has a profile). Dates checked on the web: ESV revisions,
+    Lockman permission terms, BSB public-domain date.
+  fixed:
+    - "ESV row: the 2016 'Permanent Text' was withdrawn within a month and the text was revised again in 2025; the Isaiah 7:14 'footnote' example was wrong (the ESV's only footnote there glosses Immanuel; 7:14 is where it departs from the RSV). Replaced with the Genesis 3:16 change; noted that study-notes.db carries the 2016 text."
+    - "John 6: 'Jesus uses ἐσθίω eleven times' -> the verb occurs eleven times (seven on Jesus' lips; also the narrator 6:23, the crowd 6:31 twice, the Jews 6:52). John 6:53 quotation labelled ESV."
+    - "John 6:54 table: ASV reads 'eateth', YLT 'is eating'; given their own row."
+    - "Admonition: AGENTS.md records John 6:34 ('Sir'), not this John 6:54 case."
+    - "4Q2 at Genesis 5:13: the 'eight hundred and forty' is inside the editor's brackets (morphology.extant = 0 for every word); only a damaged 'Kenan' survives. Prose corrected; the SVG still says 4Q2 'reads' 840."
+    - "'all 320 works' -> every work (341 now); '1Qisaa' -> 1QIsaa; missing space after a bold sentence."
+    - "Foils rewritten affirmatively: lines on Delitzsch, concordance, philosophy-vs-verse, WLC queryable, DSS checkable, SP, ULT, Delitzsch row, Masoretic vowel points."
+  for_author:
+    - "NASB: lockman.org now states 1,000 verses / 50% / no complete book / 1,000-verse storage cap. The page, references/README.md, and study-notes.db works.license (nasb-1995, nasb-2020) all say no threshold is stated. The LSB is then not 'the strictest' (NIV and NLT allow 500 / 25%; NASB matches LSB). Changes the page's NASB caution, so left."
+    - "ESV verification copy is the 2016 text; the 2025 update changed 42 verses. Decide whether quotations are verified against 2016 or 2025 wording."
+    - "Deuteronomy 32:8 'siding with the New Testament': no NT text quotes Deut 32:8; it sides with the Septuagint. Deut 32:43 (4Q44 'let all gods bow down to him', Hebrews 1:6) would carry the point."
+    - "The 31.8% figure counts bracketed words; references/README.md says 67% of biblical scroll words carry a reconstructed or uncertain letter (morphology.extant). Same figure in the SVG and original-language-data.md."
+    - "ot-three-lines.svg and its alt text still say 4Q2 reads 840 at Genesis 5:13."
+    - "Brenton 'four removes ... both twice over' counts three steps as listed."
+    - "Robinson-Pierpont 'revised 2013' unverified; a 2018 edition exists, and the editors released the text to the public domain while scrollmapper tags it BY-NC-SA."
+    - "JPS row 'a very flame of HaShem' is the scrollmapper e-text; the 1917 JPS printed 'the LORD' (unverified here)."
+    - "sources.toml [profiles.web] purpose still calls the WEB 'this repo's default English text' (BSB since 2026-10-28); [profiles.masoretic] says the Leningrad Codex is 'a thousand years after the latest OT book' (about 1,400). The page is right on both."
+    - "Stale since the BSB switch: 'Also on hand' and 'Why the main translations' name WEB/ASV/YLT as the open fallback without the BSB."
+    - "Antithesis count still about 1 per 200 words after the fixes; most are source distinctions the page exists to draw."
+
+evidence:
+  - {id: esv-song8-6, what: "ESV Song 8:6 'the very flame of the LORD'", tool: study_verse, args: {book: Song, chapter: 8, verse: 6, work_id: esv-study-bible}, expect_contains: "the very flame of the LORD", checked: 2026-12-20}
+  - {id: lsb-song8-6, what: "LSB 'The very flame of Yah'", tool: study_verse, args: {book: Song, chapter: 8, verse: 6, work_id: lsb-2021}, expect_contains: "The very flame of Yah", checked: 2026-12-20}
+  - {id: nasb95-song8-6, what: "NASB 1995 'The very flame of the LORD'", tool: study_verse, args: {book: Song, chapter: 8, verse: 6, work_id: nasb-1995}, expect_contains: "The very flame of the LORD", checked: 2026-12-20}
+  - {id: csb-song8-6, what: "CSB 'an almighty flame'", tool: study_verse, args: {book: Song, chapter: 8, verse: 6, work_id: csb-ancient-faith-study-bible}, expect_contains: "an almighty flame", checked: 2026-12-20}
+  - {id: niv-song8-6, what: "NIV 'like a mighty flame'", tool: study_verse, args: {book: Song, chapter: 8, verse: 6, work_id: niv-biblical-theology-study-bible}, expect_contains: "like a mighty flame", checked: 2026-12-20}
+  - {id: nkjv-song8-6, what: "NKJV 'A most vehement flame'", tool: study_verse, args: {book: Song, chapter: 8, verse: 6, work_id: nkjv-cultural-backgrounds-study-bible}, expect_contains: "A most vehement flame", checked: 2026-12-20}
+  - {id: nlt-song8-6, what: "NLT 'the brightest kind of flame'", tool: study_verse, args: {book: Song, chapter: 8, verse: 6, work_id: nlt-life-application-study-bible}, expect_contains: "the brightest kind of flame", checked: 2026-12-20}
+  - {id: bsb-song8-6, what: "BSB 'the fiercest blaze of all'", tool: bible_verse, args: {book: Song, chapter: 8, verse: 6, translation: BSB}, expect_contains: "the fiercest blaze of all", checked: 2026-12-20}
+  - {id: web-song8-6, what: "WEB 'a very flame of Yah'", tool: bible_verse, args: {book: Song, chapter: 8, verse: 6, translation: WEB}, expect_contains: "a very flame of Yah", checked: 2026-12-20}
+  - {id: asv-song8-6, what: "ASV 'A very flame of Jehovah'", tool: bible_verse, args: {book: Song, chapter: 8, verse: 6, translation: ASV}, expect_contains: "A very flame of Jehovah", checked: 2026-12-20}
+  - {id: esv-john6-53, what: "ESV John 6:53 'unless you eat the flesh of the Son of Man'", tool: study_verse, args: {book: John, chapter: 6, verse: 53, work_id: esv-study-bible}, expect_contains: "unless you eat the flesh of the Son of Man", checked: 2026-12-20}
+  - {id: esv-john6-54, what: "ESV John 6:54 'Whoever feeds on my flesh'", tool: study_verse, args: {book: John, chapter: 6, verse: 54, work_id: esv-study-bible}, expect_contains: "Whoever feeds on my flesh", checked: 2026-12-20}
+  - {id: lsb-john6-54, what: "LSB John 6:54 'eats'", tool: study_verse, args: {book: John, chapter: 6, verse: 54, work_id: lsb-2021}, expect_contains: "He who eats My flesh", checked: 2026-12-20}
+  - {id: asv-john6-54, what: "ASV John 6:54 'eateth'", tool: bible_verse, args: {book: John, chapter: 6, verse: 54, translation: ASV}, expect_contains: "He that eateth my flesh", checked: 2026-12-20}
+  - {id: esv-gen3-16-2016, what: "study-notes.db ESV carries the 2016 Genesis 3:16", tool: study_verse, args: {book: Gen, chapter: 3, verse: 16, work_id: esv-study-bible}, expect_contains: "Your desire shall be contrary to your husband", checked: 2026-12-20}
+  - {id: brenton-gen5-3, what: "Brenton Genesis 5:3 reads 230", tool: bible_verse, args: {book: Gen, chapter: 5, verse: 3, translation: ebible-grcbrent}, expect_contains: "τριάκοντα καὶ διακόσια", checked: 2026-12-20}
+  - {id: 4q2-gen5-13, what: "4Q2 Genesis 5:13: the 840 is inside brackets", tool: bible_verse, args: {book: Gen, chapter: 5, verse: 13, translation: dss-4Q2}, expect_contains: "[  אחרי הוליד׳ו את מהללאל ארבעים שנה ושמנה מאות שנה", checked: 2026-12-20}
+  - {id: brenton-dan1-3, what: "Brenton Daniel 1:3 Theodotion's Ἀσφανὲζ", tool: bible_verse, args: {book: Dan, chapter: 1, verse: 3, translation: ebible-grcbrent}, expect_contains: "Ἀσφανὲζ", checked: 2026-12-20}
+  - {id: hebsg-rom1-17, what: "Salkinson-Ginsburg Romans 1:17 'from a wellspring of faith'", tool: bible_verse, args: {book: Rom, chapter: 1, verse: 17, translation: ebible-hebsg}, expect_contains: "מִמְּקוֹר", checked: 2026-12-20}
+  - {id: ugnt-john1-34, what: "UGNT John 1:34 reads Υἱὸς", tool: bible_verse, args: {book: John, chapter: 1, verse: 34, translation: uw-ugnt}, expect_contains: "ὁ Υἱὸς τοῦ Θεοῦ", checked: 2026-12-20}
+  - {id: lockman-nasb-permission, what: "NASB permission: 1,000 verses without written permission", tool: web, args: {url: "https://www.lockman.org/permission-to-quote-copyright-trademark-information/"}, expect_contains: "one thousand (1,000) verses", checked: 2026-12-20}
+  - {id: crossway-esv-2025, what: "ESV 2025 update: 42 verses", tool: web, args: {url: "https://www.crossway.org/articles/esv-bible-translation-update/"}, expect_contains: "42 verses", checked: 2026-12-20}
+  - {id: 4q44-deut32-43, what: "4Q44 Deuteronomy 32:43 carries 'bow down to him, all gods', which the MT lacks", tool: bible_verse, args: {book: Deut, chapter: 32, verse: 43, translation: dss-4Q44}, expect_contains: "והשתחוו ל׳ו כל אלהים", checked: 2026-12-20}
+  - {id: esv-deut32-43, what: "ESV (2016) Deuteronomy 32:43 'bow down to him, all gods'", tool: study_verse, args: {book: Deut, chapter: 32, verse: 43, work_id: esv-study-bible}, expect_contains: "bow down to him, all gods", checked: 2026-12-20}
+  - {id: brenton-deut32-43, what: "Brenton Deuteronomy 32:43 'let all the angels of God worship him'", tool: bible_verse, args: {book: Deut, chapter: 32, verse: 43, translation: ebible-grcbrent}, expect_contains: "προσκυνησάτωσαν αὐτῷ πάντες ἄγγελοι Θεοῦ", checked: 2026-12-20}
+  - {id: sblgnt-heb1-6, what: "Hebrews 1:6 quotes the Septuagint's line word for word", tool: bible_verse, args: {book: Heb, chapter: 1, verse: 6, translation: sblgnt}, expect_contains: "προσκυνησάτωσαν αὐτῷ πάντες ἄγγελοι θεοῦ", checked: 2026-12-20}
+  - {id: esv-heb1-6, what: "ESV (2016) Hebrews 1:6 'Let all God's angels worship him'", tool: study_verse, args: {book: Heb, chapter: 1, verse: 6, work_id: esv-study-bible}, expect_contains: "Let all God's angels worship him", checked: 2026-12-20}
+  - {id: 4q37-deut32-8, what: "4Q37 Deuteronomy 32:8 'sons of God'", tool: bible_verse, args: {book: Deut, chapter: 32, verse: 8, translation: dss-4Q37}, expect_contains: "בני אלוהים", checked: 2026-12-20}
+  - {id: brenton-deut32-8, what: "Brenton Deuteronomy 32:8 'angels of God'", tool: bible_verse, args: {book: Deut, chapter: 32, verse: 8, translation: ebible-grcbrent}, expect_contains: "ἀγγέλων Θεοῦ", checked: 2026-12-20}
+  - {id: jps-etext-song8-6, what: "Scrollmapper JPS e-text reads 'HaShem' at Song 8:6", tool: bible_verse, args: {book: Song, chapter: 8, verse: 6, translation: JPS}, expect_contains: "a very flame of HaShem", checked: 2026-12-20}
+  - {id: jps1917-song8-6, what: "JPS 1917 (Mechon-Mamre transcription) reads 'the LORD' at Song 8:6", tool: web, args: {url: "https://mechon-mamre.org/p/pt/pt3008.htm"}, expect_contains: "a very flame of the LORD", checked: 2026-12-20}
+  - {id: mechon-mamre-jps1917, what: "Mechon-Mamre's English is the JPS 1917 edition", tool: web, args: {url: "https://mechon-mamre.org/p/pt/pt0.htm"}, expect_contains: "JPS 1917", checked: 2026-12-20}
+  - {id: rp-public-domain, what: "Robinson-Pierpont 2005/2018 released to the public domain", tool: web, args: {url: "https://byzantinetext.com/?p=111"}, expect_contains: "released to everyone", checked: 2026-12-20}
+
+applied_2026-12-20:
+  approved_by: author (via coordinator), 2026-12-20
+  changes:
+    - "ESV: the site verifies ESV quotations against the 2016 text in study-notes.db and stays on it until a 2025 edition is on hand. Stated in the page's ESV row, sources.toml [profiles.study-bibles] limits, and references/README.md (study-notes verse-text section)."
+    - "NASB: page row, closing permissions section and README table/paragraphs now give lockman.org's terms (1,000 verses, 50%, no complete book, 1,000-verse storage cap). LSB 'the strictest' -> its terms match the NASB's; the NIV and NLT (500 / 25%) are stricter. README line 39 corrected likewise; LSB row added to the README permissions table."
+    - "Deuteronomy 32:8 'siding with the New Testament' -> 'siding with the Septuagint, which reads angels of God'; Deuteronomy 32:43 added (4Q44 carries the line the MT lacks; Hebrews 1:6 quotes the Septuagint's form word for word)."
+    - "ot-three-lines: utils/build_scripture_graphics.py tail card and description now say 4Q2 preserves only a damaged Kenan and the 840 is the editor's bracketed reconstruction; SVG rebuilt; page alt text matches."
+    - "31.8%: now 'the editors' brackets mark 31.8% of words, and 67% carry at least one reconstructed or uncertain letter' on the page (DSS row, Johnson section), in the SVG source and alt text, and in original-language-data.md. 67% re-derived: morphology.extant = 0 for 141,894 of 212,374 dss-* words."
+    - "Brenton 'carries both twice over ... four removes' -> 'carries both kinds, the linguistic one twice ... three removes'."
+    - "Robinson-Pierpont: '2005, revised 2013' -> '2005; second edition 2018'; the editors' public-domain release stated, and the copy's CC BY-NC-SA 4.0 tag named as the reason for 🟡."
+    - "JPS: table now quotes the 1917 printing 'a very flame of the LORD' (Mechon-Mamre); a sentence says the Scrollmapper e-text reads 'HaShem'."
+    - "sources.toml: [profiles.web] purpose no longer calls the WEB the default (the BSB is, per [reading_translation]); [profiles.masoretic] 'a thousand years' -> 'about 1,400 years'."
+    - "BSB added to the 'Also on hand' box and the 'Why the main translations' section as the site's reading translation."
+    - "## Study outline added after the intro (nine lines, one per ## section); no sentence changed for it."
+    - "The Deuteronomy 32:43 addition took the Ken Johnson OT section to 640 words of unbroken prose (validator error), so a #### sub-heading, 'The \"agrees with Paul\" axis, checked quotation by quotation', now splits it; no sentence changed for it."
+  not_done:
+    - "study-notes.db works.license for nasb-1995 and nasb-2020 still says no stated threshold (external volume, not edited). The LSB entry notes that the full-text ingest exceeds Lockman's 1,000-verse storage cap; the NASB copies now do too."
+    - "scrollmapper-Byz carries 'Creative Commons: BY-NC-SA 4.0' and the title 'Byzantine Textform 2013', set in scrollmapper's source (sources/grc/Byz/README.md and its translations table) and copied verbatim by build.py ingest_scrollmapper; classify_license makes it restricted-nc. Re-tiering it would be an override in build.py."
+    - "The 'eighteen of 140 strong quotations' enumeration is stale: scripture_links now has 246 strong quotation-greek links, and Deuteronomy 32:43 -> Hebrews 1:6 is one of those landing on a scroll-differing verse. The page now reconciles it by saying the scroll attests the line while Hebrews' wording is the Septuagint's; recount in a later pass."
+    - "Word-count split not attempted (separate pass)."

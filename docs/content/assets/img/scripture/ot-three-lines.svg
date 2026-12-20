@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 893" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 942" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t d">
 <title id="t">Three Old Testament Lines</title>
-<desc id="d">Ken Johnson's three Old Testament witnesses descending from the Hebrew (c. 1500-400 BC), each graded on two axes. The Septuagint (c. 200 BC; corrupted in the AD 350s, published in the 1800s): agrees with Paul, dates unsound. The Masoretic Text (c. AD 700; corrupted in the 700s, published in the 1800s): disagrees with Paul, dates sound. The Dead Sea Scrolls, the line he prefers, drawn heavy (c. 200 BC; published in the 1990s): agrees with Paul and dates sound, with dashed cautions that the scrolls are fragmentary, 31.8% of their words carry an editorial mark, and the dates verdict rests on one verse of Genesis 5 and none of Genesis 11. What checks out: at Genesis 5:3 the Septuagint has 230 to the Hebrew's 130, and at Genesis 5:13 4Q2 sides with the Masoretic, 840 against 740.</desc>
-<rect width="720" height="893" fill="#faf6ec"/>
-<rect x="8" y="8" width="704" height="877" fill="none" stroke="#3b2f1e" stroke-width="2.5"/>
-<rect x="14" y="14" width="692" height="865" fill="none" stroke="#3b2f1e" stroke-width="0.8"/>
+<desc id="d">Ken Johnson's three Old Testament witnesses descending from the Hebrew (c. 1500-400 BC), each graded on two axes. The Septuagint (c. 200 BC; corrupted in the AD 350s, published in the 1800s): agrees with Paul, dates unsound. The Masoretic Text (c. AD 700; corrupted in the 700s, published in the 1800s): disagrees with Paul, dates sound. The Dead Sea Scrolls, the line he prefers, drawn heavy (c. 200 BC; published in the 1990s): agrees with Paul and dates sound, with dashed cautions that the scrolls are fragmentary (the editors' brackets mark 31.8% of their words, and 67% carry at least one reconstructed or uncertain letter), and the dates verdict rests on one verse of Genesis 5 and none of Genesis 11. What checks out: at Genesis 5:3 the Septuagint has 230 to the Hebrew's 130, and at Genesis 5:13 4Q2 preserves only a damaged Kenan, its 840 (against the Septuagint's 740) an editor's bracketed reconstruction that follows the Masoretic.</desc>
+<rect width="720" height="942" fill="#faf6ec"/>
+<rect x="8" y="8" width="704" height="926" fill="none" stroke="#3b2f1e" stroke-width="2.5"/>
+<rect x="14" y="14" width="692" height="914" fill="none" stroke="#3b2f1e" stroke-width="0.8"/>
 <text x="360.0" y="50.0" font-size="26" fill="#3b2f1e" text-anchor="middle" font-weight="bold" letter-spacing="2">THREE OLD TESTAMENT LINES</text>
 <text x="360.0" y="78.0" font-size="15" fill="#6b5a3e" text-anchor="middle" font-style="italic">As Ken Johnson grades them, on two axes</text>
 <path d="M210.0 92 H510.0" stroke="#3b2f1e" stroke-width="0.8"/>
@@ -63,36 +63,39 @@
 <text x="482.0" y="381.5" font-size="12.5" fill="#6b5a3e" font-style="italic">c. 200 BC</text>
 <path d="M575.0 397.0 L575.0 404.6" stroke="#4f6b2f" stroke-width="4.6" fill="none"/>
 <path d="M575.0 411.0 L571.5 403.8 L578.5 403.8 Z" fill="#4f6b2f"/>
-<rect x="472.0" y="413.0" width="206.0" height="106.0" rx="5" fill="#fffdf7" stroke="#8b1e1e" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="472.0" y="413.0" width="206.0" height="138.0" rx="5" fill="#fffdf7" stroke="#8b1e1e" stroke-width="2" stroke-dasharray="5 4"/>
 <text x="482.0" y="437.8" font-size="15" fill="#3b2f1e" font-weight="bold">“Uncorrupted” but</text>
 <text x="482.0" y="456.8" font-size="15" fill="#3b2f1e" font-weight="bold">fragmentary</text>
 <text x="482.0" y="473.5" font-size="12.5" fill="#6b5a3e" font-style="italic">published AD 1990s</text>
-<text x="482.0" y="489.5" font-size="13" fill="#6b5a3e">31.8% of words carry an</text>
-<text x="482.0" y="505.5" font-size="13" fill="#6b5a3e">editorial mark</text>
-<path d="M575.0 521.0 L575.0 528.6" stroke="#4f6b2f" stroke-width="4.6" fill="none"/>
-<path d="M575.0 535.0 L571.5 527.8 L578.5 527.8 Z" fill="#4f6b2f"/>
-<circle cx="515.0" cy="539" r="9" fill="#4f6b2f"/>
-<path d="M511.0 539 L514.0 543 L520.0 535" stroke="#faf6ec" stroke-width="2.2" fill="none"/>
-<text x="531.0" y="544.0" font-size="12.5" fill="#4f6b2f" font-weight="bold">agrees with Paul</text>
-<circle cx="515.0" cy="565" r="9" fill="#4f6b2f"/>
-<path d="M511.0 565 L514.0 569 L520.0 561" stroke="#faf6ec" stroke-width="2.2" fill="none"/>
-<text x="531.0" y="570.0" font-size="12.5" fill="#4f6b2f" font-weight="bold">dates sound</text>
-<rect x="475.0" y="583.0" width="200.0" height="62.0" rx="5" fill="#fffdf7" stroke="#8b1e1e" stroke-width="1.4" stroke-dasharray="5 4"/>
-<text x="482.0" y="602.5" font-size="13" fill="#6b5a3e">“Dates sound” rests on one</text>
-<text x="482.0" y="618.5" font-size="13" fill="#6b5a3e">verse of Genesis 5 and none</text>
-<text x="482.0" y="634.5" font-size="13" fill="#6b5a3e">of Genesis 11</text>
+<text x="482.0" y="489.5" font-size="13" fill="#6b5a3e">brackets mark 31.8% of</text>
+<text x="482.0" y="505.5" font-size="13" fill="#6b5a3e">words; 67% have a</text>
+<text x="482.0" y="521.5" font-size="13" fill="#6b5a3e">reconstructed or uncertain</text>
+<text x="482.0" y="537.5" font-size="13" fill="#6b5a3e">letter</text>
+<path d="M575.0 553.0 L575.0 560.6" stroke="#4f6b2f" stroke-width="4.6" fill="none"/>
+<path d="M575.0 567.0 L571.5 559.8 L578.5 559.8 Z" fill="#4f6b2f"/>
+<circle cx="515.0" cy="571" r="9" fill="#4f6b2f"/>
+<path d="M511.0 571 L514.0 575 L520.0 567" stroke="#faf6ec" stroke-width="2.2" fill="none"/>
+<text x="531.0" y="576.0" font-size="12.5" fill="#4f6b2f" font-weight="bold">agrees with Paul</text>
+<circle cx="515.0" cy="597" r="9" fill="#4f6b2f"/>
+<path d="M511.0 597 L514.0 601 L520.0 593" stroke="#faf6ec" stroke-width="2.2" fill="none"/>
+<text x="531.0" y="602.0" font-size="12.5" fill="#4f6b2f" font-weight="bold">dates sound</text>
+<rect x="475.0" y="615.0" width="200.0" height="62.0" rx="5" fill="#fffdf7" stroke="#8b1e1e" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="482.0" y="634.5" font-size="13" fill="#6b5a3e">“Dates sound” rests on one</text>
+<text x="482.0" y="650.5" font-size="13" fill="#6b5a3e">verse of Genesis 5 and none</text>
+<text x="482.0" y="666.5" font-size="13" fill="#6b5a3e">of Genesis 11</text>
 <text x="575.0" y="284.0" font-size="12" fill="#4f6b2f" text-anchor="middle" font-style="italic" stroke="#faf6ec" stroke-width="5" stroke-linejoin="round" paint-order="stroke">the line he argues for</text>
-<rect x="130.0" y="671" width="34" height="18" rx="3" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
-<text x="172.0" y="685.0" font-size="13" fill="#3b2f1e">His claim</text>
-<rect x="262.5" y="671" width="34" height="18" rx="3" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4" stroke-dasharray="5 4"/>
-<text x="304.5" y="685.0" font-size="13" fill="#3b2f1e">A claim this page disputes</text>
-<text x="360.0" y="725.5" font-size="13" fill="#6b5a3e" text-anchor="middle">He grades each witness on whether it agrees with the New Testament's quotations and whether its</text>
-<text x="360.0" y="741.5" font-size="13" fill="#6b5a3e" text-anchor="middle">genealogical numbers are sound.</text>
-<rect x="40.0" y="765.0" width="640.0" height="90.0" rx="5" fill="#fffdf7" stroke="#4f6b2f" stroke-width="1.4"/>
-<g transform="translate(67.0 810.0) scale(0.708)"><circle cx="-4" cy="-4" r="13" fill="#e3e9f2" stroke="#3b2f1e" stroke-width="2.4"/><path d="M6 6 L20 20" stroke="#8a6440" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
-<text x="92.0" y="789.8" font-size="15" fill="#3b2f1e" font-weight="bold">What checks out here</text>
-<text x="92.0" y="807.3" font-size="13.5" fill="#3b2f1e">Genesis 5:3: Brenton's Septuagint reads 230 years to Seth's birth where the Hebrew</text>
-<text x="92.0" y="824.3" font-size="13.5" fill="#3b2f1e">reads 130. Genesis 5:13: 4Q2 reads eight hundred and forty with the Masoretic,</text>
-<text x="92.0" y="841.3" font-size="13.5" fill="#3b2f1e">against the Septuagint's 740.</text>
-<text x="696.0" y="871.0" font-size="11" fill="#6b5a3e" text-anchor="end" font-style="italic">After the manner of Clarence Larkin · the-way.lewy.au</text>
+<rect x="130.0" y="703" width="34" height="18" rx="3" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="172.0" y="717.0" font-size="13" fill="#3b2f1e">His claim</text>
+<rect x="262.5" y="703" width="34" height="18" rx="3" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="304.5" y="717.0" font-size="13" fill="#3b2f1e">A claim this page disputes</text>
+<text x="360.0" y="757.5" font-size="13" fill="#6b5a3e" text-anchor="middle">He grades each witness on whether it agrees with the New Testament's quotations and whether its</text>
+<text x="360.0" y="773.5" font-size="13" fill="#6b5a3e" text-anchor="middle">genealogical numbers are sound.</text>
+<rect x="40.0" y="797.0" width="640.0" height="107.0" rx="5" fill="#fffdf7" stroke="#4f6b2f" stroke-width="1.4"/>
+<g transform="translate(67.0 850.5) scale(0.708)"><circle cx="-4" cy="-4" r="13" fill="#e3e9f2" stroke="#3b2f1e" stroke-width="2.4"/><path d="M6 6 L20 20" stroke="#8a6440" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="92.0" y="821.8" font-size="15" fill="#3b2f1e" font-weight="bold">What checks out here</text>
+<text x="92.0" y="839.3" font-size="13.5" fill="#3b2f1e">Genesis 5:3: Brenton's Septuagint reads 230 years to Seth's birth where the Hebrew</text>
+<text x="92.0" y="856.3" font-size="13.5" fill="#3b2f1e">reads 130. Genesis 5:13: 4Q2 preserves a damaged Kenan; the eight hundred and forty</text>
+<text x="92.0" y="873.3" font-size="13.5" fill="#3b2f1e">after it is the editor's bracketed reconstruction, following the Masoretic against</text>
+<text x="92.0" y="890.3" font-size="13.5" fill="#3b2f1e">the Septuagint's 740.</text>
+<text x="696.0" y="920.0" font-size="11" fill="#6b5a3e" text-anchor="end" font-style="italic">After the manner of Clarence Larkin · the-way.lewy.au</text>
 </svg>

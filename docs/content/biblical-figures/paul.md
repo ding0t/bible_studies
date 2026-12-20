@@ -5,9 +5,9 @@ description: "The man who persecuted the church became the one Jesus sent specif
 tags: ["apostles", "person/paul", "gentiles", "grace", "method/word-study", "lang/greek", "acts", "romans", "galatians", "ephesians"]
 draft: false
 primary_passage: "Acts 9:1-19; Romans 11:11-24"
-bible_references: ["Acts 9:15", "Acts 26:12-18", "Galatians 1:11-24", "Galatians 2:7-9", "Philippians 3:4-11", "1 Timothy 1:12-16", "1 Corinthians 15:8-10", "Ephesians 3:1-8", "Romans 9:22-24", "Ephesians 2:12-13"]
+bible_references: ["Acts 9:15", "Acts 22:3-8", "Acts 22:28", "Acts 26:12-18", "Galatians 1:11-24", "Galatians 2:7-9", "Philippians 3:4-11", "1 Timothy 1:12-16", "1 Corinthians 15:8-10", "Ephesians 3:1-8", "Romans 9:22-24", "Ephesians 2:12-13"]
 date_created: 2026-08-29
-date_modified: 2026-11-16
+date_modified: 2026-12-20
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -32,7 +32,7 @@ territory (Acts 13:9).
 
 Scripture never calls Paul a **type** (τύπος, *typos*, the word it uses of Adam patterning Christ in
 Romans 5:14) of the Gentiles being grafted in. It calls him something narrower. He is a
-**ὑποτύπωσις** (*hypotyposis*), a "pattern" or working sketch, of how grace reaches "the foremost of
+**ὑποτύπωσις** (*hypotyposis*), a "pattern" or example, of how grace reaches "the foremost of
 sinners" (1 Timothy 1:15-16). That is a statement about the gospel's power to save anyone, made
 about sinners rather than about Gentile inclusion. What *is* stated outright, repeatedly, is his
 personal commission. The risen Christ Himself names him apostle to the Gentiles (Acts 9:15; 26:17).
@@ -43,14 +43,13 @@ a common grammar: grace to someone with no natural claim. The text still keeps t
 ### Lessons about Jesus
 
 - **He named the persecution personal before anything else.** "Saul, Saul, why are you
-  persecuting *me*?" (Acts 9:4) -- not "my church" or "my people." Jesus identifies Himself with
-  the body He had not yet named the church.
+  persecuting *me*?" (Acts 9:4). Jesus identifies Himself with His people, whom Paul would later
+  call "the body of Christ" (1 Corinthians 12:27).
 - **He chose the instrument before the instrument had done anything to deserve it.** The word to
-  Ananias is not a description of Saul's character but a decision already made: "he is a chosen
-  instrument of mine" (Acts 9:15, ESV).
+  Ananias announces a decision already made: "he is a chosen instrument of mine" (Acts 9:15, ESV).
 - **He gave Paul a commission with a cost attached, in the same breath.** "I will show him how
-  much he must suffer for the sake of my name" (Acts 9:16, ESV) -- the sending and the suffering
-  are announced together, not the second as a surprise after the first.
+  much he must suffer for the sake of my name" (Acts 9:16, ESV). The sending and the suffering are
+  announced together, in one word to Ananias.
 
 ### Memory verses
 
@@ -69,17 +68,17 @@ a common grammar: grace to someone with no natural claim. The text still keeps t
   mercy for this reason... as an example" (1 Timothy 1:16) -- his case is deliberately made
   public so that no one afterward can claim to be a harder case.
 - **Attitude.** Hold the same two things together Paul held about himself: genuinely "the
-  foremost of sinners" (1 Timothy 1:15, present tense, not "was") and genuinely appointed to the
+  foremost of sinners" (1 Timothy 1:15, in the present tense: πρῶτός εἰμι, *prōtos eimi*, "I am
+  the foremost") and genuinely appointed to the
   most consequential missionary work in the New Testament. Neither cancels the other.
-- **Do.** Where the Jerusalem church could have gatekept Paul's ministry over his past, they
-  instead gave him "the right hand of fellowship" once they perceived the grace given to him
-  (Galatians 2:9). Extend that same test to someone whose past makes their present calling hard
+- **Do.** Once the Jerusalem pillars perceived the grace given to their former persecutor, they
+  gave him "the right hand of fellowship" (Galatians 2:9). Extend that same test to someone whose past makes their present calling hard
   to credit.
 
 ### Prayer
 
 Lord Jesus, you stopped a man mid-persecution and made him your envoy to the very people he
-would never have chosen to reach. Thank you that you call by grace and not by résumé. Where I have
+would never have chosen to reach. Thank you that you call by grace alone. Where I have
 written someone off -- or written myself off -- because of what came before, interrupt that the way
 you interrupted Saul on the road, and finish what you start. In Jesus' name. Amen.
 
@@ -109,9 +108,9 @@ Gamaliel (Acts 22:3), a rabbi whose reputation was respected even by the Jerusal
 That last item is the hinge. His zeal was active persecution. "I persecuted this Way to the death,
 binding and delivering to prison both men and women" (Acts 22:4, ESV). He was present at Stephen's
 stoning, holding the coats of the men who threw the stones (Acts 7:58; 8:1). Galatians is blunter
-still: "I persecuted the church of God violently and tried to destroy it" (Galatians 1:13, ESV). The word
-Scripture supplies for what Saul was, before the road, is not softened anywhere in the record -- his
-own writing keeps it as sharp as any outside witness could.
+still: "I persecuted the church of God violently and tried to destroy it" (Galatians 1:13, ESV). His own
+letters keep the record as sharp as any outside witness: he calls his former self "a blasphemer,
+persecutor, and insolent opponent" (1 Timothy 1:13, ESV).
 
 ## The road to Damascus
 
@@ -123,15 +122,17 @@ each time shaped to a different audience: before a Jerusalem mob (Acts 22), and 
 >
 > 3 Now as he went on his way, he approached Damascus, and suddenly a light from heaven shone around him. 4 And falling to the ground, he heard a voice saying to him, "Saul, Saul, why are you persecuting me?" 5 And he said, "Who are you, Lord?" And he said, "I am Jesus, whom you are persecuting. 6 But rise and enter the city, and you will be told what you are to do."
 
-Jesus does not say "why are you persecuting my church" or "my people." The verb is direct:
-**με διώκεις** (*me diōkeis*), "you are persecuting *me*." Saul had never laid a hand on Jesus of
-Nazareth, who had already died, risen, and ascended years earlier. The identification of the
-risen Christ with the body He had not yet called the church is total enough that an attack on one
-is an attack on the other. Paul makes the point once, here, and does not return to it elsewhere.
+The object of the verb is Jesus Himself: **με διώκεις** (*me diōkeis*), "you are persecuting
+*me*." Saul had never laid a hand on Jesus of Nazareth, who had already died, risen, and ascended
+(Acts 1:9), no more than a year or two before on this site's
+[dating of the cross](../chronology/dating-the-cross.md) to AD 33. The
+identification of the risen Christ with His people, whom Paul would later call His body
+(1 Corinthians 12:27), is total enough that an attack on one is an attack on the other. Paul
+repeats the question word for word in both of his retellings (Acts 22:7-8; 26:14-15).
 
 ### A chosen vessel: σκεῦος ἐκλογῆς
 
-The commission comes not to Saul directly but through Ananias, a disciple in Damascus who has
+In Acts 9 the commission comes through Ananias, a disciple in Damascus who has
 every reason to be afraid of the man he is sent to heal:
 
 > ✝️ Acts 9:15-16 (ESV)
@@ -142,23 +143,24 @@ every reason to be afraid of the man he is sent to heal:
 noun **σκεῦος** (G4632) is an ordinary household word for a container -- a jar, a tool, anything
 made to hold or carry something else. Paul later uses the same word of himself and every minister of
 the gospel. "We have this treasure in jars of clay [ἐν ὀστρακίνοις σκεύεσιν], to show that the
-surpassing power belongs to God and not to us" (2 Corinthians 4:7, ESV). The vessel is ordinary;
-what it carries is not.
+surpassing power belongs to God and not to us" (2 Corinthians 4:7, ESV). The vessel is ordinary,
+and the power it carries belongs to God.
 
-The qualifying word is **ἐκλογή** (*eklogē*, G1589), "a choosing, a selection" -- the same root Paul
-uses of God's sovereign choice throughout Romans 9-11. That is not incidental. A few chapters
-earlier in the same letter Paul had written of "vessels of mercy, which he has prepared beforehand
-for glory... including us whom he has called, not from the Jews only but also from the Gentiles"
-(Romans 9:23-24, ESV). That is the same noun, **σκεύη** (*skeuē*, G4632), qualified this time by *mercy*
-(ἐλέους) rather than by *choosing* (ἐκλογῆς). Two different qualifiers, on two occasions. They are
+The qualifying word is **ἐκλογή** (*eklogē*, G1589), "a choosing, a selection" -- the same noun Paul
+uses of God's sovereign choice in Romans 9-11 (Romans 9:11; 11:5, 7, 28). In the same section of
+that letter Paul writes of "vessels of mercy, which he has prepared beforehand for glory... even us
+whom he has called, not from the Jews only but also from the Gentiles" (Romans 9:23-24, ESV). That
+is the same noun, **σκεύη** (*skeuē*, G4632), qualified this time by *mercy* (ἐλέους, *eleous*).
+Two different qualifiers, on two occasions. They are
 the same word for the same kind of thing. A container with nothing to recommend it except that God
 decided to fill it. Paul is named once, and the mixed company of believing Jews and Gentiles he
 numbers himself among is named once.
 
 ## Two claims, kept separate
 
-This is the point where it matters to be precise about what the text says and does not say,
-because two true things about Paul are easy to blur into one overstated thing.
+Scripture says two things about Paul, each in its own words and its own passages. He is the
+pattern of grace to the foremost of sinners (1 Timothy 1:16), and he is the apostle Christ sent to
+the Gentiles (Romans 11:13).
 
 ### Paul as a pattern of saved sinners
 
@@ -168,11 +170,12 @@ because two true things about Paul are easy to blur into one overstated thing.
 >
 > 15 The saying is trustworthy and deserving of full acceptance, that Christ Jesus came into the world to save sinners, of whom I am the foremost. 16 But I received mercy for this reason, that in me, as the foremost, Jesus Christ might display his perfect patience as an example to those who were to believe in him for eternal life.
 
-The word translated "example" is **ὑποτύπωσις** (*hypotyposis*, hoo-po-TIP-oh-sis, G5296). It is
-built from *hypo* ("under") and *typos* ("a mark, an impression, a pattern"). Literally it is an
-"under-sketch", the preliminary outline an artist lays down before finishing a work. It occurs
-exactly twice in the New Testament, both times from Paul. Here, and at 2 Timothy 1:13, where he
-tells Timothy to hold "the pattern of sound words" he had heard from him. Scripture uses a different
+The word translated "example" is **ὑποτύπωσις** (*hypotyposis*, hoo-po-TIP-oh-sis, G5296). It occurs
+exactly twice in the New Testament, both times from Paul. Here the ESV renders it "example", and at
+2 Timothy 1:13 Paul tells Timothy to "follow the pattern of the sound words that you have heard from
+me" (ESV). Those two uses fix its sense: a pattern or example, held up to be followed. (The word
+compounds *hypo*, "under", with *typos*, "a mark, an impression"; the uses, more than the parts,
+carry the meaning.) Scripture uses a different
 word for a formal Old Testament type. That word is **τύπος** (*typos*, G5179) itself, which Paul applies to
 Adam as "a type of the one who was to come" (Romans 5:14, ESV). A *typos* points forward across
 covenants to Christ. A *hypotyposis* is a worked example held up for imitation. Paul is claiming the
@@ -189,12 +192,12 @@ as a category.
 >
 > 13 Now I am speaking to you Gentiles. Inasmuch then as I am an apostle to the Gentiles, I magnify my ministry
 
-The same claim recurs at his own retelling of the Damascus commission. "I am sending you to open
-their eyes... a servant and a witness... delivering you from your people and from the Gentiles, to
-whom I am sending you" (Acts 26:16-17, ESV). It recurs again in his defense of that calling to the
+The same claim recurs at his own retelling of the Damascus commission. "To appoint you as a
+servant and witness... delivering you from your people and from the Gentiles—to whom I am sending
+you to open their eyes" (Acts 26:16-18, ESV). It recurs again in his defense of that calling to the
 Galatians: "he who worked through Peter for his apostolic ministry to the circumcised worked also
-through me for mine to the Gentiles" (Galatians 2:8, ESV). The Jerusalem apostles did not simply
-tolerate this; they ratified it as a division of labor equal in standing to Peter's own commission:
+through me for mine to the Gentiles" (Galatians 2:8, ESV). The Jerusalem apostles ratified it as a
+division of labor equal in standing to Peter's own commission:
 
 > ✝️ Galatians 2:9 (ESV)
 >
@@ -205,34 +208,37 @@ tolerate this; they ratified it as a division of labor equal in standing to Pete
 Both claims are stated in the plainest possible language, and neither one is the other. Scripture
 never writes a sentence that says "Paul's conversion is a type of Gentile inclusion." What it does
 give is a man in whom both truths run together biographically. The same grace that reached the least
-likely convert is the grace he then spent thirty years carrying to the people furthest,
-covenantally, from where he had started. Drawing the connection is a legitimate reading of the whole
+likely convert is the grace he then carried, for the rest of his life, to the people furthest,
+covenantally, from where he had started. Scripture last shows him awaiting death in prison: "the
+time of my departure has come" (2 Timothy 4:6, ESV). His death itself is known from tradition:
+1 Clement 5.5-7 (c. AD 96) records his martyrdom, and Eusebius places it at Rome under Nero, by
+beheading (*Church History* 2.25.5), some thirty years after the road. Drawing the connection is a legitimate reading of the whole
 life; stating it as a formal type the text itself declares is more than the text claims.
 
 ## The grammar the two claims share
 
-The real connection is not a stated type but a shared *shape* of grace -- the same argument, made
-twice, about how each inclusion happens.
+What joins the two claims is a shared *shape* of grace: the same argument, made twice, about how
+each inclusion happens.
 
 ### Grafted contrary to nature: ἐγκεντρίζω
 
 Romans 11 supplies the technical word for how Gentiles are joined to the people of God.
 **ἐγκεντρίζω** (*enkentrizō*, en-ken-TRID-zo, G1461) means "to graft in." It is a precise
-horticultural term, occurring six times in the New Testament and nowhere outside this single passage
-(Romans 11:17, 19, 23 twice, 24 twice). It is Paul's own coinage-in-context for this argument, drawn from
-nowhere else in his letters.
+horticultural term, occurring six times in the New Testament, all in this one passage (Romans 11:17,
+19, 23 twice, 24 twice). The Septuagint has
+it once, in another sense: the Israelites bitten by the serpents in the wilderness were pricked
+(<span data-strongs="G1461">ἐνεκεντρίζοντο</span>, *enekentrizonto*) to remind them of God's words (Wisdom 16:11).
 
 > ✝️ Romans 11:24 (ESV)
 >
 > 24 For if you were cut from what is by nature a wild olive tree, and grafted, contrary to nature, into a cultivated olive tree, how much more will these, the natural branches, be grafted back into their own olive tree.
 
-**παρὰ φύσιν** means "contrary to nature." The *NIV Cultural Backgrounds Study Bible* notes that
-ancient grafting normally ran the opposite direction: a *cultivated* shoot grafted onto a *wild*
-rootstock to strengthen it. A wild branch grafted into good stock, Paul's actual image, was
-recognized in antiquity as the unnatural, backward version of the procedure. Paul chooses the
-harder, less horticulturally sensible image on purpose. The grafting runs against how the process is
-supposed to work. That is exactly his point to Gentile readers tempted toward pride: *nothing in
-your position earned this.*
+**παρὰ φύσιν** (*para physin*) means "contrary to nature." The *NIV Cultural Backgrounds Study
+Bible* notes that ancient sources report shoots from a wild olive being grafted onto a domestic tree
+that was bearing little fruit, to strengthen or save it, and that such a graft was considered
+"contrary to nature." Paul's own wording carries the contrast: the branch was wild "by nature" and
+was grafted "contrary to nature" (Romans 11:24). That is exactly his point to Gentile readers
+tempted toward pride (Romans 11:18, 20): *nothing in your position earned this.*
 
 ### Mercy to the foremost of sinners
 
@@ -257,10 +263,9 @@ these verses in its last section.
 
 **ἔκτρωμα** (*ektroma*, ek-TRO-mah, G1626) is a hard word -- "a miscarriage, a stillbirth," used in
 the Septuagint of a child born dead (Numbers 12:12, Job 3:16, Ecclesiastes 6:3). It is the only time
-the word appears in the New Testament, and Paul aims it at himself. He did not arrive at apostleship
-on the normal schedule, by walking with Jesus through His earthly ministry as the Eleven had. He
-arrived out of sequence, out of season, by an appearance of the risen Christ years after the others
-had already received theirs. Grafted contrary to nature. Born at the wrong time. Mercy shown to the
+the word appears in the New Testament, and Paul aims it at himself. The Eleven came to apostleship by
+walking with Jesus through His earthly ministry. Paul arrived out of sequence, out of season, by an appearance of the risen Christ after His ascension,
+when the forty days of appearances to the others had ended (Acts 1:3, 9). Grafted contrary to nature. Born at the wrong time. Mercy shown to the
 foremost of sinners. Three images, three passages, one recurring shape. God includes someone, or a
 whole people, on terms the ordinary order of things would never have produced.
 
@@ -271,8 +276,8 @@ of appointment, and the New Testament is careful about the difference. The Twelv
 a specific, closed set of conditions. Presence through the whole of Jesus's public ministry, and
 firsthand witness of the resurrection (Acts 1:21-22; see [The Twelve: Disciples and
 Apostles](twelve-apostles.md)). Paul meets neither in the ordinary sense. His own word for it,
-again, is *ektroma* -- last of all, and out of season. What he shares with the Twelve is not the
-manner of the calling but its source: none of them chose the role, and neither did he. "I did not
+again, is *ektroma* -- last of all, and out of season. What he shares with the Twelve is the
+calling's source: none of them chose the role, and neither did he. "I did not
 receive it from any man, nor was I taught it, but I received it through a revelation of Jesus
 Christ" (Galatians 1:12, ESV). That is Paul's own claim to the same unmediated, top-down
 commissioning Peter, Andrew, James, and John received on a Galilean hillside.
@@ -337,11 +342,10 @@ from memory. Greek text is the SBL Greek New Testament (CC BY 4.0), consulted vi
 - *NIV Biblical Theology Study Bible* (Zondervan, 2018) -- source for the explicit parallel
   drawn between God's unmerited choice of Israel (Deuteronomy 9:4-5) and unmerited mercy to Paul
   at 1 Timothy 1:16: "If Paul could be saved, anyone could." This is the closest any commentary
-  consulted comes to the connection this study draws, and is credited as its source rather than
-  presented as this study's own discovery.
-- *NIV Cultural Backgrounds Study Bible* (Zondervan, 2016) -- background on first-century olive
-  grafting practice and why Paul's "contrary to nature" image at Romans 11:24 runs backward from
-  the normal agricultural procedure.
+  consulted comes to the connection this study draws, and is credited here as its source.
+- *NIV Cultural Backgrounds Study Bible* (Zondervan, 2016) -- background on ancient olive
+  grafting: wild shoots grafted onto an unproductive domestic tree to strengthen it, a graft
+  considered "contrary to nature" (note on Romans 11:17-24).
 
 **Method.** The exegesis-before-application order followed here is that of Gordon D. Fee and
 Douglas Stuart, *How to Read the Bible for All Its Worth*, 4th ed. (Zondervan).

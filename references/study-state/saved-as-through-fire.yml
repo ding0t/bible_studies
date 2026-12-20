@@ -200,8 +200,10 @@ stages:
     done: true
     file: "docs/content/salvation/saved-as-through-fire.md"
   review:
-    done: false
-    validated: false
+    done: true
+    validated: true
+    notes: "review-bible-study 2026-12-20; see review_2026-12-20 below."
+
 
 open_questions:
   - "Published 2026-10-14 with links added from statement-of-faith.md 'Reward for the believer' and assurance-of-salvation.md 'When someone walks away'."
@@ -216,5 +218,115 @@ resources_consulted:
   - {type: commentary, title: "NIV / NKJV Cultural Backgrounds Study Bible", author: "Zondervan", note: "Metal refining vs straw burning (Zech 13:9; Mal 3:2-3; Isa 33:11-12); 'infants' as insult to the self-styled wise; Zech 3:2,4 behind Jude 23 and Jude 9."}
   - {type: other, title: "NLT Christian Basics / Life Application footnotes", author: "Tyndale", note: "Jude 22 'must reprove' variant; two-group manuscripts at Jude 23."}
   - {type: commentary, title: "CSB Ancient Faith Study Bible", author: "", note: "Footnote at 1 Cor 3:15: 'Or suffer'."}
-last_updated: "2026-10-14"
+last_updated: "2026-12-20"
 # 2026-10-14: comic docs/data/comics/saved-as-through-fire.toml embedded; two-fires table added; statement-of-faith Reward section given its scriptural grounds; when-love-grows-cold given the Zechariah 3 sentence.
+
+evidence:
+  - {id: 1cor3-15-esv, what: "ESV 1 Cor 3:15 (opening, table, discussion Q3)", tool: study_verse, args: {book: 1Cor, chapter: 3, verse: 15, work_id: esv-study-bible}, expect_contains: "though he himself will be saved, but only as through fire", checked: 2026-12-20}
+  - {id: 1cor3-15-niv, what: "NIV 1 Cor 3:15 'escaping through the flames'", tool: study_verse, args: {book: 1Cor, chapter: 3, verse: 15, work_id: niv-biblical-theology-study-bible}, expect_contains: "will be saved—even though only as one escaping through the flames", checked: 2026-12-20}
+  - {id: 1cor3-15-nlt, what: "NLT 1 Cor 3:15 'wall of flames'", tool: study_verse, args: {book: 1Cor, chapter: 3, verse: 15, work_id: nlt-life-application-study-bible}, expect_contains: "like someone barely escaping through a wall of flames", checked: 2026-12-20}
+  - {id: 1cor3-15-na28, what: "Greek of 1 Cor 3:15", tool: study_verse, args: {book: 1Cor, chapter: 3, verse: 15, work_id: na28-greek-nt}, expect_contains: "αὐτὸς δὲ σωθήσεται, οὕτως δὲ ὡς διὰ πυρός", checked: 2026-12-20}
+  - {id: 1cor3-3-na28, what: "sarkinos v1, sarkikoi twice + kata anthropon peripateite v3", tool: study_verse, args: {book: 1Cor, chapter: 3, verse: 3, work_id: na28-greek-nt}, expect_contains: "κατὰ ἄνθρωπον περιπατεῖτε", checked: 2026-12-20}
+  - {id: 1cor3-1-esv, what: "ESV 1 Cor 3:1 block", tool: study_verse, args: {book: 1Cor, chapter: 3, verse: 1, work_id: esv-study-bible}, expect_contains: "as people of the flesh, as infants in Christ", checked: 2026-12-20}
+  - {id: 1cor3-3-esv, what: "ESV 1 Cor 3:3 block", tool: study_verse, args: {book: 1Cor, chapter: 3, verse: 3, work_id: esv-study-bible}, expect_contains: "are you not of the flesh and behaving only in a human way?", checked: 2026-12-20}
+  - {id: 1cor3-5-esv, what: "ESV 1 Cor 3:5", tool: study_verse, args: {book: 1Cor, chapter: 3, verse: 5, work_id: esv-study-bible}, expect_contains: "Servants through whom you believed", checked: 2026-12-20}
+  - {id: 1cor3-9-esv, what: "ESV 1 Cor 3:9", tool: study_verse, args: {book: 1Cor, chapter: 3, verse: 9, work_id: esv-study-bible}, expect_contains: "You are God's field, God's building", checked: 2026-12-20}
+  - {id: 1cor3-10-esv, what: "ESV 1 Cor 3:10 block", tool: study_verse, args: {book: 1Cor, chapter: 3, verse: 10, work_id: esv-study-bible}, expect_contains: "someone else is building upon it", checked: 2026-12-20}
+  - {id: 1cor3-11-esv, what: "ESV 1 Cor 3:11 memory verse", tool: study_verse, args: {book: 1Cor, chapter: 3, verse: 11, work_id: esv-study-bible}, expect_contains: "For no one can lay a foundation other than that which is laid, which is Jesus Christ.", checked: 2026-12-20}
+  - {id: 1cor3-13-esv, what: "ESV 1 Cor 3:13", tool: study_verse, args: {book: 1Cor, chapter: 3, verse: 13, work_id: esv-study-bible}, expect_contains: "the fire will test what sort of work each one has done", checked: 2026-12-20}
+  - {id: 1cor3-17-esv, what: "ESV 1 Cor 3:17", tool: study_verse, args: {book: 1Cor, chapter: 3, verse: 17, work_id: esv-study-bible}, expect_contains: "If anyone destroys God's temple, God will destroy him", checked: 2026-12-20}
+  - {id: 1cor3-19-esv, what: "ESV 1 Cor 3:19", tool: study_verse, args: {book: 1Cor, chapter: 3, verse: 19, work_id: esv-study-bible}, expect_contains: "the wisdom of this world is folly with God", checked: 2026-12-20}
+  - {id: 1cor1-12-esv, what: "ESV 1 Cor 1:12", tool: study_verse, args: {book: 1Cor, chapter: 1, verse: 12, work_id: esv-study-bible}, expect_contains: "or “I follow Cephas,” or “I follow Christ.”", checked: 2026-12-20}
+  - {id: 1cor1-20-esv, what: "ESV 1 Cor 1:20", tool: study_verse, args: {book: 1Cor, chapter: 1, verse: 20, work_id: esv-study-bible}, expect_contains: "Has not God made foolish the wisdom of the world?", checked: 2026-12-20}
+  - {id: 1cor2-14-esv, what: "ESV 1 Cor 2:14", tool: study_verse, args: {book: 1Cor, chapter: 2, verse: 14, work_id: esv-study-bible}, expect_contains: "The natural person does not accept the things of the Spirit of God, for they are folly to him", checked: 2026-12-20}
+  - {id: 1cor4-5-esv, what: "ESV 1 Cor 4:5 (judgment before the time; commendation)", tool: study_verse, args: {book: 1Cor, chapter: 4, verse: 5, work_id: esv-study-bible}, expect_contains: "Then each one will receive his commendation from God", checked: 2026-12-20}
+  - {id: 1cor5-5-esv, what: "ESV 1 Cor 5:5", tool: study_verse, args: {book: 1Cor, chapter: 5, verse: 5, work_id: esv-study-bible}, expect_contains: "so that his spirit may be saved in the day of the Lord", checked: 2026-12-20}
+  - {id: 1cor5-11-esv, what: "ESV 1 Cor 5:11", tool: study_verse, args: {book: 1Cor, chapter: 5, verse: 11, work_id: esv-study-bible}, expect_contains: "not to associate with anyone who bears the name of brother", checked: 2026-12-20}
+  - {id: 1cor6-11-esv, what: "ESV 1 Cor 6:11", tool: study_verse, args: {book: 1Cor, chapter: 6, verse: 11, work_id: esv-study-bible}, expect_contains: "But you were washed, you were sanctified, you were justified in the name of the Lord Jesus Christ and by the Spirit of our God", checked: 2026-12-20}
+  - {id: 1cor12-7-esv, what: "ESV 1 Cor 12:7", tool: study_verse, args: {book: 1Cor, chapter: 12, verse: 7, work_id: esv-study-bible}, expect_contains: "for the common good", checked: 2026-12-20}
+  - {id: 1cor14-12-esv, what: "ESV 1 Cor 14:12", tool: study_verse, args: {book: 1Cor, chapter: 14, verse: 12, work_id: esv-study-bible}, expect_contains: "strive to excel in building up the church", checked: 2026-12-20}
+  - {id: 2cor5-10-esv, what: "ESV 2 Cor 5:10", tool: study_verse, args: {book: 2Cor, chapter: 5, verse: 10, work_id: esv-study-bible}, expect_contains: "we must all appear", checked: 2026-12-20}
+  - {id: matt16-26-esv, what: "ESV Matt 16:26", tool: study_verse, args: {book: Matt, chapter: 16, verse: 26, work_id: esv-study-bible}, expect_contains: "forfeits his soul", checked: 2026-12-20}
+  - {id: phil3-8-esv, what: "ESV Phil 3:8 (fixed 2026-12-20: verb is in 'suffered the loss')", tool: study_verse, args: {book: Phil, chapter: 3, verse: 8, work_id: esv-study-bible}, expect_contains: "I have suffered the loss of all things", checked: 2026-12-20}
+  - {id: phil3-8-na28, what: "Phil 3:8: zēmia noun for 'count as loss', zēmioō verb ezēmiōthēn", tool: study_verse, args: {book: Phil, chapter: 3, verse: 8, work_id: na28-greek-nt}, expect_contains: "τὰ πάντα ἐζημιώθην", checked: 2026-12-20}
+  - {id: 2pet1-11-esv, what: "ESV 2 Pet 1:11", tool: study_verse, args: {book: 2Pet, chapter: 1, verse: 11, work_id: esv-study-bible}, expect_contains: "there will be richly provided for you an entrance into the eternal kingdom of our Lord and Savior Jesus Christ", checked: 2026-12-20}
+  - {id: jude3-esv, what: "ESV Jude 3", tool: study_verse, args: {book: Jude, chapter: 1, verse: 3, work_id: esv-study-bible}, expect_contains: "about our common salvation", checked: 2026-12-20}
+  - {id: jude4-esv, what: "ESV Jude 4", tool: study_verse, args: {book: Jude, chapter: 1, verse: 4, work_id: esv-study-bible}, expect_contains: "who pervert the grace of our God into sensuality", checked: 2026-12-20}
+  - {id: jude7-esv, what: "ESV Jude 7", tool: study_verse, args: {book: Jude, chapter: 1, verse: 7, work_id: esv-study-bible}, expect_contains: "a punishment of eternal fire", checked: 2026-12-20}
+  - {id: jude9-esv, what: "ESV Jude 9", tool: study_verse, args: {book: Jude, chapter: 1, verse: 9, work_id: esv-study-bible}, expect_contains: "The Lord rebuke you.", checked: 2026-12-20}
+  - {id: jude19-esv, what: "ESV Jude 19", tool: study_verse, args: {book: Jude, chapter: 1, verse: 19, work_id: esv-study-bible}, expect_contains: "worldly people, devoid of the Spirit", checked: 2026-12-20}
+  - {id: jude23-esv, what: "ESV Jude 23 block", tool: study_verse, args: {book: Jude, chapter: 1, verse: 23, work_id: esv-study-bible}, expect_contains: "save others by snatching them out of the fire; to others show mercy with fear, hating even the garment stained by the flesh", checked: 2026-12-20}
+  - {id: jude24-esv, what: "ESV Jude 24 memory verse", tool: study_verse, args: {book: Jude, chapter: 1, verse: 24, work_id: esv-study-bible}, expect_contains: "Now to him who is able to keep you from stumbling and to present you blameless before the presence of his glory with great joy,", checked: 2026-12-20}
+  - {id: jude23-na28, what: "Jude 22-23 hous men... hous de... hous de; ek pyros harpazontes", tool: study_verse, args: {book: Jude, chapter: 1, verse: 23, work_id: na28-greek-nt}, expect_contains: "οὓς δὲ σῴζετε ἐκ πυρὸς ἁρπάζοντες, οὓς δὲ ἐλεᾶτε", checked: 2026-12-20}
+  - {id: jude22-nlt-fn, what: "NLT footnote: 'must reprove' variant at Jude 22", tool: study_note, args: {book: Jude, chapter: 1, verse: 22, note_type: footnote, work_id: nlt-christian-basics-bible}, expect_contains: "must reprove", checked: 2026-12-20}
+  - {id: jude23-nlt-fn, what: "NLT footnote: two-group manuscripts at Jude 23", tool: study_note, args: {book: Jude, chapter: 1, verse: 23, note_type: footnote, work_id: nlt-christian-basics-bible}, expect_contains: "only two categories", checked: 2026-12-20}
+  - {id: zech3-2-esv, what: "ESV Zech 3:2", tool: study_verse, args: {book: Zech, chapter: 3, verse: 2, work_id: esv-study-bible}, expect_contains: "Is not this a brand plucked from the fire?", checked: 2026-12-20}
+  - {id: zech3-4-esv, what: "ESV Zech 3:4 (speaker is 'the angel')", tool: study_verse, args: {book: Zech, chapter: 3, verse: 4, work_id: esv-study-bible}, expect_contains: "Behold, I have taken your iniquity away from you, and I will clothe you with pure vestments", checked: 2026-12-20}
+  - {id: zech3-8-esv, what: "ESV Zech 3:8", tool: study_verse, args: {book: Zech, chapter: 3, verse: 8, work_id: esv-study-bible}, expect_contains: "behold, I will bring my servant the Branch", checked: 2026-12-20}
+  - {id: zech3-9-esv, what: "ESV Zech 3:9", tool: study_verse, args: {book: Zech, chapter: 3, verse: 9, work_id: esv-study-bible}, expect_contains: "I will remove the iniquity of this land in a single day", checked: 2026-12-20}
+  - {id: zech3-2-mt, what: "MT Zech 3:2 'ud mutsal me'esh", tool: bible_verse, args: {book: Zech, chapter: 3, verse: 2, translation: ebible-heb}, expect_contains: "אוד מצל מאש", checked: 2026-12-20}
+  - {id: zech3-2-lxx, what: "LXX Zech 3:2", tool: bible_verse, args: {book: Zech, chapter: 3, verse: 2, translation: ebible-grcbrent}, expect_contains: "ὡς δαλὸς ἐξεσπασμένος ἐκ πυρός", checked: 2026-12-20}
+  - {id: amos4-11-lxx, what: "LXX Amos 4:11 shares hōs and pyros", tool: bible_verse, args: {book: Amos, chapter: 4, verse: 11, translation: ebible-grcbrent}, expect_contains: "ὡς δαλὸς", checked: 2026-12-20}
+  - {id: amos4-11-esv, what: "ESV Amos 4:11", tool: study_verse, args: {book: Amos, chapter: 4, verse: 11, work_id: esv-study-bible}, expect_contains: "a brand plucked out of the burning", checked: 2026-12-20}
+  - {id: john10-28-esv, what: "ESV John 10:28", tool: study_verse, args: {book: John, chapter: 10, verse: 28, work_id: esv-study-bible}, expect_contains: "no one will snatch them out of my hand", checked: 2026-12-20}
+  - {id: jas3-15-esv, what: "ESV Jas 3:15", tool: study_verse, args: {book: Jas, chapter: 3, verse: 15, work_id: esv-study-bible}, expect_contains: "earthly, unspiritual, demonic", checked: 2026-12-20}
+  - {id: jas5-20-esv, what: "ESV Jas 5:20", tool: study_verse, args: {book: Jas, chapter: 5, verse: 20, work_id: esv-study-bible}, expect_contains: "whoever brings back a sinner from his wandering will save his soul from death", checked: 2026-12-20}
+  - {id: gal6-1-esv, what: "ESV Gal 6:1", tool: study_verse, args: {book: Gal, chapter: 6, verse: 1, work_id: esv-study-bible}, expect_contains: "you who are spiritual should restore him in a spirit of gentleness. Keep watch on yourself, lest you too be tempted", checked: 2026-12-20}
+  - {id: psychikos-count, what: "psychikos 6x NT (1 Cor 2:14; 15:44 x2; 15:46; Jas 3:15; Jude 19)", tool: bible_concordance, args: {strongs: G5591, work_id: macula-greek-sblgnt}, expect_count: 6, checked: 2026-12-20}
+  - {id: sarkinos-count, what: "sarkinos 4x NT", tool: bible_concordance, args: {strongs: G4560, work_id: macula-greek-sblgnt}, expect_count: 4, checked: 2026-12-20}
+  - {id: zemioo-count, what: "zēmioō 6x NT incl. Matt 16:26, Phil 3:8", tool: bible_concordance, args: {strongs: G2210, work_id: macula-greek-sblgnt}, expect_count: 6, checked: 2026-12-20}
+  - {id: harpazo-count, what: "harpazō 14x NT", tool: bible_concordance, args: {strongs: G726, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "\"count\": 14", checked: 2026-12-20}
+  - {id: diakrinomai-jude, what: "diakrinomai twice in Jude (9, 22)", tool: bible_concordance, args: {strongs: G1252, work_id: macula-greek-sblgnt, book: Jude}, expect_count: 2, checked: 2026-12-20}
+  - {id: esvsb-1cor3-14, what: "ESVSB 'anyone who contributes in any way to building up the church'", tool: study_note, args: {book: 1Cor, chapter: 3, verse: 15, work_id: esv-study-bible}, expect_contains: "anyone who contributes in any way to building up the church", checked: 2026-12-20}
+  - {id: nivbt-1cor3-13, what: "NIVBTSB: fire does not punish, destroy or purify; it manifests", tool: study_note, args: {book: 1Cor, chapter: 3, verse: 13, work_id: niv-biblical-theology-study-bible}, expect_contains: "or purify", checked: 2026-12-20}
+  - {id: cbsb-1cor3-13, what: "Cultural Backgrounds: Zech 13:9; Mal 3:2-3 refining, Isa 33:11-12 straw", tool: study_note, args: {book: 1Cor, chapter: 3, verse: 13, work_id: niv-cultural-backgrounds-study-bible}, expect_contains: "Isa 33:11–12", checked: 2026-12-20}
+  - {id: heb10-12-esv, what: "ESV Heb 10:12 'a single sacrifice for sins' (Zech 3:9 Calvary reading; discussion Q3)", tool: study_verse, args: {book: Heb, chapter: 10, verse: 12, work_id: esv-study-bible}, expect_contains: "offered for all time a single sacrifice for sins", checked: 2026-12-20}
+  - {id: zech12-10-esv, what: "ESV Zech 12:10 'on him whom they have pierced'", tool: study_verse, args: {book: Zech, chapter: 12, verse: 10, work_id: esv-study-bible}, expect_contains: "when they look on me, on him whom they have pierced", checked: 2026-12-20}
+  - {id: zech13-1-esv, what: "ESV Zech 13:1 'to cleanse them from sin'", tool: study_verse, args: {book: Zech, chapter: 13, verse: 1, work_id: esv-study-bible}, expect_contains: "to cleanse them from sin and uncleanness", checked: 2026-12-20}
+  - {id: zech3-10-esv, what: "ESV Zech 3:10 'In that day' + vine and fig tree", tool: study_verse, args: {book: Zech, chapter: 3, verse: 10, work_id: esv-study-bible}, expect_contains: "In that day, declares the LORD of hosts, every one of you will invite his neighbor to come under his vine and under his fig tree", checked: 2026-12-20}
+  - {id: mic4-4-esv, what: "Micah 4:4 vine and fig tree (cited, not quoted)", tool: study_verse, args: {book: Mic, chapter: 4, verse: 4, work_id: esv-study-bible}, expect_contains: "under his vine and under his fig tree", checked: 2026-12-20}
+  - {id: 1cor3-21-esv, what: "ESV 1 Cor 3:21 'So let no one boast in men' (materials reading)", tool: study_verse, args: {book: 1Cor, chapter: 3, verse: 21, work_id: esv-study-bible}, expect_contains: "So let no one boast in men", checked: 2026-12-20}
+  - {id: cbsb-1cor1-12, what: "Cultural Backgrounds 1 Cor 1:12: hearers ranked speakers; disciples treated teachers as fathers", tool: study_note, args: {book: 1Cor, chapter: 1, verse: 12, work_id: niv-cultural-backgrounds-study-bible}, expect_contains: "judged and ranked speakers", checked: 2026-12-20}
+  - {id: cbsb-1cor1-12-fathers, what: "Cultural Backgrounds 1 Cor 1:12: teachers as fathers (cf. 4:15)", tool: study_note, args: {book: 1Cor, chapter: 1, verse: 12, work_id: niv-cultural-backgrounds-study-bible}, expect_contains: "Disciples sometimes treated teachers as fathers", checked: 2026-12-20}
+
+review_2026-12-20:
+  by: "review-bible-study (subagent); clear errors applied, everything contested left for the author"
+  checked:
+    - "Every ESV quotation (36 verses) against study_verse esv-study-bible: all verbatim. NIV and NLT 1 Cor 3:15 verbatim. NA28 1 Cor 3:1-3, 15; Jude 22-23; Phil 3:8. MT and LXX (Brenton) Zech 3:2, LXX Amos 4:11."
+    - "Counts re-run on macula-greek-sblgnt: psychikos 6, sarkinos 4, sarkikos 2x in 1 Cor 3:3, zēmioō 6, harpazō 14, diakrinomai 2x in Jude. All match."
+    - "Chafer, He That Is Spiritual: 1918 confirmed (archive.org copy, East Orange NJ). Warfield's review: Princeton Theological Review 17:2 (1919), beginning p. 322, 5.5 pp (Reformed Forum tabulation of Warfield's PTR reviews), so 322-327 holds. Neither text is held locally. The study cites no church father, so there was no patristic citation to check."
+    - "Statement of faith: consistent with 'Reward for the believer' (quotation of 'a son's work being assessed...' verbatim), Justification ('verdict neither improves nor erodes') and Glorification (certain). The statement has no explicit purgatory item."
+    - "Siblings (cross_study_claims '1 Corinthians 3'): judgment-seat-of-christ (primary), rapture, salt-light-and-aroma, partakers-of-the-divine-nature, assurance-of-salvation, test-the-spirits and when-love-grows-cold all agree. No conflict found."
+    - "Commentary cross-check (not previously cited): Bible Knowledge Commentary on 1 Cor 3:10-17 and Zech 3:8-10."
+    - "All internal links and anchors resolve to draft:false pages."
+  fixed:
+    - "Philippians 3:8: 'counting everything \"loss\"' is the noun zēmia; zēmioō is in 'I have suffered the loss of all things'. Sentence now quotes that clause (ESV)."
+    - "'Paul says so three verses later' (3:19 is four after 3:15, seven after 3:12) -> 'later in the chapter'."
+    - "'Those are the first words of Zechariah 3:2' -> 'the first words the LORD speaks in Zechariah 3:2' (the verse opens 'And the LORD said to Satan')."
+    - "'application of the passage rather than its first meaning' -> 'application of the passage, a step beyond its first meaning' (X-rather-than-Y)."
+  for_the_author:
+    - "Zechariah 3:9 'single day ... came at Calvary' is stated flat (also Key Takeaways bullet 3, discussion Q3). BKC (dispensational) prefers the Second Advent cleansing of Israel (Zech 12:10; 13:1), with the merits of the cross applied then, and names Calvary as the other view. Mark as contested, or give the case."
+    - "Purgatory: 1 Cor 3:15 is the classic Roman Catholic proof-text (Augustine, Enchiridion 69 and City of God 21.26; Gregory, Dialogues 4.39; Trent). The study's 'does not punish ... does not purify' implicitly answers it; consider naming it, ideally from patristic text fetched to the media volume. The negations are also an antithesis construction kept for that reason."
+    - "Materials of 1 Cor 3:12 identified flatly as the Corinthians' worldly wisdom; BKC lists four readings (quality of work, doctrine, motives, people). The text (3:18-21) supports the study's; consider one clause marking it."
+    - "Warfield's critique is summarised as 'a permanent class out of a stage'; his own wording is 'two kinds of Christians' on 'a misreading of 1 Cor. 2:9 ff', set against Chafer's higher-life teaching. Fair in substance; check wording against the review."
+    - "'a man's standing rose with the reputation of the teacher he attached himself to' (1 Cor 1:12 background): Cultural Backgrounds 1:12 supports ranking speakers and disciples treating teachers as fathers, not standing rising. Soften or source; the References list the CBSB notes on 3:1, 3:13, 3:17 only."
+    - "Zech 3:4: the study has 'The LORD ... says \"I have taken your iniquity away\"'; the ESV speaker is 'the angel' (of the LORD). Defensible by the angel-of-the-LORD identification, but the comic says 'The angel says'."
+    - "judgment-seat-of-christ.md (primary sibling on 1 Cor 3:10-15) links here twice but this study never links back. Suggest linking it in 'The fire of the Day' beside the rapture link, and under 'On this site'."
+    - "Greek phrases without transliteration: αὐτὸς δὲ σωθήσεται... (Two verses), κατὰ ἄνθρωπον περιπατεῖτε, ὡς / πυρός, οὓς μὲν..., the LXX phrase. strongs_suggest also flags ἐκ πυρὸς ἁρπάζοντες (no tagged word)."
+  size: "4,894 words before the fixes, 4,909 after (wc -w; budget 4,000). Over budget before review; simplify-bible-study candidate (the carnal-Christian section and the 2 Peter 1:11 paragraph are the obvious trims)."
+
+applied_2026-12-20:
+  by: "develop pass (subagent) applying review_2026-12-20 for_the_author items, author-approved"
+  changes:
+    - "Zech 3:9 'single day': prose (What God did for Joshua) now marks it contested. Calvary (Heb 10:12; 10:10-14) vs the Second Coming cleansing of Israel (Zech 12:10; 13:1), preferred by F. Duane Lindsey, BKC on Zech 3:8-10 ('more likely a reference to the day of His Second Advent', with the merits of His death applied to believing Israel). Study holds the Second Advent reading on textual grounds ('this land'; 'In that day' + vine and fig tree, Zech 3:10 / Mic 4:4), with its price paid once at Calvary. Key Takeaways bullet 3 and discussion Q3 made consistent (cross paid for it; Heb 10:12)."
+    - "Statement of faith check: consistent with the dispensational, pretribulational section (visible return to reign) and Justification ('At the cross God declared me holy once for all'). The statement says nothing explicit on Israel's national cleansing; no conflict."
+    - "Purgatory named once in 'The fire of the Day': Catechism of the Catholic Church §1031 cites 1 Cor 3:15 (footnote 605, with 1 Pet 1:7) for purgatory, under Florence and Trent, quoting Gregory, Dialogues 4.39 (checked at vatican.va ENG0015/__P2N.HTM). Augustine, Enchiridion 69: 'Tale aliquid etiam post hanc vitam fieri, incredibile non est, et utrum ita sit, quaeri potest' (Migne PL 40, ${BIBLE_MEDIA_ROOT}/reference/patristics/augustine-migne-pl40-latin.txt ~line 18045). Trent's Session 25 decree on purgatory (3-4 Dec 1563) cites no verse (papalencyclicals.net), so the study does not attribute 1 Cor 3:15 to Trent. Gregory's Dialogues not held locally, so not cited for 1 Cor 3:15. The existing 'does not punish ... does not purify' negation now has its named reader (rule 5 exception)."
+    - "Materials of 1 Cor 3:12: one sentence names the other readings (quality, doctrine, motives, converts: David K. Lowery, BKC on 1 Cor 3:12, four views) and grounds the study's in 1 Cor 3:18-21 (quotes 3:19 and 3:21, ESV)."
+    - "Warfield: paraphrase replaced with his words 'two kinds of Christians' and 'a misreading of 1 Cor. 2:9 ff' (verified as quoted from the review on kimriddlebarger.com 'Fire and water do not mix'; monergism.com transcription returned 403). Original PTR page not seen."
+    - "'a man's standing rose with the reputation of the teacher' -> 'Audiences in Greek cities judged and ranked public speakers, and disciples could treat a teacher as a father (compare 1 Corinthians 4:15)' per NIV Cultural Backgrounds 1:12; References updated with 1:12."
+    - "Zech 3:4 speaker: 'The LORD ... has the filthy garments taken off, says ...' -> 'The LORD rebukes the accuser. The angel of the LORD has the filthy garments taken off, tells Joshua ...'; 3:8-9 given to 'the LORD of hosts' (3:7, 9)."
+    - "Linked judgment-seat-of-christ.md (draft: false) in 'The fire of the Day' beside the rapture link and first under 'On this site'."
+    - "Transliterated: autos de sōthēsetai, houtōs de hōs dia pyros; kata anthrōpon peripateite; hōs / pyros; hous men... hous de... hous de; hōs dalos exespasmenos ek pyros; ek pyros harpazontes."
+    - "References: added BKC (Lowery; Lindsey), Catechism §1031, Augustine Enchiridion 69 (PL 40)."
+  size: "Validator read-words (References and outline excluded): ~3,361 before this pass, 3,565 after (+~200, of which ~27 are the requested transliterations). wc -w 4,909 -> ~5,230. Under the validator's 4,000 budget; wc -w over it."
+  simplify_recommendation: "See the report: fork the carnal-Christian section; merge the repeated assurance/limits material; tighten the 2 Peter 1:11 paragraph and the two-fires introduction."

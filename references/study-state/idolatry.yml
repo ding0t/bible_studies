@@ -113,8 +113,8 @@ stages:
     done: true
     file: "docs/content/sin/idolatry.md"
   review:
-    done: false
-    validated: true # 2026-10-22: validate-content clean apart from provenance (filled at commit); mkdocs build --strict passes
+    done: true # 2026-12-20, see review_2026-12-20
+    validated: true # 2026-12-20: npm run validate passes with no error or warning on this file; Check 23 counts 3,974 of 4,000
 
 open_questions:
   - "NIV/NKJV Cultural Backgrounds note on Deut 32:17 argues the shedim 'would not have been considered demons' (Akkadian shedu / Deir Alla shdyn). Paul's quotation of the LXX at 1 Cor 10:20 reads them as demons, as do Ps 106:37 and the ESV Study Bible. Per the ancient-witness-over-modern-gloss rule, Paul's reading carries the argument; give the background note one marked sentence."
@@ -126,4 +126,81 @@ resources_consulted:
   - {type: commentary, title: "NIV / NKJV Cultural Backgrounds Study Bible", author: "Zondervan", note: "Contributed: LXX renders false gods as demons (Ps 96:5; 106:37; Isa 65:3, 11) and early Jewish/Christian sources agree with Paul; Ezek 14:3 amulet suggestion; Deut 32:17 shedim background note, which disagrees with Paul's reading — see open_questions."}
   - {type: commentary, title: "NIV Biblical Theology Study Bible", author: "Zondervan", note: "Col 3:5 confirmed: the vices summarised as idolatry, 'wanting more and more'."}
   - {type: other, title: "NLT footnote, Ezekiel 14:3", author: "Tyndale", note: "gillulim, lit. 'round things', probably alludes to dung."}
-last_updated: "2026-10-22"
+last_updated: "2026-12-20"
+
+review_2026-12-20:
+  by: "review-bible-study (subagent); clear errors applied, everything else left for the author"
+  checked:
+    - "Every ESV quotation (about 60 verses, body, Key Takeaways, memory verses, table, comic alt text) re-queried in study-notes.db: all verbatim. Trimmed openings ('Although', 'All the gods', 'Be on your guard', 'It is he') drop a leading 'For'/'Take care, and' and are acceptable."
+    - "Greek and Hebrew re-read: LXX Deut 32:17 and 32:21 (Brenton), LXX Ps 105:20 vs SBLGNT Rom 1:23, SBLGNT 1 Cor 8:4; 10:18, 20, 22; Col 3:5 (article on pleonexia only); Matt 6:24 and 1 Thess 1:9 douleuo; Rom 1:25 latreuo; WLC Ezek 14:3 phrase, 1 Sam 15:23 teraphim, Lev 17:7 se'irim, Ps 96:5 elilim; Strong's numbers all match MACULA tags."
+    - "Counts re-run with bible_concordance: shed 2 (Deut 32:17; Ps 106:37); gillulim 48, 39 in Ezekiel; eidololatria 4 (1 Cor 10:14; Gal 5:20; Col 3:5; 1 Pet 4:3); mur twice in Jer 2:11. All match."
+    - "Phase 4: 'four verses later' (Rom 1:21->25; Deut 32:17->21) correct; 'every text that names demons with idols describes sacrifice or worship' holds (2 Chr 11:15; LXX Ps 95:5 and Isa 65:3, 11 also fit); 'greed is the only sin eidololatria defines' holds."
+    - "Commentary cross-check (uncited works): NIV Biblical Theology on 1 Cor 10:18-22 and NKJV Cultural Backgrounds on 10:19-22 confirm (idol nothing, demons behind it, Deut 32:21 at v. 22); LSB footnote at 1 Cor 10:22 'In OT, Yahweh, cf. Deut 32:19-21' confirms. CSB footnote 'Other mss read Gentiles' at 10:20 is incidental (ESV 'pagans')."
+    - "Siblings: lords-supper.md#the-table-of-the-lord-alone agrees and links back to #the-song-of-moses; those-called-gods anchor exists; every linked page is draft: false."
+    - "Statement of faith: consistent (God the Son, Salvation, Sanctification). No conflict."
+    - "Context: genre (topical) covered; occasion (Corinth, exile) covered; literary context of 1 Cor 8-10 covered; original language covered; cultural/transcultural line partial (implicit in 'never carved at all'); principle across Scripture covered."
+  fixed:
+    - "'Israel's first idol shows' -> 'Israel's golden calf shows': Israel kept the idols of Egypt before Sinai (Ezekiel 20:7-8; Joshua 24:14), so 'first' was false."
+    - "Temple-meat sentence citation '(1 Corinthians 8:10)' -> '(1 Corinthians 8:10; 10:25)': 8:10 is the dining room, 10:25 the meat market."
+    - "gillulim word study gave the transliteration twice and no Hebrew: '*Gillulim* (*gillulim*, ...' -> '<span dir=\"rtl\">גִּלּוּלִים</span> (*gillulim*, ...'."
+    - "Reflowed one overlong line in 'Why God is jealous' (no wording change)."
+  for_the_author:
+    - "1 John 5:20 'He is the true God' is read as Jesus throughout (Key Takeaways, prayer, thesis, Turning back, comic). The referent of houtos is contested (NIV Biblical Theology: Father or Son; nearest antecedent is 'his Son Jesus Christ', while 'him who is true' is the Father, cf. John 17:3). Mark it, or give the case for the Son once."
+    - "'Jesus told a woman at a well, beside a cistern': John 4:6, 11 call it a pege (spring) and phrear (well); LXX Jer 2:13 has lakkous (cisterns). The bridge is the study's; consider 'beside a well'."
+    - "alignment_ranking: G2844 (participant/partner), G4124 (covetousness/greed), H8163 (goat demons/male goat), H8655 (teraphim/household gods) have no word-renderings.toml decision; the study uses both renderings of G2844 and G4124 without saying which it follows."
+    - "Pronunciations missing on latreuo, eidolon, koinonos, parazeloo, mur, se'irim, teraphim, eidololatria, douleuo; strongs_suggest flags the untagged Ezek 14:3 phrase."
+    - "Style: bare intensifier 'exactly' twice ('describe idolatry exactly'; 'did exactly that'); narrated argument 'the statement this study can defend is precise'. Antithesis density low (about 1 per 800 words)."
+    - "review_gaps: Deut 5:8-9 (Exod 20 restated), Ps 135:15-18 (Ps 115 twin), and LXX Ps 95:5 'the gods of the nations are demons', which would strengthen the Septuagint sentence under The Song of Moses."
+  size: "Check 23 count 3,974 of 4,000 after fixes (+3 words). No fork needed; if anything is added, 'Made to worship' (overlaps true-worship.md) and 'Pride, the door to the idol' (overlaps pride.md) are the candidates to tighten."
+
+applied_2026-12-20:
+  by: "subagent, at the author's approval of review_2026-12-20 (ESV 2016 text)"
+  changes:
+    - "1 John 5:20: marked contested once, in Turning back: 'Who \"He\" is, houtos (G3778), is contested.' Case for the Son (nearest name 'his Son Jesus Christ'; John 1:1, 18; 20:28); case for the Father ('him who is true'; John 17:3). The study reads it as the Son, linked to statement-of-faith.md#god-the-son. The thesis, description, Key Takeaways, prayer, comic and discussion question 3 left as they were."
+    - "'Jesus told a woman at a well, beside a cistern' -> 'Jesus told a woman beside a well (John 4:6, 11)'; the next sentence keeps the Jeremiah 2:13 cisterns link."
+    - "Renderings chosen (author-approved; for word-renderings.toml): G2844 'participant' (ESV 1 Cor 10:18, 20; 'or partner' dropped); G4124 'greed' in the study's prose, introduced with 'The ESV renders it \"covetousness\"; this study calls it greed.' ('covetousness or pride' -> 'greed or pride'; 'covetous heart' -> 'greedy heart'); H8163 'goat demons' (ESV Lev 17:7), stated at the word; H8655 'household gods' (ESV Gen 31:19), replacing 'household idols'."
+    - "Pronunciations added: latreuo lah-TRYOO-oh, eidolon AY-doh-lon, koinonos koy-noh-NOS, parazeloo pah-rah-zay-LOH-oh, mur MOOR, se'irim seh-ee-REEM, teraphim teh-rah-FEEM, eidololatria ay-doh-loh-lah-TREE-ah, douleuo dool-YOO-oh (stress from the Strong's accents; another study has latreuo as 'lat-ryoo-OH', off the accent). Ezekiel 14:3 phrase tagged H5927."
+    - "Style: 'describe idolatry exactly' and 'did exactly that' lose 'exactly'; 'So the statement this study can defend is precise: **where...**' -> '**Where a god is worshipped in the LORD's place, the worship goes to demons.**'"
+    - "Song of Moses: added 'Their Greek of Psalm 96:5, which the Septuagint numbers 95:5, reads panta hoi theoi ton ethnon daimonia, \"all the gods of the nations are demons\".'"
+    - "Budget: Made to worship cut its repeats of Romans 1:25 and Jeremiah 2:13 (quoted in full elsewhere; citations kept), 'Paul traces what happens instead', 'The worship they withheld...', the 'two ends' restatement and the closing two sentences (said again in Turning back). Pride cut 'What Scripture does describe is', 'but it is not a term the Bible uses' (restates 'Scripture never calls pride idolatry') and 'Used carefully, the two studies fit'. All facts and citations kept."
+    - "Reflowed the edited paragraphs to 100 columns."
+  checks: "Check 23 count 3,981 of 4,000. npm run validate: no error or warning on this file (the run's one error is scripture/translations.md, another agent's edit in progress). strongs_suggest: nothing flagged. verify_claims --only-evidence: 37 entries, 0 failing, 0 unverified."
+
+evidence:
+  - {id: isa44-17-esv, what: "carpenter's prayer", tool: study_verse, args: {book: Isa, chapter: 44, verse: 17, work_id: esv-study-bible}, expect_contains: "Deliver me, for you are my god!", checked: 2026-12-20}
+  - {id: col3-5-esv, what: "covetousness, which is idolatry", tool: study_verse, args: {book: Col, chapter: 3, verse: 5, work_id: esv-study-bible}, expect_contains: "and covetousness, which is idolatry", checked: 2026-12-20}
+  - {id: 1jn5-20-esv, what: "memory verse", tool: study_verse, args: {book: 1John, chapter: 5, verse: 20, work_id: esv-study-bible}, expect_contains: "He is the true God and eternal life", checked: 2026-12-20}
+  - {id: 1cor8-4-esv, what: "idol has no real existence", tool: study_verse, args: {book: 1Cor, chapter: 8, verse: 4, work_id: esv-study-bible}, expect_contains: "an idol has no real existence", checked: 2026-12-20}
+  - {id: 1cor10-20-esv, what: "block quote 10:20", tool: study_verse, args: {book: 1Cor, chapter: 10, verse: 20, work_id: esv-study-bible}, expect_contains: "what pagans sacrifice they offer to demons and not to God", checked: 2026-12-20}
+  - {id: 1cor10-25-esv, what: "meat market citation added", tool: study_verse, args: {book: 1Cor, chapter: 10, verse: 25, work_id: esv-study-bible}, expect_contains: "sold in the meat market", checked: 2026-12-20}
+  - {id: deut32-17-esv, what: "block quote", tool: study_verse, args: {book: Deut, chapter: 32, verse: 17, work_id: esv-study-bible}, expect_contains: "They sacrificed to demons that were no gods", checked: 2026-12-20}
+  - {id: deut32-21-esv, what: "jealous with what is no god", tool: study_verse, args: {book: Deut, chapter: 32, verse: 21, work_id: esv-study-bible}, expect_contains: "They have made me jealous with what is no god", checked: 2026-12-20}
+  - {id: lev17-7-esv, what: "goat demons", tool: study_verse, args: {book: Lev, chapter: 17, verse: 7, work_id: esv-study-bible}, expect_contains: "sacrifice their sacrifices to goat demons, after whom they whore", checked: 2026-12-20}
+  - {id: ps106-20-esv, what: "exchanged the glory", tool: study_verse, args: {book: Ps, chapter: 106, verse: 20, work_id: esv-study-bible}, expect_contains: "They exchanged the glory of God for the image of an ox that eats grass", checked: 2026-12-20}
+  - {id: ps106-38-esv, what: "idols of Canaan", tool: study_verse, args: {book: Ps, chapter: 106, verse: 38, work_id: esv-study-bible}, expect_contains: "whom they sacrificed to the idols of Canaan", checked: 2026-12-20}
+  - {id: jer2-13-esv, what: "fountain and cisterns", tool: study_verse, args: {book: Jer, chapter: 2, verse: 13, work_id: esv-study-bible}, expect_contains: "broken cisterns that can hold no water", checked: 2026-12-20}
+  - {id: job31-28-esv, what: "false to God above", tool: study_verse, args: {book: Job, chapter: 31, verse: 28, work_id: esv-study-bible}, expect_contains: "for I would have been false to God above", checked: 2026-12-20}
+  - {id: hab1-16-esv, what: "sacrifices to his net", tool: study_verse, args: {book: Hab, chapter: 1, verse: 16, work_id: esv-study-bible}, expect_contains: "he sacrifices to his net and makes offerings to his dragnet", checked: 2026-12-20}
+  - {id: 1sam15-23-esv, what: "presumption as idolatry", tool: study_verse, args: {book: 1Sam, chapter: 15, verse: 23, work_id: esv-study-bible}, expect_contains: "presumption is as iniquity and idolatry", checked: 2026-12-20}
+  - {id: ezek14-7-esv, what: "separates himself", tool: study_verse, args: {book: Ezek, chapter: 14, verse: 7, work_id: esv-study-bible}, expect_contains: "who separates himself from me, taking his idols into his heart", checked: 2026-12-20}
+  - {id: ezek20-8-esv, what: "Israel kept Egypt's idols before Sinai (fix to 'first idol')", tool: study_verse, args: {book: Ezek, chapter: 20, verse: 8, work_id: esv-study-bible}, expect_contains: "nor did they forsake the idols of Egypt", checked: 2026-12-20}
+  - {id: shed-count, what: "shed occurs twice", tool: bible_concordance, args: {strongs: H7700, work_id: macula-hebrew-wlc, count_only: true}, expect_contains: "2", checked: 2026-12-20}
+  - {id: gillulim-count, what: "gillulim 48x", tool: bible_concordance, args: {strongs: H1544, work_id: macula-hebrew-wlc, count_only: true}, expect_contains: "48", checked: 2026-12-20}
+  - {id: gillulim-ezek, what: "gillulim 39x in Ezekiel", tool: bible_concordance, args: {strongs: H1544, work_id: macula-hebrew-wlc, book: Ezek, count_only: true}, expect_contains: "39", checked: 2026-12-20}
+  - {id: eidololatria-count, what: "eidololatria 4x", tool: bible_concordance, args: {strongs: G1495, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "4", checked: 2026-12-20}
+  - {id: lxx-deut32-17, what: "Paul quotes LXX Deut 32:17", tool: bible_verse, args: {book: Deut, chapter: 32, verse: 17, translation: ebible-grcbrent}, expect_contains: "δαιμονίοις, καὶ οὐ Θεῷ", checked: 2026-12-20}
+  - {id: lxx-deut32-21, what: "parazeloo in LXX Deut 32:21", tool: bible_verse, args: {book: Deut, chapter: 32, verse: 21, translation: ebible-grcbrent}, expect_contains: "παρεζήλωσάν με", checked: 2026-12-20}
+  - {id: lxx-ps105-20, what: "LXX Ps 105:20 behind Rom 1:23", tool: bible_verse, args: {book: Ps, chapter: 105, verse: 20, translation: ebible-grcbrent}, expect_contains: "ἠλλάξαντο τὴν δόξαν αὐτῶν ἐν ὁμοιώματι μόσχου", checked: 2026-12-20}
+  - {id: nivbt-1jn5-20, what: "1 John 5:20 referent contested (for the author)", tool: study_note, args: {book: 1John, chapter: 5, verse: 20, work_id: niv-biblical-theology-study-bible}, expect_contains: "Refers to either God the Father or Jesus", checked: 2026-12-20}
+  - {id: 1jn5-20-sblgnt, what: "houtos is the subject of 'the true God'", tool: bible_verse, args: {book: 1John, chapter: 5, verse: 20, translation: sblgnt}, expect_contains: "οὗτός ἐστιν ὁ ἀληθινὸς θεὸς", checked: 2026-12-20}
+  - {id: jn17-3-esv, what: "case for the Father", tool: study_verse, args: {book: John, chapter: 17, verse: 3, work_id: esv-study-bible}, expect_contains: "the only true God", checked: 2026-12-20}
+  - {id: jn1-1-esv, what: "case for the Son", tool: study_verse, args: {book: John, chapter: 1, verse: 1, work_id: esv-study-bible}, expect_contains: "the Word was God", checked: 2026-12-20}
+  - {id: jn1-18-esv, what: "case for the Son", tool: study_verse, args: {book: John, chapter: 1, verse: 18, work_id: esv-study-bible}, expect_contains: "the only God, who is at the Father's side", checked: 2026-12-20}
+  - {id: jn20-28-esv, what: "Thomas's confession", tool: study_verse, args: {book: John, chapter: 20, verse: 28, work_id: esv-study-bible}, expect_contains: "My Lord and my God!", checked: 2026-12-20}
+  - {id: jn4-6-esv, what: "beside the well", tool: study_verse, args: {book: John, chapter: 4, verse: 6, work_id: esv-study-bible}, expect_contains: "sitting beside the well", checked: 2026-12-20}
+  - {id: jn4-11-esv, what: "the well is deep", tool: study_verse, args: {book: John, chapter: 4, verse: 11, work_id: esv-study-bible}, expect_contains: "the well is deep", checked: 2026-12-20}
+  - {id: jn4-23-esv, what: "true worshipers", tool: study_verse, args: {book: John, chapter: 4, verse: 23, work_id: esv-study-bible}, expect_contains: "the true worshipers will worship the Father in spirit and truth", checked: 2026-12-20}
+  - {id: gen31-19-esv, what: "teraphim rendered household gods", tool: study_verse, args: {book: Gen, chapter: 31, verse: 19, work_id: esv-study-bible}, expect_contains: "her father's household gods", checked: 2026-12-20}
+  - {id: rom1-21-esv, what: "Made to worship quotation", tool: study_verse, args: {book: Rom, chapter: 1, verse: 21, work_id: esv-study-bible}, expect_contains: "they did not honor him as God or give thanks to him", checked: 2026-12-20}
+  - {id: acts17-16-esv, what: "Athens quotation", tool: study_verse, args: {book: Acts, chapter: 17, verse: 16, work_id: esv-study-bible}, expect_contains: "his spirit was provoked within him as he saw that the city was full of idols", checked: 2026-12-20}
+  - {id: lxx-ps95-5, what: "LXX Ps 95:5 = English Ps 96:5, gods of the nations are demons", tool: bible_verse, args: {book: Ps, chapter: 95, verse: 5, translation: ebible-grcbrent}, expect_contains: "οἱ θεοὶ τῶν ἐθνῶν δαιμόνια", checked: 2026-12-20}

@@ -103,3 +103,39 @@ kind = "wording"
 follow = "despise"
 status = "proposed"
 why = "ἐξουθενέω (exoutheneō) is to treat as nothing. The ULT's \"despise\" and the BSB's \"belittle\" (Romans 14:3) name the same contempt; the ESV gives \"despised\" (1 Corinthians 1:28), \"despise\" (Romans 14:3, 10) and \"treated with contempt\" (Luke 18:9; 23:11), and the site glosses the word \"despise\" while quoting the ESV's wording in each verse."
+
+[G2844]
+kind = "wording"
+follow = "participant"
+status = "proposed"
+why = "κοινωνός (koinōnos) is one who shares in a thing with others. The ESV's \"participants\" (1 Corinthians 10:18, 20) keeps Paul's point that eating at an altar is sharing in it; the BSB's \"partners\" names the same relation."
+
+[G4124]
+kind = "wording"
+follow = "greed"
+status = "proposed"
+why = "πλεονεξία (pleonexia) is the desire to have more. The site's own prose says \"greed\"; the ESV's \"covetousness, which is idolatry\" (Colossians 3:5) is quoted as printed."
+
+[H8163]
+kind = "interpretive"
+follow = "goat demons"
+status = "proposed"
+why = "שָׂעִיר (saʿir) is a male goat, and in the plural, where Israel sacrificed to them, the ESV has \"goat demons\" (Leviticus 17:7). A study of idolatry follows the ESV there, because the verse is about worship offered to beings, and gives \"male goat\" where the animal is meant."
+
+[H8655]
+kind = "wording"
+follow = "household gods"
+status = "proposed"
+why = "תְּרָפִים (teraphim) are small cult images kept in the home. The ESV's \"household gods\" (Genesis 31:19) says what they were; the transliteration teraphim names them."
+
+[G2657]
+kind = "wording"
+follow = "look closely"
+status = "proposed"
+why = "κατανοέω (katanoeō) is to fix the mind on a thing, to look closely and consider it. The ESV gives \"notice\" for the log in your own eye (Matthew 7:3) and \"Consider\" for the ravens (Luke 12:24); the site glosses it \"look closely\" and quotes the ESV's word in each verse."
+
+[G4632]
+kind = "wording"
+follow = "vessel"
+status = "proposed"
+why = "σκεῦος (skeuos) is any household object, and above all a container. The ESV's \"chosen instrument\" (Acts 9:15) and \"vessels\" (Romans 9:21-23; 2 Timothy 2:20-21) carry the picture of something made and filled for a use; the site glosses it \"vessel\" and quotes the ESV's word in each verse."

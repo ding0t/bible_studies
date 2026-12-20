@@ -8,7 +8,7 @@ draft: false
 primary_passage: "1 Corinthians 3:10-15; Jude 1:22-23"
 bible_references: ["1 Corinthians 1:10-12", "1 Corinthians 1:20", "1 Corinthians 2:14-16", "1 Corinthians 3:1-4", "1 Corinthians 3:5-9", "1 Corinthians 3:16-23", "1 Corinthians 4:5", "1 Corinthians 5:5", "1 Corinthians 5:11", "1 Corinthians 6:9-11", "2 Corinthians 5:10", "Jude 1:3-4", "Jude 1:7", "Jude 1:9", "Jude 1:19-21", "Jude 1:24-25", "Zechariah 3:1-9", "Amos 4:11", "Galatians 6:1", "James 5:19-20", "John 10:28-29"]
 date_created: 2026-10-14
-date_modified: 2026-11-28
+date_modified: 2026-12-20
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -44,8 +44,9 @@ clothed him clean, sends you to pull drifting brothers and sisters back in mercy
   things to light (1 Corinthians 4:5). Jesus is the one who examines His people's work, and He ends
   the examination with "commendation from God" (1 Corinthians 4:5, ESV).
 - Zechariah's vision of Joshua the high priest ends with "behold, I will bring my servant the
-  Branch" and "I will remove the iniquity of this land in a single day" (Zechariah 3:8-9, ESV). The
-  cleansing Joshua received in a vision, Jesus accomplished at the cross.
+  Branch" and "I will remove the iniquity of this land in a single day" (Zechariah 3:8-9, ESV). Jesus
+  paid for that cleansing at the cross, whichever day Zechariah means (see
+  [What God did for Joshua](#what-god-did-for-joshua)).
 - Jesus keeps what is His: "no one will snatch them out of my hand" (John 10:28, ESV). Jude uses the
   same verb, ἁρπάζω (*harpazō*, G726), for the church snatching people out of the fire (Jude 23).
 
@@ -98,8 +99,8 @@ sin while I love them. Keep us both from stumbling, as you are able to do. In Je
 
 The phrase many readers remember is the NIV's: the builder "will be saved—even though only as one
 escaping through the flames" (1 Corinthians 3:15, NIV). Paul's Greek is shorter: αὐτὸς δὲ σωθήσεται,
-οὕτως δὲ ὡς διὰ πυρός, "he himself will be saved, but so, as through fire." The ESV and NASB keep
-Paul's "as through fire"; the NIV and NLT ("like someone barely escaping through a wall of flames")
+οὕτως δὲ ὡς διὰ πυρός (*autos de sōthēsetai, houtōs de hōs dia pyros*), "he himself will be saved,
+but so, as through fire." The ESV and NASB keep Paul's "as through fire"; the NIV and NLT ("like someone barely escaping through a wall of flames")
 spell out the picture, which is a man getting out of a building that is burning down around him.
 
 In 1 Corinthians 3 the fire tests a believer's **work**. The building burns; the builder gets out.
@@ -124,10 +125,10 @@ what to do now, before the Day, for those drifting that way.
 
 Paul wrote 1 Corinthians from Ephesus, probably in the spring of AD 53-55 (1 Corinthians 16:8). The
 first thing he raises is a report from Chloe's people: "each one of you says, 'I follow Paul,' or 'I
-follow Apollos,' or 'I follow Cephas,' or 'I follow Christ'" (1 Corinthians 1:12, ESV). Greek
-cities prized eloquent teachers, and a man's standing rose with the reputation of the teacher he
-attached himself to. The Corinthians had brought that habit into the church. Paul answers it for
-three chapters with the cross: "Has not God made foolish the wisdom of the world?"
+follow Apollos,' or 'I follow Cephas,' or 'I follow Christ'" (1 Corinthians 1:12, ESV). Audiences
+in Greek cities judged and ranked public speakers, and disciples could treat a teacher as a father
+(compare 1 Corinthians 4:15). The Corinthians had brought that habit into the church. Paul answers
+it for three chapters with the cross: "Has not God made foolish the wisdom of the world?"
 (1 Corinthians 1:20, ESV). [Is Christ Divided?](../christian-life/is-christ-divided.md) follows
 that answer through 1 Corinthians 4:7, and into how believers treat other churches now.
 
@@ -153,9 +154,9 @@ Then Paul turns to the Corinthians and changes the word:
 > among you, are you not of the flesh and behaving only in a human way?
 
 "Of the flesh" is σάρκινος (*sarkinos*, G4560) in verse 1 and σαρκικός (*sarkikos*, G4559) twice
-in verse 3. "Behaving only in a human way" is κατὰ ἄνθρωπον περιπατεῖτε, "you walk according to
-man." Paul calls them brothers, places them "in Christ", and says their jealousy and quarrelling is
-the world's way of living. They have the Spirit; they are not living by Him.
+in verse 3. "Behaving only in a human way" is κατὰ ἄνθρωπον περιπατεῖτε (*kata anthrōpon
+peripateite*), "you walk according to man." Paul calls them brothers, places them "in Christ", and
+says their jealousy and quarrelling is the world's way of living. They have the Spirit; they are not living by Him.
 
 This shows that God does not disown His children for being immature. Paul keeps feeding them, milk
 because they cannot yet take more, and he writes them a long letter to bring them on. The worldly
@@ -189,15 +190,16 @@ and the letter supports that: every believer is given a gift "for the common goo
 (1 Corinthians 14:12, ESV). Applying the passage to every believer's whole life, as this site's
 [statement of faith](../about/statement-of-faith.md#reward-for-the-believer) does, is a further step.
 It is a fair one, since Paul goes on to call each body a temple of the Spirit (1 Corinthians
-6:19), but it is application of the passage rather than its first meaning.
+6:19), but it is application of the passage, a step beyond its first meaning.
 
 ### Gold or straw
 
 Gold, silver and precious stones survive fire. Wood, hay and straw feed it. The Old Testament used
 both pictures: metal refined in fire for God's people tested (Zechariah 13:9; Malachi 3:2-3), and
-stubble burnt for the wicked consumed (Isaiah 33:11-12). In context the straw is the Corinthians'
-own building material: the world's wisdom, boasting in men, rivalry over teachers. Paul says so
-three verses later: "the wisdom of this world is folly with God" (1 Corinthians 3:19, ESV).
+stubble burnt for the wicked consumed (Isaiah 33:11-12). Readings of the materials vary
+(quality, doctrine, motives, converts). The chapter's close supports reading the straw as the
+Corinthians' own: the world's wisdom, boasting in men, rivalry over teachers. "The wisdom of this
+world is folly with God... So let no one boast in men" (1 Corinthians 3:19-21, ESV).
 
 ### The fire of the Day
 
@@ -205,8 +207,14 @@ three verses later: "the wisdom of this world is folly with God" (1 Corinthians 
 δοκιμάζω (*dokimazō*, G1381), the word for assaying gold, which
 [Test the Spirits](../christian-life/test-the-spirits.md) studies. The fire tests and reveals. It
 does not punish the builder, and it does not purify him; it shows "what sort of work each one has
-done" (1 Corinthians 3:13, ESV). The setting is the judgment seat of Christ, where "we must all
-appear" (2 Corinthians 5:10, ESV). This site places that judgment at Christ's coming for His church
+done" (1 Corinthians 3:13, ESV). The *Catechism of the Catholic Church* cites
+1 Corinthians 3:15 for purgatory (§1031), a fire after death that Augustine had called "not
+incredible" (*Enchiridion* 69). Paul's fire tests the work, and the builder comes through it
+"saved" (1 Corinthians 3:15, ESV).
+
+The setting is the judgment seat of Christ, where "we must all appear" (2 Corinthians 5:10, ESV),
+which [The Judgment Seat of Christ](../last-things/judgment-seat-of-christ.md) studies in full. This
+site places that judgment at Christ's coming for His church
 ([The judgments](../last-things/rapture.md#the-judgments)), and its statement of faith calls it "a
 son's work being assessed, not a trial to determine whether he is a son."
 
@@ -214,15 +222,15 @@ son's work being assessed, not a trial to determine whether he is a son."
 
 "He will suffer loss" is ζημιωθήσεται (*zēmiōthēsetai*, from ζημιόω, *zēmioō*, G2210), the verb
 Jesus uses for a man who gains the world and "forfeits his soul" (Matthew 16:26, ESV) and Paul for
-counting everything "loss" for Christ (Philippians 3:8). Here what is lost is the reward the work
-would have earned (1 Corinthians 3:14). The man is not lost: αὐτὸς δὲ σωθήσεται, "he himself will be
-saved."
+what he gave up for Christ: "I have suffered the loss of all things" (Philippians 3:8, ESV). Here
+what is lost is the reward the work would have earned (1 Corinthians 3:14). The man is not lost:
+αὐτὸς δὲ σωθήσεται, "he himself will be saved."
 
 The picture is a builder standing on a solid foundation while everything he put up over it burns.
 He walks out with his life and nothing else. A whole lifetime of building is gone, and he is saved.
 The Amos 4:11 "brand plucked out of the burning" image is close to this, and the Greek of Amos 4:11
-shares Paul's ὡς ("as", G5613) and πυρός ("fire", G4442). Paul may have had it in mind; the verse is not quoted,
-so treat the link as possible.
+shares Paul's ὡς (*hōs*, "as", G5613) and πυρός (*pyros*, "fire", G4442). Paul may have had it
+in mind; the verse is not quoted, so treat the link as possible.
 
 Peter describes the other end of the scale. For the believer who grows in faith, virtue and the
 rest of his list, "there will be richly provided for you an entrance into the eternal kingdom of our
@@ -271,9 +279,9 @@ can do both.
 
 Lewis Sperry Chafer, the dispensational theologian who founded Dallas Theological Seminary, built
 three classes of person on 1 Corinthians 2:14-3:3 in *He That Is Spiritual* (1918): the natural man
-(*psychikos*), the carnal man (*sarkikos*), and the spiritual man (*pneumatikos*). Reformed critics,
-starting with B. B. Warfield's 1919 review, argued that this makes a permanent class out of a stage
-Paul rebukes.
+(*psychikos*), the carnal man (*sarkikos*), and the spiritual man (*pneumatikos*). Reformed critics
+answered at once: B. B. Warfield's 1919 review objected that Chafer taught "two kinds of
+Christians" on "a misreading of 1 Cor. 2:9 ff".
 
 The case for the category is in the text. Paul calls the *sarkikoi* brothers and "infants in Christ",
 distinguishes them from the *psychikos* by word, and 1 Corinthians 3:15 has a real believer lose a
@@ -303,8 +311,8 @@ covers Jude 20-21), and then go to the people the false teaching has touched:
 > 22 And have mercy on those who doubt; 23 save others by snatching them out of the fire; to others
 > show mercy with fear, hating even the garment stained by the flesh.
 
-The Greek repeats οὓς μὲν... οὓς δὲ... οὓς δὲ, "some... others... others", which most modern
-translations read as three groups:
+The Greek repeats οὓς μὲν... οὓς δὲ... οὓς δὲ (*hous men... hous de... hous de*), "some...
+others... others", which most modern translations read as three groups:
 
 - **Those who doubt** (διακρινομένους, *diakrinomenous*, G1252), wavering under the false teachers'
   influence. They receive mercy. Jude uses the same verb in verse 9 for Michael "disputing" with the
@@ -336,8 +344,9 @@ takes these passages up in full.
 
 ### Jude reads Zechariah 3 twice
 
-Jude has Michael say "The Lord rebuke you" to the devil (Jude 9, ESV). Those are the first words of
-Zechariah 3:2. The rest of that verse, and the two after it, give Jude 23 its fire and its garment:
+Jude has Michael say "The Lord rebuke you" to the devil (Jude 9, ESV). Those are the first words the
+LORD speaks in Zechariah 3:2. The rest of that verse, and the two after it, give Jude 23 its fire
+and its garment:
 
 > ✝️ Zechariah 3:1-4 (ESV)
 >
@@ -350,23 +359,29 @@ Zechariah 3:2. The rest of that verse, and the two after it, give Jude 23 its fi
 
 "A brand plucked from the fire" is <span dir="rtl">אוּד מֻצָּל מֵאֵשׁ</span> (*ud mutsal me'esh*,
 H181), a stick pulled half-burnt out of the fire. The Greek Old Testament renders it ὡς δαλὸς
-ἐξεσπασμένος ἐκ πυρός, and Jude's ἐκ πυρὸς ἁρπάζοντες ("snatching out of fire") takes up its last
-words. Joshua stood for a people just brought back from exile, scorched by judgment they had
-deserved.
+ἐξεσπασμένος ἐκ πυρός (*hōs dalos exespasmenos ek pyros*), and Jude's ἐκ πυρὸς ἁρπάζοντες (*ek
+pyros harpazontes*, "snatching out of fire") takes up its last words. Joshua stood for a people
+just brought back from exile, scorched by judgment they had deserved.
 
 ### What God did for Joshua
 
 Joshua has an accuser at his right hand and filthy clothes on his back. He says nothing in his own
-defence. The LORD rebukes the accuser, has the filthy garments taken off, says "I have taken your
-iniquity away from you", and clothes him clean (Zechariah 3:4, ESV). Then He points past Joshua:
-"behold, I will bring my servant the Branch... and I will remove the iniquity of this land in a
-single day" (Zechariah 3:8-9, ESV).
+defence. The LORD rebukes the accuser. The angel of the LORD has the filthy garments taken off,
+tells Joshua "I have taken your iniquity away from you", and promises him pure vestments
+(Zechariah 3:4, ESV). Then the LORD of hosts points past Joshua: "behold, I will bring my servant
+the Branch... and I will remove the iniquity of this land in a single day" (Zechariah 3:8-9, ESV).
+
+Which day is contested. Many read it as Calvary, where Christ offered "a single sacrifice for sins"
+(Hebrews 10:12, ESV). The dispensational *Bible Knowledge Commentary* (F. Duane Lindsey) prefers the Second
+Coming, when Israel looks "on him whom they have pierced" (Zechariah 12:10, ESV) and a fountain
+opens "to cleanse them from sin" (Zechariah 13:1, ESV). The text leans that way: the promise is for
+"this land", and "In that day" follows, with its vine and fig tree (Zechariah 3:10; Micah 4:4). So
+the day of cleansing is Israel's, at His return. Its price was paid once, at Calvary, and that is
+why a believer standing on your Son Jesus can be saved even through fire.
 
 This shows that God rescues before He reforms. He pulls the brand out while it is still smoking,
-silences the accuser, and then deals with the clothes. The single day of Zechariah 3:9 came at
-Calvary, where your Son Jesus bore iniquity once for all, and it is why a believer standing on Him
-can be saved even through fire. That is grace: favour given to people with nothing to stand on but
-God's choice of them.
+silences the accuser, and then deals with the clothes. That is grace: favour given to people with
+nothing to stand on but God's choice of them.
 
 ### The rescuer was rescued first
 
@@ -389,8 +404,9 @@ from stumbling and to present you blameless before the presence of his glory wit
    teachers and the world's idea of wisdom (1 Corinthians 1:12, 20; 3:19). What would the
    equivalent straw be in a church today?
 3. **Christ.** Zechariah's vision moves from Joshua's clean clothes to "my servant the Branch" and
-   iniquity removed "in a single day" (Zechariah 3:8-9). How does the cross make it possible for a
-   believer to be "saved, but only as through fire"?
+   iniquity removed "in a single day" (Zechariah 3:8-9), paid for by Christ's "single sacrifice"
+   (Hebrews 10:12). How does the cross make it possible for a believer to be "saved, but only as
+   through fire"?
 4. **The hard part.** Paul assures the badly-building believer that he will be saved
    (1 Corinthians 3:15), and warns the Corinthians "Do not be deceived" about a life that is simply
    the world's (1 Corinthians 6:9-11). How do you hold both when you think about someone you love?
@@ -406,8 +422,8 @@ from stumbling and to present you blameless before the presence of his glory wit
   permissions.
 - NIV Biblical Theology Study Bible (Zondervan), notes on 1 Corinthians 3:1-23, 3:13, 3:15 and
   Jude 22-23. NIV text of 1 Corinthians 3:15 quoted from this edition.
-- NIV and NKJV Cultural Backgrounds Study Bibles (Zondervan), notes on 1 Corinthians 3:1, 3:13, 3:17
-  and Jude 23, for the refining and straw imagery and for Zechariah 3 behind Jude 9 and 23.
+- NIV and NKJV Cultural Backgrounds Study Bibles (Zondervan), notes on 1 Corinthians 1:12, 3:1, 3:13,
+  3:17 and Jude 23, for the refining and straw imagery and for Zechariah 3 behind Jude 9 and 23.
 - NLT Christian Basics Bible and NLT Life Application Study Bible (Tyndale), footnotes on Jude 22-23
   recording the "reprove" reading and the two-group manuscripts; NLT text of 1 Corinthians 3:15.
 - NASB 1995 and 2020 (The Lockman Foundation), consulted for 1 Corinthians 3:15 and Jude 22-23.
@@ -419,9 +435,14 @@ from stumbling and to present you blameless before the presence of his glory wit
   Zechariah 3:2 and Amos 4:11.
 - Lewis Sperry Chafer, *He That Is Spiritual* (1918); B. B. Warfield, review of *He That Is
   Spiritual*, *Princeton Theological Review* 17, no. 2 (1919): 322-327.
+- John F. Walvoord and Roy B. Zuck, eds., *The Bible Knowledge Commentary* (Victor, 1983-85): David
+  K. Lowery on 1 Corinthians 3:12, F. Duane Lindsey on Zechariah 3:8-10.
+- *Catechism of the Catholic Church*, §1031; Augustine, *Enchiridion* 69 (Migne, *Patrologia
+  Latina* 40).
 
 ### On this site
 
+- [The Judgment Seat of Christ](../last-things/judgment-seat-of-christ.md)
 - [Statement of Faith: Reward for the believer](../about/statement-of-faith.md#reward-for-the-believer)
 - [Assurance of Salvation](assurance-of-salvation.md)
 - [Partakers of the Divine Nature](../christian-life/partakers-of-the-divine-nature.md)
