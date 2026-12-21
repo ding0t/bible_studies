@@ -1,4 +1,5 @@
-"""Draw the salvation plates: two-debts-to-scale for salvation/the-unforgiving-servant.md.
+"""Draw the salvation plates: two-debts-to-scale for salvation/the-unforgiving-servant.md, and
+three-tenses for salvation/justified-sanctified-glorified.md.
 
     python3 utils/build_salvation_graphics.py
 
@@ -8,13 +9,20 @@ opened out, six thousand denarii, one dot a denarius, with the fellow servant's 
 its first row. Solid is what a source states (Festus for the Attic talent, Josephus for the tax of
 Herod's heirs, Matthew 20:2 for a day's wage); dashed is reckoned from those, or the Hebrew
 reckoning that doubles the sum.
+
+three-tenses is a sequence plate with a relationship grid on it: time runs down through five stations
+(before time, the cross, faith, your life, Christ's appearing), the left column marks when each of the
+three words falls, and the Father, the Son and the Spirit each have a column of what the text says
+they do at that station. Solid is a text that says it; dashed is the study's reading (Romans 8:30's
+past tense as a certain future).
 """
 
 from pathlib import Path
 
-from lib.larkin import (W, PAPER, INK, MUTED, CARD, RED, RED_TINT, GOLD_EDGE, GOLD_TINT, BLUE,
-                        BLUE_TINT, text, svg_open, heading, credit, closing, node,
-                        key_solid_dashed, esc)
+from lib.larkin import (W, PAPER, INK, MUTED, CARD, RED, RED_TINT, GOLD, GOLD_EDGE, GOLD_TINT,
+                        BLUE, BLUE_TINT, text, svg_open, heading, credit, closing, node, banner,
+                        arrow, arrow_path, key_solid_dashed, esc)
+from lib.pictos import pict
 
 OUT = Path(__file__).resolve().parent.parent / "docs" / "content" / "assets" / "img" / "salvation"
 
@@ -168,9 +176,181 @@ def two_debts_to_scale():
                      + out + [credit(y), "</svg>"]) + "\n"
 
 
+# three-tenses: every cell is (rows, dashed). Rows quote the ESV, checked against study-notes.db
+# for the study; the references are the study's own.
+STATIONS = [
+    ("Before time", "Ephesians 1:4"),
+    ("At the cross", "Romans 4:25"),
+    ("When you believe", "Romans 5:1"),
+    ("Through your life", "Romans 6:22"),
+    ("When Christ appears", "Colossians 3:4"),
+]
+PERSONS = [("The Father", "radiance"), ("The Son", "cross"), ("The Spirit", "dove")]
+CELLS = [
+    [[("Chose you, “that we should be holy”", "body"), ("Ephesians 1:4", "ref")],
+     [("“He chose us in him”", "quote"), ("Ephesians 1:4", "ref")],
+     [("Chose you “to be saved, through sanctification by the Spirit”", "body"),
+      ("2 Thessalonians 2:13", "ref")]],
+    [[("“Did not spare his own Son but gave him up for us all”", "quote"), ("Romans 8:32", "ref")],
+     [("“Delivered up for our trespasses and raised for our justification”", "quote"),
+      ("Romans 4:25", "ref")],
+     None],
+    [[("“It is God who justifies”", "quote"), ("Romans 8:33", "ref")],
+     [("“Justified in Christ”, “sanctified in Christ Jesus”", "quote"),
+      ("Galatians 2:17; 1 Corinthians 1:2", "ref")],
+     [("“By the Spirit of our God”; “the Spirit of adoption”", "quote"),
+      ("1 Corinthians 6:11; Romans 8:15", "ref")]],
+    [[("Disciplines you, “that we may share his holiness”", "body"), ("Hebrews 12:10", "ref")],
+     [("You are “being transformed into the same image”", "body"), ("2 Corinthians 3:18", "ref")],
+     [("“By the Spirit you put to death the deeds of the body”", "quote"), ("Romans 8:13", "ref")]],
+    [[("“He who raised Christ Jesus… will also give life to your mortal bodies”", "quote"),
+      ("Romans 8:11", "ref")],
+     [("“Glorified with him”, “like his glorious body”", "quote"),
+      ("Romans 8:17; Philippians 3:21", "ref")],
+     [("“Through his Spirit who dwells in you”: the firstfruits now", "body"),
+      ("Romans 8:11, 23", "ref")]],
+]
+# What the left column marks at each station: (label, gloss, reference, colour, tint)
+WORDS = {
+    2: [("JUSTIFIED", "once: the verdict", "Romans 5:1", RED, RED_TINT),
+        ("SANCTIFIED", "once: set apart", "1 Corinthians 6:11", BLUE, BLUE_TINT)],
+    3: [("SANCTIFIED", "growing: made holy", "Romans 6:22", BLUE, BLUE_TINT)],
+    4: [("GLORIFIED", "once: body and all", "Colossians 3:4", GOLD_EDGE, GOLD_TINT)],
+}
+ADOPTION = [("Declared His child", "“The Spirit of adoption… ‘Abba! Father!’”", "Romans 8:15"),
+            ("Raised as His child", "“He disciplines us for our good”", "Hebrews 12:10"),
+            ("Revealed as His child", "“The revealing of the sons of God”", "Romans 8:19, 23")]
+
+
+def three_tenses():
+    out = []
+    y = 40
+    out += heading("Justified, sanctified, glorified",
+                   "One salvation in three tenses: from the Father, in Christ, by the Spirit", y=y)
+    y += 78
+
+    x0, w0 = 30, 168            # the stations and the three words
+    cw, gap = 156, 7            # the three persons
+    cx = [x0 + w0 + 12 + i * (cw + gap) for i in range(3)]
+    spine = x0 + 14
+
+    # Column heads: the image Scripture gives each person, never a face.
+    for (name, icon), x in zip(PERSONS, cx):
+        out.append(pict(icon, x + cw / 2, y + 22, 40))
+        out.append(text(x + cw / 2, y + 62, name.upper(), 14, "middle", "bold", spacing="1.5"))
+    out.append(text(x0 + w0 / 2, y + 30, "WHEN", 14, "middle", "bold", spacing="1.5"))
+    out.append(text(x0 + w0 / 2, y + 48, "and the three words", 13, "middle", fill=MUTED, italic=True))
+    y += 78
+
+    top = y
+    row_mid = {}
+    for i, (station, sref) in enumerate(STATIONS):
+        # Height of the row is its tallest card, or the word markers if taller.
+        built = []
+        hmax = 0
+        for j, rows in enumerate(CELLS[i]):
+            if rows is None:
+                built.append(None)
+                continue
+            svg, h = node(cx[j], y + 8, cw, rows, pad=8)
+            built.append((svg, h))
+            hmax = max(hmax, h)
+        markers = WORDS.get(i, [])
+        mh = 40 + 58 * len(markers)
+        rh = max(hmax + 16, mh)
+        if i % 2 == 0:
+            out.append(f'<rect x="{x0 - 6}" y="{y}" width="{W - 2 * x0 + 12}" height="{rh}" '
+                       f'fill="{GOLD_TINT}" fill-opacity="0.45"/>')
+        for b in built:
+            if b:
+                out += b[0]
+        # The station on the spine.
+        out.append(f'<circle cx="{spine}" cy="{y + 18}" r="6" fill="{INK}"/>')
+        out.append(text(spine + 14, y + 23, station, 14 if len(station) < 18 else 13, weight="bold"))
+        my = y + 40
+        for label, gloss, ref, colour, tint in markers:
+            out.append(f'<rect x="{spine + 14}" y="{my}" width="{w0 - 30}" height="52" rx="5" '
+                       f'fill="{tint}" stroke="{colour}" stroke-width="1.6"/>')
+            out.append(text(spine + 22, my + 18, label, 13.5, weight="bold", fill=colour, spacing="1"))
+            out.append(text(spine + 22, my + 33, gloss, 12.5))
+            out.append(text(spine + 22, my + 46, ref, 11, fill=MUTED, italic=True))
+            my += 58
+        row_mid[i] = (y, rh)
+        y += rh
+
+    # The spine runs down the whole of time.
+    out.append(f'<path d="M{spine} {top + 10} V{y - 6}" stroke="{INK}" stroke-width="2.2"/>')
+    out.append(f'<path d="M{spine - 7} {y - 14} L{spine} {y} L{spine + 7} {y - 14} Z" fill="{INK}"/>')
+
+    # The growing holiness: a wedge down the life row, narrow at faith, full at the appearing.
+    ly, lh = row_mid[3]
+    gx = spine + 2
+    out.append(f'<path d="M{gx} {ly + 26} L{gx + 1} {ly + 26} L{gx + 9} {ly + lh} L{gx} {ly + lh} Z" '
+               f'fill="{BLUE}" fill-opacity="0.75"/>')
+
+    # Romans 8:30: glorified written in the same past tense as justified. A reading, so dashed.
+    jy = row_mid[2][0] + 40 + 26
+    gy = row_mid[4][0] + 40 + 26
+    rx = x0 + 4
+    out += arrow_path([(spine + 14, jy), (rx, jy), (rx, gy), (spine + 14, gy)], colour=GOLD_EDGE,
+                      dashed=True, width=1.6, head=8)
+    my = (jy + gy) / 2
+    out.append(f'<g transform="translate({rx - 6} {my}) rotate(-90)">'
+               + text(0, 0, "Romans 8:30: written as done", 11.5, "middle", fill=GOLD_EDGE, italic=True,
+                      extra=f'stroke="{PAPER}" stroke-width="4" paint-order="stroke"') + '</g>')
+    y += 34
+
+    # Adoption: the Father's thread through all three.
+    out += banner(W / 2, y, 330, "ADOPTED: THE FATHER'S THREAD", fill=INK)
+    y += 42
+    aw, ag = 200, 26
+    ax0 = (W - (3 * aw + 2 * ag)) / 2
+    hs = []
+    for k, (title, quote, ref) in enumerate(ADOPTION):
+        svg, h = node(ax0 + k * (aw + ag), y, aw, [(title, "title"), (quote, "quote"), (ref, "ref")],
+                      pad=9, min_h=96, centre=True, stroke=GOLD_EDGE, sw=1.8)
+        out += svg
+        hs.append(h)
+        if k:
+            ax = ax0 + k * (aw + ag)
+            out += arrow(ax - ag + 3, y + 48, ax - 3, y + 48, colour=GOLD_EDGE, head=8)
+    y += max(hs) + 16
+    out.append(text(W / 2, y + 4, "υἱοθεσία (huiothesia), adoption as sons: Romans 8:15 at faith, Romans 8:23 at the end",
+                    12.5, "middle", fill=MUTED, italic=True))
+    y += 30
+    out += key_solid_dashed(150, y, "Stated in the text", "The study's reading of a text")
+    y += 64
+    svg, h = closing(y, "“Those whom he called he also justified, and those whom he justified he also glorified.”",
+                     "Romans 8:30 (ESV)")
+    out += svg
+    y += h + 40
+
+    desc = ("A chart of one salvation in three tenses. Time runs down through five stations: before time, "
+            "at the cross, when you believe, through your life, and when Christ appears. The left column marks "
+            "the three words: justified, once, when you believe (Romans 5:1); sanctified, once, set apart when "
+            "you believe (1 Corinthians 6:11), and then growing through your life (Romans 6:22); glorified, "
+            "once, body and all, when Christ appears (Colossians 3:4). A dashed arrow joins justified to "
+            "glorified: Romans 8:30 writes the future glory in the same past tense. Three columns give what "
+            "the Father, the Son and the Spirit do at each station. Before time: the Father chose you to be "
+            "holy (Ephesians 1:4), in the Son (Ephesians 1:4), to be saved through sanctification by the Spirit "
+            "(2 Thessalonians 2:13). At the cross: the Father did not spare His Son (Romans 8:32); the Son was "
+            "delivered up and raised for our justification (Romans 4:25). When you believe: it is God who "
+            "justifies (Romans 8:33); justified in Christ and sanctified in Christ Jesus (Galatians 2:17; "
+            "1 Corinthians 1:2); by the Spirit of our God, the Spirit of adoption (1 Corinthians 6:11; Romans "
+            "8:15). Through your life: the Father disciplines you to share His holiness (Hebrews 12:10); you are "
+            "transformed into the Son's image (2 Corinthians 3:18); by the Spirit you put to death the deeds of "
+            "the body (Romans 8:13). When Christ appears: the Father gives life to your mortal bodies (Romans "
+            "8:11); glorified with Christ, like His glorious body (Romans 8:17; Philippians 3:21); through His "
+            "Spirit, the firstfruits now (Romans 8:11, 23). Below, adoption as the Father's thread: declared His "
+            "child (Romans 8:15), raised as His child (Hebrews 12:10), revealed as His child (Romans 8:19, 23). "
+            "Closing verse: Romans 8:30.")
+    return "\n".join(svg_open(y, "Justified, sanctified, glorified: one salvation in three tenses", desc)
+                     + out + [credit(y), "</svg>"]) + "\n"
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    for name, fn in [("two-debts-to-scale", two_debts_to_scale)]:
+    for name, fn in [("two-debts-to-scale", two_debts_to_scale), ("three-tenses", three_tenses)]:
         (OUT / f"{name}.svg").write_text(fn(), encoding="utf-8")
         print(f"wrote {OUT / name}.svg")
 

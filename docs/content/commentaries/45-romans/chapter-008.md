@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 8:28-30 (primary passage)
 - ["I Will Not Drink Again": The Last Supper and the Cups of Passover](../../feasts/last-supper-four-cups.md) — 8:23
 - [A New Heaven and a New Earth](../../last-things/new-heaven-and-new-earth.md) — 8:21
 - [As the Snake Was Lifted Up: The Bronze Serpent and the Son of Man](../../jesus/as-the-snake-was-lifted.md) — 8:3

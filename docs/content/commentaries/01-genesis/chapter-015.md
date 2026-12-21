@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [Faith](../../salvation/faith.md) — 15:6
+- [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 15:6
 - [Sin and Sorcery](../../sin/sorcery.md) — 15:16
 - [Six Days of History](../../last-things/six-days-of-history.md) — 15:5
 - [The Bright Morning Star: How Scripture Uses 'Star'](../../jesus/the-bright-morning-star.md) — 15:5-6

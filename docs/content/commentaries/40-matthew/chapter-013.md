@@ -18,6 +18,7 @@ draft: false
 - [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 13:44-46 (primary passage)
 - [First Take the Log Out](../../christian-life/first-take-the-log-out.md) — 13:55
 - [Hurt by the Church: Wolves, Weeds and the Good Shepherd](../../christian-life/hurt-by-the-church.md) — 13:24-30
+- [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 13:43
 - [One Taken, One Left](../../last-things/one-taken-one-left.md) — 13:30
 - [Run the Race: Come to Me, All Who Are Weary](../../christian-life/run-the-race.md) — 13:1
 - [Scribes and Pharisees: a Trade and a School](../../scripture/scribes-and-pharisees.md) — 13:52

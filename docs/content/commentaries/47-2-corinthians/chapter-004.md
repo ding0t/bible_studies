@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [At Home with the Lord](../../last-things/at-home-with-the-lord.md) — 4:16-18
+- [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 4:16-18
 - [Know the Truth](../../christian-life/know-the-truth.md) — 4:4
 - [Precious Stones in Scripture](../../god/precious-stones.md) — 4:6
 - [Salt, Light and the Aroma of Christ](../../christian-life/salt-light-and-aroma.md) — 4:6

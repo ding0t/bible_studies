@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 26:18
 - [Paul: Apostle to the Gentiles](../../biblical-figures/paul.md) — 26:12-18
 - [Scribes and Pharisees: a Trade and a School](../../scripture/scribes-and-pharisees.md) — 26:5
 - [The Way](../../jesus/the-way.md) — 26:28

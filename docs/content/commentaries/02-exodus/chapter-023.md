@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 23:7
 - [Tabernacles: God Dwelling with His People](../../feasts/tabernacles.md) — 23:16
 - [The Angel of the LORD: God the Son Before Bethlehem](../../jesus/the-angel-of-the-lord.md) — 23:20-23
 - [The Bride of Christ](../../israel-and-church/bride-of-christ.md) — 23:20

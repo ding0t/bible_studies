@@ -18,6 +18,7 @@ draft: false
 - [Charting End Times](../../last-things/prophecy-chart.md) — 1:23
 - [In Humility](../../christian-life/humility.md) — 1:17
 - [Is Christ Divided?](../../christian-life/is-christ-divided.md) — 1:15-18
+- [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 1:6
 - [Pride](../../sin/pride.md) — 1:6
 - [The Bride of Christ](../../israel-and-church/bride-of-christ.md) — 1:6
 - [The Names of the Holy Spirit](../../holy-spirit/names-of-the-holy-spirit.md) — 1:19

@@ -26,6 +26,7 @@ draft: false
 - [Dating the Nativity: 3/2 BC](../../chronology/dating-the-nativity.md) — 23:24
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 23:5-6
 - [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 23:2-4
+- [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 23:10-11
 - [Six Days of History](../../last-things/six-days-of-history.md) — 23:2-44
 - [The Mustard Seed and the Leaven: A Small Kingdom That Fills the Whole](../../last-things/the-mustard-seed-and-the-leaven.md) — 23:15-17
 - [The Trumpet Call of God](../../last-things/trumpet.md) — 23:23-25

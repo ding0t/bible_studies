@@ -17,6 +17,7 @@ draft: false
 - [Assurance of Salvation](../../salvation/assurance-of-salvation.md) — 1:13-14
 - [At Home with the Lord](../../last-things/at-home-with-the-lord.md) — 1:14
 - [Christians and Deliverance Ministry](../../spiritual-beings/deliverance/christians-and-deliverance.md) — 1:14
+- [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 1:3-14
 - [The Ark of the Covenant](../../jesus/the-heavenly-pattern/ark.md) — 1:9
 - [The Bride of Christ](../../israel-and-church/bride-of-christ.md) — 1:13-14
 - [The Donkey and Her Prophet: How God Turned a Hired Curse into a Star](../../biblical-figures/the-donkey-and-her-prophet.md) — 1:3

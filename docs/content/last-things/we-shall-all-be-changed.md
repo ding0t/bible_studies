@@ -7,7 +7,7 @@ draft: false
 primary_passage: "1 Corinthians 15:35-58"
 bible_references: ["1 Corinthians 15:12", "1 Corinthians 15:20-26", "Genesis 2:7", "Isaiah 25:8", "Isaiah 26:19", "Hosea 13:14", "Job 14:7-14", "Job 19:25-27", "Job 33:24-28", "Job 42:17", "Psalm 102:26", "Acts 2:27", "1 Corinthians 2:14-15", "Romans 5:14", "Philippians 3:20-21", "Romans 8:11", "Romans 8:23", "Romans 8:29", "1 John 3:2", "1 Thessalonians 4:16-17", "2 Corinthians 5:1-4", "Luke 24:36-43", "John 20:19-27", "1 Timothy 6:16", "Hebrews 1:12", "Revelation 6:11", "Daniel 12:2-3", "Job 19:25-27", "1 Corinthians 15:8", "Acts 26:13", "Revelation 1:16", "Luke 24:26", "1 Timothy 3:16", "Acts 1:3", "Matthew 17:2"]
 date_created: 2026-09-28
-date_modified: 2026-11-13
+date_modified: 2026-12-21
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -303,7 +303,7 @@ purpose God set before time; the other is the day it is done to your body.
 
 *From the plate: the image you have borne, and the image you will bear.*
 
-This is the doctrine of glorification, and it shows that God finishes His work. The image of God in
+This is the doctrine of [glorification](../salvation/justified-sanctified-glorified.md), and it shows that God finishes His work. The image of God in
 which Adam was made (Genesis 1:27) is restored in Christ and completed in your body at His coming.
 God set out to make a humanity in His image, and the resurrection is the day that purpose is
 complete.

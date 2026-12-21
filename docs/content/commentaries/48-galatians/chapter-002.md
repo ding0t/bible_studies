@@ -15,6 +15,7 @@ draft: false
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 2:1
 - [Grace](../../salvation/grace.md) — 2:21
 - [John son of Zebedee](../../biblical-figures/john.md) — 2:9
+- [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 2:16-17
 - [Paul: Apostle to the Gentiles](../../biblical-figures/paul.md) — 2:7-9
 - [Simon Peter](../../biblical-figures/peter.md) — 2:11-14
 - [Take Up Your Cross](../../christian-life/take-up-your-cross.md) — 2:12

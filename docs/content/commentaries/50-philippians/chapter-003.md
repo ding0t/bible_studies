@@ -15,6 +15,7 @@ draft: false
 - [At Home with the Lord](../../last-things/at-home-with-the-lord.md) — 3:21
 - [Faith](../../salvation/faith.md) — 3:2
 - [In Humility](../../christian-life/humility.md) — 3:7-8
+- [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 3:9
 - [Paul: Apostle to the Gentiles](../../biblical-figures/paul.md) — 3:4-11
 - [Pride](../../sin/pride.md) — 3:4-9
 - [Run the Race: Come to Me, All Who Are Weary](../../christian-life/run-the-race.md) — 3:12-14

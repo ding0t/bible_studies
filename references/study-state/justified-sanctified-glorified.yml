@@ -1,0 +1,131 @@
+slug: "justified-sanctified-glorified"
+title: "Justified, Sanctified, Glorified"
+status: published
+target_path: "docs/content/salvation/justified-sanctified-glorified.md"
+
+primary_passage: "Romans 8:28-30"
+supporting_passages:
+  - "1 Corinthians 6:11"
+  - "2 Thessalonians 2:13-14"
+  - "Romans 5:1-2"
+  - "Romans 6:19-22"
+  - "Romans 8:1-17"
+  - "Romans 8:18-25"
+  - "1 Corinthians 1:2, 30"
+  - "Titus 3:5-7"
+  - "Hebrews 10:10, 14"
+  - "1 Thessalonians 4:3, 7-8; 5:23-24"
+  - "2 Corinthians 3:18"
+  - "Philippians 1:6; 2:12-13; 3:20-21"
+  - "Colossians 3:3-4"
+  - "1 John 3:2-3"
+  - "Ephesians 1:13-14"
+sibling_studies:
+  - {slug: "about/statement-of-faith", role: cited, use: link, note: "Justification / Sanctification / Glorification sections already state the settled convictions; the study must agree and should be linked"}
+  - {slug: "salvation/assurance-of-salvation", role: cited, use: link, note: "Romans 8:1, 15-17, 31-39"}
+  - {slug: "salvation/grace", role: cited, use: link, note: "Saved series week 2; Romans 6:1-2"}
+  - {slug: "salvation/faith", role: cited, use: link, note: "Saved series week 3"}
+  - {slug: "last-things/we-shall-all-be-changed", role: cited, use: link, note: "the resurrection body; Romans 8:11, 23, 29; 1 John 3:2 -- glorification of the body in depth"}
+  - {slug: "christian-life/through-a-glass-darkly", role: cited, use: link, note: "2 Corinthians 3:18; 1 John 3:2"}
+  - {slug: "christian-life/partakers-of-the-divine-nature", role: cited, use: link, note: "backlog 4.8 names it for sanctification"}
+  - {slug: "christian-life/walking-in-his-will", role: cited, use: link, note: "Hebrews 10:10 -- Jesus' obedience is your sanctification"}
+  - {slug: "holy-spirit/names-of-the-holy-spirit", role: cited, use: link, note: "Romans 8; 2 Corinthians 3:17-18"}
+  - {slug: "feasts/unleavened-bread", role: cited, use: link, note: "1 Corinthians 5:7 'as you really are unleavened' -- backlog 4.8"}
+  - {slug: "jesus/the-heavenly-pattern/ark", role: cited, use: link, note: "Romans 3:25 hilasterion already worked -- backlog 4.6"}
+  - {slug: "israel-and-church/bride-of-christ", role: cited, use: none, note: "1 Corinthians 6:11 washed/sanctified as betrothal"}
+  - {slug: "salvation/saved-as-through-fire", role: cited, use: none, note: "quotes 1 Corinthians 6:9-11"}
+genre: [topical, epistle]
+
+thesis: "God the Father declares you righteous in Christ the moment you believe (justification), sets you apart as His in that same moment and then makes you holy by His Spirit for the rest of your life (sanctification), and finishes the work, body and all, when Christ appears (glorification); He speaks of all three as done because He is the one doing all three (Romans 8:30)."
+outline:
+  - {section: "Key Takeaways", says: "Lessons about Jesus, memory verses (Romans 8:30; 1 Corinthians 6:11; Philippians 1:6), Be Transformed, Prayer"}
+  - {section: "Three words, one salvation", says: "table: each word, what it is, when, from the Father, in Christ, by the Spirit; drawn plate three-tenses (utils/build_salvation_graphics.py) below it"}
+  - {section: "Where Paul puts them: Romans 5-8", says: "literary context; justified (5:1) with hope of glory (5:2), holiness (6:19, 22), the Spirit (8:1-17), glory (8:17-30)"}
+  - {section: "Justified: the Judge's verdict", says: "dikaioo / tsadaq hiphil (Deuteronomy 25:1; Proverbs 17:15; Luke 7:29); logizomai / chashav (Genesis 15:6; Romans 4:3-8); when = at faith, grounded in cross and resurrection (Romans 4:25; 5:1, 9; Isaiah 53:11); from the Father (Romans 8:32-33); in Christ (2 Corinthians 5:21; Philippians 3:9); James 2 in one paragraph"}
+  - {section: "Sanctified: set apart once, made holy over a life", says: "hagiazo / qadash (Matthew 6:9; Leviticus 20:7-8); 1 Corinthians 6:11 puts sanctified before justified; 1 Corinthians 1:2; Hebrews 10:10, 14; hagiasmos as a road (Romans 6:19, 22; 1 Thessalonians 4:3-8); the Father who makes holy (Ephesians 1:4; John 17:11, 17; John 15:2; Hebrews 12:9-10); by the Spirit (2 Thessalonians 2:13; 1 Peter 1:2; Romans 8:13; 2 Corinthians 3:18); God works, you work (Philippians 2:12-13); finished at His coming (1 Thessalonians 5:23-24)"}
+  - {section: "Glorified: the weight of glory", says: "doxa / kavod (heavy; 2 Corinthians 4:17); synodoxazo once (Romans 8:17); when = Christ's appearing (Colossians 3:4; Philippians 3:21; 1 Corinthians 15:51-53; 1 Thessalonians 4:16-17; 1 John 3:2); the Father's glory shared (Romans 6:4; John 17:22, 24; 1 Peter 5:10; Philippians 2:11); by the Spirit (Romans 8:11, 23; Ephesians 1:13-14)"}
+  - {section: "One chain: Romans 8:28-30", says: "the five aorists; glorified written as done (figs-pastforfuture); how the three hold together; Father, Son and Spirit (1 Corinthians 8:6 ek/dia; 1 Corinthians 1:30; Ephesians 1:3-14; 2 Thessalonians 2:13-14; 1 Peter 1:2); adoption as the Father's thread (huiothesia 5x: Romans 8:15, 23, 19); the other words of salvation (called, new birth, redeemed, reconciled, adopted, sealed); two errors guarded"}
+  - {section: "Discussion questions / References", says: ""}
+word_budget: 5350
+word_budget_reason: "three doctrines, each with its own Greek and Hebrew word study (4,500, approved 2026-12-20); raised 2026-12-21 when the author asked for the Father's part in each, adoption as its thread, and the other words of salvation"
+
+stages:
+  scoping:
+    done: true
+    notes: "Backlog 4.6 (Justified) and 4.8 (Made holy) are planned weeks of the Saved series; this request is one study across all three. Default: an overview study that the two weeks would deepen. Confirm with author at the thesis checkpoint."
+  exegesis:
+    historical_context: {done: true, notes: "Romans from Corinth c. AD 57 (Acts 20:2-3; ESV SB intro); 1 Corinthians to a church in a city of temples and courts (1 Corinthians 6:1-11 is set in lawsuits before pagan judges, so dikaioo lands in a courtroom context); 2 Thessalonians: reassurance after a false claim about the day of the Lord, 2:13-14 contrasts the believers with those deceived (2:10-12)."}
+    literary_context: {done: true, notes: "Romans 5-8 one unit: opens justified + hope of glory (5:1-2) and closes on the same (8:18-39; ESV SB note on 8:18-39). Romans 8:28-30 BSB section 8:28-34, parallel Ephesians 1:3-14. 1 Corinthians 6:11: three alla-clauses after the vice list; 'in the name of the Lord Jesus Christ and in the Spirit of our God' governs all three verbs; ORDER is washed, sanctified, justified -- sanctified before justified, so the sanctification here is the definitive setting-apart at conversion. 2 Thessalonians 2:13-14: chosen -> saved -> in sanctification of the Spirit and belief of the truth -> called -> to obtain glory: all three in one sentence, Trinitarian (Lord loves, God chooses, Spirit sanctifies)."}
+    content_word_studies:
+      done: true
+      notes: "Tenses (SBLGNT): Romans 8:30 edikaiosen, edoxasen aorist active indicative; Romans 5:1 dikaiothentes aorist passive participle; 1 Corinthians 6:11 hegiasthete, edikaiothete aorist passive; 1 Corinthians 1:2 hegiasmenois perfect passive participle; Hebrews 10:10 hegiasmenoi esmen perfect periphrastic; Hebrews 10:14 teteleioken perfect + hagiazomenous present participle (ESV SB: positional and/or progressive); 2 Corinthians 3:18 metamorphoumetha present; 1 Thessalonians 5:23 hagiasai aorist optative, at the parousia. uW note on Romans 8:30 kai edoxasen: figs-pastforfuture."
+      terms:
+        - {word: "δικαιόω", language: greek, transliteration: "dikaioō", strongs_id: "G1344", gloss: "declare righteous, acquit", notes: "39x SBLGNT, 15 in Romans. Declarative: Luke 7:29 people 'declared God just' (cannot make God righteous); opposite of condemn (Romans 8:33-34; Matthew 12:37); LXX Deuteronomy 25:1 dikaiososi to dikaion. James 2:21-25 and Luke 7:35 'shown to be right'."}
+        - {word: "צָדַק", language: hebrew, transliteration: "tsadaq", strongs_id: "H6663", gloss: "be just; hiphil declare righteous", notes: "TWOT 1879. Deuteronomy 25:1 hitsdiqu (judges declare the righteous righteous, hirshiu condemn the guilty); Proverbs 17:15 justifying the wicked an abomination; Exodus 23:7 'I will not acquit the wicked'; Isaiah 53:11 yatsdiq: the righteous servant makes many accounted righteous and bears their iniquities. Concordance count without work_id (82) likely double-counted across macula and morphhb: do not quote it."}
+        - {word: "λογίζομαι / חָשַׁב", language: greek, transliteration: "logizomai / chashav", strongs_id: "G3049 / H2803", gloss: "count, credit", notes: "G3049 40x. Genesis 15:6 vayyachshevehah lo tsedaqah (LXX elogisthe eis dikaiosynen); Romans 4:3-8."}
+        - {word: "ἁγιάζω", language: greek, transliteration: "hagiazō", strongs_id: "G37", gloss: "set apart as holy, make holy", notes: "28x. Matthew 6:9 / Luke 11:2 'hallowed be your name' (treat as holy); 1 Corinthians 7:14; of believers mostly past/perfect: 1 Corinthians 1:2; 6:11; Acts 20:32; 26:18 'sanctified by faith in me'; Romans 15:16; Hebrews 10:10; 10:29; present: Hebrews 2:11; 10:14; future-wish: 1 Thessalonians 5:23; John 17:17, 19."}
+        - {word: "ἁγιασμός", language: greek, transliteration: "hagiasmos", strongs_id: "G38", gloss: "sanctification, holiness (the process and its result)", notes: "10x: Romans 6:19, 22; 1 Corinthians 1:30; 1 Thessalonians 4:3, 4, 7; 2 Thessalonians 2:13; 1 Timothy 2:15; Hebrews 12:14; 1 Peter 1:2. Two of the ten name the Spirit (2 Thessalonians 2:13; 1 Peter 1:2)."}
+        - {word: "קָדַשׁ", language: hebrew, transliteration: "qadash", strongs_id: "H6942", gloss: "be set apart, holy", notes: "TWOT 1990. Leviticus 20:7 'consecrate yourselves' (hithpael) beside 20:8 'I am the LORD who sanctifies you' (piel participle meqaddishkem; LXX ho hagiazon hymas)."}
+        - {word: "δοξάζω / δόξα", language: greek, transliteration: "doxazō / doxa", strongs_id: "G1392 / G1391", gloss: "glorify / glory", notes: "G1392 61x, G1391 165x SBLGNT. synodoxazo G4888 once in the NT: Romans 8:17. 2 Corinthians 4:17 baros doxes 'weight of glory'."}
+        - {word: "כָּבוֹד", language: hebrew, transliteration: "kavod", strongs_id: "H3519", gloss: "glory, honour, weight", notes: "TWOT 943e from kaved (943, 'be heavy'). Psalm 73:24 'afterward you will receive me to glory'. The 2 Corinthians 4:17 weight/glory pairing as an echo of kavod: a likelihood, mark it so."}
+        - {word: "ἀπαρχή / ἀρραβών", language: greek, transliteration: "aparchē / arrabōn", strongs_id: "G536 / G728", gloss: "firstfruits / down payment", notes: "Romans 8:23 firstfruits of the Spirit; Ephesians 1:14 guarantee. 2 Thessalonians 2:13 has a variant aparchen / ap arches (ESV SB note)."}
+  hermeneutics:
+    cultural_vs_transcultural: {done: true, notes: "see the study's theological sections and Key Takeaways; doctrine, so little is culture-bound"}
+    theological_principle: {done: true, notes: "see the study's theological sections and Key Takeaways; doctrine, so little is culture-bound"}
+    application_draft: {done: true, notes: "see the study's theological sections and Key Takeaways; doctrine, so little is culture-bound"}
+  cross_reference:
+    done: true
+    cross_refs: []
+    translations_compared: []
+    divergences_noted: ""
+  drafting: {done: true, file: "docs/content/salvation/justified-sanctified-glorified.md"}
+  review:
+    done: true
+    validated: true
+    notes: "2026-12-20 read-bible-study pass (two heading changes) and review-bible-study audit (subagents). Applied: Romans 3-8 chapter count, arrabon as the payer's first instalment, LXX Exodus 23:7 / Isaiah 5:23 'for bribes' and the Hebrew-to-Greek person shift, aorist participle claim softened, hagiasmos 'road' limited to Romans 6, pneuma gloss, vice-list 'among them', James 2 marked as one reading, Hebrews 10:14 contested on Hebrews 2:11, kavod root fallacy, 'New Testament' text for glorification timing, prayer aligned with Romans 8:13, SoF clause, pronunciations, three On-this-site links. Open: word-renderings.toml decisions for G38, H2803, H6942 (study follows the ESV: sanctification, counted, consecrate)."
+
+prophecy_ledger: []
+open_questions:
+  - "2026-12-21: the Father added at the author's request; simplify pass (subagent, report only) applied except the Father's stage-by-stage list, kept because it answers the author's 'when'. It flagged 'Justification declares you His child' (sonship is adoption's, Galatians 4:5-7), rewritten. Comic docs/data/comics/justified-sanctified-glorified.toml and plate three-tenses built and embedded. Re-run review-bible-study on the new Father material before publishing."
+  - "2026-12-21: published at the author's word before that review pass; the review of the Father material is still owed. Back-links added from salvation/grace (justified week), salvation/faith (declares righteous), jesus/the-heavenly-pattern/ark (justifier), feasts/unleavened-bread (set apart once), last-things/we-shall-all-be-changed (glorification) and christian-life/through-a-glass-darkly (2 Corinthians 3:18)."
+  - "Scope against the Saved series: backlog 4.6 (Justified) and 4.8 (Made holy) are planned weeks. Is this study an overview the weeks deepen, or does it replace them?"
+  - "Fork candidates: James 2 beside Romans 4 (backlog 4.6 wants it worked in full); Romans 5:1 echomen/echomen variant; foreknowledge/election (Romans 8:29) -- touched only as far as the chain needs."
+resources_consulted:
+  - {type: commentary, title: "ESV Study Bible", author: "Crossway", note: "intro to Romans; notes on Romans 5:1, 8:18-39, 8:30; 1 Corinthians 6:11; 2 Thessalonians 2:13; Hebrews 10:14; 2 Corinthians 4:17-18 -- consulted last, agree with the exegesis"}
+  - {type: other, title: "unfoldingWord Translation Notes", author: "unfoldingWord", note: "Romans 8:29 foreknew (two readings), 8:30 figs-pastforfuture"}
+  - {type: lexicon, title: "TWOT root map", author: "", note: "1879 tsadaq, 1990 qadash, 943/943e kaved/kavod"}
+last_updated: "2026-12-21"
+evidence:
+  - {id: 1co6-11-esv, what: "washed, sanctified, justified", tool: study_verse, args: {book: 1Cor, chapter: 6, verse: 11, work_id: esv-study-bible}, expect_contains: "But you were washed, you were sanctified, you were justified in the name of the Lord Jesus Christ and by the Spirit of our God", checked: 2026-12-20}
+  - {id: rom8-30-esv, what: "justified he also glorified", tool: study_verse, args: {book: Rom, chapter: 8, verse: 30, work_id: esv-study-bible}, expect_contains: "those whom he justified he also glorified", checked: 2026-12-20}
+  - {id: g1344-count, what: "dikaioo 39x in SBLGNT", tool: bible_concordance, args: {strongs: G1344, count_only: true, work_id: macula-greek-sblgnt}, expect_contains: "39", checked: 2026-12-20}
+  - {id: g1344-rom-count, what: "dikaioo 15x in Romans", tool: bible_concordance, args: {strongs: G1344, count_only: true, work_id: macula-greek-sblgnt, book: Rom}, expect_contains: "15", checked: 2026-12-20}
+  - {id: g37-count, what: "hagiazo 28x", tool: bible_concordance, args: {strongs: G37, count_only: true, work_id: macula-greek-sblgnt}, expect_contains: "28", checked: 2026-12-20}
+  - {id: g38-count, what: "hagiasmos 10x", tool: bible_concordance, args: {strongs: G38, count_only: true, work_id: macula-greek-sblgnt}, expect_contains: "10", checked: 2026-12-20}
+  - {id: g1391-count, what: "doxa 165x in SBLGNT", tool: bible_concordance, args: {strongs: G1391, count_only: true, work_id: macula-greek-sblgnt}, expect_contains: "165", checked: 2026-12-20}
+  - {id: g4888-once, what: "syndoxazo only Romans 8:17", tool: bible_concordance, args: {strongs: G4888, count_only: true, work_id: macula-greek-sblgnt}, expect_contains: "1", checked: 2026-12-20}
+  - {id: g1347-twice, what: "dikaiosis only Romans 4:25; 5:18", tool: bible_concordance, args: {strongs: G1347, work_id: macula-greek-sblgnt}, expect_contains: "18", checked: 2026-12-20}
+  - {id: g765-rom, what: "asebes twice in Romans: 4:5; 5:6", tool: bible_concordance, args: {strongs: G765, work_id: macula-greek-sblgnt, book: Rom}, expect_contains: "Rom", checked: 2026-12-20}
+  - {id: g3049-rom4, what: "logizomai 11x in Romans 4 (4:3,4,5,6,8,9,10,11,22,23,24) -- counted by hand from the Romans list", tool: bible_concordance, args: {strongs: G3049, work_id: macula-greek-sblgnt, book: Rom}, expect_contains: "Rom", checked: 2026-12-20}
+  - {id: g4151-rom, what: "pneuma 5x in Romans 1-7 (1:4, 1:9, 2:29, 5:5, 7:6) and 21x in Romans 8 -- counted by hand from the Romans list", tool: bible_concordance, args: {strongs: G4151, work_id: macula-greek-sblgnt, book: Rom}, expect_contains: "Rom", checked: 2026-12-20}
+  - {id: lk7-29-esv, what: "declared God just", tool: study_verse, args: {book: Luke, chapter: 7, verse: 29, work_id: esv-study-bible}, expect_contains: "they declared God just", checked: 2026-12-20}
+  - {id: deut25-1-esv, what: "acquitting the innocent", tool: study_verse, args: {book: Deut, chapter: 25, verse: 1, work_id: esv-study-bible}, expect_contains: "acquitting the innocent and condemning the guilty", checked: 2026-12-20}
+  - {id: ex23-7-lxx, what: "LXX Exodus 23:7 ou dikaioseis ton asebe", tool: bible_passage, args: {book: Exod, chapter: 23, verse_start: 7, verse_end: 7, translation: ebible-grcbrent}, expect_contains: "δικαιώσεις τὸν ἀσεβῆ", checked: 2026-12-20}
+  - {id: isa5-23-lxx, what: "LXX Isaiah 5:23 hoi dikaiountes ton asebe", tool: bible_passage, args: {book: Isa, chapter: 5, verse_start: 23, verse_end: 23, translation: ebible-grcbrent}, expect_contains: "δικαιοῦντες τὸν ἀσεβῆ", checked: 2026-12-20}
+  - {id: isa53-12-lxx, what: "LXX Isaiah 53:12 dia tas anomias auton paredothe", tool: bible_passage, args: {book: Isa, chapter: 53, verse_start: 12, verse_end: 12, translation: ebible-grcbrent}, expect_contains: "διὰ τὰς ἀνομίας αὐτῶν παρεδόθη", checked: 2026-12-20}
+  - {id: isa53-11-esv, what: "make many to be accounted righteous", tool: study_verse, args: {book: Isa, chapter: 53, verse: 11, work_id: esv-study-bible}, expect_contains: "make many to be accounted righteous", checked: 2026-12-20}
+  - {id: lev20-8-esv, what: "the LORD who sanctifies you", tool: study_verse, args: {book: Lev, chapter: 20, verse: 8, work_id: esv-study-bible}, expect_contains: "I am the LORD who sanctifies you", checked: 2026-12-20}
+  - {id: heb10-14-esv, what: "perfected for all time", tool: study_verse, args: {book: Heb, chapter: 10, verse: 14, work_id: esv-study-bible}, expect_contains: "he has perfected for all time those who are being sanctified", checked: 2026-12-20}
+  - {id: 2th2-13-esv, what: "sanctification by the Spirit", tool: study_verse, args: {book: 2Thess, chapter: 2, verse: 13, work_id: esv-study-bible}, expect_contains: "through sanctification by the Spirit and belief in the truth", checked: 2026-12-20}
+  - {id: 2co4-17-esv, what: "eternal weight of glory", tool: study_verse, args: {book: 2Cor, chapter: 4, verse: 17, work_id: esv-study-bible}, expect_contains: "an eternal weight of glory beyond all comparison", checked: 2026-12-20}
+  - {id: ps73-24-esv, what: "receive me to glory", tool: study_verse, args: {book: Ps, chapter: 73, verse: 24, work_id: esv-study-bible}, expect_contains: "afterward you will receive me to glory", checked: 2026-12-20}
+  - {id: 1co8-6-sblgnt, what: "Father ex hou, Son di hou", tool: bible_verse, args: {book: 1Cor, chapter: 8, verse: 6, translation: sblgnt}, expect_contains: "εἷς θεὸς ὁ πατήρ, ἐξ οὗ", checked: 2026-12-21}
+  - {id: rom8-32-esv, what: "did not spare his own Son", tool: study_verse, args: {book: Rom, chapter: 8, verse: 32, work_id: esv-study-bible}, expect_contains: "He who did not spare his own Son but gave him up for us all", checked: 2026-12-21}
+  - {id: jn17-17-sblgnt, what: "hagiason in John 17:17", tool: bible_verse, args: {book: John, chapter: 17, verse: 17, translation: sblgnt}, expect_contains: "ἁγίασον αὐτοὺς", checked: 2026-12-21}
+  - {id: heb12-10-esv, what: "share his holiness", tool: study_verse, args: {book: Heb, chapter: 12, verse: 10, work_id: esv-study-bible}, expect_contains: "that we may share his holiness", checked: 2026-12-21}
+  - {id: rom6-4-sblgnt, what: "raised by the glory of the Father", tool: bible_verse, args: {book: Rom, chapter: 6, verse: 4, translation: sblgnt}, expect_contains: "διὰ τῆς δόξης τοῦ πατρός", checked: 2026-12-21}
+  - {id: 1co1-30-sblgnt, what: "ex autou in 1 Corinthians 1:30", tool: bible_verse, args: {book: 1Cor, chapter: 1, verse: 30, translation: sblgnt}, expect_contains: "ἐξ αὐτοῦ", checked: 2026-12-21}
+  - {id: g5206-list, what: "huiothesia 5x: Romans 8:15, 23; 9:4; Galatians 4:5; Ephesians 1:5", tool: bible_concordance, args: {strongs: G5206, count_only: true, work_id: macula-greek-sblgnt}, expect_contains: "5", checked: 2026-12-21}
+  - {id: 1pe5-10-esv, what: "called you to his eternal glory", tool: study_verse, args: {book: 1Pet, chapter: 5, verse: 10, work_id: esv-study-bible}, expect_contains: "who has called you to his eternal glory in Christ", checked: 2026-12-21}
+  - {id: jude1-variant, what: "Jude 1 reads egapemenois (beloved) in SBLGNT; KJV's 'sanctified' follows later manuscripts -- why the study does not use it", tool: bible_verse, args: {book: Jude, chapter: 1, verse: 1, translation: sblgnt}, expect_contains: "ἠγαπημένοις", checked: 2026-12-21}
+  - {id: twot-kavod, what: "kaved root 943 be heavy", tool: twot_root, args: {root: "943"}, expect_contains: "be heavy", checked: 2026-12-20}

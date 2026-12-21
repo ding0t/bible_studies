@@ -16,6 +16,7 @@ draft: false
 - [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 9:4-5
 - [Israel and the Church](../../israel-and-church/israel-and-the-church.md) — 9:1-6
 - [Israel's Regathering and Refining](../../israel-and-church/israels-regathering-and-refining.md) — 9:24
+- [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 9:5
 - [Paul: Apostle to the Gentiles](../../biblical-figures/paul.md) — 9:22-24
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 9:11
 - [The Wife of the Lamb](../../israel-and-church/wife-of-the-lamb.md) — 9:4

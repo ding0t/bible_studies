@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Leviticus 23:6-8; Exodus 12:15-20; 1 Corinthians 5:6-8"
 bible_references: ["Exodus 12:15-20", "Exodus 12:34", "Exodus 12:39", "Exodus 13:3-10", "Deuteronomy 16:3-4", "Numbers 28:17-25", "Leviticus 2:11", "Leviticus 7:13", "Leviticus 23:17", "Luke 22:1", "Acts 12:3", "Acts 20:6", "Matthew 13:33", "Luke 13:21", "Matthew 16:6-12", "Mark 8:15", "Luke 12:1", "Galatians 5:2-3", "Galatians 5:7-9", "1 Corinthians 5:1-13", "1 Corinthians 6:11", "2 Corinthians 1:12", "2 Corinthians 5:21", "1 Peter 2:22", "Hebrews 4:15", "Acts 2:27", "Psalm 16:10", "Leviticus 23:11"]
 date_created: 2026-10-02
-date_modified: 2026-12-06
+date_modified: 2026-12-21
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -183,6 +183,8 @@ uses ἐστε, a present indicative, "you are", and the command "cleanse out" r
 "For Christ, our Passover lamb, has been sacrificed." The same order runs through the calendar.
 Passover came first, on the fourteenth, and Unleavened Bread followed on the fifteenth (Leviticus
 23:5-6). Israel was redeemed by the lamb's blood and then lived as a people without leaven.
+[Justified, Sanctified, Glorified](../salvation/justified-sanctified-glorified.md#set-apart-once)
+follows the same order in you: set apart once, then made holy over a life.
 
 The doctrine is sanctification. Christians are already sanctified in Christ ("you were washed, you were sanctified,
 you were justified in the name of the Lord Jesus Christ", 1 Corinthians 6:11, ESV), and they are

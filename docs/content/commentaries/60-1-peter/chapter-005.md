@@ -18,6 +18,7 @@ draft: false
 - [Fasting](../../christian-life/fasting.md) — 5:8-9
 - [Hurt by the Church: Wolves, Weeds and the Good Shepherd](../../christian-life/hurt-by-the-church.md) — 5:2-4
 - [In Humility](../../christian-life/humility.md) — 5:5-7
+- [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 5:10
 - [Pride](../../sin/pride.md) — 5:7
 - [Run the Race: Come to Me, All Who Are Weary](../../christian-life/run-the-race.md) — 5:7
 - [Simon Peter](../../biblical-figures/peter.md) — 5:5-6

@@ -12,5 +12,6 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 5:23
 - [Why We Need Saving](../../sin/why-we-need-saving.md) — 5:20
 <!-- commentary-index:auto-end -->

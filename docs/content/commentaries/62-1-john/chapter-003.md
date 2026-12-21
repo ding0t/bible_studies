@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 3:2-3
 - [Pride](../../sin/pride.md) — 3:2
 - [Run the Race: Come to Me, All Who Are Weary](../../christian-life/run-the-race.md) — 3:20
 - [Through a Glass, Darkly](../../christian-life/through-a-glass-darkly.md) — 3:2-3

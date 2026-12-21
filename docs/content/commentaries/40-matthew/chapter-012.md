@@ -20,6 +20,7 @@ draft: false
 - [Foretold Long Ago: Why Fulfilled Prophecy Proves Jesus Is the Christ](../../jesus/foretold-long-ago.md) — 12:17-18
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 12:40
 - [Hurt by the Church: Wolves, Weeds and the Good Shepherd](../../christian-life/hurt-by-the-church.md) — 12:20
+- [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 12:37
 - [Run the Race: Come to Me, All Who Are Weary](../../christian-life/run-the-race.md) — 12:1-7
 - [The End of the Age](../../last-things/end-of-the-age.md) — 12:32
 - [The Fig Tree and This Generation](../../last-things/fig-tree-and-this-generation.md) — 12:39-42

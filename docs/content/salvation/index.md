@@ -4,7 +4,7 @@ category: "other"
 description: "Grace, redemption, assurance, and what happens at death."
 draft: false
 date_created: 2026-08-24
-date_modified: 2026-12-03
+date_modified: 2026-12-21
 ai_provider_models:
   - anthropic/claude-opus-5.5
   - anthropic/claude-sonnet-5
@@ -40,6 +40,14 @@ Grace, redemption, assurance, and what happens at death.
     Grace is God's favour given freely, in His Son Jesus, to people who had earned the opposite. It saves you apart from anything you bring, it overflows wherever sin has spread, and the same grace trains you to live for God and works in you as you serve Him.
 
     [:octicons-arrow-right-24: Read](grace.md)
+
+-   __Justified, Sanctified, Glorified__
+
+    ---
+
+    What God does in saving you, in three words: justified, His verdict the moment you believe; sanctified, set apart as His then and made holy by His Spirit through your life; glorified, made like Christ, body and all, when He appears. Each worked from its Greek and Hebrew, with when it happens and how it comes from the Father, in Christ and by the Spirit.
+
+    [:octicons-arrow-right-24: Read](justified-sanctified-glorified.md)
 
 -   __Saved as Through Fire__
 

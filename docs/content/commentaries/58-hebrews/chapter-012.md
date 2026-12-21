@@ -18,6 +18,7 @@ draft: false
 - [Faith](../../salvation/faith.md) — 12:1-2
 - [Grace](../../salvation/grace.md) — 12:6
 - [Hurt by the Church: Wolves, Weeds and the Good Shepherd](../../christian-life/hurt-by-the-church.md) — 12:14-15
+- [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 12:9-14
 - [Partakers of the Divine Nature](../../christian-life/partakers-of-the-divine-nature.md) — 12:2
 - [The Lord's Supper: Do This in Remembrance of Me](../../feasts/lords-supper.md) — 12:2
 - [The New Jerusalem](../../last-things/new-jerusalem.md) — 12:22-24

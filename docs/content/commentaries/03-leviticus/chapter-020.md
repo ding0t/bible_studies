@@ -12,5 +12,6 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 20:7-8
 - [Sin and Sorcery](../../sin/sorcery.md) — 20:6
 <!-- commentary-index:auto-end -->

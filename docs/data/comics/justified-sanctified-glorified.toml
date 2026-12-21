@@ -1,0 +1,105 @@
+# One-minute comic for docs/content/salvation/justified-sanctified-glorified.md.
+# Drawn by: python3 utils/build_comics.py justified-sanctified-glorified
+# ESV wording verified against study-notes.db (esv-study-bible), 2026-12-21.
+#
+# The study in five beats: believers at Corinth take each other to court before unbelievers
+# (1 Corinthians 6:6); Paul writes them "such were some of you. But you were washed, you were
+# sanctified, you were justified" (1 Corinthians 6:11); then the comic crosses to the reader, one
+# panel for each word, in the picture each verse paints: the court where "it is God who justifies"
+# (Romans 8:33-34), the father who "disciplines us for our good, that we may share his holiness"
+# (Hebrews 12:9-10), and the appearing, "with him in glory" (Colossians 3:4; 1 Thessalonians 4:17).
+# Corinth had a public βῆμα, the tribunal Paul himself was brought before (Acts 18:12), so the
+# court in panel 1 is drawn as one; the litigants are given no words, since Paul records none.
+# Paul writes from Ephesus (1 Corinthians 16:8). The Judge of panel 3 is drawn as light on a throne:
+# God gives no form, and the court is Romans 8's own picture. Panel 4 is the earthly father of
+# Hebrews 12:9, the comparison the verse draws with "the Father of spirits". The gold focus lines in
+# panel 5 are the "glory" of Colossians 3:4.
+
+title = "Justified, Sanctified, Glorified"
+subtitle = "What God has done, is doing and will do in you, in one minute"
+layout = [[300, 1, 1], [320, 1, 1, 1]]
+note = "The Judge is drawn as light: God gives no form. Panel 4 is Hebrews 12:9's earthly father, the picture the verse uses for the Father."
+point = "God the Father declared you righteous in Christ when you believed, is making you holy by His Spirit now, and will finish it, body and all, when Christ appears. He has already written it as done (Romans 8:30)."
+
+[[panel]]
+ref = "1 Corinthians 6:6"
+scene = "colonnade"
+sky = "day"
+caption = "Corinth. Believers take each other to court."
+caption_w = 160
+shows = "a magistrate seated on a raised stone tribunal, with two men of the church pointing at each other below it"
+props = [
+  { what = "bema", x = 0.50, s = 0.9 },
+]
+cast = [
+  { who = "man", id = "judge", name = "the magistrate", x = 0.50, face = "right", stance = "sit", pose = "stand", dy = -0.15, s = 0.85, tone = 3 },
+  { who = "man", id = "a", name = "a believer", x = 0.14, face = "right", pose = "point", tone = 1, s = 0.8 },
+  { who = "man", id = "b", name = "another believer", x = 0.86, face = "left", pose = "point", tone = 2, s = 0.8 },
+]
+say = [
+  { by = "paul", name = "Paul", from = [1.05, 1.0], style = "text", text = "brother goes to law against brother, and that *before unbelievers*?", source = "esv", at = [0.75, 0.17], w = 150 },
+]
+
+[[panel]]
+ref = "1 Corinthians 6:11"
+scene = "room"
+sky = "day"
+caption = "From Ephesus, Paul writes to them."
+caption_w = 200
+shows = "Paul seated with a scroll on his knee, writing"
+cast = [
+  { who = "paul", x = 0.20, face = "right", stance = "sit", pose = "hold", holds = "scroll", tag = "Paul" },
+]
+say = [
+  { by = "paul", text = "And such were some of you.", source = "esv", at = [0.70, 0.30], w = 140 },
+  { by = "paul", text = "But you were washed, you were sanctified, you were *justified*", source = "esv", at = [0.66, 0.62], w = 170 },
+]
+
+[[panel]]
+ref = "Romans 8:33-34"
+scene = "plain"
+sky = "dawn"
+caption = "Justified: once, when you believe."
+caption_w = 150
+shows = "a believer standing before a throne on which the one seated is drawn as light"
+burst = { on = "you", color = "gold" }
+props = [
+  { what = "throne", x = 0.68, s = 0.7 },
+]
+cast = [
+  { who = "man", id = "you", name = "a believer", x = 0.18, face = "right", pose = "fold", tone = 1, s = 0.75 },
+]
+say = [
+  { by = "paul", name = "Paul", from = [1.05, 1.0], style = "text", text = "It is God who justifies. Who is *to condemn*?", source = "esv", at = [0.50, 0.31], w = 150 },
+]
+
+[[panel]]
+ref = "Hebrews 12:9-10"
+scene = "courtyard"
+sky = "day"
+caption = "Sanctified: made holy all your life."
+caption_w = 200
+shows = "a father with his hand out, teaching his young son in a courtyard"
+cast = [
+  { who = "man", id = "father", name = "a father", x = 0.70, face = "left", pose = "open", tone = 2, s = 0.68 },
+  { who = "child", id = "son", name = "his son", x = 0.32, face = "right", pose = "look_up", s = 0.5 },
+]
+say = [
+  { by = "hebrews", name = "Hebrews", from = [1.05, 1.0], style = "text", text = "he disciplines us for our good, that we may share *his holiness*.", source = "esv", at = [0.50, 0.30], w = 170 },
+]
+
+[[panel]]
+ref = "Colossians 3:4"
+scene = "hills"
+sky = "dawn"
+caption = "Glorified: when Christ appears."
+caption_w = 200
+shows = "two believers lifted up in clouds, with lines of gold light converging on them"
+burst = { on = "m", color = "gold" }
+cast = [
+  { who = "woman", id = "w", name = "a believer caught up", x = 0.30, face = "right", pose = "look_up", s = 0.66, dy = 0.0, in_cloud = true, tone = 2 },
+  { who = "man", id = "m", name = "a believer caught up", x = 0.66, face = "left", pose = "praise", s = 0.66, dy = 0.02, in_cloud = true, tone = 1 },
+]
+say = [
+  { by = "paul", name = "Paul", from = [1.05, 1.0], style = "text", text = "When Christ who is your life appears, then you also will appear with him in *glory*.", source = "esv", at = [0.50, 0.25], w = 200 },
+]

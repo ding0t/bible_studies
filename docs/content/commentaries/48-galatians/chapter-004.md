@@ -15,6 +15,7 @@ draft: false
 - [Dating the Nativity: 3/2 BC](../../chronology/dating-the-nativity.md) — 4:4-5
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 4:4-5
 - [Idolatry](../../sin/idolatry.md) — 4:8-9
+- [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 4:4-7
 - [Prayer: Communion with God](../../christian-life/prayer-as-communion.md) — 4:6-7
 - [Six Days of History](../../last-things/six-days-of-history.md) — 4:4
 - [The Appointed Times](../../feasts/feasts.md) — 4:9-11

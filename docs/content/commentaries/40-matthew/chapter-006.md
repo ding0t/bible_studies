@@ -23,6 +23,7 @@ draft: false
 - [First Take the Log Out](../../christian-life/first-take-the-log-out.md) — 6:2-16
 - [Idolatry](../../sin/idolatry.md) — 6:24
 - [In Humility](../../christian-life/humility.md) — 6:11
+- [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 6:9
 - [Prayer: Communion with God](../../christian-life/prayer-as-communion.md) — 6:8-13
 - [Run the Race: Come to Me, All Who Are Weary](../../christian-life/run-the-race.md) — 6:1
 - [Salt, Light and the Aroma of Christ](../../christian-life/salt-light-and-aroma.md) — 6:1

@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1178" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t d">
+<title id="t">Justified, sanctified, glorified: one salvation in three tenses</title>
+<desc id="d">A chart of one salvation in three tenses. Time runs down through five stations: before time, at the cross, when you believe, through your life, and when Christ appears. The left column marks the three words: justified, once, when you believe (Romans 5:1); sanctified, once, set apart when you believe (1 Corinthians 6:11), and then growing through your life (Romans 6:22); glorified, once, body and all, when Christ appears (Colossians 3:4). A dashed arrow joins justified to glorified: Romans 8:30 writes the future glory in the same past tense. Three columns give what the Father, the Son and the Spirit do at each station. Before time: the Father chose you to be holy (Ephesians 1:4), in the Son (Ephesians 1:4), to be saved through sanctification by the Spirit (2 Thessalonians 2:13). At the cross: the Father did not spare His Son (Romans 8:32); the Son was delivered up and raised for our justification (Romans 4:25). When you believe: it is God who justifies (Romans 8:33); justified in Christ and sanctified in Christ Jesus (Galatians 2:17; 1 Corinthians 1:2); by the Spirit of our God, the Spirit of adoption (1 Corinthians 6:11; Romans 8:15). Through your life: the Father disciplines you to share His holiness (Hebrews 12:10); you are transformed into the Son's image (2 Corinthians 3:18); by the Spirit you put to death the deeds of the body (Romans 8:13). When Christ appears: the Father gives life to your mortal bodies (Romans 8:11); glorified with Christ, like His glorious body (Romans 8:17; Philippians 3:21); through His Spirit, the firstfruits now (Romans 8:11, 23). Below, adoption as the Father's thread: declared His child (Romans 8:15), raised as His child (Hebrews 12:10), revealed as His child (Romans 8:19, 23). Closing verse: Romans 8:30.</desc>
+<rect width="720" height="1178" fill="#faf6ec"/>
+<rect x="8" y="8" width="704" height="1162" fill="none" stroke="#3b2f1e" stroke-width="2.5"/>
+<rect x="14" y="14" width="692" height="1150" fill="none" stroke="#3b2f1e" stroke-width="0.8"/>
+<text x="360.0" y="40.0" font-size="26" fill="#3b2f1e" text-anchor="middle" font-weight="bold" letter-spacing="2">JUSTIFIED, SANCTIFIED, GLORIFIED</text>
+<text x="360.0" y="68.0" font-size="15" fill="#6b5a3e" text-anchor="middle" font-style="italic">One salvation in three tenses: from the Father, in Christ, by the Spirit</text>
+<path d="M210.0 82 H510.0" stroke="#3b2f1e" stroke-width="0.8"/>
+<circle cx="360.0" cy="82" r="3" fill="#3b2f1e"/>
+<g transform="translate(288.0 140.0) scale(0.833)"><path d="M0 0 L22.0 0.0" stroke="#e8c46a" stroke-width="1.2"/><path d="M0 0 L20.3 8.4" stroke="#e8c46a" stroke-width="2.4"/><path d="M0 0 L15.6 15.6" stroke="#e8c46a" stroke-width="1.2"/><path d="M0 0 L8.4 20.3" stroke="#e8c46a" stroke-width="2.4"/><path d="M0 0 L0.0 22.0" stroke="#e8c46a" stroke-width="1.2"/><path d="M0 0 L-8.4 20.3" stroke="#e8c46a" stroke-width="2.4"/><path d="M0 0 L-15.6 15.6" stroke="#e8c46a" stroke-width="1.2"/><path d="M0 0 L-20.3 8.4" stroke="#e8c46a" stroke-width="2.4"/><path d="M0 0 L-22.0 0.0" stroke="#e8c46a" stroke-width="1.2"/><path d="M0 0 L-20.3 -8.4" stroke="#e8c46a" stroke-width="2.4"/><path d="M0 0 L-15.6 -15.6" stroke="#e8c46a" stroke-width="1.2"/><path d="M0 0 L-8.4 -20.3" stroke="#e8c46a" stroke-width="2.4"/><path d="M0 0 L-0.0 -22.0" stroke="#e8c46a" stroke-width="1.2"/><path d="M0 0 L8.4 -20.3" stroke="#e8c46a" stroke-width="2.4"/><path d="M0 0 L15.6 -15.6" stroke="#e8c46a" stroke-width="1.2"/><path d="M0 0 L20.3 -8.4" stroke="#e8c46a" stroke-width="2.4"/><circle r="11" fill="#f6ecd0" stroke="#a67c3d" stroke-width="1.6"/><circle r="6" fill="#fffbe6"/></g>
+<text x="288.0" y="180.0" font-size="14" fill="#3b2f1e" text-anchor="middle" font-weight="bold" letter-spacing="1.5">THE FATHER</text>
+<g transform="translate(451.0 140.0) scale(0.833)"><path d="M0 -22 V22 M-13 -9 H13" stroke="#8a6440" stroke-width="6"/><path d="M-18 22 H18" stroke="#3b2f1e" stroke-width="2"/></g>
+<text x="451.0" y="180.0" font-size="14" fill="#3b2f1e" text-anchor="middle" font-weight="bold" letter-spacing="1.5">THE SON</text>
+<g transform="translate(614.0 140.0) scale(0.833)"><path d="M-20 4 Q-8 2 0 -2 Q-6 -14 -2 -22 Q8 -12 8 -2 Q14 -4 20 -8 Q18 0 12 4 Q2 10 -10 8 Z" fill="#ffffff" stroke="#3b2f1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="14" cy="-5" r="1" fill="#3b2f1e"/><path d="M-2 20 q-4.199999999999999 -4.199999999999999 -1.4 -9.799999999999999 q0.7 3.5 2.8 4.199999999999999 q-0.7 -4.199999999999999 2.0999999999999996 -7.699999999999999 q0.0 5.6 2.8 8.399999999999999 q2.0999999999999996 2.8 -0.7 4.8999999999999995 Z" fill="#e8c46a" stroke="#8b1e1e" stroke-width="0.8"/><path d="M8 22 q-3.5999999999999996 -3.5999999999999996 -1.2 -8.4 q0.6 3.0 2.4 3.5999999999999996 q-0.6 -3.5999999999999996 1.7999999999999998 -6.6 q0.0 4.8 2.4 7.199999999999999 q1.7999999999999998 2.4 -0.6 4.2 Z" fill="#e8c46a" stroke="#8b1e1e" stroke-width="0.8"/></g>
+<text x="614.0" y="180.0" font-size="14" fill="#3b2f1e" text-anchor="middle" font-weight="bold" letter-spacing="1.5">THE SPIRIT</text>
+<text x="114.0" y="148.0" font-size="14" fill="#3b2f1e" text-anchor="middle" font-weight="bold" letter-spacing="1.5">WHEN</text>
+<text x="114.0" y="166.0" font-size="13" fill="#6b5a3e" text-anchor="middle" font-style="italic">and the three words</text>
+<rect x="24" y="196" width="672" height="116" fill="#f6ecd0" fill-opacity="0.45"/>
+<rect x="210.0" y="204.0" width="156.0" height="66.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="218.0" y="225.3" font-size="13.5" fill="#3b2f1e">Chose you, “that we</text>
+<text x="218.0" y="242.3" font-size="13.5" fill="#3b2f1e">should be holy”</text>
+<text x="218.0" y="258.5" font-size="12.5" fill="#6b5a3e" font-style="italic">Ephesians 1:4</text>
+<rect x="373.0" y="204.0" width="156.0" height="49.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="381.0" y="225.3" font-size="13.5" fill="#3b2f1e" font-style="italic">“He chose us in him”</text>
+<text x="381.0" y="241.5" font-size="12.5" fill="#6b5a3e" font-style="italic">Ephesians 1:4</text>
+<rect x="536.0" y="204.0" width="156.0" height="100.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="544.0" y="225.3" font-size="13.5" fill="#3b2f1e">Chose you “to be</text>
+<text x="544.0" y="242.3" font-size="13.5" fill="#3b2f1e">saved, through</text>
+<text x="544.0" y="259.3" font-size="13.5" fill="#3b2f1e">sanctification by</text>
+<text x="544.0" y="276.3" font-size="13.5" fill="#3b2f1e">the Spirit”</text>
+<text x="544.0" y="292.5" font-size="12.5" fill="#6b5a3e" font-style="italic">2 Thessalonians 2:13</text>
+<circle cx="44" cy="214" r="6" fill="#3b2f1e"/>
+<text x="58.0" y="219.0" font-size="14" fill="#3b2f1e" font-weight="bold">Before time</text>
+<rect x="210.0" y="320.0" width="156.0" height="83.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="218.0" y="341.3" font-size="13.5" fill="#3b2f1e" font-style="italic">“Did not spare his</text>
+<text x="218.0" y="358.3" font-size="13.5" fill="#3b2f1e" font-style="italic">own Son but gave him</text>
+<text x="218.0" y="375.3" font-size="13.5" fill="#3b2f1e" font-style="italic">up for us all”</text>
+<text x="218.0" y="391.5" font-size="12.5" fill="#6b5a3e" font-style="italic">Romans 8:32</text>
+<rect x="373.0" y="320.0" width="156.0" height="100.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="381.0" y="341.3" font-size="13.5" fill="#3b2f1e" font-style="italic">“Delivered up for</text>
+<text x="381.0" y="358.3" font-size="13.5" fill="#3b2f1e" font-style="italic">our trespasses and</text>
+<text x="381.0" y="375.3" font-size="13.5" fill="#3b2f1e" font-style="italic">raised for our</text>
+<text x="381.0" y="392.3" font-size="13.5" fill="#3b2f1e" font-style="italic">justification”</text>
+<text x="381.0" y="408.5" font-size="12.5" fill="#6b5a3e" font-style="italic">Romans 4:25</text>
+<circle cx="44" cy="330" r="6" fill="#3b2f1e"/>
+<text x="58.0" y="335.0" font-size="14" fill="#3b2f1e" font-weight="bold">At the cross</text>
+<rect x="24" y="428" width="672" height="156" fill="#f6ecd0" fill-opacity="0.45"/>
+<rect x="210.0" y="436.0" width="156.0" height="66.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="218.0" y="457.3" font-size="13.5" fill="#3b2f1e" font-style="italic">“It is God who</text>
+<text x="218.0" y="474.3" font-size="13.5" fill="#3b2f1e" font-style="italic">justifies”</text>
+<text x="218.0" y="490.5" font-size="12.5" fill="#6b5a3e" font-style="italic">Romans 8:33</text>
+<rect x="373.0" y="436.0" width="156.0" height="99.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="381.0" y="457.3" font-size="13.5" fill="#3b2f1e" font-style="italic">“Justified in</text>
+<text x="381.0" y="474.3" font-size="13.5" fill="#3b2f1e" font-style="italic">Christ”, “sanctified</text>
+<text x="381.0" y="491.3" font-size="13.5" fill="#3b2f1e" font-style="italic">in Christ Jesus”</text>
+<text x="381.0" y="507.5" font-size="12.5" fill="#6b5a3e" font-style="italic">Galatians 2:17; 1</text>
+<text x="381.0" y="523.5" font-size="12.5" fill="#6b5a3e" font-style="italic">Corinthians 1:2</text>
+<rect x="536.0" y="436.0" width="156.0" height="99.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="544.0" y="457.3" font-size="13.5" fill="#3b2f1e" font-style="italic">“By the Spirit of</text>
+<text x="544.0" y="474.3" font-size="13.5" fill="#3b2f1e" font-style="italic">our God”; “the</text>
+<text x="544.0" y="491.3" font-size="13.5" fill="#3b2f1e" font-style="italic">Spirit of adoption”</text>
+<text x="544.0" y="507.5" font-size="12.5" fill="#6b5a3e" font-style="italic">1 Corinthians 6:11;</text>
+<text x="544.0" y="523.5" font-size="12.5" fill="#6b5a3e" font-style="italic">Romans 8:15</text>
+<circle cx="44" cy="446" r="6" fill="#3b2f1e"/>
+<text x="58.0" y="451.0" font-size="14" fill="#3b2f1e" font-weight="bold">When you believe</text>
+<rect x="58" y="468" width="138" height="52" rx="5" fill="#f1dcd4" stroke="#8b1e1e" stroke-width="1.6"/>
+<text x="66.0" y="486.0" font-size="13.5" fill="#8b1e1e" font-weight="bold" letter-spacing="1">JUSTIFIED</text>
+<text x="66.0" y="501.0" font-size="12.5" fill="#3b2f1e">once: the verdict</text>
+<text x="66.0" y="514.0" font-size="11" fill="#6b5a3e" font-style="italic">Romans 5:1</text>
+<rect x="58" y="526" width="138" height="52" rx="5" fill="#e3e9f2" stroke="#2f4f7f" stroke-width="1.6"/>
+<text x="66.0" y="544.0" font-size="13.5" fill="#2f4f7f" font-weight="bold" letter-spacing="1">SANCTIFIED</text>
+<text x="66.0" y="559.0" font-size="12.5" fill="#3b2f1e">once: set apart</text>
+<text x="66.0" y="572.0" font-size="11" fill="#6b5a3e" font-style="italic">1 Corinthians 6:11</text>
+<rect x="210.0" y="592.0" width="156.0" height="83.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="218.0" y="613.3" font-size="13.5" fill="#3b2f1e">Disciplines you,</text>
+<text x="218.0" y="630.3" font-size="13.5" fill="#3b2f1e">“that we may share</text>
+<text x="218.0" y="647.3" font-size="13.5" fill="#3b2f1e">his holiness”</text>
+<text x="218.0" y="663.5" font-size="12.5" fill="#6b5a3e" font-style="italic">Hebrews 12:10</text>
+<rect x="373.0" y="592.0" width="156.0" height="83.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="381.0" y="613.3" font-size="13.5" fill="#3b2f1e">You are “being</text>
+<text x="381.0" y="630.3" font-size="13.5" fill="#3b2f1e">transformed into the</text>
+<text x="381.0" y="647.3" font-size="13.5" fill="#3b2f1e">same image”</text>
+<text x="381.0" y="663.5" font-size="12.5" fill="#6b5a3e" font-style="italic">2 Corinthians 3:18</text>
+<rect x="536.0" y="592.0" width="156.0" height="83.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="544.0" y="613.3" font-size="13.5" fill="#3b2f1e" font-style="italic">“By the Spirit you</text>
+<text x="544.0" y="630.3" font-size="13.5" fill="#3b2f1e" font-style="italic">put to death the</text>
+<text x="544.0" y="647.3" font-size="13.5" fill="#3b2f1e" font-style="italic">deeds of the body”</text>
+<text x="544.0" y="663.5" font-size="12.5" fill="#6b5a3e" font-style="italic">Romans 8:13</text>
+<circle cx="44" cy="602" r="6" fill="#3b2f1e"/>
+<text x="58.0" y="607.0" font-size="14" fill="#3b2f1e" font-weight="bold">Through your life</text>
+<rect x="58" y="624" width="138" height="52" rx="5" fill="#e3e9f2" stroke="#2f4f7f" stroke-width="1.6"/>
+<text x="66.0" y="642.0" font-size="13.5" fill="#2f4f7f" font-weight="bold" letter-spacing="1">SANCTIFIED</text>
+<text x="66.0" y="657.0" font-size="12.5" fill="#3b2f1e">growing: made holy</text>
+<text x="66.0" y="670.0" font-size="11" fill="#6b5a3e" font-style="italic">Romans 6:22</text>
+<rect x="24" y="683" width="672" height="116" fill="#f6ecd0" fill-opacity="0.45"/>
+<rect x="210.0" y="691.0" width="156.0" height="100.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="218.0" y="712.3" font-size="13.5" fill="#3b2f1e" font-style="italic">“He who raised</text>
+<text x="218.0" y="729.3" font-size="13.5" fill="#3b2f1e" font-style="italic">Christ Jesus… will</text>
+<text x="218.0" y="746.3" font-size="13.5" fill="#3b2f1e" font-style="italic">also give life to</text>
+<text x="218.0" y="763.3" font-size="13.5" fill="#3b2f1e" font-style="italic">your mortal bodies”</text>
+<text x="218.0" y="779.5" font-size="12.5" fill="#6b5a3e" font-style="italic">Romans 8:11</text>
+<rect x="373.0" y="691.0" width="156.0" height="99.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="381.0" y="712.3" font-size="13.5" fill="#3b2f1e" font-style="italic">“Glorified with</text>
+<text x="381.0" y="729.3" font-size="13.5" fill="#3b2f1e" font-style="italic">him”, “like his</text>
+<text x="381.0" y="746.3" font-size="13.5" fill="#3b2f1e" font-style="italic">glorious body”</text>
+<text x="381.0" y="762.5" font-size="12.5" fill="#6b5a3e" font-style="italic">Romans 8:17;</text>
+<text x="381.0" y="778.5" font-size="12.5" fill="#6b5a3e" font-style="italic">Philippians 3:21</text>
+<rect x="536.0" y="691.0" width="156.0" height="83.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="544.0" y="712.3" font-size="13.5" fill="#3b2f1e">“Through his Spirit</text>
+<text x="544.0" y="729.3" font-size="13.5" fill="#3b2f1e">who dwells in you”:</text>
+<text x="544.0" y="746.3" font-size="13.5" fill="#3b2f1e">the firstfruits now</text>
+<text x="544.0" y="762.5" font-size="12.5" fill="#6b5a3e" font-style="italic">Romans 8:11, 23</text>
+<circle cx="44" cy="701" r="6" fill="#3b2f1e"/>
+<text x="58.0" y="706.0" font-size="13" fill="#3b2f1e" font-weight="bold">When Christ appears</text>
+<rect x="58" y="723" width="138" height="52" rx="5" fill="#f6ecd0" stroke="#a67c3d" stroke-width="1.6"/>
+<text x="66.0" y="741.0" font-size="13.5" fill="#a67c3d" font-weight="bold" letter-spacing="1">GLORIFIED</text>
+<text x="66.0" y="756.0" font-size="12.5" fill="#3b2f1e">once: body and all</text>
+<text x="66.0" y="769.0" font-size="11" fill="#6b5a3e" font-style="italic">Colossians 3:4</text>
+<path d="M44 206 V793" stroke="#3b2f1e" stroke-width="2.2"/>
+<path d="M37 785 L44 799 L51 785 Z" fill="#3b2f1e"/>
+<path d="M46 610 L47 610 L55 683 L46 683 Z" fill="#2f4f7f" fill-opacity="0.75"/>
+<path d="M58.0 494.0 L34.0 494.0 L34.0 749.0 L51.6 749.0" stroke="#a67c3d" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<path d="M58.0 749.0 L50.8 752.5 L50.8 745.5 Z" fill="#a67c3d"/>
+<g transform="translate(28 621.5) rotate(-90)"><text x="0.0" y="0.0" font-size="11.5" fill="#a67c3d" text-anchor="middle" font-style="italic" stroke="#faf6ec" stroke-width="4" paint-order="stroke">Romans 8:30: written as done</text></g>
+<path d="M185.0 833 H535.0 L525.0 846.0 L535.0 859 H185.0 L195.0 846.0 Z" fill="#3b2f1e"/>
+<text x="360.0" y="851.0" font-size="14" fill="#faf6ec" text-anchor="middle" font-weight="bold" letter-spacing="1.5">ADOPTED: THE FATHER'S THREAD</text>
+<rect x="34.0" y="875.0" width="200.0" height="96.0" rx="5" fill="#fffdf7" stroke="#a67c3d" stroke-width="1.8"/>
+<text x="134.0" y="903.3" font-size="15" fill="#3b2f1e" text-anchor="middle" font-weight="bold">Declared His child</text>
+<text x="134.0" y="920.8" font-size="13.5" fill="#3b2f1e" text-anchor="middle" font-style="italic">“The Spirit of adoption…</text>
+<text x="134.0" y="937.8" font-size="13.5" fill="#3b2f1e" text-anchor="middle" font-style="italic">‘Abba! Father!’”</text>
+<text x="134.0" y="954.0" font-size="12.5" fill="#6b5a3e" text-anchor="middle" font-style="italic">Romans 8:15</text>
+<rect x="260.0" y="875.0" width="200.0" height="96.0" rx="5" fill="#fffdf7" stroke="#a67c3d" stroke-width="1.8"/>
+<text x="360.0" y="903.3" font-size="15" fill="#3b2f1e" text-anchor="middle" font-weight="bold">Raised as His child</text>
+<text x="360.0" y="920.8" font-size="13.5" fill="#3b2f1e" text-anchor="middle" font-style="italic">“He disciplines us for our</text>
+<text x="360.0" y="937.8" font-size="13.5" fill="#3b2f1e" text-anchor="middle" font-style="italic">good”</text>
+<text x="360.0" y="954.0" font-size="12.5" fill="#6b5a3e" text-anchor="middle" font-style="italic">Hebrews 12:10</text>
+<path d="M237.0 923.0 L250.6 923.0" stroke="#a67c3d" stroke-width="1.8" fill="none"/>
+<path d="M257.0 923.0 L249.8 926.5 L249.8 919.5 Z" fill="#a67c3d"/>
+<rect x="486.0" y="875.0" width="200.0" height="96.0" rx="5" fill="#fffdf7" stroke="#a67c3d" stroke-width="1.8"/>
+<text x="586.0" y="903.3" font-size="15" fill="#3b2f1e" text-anchor="middle" font-weight="bold">Revealed as His child</text>
+<text x="586.0" y="920.8" font-size="13.5" fill="#3b2f1e" text-anchor="middle" font-style="italic">“The revealing of the sons</text>
+<text x="586.0" y="937.8" font-size="13.5" fill="#3b2f1e" text-anchor="middle" font-style="italic">of God”</text>
+<text x="586.0" y="954.0" font-size="12.5" fill="#6b5a3e" text-anchor="middle" font-style="italic">Romans 8:19, 23</text>
+<path d="M463.0 923.0 L476.6 923.0" stroke="#a67c3d" stroke-width="1.8" fill="none"/>
+<path d="M483.0 923.0 L475.8 926.5 L475.8 919.5 Z" fill="#a67c3d"/>
+<text x="360.0" y="991.0" font-size="12.5" fill="#6b5a3e" text-anchor="middle" font-style="italic">υἱοθεσία (huiothesia), adoption as sons: Romans 8:15 at faith, Romans 8:23 at the end</text>
+<rect x="150" y="1017" width="34" height="18" rx="3" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="192.0" y="1031.0" font-size="13" fill="#3b2f1e">Stated in the text</text>
+<rect x="341.0" y="1017" width="34" height="18" rx="3" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="383.0" y="1031.0" font-size="13" fill="#3b2f1e">The study's reading of a text</text>
+<path d="M210.0 1057 H510.0" stroke="#a67c3d" stroke-width="0.8"/>
+<text x="360.0" y="1081.0" font-size="16" fill="#3b2f1e" text-anchor="middle" font-style="italic">“Those whom he called he also justified, and those whom he justified he</text>
+<text x="360.0" y="1103.0" font-size="16" fill="#3b2f1e" text-anchor="middle" font-style="italic">also glorified.”</text>
+<text x="360.0" y="1125.0" font-size="13" fill="#6b5a3e" text-anchor="middle" font-style="italic">Romans 8:30 (ESV)</text>
+<text x="696.0" y="1156.0" font-size="11" fill="#6b5a3e" text-anchor="end" font-style="italic">After the manner of Clarence Larkin · the-way.lewy.au</text>
+</svg>

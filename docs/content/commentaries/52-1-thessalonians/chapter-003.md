@@ -12,5 +12,6 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 3:13
 - [The Rapture of the Church](../../last-things/rapture.md) — 3:13
 <!-- commentary-index:auto-end -->
