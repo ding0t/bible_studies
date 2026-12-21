@@ -1,0 +1,78 @@
+slug: "justified"
+title: "Justified"
+status: review
+target_path: "docs/content/salvation/justified.md"
+
+primary_passage: "Romans 3:21-26"
+supporting_passages:
+  - "Luke 18:9-14"
+  - "Hebrews 2:17"
+  - "Romans 4:1-8"
+  - "Psalm 32:1-2"
+  - "2 Corinthians 5:21"
+  - "Philippians 3:7-9"
+  - "Romans 5:1-11, 18-19"
+  - "Zechariah 3:1-5"
+  - "Isaiah 61:10"
+  - "Jeremiah 23:5-6"
+  - "Galatians 2:11-21"
+  - "James 2:14-26"
+  - "Genesis 15:6"
+sibling_studies:
+  - {slug: "salvation/justified-sanctified-glorified", role: cited, use: build-on, note: "the overview of all three tenses; this week goes deeper and links it"}
+  - {slug: "series/saved", role: cited, use: link, note: "the series this week belongs to; replace the planned entry at publish"}
+  - {slug: "jesus/the-heavenly-pattern/ark", role: cited, use: link, note: "hilasterion in Romans 3:25 already worked (backlog 4.6 says link it)"}
+  - {slug: "salvation/grace", role: cited, use: link, note: "doorean, Romans 3:24"}
+  - {slug: "salvation/faith", role: cited, use: link, note: "Romans 4:4-5 wages and gifts; Luke 18:14"}
+  - {slug: "sin/why-we-need-saving", role: primary, use: link, note: "Romans 3 primary there (3:23); week one"}
+  - {slug: "salvation/assurance-of-salvation", role: cited, use: link, note: "Romans 8:1, 33-34"}
+  - {slug: "salvation/saved-as-through-fire", role: cited, use: link, note: "Zechariah 3:2 brand plucked from the fire"}
+genre: [epistle, gospel, topical]
+
+thesis: "God justifies the ungodly: for the sake of His Son's blood He declares righteous the sinner who trusts Him, counting Christ's righteousness as theirs, so the tax collector who could only ask God to be propitiated went home justified, and so do you (Luke 18:13-14; Romans 3:24-26)."
+outline:
+  - {section: "Two men at the temple", says: "Luke 18:9-14: hilasthēti, be propitiated, used again only in Hebrews 2:17; Jesus gives the verdict \"justified\" before Paul names the doctrine"}
+  - {section: "But now: Romans 3:21-26", says: "verse by verse: righteousness apart from law and witnessed by it; faith in (or of) Jesus Christ, contested; justified freely; redemption; propitiation (link ark); paresis, its only use, so God is just and justifier"}
+  - {section: "Counted righteous", says: "logizomai eleven times in Romans 4; Psalm 32:1-2; the exchange of 2 Corinthians 5:21; Paul's own ledger in Philippians 3:7-9; Romans 5:19 katastathēsontai"}
+  - {section: "Clothed", says: "Zechariah 3:1-5 the accuser silenced and the filthy garments removed; Isaiah 61:10; Jeremiah 23:6 YHWH tsidqenu"}
+  - {section: "Justified at Antioch", says: "Galatians 2:11-21: justification decides who eats with whom; works of the law, contested (traditional and New Perspective, both cases); 2:21"}
+  - {section: "James beside Paul", says: "James 2:14-26 read beside Romans 4 from the text of each: Genesis 15 and Genesis 22 years apart, \"the Scripture was fulfilled\"; two questions, one Abraham (overview treats it briefly; this is the full treatment the backlog asks for)"}
+  - {section: "What the verdict gives", says: "Romans 5:1-11: peace, access, hope, saved much more from wrath; no condemnation (link assurance)"}
+word_budget: 4000
+word_budget_reason: ""
+
+stages:
+  scope: {done: true, note: "Saved series week five; backlog 4.6 is the brief; goes deeper than salvation/justified-sanctified-glorified and links it"}
+  exegesis: {done: true, note: "key texts verified in ESV/SBLGNT/WLC 2026-12-21"}
+  draft: {done: true, note: "drafted 2026-12-21 after the author approved thesis and outline"}
+
+evidence:
+  - {id: lk18-13-esv, what: "tax collector prayer", tool: study_verse, args: {book: Luke, chapter: 18, verse: 13, work_id: esv-study-bible}, expect_contains: "God, be merciful to me, a sinner!", checked: 2026-12-21}
+  - {id: lk18-14-esv, what: "Jesus verdict", tool: study_verse, args: {book: Luke, chapter: 18, verse: 14, work_id: esv-study-bible}, expect_contains: "this man went down to his house justified, rather than the other", checked: 2026-12-21}
+  - {id: lk18-13-sblgnt, what: "hilasthēti", tool: bible_verse, args: {book: Luke, chapter: 18, verse: 13, translation: sblgnt}, expect_contains: "ἱλάσθητί μοι", checked: 2026-12-21}
+  - {id: g2433-list, what: "hilaskomai only Luke 18:13 and Hebrews 2:17", tool: bible_concordance, args: {strongs: G2433, work_id: macula-greek-sblgnt}, expect_contains: "Heb", checked: 2026-12-21}
+  - {id: g3929-hapax, what: "paresis only Romans 3:25", tool: bible_concordance, args: {strongs: G3929, work_id: macula-greek-sblgnt}, expect_contains: "Rom", checked: 2026-12-21}
+  - {id: rom3-26-esv, what: "just and justifier", tool: study_verse, args: {book: Rom, chapter: 3, verse: 26, work_id: esv-study-bible}, expect_contains: "so that he might be just and the justifier of the one who has faith in Jesus", checked: 2026-12-21}
+  - {id: rom3-22-sblgnt, what: "pistis Christou genitive", tool: bible_verse, args: {book: Rom, chapter: 3, verse: 22, translation: sblgnt}, expect_contains: "διὰ πίστεως Ἰησοῦ Χριστοῦ", checked: 2026-12-21}
+  - {id: rom5-19-sblgnt, what: "katastathēsontai", tool: bible_verse, args: {book: Rom, chapter: 5, verse: 19, translation: sblgnt}, expect_contains: "δίκαιοι κατασταθήσονται οἱ πολλοί", checked: 2026-12-21}
+  - {id: g3049-rom, what: "logizomai 19x in Romans, 11 in chapter 4", tool: bible_concordance, args: {strongs: G3049, count_only: true, work_id: macula-greek-sblgnt, book: Rom}, expect_contains: "19", checked: 2026-12-21}
+  - {id: zec3-4-esv, what: "Zechariah 3:4", tool: study_verse, args: {book: Zech, chapter: 3, verse: 4, work_id: esv-study-bible}, expect_contains: "Behold, I have taken your iniquity away from you, and I will clothe you with pure vestments", checked: 2026-12-21}
+  - {id: jer23-6-esv, what: "Jeremiah 23:6", tool: study_verse, args: {book: Jer, chapter: 23, verse: 6, work_id: esv-study-bible}, expect_contains: "The LORD is our righteousness", checked: 2026-12-21}
+  - {id: jas2-24-esv, what: "James 2:24", tool: study_verse, args: {book: Jas, chapter: 2, verse: 24, work_id: esv-study-bible}, expect_contains: "You see that a person is justified by works and not by faith alone", checked: 2026-12-21}
+  - {id: gal2-16-esv, what: "Galatians 2:16", tool: study_verse, args: {book: Gal, chapter: 2, verse: 16, work_id: esv-study-bible}, expect_contains: "a person is not justified by works of the law but through faith in Jesus Christ", checked: 2026-12-21}
+  - {id: lxx-ps78-9, what: "hilasthēti in LXX Psalm 78:9 (English 79:9)", tool: bible_verse, args: {book: Ps, chapter: 78, verse: 9, translation: ebible-grcbrent}, expect_contains: "ἱλάσθητι ταῖς ἁμαρτίαις ἡμῶν", checked: 2026-12-21}
+  - {id: lxx-dan9-19, what: "hilasthēti in LXX Daniel 9:19", tool: bible_verse, args: {book: Dan, chapter: 9, verse: 19, translation: ebible-grcbrent}, expect_contains: "ἱλάσθητι Κύριε", checked: 2026-12-21}
+  - {id: lk18-14-sblgnt, what: "dedikaiōmenos perfect participle", tool: bible_verse, args: {book: Luke, chapter: 18, verse: 14, translation: sblgnt}, expect_contains: "δεδικαιωμένος", checked: 2026-12-21}
+  - {id: g2525-nt-count, what: "kathistēmi 21x in NT", tool: bible_concordance, args: {strongs: G2525, count_only: true, work_id: macula-greek-sblgnt}, expect_contains: "21", checked: 2026-12-21}
+  - {id: phil3-7-sblgnt, what: "kerdē / zēmian", tool: bible_verse, args: {book: Phil, chapter: 3, verse: 7, translation: sblgnt}, expect_contains: "κέρδη", checked: 2026-12-21}
+  - {id: heb11-31-esv, what: "By faith Rahab", tool: study_verse, args: {book: Heb, chapter: 11, verse: 31, work_id: esv-study-bible}, expect_contains: "By faith Rahab the prostitute did not perish", checked: 2026-12-21}
+  - {id: jas2-25-esv, what: "Rahab justified by works", tool: study_verse, args: {book: Jas, chapter: 2, verse: 25, work_id: esv-study-bible}, expect_contains: "Rahab the prostitute justified by works", checked: 2026-12-21}
+  - {id: gen16-16-esv, what: "Abram 86 at Ishmael", tool: study_verse, args: {book: Gen, chapter: 16, verse: 16, work_id: esv-study-bible}, expect_contains: "eighty-six years old", checked: 2026-12-21}
+  - {id: gen21-5-esv, what: "Abraham 100 at Isaac", tool: study_verse, args: {book: Gen, chapter: 21, verse: 5, work_id: esv-study-bible}, expect_contains: "a hundred years old", checked: 2026-12-21}
+  - {id: ps79-9-esv, what: "atone for our sins", tool: study_verse, args: {book: Ps, chapter: 79, verse: 9, work_id: esv-study-bible}, expect_contains: "atone for our sins, for your name's sake", checked: 2026-12-21}
+  - {id: zec3-8-esv, what: "men who are a sign ... the Branch", tool: study_verse, args: {book: Zech, chapter: 3, verse: 8, work_id: esv-study-bible}, expect_contains: "they are men who are a sign: behold, I will bring my servant the Branch", checked: 2026-12-21}
+open_questions:
+  - "2026-12-21: thesis and outline proposed to the author; awaiting approval before drafting."
+  - "2026-12-21: approved and drafted. Next: read-bible-study and review-bible-study in a fresh session; a comic (the two men at the temple) once the text settles; add to series/saved.md and back-links at publish."
+resources_consulted: []
+last_updated: "2026-12-21"

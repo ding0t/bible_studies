@@ -1,0 +1,86 @@
+slug: "adopted"
+title: "Adopted"
+status: review
+target_path: "docs/content/salvation/adopted.md"
+
+primary_passage: "Galatians 4:1-7"
+supporting_passages:
+  - "Romans 8:14-23"
+  - "Romans 9:4"
+  - "Ephesians 1:3-6"
+  - "Exodus 4:22-23"
+  - "Hosea 11:1"
+  - "Deuteronomy 14:1"
+  - "Jeremiah 31:9"
+  - "2 Samuel 7:14"
+  - "2 Corinthians 6:16-18"
+  - "Isaiah 43:6"
+  - "Mark 14:36"
+  - "John 1:12-13"
+  - "1 John 3:1-2"
+  - "Romans 8:29"
+  - "Hebrews 2:10-12"
+  - "Hebrews 1:2"
+  - "Hebrews 12:5-11"
+  - "John 20:17"
+  - "Galatians 3:26-29"
+sibling_studies:
+  - {slug: "salvation/justified-sanctified-glorified", role: cited, use: build-on, note: "the overview of all three tenses; this week goes deeper and links it"}
+  - {slug: "series/saved", role: cited, use: link, note: "the series this week belongs to; replace the planned entry at publish"}
+  - {slug: "holy-spirit/names-of-the-holy-spirit", role: cited, use: link, note: "Spirit of adoption; Abba word study at its line ~493 (backlog says link)"}
+  - {slug: "christian-life/prayer-as-communion", role: cited, use: link, note: "rests on adoption, Abba (backlog says link)"}
+  - {slug: "christian-life/lords-prayer", role: cited, use: link, note: "Our Father"}
+  - {slug: "jesus/kinsman-redeemer", role: cited, use: link, note: "Galatians 4:4-5 redeem"}
+genre: [epistle, topical]
+
+thesis: "God the Father adopts everyone who believes in His Son: He redeemed you out of slavery to make you His son and heir, sent the Spirit of His Son to teach you to call Him \"Abba! Father!\", trains you as His child now, and will reveal you as His child when He redeems your body (Galatians 4:4-7; Romans 8:15-23)."
+outline:
+  - {section: "From slave to son", says: "Galatians 4:1-7: the heir who is no different from a slave until the date set by his father; the fullness of time; redeemed, adopted, given the Spirit, made heir"}
+  - {section: "A word from the law courts", says: "huiothesia five uses, none in the Septuagint; Roman adoption from Gaius (Institutes 1.97: adopted children in power like natural; 3.2: proper heirs whether natural or adopted); background marked as background"}
+  - {section: "Israel, the firstborn son", says: "Exodus 4:22; Hosea 11:1; Deuteronomy 14:1; Jeremiah 31:9; Romans 9:4 the adoption is Israel's and remains so; 2 Samuel 7:14 the king; 2 Corinthians 6:18 widens it to \"sons and daughters\" with Isaiah 43:6"}
+  - {section: "Abba", says: "three uses: Gethsemane (Mark 14:36), Romans 8:15, Galatians 4:6: the Son's own word given to sons; the Spirit bears witness (Romans 8:16); link names-of-the-holy-spirit and prayer-as-communion"}
+  - {section: "Heirs with Christ", says: "Hebrews 1:2 the Son heir of all things; Romans 8:17 fellow heirs, provided we suffer with Him; Galatians 3:29; 4:7"}
+  - {section: "Born and adopted", says: "John 1:12-13 and 1 John 3:1-2 (born of God) beside Paul's adoption: two pictures of one sonship; firstborn among many brothers (Romans 8:29; Hebrews 2:11-12; John 20:17)"}
+  - {section: "Chosen before, finished after", says: "Ephesians 1:5 predestined in love; Hebrews 12:5-11 trained as sons; Romans 8:23 waiting for adoption, the redemption of our bodies"}
+word_budget: 4000
+word_budget_reason: ""
+
+stages:
+  scope: {done: true, note: "Saved series week six; backlog 4.7 is the brief; goes deeper than salvation/justified-sanctified-glorified and links it"}
+  exegesis: {done: true, note: "key texts verified in ESV/SBLGNT/WLC 2026-12-21"}
+  draft: {done: true, note: "drafted 2026-12-21"}
+
+evidence:
+  - {id: gal4-5-sblgnt, what: "huiothesia Galatians 4:5", tool: bible_verse, args: {book: Gal, chapter: 4, verse: 5, translation: sblgnt}, expect_contains: "ἵνα τὴν υἱοθεσίαν ἀπολάβωμεν", checked: 2026-12-21}
+  - {id: gal4-7-esv, what: "Galatians 4:7", tool: study_verse, args: {book: Gal, chapter: 4, verse: 7, work_id: esv-study-bible}, expect_contains: "So you are no longer a slave, but a son, and if a son, then an heir through God", checked: 2026-12-21}
+  - {id: gal4-2-esv, what: "date set by father", tool: study_verse, args: {book: Gal, chapter: 4, verse: 2, work_id: esv-study-bible}, expect_contains: "until the date set by his father", checked: 2026-12-21}
+  - {id: g5206-count, what: "huiothesia 5x, none in LXX (query.py concordance G5206 lists only SBLGNT)", tool: bible_concordance, args: {strongs: G5206, count_only: true, work_id: macula-greek-sblgnt}, expect_contains: "5", checked: 2026-12-21}
+  - {id: g5-list, what: "Abba only Mark 14:36; Romans 8:15; Galatians 4:6 in NT", tool: bible_concordance, args: {strongs: G5, work_id: macula-greek-sblgnt}, expect_contains: "Mark", checked: 2026-12-21}
+  - {id: rom8-15-esv, what: "Romans 8:15", tool: study_verse, args: {book: Rom, chapter: 8, verse: 15, work_id: esv-study-bible}, expect_contains: "you have received the Spirit of adoption as sons, by whom we cry, “Abba! Father!”", checked: 2026-12-21}
+  - {id: rom8-17-esv, what: "Romans 8:17", tool: study_verse, args: {book: Rom, chapter: 8, verse: 17, work_id: esv-study-bible}, expect_contains: "heirs of God and fellow heirs with Christ, provided we suffer with him", checked: 2026-12-21}
+  - {id: rom9-4-esv, what: "Israel adoption", tool: study_verse, args: {book: Rom, chapter: 9, verse: 4, work_id: esv-study-bible}, expect_contains: "to them belong the adoption", checked: 2026-12-21}
+  - {id: exod4-22-esv, what: "Exodus 4:22", tool: study_verse, args: {book: Exod, chapter: 4, verse: 22, work_id: esv-study-bible}, expect_contains: "Israel is my firstborn son", checked: 2026-12-21}
+  - {id: 2sa7-14-esv, what: "2 Samuel 7:14", tool: study_verse, args: {book: 2Sam, chapter: 7, verse: 14, work_id: esv-study-bible}, expect_contains: "I will be to him a father, and he shall be to me a son", checked: 2026-12-21}
+  - {id: 2co6-18-esv, what: "2 Corinthians 6:18", tool: study_verse, args: {book: 2Cor, chapter: 6, verse: 18, work_id: esv-study-bible}, expect_contains: "and you shall be sons and daughters to me", checked: 2026-12-21}
+  - {id: isa43-6-esv, what: "Isaiah 43:6", tool: study_verse, args: {book: Isa, chapter: 43, verse: 6, work_id: esv-study-bible}, expect_contains: "bring my sons from afar and my daughters from the end of the earth", checked: 2026-12-21}
+  - {id: mk14-36-esv, what: "Mark 14:36", tool: study_verse, args: {book: Mark, chapter: 14, verse: 36, work_id: esv-study-bible}, expect_contains: "Abba, Father, all things are possible for you", checked: 2026-12-21}
+  - {id: jn20-17-esv, what: "John 20:17", tool: study_verse, args: {book: John, chapter: 20, verse: 17, work_id: esv-study-bible}, expect_contains: "I am ascending to my Father and your Father", checked: 2026-12-21}
+  - {id: g4287-hapax, what: "prothesmia only Galatians 4:2", tool: bible_concordance, args: {strongs: G4287, work_id: macula-greek-sblgnt}, expect_contains: "Gal", checked: 2026-12-21}
+  - {id: g4789-count, what: "synklēronomos 4x", tool: bible_concordance, args: {strongs: G4789, count_only: true, work_id: macula-greek-sblgnt}, expect_contains: "4", checked: 2026-12-21}
+  - {id: g1805-count, what: "exagorazō 4x in NT", tool: bible_concordance, args: {strongs: G1805, count_only: true, work_id: macula-greek-sblgnt}, expect_contains: "4", checked: 2026-12-21}
+  - {id: gal4-6-sblgnt, what: "Spirit crying, kraζon", tool: bible_verse, args: {book: Gal, chapter: 4, verse: 6, translation: sblgnt}, expect_contains: "κρᾶζον· Αββα ὁ πατήρ", checked: 2026-12-21}
+  - {id: rom8-15-sblgnt, what: "we cry, krazomen", tool: bible_verse, args: {book: Rom, chapter: 8, verse: 15, translation: sblgnt}, expect_contains: "κράζομεν· Αββα ὁ πατήρ", checked: 2026-12-21}
+  - {id: mk14-36-sblgnt, what: "Abba ho pater in Gethsemane", tool: bible_verse, args: {book: Mark, chapter: 14, verse: 36, translation: sblgnt}, expect_contains: "Αββα ὁ πατήρ", checked: 2026-12-21}
+  - {id: lxx-2sa7-14, what: "esomai autō eis patera", tool: bible_verse, args: {book: 2Sam, chapter: 7, verse: 14, translation: ebible-grcbrent}, expect_contains: "ἔσομαι αὐτῷ εἰς πατέρα", checked: 2026-12-21}
+  - {id: 2co6-18-sblgnt, what: "esomai hymin eis patera ... sons and daughters", tool: bible_verse, args: {book: 2Cor, chapter: 6, verse: 18, translation: sblgnt}, expect_contains: "υἱοὺς καὶ θυγατέρας", checked: 2026-12-21}
+  - {id: rom11-29-esv, what: "gifts and calling irrevocable", tool: study_verse, args: {book: Rom, chapter: 11, verse: 29, work_id: esv-study-bible}, expect_contains: "the gifts and the calling of God are irrevocable", checked: 2026-12-21}
+  - {id: eph3-6-esv, what: "Gentiles fellow heirs", tool: study_verse, args: {book: Eph, chapter: 3, verse: 6, work_id: esv-study-bible}, expect_contains: "the Gentiles are fellow heirs", checked: 2026-12-21}
+  - {id: 1pe3-7-esv, what: "heirs with you of the grace of life", tool: study_verse, args: {book: 1Pet, chapter: 3, verse: 7, work_id: esv-study-bible}, expect_contains: "heirs with you of the grace of life", checked: 2026-12-21}
+  - {id: acts22-28-esv, what: "citizen by birth", tool: study_verse, args: {book: Acts, chapter: 22, verse: 28, work_id: esv-study-bible}, expect_contains: "But I am a citizen by birth", checked: 2026-12-21}
+  - {id: mt2-15-esv, what: "Out of Egypt I called my son", tool: study_verse, args: {book: Matt, chapter: 2, verse: 15, work_id: esv-study-bible}, expect_contains: "Out of Egypt I called my son", checked: 2026-12-21}
+open_questions:
+  - "2026-12-21: thesis and outline proposed to the author; awaiting approval before drafting."
+  - "2026-12-21: approved and drafted. Gaius quotations are from the Latin Library English page (translator unnamed; probably S. P. Scott 1932, unconfirmed) and cannot be replayed by the tools: re-check by hand in review. Next: read and review passes in a fresh session; comic (Galatians 4: slave to son, Abba); series page and back-links at publish."
+resources_consulted:
+  - {type: other, title: "Gaius, Institutes 1.97-107, 134; 3.2", author: "Gaius (2nd c.); English translation at The Latin Library (thelatinlibrary.com/law/gaius1.html, gaius3.html), translator unnamed on the page", note: "1.97 adopted children in power like natural; 3.2 proper heirs whether natural or adopted; 1.99 adrogatio vs adoptio; 1.134 procedure. Fetched 2026-12-21 by web-fetch agent; Latin not obtained"}
+last_updated: "2026-12-21"

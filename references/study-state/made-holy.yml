@@ -1,0 +1,88 @@
+slug: "made-holy"
+title: "Made Holy"
+status: review
+target_path: "docs/content/salvation/made-holy.md"
+
+primary_passage: "Romans 6:1-22"
+supporting_passages:
+  - "Isaiah 6:1-8"
+  - "Leviticus 11:44-45"
+  - "Leviticus 19:1-18"
+  - "Leviticus 20:7-8"
+  - "1 Peter 1:14-16"
+  - "Hebrews 10:10, 14"
+  - "Colossians 3:1-10"
+  - "Ephesians 4:22-24"
+  - "Romans 12:1-2"
+  - "Galatians 5:16-25"
+  - "2 Corinthians 3:18"
+  - "Philippians 2:12-13"
+  - "Romans 7:14-25"
+  - "1 John 1:8-9"
+  - "1 John 3:9"
+  - "Hebrews 12:14"
+  - "John 17:17-19"
+  - "Psalm 119:9-11"
+  - "1 Thessalonians 4:3-8"
+  - "1 Thessalonians 5:23-24"
+  - "Titus 2:11-14"
+sibling_studies:
+  - {slug: "salvation/justified-sanctified-glorified", role: cited, use: build-on, note: "the overview of all three tenses; this week goes deeper and links it"}
+  - {slug: "series/saved", role: cited, use: link, note: "the series this week belongs to; replace the planned entry at publish"}
+  - {slug: "feasts/unleavened-bread", role: cited, use: link, note: "as you really are unleavened (backlog says link)"}
+  - {slug: "christian-life/partakers-of-the-divine-nature", role: cited, use: link, note: "2 Peter 1 growth (backlog says link)"}
+  - {slug: "christian-life/walking-in-his-will", role: cited, use: link, note: "Hebrews 10:10; Romans 12:1-2"}
+  - {slug: "sin/sexual-immorality", role: cited, use: link, note: "1 Thessalonians 4:3-8"}
+  - {slug: "christian-life/through-a-glass-darkly", role: cited, use: link, note: "2 Corinthians 3:18"}
+  - {slug: "christian-life/run-the-race", role: primary, use: link, note: "Hebrews 12"}
+genre: [epistle, law, prophets, topical]
+
+thesis: "God the Father made you holy once for all by His Son's offering, and by His Spirit He is making you holy in practice: you count yourself dead to sin and alive to God, put off the old self and put on the new, and walk by the Spirit, and He who called you will finish it (Hebrews 10:10, 14; Romans 6:11; 1 Thessalonians 5:23-24)."
+outline:
+  - {section: "Holy, holy, holy", says: "Isaiah 6:1-8: holiness seen in God first; the sinner undone, cleansed by the coal, then sent"}
+  - {section: "Be holy, for I am holy", says: "Leviticus 11:44-45; 19:2 and what holiness looked like in Leviticus 19:9-18 (gleanings, wages before morning, the deaf and blind, love your neighbour); Leviticus 20:8 \"I am the LORD who sanctifies you\"; 1 Peter 1:14-16"}
+  - {section: "Perfected and being made holy", says: "Hebrews 10:10, 14: the perfect tense and the present participle, briefly, linking the overview and Unleavened Bread"}
+  - {section: "Count it so", says: "Romans 6:1-14: logizomai, the verb of Romans 4, turned to you (6:11); union with Christ; present your members; sin's dominion broken; 6:19-22 leading to sanctification"}
+  - {section: "Put off, put on", says: "Colossians 3:1-10; Ephesians 4:22-24; Romans 12:1-2: what to put to death and the new self renewed after the image"}
+  - {section: "Walk by the Spirit", says: "Galatians 5:16-25; 2 Corinthians 3:18; Philippians 2:12-13: the fight and the fruit (link Partakers)"}
+  - {section: "The hard verses", says: "Romans 7:14-25, who the \"I\" is, contested with both cases; 1 John 1:8 beside 3:9; Hebrews 12:14"}
+  - {section: "The means and the finish", says: "the word (John 17:17; Psalm 119:9-11), confession (1 John 1:9), discipline (Hebrews 12); 1 Thessalonians 4:3-8 as the test case; 1 Thessalonians 5:23-24 \"he will surely do it\""}
+word_budget: 4000
+word_budget_reason: ""
+
+stages:
+  scope: {done: true, note: "Saved series week seven; backlog 4.8 is the brief; goes deeper than salvation/justified-sanctified-glorified and links it"}
+  exegesis: {done: true, note: "key texts verified in ESV/SBLGNT/WLC 2026-12-21"}
+  draft: {done: true, note: "drafted 2026-12-21"}
+
+evidence:
+  - {id: isa6-3-esv, what: "Isaiah 6:3", tool: study_verse, args: {book: Isa, chapter: 6, verse: 3, work_id: esv-study-bible}, expect_contains: "Holy, holy, holy is the LORD of hosts", checked: 2026-12-21}
+  - {id: isa6-7-esv, what: "Isaiah 6:7", tool: study_verse, args: {book: Isa, chapter: 6, verse: 7, work_id: esv-study-bible}, expect_contains: "your guilt is taken away, and your sin atoned for", checked: 2026-12-21}
+  - {id: lev19-2-esv, what: "Leviticus 19:2", tool: study_verse, args: {book: Lev, chapter: 19, verse: 2, work_id: esv-study-bible}, expect_contains: "You shall be holy, for I the LORD your God am holy", checked: 2026-12-21}
+  - {id: lev19-13-esv, what: "wages", tool: study_verse, args: {book: Lev, chapter: 19, verse: 13, work_id: esv-study-bible}, expect_contains: "The wages of a hired worker shall not remain with you all night until the morning", checked: 2026-12-21}
+  - {id: lev20-8-esv, what: "Leviticus 20:8", tool: study_verse, args: {book: Lev, chapter: 20, verse: 8, work_id: esv-study-bible}, expect_contains: "I am the LORD who sanctifies you", checked: 2026-12-21}
+  - {id: 1pe1-16-esv, what: "1 Peter 1:16", tool: study_verse, args: {book: 1Pet, chapter: 1, verse: 16, work_id: esv-study-bible}, expect_contains: "You shall be holy, for I am holy", checked: 2026-12-21}
+  - {id: rom6-11-sblgnt, what: "logizesthe", tool: bible_verse, args: {book: Rom, chapter: 6, verse: 11, translation: sblgnt}, expect_contains: "λογίζεσθε ἑαυτοὺς", checked: 2026-12-21}
+  - {id: rom6-11-esv, what: "Romans 6:11", tool: study_verse, args: {book: Rom, chapter: 6, verse: 11, work_id: esv-study-bible}, expect_contains: "consider yourselves dead to sin and alive to God in Christ Jesus", checked: 2026-12-21}
+  - {id: heb10-14-sblgnt, what: "perfect + present participle", tool: bible_verse, args: {book: Heb, chapter: 10, verse: 14, translation: sblgnt}, expect_contains: "τετελείωκεν εἰς τὸ διηνεκὲς τοὺς ἁγιαζομένους", checked: 2026-12-21}
+  - {id: gal5-16-esv, what: "Galatians 5:16", tool: study_verse, args: {book: Gal, chapter: 5, verse: 16, work_id: esv-study-bible}, expect_contains: "walk by the Spirit, and you will not gratify the desires of the flesh", checked: 2026-12-21}
+  - {id: 1jn1-8-esv, what: "1 John 1:8", tool: study_verse, args: {book: 1John, chapter: 1, verse: 8, work_id: esv-study-bible}, expect_contains: "If we say we have no sin, we deceive ourselves", checked: 2026-12-21}
+  - {id: 1jn3-9-esv, what: "1 John 3:9", tool: study_verse, args: {book: 1John, chapter: 3, verse: 9, work_id: esv-study-bible}, expect_contains: "No one born of God makes a practice of sinning", checked: 2026-12-21}
+  - {id: heb12-14-esv, what: "Hebrews 12:14", tool: study_verse, args: {book: Heb, chapter: 12, verse: 14, work_id: esv-study-bible}, expect_contains: "the holiness without which no one will see the Lord", checked: 2026-12-21}
+  - {id: 1th5-24-esv, what: "1 Thessalonians 5:24", tool: study_verse, args: {book: 1Thess, chapter: 5, verse: 24, work_id: esv-study-bible}, expect_contains: "He who calls you is faithful; he will surely do it", checked: 2026-12-21}
+  - {id: g3339-count, what: "metamorphoō 4x: Matthew 17:2; Mark 9:2; Romans 12:2; 2 Corinthians 3:18", tool: bible_concordance, args: {strongs: G3339, count_only: true, work_id: macula-greek-sblgnt}, expect_contains: "4", checked: 2026-12-21}
+  - {id: rom12-2-sblgnt, what: "metamorphousthe", tool: bible_verse, args: {book: Rom, chapter: 12, verse: 2, translation: sblgnt}, expect_contains: "μεταμορφοῦσθε", checked: 2026-12-21}
+  - {id: isa6-7-kipper, what: "kipper (H3722) at Isaiah 6:7", tool: bible_concordance, args: {strongs: H3722, book: Isa, work_id: macula-hebrew-wlc}, expect_contains: "it.will.be.atoned.for", checked: 2026-12-21}
+  - {id: jn12-41-esv, what: "Isaiah saw his glory", tool: study_verse, args: {book: John, chapter: 12, verse: 41, work_id: esv-study-bible}, expect_contains: "Isaiah said these things because he saw his glory and spoke of him", checked: 2026-12-21}
+  - {id: ezk36-27-esv, what: "I will put my Spirit within you", tool: study_verse, args: {book: Ezek, chapter: 36, verse: 27, work_id: esv-study-bible}, expect_contains: "I will put my Spirit within you, and cause you to walk in my statutes", checked: 2026-12-21}
+  - {id: rom8-13-esv, what: "by the Spirit put to death", tool: study_verse, args: {book: Rom, chapter: 8, verse: 13, work_id: esv-study-bible}, expect_contains: "if by the Spirit you put to death the deeds of the body, you will live", checked: 2026-12-21}
+  - {id: rom7-14-esv, what: "sold under sin", tool: study_verse, args: {book: Rom, chapter: 7, verse: 14, work_id: esv-study-bible}, expect_contains: "I am of the flesh, sold under sin", checked: 2026-12-21}
+  - {id: rom6-18-esv, what: "set free from sin", tool: study_verse, args: {book: Rom, chapter: 6, verse: 18, work_id: esv-study-bible}, expect_contains: "having been set free from sin", checked: 2026-12-21}
+  - {id: 1th4-3-sblgnt, what: "hagiasmos in 1 Thessalonians 4:3", tool: bible_verse, args: {book: 1Thess, chapter: 4, verse: 3, translation: sblgnt}, expect_contains: "ὁ ἁγιασμὸς ὑμῶν", checked: 2026-12-21}
+  - {id: lev20-26-esv, what: "be holy to me, for I the LORD am holy", tool: study_verse, args: {book: Lev, chapter: 20, verse: 26, work_id: esv-study-bible}, expect_contains: "You shall be holy to me, for I the LORD am holy", checked: 2026-12-21}
+open_questions:
+  - "2026-12-21: thesis and outline proposed to the author; awaiting approval before drafting."
+  - "2026-12-21: approved and drafted. Unverified by tool: pneuma 21x in Romans 8 and 0x in 7:7-25 (counted from query.py concordance G4151 --book Rom, which includes the human spirit at 8:16); Wesley citation is bibliographic, check it in review. Next: read and review passes in a fresh session; comic (Isaiah 6: seen, cleansed, sent); series page and back-links at publish."
+resources_consulted:
+  - {type: other, title: "A Plain Account of Christian Perfection", author: "John Wesley (1766)", note: "named for the contested case on complete sanctification; not quoted"}
+last_updated: "2026-12-21"
