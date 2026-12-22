@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 19:1-18
 - [Sin and Sorcery](../../sin/sorcery.md) — 19:31
 - [The Kinsman Redeemer: Boaz, Ruth, and the Right to Buy Back](../../jesus/kinsman-redeemer.md) — 19:9-10
 - [Verses Often Misquoted](../../scripture/verses-often-misquoted.md) — 19:12

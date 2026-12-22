@@ -21,6 +21,7 @@ draft: false
 - [Christians and Deliverance Ministry](../../spiritual-beings/deliverance/christians-and-deliverance.md) — 5:17-18
 - [First Take the Log Out](../../christian-life/first-take-the-log-out.md) — 5:10
 - [Forgive Us Our Debts](../../christian-life/forgiveness.md) — 5:18-21
+- [Justified](../../salvation/justified.md) — 5:19-21
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 5:21
 - [Saved as Through Fire](../../salvation/saved-as-through-fire.md) — 5:10
 - [Submission in Context](../../christian-life/submission-in-context.md) — 5:17

@@ -32,6 +32,6 @@ draft: false
 - [Chapter 18](chapter-018.md) — 7 study(ies)
 - [Chapter 19](chapter-019.md) — 25 study(ies)
 - [Chapter 20](chapter-020.md) — 24 study(ies)
-- [Chapter 21](chapter-021.md) — 29 study(ies)
+- [Chapter 21](chapter-021.md) — 30 study(ies)
 - [Chapter 22](chapter-022.md) — 24 study(ies)
 <!-- commentary-index:auto-end -->

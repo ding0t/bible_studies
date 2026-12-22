@@ -18,6 +18,7 @@ draft: false
 - [Ezekiel's Temple: The Glory Comes Back to Stay](../../last-things/ezekiels-temple.md) — 9:7
 - [Fasting](../../christian-life/fasting.md) — 9:11-12
 - [Jesus, Priest in the Order of Melchizedek](../../jesus/melchizedek-priesthood.md) — 9:6-28
+- [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 9:19-20
 - [Run the Race: Come to Me, All Who Are Weary](../../christian-life/run-the-race.md) — 9:9
 - [Salt, Light and the Aroma of Christ](../../christian-life/salt-light-and-aroma.md) — 9:2
 - [The Almond](../../jesus/the-heavenly-pattern/almond.md) — 9:4

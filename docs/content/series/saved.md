@@ -15,15 +15,18 @@ series:
     - study: salvation/faith.md
       why: "Leaning your whole weight on God and on what He has finished in Jesus, with Hebrews 11's witnesses around you."
     - planned: "Repentance"
-    - planned: "Justified"
-    - planned: "Adopted"
-    - planned: "Made Holy"
+    - study: salvation/justified.md
+      why: "The tax collector went home with God's verdict: for the sake of His Son's blood God declares righteous the sinner who trusts Him."
+    - study: salvation/adopted.md
+      why: "The Judge becomes your Father: God sent His Son to redeem you and His Spirit to cry \"Abba! Father!\" in you."
+    - study: salvation/made-holy.md
+      why: "What is now and what is being done: God has set you apart as His, and His Spirit is making you holy until Christ comes."
     - study: salvation/assurance-of-salvation.md
       why: "The ground of salvation, and the confidence Scripture says it gives."
     - study: salvation/saved-as-through-fire.md
       why: "Saved, though only as through fire: what a believer's building is tested for, and snatching the drifting out of the flames."
 date_created: 2026-10-22
-date_modified: 2026-11-16
+date_modified: 2026-12-22
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---

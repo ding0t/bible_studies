@@ -12,5 +12,6 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 7:5-25
 - [Why We Need Saving](../../sin/why-we-need-saving.md) — 7:11-13
 <!-- commentary-index:auto-end -->

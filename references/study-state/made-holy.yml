@@ -1,6 +1,6 @@
 slug: "made-holy"
 title: "Made Holy"
-status: review
+status: published
 target_path: "docs/content/salvation/made-holy.md"
 
 primary_passage: "Romans 6:1-22"
@@ -37,7 +37,7 @@ sibling_studies:
   - {slug: "christian-life/run-the-race", role: primary, use: link, note: "Hebrews 12"}
 genre: [epistle, law, prophets, topical]
 
-thesis: "God the Father made you holy once for all by His Son's offering, and by His Spirit He is making you holy in practice: you count yourself dead to sin and alive to God, put off the old self and put on the new, and walk by the Spirit, and He who called you will finish it (Hebrews 10:10, 14; Romans 6:11; 1 Thessalonians 5:23-24)."
+thesis: "In Christ you are holy now, set apart once for all by the offering of God's Son, and you are being made holy, as His Spirit leads you to count yourself dead to sin, put off the old self and walk by Him, until Jesus comes and God finishes the work (Hebrews 10:10; Romans 6:11, 22; 1 Thessalonians 5:23-24)."
 outline:
   - {section: "Holy, holy, holy", says: "Isaiah 6:1-8: holiness seen in God first; the sinner undone, cleansed by the coal, then sent"}
   - {section: "Be holy, for I am holy", says: "Leviticus 11:44-45; 19:2 and what holiness looked like in Leviticus 19:9-18 (gleanings, wages before morning, the deaf and blind, love your neighbour); Leviticus 20:8 \"I am the LORD who sanctifies you\"; 1 Peter 1:14-16"}
@@ -47,15 +47,47 @@ outline:
   - {section: "Walk by the Spirit", says: "Galatians 5:16-25; 2 Corinthians 3:18; Philippians 2:12-13: the fight and the fruit (link Partakers)"}
   - {section: "The hard verses", says: "Romans 7:14-25, who the \"I\" is, contested with both cases; 1 John 1:8 beside 3:9; Hebrews 12:14"}
   - {section: "The means and the finish", says: "the word (John 17:17; Psalm 119:9-11), confession (1 John 1:9), discipline (Hebrews 12); 1 Thessalonians 4:3-8 as the test case; 1 Thessalonians 5:23-24 \"he will surely do it\""}
-word_budget: 4000
-word_budget_reason: ""
+word_budget: 4400
+word_budget_reason: "raised 2026-12-22 for Hebrews 10:29, who 'was sanctified', worked in context at the author's request"
 
 stages:
   scope: {done: true, note: "Saved series week seven; backlog 4.8 is the brief; goes deeper than salvation/justified-sanctified-glorified and links it"}
   exegesis: {done: true, note: "key texts verified in ESV/SBLGNT/WLC 2026-12-21"}
   draft: {done: true, note: "drafted 2026-12-21"}
+  review: {done: true, validated: true, note: "independent review-bible-study audit 2026-12-22, see review_2026-12-22; fixes applied, author questions open"}
+  read: {done: true, note: "read-bible-study pass 2026-12-22 in a session that neither wrote nor reviewed it: two sub-headings added (God works, and you work; Can sanctification be complete in this life?); no sentence changed"}
 
 evidence:
+  - {id: heb10-29-esv, what: "the one who was sanctified", tool: study_verse, args: {book: Heb, chapter: 10, verse: 29, work_id: esv-study-bible}, expect_contains: "profaned the blood of the covenant by which he was sanctified", checked: 2026-12-22}
+  - {id: heb10-26-esv, what: "knowledge of the truth", tool: study_verse, args: {book: Heb, chapter: 10, verse: 26, work_id: esv-study-bible}, expect_contains: "if we go on sinning deliberately after receiving the knowledge of the truth", checked: 2026-12-22}
+  - {id: heb10-39-esv, what: "the letter separates the two", tool: study_verse, args: {book: Heb, chapter: 10, verse: 39, work_id: esv-study-bible}, expect_contains: "we are not of those who shrink back and are destroyed, but of those who have faith and preserve their souls", checked: 2026-12-22}
+  - {id: heb10-22-esv, what: "draw near", tool: study_verse, args: {book: Heb, chapter: 10, verse: 22, work_id: esv-study-bible}, expect_contains: "let us draw near with a true heart in full assurance of faith", checked: 2026-12-22}
+  - {id: heb4-2-esv, what: "heard without faith", tool: study_verse, args: {book: Heb, chapter: 4, verse: 2, work_id: esv-study-bible}, expect_contains: "the message they heard did not benefit them, because they were not united by faith with those who listened", checked: 2026-12-22}
+  - {id: heb3-12-esv, what: "fall away", tool: study_verse, args: {book: Heb, chapter: 3, verse: 12, work_id: esv-study-bible}, expect_contains: "an evil, unbelieving heart, leading you to fall away from the living God", checked: 2026-12-22}
+  - {id: heb3-15-esv, what: "today", tool: study_verse, args: {book: Heb, chapter: 3, verse: 15, work_id: esv-study-bible}, expect_contains: "if you hear his voice, do not harden your hearts", checked: 2026-12-22}
+  - {id: heb9-19-esv, what: "all the people sprinkled", tool: study_verse, args: {book: Heb, chapter: 9, verse: 19, work_id: esv-study-bible}, expect_contains: "all the people", checked: 2026-12-22}
+  - {id: heb9-20-esv, what: "blood of the covenant", tool: study_verse, args: {book: Heb, chapter: 9, verse: 20, work_id: esv-study-bible}, expect_contains: "the blood of the covenant", checked: 2026-12-22}
+  - {id: lk8-12-esv, what: "the path", tool: study_verse, args: {book: Luke, chapter: 8, verse: 12, work_id: esv-study-bible}, expect_contains: "so that they may not believe and be saved", checked: 2026-12-22}
+  - {id: lk8-13-esv, what: "the rock", tool: study_verse, args: {book: Luke, chapter: 8, verse: 13, work_id: esv-study-bible}, expect_contains: "have no root; they believe for a while, and in time of testing fall away", checked: 2026-12-22}
+  - {id: 1co7-14-esv, what: "unbelieving husband made holy", tool: study_verse, args: {book: 1Cor, chapter: 7, verse: 14, work_id: esv-study-bible}, expect_contains: "the unbelieving husband is made holy because of his wife", checked: 2026-12-22}
+  - {id: g868-lk8-13, what: "aphistemi in the sower", tool: bible_verse, args: {book: Luke, chapter: 8, verse: 13, translation: sblgnt}, expect_contains: "ἀφίστανται", checked: 2026-12-22}
+  - {id: g868-heb3-12, what: "aphistemi in Hebrews 3:12", tool: bible_verse, args: {book: Heb, chapter: 3, verse: 12, translation: sblgnt}, expect_contains: "ἀποστῆναι", checked: 2026-12-22}
+  - {id: lev20-26-sep, what: "separated you, that you should be mine", tool: study_verse, args: {book: Lev, chapter: 20, verse: 26, work_id: esv-study-bible}, expect_contains: "have separated you from the peoples, that you should be mine", checked: 2026-12-22}
+  - {id: heb10-10-esv2, what: "have been sanctified", tool: study_verse, args: {book: Heb, chapter: 10, verse: 10, work_id: esv-study-bible}, expect_contains: "we have been sanctified through the offering of the body of Jesus Christ once for all", checked: 2026-12-22}
+  - {id: ac20-32-esv, what: "those who are sanctified", tool: study_verse, args: {book: Acts, chapter: 20, verse: 32, work_id: esv-study-bible}, expect_contains: "all those who are sanctified", checked: 2026-12-22}
+  - {id: eph5-8-esv, what: "you are light, walk", tool: study_verse, args: {book: Eph, chapter: 5, verse: 8, work_id: esv-study-bible}, expect_contains: "now you are light in the Lord. Walk as children of light", checked: 2026-12-22}
+  - {id: col3-12-esv, what: "holy and beloved", tool: study_verse, args: {book: Col, chapter: 3, verse: 12, work_id: esv-study-bible}, expect_contains: "holy and beloved, compassionate hearts", checked: 2026-12-22}
+  - {id: g38-count, what: "hagiasmos 10x", tool: bible_concordance, args: {strongs: G38, count_only: true, work_id: macula-greek-sblgnt}, expect_contains: "10", checked: 2026-12-22}
+  - {id: g1728-count, what: "enarchomai 2x: Galatians 3:3; Philippians 1:6 (the page no longer states the count; proenarchomai stands with epiteleō of the collection at 2 Corinthians 8:6)", tool: bible_concordance, args: {strongs: G1728, count_only: true, work_id: macula-greek-sblgnt}, expect_contains: "2", checked: 2026-12-22}
+  - {id: php1-6-gk, what: "enarchomai + epiteleō", tool: bible_verse, args: {book: Phil, chapter: 1, verse: 6, translation: sblgnt}, expect_contains: "ἐναρξάμενος ἐν ὑμῖν ἔργον ἀγαθὸν ἐπιτελέσει", checked: 2026-12-22}
+  - {id: gal3-3-gk, what: "enarchomai + epiteleō", tool: bible_verse, args: {book: Gal, chapter: 3, verse: 3, translation: sblgnt}, expect_contains: "ἐναρξάμενοι πνεύματι νῦν σαρκὶ ἐπιτελεῖσθε", checked: 2026-12-22}
+  - {id: 2co7-1-gk, what: "present participle epitelountes", tool: bible_verse, args: {book: 2Cor, chapter: 7, verse: 1, translation: sblgnt}, expect_contains: "ἐπιτελοῦντες ἁγιωσύνην", checked: 2026-12-22}
+  - {id: php3-12-gk, what: "teteleiōmai", tool: bible_verse, args: {book: Phil, chapter: 3, verse: 12, translation: sblgnt}, expect_contains: "ἤδη τετελείωμαι", checked: 2026-12-22}
+  - {id: php3-15-gk, what: "teleioi", tool: bible_verse, args: {book: Phil, chapter: 3, verse: 15, translation: sblgnt}, expect_contains: "τέλειοι", checked: 2026-12-22}
+  - {id: 1ki8-46-esv, what: "no one who does not sin", tool: study_verse, args: {book: 1Kgs, chapter: 8, verse: 46, work_id: esv-study-bible}, expect_contains: "there is no one who does not sin", checked: 2026-12-22}
+  - {id: jas3-2-esv, what: "we all stumble", tool: study_verse, args: {book: Jas, chapter: 3, verse: 2, work_id: esv-study-bible}, expect_contains: "we all stumble in many ways", checked: 2026-12-22}
+  - {id: 1jn4-17-esv, what: "love perfected in this world", tool: study_verse, args: {book: 1John, chapter: 4, verse: 17, work_id: esv-study-bible}, expect_contains: "because as he is so also are we in this world", checked: 2026-12-22}
+  - {id: 1th4-1-esv, what: "more and more", tool: study_verse, args: {book: 1Thess, chapter: 4, verse: 1, work_id: esv-study-bible}, expect_contains: "more and more", checked: 2026-12-22}
   - {id: isa6-3-esv, what: "Isaiah 6:3", tool: study_verse, args: {book: Isa, chapter: 6, verse: 3, work_id: esv-study-bible}, expect_contains: "Holy, holy, holy is the LORD of hosts", checked: 2026-12-21}
   - {id: isa6-7-esv, what: "Isaiah 6:7", tool: study_verse, args: {book: Isa, chapter: 6, verse: 7, work_id: esv-study-bible}, expect_contains: "your guilt is taken away, and your sin atoned for", checked: 2026-12-21}
   - {id: lev19-2-esv, what: "Leviticus 19:2", tool: study_verse, args: {book: Lev, chapter: 19, verse: 2, work_id: esv-study-bible}, expect_contains: "You shall be holy, for I the LORD your God am holy", checked: 2026-12-21}
@@ -80,9 +112,57 @@ evidence:
   - {id: rom6-18-esv, what: "set free from sin", tool: study_verse, args: {book: Rom, chapter: 6, verse: 18, work_id: esv-study-bible}, expect_contains: "having been set free from sin", checked: 2026-12-21}
   - {id: 1th4-3-sblgnt, what: "hagiasmos in 1 Thessalonians 4:3", tool: bible_verse, args: {book: 1Thess, chapter: 4, verse: 3, translation: sblgnt}, expect_contains: "ὁ ἁγιασμὸς ὑμῶν", checked: 2026-12-21}
   - {id: lev20-26-esv, what: "be holy to me, for I the LORD am holy", tool: study_verse, args: {book: Lev, chapter: 20, verse: 26, work_id: esv-study-bible}, expect_contains: "You shall be holy to me, for I the LORD am holy", checked: 2026-12-21}
+  - {id: isa6-8-esv, what: "Isaiah 6:8, the whole question", tool: study_verse, args: {book: Isa, chapter: 6, verse: 8, work_id: esv-study-bible}, expect_contains: "Whom shall I send, and who will go for us?", checked: 2026-12-22}
+  - {id: rom5-20-esv, what: "the line Romans 6:1 answers", tool: study_verse, args: {book: Rom, chapter: 5, verse: 20, work_id: esv-study-bible}, expect_contains: "where sin increased, grace abounded all the more", checked: 2026-12-22}
+  - {id: rom6-4-esv, what: "Romans 6:4: Christ raised, we walk", tool: study_verse, args: {book: Rom, chapter: 6, verse: 4, work_id: esv-study-bible}, expect_contains: "we too might walk in newness of life", checked: 2026-12-22}
+  - {id: eph4-22-esv, what: "put off your old self", tool: study_verse, args: {book: Eph, chapter: 4, verse: 22, work_id: esv-study-bible}, expect_contains: "to put off your old self", checked: 2026-12-22}
+  - {id: rom7-6-esv, what: "new way of the Spirit, before the I begins", tool: study_verse, args: {book: Rom, chapter: 7, verse: 6, work_id: esv-study-bible}, expect_contains: "the new way of the Spirit", checked: 2026-12-22}
+  - {id: rom8-9-esv, what: "not in the flesh but in the Spirit", tool: study_verse, args: {book: Rom, chapter: 8, verse: 9, work_id: esv-study-bible}, expect_contains: "not in the flesh but in the Spirit", checked: 2026-12-22}
+  - {id: php3-12-esv, what: "not already perfect", tool: study_verse, args: {book: Phil, chapter: 3, verse: 12, work_id: esv-study-bible}, expect_contains: "Not that I have already obtained this or am already perfect", checked: 2026-12-22}
+  - {id: 1jn2-1-esv, what: "if anyone does sin", tool: study_verse, args: {book: 1John, chapter: 2, verse: 1, work_id: esv-study-bible}, expect_contains: "But if anyone does sin, we have an advocate with the Father", checked: 2026-12-22}
+  - {id: ezk37-14-esv, what: "I will put my Spirit within you, with the land", tool: study_verse, args: {book: Ezek, chapter: 37, verse: 14, work_id: esv-study-bible}, expect_contains: "I will put my Spirit within you, and you shall live", checked: 2026-12-22}
+  - {id: heb10-10-sblgnt, what: "perfect participle: have been sanctified", tool: bible_verse, args: {book: Heb, chapter: 10, verse: 10, translation: sblgnt}, expect_contains: "ἡγιασμένοι", checked: 2026-12-22}
+  - {id: heb2-11-sblgnt, what: "same present participle as Hebrews 10:14, as a name", tool: bible_verse, args: {book: Heb, chapter: 2, verse: 11, translation: sblgnt}, expect_contains: "οἱ ἁγιαζόμενοι", checked: 2026-12-22}
+  - {id: 1jn3-9-sblgnt, what: "does not do sin; cannot sin", tool: bible_verse, args: {book: 1John, chapter: 3, verse: 9, translation: sblgnt}, expect_contains: "οὐ δύναται ἁμαρτάνειν", checked: 2026-12-22}
+  - {id: rom7-14-sblgnt, what: "pneumatikos is said of the law", tool: bible_verse, args: {book: Rom, chapter: 7, verse: 14, translation: sblgnt}, expect_contains: "ὁ νόμος πνευματικός ἐστιν", checked: 2026-12-22}
+  - {id: 1th4-8-sblgnt, what: "gives his Holy Spirit eis hymas", tool: bible_verse, args: {book: 1Thess, chapter: 4, verse: 8, translation: sblgnt}, expect_contains: "τὸ πνεῦμα αὐτοῦ τὸ ἅγιον εἰς ὑμᾶς", checked: 2026-12-22}
+  - {id: ezk37-14-lxx, what: "LXX: Spirit eis hymas (Brenton accents hymas ὑμὰς)", tool: bible_verse, args: {book: Ezek, chapter: 37, verse: 14, translation: ebible-grcbrent}, expect_contains: "δώσω πνεῦμά μου εἰς", checked: 2026-12-22}
+  - {id: g37-count, what: "hagiazo 28x; 16 verses of believers, sorted in review_2026-12-22b", tool: bible_concordance, args: {strongs: G37, count_only: true, work_id: macula-greek-sblgnt}, expect_contains: "28", checked: 2026-12-22}
+  - {id: ac26-18-gk, what: "perfect participle: those who are sanctified", tool: bible_verse, args: {book: Acts, chapter: 26, verse: 18, translation: sblgnt}, expect_contains: "ἡγιασμένοις", checked: 2026-12-22}
+  - {id: rom15-16-gk, what: "perfect participle: sanctified by the Holy Spirit", tool: bible_verse, args: {book: Rom, chapter: 15, verse: 16, translation: sblgnt}, expect_contains: "ἡγιασμένη", checked: 2026-12-22}
+  - {id: jn17-19-gk, what: "perfect participle, as in Hebrews 10:10", tool: bible_verse, args: {book: John, chapter: 17, verse: 19, translation: sblgnt}, expect_contains: "ἡγιασμένοι", checked: 2026-12-22}
+  - {id: 1co6-11-esv, what: "sanctified by the Spirit of our God: the Spirit in the first meaning", tool: study_verse, args: {book: 1Cor, chapter: 6, verse: 11, work_id: esv-study-bible}, expect_contains: "by the Spirit of our God", checked: 2026-12-22}
+  - {id: php3-11-esv, what: "what Paul has not obtained includes the resurrection", tool: study_verse, args: {book: Phil, chapter: 3, verse: 11, work_id: esv-study-bible}, expect_contains: "attain the resurrection from the dead", checked: 2026-12-22}
+  - {id: 2co7-1-esv, what: "an exhortation: let us cleanse ourselves", tool: study_verse, args: {book: 2Cor, chapter: 7, verse: 1, work_id: esv-study-bible}, expect_contains: "let us cleanse ourselves from every defilement of body and spirit, bringing holiness to completion in the fear of God", checked: 2026-12-22}
 open_questions:
+  - "2026-12-22, decided by the author: Hebrews 10:29 is one who heard the gospel and rejected it, like the seed in the parable of the sower. Worked from the letter itself (Hebrews 3:12-19; 4:2; 10:39) and Luke 8:12-13 (aphistemi G868 in Luke 8:13 and Hebrews 3:12). The rock is the closer soil: the path never believes, the rock believes for a while. The other reading is given. Answers both Hebrews 10:29 questions below."
+  - "2026-12-22: after the second review, the two meanings now lead Lessons about Jesus and close the Leviticus 20 section (Leviticus 20:26). Open for the author: whether to answer Hebrews 10:29 beside 'your worst week does not undo it'."
+  - "2026-12-22b, for the author: Hebrews 10:29 speaks of one who \"was sanctified\" by the blood of the covenant and tramples the Son of God. The page says of the first meaning \"your worst week does not undo it\"; should it name the warning?"
+  - "2026-12-22b, for the author: Hebrews 12:23 (spirits of the righteous made perfect) was dropped from the teleioo argument. In Hebrews the verb is the perfecting of 10:14 and 11:40, and it raises whether the spirit is finished at death. Say so on the page?"
+  - "2026-12-22: author: the main thing is the two meanings in Scripture, what is now and what is being done. Thesis and opening section rebuilt on that; the finish is the end of the second meaning. G38 sorted 3 (1 Corinthians 1:30; 2 Thessalonians 2:13; 1 Peter 1:2) and 7."
+  - "2026-12-22: author asked whether a clearer sanctification study is needed. This is the one: retitled Made Holy: What Sanctification Is, with a plain definition and three-stage table at the top."
+  - "2026-12-22: at the author's request, completion in this life worked from Scripture first (teleioo, epiteleo). The study now holds that it waits for Christ's coming, as the statement of faith does; the other case is still given."
   - "2026-12-21: thesis and outline proposed to the author; awaiting approval before drafting."
-  - "2026-12-21: approved and drafted. Unverified by tool: pneuma 21x in Romans 8 and 0x in 7:7-25 (counted from query.py concordance G4151 --book Rom, which includes the human spirit at 8:16); Wesley citation is bibliographic, check it in review. Next: read and review passes in a fresh session; comic (Isaiah 6: seen, cleansed, sent); series page and back-links at publish."
+  - "2026-12-21: approved and drafted. Next: read pass in a fresh session; comic (Isaiah 6: seen, cleansed, sent); series page and back-links at publish. (The pneuma count and the Wesley citation left open here were settled by the 2026-12-22 review.)"
+  - "2026-12-22, for the author: the statement of faith reads Hebrews 10:14's 'being sanctified' as ongoing without comment; this study and the overview now call the participle contested (Hebrews 2:11)."
+  - "2026-12-22: docs/data/word-renderings.toml has no decision for G38 or H6942 (alignment_ranking.py); the study follows the ESV for both."
+  - "2026-12-22: bible_references changed; re-run commentary_index.py at publish."
 resources_consulted:
-  - {type: other, title: "A Plain Account of Christian Perfection", author: "John Wesley (1766)", note: "named for the contested case on complete sanctification; not quoted"}
-last_updated: "2026-12-21"
+  - {type: other, title: "A Plain Account of Christian Perfection", author: "John Wesley (1766)", url: "https://en.wikisource.org/wiki/A_Plain_Account_of_Christian_Perfection", note: "Jackson 1872 text read 2026-12-22: 1 Thessalonians 5:23 and Ezekiel 36:25, 29 among his proofs; 1 John 1:8 read by 1:10; sinless perfection a phrase I never use; involuntary transgressions still need the atoning blood. First published 1766 (library records, Bristol: William Pine); Wikisource dates the enlarged text 1777"}
+last_updated: "2026-12-22"
+
+review_2026-12-22:
+  checked: "every ESV quotation against study-notes.db; Greek and Hebrew forms; counts of G4151 in Romans, G3339, G3049 in Romans 4 and G38; Leviticus 19 refrain; siblings justified-sanctified-glorified, justified, adopted, unleavened-bread, through-a-glass-darkly, those-who-sigh-and-groan; Wesley's text"
+  counts: "pneuma 21x in Romans 8 (8:2, 4, 5 twice, 6, 9 three times, 10, 11 twice, 13, 14, 15 twice, 16 twice, 23, 26 twice, 27), including the spirit of slavery (8:15) and our spirit (8:16); 0x in 7:7-25; 1x at 7:6; pneumatikos at 7:14 of the law. logizomai 11x in Romans 4. metamorphoo 4x."
+  critical: "misquotations at Romans 6:4, Isaiah 6:8, Leviticus 19:2 and Romans 6:11 (questions); Romans 6 said to teach that you were raised with Him (that is Colossians 3:1)"
+  moderate: "Hebrews 10:14 participle stated flat against the overview; Hebrews 10:10's perfect participle missing; Romans 7 cases thin; Wesley's reply on 1 John 1:8 and his disavowal of sinless perfection missing; 1 John 3:9 resting on the ESV's rendering; Ezekiel 36:27 applied without Israel; John 12:41 tied to Isaiah 6 alone"
+  minor: "Leviticus 19:10 reads the LORD your God; Ephesians 4:22-24's put off never quoted; pronunciations; Through a Glass, Darkly unlinked"
+  outcome: "all of the above fixed; thesis and outline unchanged"
+
+review_2026-12-22b:
+  checked: "independent review of the two-meanings rework: every ESV quotation re-matched by script against study-notes.db; all uses of G37 (28), G38 (10), G41 (2), G42 (3); G5048, G5046, G2005, G1728, G4278; Romans 8 pneuma 21x and 0x in 7:7-25; Wesley's Plain Account, sections 8-28, on Wikisource; the overview's sanctification section"
+  hagiazo_of_believers: "now: Acts 20:32; 26:18; Romans 15:16; 1 Corinthians 1:2; 6:11; Hebrews 2:11 (twice, present participles as a name); 10:10; 10:29 (contested whom); 13:12; Ephesians 5:26 (the cleansing by water; verse 27 looks to the end). Being done: 1 Thessalonians 5:23. Either: John 17:17, 19; 2 Timothy 2:21 (cleanses himself, then set apart); Hebrews 10:14; Revelation 22:11. Neither: 1 Corinthians 7:14 (unbelieving spouse), 1 Timothy 4:5 (food), and the uses of God, Christ, the temple and the altar"
+  hagiasmos: "3 / 7 stands as the most natural sorting. Least certain: 1 Peter 1:2 (the ESV note allows conversion or progress), 1 Corinthians 1:30, 1 Thessalonians 4:7. G42 at 2 Corinthians 7:1 and 1 Thessalonians 3:13 and G41 at Hebrews 12:10 fit the second meaning"
+  fixed: "John 17:19 cited as growth though its participle is perfect; the verb's lean to the first meaning undisclosed; the 3 / 7 stated flat; the table gave the Spirit only the second meaning (against 1 Corinthians 6:11); \"always the reason\"; Hebrews 10 said to hold both meanings, then its participle called contested; Philippians 3:12 narrowed to sanctification; 2 Corinthians 7:1 made an indicative; Wesley's own use of Philippians 3:15 and 2 Corinthians 7:1 and his answer to 1 Kings 8:46 missing; Ezekiel 36:27 in the takeaways only, and the reason for citing 37:14 lost in the cuts"
+  cut_for_budget: "1 John 3:3 at Hebrews 12:14; the Galatians 5:16 re-quotation; the Sexual Immorality link in the body (kept under On this site); short connecting sentences"
+  outcome: "thesis, two-meanings structure and positions unchanged"

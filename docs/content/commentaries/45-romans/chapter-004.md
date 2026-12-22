@@ -14,7 +14,9 @@ draft: false
 
 - [Faith](../../salvation/faith.md) — 4:16-21
 - [Grace](../../salvation/grace.md) — 4:4-5
+- [Justified](../../salvation/justified.md) — 4:1-25
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 4:3-8
+- [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 4:3-8
 - [The Bright Morning Star: How Scripture Uses 'Star'](../../jesus/the-bright-morning-star.md) — 4:16-18
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 4:4-5
 - [Why We Need Saving](../../sin/why-we-need-saving.md) — 4:6-8

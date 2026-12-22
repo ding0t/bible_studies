@@ -14,6 +14,7 @@ draft: false
 
 - [First Take the Log Out](../../christian-life/first-take-the-log-out.md) — 1:9
 - [Forgive Us Our Debts](../../christian-life/forgiveness.md) — 1:8-10
+- [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 1:8-10
 - [Precious Stones in Scripture](../../god/precious-stones.md) — 1:5
 - [Sin and Sexual Immorality](../../sin/sexual-immorality.md) — 1:9
 - [Submission in Context](../../christian-life/submission-in-context.md) — 1:9

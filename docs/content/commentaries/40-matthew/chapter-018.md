@@ -18,6 +18,7 @@ draft: false
 - [Forgive Us Our Debts](../../christian-life/forgiveness.md) — 18:15-17
 - [Hurt by the Church: Wolves, Weeds and the Good Shepherd](../../christian-life/hurt-by-the-church.md) — 18:15
 - [In Humility](../../christian-life/humility.md) — 18:1-4
+- [Justified](../../salvation/justified.md) — 18:17
 - [Submission in Context](../../christian-life/submission-in-context.md) — 18:15-17
 - [Teaching the Lord's Prayer at Home](../../christian-life/teaching-the-lords-prayer-at-home.md) — 18:21-35
 - [The Lord's Prayer: What Jesus Taught Us About How to Pray](../../christian-life/lords-prayer.md) — 18:21-35

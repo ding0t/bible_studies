@@ -16,6 +16,7 @@ draft: false
 - [Ezekiel's Temple: The Glory Comes Back to Stay](../../last-things/ezekiels-temple.md) — 16:34
 - [Fasting](../../christian-life/fasting.md) — 16:29-31
 - [Jesus, Priest in the Order of Melchizedek](../../jesus/melchizedek-priesthood.md) — 16:1-34
+- [Justified](../../salvation/justified.md) — 16:29-30
 - [The Ark of the Covenant](../../jesus/the-heavenly-pattern/ark.md) — 16:2
 - [The Golden Altar of Incense](../../jesus/the-heavenly-pattern/incense-altar.md) — 16:12-13
 <!-- commentary-index:auto-end -->

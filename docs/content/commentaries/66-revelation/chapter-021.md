@@ -16,6 +16,7 @@ draft: false
 - [The Wife of the Lamb](../../israel-and-church/wife-of-the-lamb.md) — 21:1-14 (primary passage)
 - ["I Will Not Drink Again": The Last Supper and the Cups of Passover](../../feasts/last-supper-four-cups.md) — 21:3
 - [A New Heaven and a New Earth](../../last-things/new-heaven-and-new-earth.md) — 21:1-8
+- [Adopted](../../salvation/adopted.md) — 21:7
 - [Biblical Numerology](../../scripture/numerology.md) — 21:12-14
 - [Ezekiel's Temple: The Glory Comes Back to Stay](../../last-things/ezekiels-temple.md) — 21:1-4
 - [Heaven and Earth Will Pass Away](../../last-things/heaven-and-earth-will-pass-away.md) — 21:1

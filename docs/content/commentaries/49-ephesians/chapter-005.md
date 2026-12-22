@@ -17,6 +17,7 @@ draft: false
 - [The Bride of Christ](../../israel-and-church/bride-of-christ.md) — 5:22-33 (primary passage)
 - [Idolatry](../../sin/idolatry.md) — 5:5
 - [Jesus and Women](../../jesus/jesus-and-women.md) — 5:25-29
+- [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 5:8
 - [Reading the Song of Songs](../../wisdom/reading-the-song-of-songs.md) — 5:25
 - [Salt, Light and the Aroma of Christ](../../christian-life/salt-light-and-aroma.md) — 5:1-2
 - [Sin and Sexual Immorality](../../sin/sexual-immorality.md) — 5:3

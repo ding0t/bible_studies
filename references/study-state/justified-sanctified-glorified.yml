@@ -86,6 +86,7 @@ stages:
 
 prophecy_ledger: []
 open_questions:
+  - "2026-12-22: sanctification section re-read against Scripture at the author's request; Philippians 3:12 added, 2 Thessalonians 2:13 and 1 Peter 1:2 softened to 'most naturally'. A full review of the Father material is still owed."
   - "2026-12-21: the Father added at the author's request; simplify pass (subagent, report only) applied except the Father's stage-by-stage list, kept because it answers the author's 'when'. It flagged 'Justification declares you His child' (sonship is adoption's, Galatians 4:5-7), rewritten. Comic docs/data/comics/justified-sanctified-glorified.toml and plate three-tenses built and embedded. Re-run review-bible-study on the new Father material before publishing."
   - "2026-12-21: published at the author's word before that review pass; the review of the Father material is still owed. Back-links added from salvation/grace (justified week), salvation/faith (declares righteous), jesus/the-heavenly-pattern/ark (justifier), feasts/unleavened-bread (set apart once), last-things/we-shall-all-be-changed (glorification) and christian-life/through-a-glass-darkly (2 Corinthians 3:18)."
   - "Scope against the Saved series: backlog 4.6 (Justified) and 4.8 (Made holy) are planned weeks. Is this study an overview the weeks deepen, or does it replace them?"
@@ -94,8 +95,9 @@ resources_consulted:
   - {type: commentary, title: "ESV Study Bible", author: "Crossway", note: "intro to Romans; notes on Romans 5:1, 8:18-39, 8:30; 1 Corinthians 6:11; 2 Thessalonians 2:13; Hebrews 10:14; 2 Corinthians 4:17-18 -- consulted last, agree with the exegesis"}
   - {type: other, title: "unfoldingWord Translation Notes", author: "unfoldingWord", note: "Romans 8:29 foreknew (two readings), 8:30 figs-pastforfuture"}
   - {type: lexicon, title: "TWOT root map", author: "", note: "1879 tsadaq, 1990 qadash, 943/943e kaved/kavod"}
-last_updated: "2026-12-21"
+last_updated: "2026-12-22"
 evidence:
+  - {id: php3-12-esv, what: "not already perfect", tool: study_verse, args: {book: Phil, chapter: 3, verse: 12, work_id: esv-study-bible}, expect_contains: "Not that I have already obtained this or am already perfect, but I press on", checked: 2026-12-22}
   - {id: 1co6-11-esv, what: "washed, sanctified, justified", tool: study_verse, args: {book: 1Cor, chapter: 6, verse: 11, work_id: esv-study-bible}, expect_contains: "But you were washed, you were sanctified, you were justified in the name of the Lord Jesus Christ and by the Spirit of our God", checked: 2026-12-20}
   - {id: rom8-30-esv, what: "justified he also glorified", tool: study_verse, args: {book: Rom, chapter: 8, verse: 30, work_id: esv-study-bible}, expect_contains: "those whom he justified he also glorified", checked: 2026-12-20}
   - {id: g1344-count, what: "dikaioo 39x in SBLGNT", tool: bible_concordance, args: {strongs: G1344, count_only: true, work_id: macula-greek-sblgnt}, expect_contains: "39", checked: 2026-12-20}

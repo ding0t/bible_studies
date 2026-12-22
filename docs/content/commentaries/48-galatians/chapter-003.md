@@ -12,11 +12,13 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Adopted](../../salvation/adopted.md) — 3:13
 - [Faith](../../salvation/faith.md) — 3:11
 - [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 3:16
 - [Israel and the Church](../../israel-and-church/israel-and-the-church.md) — 3:29
 - [Jesus and Women](../../jesus/jesus-and-women.md) — 3:28
 - [Jesus, Priest in the Order of Melchizedek](../../jesus/melchizedek-priesthood.md) — 3:17
+- [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 3:3
 - [Partakers of the Divine Nature](../../christian-life/partakers-of-the-divine-nature.md) — 3:5
 - [Pride](../../sin/pride.md) — 3:3
 - [The Bright Morning Star: How Scripture Uses 'Star'](../../jesus/the-bright-morning-star.md) — 3:8

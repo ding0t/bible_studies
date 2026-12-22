@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Justified](../../salvation/justified.md) — 3:21-26 (primary passage)
 - [Why We Need Saving](../../sin/why-we-need-saving.md) — 3:9-23 (primary passage)
 - [Grace](../../salvation/grace.md) — 3:24
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 3:23-26

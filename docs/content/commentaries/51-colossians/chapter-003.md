@@ -20,6 +20,7 @@ draft: false
 - [Idolatry](../../sin/idolatry.md) — 3:1-6
 - [In Humility](../../christian-life/humility.md) — 3:12
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 3:3-4
+- [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 3:1-14
 - [Submission in Context](../../christian-life/submission-in-context.md) — 3:18-19
 - [Take Up Your Cross](../../christian-life/take-up-your-cross.md) — 3:2
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 3:23-25

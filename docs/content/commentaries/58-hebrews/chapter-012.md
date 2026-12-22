@@ -14,11 +14,13 @@ draft: false
 
 - [Run the Race: Come to Me, All Who Are Weary](../../christian-life/run-the-race.md) — 12:1-3 (primary passage)
 - [A New Heaven and a New Earth](../../last-things/new-heaven-and-new-earth.md) — 12:26-28
+- [Adopted](../../salvation/adopted.md) — 12:5-11
 - [Before Aaron: Who Offered Sacrifice?](../../jesus/priesthood-before-sinai.md) — 12:23
 - [Faith](../../salvation/faith.md) — 12:1-2
 - [Grace](../../salvation/grace.md) — 12:6
 - [Hurt by the Church: Wolves, Weeds and the Good Shepherd](../../christian-life/hurt-by-the-church.md) — 12:14-15
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 12:9-14
+- [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 12:5-14
 - [Partakers of the Divine Nature](../../christian-life/partakers-of-the-divine-nature.md) — 12:2
 - [The Lord's Supper: Do This in Remembrance of Me](../../feasts/lords-supper.md) — 12:2
 - [The New Jerusalem](../../last-things/new-jerusalem.md) — 12:22-24

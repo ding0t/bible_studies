@@ -17,6 +17,7 @@ draft: false
 - [Ezekiel's Temple: The Glory Comes Back to Stay](../../last-things/ezekiels-temple.md) — 61:1-2
 - [Immediately After: Daniel's Seventieth Week and the Olivet Discourse](../../last-things/immediately-after.md) — 61:1-2
 - [In Humility](../../christian-life/humility.md) — 61:1
+- [Justified](../../salvation/justified.md) — 61:10
 - [Melchizedek in Second Temple Judaism](../../scripture/melchizedek-in-second-temple-judaism.md) — 61:1-2
 - [The Bride of Christ](../../israel-and-church/bride-of-christ.md) — 61:10
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 61:10

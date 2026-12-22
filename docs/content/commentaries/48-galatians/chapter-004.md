@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Adopted](../../salvation/adopted.md) — 4:1-7 (primary passage)
 - [Dating the Nativity: 3/2 BC](../../chronology/dating-the-nativity.md) — 4:4-5
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 4:4-5
 - [Idolatry](../../sin/idolatry.md) — 4:8-9

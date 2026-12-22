@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - ["I Will Not Drink Again": The Last Supper and the Cups of Passover](../../feasts/last-supper-four-cups.md) — 31:31-34
+- [Adopted](../../salvation/adopted.md) — 31:9
 - [Forgive Us Our Debts](../../christian-life/forgiveness.md) — 31:34
 - [Jesus, Priest in the Order of Melchizedek](../../jesus/melchizedek-priesthood.md) — 31:31-34
 - [The Almond](../../jesus/the-heavenly-pattern/almond.md) — 31:28

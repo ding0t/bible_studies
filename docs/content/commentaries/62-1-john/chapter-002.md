@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [Know the Truth](../../christian-life/know-the-truth.md) — 2:21
+- [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 2:1
 - [Pride](../../sin/pride.md) — 2:16
 - [Run the Race: Come to Me, All Who Are Weary](../../christian-life/run-the-race.md) — 2:19
 - [Test the Spirits: Recognising False Teachers and Wolves](../../christian-life/test-the-spirits.md) — 2:18-27

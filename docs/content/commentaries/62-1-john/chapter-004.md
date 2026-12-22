@@ -19,6 +19,7 @@ draft: false
 - [First Take the Log Out](../../christian-life/first-take-the-log-out.md) — 4:1
 - [Hurt by the Church: Wolves, Weeds and the Good Shepherd](../../christian-life/hurt-by-the-church.md) — 4:1-3
 - [Know the Truth](../../christian-life/know-the-truth.md) — 4:6
+- [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 4:17-18
 - [The Restrainer](../../last-things/the-restrainer.md) — 4:4
 - [Verses Often Misquoted](../../scripture/verses-often-misquoted.md) — 4:4
 - [Verses Quoted Well](../../scripture/verses-quoted-well.md) — 4:9-10

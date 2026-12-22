@@ -14,6 +14,7 @@ draft: false
 
 - [Is Christ Divided?](../../christian-life/is-christ-divided.md) — 1:10-17 (primary passage)
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 1:2
+- [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 1:2
 - [Pride](../../sin/pride.md) — 1:28-31
 - [Salt, Light and the Aroma of Christ](../../christian-life/salt-light-and-aroma.md) — 1:20
 - [Saved as Through Fire](../../salvation/saved-as-through-fire.md) — 1:10-12

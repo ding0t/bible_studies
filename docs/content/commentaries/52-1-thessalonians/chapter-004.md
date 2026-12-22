@@ -20,6 +20,7 @@ draft: false
 - [Heaven and Earth Will Pass Away](../../last-things/heaven-and-earth-will-pass-away.md) — 4:15
 - [Immediately After: Daniel's Seventieth Week and the Olivet Discourse](../../last-things/immediately-after.md) — 4:16-17
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 4:3-8
+- [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 4:1-8
 - [One Taken, One Left](../../last-things/one-taken-one-left.md) — 4:13-18
 - [Sin and Sexual Immorality](../../sin/sexual-immorality.md) — 4:3-8
 - [Taken Before Judgment: Enoch, Noah, Lot and Elijah](../../last-things/taken-before-judgment.md) — 4:17

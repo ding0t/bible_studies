@@ -19,6 +19,7 @@ draft: false
 - [Hurt by the Church: Wolves, Weeds and the Good Shepherd](../../christian-life/hurt-by-the-church.md) — 6:7
 - [Is Christ Divided?](../../christian-life/is-christ-divided.md) — 6:2
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 6:9-11
+- [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 6:11
 - [Saved as Through Fire](../../salvation/saved-as-through-fire.md) — 6:9-11
 - [Submission in Context](../../christian-life/submission-in-context.md) — 6:12
 - [The Bride of Christ](../../israel-and-church/bride-of-christ.md) — 6:20

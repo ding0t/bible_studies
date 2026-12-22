@@ -15,12 +15,15 @@ draft: false
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 8:28-30 (primary passage)
 - ["I Will Not Drink Again": The Last Supper and the Cups of Passover](../../feasts/last-supper-four-cups.md) — 8:23
 - [A New Heaven and a New Earth](../../last-things/new-heaven-and-new-earth.md) — 8:21
+- [Adopted](../../salvation/adopted.md) — 8:14-17
 - [As the Snake Was Lifted Up: The Bronze Serpent and the Son of Man](../../jesus/as-the-snake-was-lifted.md) — 8:3
 - [Assurance of Salvation](../../salvation/assurance-of-salvation.md) — 8:1
 - [First Take the Log Out](../../christian-life/first-take-the-log-out.md) — 8:1
 - [Firstfruits: The Sheaf Waved on the Third Day](../../feasts/firstfruits.md) — 8:23
 - [Heaven and Earth Will Pass Away](../../last-things/heaven-and-earth-will-pass-away.md) — 8:18-25
 - [Jesus, Priest in the Order of Melchizedek](../../jesus/melchizedek-priesthood.md) — 8:34
+- [Justified](../../salvation/justified.md) — 8:1
+- [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 8:2-16
 - [Prayer: Communion with God](../../christian-life/prayer-as-communion.md) — 8:15-16
 - [Pride](../../sin/pride.md) — 8:30
 - [Proverbs: A Chapter a Day](../../wisdom/proverbs-reflections.md) — 8:28

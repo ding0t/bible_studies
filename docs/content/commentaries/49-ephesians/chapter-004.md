@@ -20,6 +20,7 @@ draft: false
 - [In Humility](../../christian-life/humility.md) — 4:2
 - [Is Christ Divided?](../../christian-life/is-christ-divided.md) — 4:3-6
 - [Know the Truth](../../christian-life/know-the-truth.md) — 4:14-15
+- [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 4:22-24
 - [Prayer: Communion with God](../../christian-life/prayer-as-communion.md) — 4:1
 - [Submission in Context](../../christian-life/submission-in-context.md) — 4:2
 - [Teaching the Lord's Prayer at Home](../../christian-life/teaching-the-lords-prayer-at-home.md) — 4:32

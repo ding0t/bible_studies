@@ -16,6 +16,7 @@ draft: false
 - [Ancient Texts and Manuscripts](../../scripture/ancient-texts-manuscripts.md) — 119:89
 - [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 119:105
 - [Know the Truth](../../christian-life/know-the-truth.md) — 119:160
+- [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 119:9-11
 - [Those Who Sigh and Groan: A Heart After God's Own](../../christian-life/those-who-sigh-and-groan.md) — 119:136
 - [Why Not 4004 BC? Where Ussher's Forty-Six Years Came From](../../chronology/why-not-4004-bc.md) — 119:160
 - [Why We Need Saving](../../sin/why-we-need-saving.md) — 119:68

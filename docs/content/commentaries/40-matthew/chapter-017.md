@@ -15,6 +15,7 @@ draft: false
 - [Faith](../../salvation/faith.md) — 17:20
 - [Fasting](../../christian-life/fasting.md) — 17:14-21
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 17:23
+- [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 17:2
 - [Take Up Your Cross](../../christian-life/take-up-your-cross.md) — 17:1-9
 - [The Mustard Seed and the Leaven: A Small Kingdom That Fills the Whole](../../last-things/the-mustard-seed-and-the-leaven.md) — 17:20
 - [The Names of Jesus](../../jesus/names-of-jesus.md) — 17:5

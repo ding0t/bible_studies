@@ -15,6 +15,7 @@ draft: false
 - [Walking in His Will](../../christian-life/walking-in-his-will.md) — 12:1-2 (primary passage)
 - [Forgive Us Our Debts](../../christian-life/forgiveness.md) — 12:17-21
 - [In Humility](../../christian-life/humility.md) — 12:3
+- [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 12:1-2
 - [Prayer: Communion with God](../../christian-life/prayer-as-communion.md) — 12:1-2
 - [Take Up Your Cross](../../christian-life/take-up-your-cross.md) — 12:3
 - [The End of the Age](../../last-things/end-of-the-age.md) — 12:2

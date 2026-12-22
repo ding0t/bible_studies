@@ -17,6 +17,7 @@ draft: false
 - [Teaching the Lord's Prayer at Home](../../christian-life/teaching-the-lords-prayer-at-home.md) — 6:9-13 (primary passage)
 - [The Lord's Prayer: What Jesus Taught Us About How to Pray](../../christian-life/lords-prayer.md) — 6:9-13 (primary passage)
 - [Your Kingdom Come: The Kingdom Already Here and Not Yet Complete](../../last-things/your-kingdom-come.md) — 6:10 (primary passage)
+- [Adopted](../../salvation/adopted.md) — 6:9
 - [Bread of Life: The Feeding of the 5,000 and the 4,000](../../jesus/bread-of-life-feeding-the-multitudes.md) — 6:11
 - [Christians and Deliverance Ministry](../../spiritual-beings/deliverance/christians-and-deliverance.md) — 6:13
 - [Faith](../../salvation/faith.md) — 6:11
@@ -24,6 +25,7 @@ draft: false
 - [Idolatry](../../sin/idolatry.md) — 6:24
 - [In Humility](../../christian-life/humility.md) — 6:11
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 6:9
+- [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 6:11-12
 - [Prayer: Communion with God](../../christian-life/prayer-as-communion.md) — 6:8-13
 - [Run the Race: Come to Me, All Who Are Weary](../../christian-life/run-the-race.md) — 6:1
 - [Salt, Light and the Aroma of Christ](../../christian-life/salt-light-and-aroma.md) — 6:1

@@ -1,6 +1,6 @@
 slug: "justified"
 title: "Justified"
-status: review
+status: published
 target_path: "docs/content/salvation/justified.md"
 
 primary_passage: "Romans 3:21-26"
@@ -29,7 +29,7 @@ sibling_studies:
   - {slug: "salvation/saved-as-through-fire", role: cited, use: link, note: "Zechariah 3:2 brand plucked from the fire"}
 genre: [epistle, gospel, topical]
 
-thesis: "God justifies the ungodly: for the sake of His Son's blood He declares righteous the sinner who trusts Him, counting Christ's righteousness as theirs, so the tax collector who could only ask God to be propitiated went home justified, and so do you (Luke 18:13-14; Romans 3:24-26)."
+thesis: "God justifies the ungodly: for the sake of His Son's blood He declares righteous the sinner who trusts Him, counting Christ's righteousness as theirs, so the tax collector, despised by men as a sinner and lost beyond man's power to save, asked God to deal with his sin and went home justified, and so will you when you trust His Son (Luke 18:9-14, 27; 19:7, 10; Romans 3:24-26)."
 outline:
   - {section: "Two men at the temple", says: "Luke 18:9-14: hilasthēti, be propitiated, used again only in Hebrews 2:17; Jesus gives the verdict \"justified\" before Paul names the doctrine"}
   - {section: "But now: Romans 3:21-26", says: "verse by verse: righteousness apart from law and witnessed by it; faith in (or of) Jesus Christ, contested; justified freely; redemption; propitiation (link ark); paresis, its only use, so God is just and justifier"}
@@ -38,15 +38,46 @@ outline:
   - {section: "Justified at Antioch", says: "Galatians 2:11-21: justification decides who eats with whom; works of the law, contested (traditional and New Perspective, both cases); 2:21"}
   - {section: "James beside Paul", says: "James 2:14-26 read beside Romans 4 from the text of each: Genesis 15 and Genesis 22 years apart, \"the Scripture was fulfilled\"; two questions, one Abraham (overview treats it briefly; this is the full treatment the backlog asks for)"}
   - {section: "What the verdict gives", says: "Romans 5:1-11: peace, access, hope, saved much more from wrath; no condemnation (link assurance)"}
-word_budget: 4000
-word_budget_reason: ""
+word_budget: 4425
+word_budget_reason: "raised from 4350 on 2026-12-22 for Luke 19:8, which the author approved; accepted by the author 2026-12-22: how men saw the tax collector (Luke 18:9; m. Tohorot 7:6; b. Bava Kamma 94b), and Luke 18:25-27 with Zacchaeus, added at the author's request"
 
 stages:
   scope: {done: true, note: "Saved series week five; backlog 4.6 is the brief; goes deeper than salvation/justified-sanctified-glorified and links it"}
   exegesis: {done: true, note: "key texts verified in ESV/SBLGNT/WLC 2026-12-21"}
   draft: {done: true, note: "drafted 2026-12-21 after the author approved thesis and outline"}
+  review: {done: true, note: "2026-12-22 independent review-bible-study audit; findings and fixes in review_2026-12-22"}
+  read: {done: true, note: "read-bible-study pass 2026-12-22 in a session that neither wrote nor reviewed it: one sub-heading added (Mercy or atonement: what he asked for), one paragraph split before the verdict of Luke 18:14, source lines re-wrapped; no sentence changed"}
 
 evidence:
+  - {id: lk19-8-esv, what: "fourfold", tool: study_verse, args: {book: Luke, chapter: 19, verse: 8, work_id: esv-study-bible}, expect_contains: "if I have defrauded anyone of anything, I restore it fourfold", checked: 2026-12-22}
+  - {id: lk19-9-esv2, what: "salvation today", tool: study_verse, args: {book: Luke, chapter: 19, verse: 9, work_id: esv-study-bible}, expect_contains: "Today salvation has come to this house", checked: 2026-12-22}
+  - {id: lk19-10-esv, what: "the lost", tool: study_verse, args: {book: Luke, chapter: 19, verse: 10, work_id: esv-study-bible}, expect_contains: "the Son of Man came to seek and to save the lost", checked: 2026-12-22}
+  - {id: ex22-1-esv, what: "four sheep for a sheep", tool: study_verse, args: {book: Exod, chapter: 22, verse: 1, work_id: esv-study-bible}, expect_contains: "four sheep for a sheep", checked: 2026-12-22}
+  - {id: g1848-list, what: "exoutheneo in Luke and Acts: Luke 18:9, 23:11, Acts 4:11 only", tool: bible_concordance, args: {strongs: G1848, count_only: true, work_id: macula-greek-sblgnt}, expect_contains: "11", checked: 2026-12-22}
+  - {id: lk23-11-esv, what: "Herod is the subject, with his soldiers", tool: study_verse, args: {book: Luke, chapter: 23, verse: 11, work_id: esv-study-bible}, expect_contains: "Herod with his soldiers treated him with contempt", checked: 2026-12-22}
+  - {id: lk19-7-esv, what: "how men saw Zacchaeus", tool: study_verse, args: {book: Luke, chapter: 19, verse: 7, work_id: esv-study-bible}, expect_contains: "He has gone in to be the guest of a man who is a sinner", checked: 2026-12-22}
+  - {id: ps25-11-wlc, what: "salach behind hilaskomai", tool: bible_verse, args: {book: Ps, chapter: 25, verse: 11, translation: morphhb-wlc}, expect_contains: "סָלַחְתָּ֥", checked: 2026-12-22}
+  - {id: 2ki5-18-wlc, what: "salach behind hilaskomai", tool: bible_verse, args: {book: 2Kgs, chapter: 5, verse: 18, translation: morphhb-wlc}, expect_contains: "יִסְלַ֥ח", checked: 2026-12-22}
+  - {id: ps65-4-wlc, what: "kipper behind hilaskomai (English 65:3)", tool: bible_verse, args: {book: Ps, chapter: 65, verse: 4, translation: morphhb-wlc}, expect_contains: "תְכַפְּרֵֽ", checked: 2026-12-22}
+  - {id: ps79-9-wlc, what: "kipper behind hilaskomai", tool: bible_verse, args: {book: Ps, chapter: 79, verse: 9, translation: morphhb-wlc}, expect_contains: "כַפֵּ֥ר", checked: 2026-12-22}
+  - {id: ps64-4-lxx, what: "a statement to God, not a request (English 65:3)", tool: bible_verse, args: {book: Ps, chapter: 64, verse: 4, translation: ebible-grcbrent}, expect_contains: "σὺ ἱλάσῃ", checked: 2026-12-22}
+  - {id: ex32-14-lxx, what: "the Lord is the subject; Hebrew nacham, relent", tool: bible_verse, args: {book: Exod, chapter: 32, verse: 14, translation: ebible-grcbrent}, expect_contains: "ἱλάσθη Κύριος", checked: 2026-12-22}
+  - {id: esth4-17-lxx, what: "the exception to sin: Mordecai's plea for rescue, Greek addition", tool: bible_verse, args: {book: Esth, chapter: 4, verse: 17, translation: ebible-grcbrent}, expect_contains: "ἱλάσθητι τῷ κλήρῳ σου", checked: 2026-12-22}
+  - {id: lk18-27-esv, what: "impossible with man", tool: study_verse, args: {book: Luke, chapter: 18, verse: 27, work_id: esv-study-bible}, expect_contains: "What is impossible with man is possible with God", checked: 2026-12-22}
+  - {id: lk19-2-esv, what: "chief tax collector, rich", tool: study_verse, args: {book: Luke, chapter: 19, verse: 2, work_id: esv-study-bible}, expect_contains: "He was a chief tax collector and was rich", checked: 2026-12-22}
+  - {id: lk19-9-esv, what: "salvation to this house", tool: study_verse, args: {book: Luke, chapter: 19, verse: 9, work_id: esv-study-bible}, expect_contains: "Today salvation has come to this house", checked: 2026-12-22}
+  - {id: lk18-9-gk, what: "exoutheneo", tool: bible_verse, args: {book: Luke, chapter: 18, verse: 9, translation: sblgnt}, expect_contains: "ἐξουθενοῦντας", checked: 2026-12-22}
+  - {id: lk23-11-gk, what: "exoutheneo", tool: bible_verse, args: {book: Luke, chapter: 23, verse: 11, translation: sblgnt}, expect_contains: "ἐξουθενήσας", checked: 2026-12-22}
+  - {id: ac4-11-gk, what: "exoutheneo", tool: bible_verse, args: {book: Acts, chapter: 4, verse: 11, translation: sblgnt}, expect_contains: "ἐξουθενηθεὶς", checked: 2026-12-22}
+  - {id: lk16-24-gk, what: "Luke: eleeson for pity", tool: bible_verse, args: {book: Luke, chapter: 16, verse: 24, translation: sblgnt}, expect_contains: "ἐλέησόν με", checked: 2026-12-22}
+  - {id: lk17-13-gk, what: "ten lepers: eleeson", tool: bible_verse, args: {book: Luke, chapter: 17, verse: 13, translation: sblgnt}, expect_contains: "ἐλέησον ἡμᾶς", checked: 2026-12-22}
+  - {id: lk18-38-gk, what: "blind man: eleeson", tool: bible_verse, args: {book: Luke, chapter: 18, verse: 38, translation: sblgnt}, expect_contains: "ἐλέησόν με", checked: 2026-12-22}
+  - {id: ps51-lxx, what: "David: eleeson (LXX 50:3)", tool: bible_verse, args: {book: Ps, chapter: 50, verse: 3, translation: ebible-grcbrent}, expect_contains: "Ἐλέησον με", checked: 2026-12-22}
+  - {id: 2ki5-18-lxx, what: "Naaman: hilasetai with dative of person", tool: bible_verse, args: {book: 2Kgs, chapter: 5, verse: 18, translation: ebible-grcbrent}, expect_contains: "ἱλάσεται Κύριος τῷ δούλῳ σου", checked: 2026-12-22}
+  - {id: ps65-3-esv, what: "you atone for our transgressions", tool: study_verse, args: {book: Ps, chapter: 65, verse: 3, work_id: esv-study-bible}, expect_contains: "you atone for our transgressions", checked: 2026-12-22}
+  - {id: ps25-11-esv, what: "pardon my guilt", tool: study_verse, args: {book: Ps, chapter: 25, verse: 11, work_id: esv-study-bible}, expect_contains: "pardon my guilt", checked: 2026-12-22}
+  - {id: dan9-18-esv, what: "not because of our righteousness", tool: study_verse, args: {book: Dan, chapter: 9, verse: 18, work_id: esv-study-bible}, expect_contains: "because of our righteousness, but because of your great mercy", checked: 2026-12-22}
+  - {id: dan9-21-esv, what: "time of the evening sacrifice", tool: study_verse, args: {book: Dan, chapter: 9, verse: 21, work_id: esv-study-bible}, expect_contains: "at the time of the evening sacrifice", checked: 2026-12-22}
   - {id: lk18-13-esv, what: "tax collector prayer", tool: study_verse, args: {book: Luke, chapter: 18, verse: 13, work_id: esv-study-bible}, expect_contains: "God, be merciful to me, a sinner!", checked: 2026-12-21}
   - {id: lk18-14-esv, what: "Jesus verdict", tool: study_verse, args: {book: Luke, chapter: 18, verse: 14, work_id: esv-study-bible}, expect_contains: "this man went down to his house justified, rather than the other", checked: 2026-12-21}
   - {id: lk18-13-sblgnt, what: "hilasthēti", tool: bible_verse, args: {book: Luke, chapter: 18, verse: 13, translation: sblgnt}, expect_contains: "ἱλάσθητί μοι", checked: 2026-12-21}
@@ -71,8 +102,75 @@ evidence:
   - {id: gen21-5-esv, what: "Abraham 100 at Isaac", tool: study_verse, args: {book: Gen, chapter: 21, verse: 5, work_id: esv-study-bible}, expect_contains: "a hundred years old", checked: 2026-12-21}
   - {id: ps79-9-esv, what: "atone for our sins", tool: study_verse, args: {book: Ps, chapter: 79, verse: 9, work_id: esv-study-bible}, expect_contains: "atone for our sins, for your name's sake", checked: 2026-12-21}
   - {id: zec3-8-esv, what: "men who are a sign ... the Branch", tool: study_verse, args: {book: Zech, chapter: 3, verse: 8, work_id: esv-study-bible}, expect_contains: "they are men who are a sign: behold, I will bring my servant the Branch", checked: 2026-12-21}
+  - {id: dan9-19-wlc, what: "Hebrew behind hilasthēti in Daniel 9:19 is salach, not kipper", tool: bible_verse, args: {book: Dan, chapter: 9, verse: 19, translation: morphhb-wlc}, expect_contains: "סְלָ֔חָ", checked: 2026-12-22}
+  - {id: lxx-lev16-30, what: "LXX Leviticus 16:30 has the compound exilaskomai", tool: bible_verse, args: {book: Lev, chapter: 16, verse: 30, translation: ebible-grcbrent}, expect_contains: "ἐξιλάσεται", checked: 2026-12-22}
+  - {id: lk18-13-nasb, what: "NASB keeps the article", tool: study_verse, args: {book: Luke, chapter: 18, verse: 13, work_id: nasb-2020}, expect_contains: "the sinner", checked: 2026-12-22}
+  - {id: rom5-1-sblgnt, what: "one word is the participle only; ek pisteos follows; echomen", tool: bible_verse, args: {book: Rom, chapter: 5, verse: 1, translation: sblgnt}, expect_contains: "Δικαιωθέντες οὖν ἐκ πίστεως", checked: 2026-12-22}
+  - {id: rom5-11-esv, what: "reconciliation already received", tool: study_verse, args: {book: Rom, chapter: 5, verse: 11, work_id: esv-study-bible}, expect_contains: "we have now received reconciliation", checked: 2026-12-22}
+  - {id: rom5-18-esv, what: "condemnation against justification", tool: study_verse, args: {book: Rom, chapter: 5, verse: 18, work_id: esv-study-bible}, expect_contains: "one act of righteousness leads to justification and life for all men", checked: 2026-12-22}
+  - {id: jas4-4-esv, what: "kathistēmi, make oneself something", tool: study_verse, args: {book: Jas, chapter: 4, verse: 4, work_id: esv-study-bible}, expect_contains: "makes himself an enemy of God", checked: 2026-12-22}
+  - {id: 2cor5-19-sblgnt, what: "logizomai two verses before 5:21", tool: bible_verse, args: {book: 2Cor, chapter: 5, verse: 19, translation: sblgnt}, expect_contains: "μὴ λογιζόμενος αὐτοῖς τὰ παραπτώματα αὐτῶν", checked: 2026-12-22}
+  - {id: isa53-11-esv, what: "accounted righteous / bear their iniquities", tool: study_verse, args: {book: Isa, chapter: 53, verse: 11, work_id: esv-study-bible}, expect_contains: "make many to be accounted righteous, and he shall bear their iniquities", checked: 2026-12-22}
+  - {id: zec3-2-esv, what: "the rebuke itself", tool: study_verse, args: {book: Zech, chapter: 3, verse: 2, work_id: esv-study-bible}, expect_contains: "The LORD rebuke you, O Satan!", checked: 2026-12-22}
+  - {id: rom3-29-esv, what: "the question after works of the law", tool: study_verse, args: {book: Rom, chapter: 3, verse: 29, work_id: esv-study-bible}, expect_contains: "Or is God the God of Jews only?", checked: 2026-12-22}
+  - {id: rom4-5-esv, what: "the one who does not work", tool: study_verse, args: {book: Rom, chapter: 4, verse: 5, work_id: esv-study-bible}, expect_contains: "the one who does not work but believes in him who justifies the ungodly", checked: 2026-12-22}
+  - {id: phil3-9-sblgnt, what: "pistis Christou again", tool: bible_verse, args: {book: Phil, chapter: 3, verse: 9, translation: sblgnt}, expect_contains: "διὰ πίστεως Χριστοῦ", checked: 2026-12-22}
 open_questions:
+  - "2026-12-22, decided by the author: use the biblical term over unclean. Thesis now says sinner (Luke 18:13; 19:7), lost (Luke 19:10) and beyond man's power to save (Luke 18:27); the Mishnah and Talmud stay in the body as later background. Luke 19:8 added: some read its present tenses as an existing habit; the study takes them as repentance, from verses 9-10 (today; the lost)."
+  - "2026-12-22: thesis reworded at the author's request to say how men saw the tax collector. unclean: m. Tohorot 7:6; all but past repentance: b. Bava Kamma 94b (baraita). Both read on Sefaria API 2026-12-22; both later than the New Testament. Scripture gives contempt (Luke 18:9), sinners, prostitutes, Gentiles; it never calls tax collectors unclean."
+  - "2026-12-22: at the author's request, Luke 18:13 worked from Scripture: Luke uses eleeson for pity (16:24; 17:13; 18:38-39); hilaskomai in the LXX is pardon (salach) or atonement (kipper). Body now says he asks God to deal with his sin; thesis wording 'ask God to be propitiated' still for the author."
   - "2026-12-21: thesis and outline proposed to the author; awaiting approval before drafting."
   - "2026-12-21: approved and drafted. Next: read-bible-study and review-bible-study in a fresh session; a comic (the two men at the temple) once the text settles; add to series/saved.md and back-links at publish."
-resources_consulted: []
-last_updated: "2026-12-21"
+  - "2026-12-22 review: docs/data/word-renderings.toml has no entry for G2525 kathistēmi; settle one (study follows 'appointed', from Romans 5:18)?"
+resources_consulted:
+  - "Translators' footnotes: CSB and LSB at Luke 18:13, Romans 3:22 and 5:1; LSB and NLT at Romans 5:1"
+  - "Study notes: ESV Study Bible, NIV Biblical Theology and NIV Cultural Backgrounds at Romans 3:20-25, 5:19, 2 Corinthians 5:21, Galatians 2:16, James 2:21-24"
+  - "Web search: Dunn, BJRL 65 (1983) 95-122, as cited in New Testament Studies; Wright, Pauline Theology II (1993) 200-208, ntwrightpage.com. Neither essay read in full."
+
+review_2026-12-22:
+  reviewer: independent review-bible-study pass (separate agent from the drafter)
+  checked: >-
+    Every ESV quotation compared by script with study-notes.db: all verbatim, allowing for a raised capital or a
+    dropped opening conjunction. Greek against SBLGNT and Brenton, Hebrew against WLC. Counts re-run: G2433 2, G3929 1,
+    G3049 11 in Romans 4, G2525 21 (list read: 15 appoint; the others Acts 17:15, James 3:6, 4:4, 2 Peter 1:8,
+    Romans 5:19 twice). Abraham 86 (Genesis 16:16), 99 (17:24), 100 (21:5). Siblings compared by search for shared
+    texts and terms, with the overview's justification section read in full.
+  fixed:
+    - "Romans 5:1: 'Since we have been justified by faith' called one Greek word (false: the participle is one, ek pisteos is separate)."
+    - "Romans 5:1: 'let us have peace' variant undisclosed; added with Romans 5:11."
+    - "Luke 18:13: 'the tax collector asks God for atonement' stated flat, and Daniel 9:19 offered without its Hebrew (salach, forgive); now marked probable with the case for plain mercy."
+    - "Luke 18:13: 'literally God, be merciful' contradicted the study's own gloss; the article's force softened to 'may'."
+    - "Romans 5:19: position sense argued from the word alone; now rests on Romans 5:18, with the other reading given."
+    - "2 Corinthians 5:21: imputation read off one verse; now drawn from 5:19, Isaiah 53:11, Romans 4:6, 5:19 and Philippians 3:9, with Wright's reading stated."
+    - "Works of the law: Galatians 2:16 quoted to prove the scope of its own disputed phrase (circular); replaced with Romans 3:19 and 4:5. Romans 3:29 added to the New Perspective case. Dunn popularised the name; he did not coin it."
+    - "pistis Christou: noted that Galatians 2:16 and Philippians 3:9 turn on the same phrase; redundancy argument added."
+    - "James 2: contested reading marked, with evidence for each side; 'at least fourteen' -> 'more than fourteen' years."
+    - "Zechariah 3: rebuke quoted without the rebuke (3:2); Key Takeaways gave the angel's words (3:4) to the LORD."
+  sibling_faults:
+    - "justified-sanctified-glorified.md, 'When: the moment you believe': the same 'one Greek word' error at Romans 5:1."
+    - "made-holy.md, 'Count yourself dead to sin' and References: Romans 4 called the verb's 'first use'; logizomai first occurs in Romans at 2:3."
+review_2026-12-22_additions:
+  reviewer: second independent review-bible-study pass, on the passages added after the first
+  checked: >-
+    98 ESV quotations compared by script with study-notes.db: all verbatim (four script misses were the study's own
+    gloss or text paired with the wrong reference). Sefaria API read in context: m. Tohorot 7:6 (Mishnah Yomit, Kulp,
+    CC-BY) and b. Bava Kamma 94b:14 (William Davidson Edition - English, CC-BY-NC), both verbatim. "Their repentance is
+    difficult" is in the edition's bold (Aramaic teshuvatan qashah); the reason is plain-type elucidation; the
+    baraita names shepherds, gabba'in and mokhsin. m. Tohorot 7:6 is a purity ruling; m. Chagigah 3:6 believes tax
+    collectors who say they touched nothing. G1848: 11 in the NT, in Luke-Acts only Luke 18:9, 23:11, Acts 4:11.
+    hilaskomai in Brenton, text searched, every use read: requests 2 Kings 5:18, 2 Chronicles 6:30, Greek Esther
+    4:17, Psalms 25:11, 79:9, Daniel 9:19; statements Exodus 32:14, 2 Kings 24:4, Psalms 65:3, 78:38, Lamentations
+    3:42. God is the subject in all; sin is the matter in all but Greek Esther. lxx-lemmas also tags Deuteronomy 21:8,
+    where Brenton reads hileos genou and exilasthesetai, so it is left out. ESV Study Bible notes at Luke 18:27 and
+    19:9 join Zacchaeus to the camel saying too.
+  fixed:
+    - "hilaskomai 'is what Israel asks God to do about sin': false (Psalm 65:3 is a statement, Naaman is a Syrian, Greek Esther asks for rescue). Now: its subject is always God, and the matter nearly always sin."
+    - "Psalm 51:1 offered as a cry for pity, though David asks there for his transgressions to be blotted out; now said to show that eleeson can plead over sin too."
+    - "'He asks for more than pity' stated flat; now 'probably', with the plainer sense of the ESV beside the CSB footnote. The hour of the prayer is said to be unstated."
+    - "Talmud: the edition's elucidation read as the saying's own reason; now marked. Shepherds restored, date added. Mishnah: uncleanness said to be ritual."
+    - "Luke 23:11: contempt given to Herod's soldiers; the subject is Herod, with his soldiers."
+    - "Zacchaeus: 'the man people despised' now has its verse, Luke 19:7. Bare '18:9' given its book."
+  suggestions:
+    - "2 Chronicles 6:29-30 (hilase): Solomon asks this of God for anyone who prays toward the temple; a closer temple link for Luke 18 than Daniel 9."
+    - "Luke 19:8: Zacchaeus restores fourfold, which answers the Talmud's difficulty about restitution."
+last_updated: "2026-12-22"

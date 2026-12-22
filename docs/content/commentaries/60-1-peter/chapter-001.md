@@ -19,6 +19,7 @@ draft: false
 - [Heaven and Earth Will Pass Away](../../last-things/heaven-and-earth-will-pass-away.md) — 1:24-25
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 1:2
 - [Known Before, Seen After: Which Prophecies of Christ Were Understood, and When](../../jesus/known-before-seen-after.md) — 1:10-12
+- [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 1:14-16
 - [Partakers of the Divine Nature](../../christian-life/partakers-of-the-divine-nature.md) — 1:8
 - [Passover: When I See the Blood](../../feasts/passover.md) — 1:18-19
 - [Run the Race: Come to Me, All Who Are Weary](../../christian-life/run-the-race.md) — 1:5

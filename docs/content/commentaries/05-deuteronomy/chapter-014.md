@@ -12,5 +12,6 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Adopted](../../salvation/adopted.md) — 14:1
 - [Grace](../../salvation/grace.md) — 14:2
 <!-- commentary-index:auto-end -->

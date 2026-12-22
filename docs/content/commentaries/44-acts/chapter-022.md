@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Adopted](../../salvation/adopted.md) — 22:28
 - [Be Prepared: A Reason for the Hope That Is in You](../../christian-life/be-prepared.md) — 22:1
 - [Jesus and Women](../../jesus/jesus-and-women.md) — 22:3
 - [Paul: Apostle to the Gentiles](../../biblical-figures/paul.md) — 22:3-8

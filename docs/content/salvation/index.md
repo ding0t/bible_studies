@@ -4,7 +4,7 @@ category: "other"
 description: "Grace, redemption, assurance, and what happens at death."
 draft: false
 date_created: 2026-08-24
-date_modified: 2026-12-21
+date_modified: 2026-12-22
 ai_provider_models:
   - anthropic/claude-opus-5.5
   - anthropic/claude-sonnet-5
@@ -16,6 +16,14 @@ Grace, redemption, assurance, and what happens at death.
 
 <!-- section-index:auto-start -->
 <div class="grid cards" markdown>
+
+-   __Adopted__
+
+    ---
+
+    God the Father adopts everyone who believes in His Son: He redeemed you out of slavery to make you His son and heir, sent the Spirit of His Son to teach you to call Him "Abba! Father!", trains you as His child now, and will reveal you as His child when He redeems your body. From Galatians 4:1-7, Roman adoption law, Israel the firstborn son, and Romans 8.
+
+    [:octicons-arrow-right-24: Read](adopted.md)
 
 -   __Assurance of Salvation__
 
@@ -48,6 +56,22 @@ Grace, redemption, assurance, and what happens at death.
     What God does in saving you, in three words: justified, His verdict the moment you believe; sanctified, set apart as His then and made holy by His Spirit through your life; glorified, made like Christ, body and all, when He appears. Each worked from its Greek and Hebrew, with when it happens and how it comes from the Father, in Christ and by the Spirit.
 
     [:octicons-arrow-right-24: Read](justified-sanctified-glorified.md)
+
+-   __Justified__
+
+    ---
+
+    God justifies the ungodly: for the sake of His Son's blood He declares righteous the sinner who trusts Him and counts Christ's righteousness as theirs. From the tax collector's prayer in Luke 18, through Romans 3:21-26, Zechariah's clean garments, Antioch's table and James 2, to the peace the verdict gives.
+
+    [:octicons-arrow-right-24: Read](justified.md)
+
+-   __Made Holy: What Sanctification Is__
+
+    ---
+
+    Scripture calls you holy in two ways: what is now, because God set you apart once for all by His Son's offering, and what is being done, because His Spirit is making you holy in the way you live until Christ comes and He finishes it. From Isaiah 6, Leviticus 19, Romans 6-8, Colossians 3 and Galatians 5.
+
+    [:octicons-arrow-right-24: Read](made-holy.md)
 
 -   __Saved as Through Fire__
 

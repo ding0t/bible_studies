@@ -6,9 +6,9 @@ tags: ["justification", "sanctification", "glorification", "holy-spirit", "trini
 questions: ["What is the difference between justification and sanctification?", "If I am already justified, why do I need to become holy?", "When is a Christian glorified?"]
 draft: false
 primary_passage: "Romans 8:28-30"
-bible_references: ["1 Corinthians 6:9-11", "Romans 8:28-34", "Romans 5:1-2", "Romans 5:6-9", "Romans 3:23-26", "Romans 4:3-8", "Romans 4:25", "Romans 6:1-2", "Romans 6:19-22", "Romans 8:1-17", "Romans 8:18-27", "Luke 7:29", "Luke 7:35", "Deuteronomy 25:1", "Exodus 23:7", "Proverbs 17:15", "Isaiah 5:23", "Isaiah 53:11-12", "Genesis 15:6", "2 Corinthians 5:21", "Philippians 3:9", "Galatians 2:16-17", "Titus 3:4-7", "James 2:18-24", "Matthew 12:37", "Romans 8:39", "Philippians 3:5", "1 Corinthians 15:49", "Matthew 6:9", "Leviticus 20:7-8", "1 Corinthians 1:2", "1 Corinthians 1:30", "1 Corinthians 5:7", "Acts 26:18", "Hebrews 10:10-14", "Hebrews 2:11", "Hebrews 12:9-14", "1 Thessalonians 4:3-8", "2 Thessalonians 2:13-14", "1 Peter 1:2", "2 Corinthians 3:18", "Philippians 2:12-13", "1 Thessalonians 5:23-24", "1 Thessalonians 3:13", "Philippians 1:6", "2 Corinthians 4:16-18", "Psalm 73:24", "Colossians 3:3-4", "1 John 3:2-3", "Philippians 3:20-21", "1 Corinthians 15:51-53", "1 Thessalonians 4:16-17", "Ephesians 1:3-14", "Leviticus 23:10-11", "1 Corinthians 8:6", "Romans 9:5", "Titus 2:13", "John 17:11-24", "John 15:1-2", "1 Peter 1:15-17", "1 Peter 5:10", "1 Peter 1:3", "Romans 6:4", "Matthew 13:43", "Philippians 2:11", "Galatians 4:4-7", "2 Corinthians 5:18", "Romans 9:4"]
+bible_references: ["1 Corinthians 6:9-11", "Romans 8:28-34", "Romans 5:1-2", "Romans 5:6-9", "Romans 3:23-26", "Romans 4:3-8", "Romans 4:25", "Romans 6:1-2", "Romans 6:19-22", "Romans 8:1-17", "Romans 8:18-27", "Luke 7:29", "Luke 7:35", "Deuteronomy 25:1", "Exodus 23:7", "Proverbs 17:15", "Isaiah 5:23", "Isaiah 53:11-12", "Genesis 15:6", "2 Corinthians 5:21", "Philippians 3:9", "Galatians 2:16-17", "Titus 3:4-7", "James 2:18-24", "Matthew 12:37", "Romans 8:39", "Philippians 3:5", "1 Corinthians 15:49", "Matthew 6:9", "Leviticus 20:7-8", "1 Corinthians 1:2", "1 Corinthians 1:30", "1 Corinthians 5:7", "Acts 26:18", "Hebrews 10:10-14", "Hebrews 2:11", "Hebrews 12:9-14", "1 Thessalonians 4:3-8", "2 Thessalonians 2:13-14", "1 Peter 1:2", "2 Corinthians 3:18", "Philippians 2:12-13", "1 Thessalonians 5:23-24", "1 Thessalonians 3:13", "Philippians 1:6", "Philippians 3:12", "2 Corinthians 4:16-18", "Psalm 73:24", "Colossians 3:3-4", "1 John 3:2-3", "Philippians 3:20-21", "1 Corinthians 15:51-53", "1 Thessalonians 4:16-17", "Ephesians 1:3-14", "Leviticus 23:10-11", "1 Corinthians 8:6", "Romans 9:5", "Titus 2:13", "John 17:11-24", "John 15:1-2", "1 Peter 1:15-17", "1 Peter 5:10", "1 Peter 1:3", "Romans 6:4", "Matthew 13:43", "Philippians 2:11", "Galatians 4:4-7", "2 Corinthians 5:18", "Romans 9:4"]
 date_created: 2026-12-21
-date_modified: 2026-12-21
+date_modified: 2026-12-22
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -121,7 +121,9 @@ began in me, for You are faithful, and let me see Him and be like Him. In Jesus'
 ## Three words, one salvation
 
 Each word names a different act of God, done at a different time, and Scripture ties each one to
-the Father, to Christ and to the Spirit.
+the Father, to Christ and to the Spirit. Two of the three, and the adoption that runs through them,
+have studies of their own: [Justified](justified.md), [Adopted](adopted.md) and [Made
+Holy](made-holy.md).
 
 | | Justified | Sanctified | Glorified |
 |---|---|---|---|
@@ -214,7 +216,7 @@ depends on faith" (Philippians 3:9, ESV).
 
 ### When: the moment you believe
 
-"Since we have been justified by faith" (Romans 5:1, ESV) is one Greek word, Δικαιωθέντες
+"Since we have been justified" (Romans 5:1, ESV) is one Greek word, Δικαιωθέντες
 (*dikaiōthentes*, G1344), an aorist participle, placing the verdict before the peace it brings. The verdict was earned
 at the cross and the empty tomb. You are "justified by his blood" (Romans 5:9, ESV). Jesus "was
 delivered up for our trespasses and raised for our justification" (Romans 4:25, ESV).
@@ -318,7 +320,7 @@ spirits", who "disciplines us for our good, that we may share his holiness" (Heb
 
 ### By the Spirit, with you working
 
-Two of the ten uses of ἁγιασμός name the Spirit, and in both the noun names His first setting apart, tied to God's choosing. God chose you "to be saved, through
+Two of the ten uses of ἁγιασμός name the Spirit, and in both the noun most naturally names His first setting apart, since each ties it to God's choosing. God chose you "to be saved, through
 sanctification by the Spirit and belief in the truth" (2 Thessalonians 2:13, ESV). Believers are
 elect "in the sanctification of the Spirit" (1 Peter 1:2, ESV). Paul tells the Thessalonians
 that whoever disregards holiness "disregards not man but God, who gives his Holy Spirit to you"
@@ -347,8 +349,10 @@ completely, and may your whole spirit and soul and body be kept blameless at the
 Lord Jesus Christ. He who calls you is faithful; he will surely do it" (1 Thessalonians 5:23-24,
 ESV). He prays for hearts "blameless in holiness... at the coming of our Lord Jesus with all his
 saints" (1 Thessalonians 3:13, ESV). "He who began a good work in you will bring it to completion
-at the day of Jesus Christ" (Philippians 1:6, ESV). At His coming sanctification is complete, and
-the next word takes over.
+at the day of Jesus Christ" (Philippians 1:6, ESV). Until that day even Paul, reaching to know
+Christ and be like Him, says, "Not that I have already obtained this or am already perfect, but I press
+on" (Philippians 3:12, ESV). At His coming
+sanctification is complete, and the next word takes over.
 
 ## Glorified: the weight of glory
 

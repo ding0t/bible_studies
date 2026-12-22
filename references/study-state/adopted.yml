@@ -1,6 +1,6 @@
 slug: "adopted"
 title: "Adopted"
-status: review
+status: published
 target_path: "docs/content/salvation/adopted.md"
 
 primary_passage: "Galatians 4:1-7"
@@ -49,8 +49,31 @@ stages:
   scope: {done: true, note: "Saved series week six; backlog 4.7 is the brief; goes deeper than salvation/justified-sanctified-glorified and links it"}
   exegesis: {done: true, note: "key texts verified in ESV/SBLGNT/WLC 2026-12-21"}
   draft: {done: true, note: "drafted 2026-12-21"}
+  review: {done: true, note: "2026-12-22 independent review-bible-study audit; findings and fixes in review_2026-12-22"}
+  read: {done: true, note: "read-bible-study pass 2026-12-22 in a session that neither wrote nor reviewed it: two sub-headings added (Slaves to the \"elementary principles\"; Which comes first, Roman law or Israel's Scriptures?), the υἱοθεσία heading glossed, the Roman-law summary paragraph moved up beside the Gaius list, source lines re-wrapped; no sentence changed"}
 
 evidence:
+  - {id: hos1-9-esv, what: "Not My People", tool: study_verse, args: {book: Hos, chapter: 1, verse: 9, work_id: esv-study-bible}, expect_contains: "Call his name Not My People", checked: 2026-12-22}
+  - {id: hos1-10-esv, what: "Children of the living God", tool: study_verse, args: {book: Hos, chapter: 1, verse: 10, work_id: esv-study-bible}, expect_contains: "Children of the living God", checked: 2026-12-22}
+  - {id: hos1-11-esv, what: "one head", tool: study_verse, args: {book: Hos, chapter: 1, verse: 11, work_id: esv-study-bible}, expect_contains: "one head", checked: 2026-12-22}
+  - {id: hos3-5-esv, what: "latter days", tool: study_verse, args: {book: Hos, chapter: 3, verse: 5, work_id: esv-study-bible}, expect_contains: "David their king", checked: 2026-12-22}
+  - {id: hos2-1-lxx, what: "sons of the living God (LXX 2:1)", tool: bible_verse, args: {book: Hos, chapter: 2, verse: 1, translation: ebible-grcbrent}, expect_contains: "υἱοὶ Θεοῦ ζῶντος", checked: 2026-12-22}
+  - {id: rom9-26-esv, what: "Paul quotes Hosea 1:10", tool: study_verse, args: {book: Rom, chapter: 9, verse: 26, work_id: esv-study-bible}, expect_contains: "sons of the living God", checked: 2026-12-22}
+  - {id: hos1-9-wlc, what: "Lo-Ammi in the WLC (tagged text; / marks the suffix)", tool: bible_verse, args: {book: Hos, chapter: 1, verse: 9, translation: morphhb-wlc}, expect_contains: "לֹ֣א עַמִּ֑י", checked: 2026-12-22}
+  - {id: hos2-1-wlc, what: "benei el-chai, Hebrew 2:1 = English 1:10", tool: bible_verse, args: {book: Hos, chapter: 2, verse: 1, translation: morphhb-wlc}, expect_contains: "בְּנֵ֥י אֵֽל־חָֽי", checked: 2026-12-22}
+  - {id: hos1-6-esv, what: "house of Israel is the northern kingdom, beside Judah in 1:7", tool: study_verse, args: {book: Hos, chapter: 1, verse: 6, work_id: esv-study-bible}, expect_contains: "the house of Israel", checked: 2026-12-22}
+  - {id: hos1-7-esv, what: "Judah named beside it", tool: study_verse, args: {book: Hos, chapter: 1, verse: 7, work_id: esv-study-bible}, expect_contains: "I will have mercy on the house of Judah", checked: 2026-12-22}
+  - {id: hos2-23-esv, what: "Not My People reversed a second time", tool: study_verse, args: {book: Hos, chapter: 2, verse: 23, work_id: esv-study-bible}, expect_contains: "I will say to Not My People", checked: 2026-12-22}
+  - {id: rom9-24-esv, what: "called from Jews and Gentiles", tool: study_verse, args: {book: Rom, chapter: 9, verse: 24, work_id: esv-study-bible}, expect_contains: "not from the Jews only but also from the Gentiles", checked: 2026-12-22}
+  - {id: rom9-25-esv, what: "Paul quotes Hosea 2:23 first", tool: study_verse, args: {book: Rom, chapter: 9, verse: 25, work_id: esv-study-bible}, expect_contains: "As indeed he says in Hosea", checked: 2026-12-22}
+  - {id: rom9-26-sblgnt, what: "huioi theou zontos, as LXX Hosea 2:1", tool: bible_verse, args: {book: Rom, chapter: 9, verse: 26, translation: sblgnt}, expect_contains: "υἱοὶ θεοῦ ζῶντος", checked: 2026-12-22}
+  - {id: rom9-27-esv, what: "Paul turns to Israel by name", tool: study_verse, args: {book: Rom, chapter: 9, verse: 27, work_id: esv-study-bible}, expect_contains: "And Isaiah cries out concerning Israel", checked: 2026-12-22}
+  - {id: rom11-13-esv, what: "Gentile believers addressed as Gentiles", tool: study_verse, args: {book: Rom, chapter: 11, verse: 13, work_id: esv-study-bible}, expect_contains: "Now I am speaking to you Gentiles", checked: 2026-12-22}
+  - {id: eph2-12-esv, what: "Gentile believers came from outside Israel", tool: study_verse, args: {book: Eph, chapter: 2, verse: 12, work_id: esv-study-bible}, expect_contains: "alienated from the commonwealth of Israel", checked: 2026-12-22}
+  - {id: rom11-26-esv, what: "the promise stays with Israel", tool: study_verse, args: {book: Rom, chapter: 11, verse: 26, work_id: esv-study-bible}, expect_contains: "all Israel will be saved", checked: 2026-12-22}
+  - {id: 1pe2-10-esv, what: "Peter uses Hosea of his readers", tool: study_verse, args: {book: 1Pet, chapter: 2, verse: 10, work_id: esv-study-bible}, expect_contains: "Once you were not a people, but now you are God's people", checked: 2026-12-22}
+  - {id: gal3-26-esv, what: "sons through faith", tool: study_verse, args: {book: Gal, chapter: 3, verse: 26, work_id: esv-study-bible}, expect_contains: "in Christ Jesus you are all sons of God, through faith", checked: 2026-12-22}
+  - {id: heb2-9-esv, what: "suffering, then glory", tool: study_verse, args: {book: Heb, chapter: 2, verse: 9, work_id: esv-study-bible}, expect_contains: "crowned with glory and honor because of the suffering of death", checked: 2026-12-22}
   - {id: gal4-5-sblgnt, what: "huiothesia Galatians 4:5", tool: bible_verse, args: {book: Gal, chapter: 4, verse: 5, translation: sblgnt}, expect_contains: "ἵνα τὴν υἱοθεσίαν ἀπολάβωμεν", checked: 2026-12-21}
   - {id: gal4-7-esv, what: "Galatians 4:7", tool: study_verse, args: {book: Gal, chapter: 4, verse: 7, work_id: esv-study-bible}, expect_contains: "So you are no longer a slave, but a son, and if a son, then an heir through God", checked: 2026-12-21}
   - {id: gal4-2-esv, what: "date set by father", tool: study_verse, args: {book: Gal, chapter: 4, verse: 2, work_id: esv-study-bible}, expect_contains: "until the date set by his father", checked: 2026-12-21}
@@ -78,9 +101,70 @@ evidence:
   - {id: 1pe3-7-esv, what: "heirs with you of the grace of life", tool: study_verse, args: {book: 1Pet, chapter: 3, verse: 7, work_id: esv-study-bible}, expect_contains: "heirs with you of the grace of life", checked: 2026-12-21}
   - {id: acts22-28-esv, what: "citizen by birth", tool: study_verse, args: {book: Acts, chapter: 22, verse: 28, work_id: esv-study-bible}, expect_contains: "But I am a citizen by birth", checked: 2026-12-21}
   - {id: mt2-15-esv, what: "Out of Egypt I called my son", tool: study_verse, args: {book: Matt, chapter: 2, verse: 15, work_id: esv-study-bible}, expect_contains: "Out of Egypt I called my son", checked: 2026-12-21}
+  - {id: gal3-24-esv, what: "the law our guardian", tool: study_verse, args: {book: Gal, chapter: 3, verse: 24, work_id: esv-study-bible}, expect_contains: "the law was our guardian until Christ came", checked: 2026-12-22}
+  - {id: gal4-8-esv, what: "Gentiles enslaved to not-gods", tool: study_verse, args: {book: Gal, chapter: 4, verse: 8, work_id: esv-study-bible}, expect_contains: "enslaved to those that by nature are not gods", checked: 2026-12-22}
+  - {id: gal4-9-esv, what: "same elementary principles for the Gentile Galatians", tool: study_verse, args: {book: Gal, chapter: 4, verse: 9, work_id: esv-study-bible}, expect_contains: "weak and worthless elementary principles of the world", checked: 2026-12-22}
+  - {id: gal4-3-niv, what: "stoicheia rendered as powers", tool: study_verse, args: {book: Gal, chapter: 4, verse: 3, work_id: niv-biblical-theology-study-bible}, expect_contains: "elemental spiritual forces", checked: 2026-12-22}
+  - {id: gal4-2-sblgnt, what: "achri tes prothesmias, genitive in the text", tool: bible_verse, args: {book: Gal, chapter: 4, verse: 2, translation: sblgnt}, expect_contains: "ἄχρι τῆς προθεσμίας τοῦ πατρός", checked: 2026-12-22}
+  - {id: g1821-gal, what: "exapesteilen in both Galatians 4:4 and 4:6", tool: bible_verse, args: {book: Gal, chapter: 4, verse: 4, translation: sblgnt}, expect_contains: "ἐξαπέστειλεν", checked: 2026-12-22}
+  - {id: gen48-5-esv, what: "Jacob takes Ephraim and Manasseh", tool: study_verse, args: {book: Gen, chapter: 48, verse: 5, work_id: esv-study-bible}, expect_contains: "Ephraim and Manasseh shall be mine, as Reuben and Simeon are", checked: 2026-12-22}
+  - {id: exod4-21-esv, what: "message given before Moses reached Egypt", tool: study_verse, args: {book: Exod, chapter: 4, verse: 21, work_id: esv-study-bible}, expect_contains: "When you go back to Egypt", checked: 2026-12-22}
+  - {id: exod5-1-esv, what: "first words recorded as spoken to Pharaoh are not about sonship", tool: study_verse, args: {book: Exod, chapter: 5, verse: 1, work_id: esv-study-bible}, expect_contains: "Let my people go, that they may hold a feast to me in the wilderness", checked: 2026-12-22}
+  - {id: rom9-8-esv, what: "children of the promise", tool: study_verse, args: {book: Rom, chapter: 9, verse: 8, work_id: esv-study-bible}, expect_contains: "it is not the children of the flesh who are the children of God, but the children of the promise", checked: 2026-12-22}
+  - {id: rom10-1-esv, what: "Paul prays for Israel", tool: study_verse, args: {book: Rom, chapter: 10, verse: 1, work_id: esv-study-bible}, expect_contains: "that they may be saved", checked: 2026-12-22}
+  - {id: 1ch22-10-esv, what: "promise said first of Solomon", tool: study_verse, args: {book: 1Chr, chapter: 22, verse: 10, work_id: esv-study-bible}, expect_contains: "He shall be my son, and I will be his father", checked: 2026-12-22}
+  - {id: rev21-7-esv, what: "2 Samuel 7:14 given to the one who conquers", tool: study_verse, args: {book: Rev, chapter: 21, verse: 7, work_id: esv-study-bible}, expect_contains: "I will be his God and he will be my son", checked: 2026-12-22}
+  - {id: rom8-32-esv, what: "all things with Him", tool: study_verse, args: {book: Rom, chapter: 8, verse: 32, work_id: esv-study-bible}, expect_contains: "graciously give us all things", checked: 2026-12-22}
+  - {id: 1jn3-9-esv, what: "born of God, seed abides", tool: study_verse, args: {book: 1John, chapter: 3, verse: 9, work_id: esv-study-bible}, expect_contains: "seed abides in him", checked: 2026-12-22}
+  - {id: tit3-5-esv, what: "Paul on regeneration", tool: study_verse, args: {book: Titus, chapter: 3, verse: 5, work_id: esv-study-bible}, expect_contains: "the washing of regeneration", checked: 2026-12-22}
+  - {id: rom8-16-sblgnt, what: "Paul also uses tekna theou", tool: bible_verse, args: {book: Rom, chapter: 8, verse: 16, translation: sblgnt}, expect_contains: "ἐσμὲν τέκνα θεοῦ", checked: 2026-12-22}
+  - {id: g5207-1jn, what: "huios 22x in 1 John, all of Jesus (list read)", tool: bible_concordance, args: {strongs: G5207, count_only: true, work_id: macula-greek-sblgnt, book: 1John}, expect_contains: "22", checked: 2026-12-22}
+  - {id: heb12-8-esv, what: "discipline marks sons", tool: study_verse, args: {book: Heb, chapter: 12, verse: 8, work_id: esv-study-bible}, expect_contains: "then you are illegitimate children and not sons", checked: 2026-12-22}
+
+review_2026-12-22:
+  reviewer: independent review-bible-study pass (separate agent from the drafter)
+  checked: >-
+    Every ESV quotation compared by script with study-notes.db: all verbatim apart from capitals raised or an
+    opening conjunction dropped at the start of a quotation. All Greek forms against SBLGNT and Brenton. Counts re-run: G5206 5 (none in the
+    LXX lemmas), G5 3 in the NT, G4287 1, G1805 4 in the NT, G4789 4, G5207 22 in 1 John. Gaius 1.97-99 and 3.2
+    against the Latin (thelatinlibrary.com/gaius1.html, gaius3.html) and against S. P. Scott's text at
+    droitromain.univ-grenoble-alpes.fr (gai1_Scott.htm, gai3_Scott.htm): word for word Scott 1932.
+    LSJ entry for huiothesia read at lsj.gr (kath' huiothesian, GDI 2581.218 Delphi, SIG 581.102 Crete, both ii BC).
+  fixed:
+    - "Exodus 4:22 called God's first words to Pharaoh (false: Exodus 5:1)."
+    - "Israel's national adoption stated without Romans 9:8 and 10:1."
+    - "Galatians 4:3 'under a guardian' for Jew and Gentile alike; stoicheia unmentioned; both cases added."
+    - "Paul's word 'came from the law courts' stated flat; both backgrounds now given."
+    - "2 Samuel 7:14 without Solomon; 'opens the King's own sonship to you' blurred Son by nature."
+    - "exagorazo glossed from its etymology; 'a name' in adoption uncited; Romans 8:19 misjoined to the resurrection; exapesteilen 'opens' the verses."
+    - "Paul's own birth and tekna language added beside John's; Abba 'Daddy' claim answered; Gaius translator named."
+  not_verified: "J. M. Scott 1992 not read directly (via Chang 2021). LSJ inscriptions read in the lexicon, not in the corpora."
+  statement_of_faith: "No conflict. The statement holds a dispensational view and has no article on Israel; the study keeps Israel's national adoption distinct from the church."
+
+review_2026-12-22_hosea:
+  reviewer: independent, narrow review-bible-study pass on the Hosea section and the sentences reworded after review_2026-12-22 (not their drafter)
+  checked: >-
+    Hosea 1:2-11, 2:21-23 and 3:4-5, Romans 9:22-29, 11:1, 13 and 25-26, 1 Peter 2:9-10, Hebrews 2:9-10 and
+    Galatians 3:26 in study-notes.db (2016 ESV): quotations verbatim. Hebrew against morphhb-wlc; English Hosea 1:10
+    is 2:1 in the WLC and Brenton. Paul's huioi theou zontos (Romans 9:26) matches the Septuagint of Hosea 2:1.
+    Siblings read: israels-regathering-and-refining, wife-of-the-lamb, israel-and-the-church, the-potter-and-the-clay: agree.
+  fixed:
+    - "'People with no claim on God as Father' was said of Israel, whom the same section calls God's firstborn (Exodus 4:22; Hosea 11:1): now the people God disowned."
+    - "'In the latter days' was joined to Israel's seeking; Hosea 3:5 joins it to their coming in fear."
+    - "Paul's use of Hosea was stated flat; both readings and the textual reasons now given, and the study's own labelled an application. Battle 1981 added."
+    - "Hosea 2:23 (which Paul quotes first) and 1 Peter 2:10 were unmentioned; the northern kingdom unidentified."
+    - "Gentile believers now said to come in as Gentiles, from outside Israel (Romans 11:13; Ephesians 2:12), so 'Not My People' cannot be read as naming them lost northern tribes."
+    - "'Greek and Roman law had the word': huiothesia is Greek, and Roman law had the procedure."
+  not_verified: "Hodge, McClain and Sanday-Headlam read only as Battle quotes them."
+  statement_of_faith: "No conflict; the statement has no article on Israel."
+
 open_questions:
+  - "2026-12-22: author agrees 2 Samuel 7:14 stays labelled prophecy, and asked for Hosea's prophecy of adoption (Hosea 1:9-11; Romans 9:24-26): added."
   - "2026-12-21: thesis and outline proposed to the author; awaiting approval before drafting."
-  - "2026-12-21: approved and drafted. Gaius quotations are from the Latin Library English page (translator unnamed; probably S. P. Scott 1932, unconfirmed) and cannot be replayed by the tools: re-check by hand in review. Next: read and review passes in a fresh session; comic (Galatians 4: slave to son, Abba); series page and back-links at publish."
+  - "2026-12-21: approved and drafted. Gaius translator confirmed as S. P. Scott 1932 on 2026-12-22. Read pass done 2026-12-22. Next: comic (Galatians 4: slave to son, Abba); series page and back-links at publish."
 resources_consulted:
-  - {type: other, title: "Gaius, Institutes 1.97-107, 134; 3.2", author: "Gaius (2nd c.); English translation at The Latin Library (thelatinlibrary.com/law/gaius1.html, gaius3.html), translator unnamed on the page", note: "1.97 adopted children in power like natural; 3.2 proper heirs whether natural or adopted; 1.99 adrogatio vs adoptio; 1.134 procedure. Fetched 2026-12-21 by web-fetch agent; Latin not obtained"}
-last_updated: "2026-12-21"
+  - {type: other, title: "Paul's Use of the Old Testament in Romans 9:25-26", author: "John A. Battle, Jr., Grace Theological Journal 2.1 (1981) 115-129", note: "biblicalstudies.org.uk/pdf/gtj/02-1_115.pdf, read 2026-12-22: spiritualized, analogy and Israel-only readings; he holds the last"}
+  - {type: other, title: "Gaius, Institutes 1.97-107, 134; 3.2", author: "Gaius (2nd c.); translated by S. P. Scott, The Civil Law, vol. I (1932)", note: "1.97 adopted children in power like natural; 3.2 proper heirs whether natural or adopted; 1.99 adrogatio vs adoptio; 1.134 procedure. Checked against the Latin and the Grenoble Scott text 2026-12-22"}
+  - {type: other, title: "A socio-historical study of the adoption imagery in Galatians", author: "Chih Wei Chang, HTS 77(4), 2021, doi 10.4102/hts.v77i4.6292", note: "surveys Greco-Roman and Old Testament backgrounds; reports J. M. Scott 1992:61, huiothesia absent from the LXX and other Jewish sources of the period"}
+  - {type: lexicon, title: "Liddell-Scott-Jones", author: "", note: "huiothesia, exagorazo, prothesmia, read at lsj.gr"}
+last_updated: "2026-12-22"

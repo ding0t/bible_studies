@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - ["I Will Not Drink Again": The Last Supper and the Cups of Passover](../../feasts/last-supper-four-cups.md) — 2:19-23
+- [Adopted](../../salvation/adopted.md) — 2:23
 - [Prophecy Events and Times](../../last-things/prophecy-events-times.md) — 2:11
 - [The Bride of Christ](../../israel-and-church/bride-of-christ.md) — 2:19-20
 - [The Harlot and the Bride](../../last-things/the-harlot-and-the-bride.md) — 2:14

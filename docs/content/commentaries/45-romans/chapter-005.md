@@ -17,6 +17,7 @@ draft: false
 - [Genealogy and Times: From Creation to Christ](../../chronology/genealogy-times.md) — 5:12-21
 - [Grace](../../salvation/grace.md) — 5:2
 - [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 5:14
+- [Justified](../../salvation/justified.md) — 5:1-11
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 5:1-2
 - [Passover: When I See the Blood](../../feasts/passover.md) — 5:8-9
 - [Taken Before Judgment: Enoch, Noah, Lot and Elijah](../../last-things/taken-before-judgment.md) — 5:14

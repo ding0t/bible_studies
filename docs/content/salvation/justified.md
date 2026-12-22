@@ -4,12 +4,13 @@ category: "theology"
 description: "God justifies the ungodly: for the sake of His Son's blood He declares righteous the sinner who trusts Him and counts Christ's righteousness as theirs. From the tax collector's prayer in Luke 18, through Romans 3:21-26, Zechariah's clean garments, Antioch's table and James 2, to the peace the verdict gives."
 tags: ["luke", "romans", "galatians", "james", "zechariah", "jeremiah", "philippians", "2-corinthians", "genesis", "justification", "grace", "faith", "atonement", "method/word-study", "lang/greek", "lang/hebrew"]
 questions: ["What does it mean to be justified?", "How can God declare a sinner righteous and still be just?", "Do Paul and James disagree about justification?"]
-draft: true
+draft: false
 primary_passage: "Romans 3:21-26"
-bible_references: ["Luke 18:9-14", "Leviticus 16:29-30", "Psalm 79:9", "Daniel 9:19", "Hebrews 2:17", "Romans 3:19-28", "Romans 1:16-17", "Romans 3:3", "Romans 4:1-25", "Psalm 32:1-2", "2 Corinthians 5:21", "Philippians 3:4-9", "Romans 5:1-11", "Romans 5:18-19", "Luke 12:14", "Titus 1:5", "Zechariah 3:1-9", "Isaiah 61:10", "Jeremiah 23:5-6", "Galatians 2:11-21", "James 2:14-26", "Genesis 15:5-6", "Genesis 16:16", "Genesis 21:5", "Genesis 22:1-18", "Hebrews 11:31", "Luke 7:35", "Romans 8:1", "Romans 8:33-34", "Isaiah 53:11"]
+bible_references: ["Luke 18:9-14", "Leviticus 16:29-30", "Psalm 79:9", "Hebrews 2:17", "Romans 3:19-28", "Romans 1:16-17", "Romans 3:3", "Romans 4:1-25", "Psalm 32:1-2", "2 Corinthians 5:19-21", "Philippians 3:4-9", "Romans 5:1-11", "Romans 5:18-19", "Luke 12:14", "Titus 1:5", "Zechariah 3:1-9", "Isaiah 61:10", "Jeremiah 23:5-6", "Galatians 2:11-21", "James 2:14-26", "Genesis 15:5-6", "Genesis 16:16", "Genesis 21:5", "Genesis 22:1-18", "Hebrews 11:31", "Luke 7:35", "Romans 8:1", "Romans 8:33-34", "Isaiah 53:11", "Daniel 9:18-21", "Psalm 25:11", "Psalm 65:3", "Psalm 51:1", "2 Kings 5:18", "Luke 18:24-27", "Luke 18:35-39", "Luke 19:1-10", "Exodus 22:1", "Luke 5:29-32", "Luke 15:1-2", "Luke 23:11", "Acts 4:11", "Matthew 18:17", "Matthew 21:31-32", "Exodus 29:38-42"]
 date_created: 2026-12-22
 date_modified: 2026-12-22
 ai_provider_models:
+  - anthropic/claude-code
   - anthropic/claude-opus-5.5
 ---
 
@@ -31,9 +32,9 @@ The tax collector brought nothing but his sin and a plea. He went home with God'
 justified.
 
 **In one sentence:** God justifies the ungodly: for the sake of His Son's blood He declares
-righteous the sinner who trusts Him, counting Christ's righteousness as theirs, so the tax collector
-who could only ask God to be propitiated went home justified, and so do you (Luke 18:13-14;
-Romans 3:24-26).
+righteous the sinner who trusts Him, counting Christ's righteousness as theirs, so the tax collector,
+despised by men as a sinner and lost beyond man's power to save, asked God to deal with his sin and
+went home justified, and so will you when you trust His Son (Luke 18:9-14, 27; 19:7, 10; Romans 3:24-26).
 
 ## Key Takeaways
 
@@ -41,10 +42,10 @@ Romans 3:24-26).
 
 ### Types & Prophecy
 
-- **Joshua the high priest, a sign of the Branch.** In Zechariah's vision the LORD takes the high
-  priest's filthy garments away: "I have taken your iniquity away from you, and I will clothe you
-  with pure vestments" (Zechariah 3:4, ESV). Then He names what the scene points to: Joshua and his
-  companions "are men who are a sign: behold, I will bring my servant the Branch" (Zechariah 3:8,
+- **Joshua the high priest, a sign of the Branch.** In Zechariah's vision the angel has the high
+  priest's filthy garments removed: "I have taken your iniquity away from you, and I will clothe you
+  with pure vestments" (Zechariah 3:4, ESV). Then the LORD names what the scene points to: Joshua and
+  his companions "are men who are a sign: behold, I will bring my servant the Branch" (Zechariah 3:8,
   ESV).
 - **Prophecy: "The LORD is our righteousness."** Jeremiah promised David a "righteous Branch", and
   gave His name: <span dir="rtl">יְהוָה צִדְקֵנוּ</span> (*YHWH tsidqenu*), "The LORD is our
@@ -54,7 +55,7 @@ Romans 3:24-26).
 
 - **Jesus gave the verdict before Paul named the doctrine.** Of the tax collector He said, "this man
   went down to his house justified" (Luke 18:14, ESV).
-- **Jesus is the propitiation the tax collector asked for.** The tax collector prayed ἱλάσθητί μοι,
+- **Jesus is God's answer to the tax collector's prayer.** The tax collector prayed ἱλάσθητί μοι,
   "be propitiated toward me" (Luke 18:13). The verb's only other New Testament use is Jesus' work as
   high priest, "to make propitiation for the sins of the people" (Hebrews 2:17, ESV).
 - **Jesus' obedience is the righteousness you are given.** "By the one man's obedience the many will
@@ -95,12 +96,12 @@ In Jesus' name. Amen.
 
 ## Study outline
 
-- [Two men at the temple](#two-men-at-the-temple). Luke 18:9-14, and the tax collector's word for
-  "be merciful".
+- [Two men at the temple](#two-men-at-the-temple). Luke 18:9-14: what men thought of the tax
+  collector, and his word for "be merciful".
 - [But now: Romans 3:21-26](#but-now-romans-321-26). How God declares sinners righteous and stays
   just.
-- [Counted righteous](#counted-righteous). Abraham before his circumcision, Paul's ledger, and the
-  one man's obedience.
+- [Counted righteous](#counted-righteous). Abraham before his circumcision, Paul's ledger, the one man's
+  obedience, and the great exchange.
 - [Clothed in righteousness](#clothed-in-righteousness). Zechariah 3, Isaiah 61:10 and Jeremiah
   23:6.
 - [Justified at Antioch](#justified-at-antioch). Galatians 2: who you eat with, and "works of the
@@ -110,47 +111,90 @@ In Jesus' name. Amen.
 - [Discussion questions](#discussion-questions). Six, for a group or on your own.
 
 [Justified, Sanctified, Glorified](justified-sanctified-glorified.md) sets this verdict beside the
-other two tenses of salvation, and works the courtroom words behind it. This week goes further into
-the verdict itself.
+other two tenses of salvation, and works the courtroom words behind it. This study goes further
+into the verdict itself.
 
 ## Two men at the temple
 
 ### The Pharisee's list
 
 Luke tells you who the story is for before it starts: people "who trusted in themselves that they
-were righteous" (Luke 18:9, ESV). The Pharisee prayed, "God, I thank you that I am not like other men, extortioners,
-unjust, adulterers, or even like this tax collector. I fast twice a week; I give tithes of all that
-I get" (Luke 18:11-12, ESV). His prayer is a list of what he is and does. He fasts twice a week. The Law commanded one day of fasting
-a year, the Day of Atonement, when Israel was to "afflict yourselves" (Leviticus 16:29, ESV). He
-gives a tenth of everything he receives.
+were righteous" (Luke 18:9, ESV). The Pharisee prayed, "God, I thank you that I am not like other
+men, extortioners, unjust, adulterers, or even like this tax collector. I fast twice a week; I give
+tithes of all that I get" (Luke 18:11-12, ESV). His prayer is a list of what he is and does. The Law
+commanded one day of fasting a year, the Day of Atonement, when Israel was to "afflict yourselves"
+(Leviticus 16:29, ESV). He keeps two a week.
 
 He thanks God, and then he talks about himself. Nothing in the prayer asks God for anything.
 
+### What men thought of the tax collector
+
+The people Jesus told this to "treated others with contempt" (Luke 18:9, ESV). Tax collectors were
+named in one breath with "sinners" (Luke 15:1-2), with prostitutes (Matthew 21:31) and with Gentiles
+(Matthew 18:17). "Sinner" is what the crowd called Zacchaeus (Luke 19:7), and what this man calls
+himself (Luke 18:13). Later Jewish writings add to the picture. The Mishnah (about AD 200) rules, "If tax
+collectors entered a house, the house is unclean" (m. Tohorot 7:6, Kulp translation, CC-BY). The
+uncleanness is ritual: they were presumed to have touched what was in it. The Talmud (about AD 500)
+hands down a saying that for shepherds and tax collectors "their repentance is difficult" (b. Bava
+Kamma 94b, William Davidson Edition, CC BY-NC). The edition explains that they could hardly find
+everyone they had robbed.
+
+Jesus ate with tax collectors (Luke 5:29-30), and He bore the same contempt. Luke's verb in Luke
+18:9 is ἐξουθενέω (*exoutheneō*, ex-oo-theh-NEH-oh, G1848), "to count as nothing". Luke uses it
+twice more, both times of Jesus: Herod "with his soldiers treated him with contempt" (Luke 23:11,
+ESV), and He is "the stone that was rejected by you, the builders" (Acts 4:11, ESV). The Son of God
+was counted as nothing so that people counted as nothing could go home justified.
+
+Luke answers the hopelessness too. Later in the same chapter Jesus says "it is easier for a camel to
+go through the eye of a needle than for a rich person to enter the kingdom of God", and the hearers
+ask, "Then who can be saved?" He answers, "What is impossible with man is possible with God" (Luke
+18:25-27, ESV). The next chapter shows it. Zacchaeus "was a chief tax collector and was rich" (Luke
+19:2, ESV), so he was both the man people despised, "a sinner" (Luke 19:7, ESV), and the camel at
+the needle. Jesus came to his house first, and then Zacchaeus stood up and said, "if I have defrauded
+anyone of anything, I restore it fourfold" (Luke 19:8, ESV). The Law asked four sheep for a stolen sheep
+(Exodus 22:1). The repentance men called difficult, God gave. "Today salvation has come to this house...
+For the Son of Man came to seek and to save the lost" (Luke 19:9-10, ESV).
+
 ### "Be propitiated toward me"
 
-The tax collector stands "far off" and "beat his breast" (Luke 18:13, ESV). His prayer is six
-words in Greek: Ὁ θεός, ἱλάσθητί μοι τῷ ἁμαρτωλῷ, literally "God, be merciful to me, the sinner." The article
-is in the Greek: in his own eyes he is *the* sinner.
+The tax collector stands "far off" and "beat his breast" (Luke 18:13, ESV). His prayer is six words
+in Greek: Ὁ θεός, ἱλάσθητί μοι τῷ ἁμαρτωλῷ, literally "God, be propitiated toward me, the sinner."
+The article is in the Greek, and the NASB keeps it: "the sinner". He may mean that he is *the*
+sinner, as though there were no other.
 
 The ESV's "be merciful" translates ἱλάσθητι, from ἱλάσκομαι (*hilaskomai*, hee-LAS-koh-my, G2433),
-"to propitiate, to make atonement". It occurs twice in the New Testament. Here, and in Hebrews,
-where Jesus became a merciful high priest "to make propitiation for the sins of the people"
-(Hebrews 2:17, ESV).
+"to propitiate, to be merciful, to make atonement". It occurs twice in the New Testament: here, and
+in Hebrews, where Jesus became a merciful high priest "to make propitiation for the sins of the
+people" (Hebrews 2:17, ESV).
 
-The Greek Old Testament uses the same imperative in Israel's prayers for forgiveness. Psalm 79:9
-reads "atone for our sins, for your name's sake!" (ESV), and the Greek has ἱλάσθητι ταῖς ἁμαρτίαις
-ἡμῶν. The Hebrew verb there is <span dir="rtl">כַּפֵּר</span> (*kapper*, kah-PAIR, H3722), the
-verb of the Day of Atonement: "on this day shall atonement be made for you" (Leviticus 16:30, ESV).
-Daniel's prayer, "O Lord, forgive" (Daniel 9:19, ESV), is ἱλάσθητι again.
+### Mercy or atonement: what he asked for
 
-So the tax collector asks God for atonement. He asks God to deal with his sin so that He can be
-favourable to him. Jesus does not say in Luke 18 how God would do it. He gives the result: "this
-man went down to his house justified" (Luke 18:14, ESV). The Greek is δεδικαιωμένος, a perfect
-participle: he went down in the state of one who has been declared righteous. Hebrews 2:17 and
-Romans 3:25 give the how, and both name Jesus.
+Luke has another word for a cry for pity. The rich man in torment, the ten lepers and the blind man
+near Jericho all say ἐλέησον, "have mercy" (Luke 16:24; 17:13; 18:38-39). It can plead over sin too,
+as David does with it in the Greek of Psalm 51:1. The tax collector's verb is rarer. In the Greek
+Old Testament its subject is always God, and what He is dealing with is nearly always sin:
+
+- **Pardon it.** "Pardon my guilt" (Psalm 25:11, ESV); "O Lord, forgive" (Daniel 9:19, ESV). Naaman
+  asks, "the LORD pardon your servant" (2 Kings 5:18, ESV), and there, as in Luke, the verb takes the
+  person who needs it. The Hebrew is <span dir="rtl">סָלַח</span> (*salach*, sah-LAKH, H5545), "forgive".
+- **Atone for it.** "You atone for our transgressions" (Psalm 65:3, ESV); "atone for our sins" (Psalm
+  79:9, ESV), with the same imperative, ἱλάσθητι. The Hebrew is <span dir="rtl">כִּפֶּר</span>
+  (*kipper*, kip-PAIR, H3722), the verb of the Day of Atonement (Leviticus 16:30).
+
+So he probably asks for more than pity: that God would deal with his sin and receive him. The ESV's
+"be merciful" keeps the plainer sense; the CSB's footnote has "turn your wrath from me". Luke names
+neither the altar nor the hour, but the temple setting points there. A lamb was offered in the
+temple every morning and evening (Exodus 29:38-39), and people came to pray at the hour of incense
+and at the ninth hour (Luke 1:10; Acts 3:1). Daniel prayed ἱλάσθητι "at the time of the evening
+sacrifice" (Daniel 9:21, ESV), and he pleaded as the tax collector does: "not... because of our
+righteousness, but because of your great mercy" (Daniel 9:18, ESV).
+
+Jesus does not say in Luke 18 how God would do it. He gives the result: "justified" (Luke 18:14,
+ESV). The Greek is δεδικαιωμένος, a perfect participle: he went down in the state of one who has
+been declared righteous. Hebrews 2:17 and Romans 3:25 give the how, and both name Jesus.
 
 This shows that God declares righteous the person who comes to Him with nothing but a plea for
-atonement. That verdict is **justification**, and it is yours on the same terms.
+mercy. That verdict is **justification**, and it is yours on the same terms.
 
 ## But now: Romans 3:21-26
 
@@ -180,17 +224,18 @@ his letter. From the Law, "Abraham believed God, and it was counted to him as ri
 ### Faith in Jesus Christ: a contested phrase
 
 Romans 3:22 reads διὰ πίστεως Ἰησοῦ Χριστοῦ, literally "through faith of Jesus Christ". The
-genitive can be read two ways, and the reading is contested.
+genitive can be read two ways, and the reading is contested. The same question hangs over "faith in
+Jesus Christ" in Galatians 2:16 and "faith in Christ" in Philippians 3:9, both quoted below.
 
 - **Faith in Jesus Christ.** The ESV, NIV, NASB, LSB and CSB all translate it this way. Paul's
   argument runs on human believing: the next words are "for all who believe", and Romans 4 is about
   Abraham's faith. In Galatians 2:16 the same phrase stands beside "we also have believed in Christ
   Jesus" (ESV).
 - **The faithfulness of Jesus Christ.** The KJV's "faith of Jesus Christ" leaves this open, and the
-  CSB gives it in a footnote. Paul uses the same construction for "the faithfulness of God"
-  (Romans 3:3, ESV), τὴν πίστιν τοῦ θεοῦ, and for "the faith of Abraham" (Romans 4:16, ESV). On
-  this reading, Christ's obedience to the cross (Romans 5:19) is the ground and "all who believe"
-  receive it.
+  CSB gives it in a footnote. Paul uses the same construction for "the faithfulness of God" (Romans
+  3:3, ESV), τὴν πίστιν τοῦ θεοῦ, and for "the faith of Abraham" (Romans 4:16, ESV). It also keeps
+  "for all who believe" from repeating "through faith". On this reading, Christ's obedience to the
+  cross (Romans 5:19) is the ground and "all who believe" receive it.
 
 Both readings teach that you are justified on the ground of what Christ did, and that you receive it
 by believing. The second puts Christ's faithfulness into this verse; the first finds it in the
@@ -204,18 +249,18 @@ redemption that is in Christ Jesus", ἀπολύτρωσις (*apolytrōsis*, ah
 by payment of a price. [The Kinsman Redeemer](../jesus/kinsman-redeemer.md) follows the redeemer's
 price through Ruth.
 
-God put Jesus forward "as a propitiation by his blood" (Romans 3:25, ESV). The word is
-ἱλαστήριον (*hilastērion*, G2435), the mercy seat of the ark in the Greek Old Testament, worked in
-[The Ark of the Covenant](../jesus/the-heavenly-pattern/ark.md). It is the noun of the tax
-collector's verb. He asked God to be propitiated, and Romans 3:25 names the propitiation God
-provided.
+God put Jesus forward "as a propitiation by his blood" (Romans 3:25, ESV). The word is ἱλαστήριον
+(*hilastērion*, G2435), the mercy seat of the ark in the Greek Old Testament, worked in [The Ark of
+the Covenant](../jesus/the-heavenly-pattern/ark.md). That Paul means the mercy seat itself is
+probable and debated. The noun belongs to the same family as the tax collector's verb. He asked God
+to deal with his sin, and Romans 3:25 names how God did it.
 
 ### Passed over, then punished: just and justifier
 
 Before the cross, God "had passed over former sins" (Romans 3:25, ESV). The word is πάρεσις
 (*paresis*, PAH-reh-sis, G3929), and Romans 3:25 is its only use in the New Testament. God let sins
 go unpunished "in his divine forbearance". Abraham was counted righteous. David was forgiven
-(Psalm 32:1-2). The sacrifices could not pay for them, because "it is impossible for the blood of
+(Psalm 32:1-2). The sacrifices could not pay for their sins, because "it is impossible for the blood of
 bulls and goats to take away sins" (Hebrews 10:4, ESV).
 
 A judge who passes over guilt is unjust, and the Law forbade it ([the verdict the Law
@@ -224,14 +269,14 @@ righteousness twice. It shows that He was right to pass over the sins before, be
 punish them in His Son. And it shows His righteousness "at the present time", "so that he might be
 just and the justifier of the one who has faith in Jesus" (Romans 3:26, ESV).
 
-This shows that God saves you by satisfying His justice in His Son Jesus.
-"Then what becomes of our boasting? It is excluded" (Romans 3:27, ESV).
+This shows that God saves you by satisfying His justice in His Son Jesus. "Then what becomes of our
+boasting? It is excluded" (Romans 3:27, ESV).
 
 ## Counted righteous
 
 Paul's next chapter is built on one verb, λογίζομαι (*logizomai*, G3049), "to count, credit". It
 occurs eleven times in Romans 4, and the overview works the ledger it describes ([Counted, as
-Abraham was](justified-sanctified-glorified.md#counted-as-abraham-was)). Three further points belong
+Abraham was](justified-sanctified-glorified.md#counted-as-abraham-was)). Four further points belong
 here.
 
 ### Before circumcision
@@ -259,15 +304,33 @@ The Pharisee in Luke 18 read out his assets too. Paul, a Pharisee, learned to wr
 
 "For as by the one man's disobedience the many were made sinners, so by the one man's obedience the
 many will be made righteous" (Romans 5:19, ESV). "Made" is καθίστημι (*kathistēmi*, kah-THIS-tay-mee,
-G2525). In the New Testament it most often means to appoint someone to a position: "who made me a
-judge or arbitrator over you?" (Luke 12:14, ESV); "appoint elders in every town" (Titus 1:5, ESV).
-Adam's disobedience put the many in the position of sinners. Christ's obedience puts the many in the
-position of the righteous.
+G2525). In fifteen of its twenty-one New Testament uses it means to appoint someone to a position or
+a charge: "who made me a judge or arbitrator over you?" (Luke 12:14, ESV); "appoint elders in every
+town" (Titus 1:5, ESV). It can also mean to make someone something, as when a friend of the world
+"makes himself an enemy of God" (James 4:4, ESV). So some read Romans 5:19 of a change in the person.
 
-The great exchange states the same thing: "For our sake he made him to be sin who knew no sin, so
-that in him we might become the righteousness of God" (2 Corinthians 5:21, ESV). This shows that
-the righteousness God counts to you is Christ's own, and that He counted your sin to Christ. That is
-**imputation**.
+The verse before points to a standing: "as one trespass led to condemnation for all men, so one act
+of righteousness leads to justification and life for all men" (Romans 5:18, ESV). Condemnation and
+justification are verdicts. Adam's disobedience put the many in the position of sinners. Christ's
+obedience puts the many in the position of the righteous.
+
+### The great exchange
+
+"For our sake he made him to be sin who knew no sin, so that in him we might become the
+righteousness of God" (2 Corinthians 5:21, ESV). Two verses earlier Paul uses the ledger verb: God
+was "not counting their trespasses against them" (2 Corinthians 5:19, ESV). Isaiah had put both
+halves together: "by his knowledge shall the righteous one, my servant, make many to be accounted
+righteous, and he shall bear their iniquities" (Isaiah 53:11, ESV).
+
+This shows that the righteousness God counts to you is Christ's own, and that He counted your sin to
+Christ. That is **imputation**. Paul never states it whole in one sentence. It is drawn from these
+verses together: God "counts righteousness apart from works" (Romans 4:6, ESV), it is found "in him"
+and is "from God" (Philippians 3:9, ESV), and one man's obedience secures it (Romans 5:19).
+
+The reading of 2 Corinthians 5:21 is contested. N. T. Wright takes "the righteousness of God" there
+as God's own covenant faithfulness, embodied in the apostles who carry His message (2 Corinthians
+5:20). The verse's own balance favours the exchange: Christ, "who knew no sin", is made what we
+were, so that "in him" we are given what is His.
 
 ## Clothed in righteousness
 
@@ -275,13 +338,14 @@ The Old Testament pictures the gift as clothing.
 
 ### Zechariah 3: the high priest in filthy garments
 
-In the second year of Darius (Zechariah 1:7), Zechariah saw "Joshua the high priest standing before the angel of the LORD, and
-Satan standing at his right hand to accuse him" (Zechariah 3:1, ESV). The accuser has a case. Joshua
-is "clothed with filthy garments" (Zechariah 3:3, ESV), <span dir="rtl">בְּגָדִים צוֹאִים</span>
-(*begadim tsoim*), and the adjective <span dir="rtl">צֹאִי</span> (*tsoi*, tso-EE, H6674) is built on
-the Hebrew word for excrement. The high priest, who stood for the people before God, stands soiled.
+In the second year of Darius (Zechariah 1:7), Zechariah saw "Joshua the high priest standing before
+the angel of the LORD, and Satan standing at his right hand to accuse him" (Zechariah 3:1, ESV). The
+accuser has a case. Joshua is "clothed with filthy garments" (Zechariah 3:3, ESV),
+<span dir="rtl">בְּגָדִים צוֹאִים</span> (*begadim tsoim*), and the adjective <span dir="rtl">צֹאִי</span>
+(*tsoi*, tso-EE, H6674) is built on the Hebrew word for excrement. The high priest, who stood for
+the people before God, stands soiled.
 
-The LORD answers the accuser with a rebuke: "Is not this a brand
+The LORD answers the accuser with a rebuke: "The LORD rebuke you, O Satan!... Is not this a brand
 plucked from the fire?" (Zechariah 3:2, ESV). Then the angel gives the order:
 
 > ✝️ Zechariah 3:4 (ESV)
@@ -351,13 +415,17 @@ What Paul means by "works of the law" is contested.
   the Law exposes sin of every kind. Romans 4:4-5 widens it to anyone who "works" for wages.
 - **The Law's marks of Jewish identity.** Circumcision, the food laws and the Sabbath. This reading
   is called the New Perspective on Paul. The occasion at Antioch was food and table fellowship
-  (Galatians 2:12), and the dispute in Galatia was circumcision (Galatians 5:2-3). The NIV Cultural
-  Backgrounds Study Bible gives both views at Galatians 2:16, and leans to the first. James D. G.
-  Dunn named the second view in "The New Perspective on Paul" (1983).
+  (Galatians 2:12), and the dispute in Galatia was circumcision (Galatians 5:2-3). In Romans, Paul
+  follows "apart from works of the law" with "Or is God the God of Jews only?" (Romans 3:28-29, ESV).
+
+James D. G. Dunn's lecture "The New Perspective on Paul" (published 1983) made the second reading's
+name widely known. The *NIV Cultural Backgrounds Study Bible* gives both at Galatians 2:16, and leans
+to the first.
 
 Each reading catches something the text says. The identity markers were the presenting issue at
-Antioch. Paul's answer reaches every work: "by works of the law no one will be justified" (Galatians
-2:16, ESV), and "all have sinned" (Romans 3:23, ESV).
+Antioch. Paul's reasons reach further than the markers. "The whole world" is accountable to God
+(Romans 3:19, ESV), and God counts righteousness to "the one who does not work but believes" (Romans
+4:5, ESV). His example is Abraham, who lived before the Law was given.
 
 ## James beside Paul
 
@@ -369,9 +437,9 @@ use Abraham. Read each from its own text.
 
 James asks about a claim: "What good is it, my brothers, if someone says he has faith but does not
 have works? Can that faith save him?" (James 2:14, ESV). His example is a believer who tells a cold,
-hungry brother "be warmed and filled" and gives him nothing (James 2:15-16). His test is visible:
-"Show me your faith apart from your works, and I will show you my faith by my works" (James 2:18,
-ESV). Even demons believe that God is one (James 2:19).
+hungry brother or sister "be warmed and filled" and gives them nothing (James 2:15-16). His test is
+visible: "Show me your faith apart from your works, and I will show you my faith by my works" (James
+2:18, ESV). Even demons believe that God is one (James 2:19).
 
 ### Abraham: Genesis 15 and Genesis 22
 
@@ -388,7 +456,7 @@ James quotes the same verse as Paul, Genesis 15:6, and he says that the offering
 "fulfilled" it. The two events are far apart. Abraham was counted righteous in Genesis 15. He was
 eighty-six when Ishmael was born, in the chapter after (Genesis 16:16), and a hundred when Isaac was
 born (Genesis 21:5). In Genesis 22 Isaac is old enough to carry the wood (Genesis 22:6). So the
-offering came at least fourteen years after the verdict. Paul argues from the verdict; James from
+offering came more than fourteen years after the verdict. Paul argues from the verdict; James from
 what the verdict's faith did, years later.
 
 ### Rahab: by faith, by works
@@ -400,9 +468,11 @@ faith and by another as works.
 
 ### Two questions, one Abraham
 
-δικαιόω can mean "to show to be right", as when Jesus says, "wisdom is justified by all her children"
-(Luke 7:35, ESV). On that reading, James means Abraham was shown righteous by what he did. Some take
-James to mean the verdict at the last judgment instead (Matthew 12:37). On either reading:
+What James means by "justified" is contested. δικαιόω can mean "to show to be right", as when Jesus
+says, "wisdom is justified by all her children" (Luke 7:35, ESV). On that reading, Abraham was shown
+righteous by what he did, and James's "show me your faith" (James 2:18) supports it. Others take James
+to mean the verdict at the last judgment (Matthew 12:37), where works are the evidence of faith. His
+question "Can that faith save him?" (James 2:14) supports that. On either reading:
 
 - Paul asks how a sinner is counted righteous before God. The answer is faith, apart from works,
   because God "justifies the ungodly" (Romans 4:5, ESV).
@@ -410,28 +480,29 @@ James to mean the verdict at the last judgment instead (Matthew 12:37). On eithe
   from works is dead" (James 2:26, ESV).
 
 Paul says the same: "faith working through love" (Galatians 5:6, ESV). The faith God counts is the
-faith that later carried the wood up the mountain.
+faith that later took Abraham up the mountain.
 
 ## What the verdict gives
 
-Romans 5 lists what the verdict brings. "Since we have been justified by faith" (Romans 5:1, ESV) is
-one Greek word, Δικαιωθέντες, an aorist participle: the verdict is past and settled. Everything
-that follows rests on it.
+Romans 5 lists what the verdict brings. "Since we have been justified" (Romans 5:1, ESV) is one
+Greek word, Δικαιωθέντες, an aorist participle: the verdict comes first. Everything that follows
+rests on it.
 
 - **Peace with God.** "We have peace with God through our Lord Jesus Christ" (Romans 5:1, ESV). The
   enmity is ended: "while we were enemies we were reconciled to God by the death of his Son"
-  (Romans 5:10, ESV).
+  (Romans 5:10, ESV). Some early manuscripts read "let us have peace", one letter different in Greek
+  (ἔχωμεν for ἔχομεν). Paul's next lines state the peace as a fact: "we have now received
+  reconciliation" (Romans 5:11, ESV).
 - **Access.** "Through him we have also obtained access by faith into this grace in which we stand"
   (Romans 5:2, ESV). The tax collector stood far off. You stand in grace.
 - **Hope.** "We rejoice in hope of the glory of God" (Romans 5:2, ESV).
 - **Safety from wrath.** "Since, therefore, we have now been justified by his blood, much more shall
-  we be saved by him from the wrath of God" (Romans 5:9, ESV). If God justified you while you were
-  His enemy, He will keep you now you are reconciled.
+  we be saved by him from the wrath of God" (Romans 5:9, ESV). If God reconciled you while you were
+  His enemy, He will keep you now you are His friend.
 
-Then Paul writes, "There is therefore now no condemnation for those who are in Christ Jesus"
-(Romans 8:1, ESV), and he empties the courtroom: "It is God who justifies. Who is to condemn?"
-(Romans 8:33-34, ESV). [Assurance of Salvation](assurance-of-salvation.md) follows that
-confidence.
+Then Paul writes, "There is therefore now no condemnation for those who are in Christ Jesus" (Romans
+8:1, ESV), and he empties the courtroom: "It is God who justifies. Who is to condemn?" (Romans
+8:33-34, ESV). [Assurance of Salvation](assurance-of-salvation.md) follows that confidence.
 
 This shows that God's verdict is final. He gave it at the cost of His Son's blood, and He does not
 reopen the case. You go down to your house justified.
@@ -458,19 +529,28 @@ reopen the case. You go down to your house justified.
 
 ## References & Recommended Reading
 
-- **ESV Study Bible** (Crossway) — notes on Romans 3:21-26, 3:22 and Galatians 2:16.
+- **ESV Study Bible** (Crossway) — notes on Romans 3:21-26, 3:22 and 5:19, Galatians 2:16 and
+  James 2:21.
 - **NIV Biblical Theology Study Bible** (Zondervan) — note on Romans 3:22 ("faith in" and "the
   faithfulness of").
 - **NIV Cultural Backgrounds Study Bible** (Zondervan) — note on Galatians 2:16 ("works of the
   law").
-- **Christian Standard Bible** — translators' footnote at Romans 3:22 ("Or through the faithfulness
-  of Jesus Christ").
-- **Macula Greek (SBLGNT)** and **Macula Hebrew (WLC)** — occurrence data for ἱλάσκομαι, πάρεσις,
-  λογίζομαι, καθίστημι, צֹאִי and כִּפֶּר.
+- **Christian Standard Bible** — translators' footnotes at Luke 18:13 ("Or God, turn your wrath from
+  me"), Romans 3:22 ("Or through the faithfulness of Jesus Christ") and Romans 5:1 ("let us have
+  peace").
+- **Legacy Standard Bible** — translators' footnotes at Luke 18:13 ("Or propitious") and Romans 5:1.
+- **Macula Greek (SBLGNT)** and **Macula Hebrew (WLC)** — occurrence data for ἱλάσκομαι,
+  ἐξουθενέω, πάρεσις, λογίζομαι, καθίστημι, צֹאִי and כִּפֶּר.
 - **James D. G. Dunn**, "The New Perspective on Paul", *Bulletin of the John Rylands Library* 65
-  (1983) — the reading of "works of the law" as Jewish identity markers.
-- **Septuagint** (Brenton's Greek text) — ἱλάσθητι at Psalm 79:9 (78:9 in the Greek numbering) and
-  Daniel 9:19.
+  (1983), 95-122 — the reading of "works of the law" as Jewish identity markers.
+- **N. T. Wright**, "On Becoming the Righteousness of God", in *Pauline Theology, Volume II*, ed.
+  D. M. Hay (1993), 200-208 — 2 Corinthians 5:21 read of God's covenant faithfulness.
+- **The Mishnah**, Tohorot 7:6, *Mishnah Yomit* translation by Joshua Kulp (CC-BY), and the
+  **Babylonian Talmud**, Bava Kamma 94b, William Davidson Edition (Koren-Steinsaltz, CC BY-NC), both on
+  Sefaria. Both were written down after the New Testament, so they cannot date a view to Jesus' day.
+- **Septuagint** (Brenton's Greek text) — ἱλάσκομαι in all its uses, among them 2 Kings
+  5:18, Psalms 25:11, 65:3 and 79:9 (24:11, 64:4 and 78:9 in the Greek numbering) and Daniel 9:19, where
+  the Greek is Theodotion's version; ἐλέησον at Psalm 51:1 (50:3).
 
 ### On this site
 

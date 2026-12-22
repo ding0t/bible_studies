@@ -18,6 +18,7 @@ draft: false
 - [Faith](../../salvation/faith.md) — 1:17
 - [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 1:3
 - [Idolatry](../../sin/idolatry.md) — 1:21-25
+- [Justified](../../salvation/justified.md) — 1:16-17
 - [Know the Truth](../../christian-life/know-the-truth.md) — 1:25
 - [Salt, Light and the Aroma of Christ](../../christian-life/salt-light-and-aroma.md) — 1:22
 - [The Almond](../../jesus/the-heavenly-pattern/almond.md) — 1:4

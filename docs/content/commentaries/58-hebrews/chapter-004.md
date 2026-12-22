@@ -19,6 +19,7 @@ draft: false
 - [Faith](../../salvation/faith.md) — 4:9-10
 - [Hurt by the Church: Wolves, Weeds and the Good Shepherd](../../christian-life/hurt-by-the-church.md) — 4:15
 - [Jesus, Priest in the Order of Melchizedek](../../jesus/melchizedek-priesthood.md) — 4:14-16
+- [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 4:2
 - [Prayer: Communion with God](../../christian-life/prayer-as-communion.md) — 4:16
 - [Run the Race: Come to Me, All Who Are Weary](../../christian-life/run-the-race.md) — 4:15-16
 - [Sin and Sexual Immorality](../../sin/sexual-immorality.md) — 4:15-16

@@ -14,6 +14,7 @@ draft: false
 
 - [Before Aaron: Who Offered Sacrifice?](../../jesus/priesthood-before-sinai.md) — 22:13
 - [Faith](../../salvation/faith.md) — 22:2
+- [Justified](../../salvation/justified.md) — 22:1-18
 - [Six Days of History](../../last-things/six-days-of-history.md) — 22:17-18
 - [The Angel of the LORD: God the Son Before Bethlehem](../../jesus/the-angel-of-the-lord.md) — 22:11-18
 - [The Bright Morning Star: How Scripture Uses 'Star'](../../jesus/the-bright-morning-star.md) — 22:17

@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 3:18
+- [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 3:18
 - [Precious Stones in Scripture](../../god/precious-stones.md) — 3:18
 - [Salt, Light and the Aroma of Christ](../../christian-life/salt-light-and-aroma.md) — 3:5
 - [Six Days of History](../../last-things/six-days-of-history.md) — 3:18

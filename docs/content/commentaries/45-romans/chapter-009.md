@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Adopted](../../salvation/adopted.md) — 9:4-8
 - [Grace](../../salvation/grace.md) — 9:15
 - [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 9:4-5
 - [Israel and the Church](../../israel-and-church/israel-and-the-church.md) — 9:1-6

@@ -5,7 +5,7 @@ description: "A public working list of study topics and research items still to 
 tags: ["backlog", "planning", "research", "development"]
 draft: false
 date_created: 2026-08-25
-date_modified: 2026-12-20
+date_modified: 2026-12-22
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -46,9 +46,6 @@ Add new items here. They get a number and move into their section.
 | [2.6](#26-the-kingdom-of-heaven-is-like) | The kingdom of heaven is like (series) | Jesus |
 | [4.2](#42-on-death) | On death | Salvation |
 | [4.5](#45-repentance) | Repentance | Salvation |
-| [4.6](#46-justified) | Justified | Salvation |
-| [4.7](#47-adopted) | Adopted | Salvation |
-| [4.8](#48-made-holy) | Made holy | Salvation |
 | [5.1](#51-tribulation-perspectives) | Tribulation perspectives | Last things |
 | [5.2](#52-end-times) | End times | Last things |
 | [5.7](#57-heaven-and-earth-by-fire) | Heaven and earth by fire | Last things |
@@ -771,38 +768,6 @@ Week four of [Saved](../series/saved.md).
 - Link [Forgive Us Our Debts](../christian-life/forgiveness.md), which already treats repentance
   between people.
 
-### 4.6 Justified
-
-Week five of [Saved](../series/saved.md). God declares the ungodly righteous for the sake of Christ.
-
-- δικαιόω (*dikaioō*, G1344); Genesis 15:6 read in Romans 4:1-8 and Galatians 3:6; Romans
-  3:21-26; 5:1; Galatians 2:16; 2 Corinthians 5:21.
-- Romans 3:25's ἱλαστήριον is already worked in [The Ark of the
-  Covenant](../jesus/the-heavenly-pattern/ark.md): link it.
-- James 2:21-24 beside Romans 4, from the text of each.
-
-### 4.7 Adopted
-
-Week six of [Saved](../series/saved.md).
-
-- υἱοθεσία (*huiothesia*, G5206), five New Testament uses: Romans 8:15, 23; 9:4; Galatians 4:5;
-  Ephesians 1:5. Verify each against the concordance; Romans 9:4 is Israel's.
-- The Spirit of adoption and "Abba" (Romans 8:15-17; Galatians 4:6), with Roman adoption as
-  background, cited to a primary or scholarly source.
-- [Prayer: Communion with God](../christian-life/prayer-as-communion.md) and [The Names of the Holy
-  Spirit](../holy-spirit/names-of-the-holy-spirit.md) already rest on adoption: link both.
-
-### 4.8 Made holy
-
-Week seven of [Saved](../series/saved.md). Sanctification, both set apart once and made holy over a
-life.
-
-- ἁγιάζω (*hagiazō*, G37) and ἁγιασμός (*hagiasmos*, G38); Hebrews 10:10, 14 (set apart once for
-  all, and being made holy); 1 Thessalonians 4:3; 5:23; Philippians 2:12-13; 2 Corinthians 3:18.
-- [Unleavened Bread](../feasts/unleavened-bread.md)'s "as you really are unleavened"
-  (1 Corinthians 5:7) and [Partakers of the Divine Nature](../christian-life/partakers-of-the-divine-nature.md)
-  already make the case from two sides: link both.
-
 ## 5. Last things
 
 ### 5.1 Tribulation perspectives
@@ -1097,6 +1062,9 @@ Kept here so that an old reference like "work on 3.1" still resolves.
 | 5.6 | They were given white robes | [They Were Given White Robes](../last-things/they-were-given-white-robes.md) (Revelation 6:11; 7:9-14; 19:7-8), reviewed and read 2026-10-15 |
 | 10.5 (follow-ups) | Follow-ups from Those Who Sigh and Groan | The four content notes added, 2026-11-15: 2 Peter 2:8's imperfect ἐβασάνιζεν in [Taken Before Judgment](../last-things/taken-before-judgment.md), Ezekiel 36's gift-then-grief order in [Israel's Regathering and Refining](../israel-and-church/israels-regathering-and-refining.md), and links from the Romans 11:4 remnant in [When Love Grows Cold](../christian-life/when-love-grows-cold.md) and Ephesians 4:30 in [The Names of the Holy Spirit](../holy-spirit/names-of-the-holy-spirit.md). What is left moved to [0.7](#07-review-the-older-studies) (its read pass) and [10.9](#109-forks-from-those-who-sigh-and-groan) |
 | 4.4 | Grace | [Grace](../salvation/grace.md), week two of [Saved](../series/saved.md): <span dir="rtl">חֵן</span> (*chen*) from Noah and Moses on the mountain, χάρις (*charis*) in Luke and Paul, Ephesians 2:4-9, Romans 11:6 and 5:15-21, the grace that trains (Titus 2:11-14) and works (1 Corinthians 15:10), published 2026-11-16 |
+| 4.6 | Justified | [Justified](../salvation/justified.md), week five of [Saved](../series/saved.md): the tax collector's prayer (Luke 18:9-14) worked from Scripture, Romans 3:21-26 and 4, Zechariah 3, Galatians 2, and James 2 beside Paul, published 2026-12-22 |
+| 4.7 | Adopted | [Adopted](../salvation/adopted.md), week six of [Saved](../series/saved.md): υἱοθεσία (*huiothesia*) in its five uses, the Spirit of adoption and "Abba", Israel's sonship and Hosea's "sons of the living God", published 2026-12-22 |
+| 4.8 | Made holy | [Made Holy](../salvation/made-holy.md), week seven of [Saved](../series/saved.md): the two meanings of sanctification, what is now and what is being done, with Romans 7, Hebrews 10:29 and completion worked as the hard verses, published 2026-12-22 |
 | 5.10 | The millennium | [The Thousand Years: What the Saints Do When Christ Reigns](../last-things/the-thousand-years.md): Revelation 20 in its order, the three readings with the case for each, the prophets' pictures, clearing and rebuilding after the tribulation, what the saints do (stated or inferred), Ezekiel's temple (settled in 2.5), and Jewish and early-church expectation behind the extra-biblical warning, published 2026-11-16 |
 | 0.6 (part) | Every reference names its book | 1,106 book names added to bare references across 79 pages, each chosen from its paragraph; validator Check 26 now warns on a bare reference, 2026-11-15 |
 | 2.1 | Prophecy and Jesus | The [Prophecies of Christ](../prophecies-of-christ.md) ledger with its explorer, and the series led by [Foretold Long Ago](../jesus/foretold-long-ago.md), with [Where Jesus Stopped Reading](../jesus/where-jesus-stopped-reading.md), [Known Before, Seen After](../jesus/known-before-seen-after.md) and [Weighing the Prophecies](../jesus/weighing-the-prophecies.md), published 2026-11-26 to 2026-11-28. Open research leads (rabbinic sources, scroll dates) stay in `references/study-state/prophecy-and-jesus.yml` |

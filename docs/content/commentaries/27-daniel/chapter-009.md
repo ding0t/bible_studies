@@ -23,6 +23,7 @@ draft: false
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 9:25-27
 - [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 9:25-26
 - [How God Answers Prayer](../../christian-life/how-god-answers-prayer.md) — 9:20-23
+- [Justified](../../salvation/justified.md) — 9:18-21
 - [Melchizedek in Second Temple Judaism](../../scripture/melchizedek-in-second-temple-judaism.md) — 9:24-27
 - [Prayer: Communion with God](../../christian-life/prayer-as-communion.md) — 9:2-23
 - [The End of the Age](../../last-things/end-of-the-age.md) — 9:27

@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [Fasting](../../christian-life/fasting.md) — 5:33-35
+- [Justified](../../salvation/justified.md) — 5:29-32
 - [Matthew (Levi)](../../biblical-figures/matthew.md) — 5:27-32
 - [Prayer: Communion with God](../../christian-life/prayer-as-communion.md) — 5:16
 - [Scribes and Pharisees: a Trade and a School](../../scripture/scribes-and-pharisees.md) — 5:30

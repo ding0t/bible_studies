@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Adopted](../../salvation/adopted.md) — 2:10
 - [Before Aaron: Who Offered Sacrifice?](../../jesus/priesthood-before-sinai.md) — 2:16
 - [Feast of Trumpets: Yom Teruah](../../feasts/trumpets.md) — 2:24
 - [The Ark of the Covenant](../../jesus/the-heavenly-pattern/ark.md) — 2:3

@@ -15,6 +15,7 @@ draft: false
 - [Be Prepared: A Reason for the Hope That Is in You](../../christian-life/be-prepared.md) — 3:13-17 (primary passage)
 - [Verses Often Misquoted](../../scripture/verses-often-misquoted.md) — 3:15 (primary passage)
 - [A New Heaven and a New Earth](../../last-things/new-heaven-and-new-earth.md) — 3:21
+- [Adopted](../../salvation/adopted.md) — 3:7
 - [Biblical Numerology](../../scripture/numerology.md) — 3:20
 - [Genealogy and Times: From Creation to Christ](../../chronology/genealogy-times.md) — 3:20
 - [Jesus and Women](../../jesus/jesus-and-women.md) — 3:7

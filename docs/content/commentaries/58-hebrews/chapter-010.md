@@ -21,6 +21,7 @@ draft: false
 - [Is Christ Divided?](../../christian-life/is-christ-divided.md) — 10:24-25
 - [Jesus, Priest in the Order of Melchizedek](../../jesus/melchizedek-priesthood.md) — 10:1-18
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 10:10-14
+- [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 10:10-39
 - [Melchizedek in Second Temple Judaism](../../scripture/melchizedek-in-second-temple-judaism.md) — 10:12-13
 - [Prayer: Communion with God](../../christian-life/prayer-as-communion.md) — 10:19-22
 - [Run the Race: Come to Me, All Who Are Weary](../../christian-life/run-the-race.md) — 10:24-25
