@@ -1,0 +1,104 @@
+# One-minute comic for docs/content/salvation/adopted.md.
+# Drawn by: python3 utils/build_comics.py adopted
+# ESV wording verified against study-notes.db (esv-study-bible), 2026-12-22.
+#
+# The study in five beats: Jew and Gentile both enslaved (Galatians 3:23; 4:3, 8); the Son prays
+# "Abba, Father" in Gethsemane (Mark 14:36); He redeems them (Galatians 3:13; 4:4-5); the Spirit of the
+# Son cries the same word in them (Galatians 4:6; Romans 8:15); and they wait as heirs for the redemption
+# of their bodies (Galatians 4:7; Romans 8:23).
+# The same man and woman stand in panels 1, 4 and 5 in the same robes, so the change the eye sees is the
+# yoke gone. The yoke is Paul's own picture, "a yoke of slavery" (Galatians 5:1). Paul's "you" is the
+# Gentile Galatians, before the idol (4:8); his "we" is his own people, beside the tablets (3:23).
+# Αββα is in Mark 14:36, Romans 8:15 and Galatians 4:6 only, so it is starred in panels 2 and 4.
+# The Father is not drawn: His acts are in the captions. The Spirit is not drawn either.
+
+title = "Adopted"
+subtitle = "How a slave comes to call God “Father”"
+layout = [[300, 1], [330, 1, 1], [330, 1, 1]]
+note = "The man and the woman stand for Paul’s readers, Jew and Gentile. The yoke is his picture of slavery (Galatians 5:1)."
+point = "God the Father sent His Son to buy you out of slavery, and the Spirit of His Son to teach you His own word for His Father. Trust Jesus, and you are God’s child and His heir: come to Him and call Him “Father” (Galatians 3:26; 4:4-7; Romans 8:15)."
+
+[[panel]]
+ref = "Galatians 3:23; 4:8"
+scene = "plain"
+sky = "winter"
+caption = "Paul writes that Gentile and Jew alike were slaves."
+caption_w = 250
+shows = "a woman bowed under a yoke before a stone idol, and a man bowed under a yoke beside the tablets of the law"
+props = [
+  { what = "idol", x = 0.10, s = 0.85 },
+  { what = "tablets", x = 0.90, s = 0.8 },
+  { what = "yoke", x = 0.295, y = 0.645, s = 0.85, front = true },
+  { what = "yoke", x = 0.705, y = 0.645, s = 0.85, front = true },
+]
+cast = [
+  { who = "woman", id = "gentile", name = "a Gentile woman", x = 0.30, face = "left", pose = "stand", bow = true, tone = 0, s = 0.9 },
+  { who = "man", id = "jew", name = "a Jewish man", x = 0.70, face = "right", pose = "stand", bow = true, tone = 3, s = 0.9 },
+]
+say = [
+  { by = "paul", name = "Paul", from = [0.4, -0.1], style = "text", text = "Formerly, when you did not know God, you were *enslaved* to those that by nature are not gods.", source = "esv", at = [0.50, 0.10], w = 185 },
+  { by = "paul", name = "Paul", from = [0.9, -0.1], style = "text", text = "we were held *captive* under the law", source = "esv", at = [0.84, 0.12], w = 150 },
+]
+
+[[panel]]
+ref = "Mark 14:35-36"
+scene = "hills"
+sky = "night"
+caption = "The Father sends His Son. In Gethsemane, Jesus prays:"
+caption_w = 260
+shows = "Jesus kneeling alone in Gethsemane at night"
+cast = [
+  { who = "jesus", x = 0.72, face = "left", stance = "kneel", pose = "open", s = 0.85 },
+]
+say = [
+  { by = "jesus", text = "*Abba, Father,* all things are possible for you. Remove this cup from me. Yet not what I will, but what you will.", source = "esv", at = [0.34, 0.30], w = 200 },
+]
+
+[[panel]]
+ref = "Galatians 3:13; 4:4-5"
+scene = "hills"
+sky = "storm"
+caption = "The Son pays the price to set them free."
+caption_w = 230
+shows = "three empty crosses on a hill, and two yokes lying on the ground below"
+props = [
+  { what = "crosses", x = 0.28, s = 0.7 },
+  { what = "yoke", x = 0.66, s = 0.62 },
+  { what = "yoke", x = 0.87, s = 0.62 },
+]
+say = [
+  { by = "paul", name = "Paul", from = [1.0, -0.1], style = "text", text = "Christ *redeemed* us from the curse of the law by becoming a curse for us", source = "esv", at = [0.73, 0.20], w = 160 },
+]
+
+[[panel]]
+ref = "Galatians 4:6; Romans 8:15"
+scene = "hills"
+sky = "dawn"
+caption = "The Father sends the Spirit of His Son into their hearts. They cry the Son’s own word."
+caption_w = 300
+shows = "the same woman and man standing upright, their yokes gone, she with a hand on her heart and he with open hands"
+cast = [
+  { who = "woman", id = "gentile", name = "the woman", x = 0.28, face = "right", pose = "heart", tone = 0, s = 0.85 },
+  { who = "man", id = "jew", name = "the man", x = 0.70, face = "left", pose = "open", tone = 3, s = 0.85 },
+]
+say = [
+  { by = "gentile", text = "*Abba! Father!*", source = "esv", at = [0.30, 0.32], w = 130 },
+  { by = "jew", text = "*Abba! Father!*", source = "esv", at = [0.74, 0.30], w = 130 },
+]
+
+[[panel]]
+ref = "Galatians 4:7; Romans 8:23"
+scene = "vista"
+horizon = 0.5
+sky = "dawn"
+grade = "warm"
+caption = "Now they are heirs, waiting for the day He redeems their bodies."
+caption_w = 280
+shows = "the woman and the man side by side, looking to a bright horizon"
+cast = [
+  { who = "woman", id = "gentile", name = "the woman", x = 0.16, face = "right", pose = "stand", tone = 0, s = 0.85 },
+  { who = "man", id = "jew", name = "the man", x = 0.34, face = "right", pose = "point", tone = 3, s = 0.85 },
+]
+say = [
+  { by = "paul", name = "Paul", from = [0.95, -0.1], style = "text", text = "So you are no longer a slave, but *a son*, and if a son, then *an heir* through God.", source = "esv", at = [0.68, 0.20], w = 185 },
+]
