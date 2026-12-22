@@ -29,7 +29,7 @@ sibling_studies:
   - {slug: "salvation/saved-as-through-fire", role: cited, use: link, note: "Zechariah 3:2 brand plucked from the fire"}
 genre: [epistle, gospel, topical]
 
-thesis: "God justifies the ungodly: for the sake of His Son's blood He declares righteous the sinner who trusts Him, counting Christ's righteousness as theirs, so the tax collector, despised by men as a sinner and lost beyond man's power to save, asked God to deal with his sin and went home justified, and so will you when you trust His Son (Luke 18:9-14, 27; 19:7, 10; Romans 3:24-26)."
+thesis: "God justifies the ungodly: for the sake of His Son's blood He declares righteous, apart from works, the sinner who trusts Him, counting Christ's righteousness as theirs, so the tax collector, despised by men as a sinner and lost beyond man's power to save, asked God to deal with his sin and went home justified, and so will you when you trust His Son (Luke 18:9-14, 27; 19:7, 10; Romans 3:24-26; 4:5-6)."
 outline:
   - {section: "Two men at the temple", says: "Luke 18:9-14: hilasthēti, be propitiated, used again only in Hebrews 2:17; Jesus gives the verdict \"justified\" before Paul names the doctrine"}
   - {section: "But now: Romans 3:21-26", says: "verse by verse: righteousness apart from law and witnessed by it; faith in (or of) Jesus Christ, contested; justified freely; redemption; propitiation (link ark); paresis, its only use, so God is just and justifier"}
@@ -38,8 +38,8 @@ outline:
   - {section: "Justified at Antioch", says: "Galatians 2:11-21: justification decides who eats with whom; works of the law, contested (traditional and New Perspective, both cases); 2:21"}
   - {section: "James beside Paul", says: "James 2:14-26 read beside Romans 4 from the text of each: Genesis 15 and Genesis 22 years apart, \"the Scripture was fulfilled\"; two questions, one Abraham (overview treats it briefly; this is the full treatment the backlog asks for)"}
   - {section: "What the verdict gives", says: "Romans 5:1-11: peace, access, hope, saved much more from wrath; no condemnation (link assurance)"}
-word_budget: 4425
-word_budget_reason: "raised from 4350 on 2026-12-22 for Luke 19:8, which the author approved; accepted by the author 2026-12-22: how men saw the tax collector (Luke 18:9; m. Tohorot 7:6; b. Bava Kamma 94b), and Luke 18:25-27 with Zacchaeus, added at the author's request"
+word_budget: 4825
+word_budget_reason: "raised from 4425 on 2026-12-22 for justification apart from works (Romans 4:4-5; Ephesians 2:8-10) and the heart that receives the gift with joy (Luke 16:15; 19:6; Psalm 51:17; Romans 10:10), at the author's request; raised from 4350 on 2026-12-22 for Luke 19:8, which the author approved; accepted by the author 2026-12-22: how men saw the tax collector (Luke 18:9; m. Tohorot 7:6; b. Bava Kamma 94b), and Luke 18:25-27 with Zacchaeus, added at the author's request"
 
 stages:
   scope: {done: true, note: "Saved series week five; backlog 4.6 is the brief; goes deeper than salvation/justified-sanctified-glorified and links it"}
@@ -49,6 +49,20 @@ stages:
   read: {done: true, note: "read-bible-study pass 2026-12-22 in a session that neither wrote nor reviewed it: one sub-heading added (Mercy or atonement: what he asked for), one paragraph split before the verdict of Luke 18:14, source lines re-wrapped; no sentence changed"}
 
 evidence:
+  - {id: lk16-15-esv, what: "justify yourselves, God knows your hearts", tool: study_verse, args: {book: Luke, chapter: 16, verse: 15, work_id: esv-study-bible}, expect_contains: "You are those who justify yourselves before men, but God knows your hearts", checked: 2026-12-22}
+  - {id: lk16-15-gk, what: "dikaioo of the Pharisees", tool: bible_verse, args: {book: Luke, chapter: 16, verse: 15, translation: sblgnt}, expect_contains: "δικαιοῦντες ἑαυτοὺς", checked: 2026-12-22}
+  - {id: ps51-17-esv, what: "contrite heart", tool: study_verse, args: {book: Ps, chapter: 51, verse: 17, work_id: esv-study-bible}, expect_contains: "a broken and contrite heart, O God, you will not despise", checked: 2026-12-22}
+  - {id: ps50-19-lxx, what: "humbled heart; exoudenoo", tool: bible_verse, args: {book: Ps, chapter: 50, verse: 19, translation: ebible-grcbrent}, expect_contains: "τεταπεινωμένην ὁ Θεὸς οὐκ ἐξουδενώσει", checked: 2026-12-22}
+  - {id: lk18-14-gk-hum, what: "tapeinoo in the closing words", tool: bible_verse, args: {book: Luke, chapter: 18, verse: 14, translation: sblgnt}, expect_contains: "ταπεινῶν ἑαυτὸν", checked: 2026-12-22}
+  - {id: rom10-10-esv, what: "with the heart", tool: study_verse, args: {book: Rom, chapter: 10, verse: 10, work_id: esv-study-bible}, expect_contains: "with the heart one believes and is justified", checked: 2026-12-22}
+  - {id: rom5-17-esv, what: "free gift", tool: study_verse, args: {book: Rom, chapter: 5, verse: 17, work_id: esv-study-bible}, expect_contains: "the free gift of righteousness", checked: 2026-12-22}
+  - {id: lk19-6-esv, what: "joyfully", tool: study_verse, args: {book: Luke, chapter: 19, verse: 6, work_id: esv-study-bible}, expect_contains: "received him joyfully", checked: 2026-12-22}
+  - {id: rom5-11-esv, what: "rejoice in God", tool: study_verse, args: {book: Rom, chapter: 5, verse: 11, work_id: esv-study-bible}, expect_contains: "we also rejoice in God through our Lord Jesus Christ", checked: 2026-12-22}
+  - {id: rom4-4-esv, what: "wages", tool: study_verse, args: {book: Rom, chapter: 4, verse: 4, work_id: esv-study-bible}, expect_contains: "to the one who works, his wages are not counted as a gift but as his due", checked: 2026-12-22}
+  - {id: rom4-5-esv-full, what: "does not work but believes", tool: study_verse, args: {book: Rom, chapter: 4, verse: 5, work_id: esv-study-bible}, expect_contains: "to the one who does not work but believes in him who justifies the ungodly, his faith is counted as righteousness", checked: 2026-12-22}
+  - {id: rom4-6-esv-w, what: "apart from works", tool: study_verse, args: {book: Rom, chapter: 4, verse: 6, work_id: esv-study-bible}, expect_contains: "counts righteousness apart from works", checked: 2026-12-22}
+  - {id: eph2-9-esv, what: "not of works", tool: study_verse, args: {book: Eph, chapter: 2, verse: 9, work_id: esv-study-bible}, expect_contains: "not a result of works, so that no one may boast", checked: 2026-12-22}
+  - {id: eph2-10-esv, what: "for good works", tool: study_verse, args: {book: Eph, chapter: 2, verse: 10, work_id: esv-study-bible}, expect_contains: "created in Christ Jesus for good works", checked: 2026-12-22}
   - {id: lk19-8-esv, what: "fourfold", tool: study_verse, args: {book: Luke, chapter: 19, verse: 8, work_id: esv-study-bible}, expect_contains: "if I have defrauded anyone of anything, I restore it fourfold", checked: 2026-12-22}
   - {id: lk19-9-esv2, what: "salvation today", tool: study_verse, args: {book: Luke, chapter: 19, verse: 9, work_id: esv-study-bible}, expect_contains: "Today salvation has come to this house", checked: 2026-12-22}
   - {id: lk19-10-esv, what: "the lost", tool: study_verse, args: {book: Luke, chapter: 19, verse: 10, work_id: esv-study-bible}, expect_contains: "the Son of Man came to seek and to save the lost", checked: 2026-12-22}
@@ -116,6 +130,7 @@ evidence:
   - {id: rom4-5-esv, what: "the one who does not work", tool: study_verse, args: {book: Rom, chapter: 4, verse: 5, work_id: esv-study-bible}, expect_contains: "the one who does not work but believes in him who justifies the ungodly", checked: 2026-12-22}
   - {id: phil3-9-sblgnt, what: "pistis Christou again", tool: bible_verse, args: {book: Phil, chapter: 3, verse: 9, translation: sblgnt}, expect_contains: "διὰ πίστεως Χριστοῦ", checked: 2026-12-22}
 open_questions:
+  - "2026-12-22: author: it was all about the heart, to accept God's gift with joy. Added The heart that receives the gift. Joy is Zacchaeus' (Luke 19:6) and the justified's (Romans 5:11); Luke gives the tax collector none in the temple, so the study does not. The Psalm 51:17 link (50:19 LXX) is stated as shared words, never as Luke's intended allusion."
   - "2026-12-22, decided by the author: use the biblical term over unclean. Thesis now says sinner (Luke 18:13; 19:7), lost (Luke 19:10) and beyond man's power to save (Luke 18:27); the Mishnah and Talmud stay in the body as later background. Luke 19:8 added: some read its present tenses as an existing habit; the study takes them as repentance, from verses 9-10 (today; the lost)."
   - "2026-12-22: thesis reworded at the author's request to say how men saw the tax collector. unclean: m. Tohorot 7:6; all but past repentance: b. Bava Kamma 94b (baraita). Both read on Sefaria API 2026-12-22; both later than the New Testament. Scripture gives contempt (Luke 18:9), sinners, prostitutes, Gentiles; it never calls tax collectors unclean."
   - "2026-12-22: at the author's request, Luke 18:13 worked from Scripture: Luke uses eleeson for pity (16:24; 17:13; 18:38-39); hilaskomai in the LXX is pardon (salach) or atonement (kipper). Body now says he asks God to deal with his sin; thesis wording 'ask God to be propitiated' still for the author."

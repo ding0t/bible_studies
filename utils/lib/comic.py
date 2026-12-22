@@ -235,6 +235,11 @@ FIGURES = {
                         "no detail of his dress or looks, so a cool grey-lilac tunic under a dark brown stole is a fixed "
                         "choice, kept apart from Paul's rust and charcoal so the two servants of 1 Corinthians 3:6 "
                         "never read as one man."),
+    "zacchaeus": dict(name="Zacchaeus", study="salvation/justified.md", robes=["#c98872"], mantle="stole",
+                      mantle_fill="#2f4a3a", hair="short", beard=True, belt=GOLD,
+                      why="\"A chief tax collector and was rich\" (Luke 19:2), so a gold belt; \"small in stature\" (Luke 19:3), "
+                          "so the comic file draws him at a smaller scale than anyone he stands beside. A terracotta-rose tunic "
+                          "and a dark green stole are a fixed choice, kept apart from every other tunic colour."),
 }
 CAST.update(FIGURES)
 
@@ -371,9 +376,10 @@ def _eye(kind, length=1.0):
     return ""
 
 
-def figure(who, x, y, s=1.0, face=1, pose="stand", stance="stand", holds=None, tone=0, eye=None, beam=1.0):
+def figure(who, x, y, s=1.0, face=1, pose="stand", stance="stand", holds=None, tone=0, eye=None, beam=1.0, bow=False):
     """One cast member. (x, y) is the feet; face 1 looks right, -1 left; tone picks a robe. `eye`
-    puts a beam or a speck in the eye (Matthew 7:3-5); `beam` scales the beam's length."""
+    puts a beam or a speck in the eye (Matthew 7:3-5); `beam` scales the beam's length. `bow` tips the
+    head forward, for one who "would not even lift up his eyes to heaven" (Luke 18:13)."""
     c = CAST[who]
     robe = c["robes"][tone % len(c["robes"])]
     edge = c.get("edge", "#2a2016")
@@ -457,6 +463,8 @@ def figure(who, x, y, s=1.0, face=1, pose="stand", stance="stand", holds=None, t
         top.append(f'<path d="M-13 -78 Q-6 -81 -2 -80 L19 -28 L12 -22 Q2 -44 -13 -70 Z" fill="{c["mantle_fill"]}" stroke="{edge}" stroke-width="0.8"/>'
                    f'<path d="M-6 -74 L12 -32" stroke="{FOLD}" stroke-width="1.2"/>')
     # Head.
+    if bow:
+        top.append('<g transform="rotate(24 1 -78)">')
     top.append(f'<rect x="-2" y="-82" width="7" height="6" fill="{skin}"/>')
     top.append(f'<circle cx="2" cy="-90" r="12" fill="{skin}" stroke="{edge}" stroke-width="0.8"/>')
     hair = HAIR_GREY if who == "authority" and tone % 3 == 2 else c.get("hair_color", HAIR)
@@ -518,6 +526,8 @@ def figure(who, x, y, s=1.0, face=1, pose="stand", stance="stand", holds=None, t
         top.append(f'<path d="M7 -84 Q10 -81 14 -85 Q14 -77 9 -74 Q5 -75 5 -80 Z" fill="{hair}"/>')
     if eye:
         top.append(_eye(eye, beam))
+    if bow:
+        top.append('</g>')
     # Near arm, then whatever the hand holds.
     near_elbow, near_hand = p["near"]
     top.append(_arm((7, -74), near_elbow, near_hand, robe, edge, skin))
@@ -2444,7 +2454,7 @@ def _stage(w, h, p, key):
             fs *= max(0.06, 1 - depth)
         face = -1 if e.get("face") == "left" else 1
         svg, head = figure(e["who"], fx, fy, fs, face, e.get("pose", "stand"), e.get("stance", "stand"),
-                           e.get("holds"), e.get("tone", 0), e.get("eye"), e.get("beam", 1.0))
+                           e.get("holds"), e.get("tone", 0), e.get("eye"), e.get("beam", 1.0), e.get("bow", False))
         if e.get("look"):
             svg = recolour(svg, e["look"])
         drawn.append((fy, svg, depth >= 0.35))

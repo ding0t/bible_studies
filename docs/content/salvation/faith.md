@@ -10,6 +10,7 @@ bible_references: ["2 Chronicles 20:1-22", "Genesis 15:6", "Exodus 17:12", "Isai
 date_created: 2026-09-29
 date_modified: 2026-12-22
 ai_provider_models:
+  - anthropic/claude-code
   - anthropic/claude-opus-5.5
 ---
 

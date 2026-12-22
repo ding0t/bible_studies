@@ -6,7 +6,7 @@ tags: ["luke", "romans", "galatians", "james", "zechariah", "jeremiah", "philipp
 questions: ["What does it mean to be justified?", "How can God declare a sinner righteous and still be just?", "Do Paul and James disagree about justification?"]
 draft: false
 primary_passage: "Romans 3:21-26"
-bible_references: ["Luke 18:9-14", "Leviticus 16:29-30", "Psalm 79:9", "Hebrews 2:17", "Romans 3:19-28", "Romans 1:16-17", "Romans 3:3", "Romans 4:1-25", "Psalm 32:1-2", "2 Corinthians 5:19-21", "Philippians 3:4-9", "Romans 5:1-11", "Romans 5:18-19", "Luke 12:14", "Titus 1:5", "Zechariah 3:1-9", "Isaiah 61:10", "Jeremiah 23:5-6", "Galatians 2:11-21", "James 2:14-26", "Genesis 15:5-6", "Genesis 16:16", "Genesis 21:5", "Genesis 22:1-18", "Hebrews 11:31", "Luke 7:35", "Romans 8:1", "Romans 8:33-34", "Isaiah 53:11", "Daniel 9:18-21", "Psalm 25:11", "Psalm 65:3", "Psalm 51:1", "2 Kings 5:18", "Luke 18:24-27", "Luke 18:35-39", "Luke 19:1-10", "Exodus 22:1", "Luke 5:29-32", "Luke 15:1-2", "Luke 23:11", "Acts 4:11", "Matthew 18:17", "Matthew 21:31-32", "Exodus 29:38-42"]
+bible_references: ["Luke 18:9-14", "Leviticus 16:29-30", "Psalm 79:9", "Hebrews 2:17", "Romans 3:19-28", "Romans 1:16-17", "Romans 3:3", "Romans 4:1-25", "Ephesians 2:8-10", "Psalm 32:1-2", "2 Corinthians 5:19-21", "Philippians 3:4-9", "Romans 5:1-11", "Romans 5:18-19", "Luke 12:14", "Titus 1:5", "Zechariah 3:1-9", "Isaiah 61:10", "Jeremiah 23:5-6", "Galatians 2:11-21", "James 2:14-26", "Genesis 15:5-6", "Genesis 16:16", "Genesis 21:5", "Genesis 22:1-18", "Hebrews 11:31", "Luke 7:35", "Romans 8:1", "Romans 8:33-34", "Isaiah 53:11", "Daniel 9:18-21", "Psalm 25:11", "Psalm 65:3", "Psalm 51:1", "Psalm 51:17", "Luke 16:14-15", "Romans 10:9-10", "2 Kings 5:18", "Luke 18:24-27", "Luke 18:35-39", "Luke 19:1-10", "Exodus 22:1", "Luke 5:29-32", "Luke 15:1-2", "Luke 23:11", "Acts 4:11", "Matthew 18:17", "Matthew 21:31-32", "Exodus 29:38-42"]
 date_created: 2026-12-22
 date_modified: 2026-12-22
 ai_provider_models:
@@ -32,9 +32,11 @@ The tax collector brought nothing but his sin and a plea. He went home with God'
 justified.
 
 **In one sentence:** God justifies the ungodly: for the sake of His Son's blood He declares
-righteous the sinner who trusts Him, counting Christ's righteousness as theirs, so the tax collector,
+righteous, apart from works, the sinner who trusts Him, counting Christ's righteousness as theirs, so the tax collector,
 despised by men as a sinner and lost beyond man's power to save, asked God to deal with his sin and
-went home justified, and so will you when you trust His Son (Luke 18:9-14, 27; 19:7, 10; Romans 3:24-26).
+went home justified, and so will you when you trust His Son (Luke 18:9-14, 27; 19:7, 10; Romans 3:24-26; 4:5-6).
+
+[![A one-minute comic in 5 panels. Panel 1 (Luke 18:9-10): Jesus telling a story to three men who stand with folded arms. Caption: "Jesus tells a story to people sure of their own righteousness." Jesus says: "Two men went up into the temple to pray, one a Pharisee and the other a tax collector." Panel 2 (Luke 18:11-13): a Pharisee praying in the temple court with his hands spread, and a tax collector far behind him with his head bowed. Caption: "The Pharisee lists his works." The Pharisee says: "God, I thank you that I am not like other men, extortioners, unjust, adulterers, or even like this tax collector." The Pharisee says: "I fast twice a week; I give tithes of all that I get." Panel 3 (Luke 18:13): the tax collector alone, his head bowed and his hand beating his breast. Caption: "Far off, the other man will not even lift his eyes." The tax collector says: "God, be merciful to me, a sinner!" Panel 4 (Luke 18:14): the tax collector walking home along a street, with lines of gold light converging on him. Caption: "Jesus gives God's verdict." Jesus says: "I tell you, this man went down to his house justified, rather than the other." Panel 5 (Luke 19:6-10): Jesus with Zacchaeus, a small man, inside his house. Caption: "Jericho. A chief tax collector receives Jesus with joy." Zacchaeus says: "And if I have defrauded anyone of anything, I restore it fourfold." Jesus says: "Today salvation has come to this house". The point: The Pharisee brought his works. The tax collector brought his sin, and God justified him, apart from works, for the sake of His Son's blood. Trust Jesus from the heart, and you too are justified. It is God's gift: receive it with joy (Luke 18:14; 19:6; Romans 3:24-25; 4:5; 10:10).](../assets/img/comics/justified.svg)](../assets/img/comics/justified.svg)
 
 ## Key Takeaways
 
@@ -75,9 +77,11 @@ went home justified, and so will you when you trust His Son (Luke 18:9-14, 27; 1
 
 ### Be Transformed
 
-- **Think.** God "justifies the ungodly" (Romans 4:5, ESV). Your standing before Him rests on
+- **Think.** You are justified by faith, apart from works: "to the one who does not work but believes in
+  him who justifies the ungodly, his faith is counted as righteousness" (Romans 4:5, ESV). Your standing before Him rests on
   Christ's blood (Romans 3:25), so it is as secure on your worst day as on your best.
-- **Attitude.** Pray as the tax collector prayed (Luke 18:13). Boasting "is excluded" (Romans 3:27,
+- **Attitude.** Pray as the tax collector prayed (Luke 18:13), and receive God's gift with joy, as Zacchaeus
+  received Jesus (Luke 19:6). Boasting "is excluded" (Romans 3:27,
   ESV): you have nothing to set beside Christ, and nothing to hold over another believer.
 - **Do.** Peter stopped eating with Gentile believers, and Paul said he was "not in step with the
   truth of the gospel" (Galatians 2:14, ESV). This week, share a meal with a believer you would
@@ -96,8 +100,8 @@ In Jesus' name. Amen.
 
 ## Study outline
 
-- [Two men at the temple](#two-men-at-the-temple). Luke 18:9-14: what men thought of the tax
-  collector, and his word for "be merciful".
+- [Two men at the temple](#two-men-at-the-temple). Luke 18:9-14: the Pharisee's works, what men thought of the tax
+  collector, his word for "be merciful", and the heart that receives God's gift.
 - [But now: Romans 3:21-26](#but-now-romans-321-26). How God declares sinners righteous and stays
   just.
 - [Counted righteous](#counted-righteous). Abraham before his circumcision, Paul's ledger, the one man's
@@ -126,6 +130,18 @@ commanded one day of fasting a year, the Day of Atonement, when Israel was to "a
 (Leviticus 16:29, ESV). He keeps two a week.
 
 He thanks God, and then he talks about himself. Nothing in the prayer asks God for anything.
+
+### Justified apart from works
+
+The Pharisee's list is the case for being justified by works, and Jesus says he went home without the
+verdict. Paul explains why. "Now to the one who works, his wages are not counted as a gift but as his due"
+(Romans 4:4, ESV). No one can send God a bill for righteousness. "And to the one who does not work but
+believes in him who justifies the ungodly, his faith is counted as righteousness" (Romans 4:5, ESV). The
+tax collector brought no works at all, and God justified him.
+
+Good works come after the verdict, as its fruit. You are saved by grace through faith, "not a result of
+works, so that no one may boast", and "created in Christ Jesus for good works" (Ephesians 2:8-10, ESV).
+[James beside Paul](#james-beside-paul) takes this further.
 
 ### What men thought of the tax collector
 
@@ -195,6 +211,23 @@ been declared righteous. Hebrews 2:17 and Romans 3:25 give the how, and both nam
 
 This shows that God declares righteous the person who comes to Him with nothing but a plea for
 mercy. That verdict is **justification**, and it is yours on the same terms.
+
+### The heart that receives the gift
+
+Both men prayed, and God looked at the heart. Jesus had already told the Pharisees, "You are those who
+justify yourselves before men, but God knows your hearts" (Luke 16:15, ESV). "Justify" there is δικαιόω, the
+verb of the tax collector's verdict.
+
+David names the heart God receives: "a broken and contrite heart, O God, you will not despise" (Psalm 51:17,
+ESV). The Greek Old Testament calls it a *humbled* heart, from ταπεινόω (*tapeinoō*, tah-pay-NOH-oh, G5013), the verb of
+Jesus' closing words, "the one who humbles himself will be exalted" (Luke 18:14, ESV). Its "despise" is a sister form
+of the verb for the hearers' contempt in Luke 18:9. Men counted the tax collector as nothing. God does not count
+a humbled heart as nothing.
+
+That heart brings empty hands. "With the heart one believes and is justified" (Romans 10:10, ESV), and
+righteousness is a "free gift" for "those who receive" it (Romans 5:17, ESV). Then comes joy. Zacchaeus
+"received him joyfully" (Luke 19:6, ESV), before he had repaid anyone. Everyone God justifies can say with Paul, "we
+also rejoice in God through our Lord Jesus Christ" (Romans 5:11, ESV).
 
 ## But now: Romans 3:21-26
 
@@ -550,7 +583,7 @@ reopen the case. You go down to your house justified.
   Sefaria. Both were written down after the New Testament, so they cannot date a view to Jesus' day.
 - **Septuagint** (Brenton's Greek text) — ἱλάσκομαι in all its uses, among them 2 Kings
   5:18, Psalms 25:11, 65:3 and 79:9 (24:11, 64:4 and 78:9 in the Greek numbering) and Daniel 9:19, where
-  the Greek is Theodotion's version; ἐλέησον at Psalm 51:1 (50:3).
+  the Greek is Theodotion's version; ἐλέησον at Psalm 51:1 (50:3); ταπεινόω and ἐξουδενόω at Psalm 51:17 (50:19).
 
 ### On this site
 

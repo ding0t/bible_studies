@@ -10,6 +10,7 @@ bible_references: ["Matthew 6:5-15", "Matthew 6:25-34", "John 1:12", "Galatians 
 date_created: 2026-07-22
 date_modified: 2026-12-22
 ai_provider_models:
+  - anthropic/claude-code
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
   - anthropic/claude-sonnet-5

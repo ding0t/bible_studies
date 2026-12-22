@@ -18,6 +18,7 @@ draft: false
 - [Assurance of Salvation](../../salvation/assurance-of-salvation.md) — 2:1-10
 - [Faith](../../salvation/faith.md) — 2:8-9
 - [Idolatry](../../sin/idolatry.md) — 2:1-3
+- [Justified](../../salvation/justified.md) — 2:8-10
 - [Partakers of the Divine Nature](../../christian-life/partakers-of-the-divine-nature.md) — 2:8-10
 - [Paul: Apostle to the Gentiles](../../biblical-figures/paul.md) — 2:12-13
 - [Prayer: Communion with God](../../christian-life/prayer-as-communion.md) — 2:21-22

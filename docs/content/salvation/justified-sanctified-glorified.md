@@ -10,6 +10,7 @@ bible_references: ["1 Corinthians 6:9-11", "Romans 8:28-34", "Romans 5:1-2", "Ro
 date_created: 2026-12-21
 date_modified: 2026-12-22
 ai_provider_models:
+  - anthropic/claude-code
   - anthropic/claude-opus-5.5
 ---
 

@@ -9,6 +9,7 @@ bible_references: ["Romans 1:28", "Romans 2:17-23", "Romans 6:13-19", "Proverbs 
 date_created: 2026-11-04
 date_modified: 2026-12-22
 ai_provider_models:
+  - anthropic/claude-code
   - anthropic/claude-opus-5.5
 ---
 

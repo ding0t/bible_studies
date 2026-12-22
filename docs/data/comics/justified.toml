@@ -1,0 +1,99 @@
+# One-minute comic for docs/content/salvation/justified.md.
+# Drawn by: python3 utils/build_comics.py justified
+# ESV wording verified against study-notes.db (esv-study-bible), 2026-12-22.
+#
+# The study in five beats: Jesus tells the story to people "who trusted in themselves that they were
+# righteous" (Luke 18:9); the Pharisee's prayer lists his works (18:11-12; Romans 4:4-6); the tax collector,
+# "standing far off", beats his breast (18:13); Jesus gives the verdict (18:14); and in Jericho the
+# same gift reaches a man whose name Luke gives, Zacchaeus (19:1-10).
+# Luke 18:9 does not say who the listeners were, so they are generic men and not Pharisees. The two
+# men of the parable are unnamed. The tax collector keeps one robe through panels 2 to 4.
+# His bowed head is "would not even lift up his eyes to heaven", his hand on his chest "beat his
+# breast" (18:13). In panel 4 he only walks: Luke records no word or gesture on the way home. The
+# gold lines there are the verdict, "justified". Zacchaeus is small because Luke 19:3 says so, and
+# the house is his (19:5-6). Luke 19:8 comes after Jesus has come in, so the gift comes first; "received
+# him joyfully" is 19:6. The temple panel gives the tax collector no joy, since Luke gives him none there.
+
+title = "Justified"
+subtitle = "Two men prayed. Which one went home right with God?"
+layout = [[270, 1], [340, 3, 2], [350, 1, 1]]
+note = "Luke does not name the listeners in panel 1, and the two men are figures in Jesus' story. Their dress is a fixed choice."
+point = "The Pharisee brought his works. The tax collector brought his sin, and God justified him, apart from works, for the sake of His Son's blood. Trust Jesus from the heart, and you too are justified. It is God's gift: receive it with joy (Luke 18:14; 19:6; Romans 3:24-25; 4:5; 10:10)."
+
+[[panel]]
+ref = "Luke 18:9-10"
+scene = "hills"
+sky = "day"
+caption = "Jesus tells a story to people sure of their own righteousness."
+caption_w = 250
+shows = "Jesus telling a story to three men who stand with folded arms"
+cast = [
+  { who = "jesus", x = 0.17, face = "right", pose = "open", tag = "Jesus" },
+  { who = "man", id = "listeners", name = "three listeners", n = 3, x = 0.66, x2 = 0.84, face = "left", pose = "fold", tone = 2, s = 0.9 },
+]
+say = [
+  { by = "jesus", text = "Two men went up into the temple to pray, one a Pharisee and the other a *tax collector*.", source = "esv", at = [0.43, 0.26], w = 230 },
+]
+
+[[panel]]
+ref = "Luke 18:11-13"
+scene = "temple"
+sky = "day"
+caption = "The Pharisee lists his works."
+caption_w = 230
+shows = "a Pharisee praying in the temple court with his hands spread, and a tax collector far behind him with his head bowed"
+cast = [
+  { who = "man", id = "tax", name = "the tax collector", x = 0.10, face = "right", pose = "heart", bow = true, tone = 0, s = 0.44, dy = -0.07 },
+  { who = "authority", id = "pharisee", name = "the Pharisee", x = 0.58, face = "right", pose = "open", tone = 0, s = 0.72 },
+]
+say = [
+  { by = "pharisee", text = "God, I thank you that I am not like other men, extortioners, unjust, adulterers, or even like *this tax collector*.", source = "esv", at = [0.30, 0.13], w = 235 },
+  { by = "pharisee", text = "I fast twice a week; I give tithes of all that I get.", source = "esv", at = [0.80, 0.13], w = 135 },
+]
+
+[[panel]]
+ref = "Luke 18:13"
+scene = "temple"
+sky = "day"
+caption = "Far off, the other man will not even lift his eyes."
+caption_w = 240
+shows = "the tax collector alone, his head bowed and his hand beating his breast"
+camera = { on = "tax", zoom = 1.5, at = [0.30, 0.68] }
+spotlight = "tax"
+cast = [
+  { who = "man", id = "tax", name = "the tax collector", x = 0.30, face = "right", pose = "heart", bow = true, tone = 0 },
+]
+say = [
+  { by = "tax", text = "God, be merciful to me, *a sinner!*", source = "esv", at = [0.66, 0.22], w = 165 },
+]
+
+[[panel]]
+ref = "Luke 18:14"
+scene = "street"
+sky = "dusk"
+caption = "Jesus gives God's verdict."
+caption_w = 220
+shows = "the tax collector walking home along a street, with lines of gold light converging on him"
+burst = { on = "tax", color = "gold" }
+cast = [
+  { who = "man", id = "tax", name = "the tax collector", x = 0.40, face = "right", stance = "walk", pose = "stand", tone = 0, s = 0.9 },
+]
+say = [
+  { by = "jesus", name = "Jesus", from = [1.05, 1.0], style = "text", text = "I tell you, this man went down to his house *justified*, rather than the other.", source = "esv", at = [0.60, 0.17], w = 220 },
+]
+
+[[panel]]
+ref = "Luke 19:6-10"
+scene = "room"
+sky = "day"
+caption = "Jericho. A chief tax collector receives Jesus with joy."
+caption_w = 230
+shows = "Jesus with Zacchaeus, a small man, inside his house"
+cast = [
+  { who = "zacchaeus", x = 0.22, face = "right", pose = "offer", s = 0.62, tag = "Zacchaeus" },
+  { who = "jesus", x = 0.72, face = "left", pose = "open", s = 0.8 },
+]
+say = [
+  { by = "zacchaeus", text = "And if I have defrauded anyone of anything, I restore it fourfold.", source = "esv", at = [0.25, 0.2], w = 155 },
+  { by = "jesus", text = "Today *salvation* has come to this house", source = "esv", at = [0.75, 0.2], w = 150 },
+]

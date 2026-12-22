@@ -9,6 +9,7 @@ bible_references: ["Genesis 1:2", "Job 33:4", "1 Samuel 16:13-14", "Isaiah 11:1-
 date_created: 2026-10-18
 date_modified: 2026-12-22
 ai_provider_models:
+  - anthropic/claude-code
   - anthropic/claude-opus-5.5
 ---
 

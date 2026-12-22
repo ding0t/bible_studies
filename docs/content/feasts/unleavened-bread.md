@@ -9,6 +9,7 @@ bible_references: ["Exodus 12:15-20", "Exodus 12:34", "Exodus 12:39", "Exodus 13
 date_created: 2026-10-02
 date_modified: 2026-12-22
 ai_provider_models:
+  - anthropic/claude-code
   - anthropic/claude-opus-5.5
 ---
 

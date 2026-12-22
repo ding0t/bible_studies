@@ -33,6 +33,7 @@ Each is reserved once, in `FIGURES` in `utils/lib/comic.py`, and drawn the same 
 | `abram` | Abram | Sage green tunic, plain pale head cloth with no band (so it never reads as the priest's), grey hair and full beard (past seventy-five, Genesis 12:4); Abraham from Genesis 17:5, so tag him with the name the passage uses | melchizedek-priesthood |
 | `zechariah` | Zechariah the priest, father of John the Baptist | The priest's white linen and blue-banded head cloth, since he is in the temple on duty (Luke 1:8-9): the one reserved figure in the generic priest's colours, because the dress is the office's. Grey hair and full beard ("I am an old man", Luke 1:18) | the-priestly-blessing |
 | `apollos` | Apollos | Cool grey-lilac tunic, dark brown stole, leather belt, short hair and beard (a fixed choice; Acts 18:24 gives only "a native of Alexandria" and "eloquent"), kept apart from Paul's rust so the two servants of 1 Corinthians 3:6 never read as one man | is-christ-divided |
+| `zacchaeus` | Zacchaeus | Terracotta-rose tunic, dark green stole, a gold belt since he "was rich" (Luke 19:2); draw him smaller than anyone beside him, "small in stature" (Luke 19:3) | justified |
 
 ## Generic roles
 
@@ -60,6 +61,8 @@ The roles anyone may fill, varied by `tone` so a crowd is not clones:
 - `pose`: stand, point, open, praise, raise, shout, hold, grope, beg, fold, turn, heart, look_up.
   `stance`: stand, walk, kneel, sit, lie (laid on the ground, head toward `face`). `face`: "left" or "right". Poses also include `run` and `offer` (an arm held out
   with something in the hand).
+- **`bow = true`** tips the head forward, for one who "would not even lift up his eyes to heaven"
+  (Luke 18:13); with `pose = "heart"` he beats his breast.
 - **`holds`** puts a prop in the near hand: `staff`, `scroll`, `stone`, `spear`, `jar`, `gift`,
   `loaf`, `lamp`, `yoke`, `robe` (a white robe held out, folded over the hand), `crown` (a gold
   victor's wreath, the στέφανος), `palm` (a palm branch, Revelation 7:9), `shofar` (a ram's-horn

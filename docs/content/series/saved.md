@@ -28,6 +28,7 @@ series:
 date_created: 2026-10-22
 date_modified: 2026-12-22
 ai_provider_models:
+  - anthropic/claude-code
   - anthropic/claude-opus-5.5
 ---
 
