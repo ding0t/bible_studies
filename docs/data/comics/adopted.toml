@@ -15,6 +15,9 @@
 title = "Adopted"
 subtitle = "How a slave comes to call God “Father”"
 layout = [[300, 1], [330, 1, 1], [330, 1, 1]]
+phone = true
+share = { panel = 4 }
+phone_layout = [[430, 1], [330, 1], [330, 1], [330, 1], [330, 1]]
 note = "The man and the woman stand for Paul’s readers, Jew and Gentile. The yoke is his picture of slavery (Galatians 5:1)."
 point = "God the Father sent His Son to buy you out of slavery, and the Spirit of His Son to teach you His own word for His Father. Trust Jesus, and you are God’s child and His heir: come to Him and call Him “Father” (Galatians 3:26; 4:4-7; Romans 8:15)."
 
@@ -38,6 +41,21 @@ cast = [
 say = [
   { by = "paul", name = "Paul", from = [0.4, -0.1], style = "text", text = "Formerly, when you did not know God, you were *enslaved* to those that by nature are not gods.", source = "esv", at = [0.50, 0.10], w = 185 },
   { by = "paul", name = "Paul", from = [0.9, -0.1], style = "text", text = "we were held *captive* under the law", source = "esv", at = [0.84, 0.12], w = 150 },
+]
+[panel.phone]
+props = [
+  { x = 0.11, s = 0.48 },
+  { x = 0.885, s = 0.4 },
+  { x = 0.405, y = 0.735, s = 0.6 },
+  { x = 0.665, y = 0.735, s = 0.6 },
+]
+cast = [
+  { x = 0.41, s = 0.64 },
+  { x = 0.66, s = 0.64 },
+]
+say = [
+  { at = [0.28, 0.20], w = 180 },
+  { at = [0.78, 0.26], w = 125 },
 ]
 
 [[panel]]

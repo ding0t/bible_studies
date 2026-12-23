@@ -8,6 +8,7 @@
     python3 utils/build_comics.py --verify             # every source = "esv" bubble against the ESV text
 
 A comic with `phone = true` also gets <slug>-phone.svg, one panel per row (render_phone).
+One with `share = { panel = 4 }` gets a link-preview picture from utils/comic_share.py.
 
 A comic file names a layout, then lists its panels: a scene, a sky, the cast with their poses, the
 caption and the speech bubbles, and the verses the panel draws on. The drawing is all in

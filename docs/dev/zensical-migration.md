@@ -91,6 +91,7 @@ does not run it, so a preview lacks its output until the Module API arrives.
 | `youth.py` | A youth page from `docs/data/youth/<slug>.toml` | **Macro** on each youth page |
 | `series.py` | The weeks on a series page; "Week 2 of 7" on each study in a series | **Macro** on the series pages; the per-study line **after the build** |
 | `section_plates.py` | A strip of plates and comics on each section's landing page | **Macro** on the eleven landing pages |
+| `comics.py` | A comic's phone version, and its share picture as the page's link preview | **After the build** (the embed and the `og:image` tags) |
 | `videos.py` | The comic's video under the comic | **Macro** beside the comic embed, or **after the build** |
 | `new_pages.py` | "New" on a page and in the sidebar for 30 days | **Native** `status: new` in frontmatter, written and cleared by a dated script (a source edit, unlike the hook), or **after the build** |
 | `study_sheet.py`, `study_checks.py` | The group sheet and the checks panel on every study | **After the build** (they already work on the finished HTML) |

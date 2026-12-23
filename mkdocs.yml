@@ -80,6 +80,9 @@ hooks:
   # llms.txt, a markdown copy of every page, and the FAQ's list of questions the studies answer,
   # for AI assistants a reader points at the site. See hooks/llms.py.
   - hooks/llms.py
+  # A comic's phone version, and the comic as the picture of a shared link. Last, after videos.py
+  # and llms.py. See hooks/comics.py.
+  - hooks/comics.py
 
 # The tooltip on the icon hooks/new_pages.py puts beside a new page in the navigation.
 extra:

@@ -12,7 +12,8 @@
   {#- Link previews. A study pasted into a message or a post shows its title, its description and
       a picture, where before it showed a bare URL. The picture is the site's banner,
       assets/img/og-the-way.png (1200 x 630, drawn from about/the-way.svg, since messaging apps
-      do not render SVG); a page can name its own with `image:` in its frontmatter. -#}
+      do not render SVG); a page can name its own with `image:` in its frontmatter, and a study whose comic has a
+      share picture gets that, with `image_alt` (hooks/comics.py; both are 1200 x 630). -#}
   {#- The 404 page has no metadata under Zensical, and an undefined value there stops its build. -#}
   {%- if page and page.meta is defined %}
   {%- set og_title = page.meta.title or (page.title if page.title is defined else none) or config.site_name %}
@@ -24,10 +25,10 @@
   <meta property="og:description" content="{{ og_description | e }}">
   <meta property="og:url" content="{{ page.canonical_url }}">
   <meta property="og:image" content="{{ og_image }}">
-  {%- if not page.meta.image %}
+  {%- if not page.meta.image or page.meta.image_alt %}
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="The Way: one road through Scripture, from Isaiah 30:21 to John 14:6 and Acts 9:2">
+  <meta property="og:image:alt" content="{{ (page.meta.image_alt or 'The Way: one road through Scripture, from Isaiah 30:21 to John 14:6 and Acts 9:2') | e }}">
   {%- endif %}
   <meta property="og:locale" content="en_AU">
   <meta name="twitter:card" content="summary_large_image">

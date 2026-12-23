@@ -153,6 +153,9 @@ short. `AGENTS.md` keeps the rules that break things if forgotten.
   six panels. A comic is data, `docs/data/comics/<slug>.toml`, drawn by `utils/build_comics.py` from
   the reusable cast, poses, scenes and layouts in `utils/lib/comic.py`; every bubble is the ESV's
   wording or marked "condensed" from the verses its panel names.
+- **A comic fits the screen, and stands for its study in a shared link** (`hooks/comics.py`): the page
+  shows `<slug>-phone.svg` on a narrow screen, and `<slug>-share.png` (`utils/comic_share.py`) is its
+  `og:image`. Each appears only where the file has been drawn.
 - **Comic videos** (`.claude/skills/comic-video/SKILL.md`) animate a comic into a voiced video for a
   room. The script, `docs/data/videos/<slug>.toml`, orders the story as an argument and gives each
   bubble its BSB wording; `utils/build_video.py` draws each panel as layers by wrapping the comic

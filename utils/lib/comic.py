@@ -2794,10 +2794,24 @@ def credit(h):
     return text(W - 24, h - 22, "A one-minute comic · the-way.lewy.au", 11, "end", fill=MUTED, italic=True)
 
 
+def phone_panel(p):
+    """A panel with its [panel.phone] overrides laid over it. Entries in `cast`, `props` and `say` are
+    matched by position and change only the keys they name, so a bubble's words are written once."""
+    over = p.get("phone", {})
+    out = dict(p, **{k: v for k, v in over.items() if k not in ("cast", "props", "say")})
+    for key in ("cast", "props", "say"):
+        for i, change in enumerate(over.get(key, [])):
+            if {"text", "source", "by"} & change.keys():
+                raise SystemExit(f"{key} {i + 1}: a phone override moves a bubble; its words stay as written")
+            out[key] = [dict(e, **change) if j == i else e for j, e in enumerate(out[key])]
+    return out
+
+
 def render_phone(comic):
     """The comic one panel per row at PHONE_W, each row as tall as its row in the wide layout. A
-    comic asks for it with `phone = true`; `phone_layout` overrides the stacking. Only panels drawn
-    for a two-column row fit unchanged: a full-width panel's bubbles are placed for 660px."""
+    comic asks for it with `phone = true`; `phone_layout` overrides the stacking. Panels drawn for a
+    two-column row fit unchanged; a full-width panel's bubbles are placed for 660px, so it takes a
+    taller row in `phone_layout` and a [panel.phone] table (phone_panel)."""
     global W
     layout = comic.get("layout", "setting-exchange-reveal")
     rows = LAYOUTS[layout] if isinstance(layout, str) else layout
@@ -2805,9 +2819,43 @@ def render_phone(comic):
     wide = W
     W = larkin.W = PHONE_W
     try:
-        return render(dict(comic, layout=stacked))
+        return render(dict(comic, layout=stacked, panel=[phone_panel(p) for p in comic["panel"]]))
     finally:
         W = larkin.W = wide
+
+
+def render_share(comic):
+    """The 1200 x 630 link preview (utils/comic_share.py): the panel `share` names, beside the title
+    and subtitle. A full-width panel is drawn as its phone version, so it needs [panel.phone]."""
+    layout = comic.get("layout", "setting-exchange-reveal")
+    rows = LAYOUTS[layout] if isinstance(layout, str) else layout
+    n = comic["share"]["panel"] - 1
+    stacked = comic.get("phone_layout") or [[row[0], 1] for row in rows for _ in row[1:]]
+    pw, ph = PHONE_W - 2 * MARGIN, stacked[n][0]
+    k = min(570 / ph, 600 / pw)
+    x0, right = 30, 1170
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" font-family="{larkin.SERIF}">',
+           f'<rect width="1200" height="630" fill="{PAPER}"/>', DEFS,
+           f'<g transform="translate({x0} {(630 - ph * k) / 2:.1f}) scale({k:.4f})">']
+    out += draw_panel(0, (0, 0, pw, ph), dict(phone_panel(comic["panel"][n]), _no_number=True, _num=n + 1,
+                                              _letter=14.5, _caption=14))
+    out.append("</g>")
+    left = x0 + pw * k + 30
+    cx, room = (left + right) / 2, right - left
+    title = fit(comic["title"].upper(), room * 0.8, 54)[0]
+    sub = fit(comic.get("subtitle", ""), room, 31)[0]
+    y = 335 - (len(title) * 62 + 34 + len(sub) * 42) / 2
+    for r in title:
+        out.append(text(cx, y, r, 54, "middle", "bold", spacing="3"))
+        y += 62
+    out += [f'<path d="M{cx - 150} {y - 24} H{cx + 150}" stroke="{INK}" stroke-width="1.5"/>',
+            f'<circle cx="{cx}" cy="{y - 24}" r="5" fill="{INK}"/>']
+    y += 34
+    for r in sub:
+        out.append(text(cx, y, r, 31, "middle", fill=MUTED, italic=True))
+        y += 42
+    out += [text(cx, 590, "the-way.lewy.au", 24, "middle", "bold", fill=RED), "</svg>"]
+    return "\n".join(out)
 
 
 def render(comic):

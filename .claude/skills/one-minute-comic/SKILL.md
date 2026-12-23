@@ -163,6 +163,17 @@ no speaker's head is covered, the reference tag is readable. Keep a `note` to tw
 belongs to the system (a wrap that orphans a word, a pose that reads wrong) goes in `comic.py`; then
 `python3 utils/build_comics.py` with no slug rebuilds every comic.
 
+## 4a. The phone version and the share picture
+
+- **`phone = true`** also draws `<slug>-phone.svg`, one panel per row. A panel drawn for a two-column
+  row fits as it is. A full-width panel needs a taller row (`phone_layout = [[430, 1], [330, 1], …]`,
+  one row per panel) and a `[panel.phone]` table straight after it, whose `props`, `cast` and `say`
+  entries move and scale the panel's own by position. It cannot change a bubble's words. Specimen:
+  `adopted`, panel 1. In a comic that compares two columns, check that stacking keeps the comparison.
+- **`share = { panel = 4 }`** names the panel a shared link shows beside the title: the one that tells
+  the point at a glance. Draw it with
+  `uv run --with playwright python utils/comic_share.py <slug>`, and again whenever that panel changes.
+
 ## 5. Embed it
 
 Directly after the study's `**In one sentence:**` paragraph (or its opening paragraph):
@@ -173,5 +184,6 @@ Directly after the study's `**In one sentence:**` paragraph (or its opening para
 
 Replace any `[` or `]` in the alt text with parentheses. Run
 `python3 utils/refresh_frontmatter_provenance.py` and `cd app && npm run validate`, and commit the
-TOML, the SVG and the study together. To extend the system itself, see
+TOML, the SVGs, the PNG and the study together. The embed names only the wide comic:
+`hooks/comics.py` adds the phone version and the share picture where they exist. To extend the system itself, see
 [cast.md](cast.md#extending-the-system).
