@@ -10,6 +10,7 @@ bible_references: ["Ezekiel 8:1-18", "Ezekiel 6:9", "Ezekiel 11:13", "Ezekiel 11
 date_created: 2026-10-21
 date_modified: 2026-12-24
 ai_provider_models:
+  - anthropic/claude-code
   - anthropic/claude-opus-5.5
 ---
 

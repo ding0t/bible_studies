@@ -251,6 +251,12 @@ FIGURES = {
                       why="\"A chief tax collector and was rich\" (Luke 19:2), so a gold belt; \"small in stature\" (Luke 19:3), "
                           "so the comic file draws him at a smaller scale than anyone he stands beside. A terracotta-rose tunic "
                           "and a dark green stole are a fixed choice, kept apart from every other tunic colour."),
+    "isaiah": dict(name="Isaiah", study="salvation/made-holy.md", robes=["#8fbab4"], mantle="stole",
+                   mantle_fill="#4a3f38", hair="short", beard=True, belt="#6b5d49",
+                   why="Isaiah the son of Amoz (Isaiah 1:1). He wore sackcloth at his waist (Isaiah 20:2), so a coarse "
+                       "goat-hair belt. He saw the Lord in the year Uzziah died and prophesied on into Hezekiah's reign "
+                       "(Isaiah 1:1; 6:1), so he is drawn dark-haired, a younger man. A pale sea-green tunic and a dark umber "
+                       "stole are a fixed choice, kept apart from every other tunic colour."),
 }
 CAST.update(FIGURES)
 
@@ -653,6 +659,33 @@ def scene_temple(w, h, sky, gid):
     return out
 
 
+def scene_sanctuary(w, h, sky, gid):
+    """Inside Solomon's temple, as Isaiah saw it filled with smoke (Isaiah 6:1, 4): walls of carved cedar
+    overlaid with gold, palm trees between the panels, a gold floor (1 Kings 6:18, 21-22, 29-30)."""
+    gy = h * GROUND_AT - 26
+    out = [f'<rect width="{w}" height="{h}" fill="#7c5a2f"/>']
+    n = max(3, round(w / 92))
+    pw = w / n
+    for i in range(n):
+        x = i * pw
+        out.append(f'<rect x="{x + 5:.1f}" y="-4" width="{pw - 10:.1f}" height="{gy - 6:.1f}" fill="#96703a" stroke="#5f4422" stroke-width="1.4"/>'
+                   f'<rect x="{x + 11:.1f}" y="-4" width="{pw - 22:.1f}" height="{gy - 14:.1f}" fill="none" stroke="#c39a4e" stroke-width="1" opacity="0.7"/>')
+        cx, cy = x + pw / 2, gy - 20
+        out.append(f'<g stroke="#c9a257" fill="none" stroke-linecap="round" opacity="0.75"><path d="M{cx:.1f} {cy:.1f} V{cy - 62:.1f}" stroke-width="4"/>'
+                   + "".join(f'<path d="M{cx:.1f} {cy - 62:.1f} q{d * 0.6:.1f} {-16 + abs(d) * 0.2:.1f} {d} {-8 + abs(d) * 0.75:.1f}" stroke-width="2.4"/>'
+                             for d in (-26, -17, -7, 7, 17, 26)) + '</g>')
+    out.append(f'<rect x="0" y="{gy:.1f}" width="{w}" height="{h - gy:.1f}" fill="#a67f3f"/>'
+               f'<path d="M0 {gy:.1f} H{w}" stroke="#5f4422" stroke-width="2"/>')
+    for i in range(-2, n + 3):
+        out.append(f'<path d="M{w / 2 + (i - n / 2) * pw * 0.8:.1f} {gy:.1f} L{w / 2 + (i - n / 2) * pw * 1.6:.1f} {h}" stroke="#7c5a2f" stroke-width="1" opacity="0.6"/>')
+    # The smoke that filled the house (6:4): soft banks, thickest at the top.
+    out.append(f'<defs><radialGradient id="{gid}s"><stop offset="0" stop-color="#efe6d6" stop-opacity="0.62"/>'
+               '<stop offset="1" stop-color="#efe6d6" stop-opacity="0"/></radialGradient></defs>')
+    for k in range(9):
+        out.append(f'<ellipse cx="{w * ((k * 0.37) % 1):.1f}" cy="{h * (0.02 + 0.17 * (k % 4)):.1f}" rx="{120 + 22 * (k % 3)}" ry="{38 + 8 * (k % 2)}" fill="url(#{gid}s)"/>')
+    return out
+
+
 def scene_synagogue(w, h, sky, gid):
     """A street with a synagogue, its door dark (John 9:22, 34)."""
     out = _sky(w, h, sky, gid)
@@ -1050,6 +1083,78 @@ def prop_throne(x, y, s):
             '<path d="M-52 -36 V-82 H-40 M52 -36 V-82 H40" fill="none" stroke="#a9a090" stroke-width="5" stroke-linecap="round"/>'
             '<ellipse cx="0" cy="-84" rx="30" ry="46" fill="#ffffff" opacity="0.95"/>'
             '<ellipse cx="0" cy="-84" rx="18" ry="30" fill="#fffbe6"/></g>')
+
+
+def prop_high_throne(x, y, s):
+    """The throne of Isaiah 6:1, "high and lifted up; and the train of his robe filled the temple". Isaiah
+    gives the throne and the robe's train and describes no form, so the Lord is drawn as light, the train
+    flowing from the light down the steps and across the floor. John says whose glory it was (John 12:41)."""
+    steps = "".join(f'<rect x="{-96 + 13 * k}" y="{-18 * (k + 1)}" width="{192 - 26 * k}" height="18" fill="{"#f2efe8" if k % 2 else "#e9e3d5"}" '
+                    'stroke="#a9a090" stroke-width="1"/>' for k in range(4))
+    folds = "".join(f'<path d="M{a * 0.16:.1f} -118 C{a * 0.22:.1f} -70 {a * 0.5:.1f} -34 {a} {8 - abs(a) * 0.02:.1f}" fill="none" stroke="#d3bf92" stroke-width="1.4" opacity="0.8"/>'
+                    for a in (-190, -140, -92, -50, -16, 16, 50, 92, 140, 190))
+    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})">'
+            '<ellipse cx="0" cy="-150" rx="190" ry="165" fill="url(#comic-white)"/>' + steps +
+            '<path d="M-42 -72 V-206 Q0 -236 42 -206 V-72 Z" fill="#fbfaf6" stroke="#a9a090" stroke-width="1.4"/>'
+            '<path d="M-54 -72 V-122 H-42 M54 -72 V-122 H42" fill="none" stroke="#a9a090" stroke-width="5" stroke-linecap="round"/>'
+            '<path d="M-26 -122 C-34 -72 -110 -34 -224 2 Q-240 14 -206 16 Q-150 10 -100 18 Q-40 8 0 18 Q48 8 104 18 Q154 10 208 16 Q240 14 224 2 '
+            'C110 -34 34 -72 26 -122 Z" fill="#fdf8ea" stroke="#c9b07a" stroke-width="1.3"/>' + folds +
+            '<ellipse cx="0" cy="-138" rx="36" ry="56" fill="#ffffff" opacity="0.96"/>'
+            '<ellipse cx="0" cy="-138" rx="22" ry="38" fill="#fffbe6"/></g>')
+
+
+SERAPH = "#f7dca0"
+SERAPH_PALE = "#fdf0cf"
+SERAPH_EDGE = "#a9682a"
+
+
+def _wing(x, y, angle, length, width, fill=SERAPH, bend=1):
+    """One long feathered wing from its root at (x, y), pointing along `angle` degrees (0 is right)."""
+    ln, wd = length, width * bend
+    barbs = "".join(f'<path d="M{ln * f:.1f} {-wd * 0.32:.1f} Q{ln * (f + 0.12):.1f} {wd * 0.1:.1f} {ln * (f + 0.13):.1f} {wd * (0.62 - f * 0.3):.1f}" '
+                    f'fill="none" stroke="{SERAPH_EDGE}" stroke-width="0.8" opacity="0.7"/>' for f in (0.2, 0.36, 0.52, 0.68))
+    return (f'<g transform="translate({x} {y}) rotate({angle})">'
+            f'<path d="M0 0 Q{ln * 0.3:.1f} {-wd * 0.75:.1f} {ln} {-wd * 0.1:.1f} Q{ln * 0.93:.1f} {wd * 0.28:.1f} {ln * 0.82:.1f} {wd * 0.3:.1f} '
+            f'Q{ln * 0.74:.1f} {wd * 0.55:.1f} {ln * 0.62:.1f} {wd * 0.5:.1f} Q{ln * 0.52:.1f} {wd * 0.74:.1f} {ln * 0.4:.1f} {wd * 0.62:.1f} '
+            f'Q{ln * 0.22:.1f} {wd * 0.72:.1f} 0 0 Z" fill="{fill}" stroke="{SERAPH_EDGE}" stroke-width="1"/>{barbs}</g>')
+
+
+def prop_seraph(x, y, s, coal=False):
+    """A seraph (שָׂרָף, Isaiah 6:2): six wings, "with two he covered his face, and with two he covered his
+    feet, and with two he flew". The wings hide the rest, so nothing else is drawn. Facing right, about
+    150 units tall. coal=True puts out the hand of 6:6-7 with the burning coal in it."""
+    hand = ""
+    if coal:
+        hand = (_arm((6, -92), (30, -84), (54, -88), SERAPH_PALE, SERAPH_EDGE, "#e9b98a")
+                + '<circle cx="60" cy="-91" r="15" fill="url(#comic-fire)"/>'
+                '<path d="M54 -91 L57 -97 L64 -97 L67 -91 L63 -86 L56 -86 Z" fill="#d8401f" stroke="#5e1d10" stroke-width="1"/>'
+                '<path d="M57 -92 L60 -95 L64 -92 L61 -88 Z" fill="#f8b13c"/>')
+    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})">'
+            '<ellipse cx="0" cy="-80" rx="80" ry="92" fill="url(#comic-fire)" opacity="0.55"/>'
+            + _wing(-5, -98, -142, 92, 30, SERAPH, -1) + _wing(5, -98, -38, 92, 30)
+            + f'<path d="M-12 -104 Q-18 -60 -13 -12 H13 Q18 -60 12 -104 Q0 -112 -12 -104 Z" fill="{SERAPH_PALE}" stroke="{SERAPH_EDGE}" stroke-width="1"/>'
+            f'<circle cx="0" cy="-117" r="12" fill="{SERAPH_PALE}" stroke="{SERAPH_EDGE}" stroke-width="1"/>'
+            + _wing(-7, -78, 80, 80, 21, SERAPH, -1) + _wing(7, -78, 100, 80, 21) + hand
+            + _wing(-12, -92, -66, 46, 19, SERAPH, -1) + _wing(12, -92, -114, 46, 19) + '</g>')
+
+
+def prop_seraph_coal(x, y, s):
+    """The seraph who flew to Isaiah "having in his hand a burning coal" (Isaiah 6:6)."""
+    return prop_seraph(x, y, s, coal=True)
+
+
+def prop_altar(x, y, s):
+    """The altar the coal came from (Isaiah 6:6), its coals burning and the tongs laid across it. Isaiah
+    does not say which altar, so it is a plain horned block (Exodus 27:2; 30:2)."""
+    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})">'
+            '<ellipse cx="0" cy="-70" rx="52" ry="38" fill="url(#comic-fire)"/>'
+            f'<rect x="-30" y="-52" width="60" height="52" fill="#c9a04e" stroke="#6b4a1e" stroke-width="1.4"/>'
+            f'<path d="M-36 -52 V-64 L-28 -58 H28 L36 -64 V-52 Z" fill="#ddb865" stroke="#6b4a1e" stroke-width="1.4"/>'
+            '<path d="M-24 -40 H24 V-10 H-24 Z" fill="none" stroke="#8a6428" stroke-width="1.2"/>'
+            + "".join(f'<ellipse cx="{cx}" cy="{cy}" rx="6.5" ry="4.5" fill="{c}" stroke="#5e1d10" stroke-width="0.8"/>'
+                      for cx, cy, c in ((-18, -60, "#c9351c"), (-7, -62, "#e8662a"), (5, -61, "#c9351c"), (16, -60, "#e8662a"), (-1, -67, "#f0903a"), (10, -66, "#d8401f")))
+            + '<path d="M-14 -70 q-5 -12 2 -20 q3 9 7 5 q2 -12 9 -18 q0 13 7 17 q4 8 -2 16 z" fill="#f2a53c" opacity="0.85"/>'
+            '<path d="M22 -56 L52 -48 M22 -59 L52 -54" stroke="#4a4038" stroke-width="2.2" stroke-linecap="round"/></g>')
 
 
 def prop_seat(x, y, s):
@@ -1969,7 +2074,8 @@ PROPS = {"prison": prop_prison, "beam": prop_beam, "fruit_tree": prop_fruit_tree
          "sprout": prop_sprout, "hoard": prop_hoard, "water": prop_water, "colt": prop_colt, "white_horse": prop_white_horse, "diadems": prop_diadems,
          "seed": prop_seed, "herbs": prop_herbs, "nesting_tree": prop_nesting_tree, "trough": prop_trough,
          "trough_risen": prop_trough_risen, "cedar": prop_cedar, "wheat": prop_wheat, "weeds": prop_weeds,
-         "felled_tree": prop_felled_tree, "leavened_loaf": prop_leavened_loaf, "pig": prop_pig, "house": prop_house}
+         "felled_tree": prop_felled_tree, "leavened_loaf": prop_leavened_loaf, "pig": prop_pig, "house": prop_house,
+         "high_throne": prop_high_throne, "seraph": prop_seraph, "seraph_coal": prop_seraph_coal, "altar": prop_altar}
 
 
 SCENES = {
@@ -1990,6 +2096,7 @@ SCENES = {
     "vista": scene_vista,
     "cave": scene_cave,
     "eden": scene_eden,
+    "sanctuary": scene_sanctuary,
 }
 
 
@@ -2765,7 +2872,7 @@ def draw_panel(i, box, p):
         tone = b.get("tone", "day")
         fill, ink, extra = {"night": ("#26304a", PAPER, ""), "day": (GOLD, INK, ""),
                             "muted": (PAPER, MUTED, ' stroke-dasharray="4 3"')}[tone]
-        bw_ = len(b["text"]) * 7.4 + 18
+        bw_ = b.get("w", len(b["text"]) * 7.4 + 18)
         out.append(f'<rect x="8" y="{h - 30:.1f}" width="{bw_:.1f}" height="22" rx="11" fill="{fill}" stroke="{INK}" stroke-width="1.2"{extra}/>')
         out.append(text(8 + bw_ / 2, h - 14.5, b["text"].upper(), 11.5, "middle", "bold", fill=ink, spacing="1"))
         badge_right = 8 + bw_
@@ -2831,7 +2938,7 @@ def describe(comic):
         if p.get("aside"):
             bits.append(f'Note: "{p["aside"]}"')
         if p.get("badge"):
-            bits.append(f'Counted: {p["badge"]["text"]}')
+            bits.append(f'{"Labelled" if p["badge"].get("label") else "Counted"}: {p["badge"]["text"]}')
         if p.get("kind") == "tally":
             bits.append("The count: " + ", ".join(m["label"].replace("\n", " ") for m in p["marks"] if not m.get("sunset")))
             if p.get("caption"):

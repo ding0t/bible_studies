@@ -1,0 +1,155 @@
+# One-minute comic for docs/content/salvation/made-holy.md.
+# Drawn by: python3 utils/build_comics.py made-holy
+# ESV wording verified against study-notes.db (esv-study-bible), 2026-12-24.
+#
+# The study in six beats. Isaiah 6 gives the shape of a holy life: he sees God's holiness (6:1-5), is
+# cleansed from the altar (6:6-7) and gives himself to God (6:8). Then the study's two meanings, each on
+# its own badge: what is now (Hebrews 10:10) and what is being done (Colossians 3:12; Romans 8:13), and
+# the finish when Jesus comes (1 Thessalonians 5:23-24).
+# What Isaiah gives and the drawing follows: the throne high and lifted up and the robe's train (6:1);
+# seraphim above, each with six wings, two over the face, two over the feet, two to fly (6:2); the smoke
+# (6:4); the coal in the seraph's hand, the tongs and the altar (6:6). The Lord is drawn as light. The
+# robe's colour, the altar's shape and the seraphim's colour are choices.
+# Isaiah's sackcloth belt is from Isaiah 20:2. The cloud Jesus comes in is 1 Thessalonians 4:17 and Acts 1:9-11.
+# The same man and woman stand in panels 4, 5 and 6. Kindness to a poor man in panel 5 is Colossians
+# 3:12's "compassionate hearts, kindness" and Leviticus 19:10's field edge left for the poor.
+# The Spirit is not drawn: His work is in the caption of panel 5.
+
+title = "Made Holy"
+subtitle = "What is now, and what is being done"
+layout = [[390, 1], [350, 6, 5], [340, 1, 1], [330, 1]]
+phone = true
+share = { panel = 2 }
+phone_layout = [[480, 1], [350, 1], [340, 1], [350, 1], [350, 1], [360, 1]]
+note = "Isaiah describes the throne, the robe, the wings and the coal. He does not describe the Lord’s form, so the Lord is drawn as light."
+point = "In Christ you are holy now, set apart once for all by the offering of God’s Son. His Spirit is making you holy day by day, and when Jesus comes God will finish what He began (Hebrews 10:10; Romans 8:13; 1 Thessalonians 5:23-24)."
+
+[[panel]]
+ref = "Isaiah 6:1-5"
+scene = "sanctuary"
+caption = "In the year King Uzziah dies, Isaiah sees the Lord on His throne."
+caption_w = 235
+shows = "the temple full of smoke, a high throne filled with light, a robe’s train flowing down its steps across the floor, a seraph on each side above with its face and feet covered by its wings, and Isaiah small and bowed below"
+props = [
+  { what = "high_throne", x = 0.635, y = 0.90, s = 0.84 },
+  { what = "seraph", x = 0.445, y = 0.53, s = 0.66 },
+  { what = "seraph", x = 0.825, y = 0.53, s = 0.66, face = "left" },
+]
+cast = [
+  { who = "isaiah", x = 0.12, face = "right", pose = "fold", bow = true, s = 0.66, tag = "Isaiah" },
+]
+say = [
+  { by = "seraph", name = "a seraph", from = [0.83, 0.27], style = "voice", text = "*Holy, holy, holy* is the LORD of hosts; the whole earth is full of his glory!", source = "esv", at = [0.845, 0.57], w = 180 },
+  { by = "isaiah", text = "Woe is me! For I am lost; for I am a man of *unclean lips*", source = "esv", at = [0.15, 0.42], w = 185 },
+]
+[panel.phone]
+props = [
+  { x = 0.50, y = 0.72, s = 0.46 },
+  { x = 0.16, y = 0.47, s = 0.36 },
+  { x = 0.84, y = 0.47, s = 0.36 },
+]
+cast = [
+  { x = 0.13, s = 0.46 },
+]
+say = [
+  { from = [0.84, 0.36], at = [0.71, 0.72], w = 172 },
+  { at = [0.25, 0.56], w = 150 },
+]
+
+[[panel]]
+ref = "Isaiah 6:6-7"
+scene = "sanctuary"
+caption = "A seraph takes a burning coal from the altar and touches his mouth."
+caption_w = 320
+shows = "the seraph holding a glowing coal to Isaiah’s lips, and the altar with its burning coals behind"
+props = [
+  { what = "altar", x = 0.88, s = 0.8 },
+  { what = "seraph_coal", x = 0.455, y = 0.885, s = 0.75, face = "left" },
+]
+cast = [
+  { who = "isaiah", x = 0.20, face = "right", pose = "stand", s = 0.8 },
+]
+say = [
+  { by = "seraph", name = "The seraph", from = [0.48, 0.50], text = "*your guilt is taken away*, and your sin atoned for.", source = "esv", at = [0.68, 0.20], w = 215 },
+]
+
+[[panel]]
+ref = "Isaiah 6:8"
+scene = "sanctuary"
+caption = "Cleansed, he hears the Lord’s voice, and gives himself to God."
+caption_w = 270
+shows = "Isaiah standing upright with his arm raised, looking up into the light"
+cast = [
+  { who = "isaiah", x = 0.25, face = "right", pose = "look_up", s = 0.95 },
+]
+say = [
+  { by = "lord", name = "The Lord", from = [0.87, -0.1], style = "voice", text = "Whom shall I send, and who will go for us?", source = "esv", at = [0.71, 0.30], w = 172 },
+  { by = "isaiah", text = "Here I am! *Send me.*", source = "esv", at = [0.70, 0.62], w = 150 },
+]
+
+[[panel]]
+ref = "Hebrews 10:10"
+scene = "hills"
+sky = "dawn"
+badge = { text = "What is now", tone = "day", label = true, w = 122 }
+caption = "God’s Son gives Himself to make you holy, and it is done."
+caption_w = 310
+shows = "three empty crosses on a hill at dawn, and a man and a woman looking up at them"
+props = [
+  { what = "crosses", x = 0.74, s = 0.8 },
+]
+cast = [
+  { who = "woman", id = "woman", x = 0.13, face = "right", pose = "heart", tone = 0, s = 0.72 },
+  { who = "man", id = "man", x = 0.34, face = "right", pose = "open", tone = 3, s = 0.72 },
+]
+say = [
+  { by = "hebrews", name = "Hebrews", from = [0.3, -0.1], style = "text", text = "we *have been sanctified* through the offering of the body of Jesus Christ once for all", source = "esv", at = [0.43, 0.20], w = 262 },
+]
+
+[[panel]]
+ref = "Colossians 3:12"
+scene = "street"
+sky = "day"
+badge = { text = "What is being done", tone = "night", label = true, w = 190 }
+caption = "So day by day, by His Spirit, you put on what God has made you."
+caption_w = 320
+shows = "the same man giving bread to a ragged, seated poor man, and the woman bringing a jar"
+cast = [
+  { who = "woman", id = "woman", x = 0.14, dy = -0.02, face = "right", pose = "hold", holds = "jar", tone = 0, s = 0.78 },
+  { who = "man", id = "man", x = 0.38, face = "right", pose = "offer", holds = "loaf", tone = 3, s = 0.74 },
+  { who = "beggar", id = "poor", name = "a poor man", x = 0.70, dy = -0.03, face = "left", stance = "sit", pose = "beg", s = 0.85 },
+]
+say = [
+  { by = "paul", name = "Paul", from = [0.6, -0.1], style = "text", text = "Put on then, as God's chosen ones, *holy* and beloved, compassionate hearts, kindness", source = "esv", at = [0.57, 0.20], w = 255 },
+]
+
+[[panel]]
+ref = "1 Thessalonians 5:23-24"
+scene = "vista"
+horizon = 0.62
+sky = "dawn"
+grade = "warm"
+badge = { text = "When Jesus comes", tone = "day", label = true, w = 182 }
+caption = "And when Jesus comes, God will finish it."
+caption_w = 310
+shows = "Jesus coming in a cloud in bright light, and the man, the woman and the poor man looking up to Him with raised hands"
+burst = { on = "jesus", color = "gold" }
+cast = [
+  { who = "jesus", x = 0.80, dy = -0.26, face = "left", pose = "open", in_cloud = true, s = 0.85 },
+  { who = "woman", id = "woman", x = 0.10, face = "right", pose = "praise", tone = 0, s = 0.72 },
+  { who = "man", id = "man", x = 0.21, face = "right", pose = "look_up", tone = 3, s = 0.72 },
+  { who = "beggar", id = "poor", name = "the poor man", x = 0.32, face = "right", pose = "praise", s = 0.72 },
+]
+say = [
+  { by = "paul", name = "Paul", from = [0.5, -0.1], style = "text", text = "He who calls you is faithful; *he will surely do it.*", source = "esv", at = [0.52, 0.30], w = 200 },
+]
+[panel.phone]
+cast = [
+  { x = 0.79, dy = -0.30, s = 0.6 },
+  { x = 0.10, s = 0.58, dy = -0.03 },
+  { x = 0.27, s = 0.58, dy = -0.03 },
+  { x = 0.44, s = 0.58, dy = -0.03 },
+]
+say = [
+  { at = [0.32, 0.19], w = 190 },
+]

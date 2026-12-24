@@ -34,6 +34,7 @@ Each is reserved once, in `FIGURES` in `utils/lib/comic.py`, and drawn the same 
 | `zechariah` | Zechariah the priest, father of John the Baptist | The priest's white linen and blue-banded head cloth, since he is in the temple on duty (Luke 1:8-9): the one reserved figure in the generic priest's colours, because the dress is the office's. Grey hair and full beard ("I am an old man", Luke 1:18) | the-priestly-blessing |
 | `apollos` | Apollos | Cool grey-lilac tunic, dark brown stole, leather belt, short hair and beard (a fixed choice; Acts 18:24 gives only "a native of Alexandria" and "eloquent"), kept apart from Paul's rust so the two servants of 1 Corinthians 3:6 never read as one man | is-christ-divided |
 | `zacchaeus` | Zacchaeus | Terracotta-rose tunic, dark green stole, a gold belt since he "was rich" (Luke 19:2); draw him smaller than anyone beside him, "small in stature" (Luke 19:3) | justified |
+| `isaiah` | Isaiah son of Amoz | Pale sea-green tunic, dark umber stole, a coarse sackcloth belt (Isaiah 20:2), dark hair and short beard | made-holy |
 
 ## Generic roles
 
@@ -95,6 +96,8 @@ The roles anyone may fill, varied by `tone` so a crowd is not clones:
   use; a thought the text does not voice is a bubble written for a silent character. Where the
   picture carries a reading (she "still pictures the shaft" at 4:15), the panel's `aside` says so.
 - **`badge = { text = "Night 1", tone = "night" }`** labels what a panel counts as, bottom-left;
+  `label = true` marks one that names the panel instead of counting it (the alt text then says "Labelled"), and
+  `w` sets its width when the words are long (`made-holy`);
   tones are `night`, `day` and `muted` (dashed: present but not counted). A reference tag that would
   collide with it steps up a line.
 - **`kind = "tally"`** is a counting strip in place of a scene: `marks` lists `sun` (`fill = "part"`
@@ -112,7 +115,8 @@ The roles anyone may fill, varied by `tone` so a crowd is not clones:
   boat), courtyard (walled, a lit doorway), street, grassland (spring grass above the lake), decapolis
   (dry ground, a Greek city on the ridge), hall (inside a synagogue), lake (open water; put people
   in a boat with the `hull` prop). vista (open land to a horizon the panel sets with `horizon`; the
-  ground for `depth`, [Emphasis tools](#emphasis-tools)), cave (bare rock and a cave mouth, for Horeb, 1 Kings 19:9), eden
+  ground for `depth`, [Emphasis tools](#emphasis-tools)), sanctuary (inside Solomon's temple, cedar and
+  gold with carved palm trees, 1 Kings 6:21-30, filled with the smoke of Isaiah 6:4), cave (bare rock and a cave mouth, for Horeb, 1 Kings 19:9), eden
   (the garden: far trees, the river of Genesis 2:10, green ground; put the near trees in as
   `fruit_tree` props). `sky`: day, dawn, winter, dusk, night, storm.
 - `in_cloud = true` on a cast entry sets a cloud at the figure's waist, for one taken up
@@ -130,7 +134,7 @@ The roles anyone may fill, varied by `tone` so a crowd is not clones:
   `x` to `x2` and takes `front = true` so it is drawn over the people standing in it. For judgment
   scenes: `bema` (a raised stone tribunal with steps; a figure on it takes `dy = -0.156 * s`),
   `throne` (a throne with the one seated on it drawn as light, since Revelation 4:2-3 and 20:11 give
-  a presence and no form), `seat` (a seat at the throne's height in its white stone, for one seated "at the right hand of the throne", Hebrews 8:1; a figure on it takes `dy = -0.156 * s`), `books` (opened, Revelation 20:12), `crown` (a wreath laid down), and
+  a presence and no form), `seat` (a seat at the throne's height in its white stone, for one seated "at the right hand of the throne", Hebrews 8:1; a figure on it takes `dy = -0.156 * s`), `high_throne` (Isaiah 6:1: high on steps, the Lord drawn as light and the train of His robe flowing across the floor), `seraph` and `seraph_coal` (Isaiah 6:2, 6: six wings, two over the face, two over the feet, two to fly; the second holds out the burning coal), `altar` (burning coals and the tongs, Isaiah 6:6; he does not say which altar, so its shape is a choice), `books` (opened, Revelation 20:12), `crown` (a wreath laid down), and
   For the kingdom parables of Matthew 13: `seed` (one mustard seed falling into a furrow inside a
   dashed ring, too small to see, 13:32), `herbs` (a knee-high garden plant, to measure the tree by),
   `nesting_tree` (the mustard plant grown into a tree, nests and birds of several kinds in it,

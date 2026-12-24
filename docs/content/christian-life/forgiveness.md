@@ -10,6 +10,7 @@ bible_references: ["Matthew 6:12", "Mark 11:25", "Luke 17:3-4", "Matthew 18:15-1
 date_created: 2026-10-04
 date_modified: 2026-12-24
 ai_provider_models:
+  - anthropic/claude-code
   - anthropic/claude-opus-5.5
 ---
 
