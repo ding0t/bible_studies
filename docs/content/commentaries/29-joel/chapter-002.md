@@ -17,6 +17,7 @@ draft: false
 - [Fasting](../../christian-life/fasting.md) — 2:12-13
 - [Feast of Trumpets: Yom Teruah](../../feasts/trumpets.md) — 2:1
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 2:31
+- [Repentance](../../salvation/repentance.md) — 2:12-14
 - [The Bright Morning Star: How Scripture Uses 'Star'](../../jesus/the-bright-morning-star.md) — 2:10
 - [The Names of God](../../god/names-of-god.md) — 2:32
 - [The Names of the Holy Spirit](../../holy-spirit/names-of-the-holy-spirit.md) — 2:28-29

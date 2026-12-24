@@ -8,7 +8,7 @@ draft: false
 primary_passage: "Galatians 4:1-7"
 bible_references: ["Mark 14:36", "Galatians 4:1-7", "Galatians 3:13", "Galatians 3:23-29", "Galatians 4:8-10", "Genesis 48:5", "Exodus 2:10", "Esther 2:7", "Acts 22:28", "Exodus 4:22-23", "Deuteronomy 14:1", "Hosea 11:1", "Matthew 2:15", "Jeremiah 31:9", "Romans 9:4-8", "Romans 11:28-29", "Ephesians 3:6", "2 Samuel 7:14", "1 Chronicles 22:9-10", "Hebrews 1:5", "2 Corinthians 6:16-18", "Isaiah 43:6", "Revelation 21:7", "Romans 8:14-17", "Matthew 6:9", "Hebrews 1:2", "1 Peter 3:7", "Hebrews 11:9", "Ephesians 1:13-14", "John 1:12-13", "1 John 3:1-2", "1 John 3:9", "Romans 8:29", "Hebrews 2:9-12", "John 20:17", "Ephesians 1:3-6", "Hebrews 12:5-11", "Romans 8:18-23", "Hosea 1:9-11", "Hosea 2:23", "Hosea 3:5", "Romans 9:24-27", "1 Peter 2:10"]
 date_created: 2026-12-22
-date_modified: 2026-12-22
+date_modified: 2026-12-24
 ai_provider_models:
   - anthropic/claude-code
   - anthropic/claude-opus-5.5
@@ -459,6 +459,8 @@ His child now, and He will raise you as His child when Christ appears.
 - [Justified, Sanctified, Glorified](justified-sanctified-glorified.md) — adoption as the Father's
   thread through the three tenses of salvation.
 - [Justified](justified.md) — the verdict that comes with the adoption.
+- [Repentance](repentance.md#the-son-who-came-home) — the son who hoped for wages and was given a
+  son's place.
 - [Made Holy](made-holy.md) — the Father's training of His children.
 - [The Names of the Holy Spirit](../holy-spirit/names-of-the-holy-spirit.md) — the Spirit of
   adoption, and the word *Abba*.

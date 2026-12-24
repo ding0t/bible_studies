@@ -1,0 +1,115 @@
+slug: "repentance"
+title: "Repentance"
+status: published
+target_path: "docs/content/salvation/repentance.md"
+
+primary_passage: "Luke 15:11-32"
+supporting_passages: ["Luke 15:1-10", "Acts 2:36-41", "Acts 3:19", "Acts 5:31", "Acts 11:17-18", "Acts 17:30-31", "Acts 20:21", "Acts 26:18-20", "Mark 1:15", "Luke 3:7-14", "2 Corinthians 7:8-11", "Romans 2:4", "Ezekiel 18:30-32", "Ezekiel 36:26", "Jeremiah 31:18-20", "Joel 2:12-14", "1 Samuel 15:24-30", "2 Samuel 12:13", "Psalm 51"]
+sibling_studies:
+  - {slug: "christian-life/forgiveness", role: cited, use: link, note: "backlog 4.5 says link: repentance between people, and 'Repentance pays nothing'"}
+  - {slug: "salvation/faith", role: prose, use: link, note: "last week's study; does not name repentance, so offer a back-link"}
+  - {slug: "salvation/justified", role: cited, use: build-on, note: "next week's; the Pharisee and the older brother, the tax collector and the younger"}
+  - {slug: "salvation/adopted", role: cited, use: link, note: "the son who asks to be a servant"}
+  - {slug: "biblical-figures/judas-iscariot", role: cited, use: link, note: "treats metamelomai against metanoeō at line ~126; must agree with it"}
+  - {slug: "biblical-figures/peter", role: cited, use: link, note: "Peter's repentance"}
+  - {slug: "christian-life/those-who-sigh-and-groan", role: cited, use: link, note: "2 Corinthians 7:10; Ezekiel 18:31 commanded and 36:26 given"}
+genre: [parable, topical]
+
+thesis: "Repentance is turning back to God: His kindness leads you to it and He Himself grants it, so you leave your sin and come home to the Father, trusting His Son Jesus for forgiveness, and He runs to meet you; a changed life grows from it (Luke 15:17-24; Acts 5:31; 20:21; 26:20; Romans 2:4)."
+outline:
+  - {section: "The son who came home", says: "Luke 15:11-32 under the frame of 15:1-2, 7, 10: he comes to himself, names his sin, gets up and goes to his father; the father sees, runs and restores him before he can ask to be a servant; the older brother, who never left, still stands outside"}
+  - {section: "What the words mean", says: "shuv, turn back; metanoeō 34x and metanoia 22x; in the Greek prophets metanoeō usually stands for nacham and epistrephō for shuv, and Acts 3:19 and 26:20 set the pair side by side: a changed mind and a changed direction"}
+  - {section: "God commands it, and God gives it", says: "Acts 17:30 commanded; Romans 2:4 His kindness leads; Acts 5:31, 11:18 and 2 Timothy 2:25 granted; Ezekiel 18:31 beside 36:26; Jeremiah 31:18, 'bring me back that I may be restored'"}
+  - {section: "Two griefs", says: "2 Corinthians 7:8-11: godly grief and worldly grief. Saul and David say the same words, 'I have sinned' (1 Samuel 15:30; 2 Samuel 12:13); Judas and Peter both grieve. One grief runs to God"}
+  - {section: "How repentance and faith belong together", says: "contested: one turn seen from two sides, or two distinct acts in order; the textual case for each; the study holds one turn, and that it earns nothing"}
+  - {section: "The fruit it bears", says: "Luke 3:8-14 and Acts 26:20: deeds in keeping with repentance; fruit shows the root; Zacchaeus"}
+  - {section: "Believers keep turning", says: "Revelation 2:5 and 3:19 to churches; 1 John 1:9; and the reader who fears it is too late (Hebrews 12:17 Esau, contested; Ezekiel 18:32)"}
+word_budget: 4000
+word_budget_reason: ""
+
+stages:
+  scope: {done: true, note: "Saved week four, its last unwritten week; backlog 4.5 is the brief"}
+  exegesis: {done: true, note: "key texts read in ESV, SBLGNT, WLC and Brenton's LXX 2026-12-23"}
+  draft: {done: true, note: "drafted 2026-12-23 after the author approved the thesis, the outline and the one-turn reading"}
+  review: {done: true, note: "2026-12-23, separate reviewer: ESV clean; 6 must-fix and 15 should-fix findings applied, mostly claims that outran their verse"}
+  read: {done: true, note: "2026-12-23, separate reader: six sub-headings added, two renamed; its sentence suggestions applied except shortening the approved thesis"}
+
+findings:
+  - "LXX metanoeō stands in 18 verses that have a Hebrew counterpart; nacham is in the Hebrew of 14, and in 12 of those God is the one who relents. epistrephō renders shuv (Joel 2:12-14; Jeremiah 18:8; Zechariah 1:3; Hosea 14:1 [Hebrew 14:2]). State the pairing as vocabulary Peter's hearers knew, never as proof he was quoting."
+  - "John's Gospel has pisteuō 98 times and neither metanoeō nor metanoia, and says it was written so that believing you may have life (John 20:31). Revelation has metanoeō 12 times."
+  - "Forgiveness is promised to those who repent (Luke 24:47; Acts 2:38; 3:19) and to everyone who believes (Acts 10:43; 13:38-39). The Cornelius event is called repentance (Acts 11:18) and believing (Acts 15:7, 9). In Acts 11:17 'when we believed' is the Jerusalem believers' own faith (corrected in review 2026-12-23)."
+  - "The case for two distinct acts: Mark 1:15 has two commands; Acts 20:21 gives each its own object (toward God; in our Lord Jesus Christ); Hebrews 6:1 lists both; Acts 19:4 names repentance and believing separately, though John taught both together, so it is weak evidence (corrected in review 2026-12-23)."
+  - "metamelomai does not by itself mean false repentance: Matthew 21:29, 32 uses it well. The contrast between Judas and Peter rests on where each went."
+  - "Luke 15:21 stops before 'treat me as one of your hired servants' (15:19); some manuscripts add it (BSB footnote, WH). Do not say the father interrupts as though the text says so."
+  - "Hebrews 12:17: 'it' (autēn) is feminine, and both metanoia and eulogia are feminine, so the grammar leaves open whether Esau sought repentance or the blessing. Mark contested."
+  - "Acts 11:21 joins the two verbs in one clause (ho pisteusas epestrepsen); Acts 15:9 is Peter's third account of the Cornelius event, 'cleansed their hearts by faith', beside the church's 'granted repentance' in 11:18."
+  - "Acts 3:19 and 3:26 hold command and gift in one sermon: 'turn back'; 'by turning every one of you'."
+  - "Luke 15:29: the older brother's 'I have served' is douleuō; the younger planned to be a hired servant (misthios)."
+  - "Hebrews 6:4-6 is named as contested in two sentences, with links to assurance-of-salvation and made-holy; a full treatment is outside this study."
+statement_of_faith: "No conflict. 'Saved by the grace of God alone, through faith alone': the study must say plainly that repentance earns nothing."
+
+evidence:
+  - {id: luke15-7-esv, what: "Luke 15:7", tool: study_verse, args: {book: Luke, chapter: 15, verse: 7, work_id: esv-study-bible}, expect_contains: "more joy in heaven over one sinner who repents", checked: 2026-12-23}
+  - {id: luke15-17-esv, what: "Luke 15:17", tool: study_verse, args: {book: Luke, chapter: 15, verse: 17, work_id: esv-study-bible}, expect_contains: "But when he came to himself", checked: 2026-12-23}
+  - {id: luke15-18-esv, what: "Luke 15:18", tool: study_verse, args: {book: Luke, chapter: 15, verse: 18, work_id: esv-study-bible}, expect_contains: "I will arise and go to my father", checked: 2026-12-23}
+  - {id: luke15-19-esv, what: "Luke 15:19", tool: study_verse, args: {book: Luke, chapter: 15, verse: 19, work_id: esv-study-bible}, expect_contains: "Treat me as one of your hired servants", checked: 2026-12-23}
+  - {id: luke15-20-esv, what: "Luke 15:20", tool: study_verse, args: {book: Luke, chapter: 15, verse: 20, work_id: esv-study-bible}, expect_contains: "while he was still a long way off, his father saw him and felt compassion, and ran", checked: 2026-12-23}
+  - {id: luke15-21-esv, what: "Luke 15:21", tool: study_verse, args: {book: Luke, chapter: 15, verse: 21, work_id: esv-study-bible}, expect_contains: "I am no longer worthy to be called your son", checked: 2026-12-23}
+  - {id: luke15-24-esv, what: "Luke 15:24", tool: study_verse, args: {book: Luke, chapter: 15, verse: 24, work_id: esv-study-bible}, expect_contains: "this my son was dead, and is alive again; he was lost, and is found", checked: 2026-12-23}
+  - {id: luke15-28-esv, what: "Luke 15:28", tool: study_verse, args: {book: Luke, chapter: 15, verse: 28, work_id: esv-study-bible}, expect_contains: "His father came out and entreated him", checked: 2026-12-23}
+  - {id: luke3-8-esv, what: "Luke 3:8", tool: study_verse, args: {book: Luke, chapter: 3, verse: 8, work_id: esv-study-bible}, expect_contains: "Bear fruits in keeping with repentance", checked: 2026-12-23}
+  - {id: luke24-47-esv, what: "Luke 24:47", tool: study_verse, args: {book: Luke, chapter: 24, verse: 47, work_id: esv-study-bible}, expect_contains: "repentance for the forgiveness of sins should be proclaimed in his name to all nations", checked: 2026-12-23}
+  - {id: luke17-4-esv, what: "Luke 17:4", tool: study_verse, args: {book: Luke, chapter: 17, verse: 4, work_id: esv-study-bible}, expect_contains: "turns to you seven times, saying", checked: 2026-12-23}
+  - {id: acts2-38-esv, what: "Acts 2:38", tool: study_verse, args: {book: Acts, chapter: 2, verse: 38, work_id: esv-study-bible}, expect_contains: "Repent and be baptized every one of you", checked: 2026-12-23}
+  - {id: acts3-19-esv, what: "Acts 3:19", tool: study_verse, args: {book: Acts, chapter: 3, verse: 19, work_id: esv-study-bible}, expect_contains: "Repent therefore, and turn back, that your sins may be blotted out", checked: 2026-12-23}
+  - {id: acts5-31-esv, what: "Acts 5:31", tool: study_verse, args: {book: Acts, chapter: 5, verse: 31, work_id: esv-study-bible}, expect_contains: "to give repentance to Israel and forgiveness of sins", checked: 2026-12-23}
+  - {id: acts10-43-esv, what: "Acts 10:43", tool: study_verse, args: {book: Acts, chapter: 10, verse: 43, work_id: esv-study-bible}, expect_contains: "everyone who believes in him receives forgiveness of sins through his name", checked: 2026-12-23}
+  - {id: acts11-17-esv, what: "Acts 11:17", tool: study_verse, args: {book: Acts, chapter: 11, verse: 17, work_id: esv-study-bible}, expect_contains: "when we believed in the Lord Jesus Christ", checked: 2026-12-23}
+  - {id: acts11-18-esv, what: "Acts 11:18", tool: study_verse, args: {book: Acts, chapter: 11, verse: 18, work_id: esv-study-bible}, expect_contains: "to the Gentiles also God has granted repentance that leads to life", checked: 2026-12-23}
+  - {id: acts16-31-esv, what: "Acts 16:31", tool: study_verse, args: {book: Acts, chapter: 16, verse: 31, work_id: esv-study-bible}, expect_contains: "Believe in the Lord Jesus, and you will be saved", checked: 2026-12-23}
+  - {id: acts17-30-esv, what: "Acts 17:30", tool: study_verse, args: {book: Acts, chapter: 17, verse: 30, work_id: esv-study-bible}, expect_contains: "he commands all people everywhere to repent", checked: 2026-12-23}
+  - {id: acts20-21-esv, what: "Acts 20:21", tool: study_verse, args: {book: Acts, chapter: 20, verse: 21, work_id: esv-study-bible}, expect_contains: "repentance toward God and of faith in our Lord Jesus Christ", checked: 2026-12-23}
+  - {id: acts26-20-esv, what: "Acts 26:20", tool: study_verse, args: {book: Acts, chapter: 26, verse: 20, work_id: esv-study-bible}, expect_contains: "repent and turn to God, performing deeds in keeping with their repentance", checked: 2026-12-23}
+  - {id: mark1-15-esv, what: "Mark 1:15", tool: study_verse, args: {book: Mark, chapter: 1, verse: 15, work_id: esv-study-bible}, expect_contains: "repent and believe in the gospel", checked: 2026-12-23}
+  - {id: rom2-4-esv, what: "Rom 2:4", tool: study_verse, args: {book: Rom, chapter: 2, verse: 4, work_id: esv-study-bible}, expect_contains: "God's kindness is meant to lead you to repentance", checked: 2026-12-23}
+  - {id: 2tim2-25-esv, what: "2Tim 2:25", tool: study_verse, args: {book: 2Tim, chapter: 2, verse: 25, work_id: esv-study-bible}, expect_contains: "God may perhaps grant them repentance", checked: 2026-12-23}
+  - {id: 2cor7-10-esv, what: "2Cor 7:10", tool: study_verse, args: {book: 2Cor, chapter: 7, verse: 10, work_id: esv-study-bible}, expect_contains: "godly grief produces a repentance that leads to salvation without regret, whereas worldly grief produces death", checked: 2026-12-23}
+  - {id: matt27-3-esv, what: "Matt 27:3", tool: study_verse, args: {book: Matt, chapter: 27, verse: 3, work_id: esv-study-bible}, expect_contains: "he changed his mind", checked: 2026-12-23}
+  - {id: matt21-32-esv, what: "Matt 21:32", tool: study_verse, args: {book: Matt, chapter: 21, verse: 32, work_id: esv-study-bible}, expect_contains: "you did not afterward change your minds and believe him", checked: 2026-12-23}
+  - {id: 1sam15-30-esv, what: "1Sam 15:30", tool: study_verse, args: {book: 1Sam, chapter: 15, verse: 30, work_id: esv-study-bible}, expect_contains: "I have sinned; yet honor me now before the elders", checked: 2026-12-23}
+  - {id: 2sam12-13-esv, what: "2Sam 12:13", tool: study_verse, args: {book: 2Sam, chapter: 12, verse: 13, work_id: esv-study-bible}, expect_contains: "I have sinned against the", checked: 2026-12-23}
+  - {id: ps51-10-esv, what: "Ps 51:10", tool: study_verse, args: {book: Ps, chapter: 51, verse: 10, work_id: esv-study-bible}, expect_contains: "Create in me a clean heart", checked: 2026-12-23}
+  - {id: ezek18-31-esv, what: "Ezek 18:31", tool: study_verse, args: {book: Ezek, chapter: 18, verse: 31, work_id: esv-study-bible}, expect_contains: "make yourselves a new heart and a new spirit", checked: 2026-12-23}
+  - {id: ezek18-32-esv, what: "Ezek 18:32", tool: study_verse, args: {book: Ezek, chapter: 18, verse: 32, work_id: esv-study-bible}, expect_contains: "so turn, and live", checked: 2026-12-23}
+  - {id: ezek36-26-esv, what: "Ezek 36:26", tool: study_verse, args: {book: Ezek, chapter: 36, verse: 26, work_id: esv-study-bible}, expect_contains: "I will give you a new heart", checked: 2026-12-23}
+  - {id: jer31-18-esv, what: "Jer 31:18", tool: study_verse, args: {book: Jer, chapter: 31, verse: 18, work_id: esv-study-bible}, expect_contains: "bring me back that I may be restored", checked: 2026-12-23}
+  - {id: joel2-13-esv, what: "Joel 2:13", tool: study_verse, args: {book: Joel, chapter: 2, verse: 13, work_id: esv-study-bible}, expect_contains: "rend your hearts and not your garments", checked: 2026-12-23}
+  - {id: 1thess1-9-esv, what: "1Thess 1:9", tool: study_verse, args: {book: 1Thess, chapter: 1, verse: 9, work_id: esv-study-bible}, expect_contains: "you turned to God from idols to serve the living and true God", checked: 2026-12-23}
+  - {id: heb6-1-esv, what: "Heb 6:1", tool: study_verse, args: {book: Heb, chapter: 6, verse: 1, work_id: esv-study-bible}, expect_contains: "repentance from dead works and of faith toward God", checked: 2026-12-23}
+  - {id: heb12-17-esv, what: "Heb 12:17", tool: study_verse, args: {book: Heb, chapter: 12, verse: 17, work_id: esv-study-bible}, expect_contains: "he found no chance to repent, though he sought it with tears", checked: 2026-12-23}
+  - {id: john20-31-esv, what: "John 20:31", tool: study_verse, args: {book: John, chapter: 20, verse: 31, work_id: esv-study-bible}, expect_contains: "by believing you may have life in his name", checked: 2026-12-23}
+  - {id: rev3-19-esv, what: "Rev 3:19", tool: study_verse, args: {book: Rev, chapter: 3, verse: 19, work_id: esv-study-bible}, expect_contains: "be zealous and repent", checked: 2026-12-23}
+  - {id: 1john1-9-esv, what: "1John 1:9", tool: study_verse, args: {book: 1John, chapter: 1, verse: 9, work_id: esv-study-bible}, expect_contains: "If we confess our sins", checked: 2026-12-23}
+  - {id: g3340-count, what: "metanoeō 34x in the NT", tool: bible_concordance, args: {strongs: G3340, count_only: true, work_id: macula-greek-sblgnt}, expect_contains: "34", checked: 2026-12-23}
+  - {id: g3341-count, what: "metanoia 22x in the NT", tool: bible_concordance, args: {strongs: G3341, count_only: true, work_id: macula-greek-sblgnt}, expect_contains: "22", checked: 2026-12-23}
+  - {id: acts3-19-sblgnt, what: "metanoeō + epistrephō paired", tool: bible_verse, args: {book: Acts, chapter: 3, verse: 19, translation: sblgnt}, expect_contains: "μετανοήσατε οὖν καὶ ἐπιστρέψατε", checked: 2026-12-23}
+  - {id: acts26-20-sblgnt, what: "the same pair in Paul", tool: bible_verse, args: {book: Acts, chapter: 26, verse: 20, translation: sblgnt}, expect_contains: "μετανοεῖν καὶ ἐπιστρέφειν", checked: 2026-12-23}
+  - {id: joel2-14-lxx, what: "the same pair in the Greek Joel, of God", tool: bible_verse, args: {book: Joel, chapter: 2, verse: 14, translation: ebible-grcbrent}, expect_contains: "ἐπιστρέψει, καὶ μετανοήσει", checked: 2026-12-23}
+  - {id: 2cor7-10-sblgnt, what: "lypē, metanoia, ametamelētos", tool: bible_verse, args: {book: 2Cor, chapter: 7, verse: 10, translation: sblgnt}, expect_contains: "μετάνοιαν εἰς σωτηρίαν ἀμεταμέλητον", checked: 2026-12-23}
+  - {id: matt27-3-sblgnt, what: "Judas: metamelomai", tool: bible_verse, args: {book: Matt, chapter: 27, verse: 3, translation: sblgnt}, expect_contains: "μεταμεληθεὶς", checked: 2026-12-23}
+  - {id: ezek18-30-wlc, what: "shuvu vehashivu", tool: bible_verse, args: {book: Ezek, chapter: 18, verse: 30, translation: morphhb-wlc}, expect_contains: "שׁ֤וּבוּ", checked: 2026-12-23}
+  - {id: acts11-21-sblgnt, what: "believed and turned in one clause", tool: bible_verse, args: {book: Acts, chapter: 11, verse: 21, translation: sblgnt}, expect_contains: "πιστεύσας ἐπέστρεψεν", checked: 2026-12-23}
+  - {id: acts15-9-esv, what: "Acts 15:9", tool: study_verse, args: {book: Acts, chapter: 15, verse: 9, work_id: esv-study-bible}, expect_contains: "having cleansed their hearts by faith", checked: 2026-12-23}
+  - {id: acts3-26-esv, what: "Acts 3:26", tool: study_verse, args: {book: Acts, chapter: 3, verse: 26, work_id: esv-study-bible}, expect_contains: "by turning every one of you from your wickedness", checked: 2026-12-23}
+  - {id: luke15-29-sblgnt, what: "douleuō of the older brother", tool: bible_verse, args: {book: Luke, chapter: 15, verse: 29, translation: sblgnt}, expect_contains: "δουλεύω σοι", checked: 2026-12-23}
+  - {id: luke22-32-esv, what: "Luke 22:32", tool: study_verse, args: {book: Luke, chapter: 22, verse: 32, work_id: esv-study-bible}, expect_contains: "when you have turned again", checked: 2026-12-23}
+  - {id: 1chr10-14-esv, what: "Saul's end", tool: study_verse, args: {book: 1Chr, chapter: 10, verse: 14, work_id: esv-study-bible}, expect_contains: "He did not seek guidance from the", checked: 2026-12-23}
+  - {id: jer31-18-wlc, what: "two forms of shuv", tool: bible_verse, args: {book: Jer, chapter: 31, verse: 18, translation: morphhb-wlc}, expect_contains: "וְ/אָשׁ֔וּבָה", checked: 2026-12-23}
+  - {id: g4100-john, what: "pisteuō 98x in John", tool: bible_concordance, args: {strongs: G4100, book: John, count_only: true, work_id: macula-greek-sblgnt}, expect_contains: "98", checked: 2026-12-23}
+
+open_questions:
+  - "2026-12-23: author approved the thesis and outline, including repentance and faith as one turn seen from two sides. Read and review passes done 2026-12-23."
+  - "2026-12-24: author approved publishing with the comic. Series entry, five back-links and backlog 4.5 done with it."
+resources_consulted:
+  - "Study notes, checked after the text: ESV Study Bible at Luke 15:11-32"
+last_updated: "2026-12-24"

@@ -15,6 +15,7 @@ draft: false
 - [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 15:10-11
 - [Hurt by the Church: Wolves, Weeds and the Good Shepherd](../../christian-life/hurt-by-the-church.md) — 15:37-39
 - [Israel's Regathering and Refining](../../israel-and-church/israels-regathering-and-refining.md) — 15:14-16
+- [Repentance](../../salvation/repentance.md) — 15:7-9
 - [Run the Race: Come to Me, All Who Are Weary](../../christian-life/run-the-race.md) — 15:10-11
 - [Scribes and Pharisees: a Trade and a School](../../scripture/scribes-and-pharisees.md) — 15:5
 - [Sin and Sexual Immorality](../../sin/sexual-immorality.md) — 15:20

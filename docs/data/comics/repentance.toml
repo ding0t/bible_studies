@@ -1,0 +1,149 @@
+# One-minute comic for docs/content/salvation/repentance.md.
+# Drawn by: python3 utils/build_comics.py repentance
+# ESV wording verified against study-notes.db (esv-study-bible), 2026-12-24.
+#
+# The study in six beats: Jesus eats with sinners and the Pharisees grumble (Luke 15:1-2), so He tells
+# of a son who comes to himself among the pigs (15:15-18), whose father sees him a long way off and runs
+# (15:20), embraces him before he can confess (15:20-21) and gives him a son's place (15:22-24); and on
+# the day He rose Jesus says why forgiveness can be preached (Luke 24:36-47).
+# Panel 3 is the beat the point rests on, so it has the full width.
+# What the text gives and the drawing follows: the pods the pigs ate (15:16); the son ragged and barefoot,
+# then in the best robe, a ring and shoes (15:22); the house with its music (15:25).
+# The father is the man in Jesus' story, with a blank face like everyone.
+# The risen Jesus speaks to the eleven and those with them in Jerusalem (Luke 24:33, 36); a few are drawn.
+# The older brother (15:25-32) is left for the study: a seventh beat would be a second point.
+
+title = "The son who came home"
+subtitle = "What it means to repent"
+layout = [[310, 1, 1], [330, 1], [345, 1, 1], [280, 1]]
+phone = true
+share = { panel = 3 }
+phone_layout = [[330, 1], [330, 1], [350, 1], [330, 1], [350, 1], [385, 1]]
+note = "Luke does not describe the robe or the house. The older brother’s part of the story (Luke 15:25-32) is in the study."
+point = "Repentance is turning back to God the Father. He gives you the turning He asks for, and His Son Jesus suffered and rose so that you can be forgiven. Leave your sin and come home: He runs to meet you (Luke 15:20; 24:46-47; Acts 5:31; 17:30)."
+
+[[panel]]
+ref = "Luke 15:1-3"
+scene = "room"
+caption = "Jesus eats with tax collectors and sinners. The Pharisees grumble, so He tells them a story."
+caption_w = 330
+shows = "Jesus seated with bread, a man and a woman beside Him, and two Pharisees standing apart"
+props = [
+  { what = "loaf", x = 0.42, x2 = 0.54, n = 2, s = 0.8, y = 0.93, front = true },
+]
+cast = [
+  { who = "authority", id = "pharisee", name = "a Pharisee", x = 0.10, x2 = 0.24, n = 2, face = "right", pose = ["fold", "point"], s = 0.8 },
+  { who = "man", name = "a tax collector", x = 0.43, face = "right", stance = "sit", pose = "offer", tone = 1, s = 0.85 },
+  { who = "jesus", x = 0.66, face = "left", stance = "sit", pose = "open", s = 0.85 },
+  { who = "woman", name = "a woman", x = 0.88, face = "left", stance = "sit", pose = "heart", tone = 0, s = 0.8 },
+]
+say = [
+  { by = "pharisee2", text = "This man *receives sinners* and eats with them.", source = "esv", at = [0.66, 0.385], w = 180 },
+]
+
+[[panel]]
+ref = "Luke 15:13-18"
+scene = "decapolis"
+sky = "winter"
+caption = "A younger son wastes his share in a far country. Starving, he feeds pigs."
+caption_w = 330
+shows = "the younger son, ragged and barefoot, among pigs eating pods, his face turned toward home"
+props = [
+  { what = "pig", x = 0.10, s = 0.95 },
+  { what = "pig", x = 0.72, s = 0.95, face = "left", y = 0.91, front = true },
+]
+cast = [
+  { who = "lost_son", id = "son", x = 0.38, face = "right", pose = "heart", s = 0.85 },
+]
+say = [
+  { by = "son", text = "I perish here with hunger! *I will arise and go to my father*", source = "esv", at = [0.73, 0.36], w = 175 },
+]
+
+[[panel]]
+ref = "Luke 15:20"
+scene = "vista"
+horizon = 0.5
+sky = "day"
+grade = "warm"
+caption = "So he gets up and goes home."
+caption_w = 240
+shows = "the son far off on the road, small and ragged, and his father running toward him from the house with his arms out"
+props = [
+  { what = "house", x = 0.83, s = 0.78, y = 0.77 },
+]
+cast = [
+  { who = "lost_son", id = "son", x = 0.13, face = "right", stance = "walk", pose = "stand", depth = 0.55, s = 0.95 },
+  { who = "father", x = 0.56, face = "left", stance = "run", pose = "embrace", s = 1.0 },
+]
+say = [
+  { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "But while he was still a long way off, his father saw him and felt compassion, and *ran*", source = "esv", at = [0.62, 0.20], w = 250 },
+]
+[panel.phone]
+props = [
+  { x = 0.86, s = 0.55 },
+]
+cast = [
+  { x = 0.13 },
+  { x = 0.62, s = 0.9 },
+]
+say = [
+  { at = [0.54, 0.235], w = 270 },
+]
+
+[[panel]]
+ref = "Luke 15:20-21"
+scene = "plain"
+sky = "day"
+grade = "warm"
+caption = "His father embraces and kisses him."
+caption_w = 330
+shows = "the father with both arms round his ragged son"
+cast = [
+  { who = "lost_son", id = "son", x = 0.44, face = "right", pose = "embrace", bow = true, s = 0.8 },
+  { who = "father", x = 0.56, face = "left", pose = "embrace", s = 0.85 },
+]
+say = [
+  { by = "son", text = "Father, *I have sinned* against heaven and before you. I am no longer worthy to be called your son.", source = "esv", at = [0.49, 0.29], w = 290 },
+]
+
+[[panel]]
+ref = "Luke 15:22-24"
+scene = "plain"
+sky = "day"
+grade = "warm"
+caption = "His father calls for the best robe, a ring, shoes and a feast."
+caption_w = 330
+shows = "the son in the best robe with a ring and shoes, his father beside him with open arms, and the lit house behind them"
+props = [
+  { what = "house", x = 0.76, s = 0.85, y = 0.84 },
+]
+cast = [
+  { who = "father", x = 0.18, face = "right", pose = "open", s = 0.9 },
+  { who = "found_son", id = "son", x = 0.43, face = "left", pose = "open", tone = 4, s = 0.85 },
+]
+say = [
+  { by = "father", text = "this my son was dead, and is *alive again*; he was lost, and is found.", source = "esv", at = [0.72, 0.29], w = 185 },
+]
+
+[[panel]]
+ref = "Luke 24:36, 46-47"
+scene = "room"
+sky = "night"
+caption = "How can God forgive like that? Jesus, who told the story, suffered and rose from the dead. That day He tells His disciples:"
+caption_w = 400
+shows = "the risen Jesus standing among His disciples in a room"
+cast = [
+  { who = "disciple", id = "disciples", x = 0.10, x2 = 0.30, n = 4, face = "right", pose = ["stand", "heart", "stand", "open"], s = 0.85 },
+  { who = "jesus", x = 0.54, face = "left", pose = "open", s = 0.95 },
+]
+say = [
+  { by = "jesus", text = "repentance for the *forgiveness of sins* should be proclaimed in his name to all nations", source = "esv", at = [0.80, 0.30], w = 215 },
+]
+[panel.phone]
+cast = [
+  { x = 0.08, x2 = 0.42, s = 0.56 },
+  { x = 0.76, s = 0.85 },
+]
+say = [
+  { at = [0.36, 0.38], w = 235 },
+]

@@ -8,7 +8,7 @@ draft: false
 primary_passage: "Romans 3:21-26"
 bible_references: ["Luke 18:9-14", "Leviticus 16:29-30", "Psalm 79:9", "Hebrews 2:17", "Romans 3:19-28", "Romans 1:16-17", "Romans 3:3", "Romans 4:1-25", "Ephesians 2:8-10", "Psalm 32:1-2", "2 Corinthians 5:19-21", "Philippians 3:4-9", "Romans 5:1-11", "Romans 5:18-19", "Luke 12:14", "Titus 1:5", "Zechariah 3:1-9", "Isaiah 61:10", "Jeremiah 23:5-6", "Galatians 2:11-21", "James 2:14-26", "Genesis 15:5-6", "Genesis 16:16", "Genesis 21:5", "Genesis 22:1-18", "Hebrews 11:31", "Luke 7:35", "Romans 8:1", "Romans 8:33-34", "Isaiah 53:11", "Daniel 9:18-21", "Psalm 25:11", "Psalm 65:3", "Psalm 51:1", "Psalm 51:17", "Luke 16:14-15", "Romans 10:9-10", "2 Kings 5:18", "Luke 18:24-27", "Luke 18:35-39", "Luke 19:1-10", "Exodus 22:1", "Luke 5:29-32", "Luke 15:1-2", "Luke 23:11", "Acts 4:11", "Matthew 18:17", "Matthew 21:31-32", "Exodus 29:38-42"]
 date_created: 2026-12-22
-date_modified: 2026-12-22
+date_modified: 2026-12-24
 ai_provider_models:
   - anthropic/claude-code
   - anthropic/claude-opus-5.5
@@ -592,6 +592,7 @@ reopen the case. You go down to your house justified.
   sanctification and glorification, and the courtroom words behind it.
 - [Grace](grace.md) — *dōrean*, "as a gift", in Romans 3:24.
 - [Faith](faith.md) — wages and gifts in Romans 4:4-5.
+- [Repentance](repentance.md) — the turn that the tax collector and Zacchaeus both made.
 - [The Ark of the Covenant](../jesus/the-heavenly-pattern/ark.md) — the mercy seat, the
   ἱλαστήριον of Romans 3:25.
 - [The Kinsman Redeemer](../jesus/kinsman-redeemer.md) — redemption and its price.

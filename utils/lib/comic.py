@@ -112,6 +112,17 @@ CAST = {
                  beard="full", circlet=True, belt=GOLD),
     "robed": dict(name="a believer in a white robe", robes=["#fdfbf5", "#f9f6ee"], edge="#a99f88",
                   mantle="stole", mantle_fill="#f4ecd6", hair="short", beard=True),
+    # The father and the younger son of Luke 15:11-32, people in a story Jesus told, so generic. Luke
+    # gives no detail of the father's dress: a wheat-gold tunic, a dark stole, grey hair and a full beard
+    # are a fixed choice. The son is ragged and barefoot in the far country, because his father calls for
+    # "the best robe" and "shoes on his feet" (15:22); found_son is the same young man wearing them, with
+    # the ring. Give found_son tone = 4 so his skin matches lost_son at tone 0. The robe's blue is a choice.
+    "father": dict(name="the father", robes=["#d3a84c"], mantle="stole", mantle_fill="#5a2e2a", hair="short",
+                   hair_color=HAIR_GREY, beard="full", belt="#5a2e2a"),
+    "lost_son": dict(name="the younger son", robes=["#8f8474"], mantle=None, hair="short", beard=False,
+                     ragged=True, barefoot=True),
+    "found_son": dict(name="the younger son in the best robe", robes=["#3f6fb0"], mantle="stole",
+                      mantle_fill="#f0dfae", hair="short", beard=False, belt=GOLD, ring=True),
 }
 
 # --- reserved figures ----------------------------------------------------------------------------
@@ -264,10 +275,11 @@ POSES = {
     "heart":  {"near": ((14, -58), (4, -70)), "far": ((-10, -54), (-10, -34))},
     "run":    {"near": ((18, -60), (30, -74)), "far": ((-18, -60), (-28, -46))},
     "offer":  {"near": ((20, -60), (36, -58)), "far": ((-10, -54), (-10, -34))},
+    "embrace": {"near": ((20, -58), (36, -52)), "far": ((20, -68), (36, -66))},
 }
 
 # Where a figure's head sits, in its own units, by stance. The bubble tail aims here.
-HEAD = {"stand": (2, -90), "walk": (2, -90), "kneel": (2, -66), "sit": (2, -50), "lie": (-90, -14)}
+HEAD = {"stand": (2, -90), "walk": (2, -90), "run": (16, -89), "kneel": (2, -66), "sit": (2, -50), "lie": (-90, -14)}
 SPEAKER_NAMES = {k: v["name"] for k, v in CAST.items()}
 
 
@@ -395,6 +407,8 @@ def figure(who, x, y, s=1.0, face=1, pose="stand", stance="stand", holds=None, t
         g = [f'<g transform="translate({x:.1f} {y - 16 * s:.1f}) rotate({90 * face}) scale({s * c.get("build", 1):.3f} {s:.3f})">']
     else:
         g = [f'<g transform="translate({x:.1f} {y:.1f}) scale({s * face * c.get("build", 1):.3f} {s:.3f})">']
+    if stance == "run":
+        g.append('<g transform="rotate(9)">')
     if c.get("glow"):
         g.append(f'<ellipse cx="0" cy="{-52 + up}" rx="46" ry="70" fill="url(#comic-glow)"/>')
 
@@ -418,13 +432,27 @@ def figure(who, x, y, s=1.0, face=1, pose="stand", stance="stand", holds=None, t
         g.append(f'<path d="M-13 -54 Q0 -59 13 -54 Q16 -30 14 -20 Q24 -16 26 -5 Q26 0 21 0 H-12 '
                  f'Q-19 -2 -17 -12 Q-16 -30 -13 -54 Z" fill="{robe}" stroke="{edge}" stroke-width="1"/>')
         g.append(f'<path d="M-6 -40 Q-4 -24 -8 -6 M6 -44 Q10 -30 8 -18" fill="none" stroke="{FOLD}" stroke-width="1.2"/>')
+    elif stance == "run":
+        # Running, for the father of Luke 15:20 (δραμών): the body leans into it (the rotation on the
+        # group), the robe streams behind and the legs stride below it.
+        shoe = skin if c.get("barefoot") else SANDAL
+        g.append(f'<path d="M-5 -34 L-19 -20 L-35 -21" fill="none" stroke="{edge}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>'
+                 f'<path d="M-5 -34 L-19 -20 L-35 -21" fill="none" stroke="{skin}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>'
+                 f'<ellipse cx="-38" cy="-18" rx="3.2" ry="7" fill="{shoe}"/>'
+                 f'<path d="M7 -34 L21 -21 L21 -4" fill="none" stroke="{edge}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>'
+                 f'<path d="M7 -34 L21 -21 L21 -4" fill="none" stroke="{skin}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>'
+                 f'<ellipse cx="24" cy="-2" rx="7.5" ry="3" fill="{shoe}"/>'
+                 f'<path d="M-13 -78 Q-17 -50 -33 -25 Q-24 -20 -16 -23 Q-6 -16 4 -19 Q14 -15 23 -24 Q18 -46 13 -78 Q0 -83 -13 -78 Z" '
+                 f'fill="{robe}" stroke="{edge}" stroke-width="1"/>'
+                 f'<path d="M-7 -60 Q-12 -40 -21 -25 M2 -60 Q0 -38 -5 -21 M10 -54 Q13 -38 14 -21" fill="none" stroke="{FOLD}" stroke-width="1.2"/>')
     else:
         spread = 12 if stance == "walk" else 7
         hem = 21 if stance == "walk" else 19
         if c.get("short"):
             g.append(f'<path d="M-6 -30 V-2 M7 -30 V-2" stroke="{skin}" stroke-width="5"/>')
-        g.append(f'<ellipse cx="{-spread}" cy="0" rx="7" ry="3" fill="{SANDAL}"/>'
-                 f'<ellipse cx="{spread + 2}" cy="0" rx="7" ry="3" fill="{SANDAL}"/>')
+        shoe = skin if c.get("barefoot") else SANDAL
+        g.append(f'<ellipse cx="{-spread}" cy="0" rx="7" ry="3" fill="{shoe}"/>'
+                 f'<ellipse cx="{spread + 2}" cy="0" rx="7" ry="3" fill="{shoe}"/>')
         bottom = -28 if c.get("short") else -2
         ragged = ""
         if c.get("ragged"):
@@ -531,11 +559,15 @@ def figure(who, x, y, s=1.0, face=1, pose="stand", stance="stand", holds=None, t
     # Near arm, then whatever the hand holds.
     near_elbow, near_hand = p["near"]
     top.append(_arm((7, -74), near_elbow, near_hand, robe, edge, skin))
+    if c.get("ring"):
+        top.append(f'<circle cx="{near_hand[0]}" cy="{near_hand[1]}" r="2.6" fill="none" stroke="{GOLD}" stroke-width="2"/>')
     if holds:
         top.append(_prop(holds, near_hand))
     if up:
         top.append('</g>')
     g += top
+    if stance == "run":
+        g.append('</g>')
     g.append('</g>')
     hx, hy = HEAD.get(stance, HEAD["stand"])
     return "".join(g), (x + hx * s * face, y + hy * s, s)
@@ -1230,6 +1262,34 @@ def prop_sheep(x, y, s):
             '<ellipse cx="18" cy="-27" rx="3" ry="1.6" fill="#3b2f22" transform="rotate(-30 18 -27)"/></g>')
 
 
+def prop_pig(x, y, s):
+    """A pig facing right, its snout down among the carob pods (Luke 15:16); unclean under the Law
+    (Leviticus 11:7). Dark and bristled, like the lean herded pigs of the ancient world."""
+    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})">'
+            '<ellipse cx="0" cy="0" rx="30" ry="3" fill="#00000022"/>'
+            '<path d="M-17 -12 V-1 M-10 -12 V-1 M10 -12 V-1 M16 -12 V-1" stroke="#4a3a34" stroke-width="4.4" stroke-linecap="round"/>'
+            '<path d="M-24 -24 q-8 -4 -5 -10 q3 -4 5 0" fill="none" stroke="#4a3a34" stroke-width="1.6"/>'
+            '<path d="M-25 -20 Q-25 -35 -6 -35 Q14 -37 22 -28 L33 -14 Q37 -9 34 -6 L29 -6 Q22 -9 18 -12 Q0 -6 -18 -10 Q-25 -13 -25 -20 Z" '
+            'fill="#8a6a5c" stroke="#4a3a34" stroke-width="1.1"/>'
+            '<path d="M-18 -34 l2 -4 l3 3 l3 -4 l3 4 l3 -5 l3 4 l4 -4 l2 4 l4 -3 l2 4" fill="none" stroke="#4a3a34" stroke-width="1.2"/>'
+            '<path d="M15 -31 L24 -32 L21 -21 Z" fill="#6f5247" stroke="#4a3a34" stroke-width="0.9"/>'
+            '<ellipse cx="32.5" cy="-8" rx="3.6" ry="3" fill="#b08c7c" stroke="#4a3a34" stroke-width="0.8"/>'
+            '<path d="M34 -1 q5 -5 11 -2 M42 2 q5 -4 10 0 M28 2 q5 3 10 1" fill="none" stroke="#5a3018" stroke-width="2.6" stroke-linecap="round"/></g>')
+
+
+def prop_house(x, y, s):
+    """A farmer's flat-roofed house with its door standing open and lit, for the father's house (Luke
+    15:25); the outside stair and parapet are the common house of the land (Mark 2:4; Deuteronomy 22:8)."""
+    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})">'
+            f'<rect x="-62" y="-92" width="124" height="92" fill="#e3d6b8" stroke="{WALL_EDGE}" stroke-width="1.2"/>'
+            f'<rect x="-66" y="-102" width="132" height="12" fill="#cdb98e" stroke="{WALL_EDGE}" stroke-width="1.2"/>'
+            f'<path d="M-18 0 V-46 Q0 -62 18 -46 V0 Z" fill="#f3c766" stroke="#5a4a36" stroke-width="2.4"/>'
+            f'<rect x="-48" y="-70" width="15" height="16" fill="#f3c766" stroke="#5a4a36" stroke-width="1.6"/>'
+            f'<rect x="33" y="-70" width="15" height="16" fill="#f3c766" stroke="#5a4a36" stroke-width="1.6"/>'
+            f'<path d="M62 0 H112 V-14 H100 V-28 H88 V-42 H76 V-56 H62 Z" fill="#d2c099" stroke="{WALL_EDGE}" stroke-width="1.2"/>'
+            f'<path d="M-56 -30 h14 M-52 -14 h12 M34 -34 h16 M40 -16 h12 M-30 -80 h14 M14 -82 h12" stroke="{WALL_EDGE}" stroke-width="0.8" opacity="0.5"/></g>')
+
+
 def prop_sprout(x, y, s):
     """A young plant in a mound of tilled earth, for "I planted, Apollos watered, but God gave the
     growth" (1 Corinthians 3:6). No species: Paul names none."""
@@ -1909,7 +1969,7 @@ PROPS = {"prison": prop_prison, "beam": prop_beam, "fruit_tree": prop_fruit_tree
          "sprout": prop_sprout, "hoard": prop_hoard, "water": prop_water, "colt": prop_colt, "white_horse": prop_white_horse, "diadems": prop_diadems,
          "seed": prop_seed, "herbs": prop_herbs, "nesting_tree": prop_nesting_tree, "trough": prop_trough,
          "trough_risen": prop_trough_risen, "cedar": prop_cedar, "wheat": prop_wheat, "weeds": prop_weeds,
-         "felled_tree": prop_felled_tree, "leavened_loaf": prop_leavened_loaf}
+         "felled_tree": prop_felled_tree, "leavened_loaf": prop_leavened_loaf, "pig": prop_pig, "house": prop_house}
 
 
 SCENES = {

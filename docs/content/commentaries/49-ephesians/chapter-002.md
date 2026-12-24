@@ -22,6 +22,7 @@ draft: false
 - [Partakers of the Divine Nature](../../christian-life/partakers-of-the-divine-nature.md) — 2:8-10
 - [Paul: Apostle to the Gentiles](../../biblical-figures/paul.md) — 2:12-13
 - [Prayer: Communion with God](../../christian-life/prayer-as-communion.md) — 2:21-22
+- [Repentance](../../salvation/repentance.md) — 2:8-10
 - [Take Up Your Cross](../../christian-life/take-up-your-cross.md) — 2:8-9
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 2:8-10
 - [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 2:14-18

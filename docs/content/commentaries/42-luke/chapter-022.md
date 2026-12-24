@@ -19,6 +19,7 @@ draft: false
 - [Jesus and Women](../../jesus/jesus-and-women.md) — 22:25-27
 - [Passover: When I See the Blood](../../feasts/passover.md) — 22:15
 - [Prayer: Communion with God](../../christian-life/prayer-as-communion.md) — 22:42
+- [Repentance](../../salvation/repentance.md) — 22:31-32
 - [Simon Peter](../../biblical-figures/peter.md) — 22:31-34
 - [Submission in Context](../../christian-life/submission-in-context.md) — 22:25-27
 - [Take Up Your Cross](../../christian-life/take-up-your-cross.md) — 22:31-32

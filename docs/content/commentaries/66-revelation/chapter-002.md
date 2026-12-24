@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [Bread of Life: The Feeding of the 5,000 and the 4,000](../../jesus/bread-of-life-feeding-the-multitudes.md) — 2:17
+- [Repentance](../../salvation/repentance.md) — 2:4-5
 - [Salt, Light and the Aroma of Christ](../../christian-life/salt-light-and-aroma.md) — 2:1-5
 - [Test the Spirits: Recognising False Teachers and Wolves](../../christian-life/test-the-spirits.md) — 2:2
 - [The Bright Morning Star: How Scripture Uses 'Star'](../../jesus/the-bright-morning-star.md) — 2:26-28

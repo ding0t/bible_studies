@@ -13,4 +13,5 @@ draft: false
 ## Studies referencing this chapter
 
 - [Idolatry](../../sin/idolatry.md) — 15:22-23
+- [Repentance](../../salvation/repentance.md) — 15:24-30
 <!-- commentary-index:auto-end -->

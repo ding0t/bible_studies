@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Repentance](../../salvation/repentance.md) — 11:17-21
 - [The Way](../../jesus/the-way.md) — 11:19-26
 - [Weeks: Fifty Days to Pentecost](../../feasts/weeks.md) — 11:15
 <!-- commentary-index:auto-end -->

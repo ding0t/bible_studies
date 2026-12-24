@@ -21,6 +21,7 @@ draft: false
 - [Jesus and Women](../../jesus/jesus-and-women.md) — 2:17-18
 - [Jesus, Priest in the Order of Melchizedek](../../jesus/melchizedek-priesthood.md) — 2:34-36
 - [Known Before, Seen After: Which Prophecies of Christ Were Understood, and When](../../jesus/known-before-seen-after.md) — 2:23
+- [Repentance](../../salvation/repentance.md) — 2:36-41
 - [Run the Race: Come to Me, All Who Are Weary](../../christian-life/run-the-race.md) — 2:42
 - [Simon Peter](../../biblical-figures/peter.md) — 2:14-41
 - [The Appointed Times](../../feasts/feasts.md) — 2:1

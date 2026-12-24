@@ -74,6 +74,14 @@ Grace, redemption, assurance, and what happens at death.
 
     [:octicons-arrow-right-24: Read](made-holy.md)
 
+-   __Repentance__
+
+    ---
+
+    Repentance is turning back to God. His kindness leads you to it, He Himself grants it, and He runs to meet you. From the lost son of Luke 15, the Hebrew and Greek words, Peter and Paul in Acts, godly grief and worldly grief, and how repentance and faith belong together.
+
+    [:octicons-arrow-right-24: Read](repentance.md)
+
 -   __Saved as Through Fire__
 
     ---

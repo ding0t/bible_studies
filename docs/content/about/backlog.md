@@ -5,7 +5,7 @@ description: "A public working list of study topics and research items still to 
 tags: ["backlog", "planning", "research", "development"]
 draft: false
 date_created: 2026-08-25
-date_modified: 2026-12-22
+date_modified: 2026-12-24
 ai_provider_models:
   - anthropic/claude-code
   - anthropic/claude-opus-5
@@ -46,7 +46,6 @@ Add new items here. They get a number and move into their section.
 | [2.5](#25-the-heavenly-pattern) | The heavenly pattern (series) | Jesus |
 | [2.6](#26-the-kingdom-of-heaven-is-like) | The kingdom of heaven is like (series) | Jesus |
 | [4.2](#42-on-death) | On death | Salvation |
-| [4.5](#45-repentance) | Repentance | Salvation |
 | [5.1](#51-tribulation-perspectives) | Tribulation perspectives | Last things |
 | [5.2](#52-end-times) | End times | Last things |
 | [5.7](#57-heaven-and-earth-by-fire) | Heaven and earth by fire | Last things |
@@ -755,20 +754,6 @@ the cross (Luke 23:43) and the rich man and Lazarus (Luke 16:19-31) are now work
 the Lord (checked 2026-11-15). Still to fold in: Moses and Elijah at the Transfiguration, which the
 study does not mention.
 
-### 4.5 Repentance
-
-Week four of [Saved](../series/saved.md).
-
-- μετανοέω / μετάνοια (*metanoeō*, G3340; *metanoia*, G3341) and שׁוּב (*shuv*, H7725, "turn,
-  return"), worked from their uses.
-- Acts 2:38; 3:19; 17:30; 2 Corinthians 7:9-10 (godly grief and worldly grief); Ezekiel 18:30-32;
-  Luke 15.
-- **Contested, and say so:** how repentance relates to faith, one turn seen from two sides or a
-  second condition. Give the textual case on each side, then check the conclusion against the
-  [statement of faith](statement-of-faith.md).
-- Link [Forgive Us Our Debts](../christian-life/forgiveness.md), which already treats repentance
-  between people.
-
 ## 5. Last things
 
 ### 5.1 Tribulation perspectives
@@ -1063,6 +1048,7 @@ Kept here so that an old reference like "work on 3.1" still resolves.
 | 5.6 | They were given white robes | [They Were Given White Robes](../last-things/they-were-given-white-robes.md) (Revelation 6:11; 7:9-14; 19:7-8), reviewed and read 2026-10-15 |
 | 10.5 (follow-ups) | Follow-ups from Those Who Sigh and Groan | The four content notes added, 2026-11-15: 2 Peter 2:8's imperfect ἐβασάνιζεν in [Taken Before Judgment](../last-things/taken-before-judgment.md), Ezekiel 36's gift-then-grief order in [Israel's Regathering and Refining](../israel-and-church/israels-regathering-and-refining.md), and links from the Romans 11:4 remnant in [When Love Grows Cold](../christian-life/when-love-grows-cold.md) and Ephesians 4:30 in [The Names of the Holy Spirit](../holy-spirit/names-of-the-holy-spirit.md). What is left moved to [0.7](#07-review-the-older-studies) (its read pass) and [10.9](#109-forks-from-those-who-sigh-and-groan) |
 | 4.4 | Grace | [Grace](../salvation/grace.md), week two of [Saved](../series/saved.md): <span dir="rtl">חֵן</span> (*chen*) from Noah and Moses on the mountain, χάρις (*charis*) in Luke and Paul, Ephesians 2:4-9, Romans 11:6 and 5:15-21, the grace that trains (Titus 2:11-14) and works (1 Corinthians 15:10), published 2026-11-16 |
+| 4.5 | Repentance | [Repentance](../salvation/repentance.md), week four of [Saved](../series/saved.md), which completes the series: the lost son of Luke 15, <span dir="rtl">שׁוּב</span> (*shuv*) and μετανοέω (*metanoeō*), repentance commanded and given, two griefs, and repentance and faith as one turn seen from two sides, published 2026-12-24 |
 | 4.6 | Justified | [Justified](../salvation/justified.md), week five of [Saved](../series/saved.md): the tax collector's prayer (Luke 18:9-14) worked from Scripture, Romans 3:21-26 and 4, Zechariah 3, Galatians 2, and James 2 beside Paul, published 2026-12-22 |
 | 4.7 | Adopted | [Adopted](../salvation/adopted.md), week six of [Saved](../series/saved.md): υἱοθεσία (*huiothesia*) in its five uses, the Spirit of adoption and "Abba", Israel's sonship and Hosea's "sons of the living God", published 2026-12-22 |
 | 4.8 | Made holy | [Made Holy](../salvation/made-holy.md), week seven of [Saved](../series/saved.md): the two meanings of sanctification, what is now and what is being done, with Romans 7, Hebrews 10:29 and completion worked as the hard verses, published 2026-12-22 |

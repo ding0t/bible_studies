@@ -18,6 +18,7 @@ draft: false
 - [Grace](../../salvation/grace.md) — 17:9
 - [Heaven and Earth Will Pass Away](../../last-things/heaven-and-earth-will-pass-away.md) — 17:26-30
 - [Hurt by the Church: Wolves, Weeds and the Good Shepherd](../../christian-life/hurt-by-the-church.md) — 17:3-4
+- [Repentance](../../salvation/repentance.md) — 17:4
 - [Taken Before Judgment: Enoch, Noah, Lot and Elijah](../../last-things/taken-before-judgment.md) — 17:26-30
 - [The Cities of the Plain](../../scripture/cities-of-the-plain.md) — 17:28-32
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 17:10

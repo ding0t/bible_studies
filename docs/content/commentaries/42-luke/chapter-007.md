@@ -17,5 +17,6 @@ draft: false
 - [Jesus and Women](../../jesus/jesus-and-women.md) — 7:36-50
 - [Justified](../../salvation/justified.md) — 7:35
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 7:29
+- [Repentance](../../salvation/repentance.md) — 7:13
 - [Where Jesus Stopped Reading: Isaiah 61 in the Synagogue at Nazareth](../../jesus/where-jesus-stopped-reading.md) — 7:18-23
 <!-- commentary-index:auto-end -->

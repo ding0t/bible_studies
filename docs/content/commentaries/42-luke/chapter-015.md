@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Repentance](../../salvation/repentance.md) — 15:11-32 (primary passage)
 - [Justified](../../salvation/justified.md) — 15:1-2
 - [Teaching the Lord's Prayer at Home](../../christian-life/teaching-the-lords-prayer-at-home.md) — 15:11-32
 - [They Were Given White Robes](../../last-things/they-were-given-white-robes.md) — 15:21-22

@@ -16,6 +16,7 @@ draft: false
 - [Adopted](../../salvation/adopted.md) — 31:9
 - [Forgive Us Our Debts](../../christian-life/forgiveness.md) — 31:34
 - [Jesus, Priest in the Order of Melchizedek](../../jesus/melchizedek-priesthood.md) — 31:31-34
+- [Repentance](../../salvation/repentance.md) — 31:18-20
 - [The Almond](../../jesus/the-heavenly-pattern/almond.md) — 31:28
 - [The Bride of Christ](../../israel-and-church/bride-of-christ.md) — 31:32
 - [The Bright Morning Star: How Scripture Uses 'Star'](../../jesus/the-bright-morning-star.md) — 31:35-36

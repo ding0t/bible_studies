@@ -14,6 +14,7 @@ draft: false
 
 - [Faith](../../salvation/faith.md) — 2:13
 - [First Take the Log Out](../../christian-life/first-take-the-log-out.md) — 2:24-26
+- [Repentance](../../salvation/repentance.md) — 2:25
 - [Sin and Sexual Immorality](../../sin/sexual-immorality.md) — 2:22
 - [Test the Spirits: Recognising False Teachers and Wolves](../../christian-life/test-the-spirits.md) — 2:24-26
 - [The Thousand Years: What the Saints Do When Christ Reigns](../../last-things/the-thousand-years.md) — 2:12

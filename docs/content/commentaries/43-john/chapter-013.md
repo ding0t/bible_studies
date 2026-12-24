@@ -18,4 +18,5 @@ draft: false
 - [In Humility](../../christian-life/humility.md) — 13:1-17
 - [John son of Zebedee](../../biblical-figures/john.md) — 13:23
 - [Judas Iscariot](../../biblical-figures/judas-iscariot.md) — 13:21-30
+- [Repentance](../../salvation/repentance.md) — 13:10
 <!-- commentary-index:auto-end -->

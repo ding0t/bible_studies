@@ -21,6 +21,7 @@ draft: false
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 6:4
 - [Hurt by the Church: Wolves, Weeds and the Good Shepherd](../../christian-life/hurt-by-the-church.md) — 6:66-68
 - [Judas Iscariot](../../biblical-figures/judas-iscariot.md) — 6:70-71
+- [Repentance](../../salvation/repentance.md) — 6:37
 - [Run the Race: Come to Me, All Who Are Weary](../../christian-life/run-the-race.md) — 6:35-37
 - [Take Up Your Cross](../../christian-life/take-up-your-cross.md) — 6:38
 - [Teaching the Lord's Prayer at Home](../../christian-life/teaching-the-lords-prayer-at-home.md) — 6:22-35

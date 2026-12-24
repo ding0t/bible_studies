@@ -22,6 +22,7 @@ draft: false
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 12:9-14
 - [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 12:5-14
 - [Partakers of the Divine Nature](../../christian-life/partakers-of-the-divine-nature.md) — 12:2
+- [Repentance](../../salvation/repentance.md) — 12:16-17
 - [The Lord's Supper: Do This in Remembrance of Me](../../feasts/lords-supper.md) — 12:2
 - [The New Jerusalem](../../last-things/new-jerusalem.md) — 12:22-24
 - [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 12:2

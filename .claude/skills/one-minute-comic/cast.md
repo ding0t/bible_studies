@@ -54,12 +54,14 @@ The roles anyone may fill, varied by `tone` so a crowd is not clones:
 | `harlot` | Royal purple, a scarlet veil and a gold girdle, "arrayed in purple and scarlet, and adorned with gold" (Revelation 17:4); `holds = "cup"` for the golden cup. Babylon as John pictures her, a city (17:18): say so in the caption or `note`, and do not draw the beast or name the city |
 | `egyptian` | An Egyptian woman of rank: pleated white linen, a black shoulder-length wig, a gold broad collar, bare-headed. Drawn for Potiphar's wife, whom Scripture leaves unnamed; the dress is period background, so the comic's `note` says so. `holds = "garment"` for Joseph's garment (Genesis 39:12) |
 | `king` | A king in one of Jesus' parables (Matthew 18:23; 22:2): a gold circlet over short hair and a full beard, a slate-indigo robe and a purple stole (kings' purple, Judges 8:26). Generic and unnamed; the parables give no dress, so it is a fixed choice. Seat him with the `seat` prop, `stance = "sit"`, `dy = -0.14 * s` |
+| `father` | The father of Luke 15:11-32, a man in a story Jesus told: wheat-gold tunic, dark stole, grey hair and full beard, all a fixed choice since Luke gives no detail. Blank-faced like everyone |
+| `lost_son`, `found_son` | The younger son, one young man in two states: ragged and barefoot in the far country, then in the best robe with a ring and shoes (Luke 15:22). Give `found_son` `tone = 4` so his skin matches |
 | `robed` | A white robe and pale stole, no head cloth: one clothed in the robe "made white in the blood of the Lamb" (Revelation 7:14). Brighter than the priest's linen, so it reads as a gift and not an office |
 
 ## Poses, panels and props
 
 - `pose`: stand, point, open, praise, raise, shout, hold, grope, beg, fold, turn, heart, look_up.
-  `stance`: stand, walk, kneel, sit, lie (laid on the ground, head toward `face`). `face`: "left" or "right". Poses also include `run` and `offer` (an arm held out
+  `stance`: stand, walk, run (leaning forward, legs striding, for the father of Luke 15:20; pair it with `pose = "embrace"` for arms held out), kneel, sit, lie (laid on the ground, head toward `face`). `face`: "left" or "right". Poses also include `run`, `embrace` (both arms forward; overlap two figures for a hug, `repentance` panel 4) and `offer` (an arm held out
   with something in the hand).
 - **`bow = true`** tips the head forward, for one who "would not even lift up his eyes to heaven"
   (Luke 18:13); with `pose = "heart"` he beats his breast.
@@ -123,7 +125,7 @@ The roles anyone may fill, varied by `tone` so a crowd is not clones:
   `vine` (a grapevine on a trellis, heavy with clusters, John 15:1-5), `lampstand` (a household
   stand with a clay lamp burning on it, Matthew 5:15), `golden_lampstand` (one of Revelation 1:12's
   seven, drawn as a single gold stand with one flame; John gives no shape, so say so in the comic's
-  `note`; give `n = 7` with `x2` for the seven), `kophinos` (a small wicker basket), `spyris` (a large hamper), `loaf`, `sheep`, `sprout` (a young plant in tilled earth, 1 Corinthians 3:6), `hoard` (a storage jar glinting with gold in a freshly dug hole, Matthew 13:44; Matthew names no form for the treasure, so the `note` says so, citing Jeremiah 41:8's stores hidden in the field), `water` (a stream poured from a jar, falling down and right from `x`, `y`), `load` (a corded
+  `note`; give `n = 7` with `x2` for the seven), `kophinos` (a small wicker basket), `spyris` (a large hamper), `loaf`, `sheep`, `pig` (snout down among the pods, Luke 15:16), `house` (a flat-roofed house with a lit doorway), `sprout` (a young plant in tilled earth, 1 Corinthians 3:6), `hoard` (a storage jar glinting with gold in a freshly dug hole, Matthew 13:44; Matthew names no form for the treasure, so the `note` says so, citing Jeremiah 41:8's stores hidden in the field), `water` (a stream poured from a jar, falling down and right from `x`, `y`), `load` (a corded
   bundle, set down), `yoke`, `statue` (Nebuchadnezzar's image, shared with the History Chart), `stone` (in flight), `chaff` (the image's metals blowing away, Daniel 2:35), `mountain`, `bed` (a figure lying on it takes `dy = -0.075`), `ark`, `tower`, `tablets`, `rainbow`, `well` (a stone parapet, Jacob's well), `shaft` and `spring` (for thought pictures), and `hull`, which runs from
   `x` to `x2` and takes `front = true` so it is drawn over the people standing in it. For judgment
   scenes: `bema` (a raised stone tribunal with steps; a figure on it takes `dy = -0.156 * s`),

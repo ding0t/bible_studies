@@ -15,6 +15,7 @@ draft: false
 - [Faith](../../salvation/faith.md) — 3:7-8
 - [Jesus, Priest in the Order of Melchizedek](../../jesus/melchizedek-priesthood.md) — 3:7
 - [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 3:12-19
+- [Repentance](../../salvation/repentance.md) — 3:15
 - [Run the Race: Come to Me, All Who Are Weary](../../christian-life/run-the-race.md) — 3:1
 - [The Way](../../jesus/the-way.md) — 3:10
 - [Through a Glass, Darkly](../../christian-life/through-a-glass-darkly.md) — 3:13

@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [Idolatry](../../sin/idolatry.md) — 9:20
+- [Repentance](../../salvation/repentance.md) — 9:20-21
 - [Sin and Sorcery](../../sin/sorcery.md) — 9:21
 - [The Bright Morning Star: How Scripture Uses 'Star'](../../jesus/the-bright-morning-star.md) — 9:1
 - [The Golden Altar of Incense](../../jesus/the-heavenly-pattern/incense-altar.md) — 9:13

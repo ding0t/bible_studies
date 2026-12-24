@@ -14,7 +14,8 @@ series:
       why: "God's favour given freely to people who had earned the opposite: it saves you apart from anything you bring, and it trains you to live for Him."
     - study: salvation/faith.md
       why: "Leaning your whole weight on God and on what He has finished in Jesus, with Hebrews 11's witnesses around you."
-    - planned: "Repentance"
+    - study: salvation/repentance.md
+      why: "Turning back to God: His kindness leads you to it, He Himself grants it, and the Father runs to meet you while you are still a long way off."
     - study: salvation/justified.md
       why: "The tax collector went home with God's verdict: for the sake of His Son's blood God declares righteous the sinner who trusts Him."
     - study: salvation/adopted.md
@@ -26,7 +27,7 @@ series:
     - study: salvation/saved-as-through-fire.md
       why: "Saved, though only as through fire: what a believer's building is tested for, and snatching the drifting out of the flames."
 date_created: 2026-10-22
-date_modified: 2026-12-22
+date_modified: 2026-12-24
 ai_provider_models:
   - anthropic/claude-code
   - anthropic/claude-opus-5.5
@@ -39,8 +40,7 @@ He declares you righteous, adopts you as His child, makes you holy by His Spirit
 you can know you are His.
 
 The weeks follow the order of Ephesians 2:1-10: dead in sin, made alive by grace, saved through
-faith, and created in Christ Jesus for good works. The weeks marked *coming* are being written; the
-series can be run now with the published weeks, or in full once they are.
+faith, and created in Christ Jesus for good works.
 
 ## The weeks
 

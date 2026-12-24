@@ -17,4 +17,5 @@ draft: false
 - [Jesus, Priest in the Order of Melchizedek](../../jesus/melchizedek-priesthood.md) — 6:13-20
 - [Know the Truth](../../christian-life/know-the-truth.md) — 6:18
 - [Melchizedek in Second Temple Judaism](../../scripture/melchizedek-in-second-temple-judaism.md) — 6:19-20
+- [Repentance](../../salvation/repentance.md) — 6:1-6
 <!-- commentary-index:auto-end -->

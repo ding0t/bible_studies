@@ -18,6 +18,7 @@ draft: false
 - [James son of Zebedee](../../biblical-figures/james-son-of-zebedee.md) — 1:19-20
 - [John son of Zebedee](../../biblical-figures/john.md) — 1:19-20
 - [Prayer: Communion with God](../../christian-life/prayer-as-communion.md) — 1:35-37
+- [Repentance](../../salvation/repentance.md) — 1:15
 - [Scribes and Pharisees: a Trade and a School](../../scripture/scribes-and-pharisees.md) — 1:22
 - [The Angel of the LORD: God the Son Before Bethlehem](../../jesus/the-angel-of-the-lord.md) — 1:2
 - [The Way](../../jesus/the-way.md) — 1:2-3

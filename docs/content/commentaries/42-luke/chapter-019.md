@@ -18,6 +18,7 @@ draft: false
 - [Jesus and Women](../../jesus/jesus-and-women.md) — 19:9
 - [Justified](../../salvation/justified.md) — 19:1-10
 - [Prophecy Events and Times](../../last-things/prophecy-events-times.md) — 19:41-44
+- [Repentance](../../salvation/repentance.md) — 19:1-10
 - [The King on a Donkey: The Humble Beast from Abraham to the Triumphal Entry](../../jesus/the-king-on-a-donkey.md) — 19:29-41
 - [The Olivet Discourse](../../last-things/olivet-discourse.md) — 19:41-44
 - [The Parables of the Olivet Discourse](../../last-things/olivet-discourse-parables.md) — 19:11-27
