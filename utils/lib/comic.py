@@ -251,6 +251,11 @@ FIGURES = {
                       why="\"A chief tax collector and was rich\" (Luke 19:2), so a gold belt; \"small in stature\" (Luke 19:3), "
                           "so the comic file draws him at a smaller scale than anyone he stands beside. A terracotta-rose tunic "
                           "and a dark green stole are a fixed choice, kept apart from every other tunic colour."),
+    "jehoshaphat": dict(name="Jehoshaphat", study="salvation/faith.md", robes=["#a63d4a"], mantle="stole",
+                        mantle_fill="#e3cf9a", hair="short", beard="full", circlet=True, belt=GOLD,
+                        why="King of Judah (2 Chronicles 20:31), who sat \"arrayed\" in his royal robes (2 Chronicles "
+                            "18:9): a crimson robe, a pale gold stole and a plain gold circlet. The colours are a fixed "
+                            "choice, kept apart from the slate and purple of the parables' king."),
     "isaiah": dict(name="Isaiah", study="salvation/made-holy.md", robes=["#8fbab4"], mantle="stole",
                    mantle_fill="#4a3f38", hair="short", beard=True, belt="#6b5d49",
                    why="Isaiah the son of Amoz (Isaiah 1:1). He wore sackcloth at his waist (Isaiah 20:2), so a coarse "

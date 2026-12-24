@@ -35,6 +35,7 @@ Each is reserved once, in `FIGURES` in `utils/lib/comic.py`, and drawn the same 
 | `apollos` | Apollos | Cool grey-lilac tunic, dark brown stole, leather belt, short hair and beard (a fixed choice; Acts 18:24 gives only "a native of Alexandria" and "eloquent"), kept apart from Paul's rust so the two servants of 1 Corinthians 3:6 never read as one man | is-christ-divided |
 | `zacchaeus` | Zacchaeus | Terracotta-rose tunic, dark green stole, a gold belt since he "was rich" (Luke 19:2); draw him smaller than anyone beside him, "small in stature" (Luke 19:3) | justified |
 | `isaiah` | Isaiah son of Amoz | Pale sea-green tunic, dark umber stole, a coarse sackcloth belt (Isaiah 20:2), dark hair and short beard | made-holy |
+| `jehoshaphat` | Jehoshaphat, king of Judah | Crimson robe, pale gold stole, plain gold circlet, full beard: "arrayed" in royal robes (2 Chronicles 18:9), the colours a fixed choice | faith |
 
 ## Generic roles
 

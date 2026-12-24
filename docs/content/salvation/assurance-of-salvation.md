@@ -8,7 +8,7 @@ draft: false
 primary_passage: "1 John 5:11-13"
 bible_references: ["Acts 4:9-12", "Ephesians 1:13-14", "Ephesians 2:1-10", "John 3:16-18", "John 5:24", "John 6:37-40", "John 10:27-29", "Romans 8:1", "Romans 8:15-17", "Romans 8:31-39", "Romans 10:9-13", "Joel 2:32", "2 Corinthians 5:17", "Philippians 1:6", "Titus 3:4-7", "Hebrews 7:25", "2 Timothy 1:12", "1 Peter 1:3-5", "2 Peter 1:5-11", "Matthew 1:21"]
 date_created: 2026-08-24
-date_modified: 2026-12-22
+date_modified: 2026-12-24
 ai_provider_models:
   - anthropic/claude-code
   - anthropic/claude-opus-5
@@ -34,6 +34,8 @@ obedience. Confirmation is not the foundation, and confusing the two is where as
 turns into either presumption or despair.
 
 **In one sentence:** Assurance of salvation rests on the finished work of Jesus, the only name under heaven by which anyone is saved, received by grace through faith as God's gift; the Spirit's witness and a life of growing godliness confirm it, and the Son and the Father hold those who are His so that no one can snatch them away, so that you may know that you have eternal life.
+
+[![A one-minute comic in 5 panels. Panel 1 (1 John 2:19): two people walking away, and a man and two women who stayed watching them go. Caption: "Some have walked out of the church. John writes to the believers who stayed." John says: "They went out from us, but they were not of us". Panel 2 (Acts 4:7-14), a flashback: Peter speaking to two council members, John behind him and the healed man standing beside them. Caption: "John was there when Peter told the council whose name saves." Peter says: "there is no other name under heaven given among men by which we must be saved." Panel 3 (John 10:27-29): Jesus standing among His sheep with open arms, the flock gathered close around Him. Caption: "John had heard Jesus say who holds His people." Jesus says: "I give them eternal life, and they will never perish, and no one will snatch them out of my hand." Jesus says: "no one is able to snatch them out of the Father’s hand." Panel 4 (Romans 8:16; 2 Peter 1:5-10): the woman who stayed giving bread to a child, and the man who stayed with open hands. Caption: "God’s Spirit confirms it, and so does a life growing in love." Paul says: "The Spirit himself bears witness with our spirit that we are children of God". Panel 5 (1 John 5:13): John seated with a scroll beside a burning lamp. Caption: "So John tells them why he has written." John says: "I write these things to you who believe in the name of the Son of God, that you may know that you have eternal life." The point: Your assurance rests on what Jesus has done, and the Son and the Father hold you. When you doubt, look to Him. Whoever has the Son has life, and God wants you to know it (John 10:28-29; Acts 4:12; 1 John 5:11-13).](../assets/img/comics/assurance-of-salvation.svg)](../assets/img/comics/assurance-of-salvation.svg)
 
 ## Key Takeaways
 

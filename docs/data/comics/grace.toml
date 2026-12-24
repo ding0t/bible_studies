@@ -1,0 +1,125 @@
+# One-minute comic for docs/content/salvation/grace.md.
+# Drawn by: python3 utils/build_comics.py grace
+# ESV wording verified against study-notes.db (esv-study-bible), 2026-12-24.
+#
+# The study in five beats, told through the man it opens with: Saul drags believers to prison (Acts 8:3);
+# Jesus stops him on the road (Acts 9:3-5); he had earned judgment and grace overflowed (1 Timothy
+# 1:13-15); the same gift saves everyone who believes (Ephesians 2:8-9); and the grace that saved him
+# works in him (1 Corinthians 15:10).
+# Panel 3 is the beat the point rests on, so it has the full width.
+# What the text gives and the drawing follows: men and women, dragged off by Saul himself (Acts 8:3); a
+# light from heaven, Saul on the ground, a voice, and companions who saw no one (9:3-7), so Jesus is a
+# voice and the light. Acts 8:3 records no words, so panel 1 carries Paul's own later words about it.
+# The crosses have no figures on them, by the site's rule.
+# Ephesians is Paul's letter from prison (Ephesians 3:1; 6:20). Letters were read aloud to a church
+# (Colossians 4:16; 1 Thessalonians 5:27).
+
+title = "Grace for a persecutor"
+subtitle = "What God gave the man who hunted His people"
+layout = [[325, 1, 1], [320, 1], [330, 1, 1]]
+phone = true
+share = { panel = 3 }
+phone_layout = [[330, 1], [340, 1], [400, 1], [340, 1], [340, 1]]
+note = "Saul is Paul’s other name (Acts 13:9). Acts 8:3 records no words, so panel 1 has what Paul wrote about it years later."
+point = "Grace is God’s favour given freely, in His Son Jesus, to people who had earned the opposite. You cannot earn it, and your past does not put you out of its reach. Receive it through faith, and it will go on working in you (Ephesians 2:8-9; 1 Timothy 1:14-16; 1 Corinthians 15:10)."
+
+[[panel]]
+ref = "Acts 8:3; 1 Timothy 1:13"
+scene = "street"
+sky = "dusk"
+caption = "Saul drags off men and women who follow Jesus and puts them in prison."
+caption_w = 330
+shows = "Saul driving a man and a woman toward a barred prison window where another believer already stands"
+props = [
+  { what = "prison", x = 0.87, front = true, s = 0.72 },
+]
+cast = [
+  { who = "paul", id = "saul", name = "Saul", x = 0.13, face = "right", stance = "walk", pose = "point", s = 0.9, tag = "Saul" },
+  { who = "man", name = "a believer", x = 0.37, face = "right", stance = "walk", pose = "stand", tone = 2, bow = true, s = 0.78 },
+  { who = "woman", name = "a believer", x = 0.54, face = "right", stance = "walk", pose = "heart", tone = 1, bow = true, s = 0.78 },
+  { who = "man", name = "a prisoner", x = 0.87, face = "left", tone = 3, s = 0.72 },
+]
+say = [
+  { by = "paul", name = "Paul, years later", from = [1.05, 1.0], style = "text", text = "formerly I was a blasphemer, *persecutor*, and insolent opponent.", source = "esv", at = [0.42, 0.22], w = 210 },
+]
+
+[[panel]]
+ref = "Acts 9:3-5"
+scene = "vista"
+horizon = 0.5
+sky = "day"
+caption = "He sets out to arrest more. A light from heaven stops him."
+caption_w = 215
+shows = "Saul on his knees on the road in a blaze of light, one arm raised, and two companions standing back"
+cast = [
+  { who = "man", id = "men", name = "a companion", x = 0.10, x2 = 0.22, n = 2, face = "right", pose = ["stand", "raise"], depth = 0.3, s = 0.8 },
+  { who = "paul", id = "saul", name = "Saul", x = 0.54, face = "right", stance = "kneel", pose = "raise", s = 0.95 },
+]
+burst = { on = "saul", color = "gold" }
+say = [
+  { by = "jesus", name = "Jesus", from = [0.60, -0.1], style = "voice", text = "Saul, Saul, why are you persecuting *me*?", source = "esv", at = [0.27, 0.27], w = 165 },
+  { by = "jesus", name = "Jesus", from = [0.74, -0.1], style = "voice", text = "I am Jesus, whom you are persecuting.", source = "esv", at = [0.80, 0.16], w = 150 },
+]
+
+[[panel]]
+ref = "1 Timothy 1:13-15"
+scene = "hills"
+sky = "dawn"
+grade = "warm"
+caption = "Saul had earned God’s judgment. Years later, he writes what God gave him:"
+caption_w = 420
+shows = "Paul with a scroll, and three empty crosses on a hill at sunrise"
+props = [
+  { what = "crosses", x = 0.80, s = 0.72 },
+]
+cast = [
+  { who = "paul", x = 0.42, face = "right", pose = "hold", holds = "scroll", s = 1.0, tag = "Paul" },
+]
+say = [
+  { by = "paul", text = "the grace of our Lord *overflowed* for me", source = "esv", at = [0.17, 0.30], w = 170 },
+  { by = "paul", text = "Christ Jesus came into the world to *save sinners*, of whom I am the foremost.", source = "esv", at = [0.76, 0.13], w = 250 },
+]
+[panel.phone]
+props = [
+  { x = 0.72, s = 0.55 },
+]
+cast = [
+  { x = 0.20, s = 0.9 },
+]
+say = [
+  { at = [0.46, 0.20], w = 230 },
+  { at = [0.66, 0.37], w = 200 },
+]
+
+[[panel]]
+ref = "Ephesians 2:8-9; 3:1"
+scene = "room"
+caption = "Now Paul is the prisoner. His letter is read to the believers:"
+caption_w = 330
+shows = "a man reading Paul's letter aloud from a scroll to three believers, who hold out open, empty hands"
+cast = [
+  { who = "disciple", id = "reader", name = "a man reading the letter", x = 0.16, face = "right", pose = "hold", holds = "scroll", tone = 1, s = 0.85 },
+  { who = "woman", name = "a believer", x = 0.46, face = "left", stance = "sit", pose = "open", tone = 1, s = 0.8 },
+  { who = "man", name = "a believer", x = 0.66, face = "left", stance = "sit", pose = "open", tone = 2, s = 0.85 },
+  { who = "woman", name = "a believer", x = 0.86, face = "left", stance = "sit", pose = "open", tone = 3, s = 0.8 },
+]
+say = [
+  { by = "paul", name = "Paul", from = [1.05, 1.0], style = "text", text = "For by grace you have been saved through faith. And this is not your own doing; it is the *gift of God*", source = "esv", at = [0.62, 0.22], w = 245 },
+]
+
+[[panel]]
+ref = "1 Corinthians 15:10"
+scene = "street"
+sky = "day"
+caption = "The grace that saved Paul also sends him out to serve."
+caption_w = 330
+shows = "Paul speaking with open arms to a man, a woman and a child in a sunlit street"
+cast = [
+  { who = "paul", x = 0.20, face = "right", pose = "open", s = 0.95 },
+  { who = "woman", name = "a listener", x = 0.62, face = "left", pose = "heart", tone = 2, s = 0.8 },
+  { who = "child", name = "a child", x = 0.75, face = "left", pose = "look_up", s = 0.8 },
+  { who = "man", name = "a listener", x = 0.90, face = "left", pose = "stand", tone = 1, s = 0.85 },
+]
+say = [
+  { by = "paul", text = "I worked harder than any of them, though it was not I, but *the grace of God* that is with me.", source = "esv", at = [0.60, 0.21], w = 250 },
+]

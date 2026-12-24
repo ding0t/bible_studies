@@ -1,0 +1,114 @@
+# One-minute comic for docs/content/salvation/faith.md.
+# Drawn by: python3 utils/build_comics.py faith
+# ESV wording verified against study-notes.db (esv-study-bible), 2026-12-24.
+#
+# The study in five beats, told through the king it opens with: Jehoshaphat is powerless and turns his
+# eyes to God (2 Chronicles 20:3-13); God says the battle is His (20:14-15); the king leans on that word
+# and sends singers ahead of the army (20:20-22); a father with little faith brings it to Jesus (Mark
+# 9:17-24); and Jesus finishes the work faith rests on (John 19:30).
+# Panel 3 is the beat the point rests on, so it has the full width.
+# What the text gives and the drawing follows: Judah stood there "with their little ones, their wives,
+# and their children" (20:13); Jahaziel was a Levite of the sons of Asaph (20:14), and the Levitical
+# singers wore fine linen (2 Chronicles 5:12), so he and the singers wear the generic priest's white;
+# the singers "went before the army" (20:21). The enemy is not drawn. The boy lies on the ground (Mark
+# 9:20). The crosses have no figures on them, by the site's rule.
+
+title = "Our eyes are on you"
+subtitle = "What it means to have faith"
+layout = [[335, 1, 1], [365, 1], [325, 1, 1]]
+phone = true
+share = { panel = 3 }
+phone_layout = [[340, 1], [330, 1], [425, 1], [330, 1], [330, 1]]
+note = "Scripture says the singers wore “holy attire” (2 Chronicles 20:21). The white linen follows 2 Chronicles 5:12."
+point = "Faith is leaning your whole weight on God and on what He has finished in Jesus. The strength is in the One you trust, so even a weak faith can rest on Him. Bring Him the faith you have, and turn your eyes to Him (2 Chronicles 20:12; Mark 9:24; John 19:30; Romans 4:5)."
+
+[[panel]]
+ref = "2 Chronicles 20:2-13"
+scene = "temple"
+sky = "day"
+caption = "A great army is marching on Judah. King Jehoshaphat is afraid, and he prays."
+caption_w = 330
+shows = "King Jehoshaphat in the temple court looking up with raised hands, families of Judah standing behind him"
+cast = [
+  { who = "woman", id = "judah", name = "a woman of Judah", x = 0.76, face = "left", pose = "heart", tone = 1, s = 0.75 },
+  { who = "child", name = "a child", x = 0.65, face = "left", pose = "stand", s = 0.72 },
+  { who = "man", name = "a man of Judah", x = 0.91, face = "left", pose = "stand", tone = 1, s = 0.78 },
+  { who = "jehoshaphat", id = "king", x = 0.24, face = "right", pose = "open", s = 0.9 },
+]
+say = [
+  { by = "king", text = "For we are *powerless* against this great horde… We do not know what to do, but *our eyes are on you*.", source = "condensed", at = [0.64, 0.23], w = 235 },
+]
+
+[[panel]]
+ref = "2 Chronicles 20:14-18"
+scene = "temple"
+sky = "day"
+caption = "God’s Spirit comes on Jahaziel, a Levite, and he gives God’s answer."
+caption_w = 330
+shows = "Jahaziel the Levite speaking with an outstretched arm, and King Jehoshaphat on his knees with his head bowed"
+cast = [
+  { who = "priest", id = "jahaziel", name = "Jahaziel", x = 0.24, face = "right", pose = "point", s = 0.9 },
+  { who = "jehoshaphat", id = "king", x = 0.68, face = "left", stance = "kneel", pose = "heart", bow = true, s = 0.9 },
+]
+say = [
+  { by = "jahaziel", text = "Do not be afraid… for the battle is *not yours but God’s*.", source = "condensed", at = [0.66, 0.25], w = 200 },
+]
+
+[[panel]]
+ref = "2 Chronicles 20:20-22"
+scene = "vista"
+horizon = 0.5
+sky = "dawn"
+grade = "warm"
+caption = "Next morning he sends singers out in front of his army. As they sing, the LORD defeats the enemy."
+caption_w = 400
+shows = "King Jehoshaphat pointing the way, men of Judah with spears behind, and four singers in white walking out ahead of them all with raised hands"
+cast = [
+  { who = "man", id = "army", name = "a soldier of Judah", x = 0.05, x2 = 0.17, n = 3, face = "right", stance = "walk", holds = "spear", pose = "hold", s = 0.74 },
+  { who = "jehoshaphat", id = "king", x = 0.31, face = "right", pose = "point", s = 0.88 },
+  { who = "priest", id = "singers", name = "a singer", x = 0.58, x2 = 0.90, n = 4, face = "right", stance = "walk", pose = ["open", "praise", "open", "praise"], s = 0.8 },
+]
+say = [
+  { by = "king", text = "*Believe in the LORD* your God, and you will be established", source = "esv", at = [0.27, 0.235], w = 250 },
+  { by = "singers2", text = "Give thanks to the LORD, for his steadfast love endures forever.", source = "esv", at = [0.74, 0.19], w = 230 },
+]
+[panel.phone]
+cast = [
+  { x = 0.05, x2 = 0.17, s = 0.55 },
+  { x = 0.32, s = 0.75 },
+  { x = 0.56, x2 = 0.92, s = 0.62 },
+]
+say = [
+  { at = [0.27, 0.35], w = 160 },
+  { at = [0.76, 0.26], w = 150 },
+]
+
+[[panel]]
+ref = "Mark 9:20-24"
+scene = "plain"
+sky = "day"
+caption = "Centuries later, a father with a suffering son brings Jesus the faith he has."
+caption_w = 330
+shows = "a father kneeling with his arms held out to Jesus, his son lying on the ground between them"
+cast = [
+  { who = "man", id = "father", name = "the boy’s father", x = 0.20, face = "right", stance = "kneel", pose = "open", tone = 3, s = 0.9 },
+  { who = "child", name = "his son", x = 0.57, face = "left", stance = "lie", s = 0.8 },
+  { who = "jesus", x = 0.85, face = "left", pose = "open", s = 0.85 },
+]
+say = [
+  { by = "father", text = "I believe; *help my unbelief!*", source = "esv", at = [0.42, 0.27], w = 170 },
+]
+
+[[panel]]
+ref = "John 19:30"
+scene = "hills"
+sky = "storm"
+caption = "Then Jesus does for us what we have no power to do. From the cross He says:"
+caption_w = 330
+shows = "three empty crosses on a hill under a dark sky"
+props = [
+  { what = "crosses", x = 0.30, s = 0.8 },
+]
+say = [
+  { by = "jesus", name = "Jesus", from = [1.05, 1.0], style = "text", text = "It is *finished*", source = "esv", at = [0.75, 0.38], w = 150 },
+]

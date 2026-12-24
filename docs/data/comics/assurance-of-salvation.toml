@@ -1,0 +1,129 @@
+# One-minute comic for docs/content/salvation/assurance-of-salvation.md.
+# Drawn by: python3 utils/build_comics.py assurance-of-salvation
+# ESV wording verified against study-notes.db (esv-study-bible), 2026-12-24.
+#
+# The study in five beats, told through the letter it opens with: some have left the church (1 John
+# 2:19); one name saves (Acts 4:7-14), a flashback to the day John stood beside Peter; the Son and the
+# Father hold their own (John 10:27-29); the Spirit and a changed life confirm it (Romans 8:16; 2 Peter
+# 1:5-10); so John writes that you may know (1 John 5:13).
+# Panel 3 is the beat the point rests on, so it has the full width.
+# What the text gives and the drawing follows: Peter and John before the council with the healed man
+# standing beside them (Acts 4:13-14); the bread given is Peter's "brotherly affection" (2 Peter 1:7).
+# 1 John records no words from those who stayed, so they say nothing. The Father is not drawn.
+
+title = "Held fast"
+subtitle = "How you can know that you have eternal life"
+layout = [[345, 1, 1], [325, 1], [325, 1, 1]]
+phone = true
+share = { panel = 3 }
+phone_layout = [[330, 1], [345, 1], [410, 1], [330, 1], [330, 1]]
+note = "1 John does not name its writer. This comic follows the long tradition that he is John the apostle."
+point = "Your assurance rests on what Jesus has done, and the Son and the Father hold you. When you doubt, look to Him. Whoever has the Son has life, and God wants you to know it (John 10:28-29; Acts 4:12; 1 John 5:11-13)."
+
+[[panel]]
+ref = "1 John 2:19"
+scene = "room"
+caption = "Some have walked out of the church. John writes to the believers who stayed."
+caption_w = 330
+shows = "two people walking away, and a man and two women who stayed watching them go"
+cast = [
+  { who = "man", id = "gone", name = "a man leaving", x = 0.07, face = "left", stance = "walk", tone = 4, look = "faded", s = 0.8 },
+  { who = "woman", name = "a woman leaving", x = 0.21, face = "left", stance = "walk", tone = 2, look = "faded", s = 0.8 },
+  { who = "woman", id = "s1", name = "a believer who stayed", x = 0.56, face = "left", pose = "heart", tone = 0, s = 0.82 },
+  { who = "man", id = "s2", name = "a believer who stayed", x = 0.73, face = "left", pose = "stand", tone = 3, s = 0.85 },
+  { who = "woman", id = "s3", name = "a believer who stayed", x = 0.90, face = "left", pose = "fold", tone = 3, s = 0.82 },
+]
+say = [
+  { by = "john", name = "John", from = [1.05, 1.0], style = "text", text = "They went out from us, but they were *not of us*", source = "esv", at = [0.60, 0.24], w = 210 },
+]
+
+[[panel]]
+ref = "Acts 4:7-14"
+scene = "colonnade"
+flashback = true
+caption = "John was there when Peter told the council whose name saves."
+caption_w = 330
+shows = "Peter speaking to two council members, John behind him and the healed man standing beside them"
+cast = [
+  { who = "john", x = 0.10, face = "right", pose = "stand", s = 0.72, tag = "John" },
+  { who = "peter", x = 0.45, face = "right", pose = "open", s = 0.74, tag = "Peter" },
+  { who = "man", id = "lame", name = "the man who had been lame", x = 0.27, face = "right", pose = "heart", tone = 1, s = 0.72 },
+  { who = "authority", id = "council", name = "a council member", x = 0.78, x2 = 0.92, n = 2, face = "left", pose = ["fold", "stand"], s = 0.74 },
+]
+say = [
+  { by = "peter", text = "there is *no other name* under heaven given among men by which we must be saved.", source = "esv", at = [0.62, 0.225], w = 225 },
+]
+
+[[panel]]
+ref = "John 10:27-29"
+scene = "grassland"
+sky = "day"
+grade = "warm"
+caption = "John had heard Jesus say who holds His people."
+caption_w = 330
+shows = "Jesus standing among His sheep with open arms, the flock gathered close around Him"
+props = [
+  { what = "sheep", x = 0.33, s = 0.8, y = 0.84 },
+  { what = "sheep", x = 0.68, s = 0.8, face = "left", y = 0.84 },
+  { what = "sheep", x = 0.39, s = 1.0, y = 0.95, front = true },
+  { what = "sheep", x = 0.62, s = 1.0, face = "left", y = 0.95, front = true },
+  { what = "sheep", x = 0.24, s = 0.95, y = 0.93 },
+  { what = "sheep", x = 0.77, s = 0.95, face = "left", y = 0.92 },
+]
+cast = [
+  { who = "jesus", x = 0.505, face = "right", pose = "open", s = 1.0 },
+]
+say = [
+  { by = "jesus", text = "I give them eternal life, and they will never perish, and *no one will snatch them out of my hand*.", source = "esv", at = [0.20, 0.24], w = 240 },
+  { by = "jesus", text = "no one is able to snatch them out of *the Father’s hand*.", source = "esv", at = [0.80, 0.24], w = 220 },
+]
+[panel.phone]
+props = [
+  { x = 0.24, s = 0.6 },
+  { x = 0.76, s = 0.6 },
+  { x = 0.30, s = 0.75 },
+  { x = 0.72, s = 0.75 },
+  { x = 0.10, s = 0.7 },
+  { x = 0.92, s = 0.7 },
+]
+cast = [
+  { x = 0.51, s = 0.85 },
+]
+say = [
+  { at = [0.32, 0.17], w = 200 },
+  { at = [0.80, 0.25], w = 125 },
+]
+
+[[panel]]
+ref = "Romans 8:16; 2 Peter 1:5-10"
+scene = "street"
+sky = "day"
+caption = "God’s Spirit confirms it, and so does a life growing in love."
+caption_w = 330
+shows = "the woman who stayed giving bread to a child, and the man who stayed with open hands"
+cast = [
+  { who = "woman", id = "s1", name = "the woman who stayed", x = 0.22, face = "right", pose = "offer", holds = "loaf", tone = 0, s = 0.88 },
+  { who = "child", name = "a child", x = 0.45, face = "left", pose = "offer", s = 0.88 },
+  { who = "man", id = "s2", name = "the man who stayed", x = 0.80, face = "left", pose = "open", tone = 3, s = 0.88 },
+]
+say = [
+  { by = "paul", name = "Paul", from = [1.05, 1.0], style = "text", text = "The Spirit himself bears witness with our spirit that we are *children of God*", source = "esv", at = [0.56, 0.21], w = 240 },
+]
+
+[[panel]]
+ref = "1 John 5:13"
+scene = "room"
+sky = "night"
+grade = "warm"
+caption = "So John tells them why he has written."
+caption_w = 330
+shows = "John seated with a scroll beside a burning lamp"
+props = [
+  { what = "lampstand", x = 0.88, s = 0.8 },
+]
+cast = [
+  { who = "john", x = 0.24, face = "right", stance = "sit", pose = "hold", holds = "scroll", s = 1.0 },
+]
+say = [
+  { by = "john", text = "I write these things to you who believe in the name of the Son of God, *that you may know* that you have eternal life.", source = "esv", at = [0.58, 0.19], w = 250 },
+]

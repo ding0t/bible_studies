@@ -8,7 +8,7 @@ draft: false
 primary_passage: "Ephesians 2:4-9"
 bible_references: ["1 Timothy 1:13-15", "Acts 8:3", "Genesis 6:5-8", "Exodus 22:26-27", "Exodus 33:12-19", "Exodus 34:6-9", "Exodus 33:20", "Luke 1:30", "Luke 4:22", "Luke 6:32-35", "Matthew 5:46", "Luke 17:9", "1 Corinthians 15:57", "John 1:14-18", "2 Corinthians 8:9", "Romans 3:24", "John 15:25", "Galatians 2:21", "Romans 4:4-5", "Romans 11:2-6", "Romans 5:2", "Romans 5:8", "Romans 5:15-21", "Romans 6:1-2", "Romans 6:14", "Titus 2:1-14", "Titus 3:4-7", "Hebrews 12:6", "Exodus 19:5", "Psalm 130:8", "1 Corinthians 15:8-10", "1 Corinthians 15:58", "Ephesians 3:2", "Ephesians 3:7-8", "2 Corinthians 12:9", "Ephesians 2:10", "Ephesians 2:3", "Exodus 24:18", "Exodus 32:1", "Exodus 33:18", "Luke 2:52", "Acts 7:22", "Acts 9:3-6", "1 Timothy 2:4", "Deuteronomy 14:2", "2 Corinthians 7:4", "1 Corinthians 15:14", "Exodus 32:30-32", "Romans 9:15", "Psalm 112:4", "1 Timothy 1:16"]
 date_created: 2026-11-15
-date_modified: 2026-12-22
+date_modified: 2026-12-24
 ai_provider_models:
   - anthropic/claude-code
   - anthropic/claude-opus-5.5
@@ -32,6 +32,8 @@ hold. That is grace.
 **In one sentence:** Grace is God's favour given freely, in His Son Jesus, to people who had earned
 the opposite: it saves you apart from anything you bring, it overflows wherever sin has spread, and
 the same grace trains you to live for God and works in you as you serve Him.
+
+[![A one-minute comic in 5 panels. Panel 1 (Acts 8:3; 1 Timothy 1:13): Saul driving a man and a woman toward a barred prison window where another believer already stands. Caption: "Saul drags off men and women who follow Jesus and puts them in prison." Paul, years later says: "formerly I was a blasphemer, persecutor, and insolent opponent." Panel 2 (Acts 9:3-5): Saul on his knees on the road in a blaze of light, one arm raised, and two companions standing back. Caption: "He sets out to arrest more. A light from heaven stops him." Jesus says: "Saul, Saul, why are you persecuting me?" Jesus says: "I am Jesus, whom you are persecuting." Panel 3 (1 Timothy 1:13-15): Paul with a scroll, and three empty crosses on a hill at sunrise. Caption: "Saul had earned God’s judgment. Years later, he writes what God gave him:". Paul says: "the grace of our Lord overflowed for me". Paul says: "Christ Jesus came into the world to save sinners, of whom I am the foremost." Panel 4 (Ephesians 2:8-9; 3:1): a man reading Paul's letter aloud from a scroll to three believers, who hold out open, empty hands. Caption: "Now Paul is the prisoner. His letter is read to the believers:". Paul says: "For by grace you have been saved through faith. And this is not your own doing; it is the gift of God". Panel 5 (1 Corinthians 15:10): Paul speaking with open arms to a man, a woman and a child in a sunlit street. Caption: "The grace that saved Paul also sends him out to serve." Paul says: "I worked harder than any of them, though it was not I, but the grace of God that is with me." The point: Grace is God’s favour given freely, in His Son Jesus, to people who had earned the opposite. You cannot earn it, and your past does not put you out of its reach. Receive it through faith, and it will go on working in you (Ephesians 2:8-9; 1 Timothy 1:14-16; 1 Corinthians 15:10).](../assets/img/comics/grace.svg)](../assets/img/comics/grace.svg)
 
 ## Key Takeaways
 
