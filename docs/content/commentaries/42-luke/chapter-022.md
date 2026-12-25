@@ -14,6 +14,7 @@ draft: false
 
 - ["I Will Not Drink Again": The Last Supper and the Cups of Passover](../../feasts/last-supper-four-cups.md) — 22:14-20 (primary passage)
 - [Ancient Texts and Manuscripts](../../scripture/ancient-texts-manuscripts.md) — 22:19-20
+- [Christians and Deliverance Ministry](../../spiritual-beings/deliverance/christians-and-deliverance.md) — 22:31
 - [Ezekiel's Temple: The Glory Comes Back to Stay](../../last-things/ezekiels-temple.md) — 22:15-16
 - [In Humility](../../christian-life/humility.md) — 22:24-27
 - [Jesus and Women](../../jesus/jesus-and-women.md) — 22:25-27

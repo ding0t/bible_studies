@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Christians and Deliverance Ministry](../../spiritual-beings/deliverance/christians-and-deliverance.md) — 2:11
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 2:1
 - [Grace](../../salvation/grace.md) — 2:21
 - [John son of Zebedee](../../biblical-figures/john.md) — 2:9

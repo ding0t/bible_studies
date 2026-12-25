@@ -16,6 +16,7 @@ draft: false
 - [A New Heaven and a New Earth](../../last-things/new-heaven-and-new-earth.md) — 12:26-28
 - [Adopted](../../salvation/adopted.md) — 12:5-11
 - [Before Aaron: Who Offered Sacrifice?](../../jesus/priesthood-before-sinai.md) — 12:23
+- [Christians and Deliverance Ministry](../../spiritual-beings/deliverance/christians-and-deliverance.md) — 12:17
 - [Faith](../../salvation/faith.md) — 12:1-2
 - [Grace](../../salvation/grace.md) — 12:6
 - [Hurt by the Church: Wolves, Weeds and the Good Shepherd](../../christian-life/hurt-by-the-church.md) — 12:14-15

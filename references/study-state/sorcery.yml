@@ -88,7 +88,7 @@ stages:
         participles: šōʾēl ʾôb ("one who ASKS of a medium") and dōrēš ʾel-hammētîm ("one who
         INQUIRES of the dead"). 1 Chr 10:13-14 indicts Saul using BOTH the same verbs —
         lišʾôl bāʾôb lidrôš ("to ask of a medium, to inquire") and wəlōʾ-dāraš baYHWH ("and he did
-        not inquire of Yahweh"). Isa 8:19 uses dāraš 3x and closes with Deut 18:11's exact phrase
+        not inquire of Yahweh"). Isa 8:19 uses dāraš 2x and closes with Deut 18:11's exact phrase
         ʾel-hammētîm. So Chronicler and Isaiah both prosecute using the law's own vocabulary, and
         the sin they name is a *redirected inquiry*, not merely a forbidden technique. Verified
         word-by-word in MACULA WLC morphology, not inferred from English.
@@ -402,3 +402,17 @@ read_2026-09-26:
     - "'Sorcery in the New Testament' intro says pharmakeia-family words appear 'three times in Revelation (9:21; 18:23; 21:8; with 22:15)'; 'Sorcery in Revelation' says 'four occurrences'. Reconcile the count."
     - "'The same word for Elymas and for the Magi' names Elymas as a Jewish false prophet twice (once in each paragraph) -- possible merge candidate."
     - "Not verified: this pass checks structure only; the file had a review pass earlier but the simplify pass (fc436b3) rewrote sentences since."
+
+review_2026-12-26:
+  skill: review-bible-study + read-bible-study (subagent), applied by the main session after author approval
+  author_decisions:
+    - "Deuteronomy 18:15 stays read of one Prophet, with a sentence naming the line-of-prophets reading."
+  applied:
+    - "Isaiah 8:19 has darash twice (the ESV supplies the third 'inquire')."
+    - "pharmak- in Revelation counted as four throughout; nouns pharmakon and pharmakos."
+    - "ESV wording: Acts 13:6 'a certain magician'; Rev 9:21. Saul no longer said to have 'kept the law' (1 Sam 13:13)."
+    - "2 Kings 21:6 has five of the terms; eight of ten kashap uses are foreign or imported; item 8 never without item 7 (11 of 11; ob 16x)."
+    - "Rev 18:23 wording follows the Septuagint: Isaiah 47:9 has pharmakeia; linked both ways with the-harlot-and-the-bride.md."
+    - "References trimmed of material no longer in the body. 'The hinge' moved up; new sub-headings."
+  open:
+    - "1 Samuel 28:6 says Saul inquired, 1 Chronicles 10:14 that he did not; the verbs differ (shaal, darash) and the page does not say so."

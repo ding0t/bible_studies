@@ -76,7 +76,7 @@ What types are seen as shadows of a truth.
 - [Chapter 47](chapter-047.md) — 1 study(ies)
 - [Chapter 49](chapter-049.md) — 2 study(ies)
 - [Chapter 50](chapter-050.md) — 1 study(ies)
-- [Chapter 51](chapter-051.md) — 8 study(ies)
+- [Chapter 51](chapter-051.md) — 9 study(ies)
 - [Chapter 55](chapter-055.md) — 2 study(ies)
 - [Chapter 62](chapter-062.md) — 2 study(ies)
 - [Chapter 65](chapter-065.md) — 1 study(ies)

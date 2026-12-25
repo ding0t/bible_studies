@@ -4,9 +4,9 @@ category: "investigation"
 description: "Examining the biblical basis and practical approach to deliverance ministry"
 tags: ["status/investigation", "demons", "spiritual-warfare", "ministry", "method/word-study"]
 draft: false
-bible_references: ["Matthew 12:43-44", "Matthew 12:28", "Ephesians 1:14", "1 Peter 2:9", "1 Corinthians 3:23", "1 John 4:4", "2 Corinthians 5:17-18", "Colossians 1:12-13", "1 Corinthians 6:19-20", "1 Corinthians 6:17", "Mark 5:12", "1 Corinthians 12:1-11", "John 10:20-21", "2 Corinthians 12:7", "James 4:7", "Luke 8:36", "Matthew 12:25-29", "Matthew 12:45", "1 John 5:18", "Ephesians 4:26-27", "Acts 5:3-4", "Luke 13:10-17", "Matthew 16:23", "2 Corinthians 11:3-4", "Colossians 2:14-15", "1 Thessalonians 1:10", "2 Timothy 4:18", "2 Corinthians 1:10", "Matthew 6:13", "1 Peter 5:8-9", "Ephesians 6:13"]
+bible_references: ["Matthew 12:43-44", "Matthew 12:28", "Ephesians 1:14", "1 Peter 2:9", "1 Corinthians 3:23", "1 John 4:4", "2 Corinthians 5:17-18", "Colossians 1:12-13", "1 Corinthians 6:19-20", "1 Corinthians 6:17", "Mark 5:12", "1 Corinthians 12:1-11", "John 10:20-21", "2 Corinthians 12:7", "James 4:7", "Luke 8:36", "Matthew 12:25-29", "Matthew 12:45", "1 John 5:18", "Ephesians 4:26-27", "Acts 5:3-4", "Luke 13:10-17", "Matthew 16:23", "2 Corinthians 11:3-4", "Colossians 2:14-15", "1 Thessalonians 1:10", "2 Timothy 4:18", "2 Corinthians 1:10", "Matthew 6:13", "1 Peter 5:8-9", "Ephesians 6:13", "Job 2:7", "Luke 22:31", "Luke 6:18", "Acts 5:16", "Acts 10:38", "Romans 12:19", "Acts 25:16", "Hebrews 12:17", "John 7:39", "John 16:6", "Galatians 2:11", "1 Samuel 16:13-23", "Psalm 51:11", "John 14:16-17"]
 date_created: 2024-04-23
-date_modified: 2026-11-27
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-4.8
   - anthropic/claude-opus-5
@@ -15,7 +15,7 @@ ai_provider_models:
   - anthropic/claude-sonnet-5.5
 ---
 
-# Deliverance ministry
+# Christians and Deliverance Ministry
 
 Deliverance ministry sets out to free believers from demonic influence. Approach it with caution.
 Its methods can lead a believer into the spiritual confusion it promises to resolve.
@@ -30,13 +30,13 @@ you; it can attack you from outside, and you answer it by submitting to God and 
 - Demons are real, and Scripture takes them seriously.
 - Demons can possess or control the body of a non-believer.
 - A Christian cannot be possessed or indwelt by a demon, because the Holy Spirit already indwells
-  them. A Christian can be oppressed or attacked from the outside.
+  them. A Christian can be harassed or attacked from the outside.
 - The Greek word behind "demonized," δαιμονίζομαι, never describes a believer.
 - Scripture's word for deliverance, ῥύομαι, never describes an exorcism. A believer's deliverance
   was won at the cross, became theirs when they believed, and will be completed when Christ brings
   them into His kingdom.
-- The texts offered for a "demonized" believer describe temptation, deception or affliction from
-  outside, and the Epistles answer all of it with one verb: resist.
+- The texts offered for a "demonized" believer describe temptation, deception or affliction, and
+  three Epistles answer the devil with one verb: resist.
 - Christians who "manifest" in deliverance sessions have usually been led first through
   self-emptying (passivity, opening the mind, surrendering control), which Scripture warns against.
 - Some deliverance practices rest on what a demon "said" during a session. Those claims have no
@@ -49,16 +49,16 @@ you; it can attack you from outside, and you answer it by submitting to God and 
 - [The key term: "demonized"](#the-key-term-demonized). Where δαιμονίζομαι comes from, its 13
   occurrences (Luke's one use and John 10's onlooker among them), and Paul's different word for his
   own affliction.
-- [A demon cannot indwell a Christian](#a-demon-cannot-indwell-a-christian). Three reasons, the
-  third with the empty house of Matthew 12 read in its argument about houses, and the danger of
-  self-emptying.
-- [The texts offered for a demonized believer](#the-texts-offered-for-a-demonized-believer) and
-  [Accounting for manifestations](#accounting-for-manifestations). Ephesians 4:27, Ananias, the bent
-  woman, Peter and "a different spirit", each read in its context; then the signs seen in sessions,
-  and diagnostic techniques close to divination.
-- [What Scripture calls deliverance](#what-scripture-calls-deliverance) and
-  [How a believer stands](#how-a-believer-stands). The verb ῥύομαι in its three tenses, and the one
-  verb three apostles give for facing the devil.
+- [A demon cannot indwell a Christian](#a-demon-cannot-indwell-a-christian). Three reasons, then the
+  empty house of Matthew 12 read in its argument about houses, and the danger of self-emptying.
+- [What Scripture calls deliverance](#what-scripture-calls-deliverance). The verb ῥύομαι in its
+  three tenses.
+- [The texts offered for a demonized believer](#the-texts-offered-for-a-demonized-believer).
+  Saul, Ephesians 4:27, Ananias, the bent woman, Peter and "a different spirit", each read in its context.
+- [Accounting for manifestations](#accounting-for-manifestations). The signs seen in sessions, and
+  diagnostic techniques close to divination.
+- [How a believer stands](#how-a-believer-stands). The one verb three apostles give for facing the
+  devil.
 - [What this shows about God](#what-this-shows-about-god).
 
 ## What deliverance ministry teaches
@@ -80,13 +80,14 @@ The preparatory details usually ask the person to:
 - identify any historical addiction or abuse;
 - identify any occult activity.
 
-Bradley stopped. The people she ministered to were survivors of severe abuse, and she "quickly came
+Bradley stopped leading traditional sessions. Many of the people she ministered to were survivors of
+severe abuse, and she "quickly came
 to believe that it was, in fact, re-traumatizing them instead."
 
 ### What it adds to the cross
 
-- Proponents affirm Jesus' death on the cross, and describe deliverance as "appropriating the work
-  of Jesus on the cross." The concern is what they add on top of the atonement.
+- Proponents affirm Jesus' death on the cross, and describe deliverance as a way of
+  applying what He won there. The concern is what they add on top of the atonement.
 - The teaching implies there is "more" to receive from God than Christ's finished work has
   accomplished.
 - It takes biblical principles and twists them, and often blends them with therapeutic language:
@@ -97,14 +98,16 @@ to believe that it was, in fact, re-traumatizing them instead."
 The whole case for a Christian coming under demonic control turns on one word:
 **δαιμονίζομαι** (*daimonizomai*, dye-mo-NID-zoh-my, G1139). Deliverance teaching treats
 "possessed" and "demonized" as two conditions. It concedes the first cannot happen to a believer and
-claims the second can. The Greek has no such distinction. Both English words translate one verb,
-and the New Testament has no second word for a lesser condition.
+claims the second can. The Greek has no such distinction. Both English words translate one verb.
+The New Testament's other expressions, "troubled with unclean spirits" (Luke 6:18, ESV), "afflicted
+with unclean spirits" (Acts 5:16, ESV) and "oppressed by the devil" (Acts 10:38, ESV), describe
+people who were healed, and none is said of a believer.
 
 ### Where the word comes from
 
 In classical Greek δαίμων was a fairly neutral term: a divine or semi-divine spirit that need not be
 malevolent. By the time of the Septuagint the word family had taken on a sharply negative sense. The
-"gods" of the pagan nations are called δαιμόνια (Deuteronomy 32:17; Psalm 96:5 LXX). Second Temple
+"gods" of the pagan nations are called δαιμόνια (Deuteronomy 32:17; Psalm 96:5, numbered 95:5 in the Septuagint). Second Temple
 Jewish literature (1 Enoch, Jubilees; see [The Zadok Calendar](../../feasts/zadok-calendar.md) for
 more on this literature) develops a fuller demonology behind that usage. The verb δαιμονίζομαι itself
 has little history outside the New Testament, so its meaning comes from how the New Testament uses
@@ -116,8 +119,8 @@ The word occurs 13 times in the New Testament (7 in Matthew, 4 in Mark, 1 in Luk
 of them in the Gospels. Acts and the Epistles discuss spiritual conflict at length in other
 vocabulary. Every occurrence but John 10:21 (below):
 
-- describes someone brought to or encountered by Jesus during His earthly, pre-Pentecost ministry
-  (the Gadarene demoniac in Matthew 8, Mark 5 and Luke 8, the mute man in Matthew 9:32, the
+- describes someone Jesus healed during His earthly, pre-Pentecost ministry
+  (the demoniacs of Matthew 8, Mark 5 and Luke 8, the mute man in Matthew 9:32, the
   blind-and-mute man in Matthew 12:22, the Canaanite woman's daughter in Matthew 15:22, and so on);
 - describes someone who is *not* a follower of Jesus.
 
@@ -141,20 +144,22 @@ someone's state, and it carries no clinical category with agreed boundaries.
 
 ### Paul's word for a believer harassed
 
-Paul describes a "messenger of Satan" sent to harass him in 2 Corinthians 12:7 (ESV). The verb he
-uses is **κολαφίζω** (*kolaphizō*, koh-lah-FEED-zoh, G2852, "to buffet, strike"). It occurs five
+Paul writes that "a thorn was given me in the flesh, a messenger of Satan to harass me" (2
+Corinthians 12:7, ESV). The verb he uses is **κολαφίζω** (*kolaphizō*, koh-lah-FEED-zoh, G2852, "to buffet, strike"). It occurs five
 times in the New Testament, and the other four describe human blows: Jesus struck at His trial
 (Matthew 26:67; Mark 14:65), Paul's own treatment (1 Corinthians 4:11) and a slave beaten (1 Peter
 2:20). When Paul described a believer afflicted by a demonic messenger, he chose a word for blows
-from outside. One verse suggests this more than it proves it.
+from outside. One verse suggests this more than it proves it. This study follows the ESV's word there
+and says a believer is "harassed", because "oppressed" is how the ESV translates δαιμονίζομαι in
+seven of its thirteen uses (Matthew 12:22, for example).
 
 ### What the word establishes
 
 δαιμονίζομαι is Gospel-era vocabulary. It describes people outside the community of Jesus'
 followers, whom He heals as evidence of His authority over the kingdom of darkness: "If it is by the
 Spirit of God that I cast out demons, then the kingdom of God has come upon you" (Matthew 12:28,
-ESV). Scripture never applies it to a believer. The one time Scripture describes a believer under
-demonic harassment, it uses different language. Nothing in the word's usage makes "demonized" a
+ESV). Scripture never applies it to a believer. Where Scripture describes believers under Satan's attack
+(Job 2:7; Luke 22:31; 2 Corinthians 12:7), it uses different language. Nothing in the word's usage makes "demonized" a
 distinct, lesser condition a believer can be in. That is a redefinition dressed up as a translation
 nuance.
 
@@ -189,6 +194,8 @@ A believer is God's own possession.
 >
 > 23 and you are Christ's, and Christ is God's.
 
+#### God keeps what He owns
+
 The One who owns you keeps you:
 
 > ✝️ 1 John 5:18 (ESV)
@@ -202,13 +209,15 @@ is ἅπτεται (*haptetai*, HAP-teh-tie, G680), "to lay hold of". The ESV St
 "causing permanent spiritual loss": a believer can still be attacked, as Paul was, and cannot be
 taken.
 
+#### Delivered into His Son's kingdom
+
 God has already delivered you:
 
 > ✝️ Colossians 1:12-13 (ESV)
 >
 > 12 giving thanks to the Father, who has qualified you to share in the inheritance of the saints in light. 13 He has delivered us from the domain of darkness and transferred us to the kingdom of his beloved Son.
 
-God delivered you when He transferred you into His Son's kingdom. It isn't a session to book.
+God delivered you when He transferred you into His Son's kingdom.
 [What Scripture calls deliverance](#what-scripture-calls-deliverance) follows the verb through the
 New Testament.
 
@@ -246,7 +255,7 @@ Matthew 12:43 wanders through places.
 >
 > 12 and they begged him, saying, "Send us to the pigs; let us enter them."
 
-#### The empty house, and the danger of self-emptying
+### The empty house of Matthew 12
 
 Jesus tells this picture at the end of an argument about houses. Accused of casting out demons by
 Beelzebul, He answers that "no city or house divided against itself will stand" (Matthew 12:25, ESV).
@@ -265,6 +274,8 @@ Him. The picture still describes a person, since "a person" is what the spirit l
 Spirit. Left empty, it is a place a demon can occupy. A believer is the third house: the Spirit
 fills it, and the strong man is bound.
 
+### The danger of self-emptying
+
 So the danger of the swept house falls first on the unbeliever in a deliverance session. A spirit
 driven out of a life that is never given to Christ leaves the house empty. For the believer, the
 danger is the self-emptying itself. Scripture asks for the opposite posture before the devil: "Be
@@ -273,9 +284,55 @@ sober-minded; be watchful" (1 Peter 5:8, ESV), and "be transformed by the renewa
 sincere and pure devotion to Christ" (2 Corinthians 11:3, ESV). A practice that switches the mind off
 opens it to that.
 
+## What Scripture calls deliverance
+
+"Delivered" in Colossians 1:13 is ῥύομαι (*rhyomai*, HROO-oh-my, G4506), "to rescue".
+
+### Fifteen verses, none an exorcism
+
+ῥύομαι occurs in fifteen verses of the New Testament, and none of them describes an exorcism. The Gospels use other
+verbs for that: Jesus "cast out" demons (Matthew 12:28) and they "came out" (Luke 8:33). ῥύομαι is
+rescue from enemies (Luke 1:74), from death (2 Corinthians 1:10), from the domain of darkness
+(Colossians 1:13) and from the wrath to come (1 Thessalonians 1:10).
+
+### Done, continuing, still to come
+
+Paul uses it in three tenses:
+
+- **Done.** "He has delivered us from the domain of darkness" (Colossians 1:13, ESV), the aorist
+  ἐρρύσατο: a rescue completed when God brought you into His Son's kingdom. It was won at the cross,
+  where God canceled "the record of debt that stood against us with its legal demands" and
+  "disarmed the rulers and authorities" (Colossians 2:14-15, ESV).
+- **Continuing.** "Jesus who delivers us from the wrath to come" (1 Thessalonians 1:10, ESV), the
+  present participle ῥυόμενον. Jesus taught His disciples to ask for it: "deliver us from evil"
+  (Matthew 6:13, ESV).
+- **Still to come.** "The Lord will rescue me from every evil deed and bring me safely into his
+  heavenly kingdom" (2 Timothy 4:18, ESV), the future ῥύσεται.
+
+One verse holds the first and the last: "He delivered us from such a deadly peril, and he will deliver us. On him
+we have set our hope that he will deliver us again" (2 Corinthians 1:10, ESV).
+
+### When a believer is delivered
+
+So Scripture answers the question "when is a believer delivered?" The victory was won at the cross.
+It became yours when you believed. You pray for it as Jesus taught, and God will complete it when He
+brings you into His kingdom. In every tense God is the One who delivers.
+
 ## The texts offered for a demonized believer
 
 Deliverance teaching rests its case on a handful of texts. Each deserves a hearing in its context.
+
+### Saul's "harmful spirit" (1 Samuel 16:14)
+
+**The case for.** Saul was the LORD's anointed king, and "a harmful spirit from the LORD tormented
+him" (1 Samuel 16:14, ESV).
+
+**The case against.** The first half of the verse gives the condition: "the Spirit of the LORD
+departed from Saul." He was tormented after the Spirit had left him. David, anointed in the verse
+before, prayed "take not your Holy Spirit from me" (Psalm 51:11, ESV). Jesus promised His disciples a
+Helper "to be with you forever" (John 14:16, ESV), and everyone who believes in Him is "sealed with
+the promised Holy Spirit" (Ephesians 1:13, ESV). The relief Saul found came as David played the lyre
+(1 Samuel 16:23), and no one cast the spirit out.
 
 ### "Give no opportunity to the devil" (Ephesians 4:27)
 
@@ -301,13 +358,13 @@ Peter asks, "Ananias, why has Satan filled your heart to lie to the Holy Spirit"
 to Barnabas (Acts 4:36-5:1) and never calls him one. The phrase itself describes influence on the
 heart. John uses the same verb with the same object, πληρόω (*plēroō*, play-RO-oh, G4137) with
 καρδία, "heart", when Jesus tells the disciples, "sorrow has filled your heart" (John 16:6, ESV).
-Peter's next question makes the act Ananias's own: "Why is it that you have contrived this deed in
+Peter's last question to him makes the act Ananias's own: "Why is it that you have contrived this deed in
 your heart?" (Acts 5:4, ESV). Peter casts nothing out. He names a sin, and God judges it.
 
 ### "A daughter of Abraham whom Satan bound" (Luke 13:16)
 
 **The case for.** A woman who "glorified God" (Luke 13:13, ESV) had been bound by Satan for eighteen
-years (Luke 13:16).
+years (Luke 13:16). Luke says she "had had a disabling spirit" (Luke 13:11, ESV).
 
 **The case against.** "Daughter of Abraham" names her as an Israelite, as "son of Abraham" names
 Zacchaeus (Luke 19:9). She was healed before Pentecost, when "as yet the Spirit had not been given,
@@ -331,7 +388,7 @@ same sentence. The danger is false teaching, and the test is the gospel they fir
 
 ### What the texts show
 
-Each text describes temptation, deception or affliction from outside. Each is answered by a rebuke,
+Each text describes temptation, deception or affliction. Each is answered by a rebuke,
 by repentance, by the truth or by Jesus' healing. None shows a spirit cast out of someone the Holy
 Spirit indwells.
 
@@ -340,7 +397,7 @@ Spirit indwells.
 Christians in deliverance sessions do shake, cough and cry out. The session's own method, its
 passivity, suggestion and expectation, is enough to produce these signs. So the question is whether
 the signs are demonic or a predictable response to the method. Where a spirit is involved in a
-believer's distress, it is oppressing them from outside;
+believer's distress, it is harassing them from outside;
 [Deliverance and the Edge of Sorcery](deliverance-and-the-edge-of-sorcery.md#when-a-believer-manifests)
 sets out the explanations.
 
@@ -348,31 +405,6 @@ Christians can wander unawares into practices closer to [sorcery](../../sin/sorc
 biblical prayer and confession. Some diagnostic techniques, such as naming specific "spirits" by
 discernment or tracing generational curses, sit close to the divination Scripture condemns
 (Deuteronomy 18:10-11). Sincere Christian intent does not change what the practice is.
-
-## What Scripture calls deliverance
-
-"Delivered" in Colossians 1:13 is ῥύομαι (*rhyomai*, HROO-oh-my, G4506), "to rescue". It occurs in
-fifteen verses of the New Testament, and none of them describes an exorcism. The Gospels use other
-verbs for that: Jesus "cast out" demons (Matthew 12:28) and they "came out" (Luke 8:33). ῥύομαι is
-rescue from enemies (Luke 1:74), from death (2 Corinthians 1:10), from the domain of darkness
-(Colossians 1:13) and from the wrath to come (1 Thessalonians 1:10). Paul uses it in every tense:
-
-- **Done.** "He has delivered us from the domain of darkness" (Colossians 1:13, ESV), the aorist
-  ἐρρύσατο: a rescue completed when God brought you into His Son's kingdom. It was won at the cross,
-  where God canceled "the record of debt that stood against us with its legal demands" and
-  "disarmed the rulers and authorities" (Colossians 2:14-15, ESV).
-- **Continuing.** "Jesus who delivers us from the wrath to come" (1 Thessalonians 1:10, ESV), the
-  present participle ῥυόμενον. Jesus taught His disciples to ask for it: "deliver us from evil"
-  (Matthew 6:13, ESV).
-- **Still to come.** "The Lord will rescue me from every evil deed and bring me safely into his
-  heavenly kingdom" (2 Timothy 4:18, ESV), the future ῥύσεται.
-
-One verse holds all three: "He delivered us from such a deadly peril, and he will deliver us. On him
-we have set our hope that he will deliver us again" (2 Corinthians 1:10, ESV).
-
-So Scripture answers the question "when is a believer delivered?" The victory was won at the cross.
-It became yours when you believed. You pray for it as Jesus taught, and God will complete it when He
-brings you into His kingdom. In every tense God is the One who delivers.
 
 ## How a believer stands
 

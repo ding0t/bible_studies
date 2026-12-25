@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Christians and Deliverance Ministry](../../spiritual-beings/deliverance/christians-and-deliverance.md) — 10:38
 - [Dreams and Visions: Godly and Otherwise](../../holy-spirit/dreams-and-visions/index.md) — 10:9-16
 - [Fasting](../../christian-life/fasting.md) — 10:30
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 10:40

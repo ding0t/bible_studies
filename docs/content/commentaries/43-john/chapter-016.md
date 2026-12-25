@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Christians and Deliverance Ministry](../../spiritual-beings/deliverance/christians-and-deliverance.md) — 16:6
 - [Know the Truth](../../christian-life/know-the-truth.md) — 16:13
 - [Prayer: Communion with God](../../christian-life/prayer-as-communion.md) — 16:23-24
 - [The Day No One Knows](../../jesus/the-day-no-one-knows.md) — 16:30

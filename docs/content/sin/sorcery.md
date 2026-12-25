@@ -5,9 +5,9 @@ description: "Why Scripture forbids sorcery: an exegetical study of Deuteronomy 
 tags: ["sorcery", "witchcraft", "divination", "spiritual-warfare", "method/word-study", "deuteronomy"]
 draft: false
 primary_passage: "Deuteronomy 18:9-22"
-bible_references: ["Genesis 15:16", "Exodus 7:8-13", "Exodus 22:18", "Leviticus 19:31", "Leviticus 20:6", "Leviticus 20:27", "Numbers 23:23", "Deuteronomy 13:1-5", "1 Samuel 28:3-25", "1 Chronicles 10:13-14", "2 Kings 21:6", "2 Kings 23:24", "Isaiah 8:19-20", "Isaiah 44:24-26", "Isaiah 47:9-15", "Daniel 2:27-28", "Micah 5:12", "Nahum 3:4", "Malachi 3:5", "Matthew 2:1-12", "Acts 3:22-23", "Acts 8:9-24", "Acts 13:4-12", "Acts 16:16-18", "Acts 19:11-20", "Galatians 5:19-21", "Revelation 9:21", "Revelation 18:23", "Revelation 21:8", "Revelation 22:15"]
+bible_references: ["Genesis 15:16", "Exodus 7:8-13", "Exodus 22:18", "Leviticus 19:31", "Leviticus 20:6", "Leviticus 20:27", "Numbers 23:23", "Deuteronomy 13:1-5", "1 Samuel 28:3-25", "1 Chronicles 10:13-14", "2 Kings 21:6", "2 Kings 23:24", "Isaiah 8:19-20", "Isaiah 44:24-26", "Isaiah 47:9-15", "Daniel 2:27-28", "Micah 5:12", "Nahum 3:4", "Malachi 3:5", "Matthew 2:1-12", "Acts 3:22-23", "Acts 8:9-24", "Acts 13:4-12", "Acts 16:16-18", "Acts 19:11-20", "Galatians 5:19-21", "Revelation 9:21", "Revelation 18:23", "Revelation 21:8", "Revelation 22:15", "Deuteronomy 34:10", "2 Chronicles 33:2-6", "1 Samuel 28:3-7"]
 date_created: 2024-04-24
-date_modified: 2026-11-15
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -34,7 +34,11 @@ quotes this oracle to the crowd in Solomon's Portico and names its fulfilment ou
 'The Lord God will raise up for you a prophet like me from your brothers'" (Acts 3:22), applying it
 to the risen Jesus. Stephen quotes the same verse (Acts 7:37), and the crowds who saw the feeding of
 the five thousand reached for it independently: "This is indeed the Prophet who is to come into the
-world!" (John 6:14; compare John 1:21, 45; 7:40).
+world!" (John 6:14; compare John 1:21, 45; 7:40). Some interpreters read "a prophet" as the whole
+line of Israel's prophets, ending in Christ, because the same passage gives a standing test for
+prophets (Deuteronomy 18:20-22). This study reads it of one Prophet: the noun is singular throughout,
+Deuteronomy closes with "there has not arisen a prophet since in Israel like Moses" (Deuteronomy
+34:10, ESV), and Peter names Jesus.
 
 The placement is the point. God bans every route to hidden knowledge in verses 10-14 and then, in
 the very next breath, promises the route He *is* providing. God forbids divination because He intends
@@ -66,18 +70,18 @@ His people to hear from Him — finally, through His Son Jesus.
 Sorcery in Scripture is a question about *where you go when you need to know something*. That makes
 it a live question for people who would never touch a tarot deck.
 
-- Examine what you reach for first in a crisis, when God has not yet answered. Saul kept the law
-  until the Philistines massed at Shunem and heaven went silent (1 Samuel 28:6-7); the medium came
-  after the silence, not before it. Unanswered prayer is the pressure point, and the temptation is
+- Examine what you reach for first in a crisis, when God has not yet answered. Saul had
+  put the mediums out of the land, until the Philistines massed at Shunem and heaven went silent
+  (1 Samuel 28:3-7); the medium came after the silence. Unanswered prayer is the pressure point, and the temptation is
   not usually to occultism but to any source that will give an answer faster.
 - Take stock of what you own and consume that trades in hidden knowledge or spiritual power —
   horoscopes, mediums, "energy" practices, spiritual-warfare methods promising results by technique.
   The Ephesian believers did not shelve their books or resell them. They burned them publicly and
-  counted the cost out loud (Acts 19:19).
+  counted the cost (Acts 19:19).
 - Test claims by their content, not their power. Deuteronomy 13:1-5 grants that the sign may come
   true and still says do not listen. A thing being real is not a reason to trust it.
 - Refuse to treat God's power as a technique to be acquired. Simon was baptised and still thought
-  the Spirit could be bought (Acts 8:18-23). The sorcerer's instinct outlived his conversion, and
+  the Spirit could be bought (Acts 8:18-23). The sorcerer's instinct outlived his baptism, and
   Peter named it as a matter of the heart, not of method.
 
 ### Prayer
@@ -92,8 +96,8 @@ name of Jesus, the Prophet you raised up, to whom we listen. Amen.
 
 ## Study outline
 
-1. **The passage** — [Where the prohibition sits](#where-the-prohibition-sits) · [Historical and cultural context](#historical-and-cultural-context) · [Nine practices, named](#nine-practices-named). Where the list sits in Deuteronomy, its setting in Canaan, and the nine practices it names.
-2. **The argument** — [The hinge](#the-hinge-who-you-listen-to) · [The mark of the nations](#sorcery-as-the-mark-of-the-nations) · [Inquiry](#the-word-that-carries-the-argument-inquiry) · [Chirping and muttering](#chirping-muttering-and-words-in-the-mouth). The listen/listen hinge of verses 14-15, *kāšap* as the nations' word, the inquiry verbs Chronicles and Isaiah use against Saul and Judah, and Isaiah's chirping mediums set against the test of a prophet's word.
+1. **The passage** — [Where the prohibition sits](#where-the-prohibition-sits) · [The hinge](#the-hinge-who-you-listen-to) · [Historical and cultural context](#historical-and-cultural-context) · [Nine practices, named](#nine-practices-named). Where the list sits in Deuteronomy, the listen/listen hinge of verses 14-15, its setting in Canaan, and the nine practices it names.
+2. **The argument** — [The mark of the nations](#sorcery-as-the-mark-of-the-nations) · [Inquiry](#the-word-that-carries-the-argument-inquiry) · [Chirping and muttering](#chirping-muttering-and-words-in-the-mouth). *Kāšap* as the nations' word, the inquiry verbs Chronicles and Isaiah use against Saul and Judah, and Isaiah's chirping mediums set against the test of a prophet's word.
 3. **What sorcery can do** — [What sorcery can and cannot do](#what-sorcery-can-and-cannot-do) · [Elymas and the Magi](#the-same-word-for-elymas-and-for-the-magi). Practitioners who produce something and then hit a wall, the one word *magos* used for Elymas and for the Magi, and Daniel as chief of the magicians.
 4. **The New Testament** — [Sorcery in the New Testament](#sorcery-in-the-new-testament) · [Sorcery in Revelation](#sorcery-in-revelation). *Pharmakeia*, three episodes in Acts, and Revelation's four occurrences.
 5. **What carries over** — [What binds then, and what binds now](#what-binds-then-and-what-binds-now) · [Theological principle](#theological-principle). What binds then and now, and the theological principle.
@@ -131,6 +135,19 @@ listen to magicians; Israel is to listen to God's prophet. The *NIV Biblical The
 calls the list the most complete inventory of occult practice in the Bible, given at this length to
 mark off the prophetic role from everything resembling it.
 
+## The hinge: who you listen to
+
+The turn from verse 14 to verse 15 runs on one repeated verb. In verse 14 the nations
+<span dir="rtl">יִשְׁמָעוּ</span> (*yišmāʿû*, H8085, "they listen") to soothsayers and diviners. In verse 15
+Israel is told <span dir="rtl">תִּשְׁמָעוּן</span> (*tišmāʿûn*, "you shall listen") to the coming
+prophet. It is the same verb, <span dir="rtl">שָׁמַע</span> (*šāmaʿ*, H8085), in consecutive
+sentences, once of the nations and once of Israel. Between them stands a blunt Hebrew clause:
+<span dir="rtl">וְאַתָּה לֹא כֵן</span> (*wəʾattâ lōʾ kēn*) — "but you, not so."
+
+Everyone listens to something. Deuteronomy 18 does not command Israel to stop seeking guidance; it
+tells them where the guidance will come from. This shows that God means to be heard: He supplies the
+voice His people need, so you are never left with only the diviners to listen to.
+
 ## Historical and cultural context
 
 Moses is addressing the generation about to cross into Canaan, and he identifies the practices as
@@ -154,7 +171,7 @@ offer heads the list of things people offer to make the powers speak.
 
 ## Nine practices, named
 
-The Hebrew of verses 10-11 lists nine participial roles. English translations vary in how many
+The Hebrew of verses 10-11 lists nine roles. English translations vary in how many
 distinct crafts they preserve.
 
 | # | Hebrew | Transliteration | Strong's | ESV rendering |
@@ -178,21 +195,8 @@ divines divinations," and *ḥōbēr ḥāber*, "one who binds a binding." The v
 <span dir="rtl">חָבַר</span> (*ḥābar*, H2266), ordinarily means to join or tie together; the spell-caster is
 a *binder*. No English version reproduces either doubling; what is lost is a shade of intensity.
 
-The origins of items 7 and 8 are unsettled in the lexica, so the usage does the work: they appear as
-a fixed pair across the Old Testament, and every occurrence concerns consulting the dead.
-
-## The hinge: who you listen to
-
-The turn from verse 14 to verse 15 runs on one repeated verb. In verse 14 the nations
-<span dir="rtl">יִשְׁמָעוּ</span> (*yišmāʿû*, H8085, "they listen") to soothsayers and diviners. In verse 15
-Israel is told <span dir="rtl">תִּשְׁמָעוּן</span> (*tišmāʿûn*, "you shall listen") to the coming
-prophet. It is the same verb, <span dir="rtl">שָׁמַע</span> (*šāmaʿ*, H8085), in consecutive
-sentences, once of the nations and once of Israel. Between them stands a blunt Hebrew clause:
-<span dir="rtl">וְאַתָּה לֹא כֵן</span> (*wəʾattâ lōʾ kēn*) — "but you, not so."
-
-Everyone listens to something. Deuteronomy 18 does not command Israel to stop seeking guidance; it
-tells them where the guidance will come from. This shows that God means to be heard: He supplies the
-voice His people need, so you are never left with only the diviners to listen to.
+The origins of items 7 and 8 are unsettled in the lexica, so the usage does the work: item 8
+never appears without item 7, and the pair always concerns consulting the dead.
 
 ## Sorcery as the mark of the nations
 
@@ -200,19 +204,19 @@ The verb <span dir="rtl">כָּשַׁף</span> (*kāšap*, H3784, "to practise s
 <span dir="rtl">כֶּשֶׁף</span> (*kešep*, H3785) occur twelve times between them. The distribution is
 the finding.
 
-Two are the legal texts themselves (Exodus 22:18; Deuteronomy 18:10). Of the remaining ten, every
-one attaches to a foreign power or to an Israelite importing foreign religion: Egypt's court
+Two are the legal texts themselves (Exodus 22:18; Deuteronomy 18:10). Of the remaining ten, eight
+attach to a foreign power or to an Israelite importing foreign religion: Egypt's court
 magicians (Exodus 7:11), Jezebel of Sidon (2 Kings 9:22), Manasseh (2 Chronicles 33:6), Babylon
 (Isaiah 47:9, 12; Daniel 2:2), and Nineveh, twice in one verse (Nahum 3:4). The last two are Micah
 5:12, where God promises to cut sorceries *out of* Israel, and Malachi 3:5, where He comes as a
 swift witness against sorcerers in judgment.
 
-Kings' account of Manasseh uses four of Deuteronomy 18's other terms (2 Kings 21:6); only the
+Kings' account of Manasseh uses five of Deuteronomy 18's other terms (2 Kings 21:6); only the
 Chronicler adds *kāšap* (2 Chronicles 33:6).
 
-There is no neutral or approved use of this word anywhere in the Old Testament. It is
-lexically marked as something the nations do, and when Israel does it the text presents it as
-adopting the nations' religion.
+There is no neutral or approved use of this word anywhere in the Old Testament. Most often it names
+something the nations do, and when Manasseh does it the text presents it as adopting the nations'
+religion (2 Chronicles 33:2, 6).
 
 ## The word that carries the argument: inquiry
 
@@ -224,7 +228,9 @@ the LORD. What Deuteronomy 18:11 forbids is the object: *šōʾēl ʾôb*, one w
 
 Two later writers prosecute Israel using exactly this vocabulary.
 
-**The Chronicler on Saul.** Saul's visit to the medium at En-dor (1 Samuel 28) is narrative, and
+### The Chronicler on Saul
+
+Saul's visit to the medium at En-dor (1 Samuel 28) is narrative, and
 narrative reports what happened without always saying what to make of it. Here the evaluation is
 supplied outright, at the end of Chronicles' account of his death:
 
@@ -245,10 +251,12 @@ Saul inquired of the LORD, the LORD did not answer him, either by dreams, or by 
 prophets" (1 Samuel 28:6). The *NIV Biblical Theology Study Bible* puts the irony sharply — Saul is
 both lawmaker and lawbreaker, since he had himself expelled the mediums from the land (1 Samuel 28:3).
 
-**Isaiah on Judah.** Isaiah 8:19 uses *dāraš* three times in a single verse, and closes on
+### Isaiah on Judah
+
+Isaiah 8:19 uses *dāraš* twice in a single verse, and closes on
 Deuteronomy 18:11's exact phrase, <span dir="rtl">אֶל־הַמֵּתִים</span> (*ʾel-hammētîm*, "to the
 dead"). The rhetorical question in the middle — "should not a people inquire of their God?" — is the
-whole argument in six words. Isaiah does not dispute that the mediums offer information. He asks
+whole argument in one question. Isaiah does not dispute that the mediums offer information. He asks
 what a people are doing seeking it there.
 
 Sorcery, on this reading, is a redirected inquiry. The same verbs show what God wants: He is the One
@@ -259,7 +267,8 @@ His people are to seek, and He invites the asking. So bring your questions to Hi
 Isaiah adds a description of the practitioners that is easy to skim past. He calls them
 <span dir="rtl">מְצַפְצְפִים</span> (*məṣapṣəpîm*, H6850) and <span dir="rtl">מַהְגִּים</span>
 (*mahgîm*, H1897) — ESV's "chirp and mutter." The first verb is used elsewhere of birds; the second
-covers moaning, growling, and low unformed sound.
+covers moaning, growling, and low unformed sound and, elsewhere, meditating on God's word (Joshua
+1:8; Psalm 1:2).
 
 Set that against what God promises about His prophet: "I will put my words in his mouth, and he
 shall speak to them all that I command him" (Deuteronomy 18:18). The contrast is between noise that
@@ -303,7 +312,7 @@ you need not fear what sorcery can do.
 ## The same word for Elymas and for the Magi
 
 The Greek μάγος (*magos*, G3097) appears six times in the New Testament. Two are Elymas on Cyprus,
-"a magician, a Jewish false prophet" whom Paul strikes blind for making crooked the straight paths of
+"a certain magician, a Jewish false prophet" whom Paul strikes blind for making crooked the straight paths of
 the Lord (Acts 13:6, 8). The other four are the wise men who came looking for the newborn king
 (Matthew 2:1, 7, 16), and Matthew records no censure of them at all.
 
@@ -326,13 +335,13 @@ from God in a night vision, in answer to prayer (Daniel 2:17-19).
 ## Sorcery in the New Testament
 
 The Greek term that carries the Old Testament prohibition forward is φαρμακεία (*pharmakeia*, G5331),
-with its related nouns φάρμακος and φάρμακοι. It appears in Paul's list of the works of the flesh —
-"idolatry, sorcery" standing side by side (Galatians 5:20) — and three times in Revelation (9:21;
-18:23; 21:8; with 22:15).
+with its related nouns φάρμακον and φάρμακος. The family appears in Paul's list of the works of the
+flesh — "idolatry, sorcery" standing side by side (Galatians 5:20) — and four times in Revelation
+(Revelation 9:21; 18:23; 21:8; 22:15).
 
-### Pharmakeia's semantic domain
+### Pharmakeia belongs with magic
 
-**A correction.** *Pharmakeia* is often taught as though it meant pharmaceuticals, and
+*Pharmakeia* is often taught as though it meant pharmaceuticals, and
 Revelation read as predicting the drug industry. The word family does cover drugs and potions in
 wider Greek, and ancient magic used them. Louw and Nida's semantic-domain lexicon, which groups words
 by usage, places φαρμακεία and φάρμακον at 53.100, inside Domain 53 (*Religious Activities*), in the
@@ -344,15 +353,15 @@ context: sorcery there is what *deceives nations*, which is not a thing pharmace
 
 #### Simon in Samaria
 
-**Simon in Samaria** (Acts 8:9-24) had "amazed the people of Samaria, saying that he himself was
+Simon in Samaria (Acts 8:9-24) had "amazed the people of Samaria, saying that he himself was
 somebody great," to the point that they called him "the power of God that is called Great." He
 believed and was baptised — and then offered the apostles money for the ability to confer the Spirit.
-Peter's answer goes to motive, not method: "your heart is not right before God" (Acts 8:21). Conversion
+Peter's answer goes to motive, not method: "your heart is not right before God" (Acts 8:21). His baptism
 had not yet reached the instinct that treats spiritual power as a purchasable capability.
 
 #### The slave girl at Philippi
 
-**The slave girl at Philippi** (Acts 16:16-18) had "a spirit of divination," Greek πνεῦμα πύθωνα
+The slave girl at Philippi (Acts 16:16-18) had "a spirit of divination," Greek πνεῦμα πύθωνα
 (*pneuma pythōna*) — literally "a python spirit." Both Cultural Backgrounds Study Bibles identify
 the reference: Python was the serpent Apollo slew at Delphi, and the Delphic priestess, the most
 famous oracle in antiquity, was called the Pythia. The girl's owners were making money from her.
@@ -362,7 +371,7 @@ the name of Jesus Christ to come out of her."
 
 #### Ephesus
 
-**Ephesus** (Acts 19:11-20) gives the fullest sequence. First the sons of Sceva, who used the name of
+Ephesus (Acts 19:11-20) gives the fullest sequence. First the sons of Sceva, who used the name of
 Jesus as a formula — "I adjure you by the Jesus whom Paul proclaims" — and were beaten by the man they
 were trying to help. Then the believers' response:
 
@@ -374,7 +383,7 @@ were trying to help. Then the believers' response:
 > silver. 20 So the word of the Lord continued to increase and prevail mightily.
 
 Fifty thousand drachmas is roughly fifty thousand days' wages for a labourer. These were converts
-destroying an asset, publicly, with the value read out. Luke's next sentence makes the word of the
+destroying an asset, publicly, with the value counted. Luke's next sentence makes the word of the
 Lord the thing that grows in the space the books vacated — the same pairing Deuteronomy 18 makes,
 now in narrative.
 
@@ -385,18 +394,23 @@ Edge of Sorcery](../spiritual-beings/deliverance/deliverance-and-the-edge-of-sor
 
 Revelation's four occurrences fall into two groups.
 
-Two describe humanity under judgment refusing to change: those who "did not repent of their murders
+### Judged and unrepentant
+
+Two describe humanity under judgment refusing to change: those who refused to repent "of their murders
 or their sorceries or their sexual immorality or their thefts" (Revelation 9:21), and Babylon, of whom it is
 said that "all nations were deceived by your sorcery" (Revelation 18:23).
 
-That verse is built from Old Testament material. The *NIV Cultural Backgrounds Study Bible* notes
-that Isaiah supplies the concept — Babylon judged "in spite of your many sorceries and the great
-power of your enchantments" (Isaiah 47:9) — while Nahum supplies the wording, from his oracle
+That verse is built from Old Testament material. Isaiah has Babylon judged "in
+spite of your many sorceries and the great power of your enchantments" (Isaiah 47:9), where the
+Septuagint has φαρμακεία, Revelation's own word. Nahum has the nations betrayed, in his oracle
 against Nineveh, "the prostitute, graceful and of deadly charms, who betrays nations with her
-whorings, and peoples with her charms" (Nahum 3:4). Reading 18:23 as a fresh prediction about a
+whorings, and peoples with her charms" (Nahum 3:4). [The Harlot and the
+Bride](../last-things/the-harlot-and-the-bride.md) follows both into Revelation 17-18. Reading Revelation 18:23 as a fresh prediction about a
 modern industry means skipping the two texts John is quoting. His subject is what Isaiah's and
 Nahum's already was: a world power whose spiritual counterfeit deceives nations, and which God
 brings down.
+
+### Outside the city
 
 The other two are exclusion lists. Sorcerers appear among those whose portion is the lake of fire
 (Revelation 21:8) and among those left "outside" the city (Revelation 22:15). In both, the company is consistent, and it is
@@ -413,11 +427,15 @@ That is Deuteronomy 18 restated for the church.
 
 Two things in this material are tied to Israel's own moment, and one is not.
 
-**The techniques are dated.** Extispicy, teraphim, reading the stars for a king's campaign — the
-specific crafts Deuteronomy names belonged to an ancient Near Eastern world with its own apparatus.
+### The techniques
+
+The techniques are dated. Extispicy, teraphim, reading the stars for a king's campaign — the
+methods behind such crafts belonged to an ancient Near Eastern world with its own apparatus.
 Their modern descendants look different. The prohibition was never about the equipment.
 
-**The civil penalties do not carry over.** "You shall not permit a sorceress to live" (Exodus 22:18)
+### The civil penalties
+
+The civil penalties do not carry over. "You shall not permit a sorceress to live" (Exodus 22:18)
 and "shall surely be put to death" (Leviticus 20:27) are the criminal law of a theocracy — a nation
 whose civil government and covenant worship were the same institution. The church is not that
 nation and has never been given that jurisdiction. The New Testament's own response to sorcery is
@@ -426,10 +444,12 @@ visible and consistent: the practitioners themselves renounce it and burn what t
 once is the church told to execute anyone. Reading Exodus 22:18 as a standing warrant — which is
 exactly what the witch trials did — takes a statute out of the legal system that gave it force and
 hands it to people who were never given it. The verse's Hebrew is feminine (*mekaššēpâ*), but
-Deuteronomy 18:10's *məkaššēp* is masculine; the feminine reflects who most commonly practised the
-craft, and the grammar does not support aiming the verse at women.
+Deuteronomy 18:10's *məkaššēp* is masculine; the grammar does not support aiming the
+verse at women.
 
-**The prohibition itself carries over completely.** This is the part that does not need argument
+### The prohibition itself
+
+The prohibition itself carries over completely. This is the part that does not need argument
 from continuity: Paul and John restate it with none of the theocratic machinery attached. Sorcery
 sits in the works of the flesh (Galatians 5:20) and among those outside the city (Revelation 21:8;
 22:15), addressed to churches scattered across the empire under Roman law. The command survives the
@@ -462,7 +482,7 @@ to Him and listen.
    and Paul silenced a spirit whose words about him were true (Acts 16:17-18). If accuracy is not
    the test, what is?
 5. **The hard part.** Matthew calls the wise men who worshipped Jesus *magoi* (Matthew 2:1) and
-   records no censure; Luke uses the same word, μάγος (*magos*), of Elymas, "a magician, a Jewish
+   records no censure; Luke uses the same word, μάγος (*magos*), of Elymas, "a certain magician, a Jewish
    false prophet" (Acts 13:6, 8). How do those two uses of one word sit beside Deuteronomy 18:10?
 6. **Be transformed.** "When Saul inquired of the LORD, the LORD did not answer him" (1 Samuel
    28:6), and the medium came next. When God is silent with you, what do you reach for while you
@@ -485,25 +505,20 @@ to Him and listen.
 - ***Theological Wordbook of the Old Testament*** (TWOT), ed. R. Laird Harris, Gleason L. Archer Jr.,
   and Bruce K. Waltke (Moody Publishers) — root identifications and glosses for *kāšap* (1051),
   *qāsam* (2044), *nāḥaš* (1348), and *ʾôb* (37a), consulted via this repo's committed TWOT
-  Strong's-number map. The "skin-bottle" gloss for *ʾôb* prompted the homonym caution above.
+  Strong's-number map.
 - ***ESV Study Bible*** (Crossway, 2016) — consulted after the exegesis, as a check. Confirmed the
   deliberate juxtaposition of Deuteronomy 18:9-14 with 18:15-19 and the listen/listen contrast; contributed the
   observation that child sacrifice belongs in a divination list because it was itself a means of
-  seeking divine help (2 Kings 3:26-27), the framing of idolatry and sorcery in Galatians 5:20 as
-  rejecting the revealed way of approach, and the caution that 1 Samuel 28 must not be used to
-  license séances.
+  seeking divine help (2 Kings 3:26-27), and the framing of idolatry and sorcery in Galatians 5:20
+  as rejecting the revealed way of approach.
 - ***NIV Biblical Theology Study Bible*** (Zondervan), gen. ed. D. A. Carson — confirmed that
   Deuteronomy 18 sits within the block on Israel's four offices and that its list is the most
-  complete in Scripture; contributed the intelligible-speech contrast on 18:14-22, the "lawmaker and
-  lawbreaker" reading of Saul at En-dor, and the definition of sorcery in Exodus 22:18 as
-  manipulation of power belonging exclusively to the Lord.
+  complete in Scripture; contributed the intelligible-speech contrast on 18:14-22 and the "lawmaker and
+  lawbreaker" reading of Saul at En-dor.
 - ***NIV Cultural Backgrounds Study Bible*** (Zondervan, 2016) and ***NKJV Cultural Backgrounds Study
   Bible***, ed. John H. Walton and Craig S. Keener — contributed the inseparability of magic and
-  religion in the ancient Near East, the note that curses as such were not forbidden in Israel and
-  that Mesopotamian sources distinguished legitimate from illegitimate practitioners, the
-  "ghostwife" sense of *baʿălat-ʾôb* in 1 Samuel 28:7, the Delphi and Apollo background to *pneuma
-  pythōna*, and the observation that Revelation 18:23 draws its concept from Isaiah 47:9 and its
-  language from Nahum 3:4.
+  religion in the ancient Near East, the Delphi and Apollo background to *pneuma pythōna*, and the
+  observation that Revelation 18:23 draws on Isaiah 47:9 and Nahum 3:4.
 - ***NLT Life Application Study Bible*, Third Edition** (Tyndale House, 2019) — consulted on
   Deuteronomy 18:10-13; confirmed the desire-to-control-the-future motive behind occult practice.
 - **Gordon D. Fee and Douglas Stuart, *How to Read the Bible for All Its Worth*** — the methodology

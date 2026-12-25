@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Christians and Deliverance Ministry](../../spiritual-beings/deliverance/christians-and-deliverance.md) — 51:11
 - [First Take the Log Out](../../christian-life/first-take-the-log-out.md) — 51:1-13
 - [Justified](../../salvation/justified.md) — 51:1
 - [Repentance](../../salvation/repentance.md) — 51:1-17

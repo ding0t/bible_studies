@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Exodus 20:7; 1 Peter 3:15; Matthew 18:20; John 8:32; 1 Corinthians 15:44; Mark 8:34; Mark 9:29; Mark 5:15; Exodus 20:5; Matthew 18:34"
 bible_references: ["1 Peter 3:13-17", "Isaiah 8:13", "1 Peter 1:3", "1 Peter 4:4", "Matthew 18:15-20", "Deuteronomy 19:15", "1 Corinthians 5:4", "1 Corinthians 6:1", "Matthew 28:20", "Matthew 18:21-35", "John 8:31-36", "1 Corinthians 15:42-45", "Luke 24:39", "Romans 8:11", "Philippians 3:21", "Mark 9:14-29", "Matthew 17:20", "Isaiah 58:3-7", "Mark 5:1-20", "John 10:21", "2 Corinthians 12:7", "Matthew 26:67", "Colossians 1:13", "1 Corinthians 6:19", "1 John 4:4", "Matthew 23:4", "Matthew 6:16-18", "Daniel 10:12", "James 4:7", "1 Peter 5:9", "1 Corinthians 2:14-15", "Galatians 4:7", "Matthew 14:23", "Isaiah 8:12", "1 Peter 3:14", "Genesis 2:16-17", "Genesis 3:1-5", "Matthew 3:17", "Matthew 4:1-11", "Deuteronomy 8:3", "Deuteronomy 6:13", "Deuteronomy 6:16", "Psalm 91:1", "Psalm 91:11-12", "2 Peter 3:16", "Mark 8:31-35", "Luke 9:23-24", "Luke 14:27", "John 19:17", "Galatians 2:20", "Exodus 20:7", "Leviticus 19:12", "Numbers 6:27", "Deuteronomy 5:20", "Psalm 24:4", "Jeremiah 14:14", "Matthew 5:33-37", "James 2:7", "Romans 2:24", "Isaiah 52:5", "Ephesians 4:29", "Exodus 20:4-6", "Exodus 34:7", "Deuteronomy 7:9", "Deuteronomy 24:16", "2 Kings 14:6", "Ezekiel 18:2", "Ezekiel 18:14-20", "Numbers 14:31-33", "Galatians 3:13", "2 Corinthians 5:17", "Matthew 18:24-35", "Matthew 20:2", "Romans 8:1", "Colossians 2:14", "Ephesians 4:32"]
 date_created: 2026-10-01
-date_modified: 2026-11-27
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -419,12 +419,11 @@ is then told the cause may be a resident spirit that needs to be cast out.
 **What it says.** There is one Greek word behind both English terms: δαιμονίζομαι (*daimonizomai*,
 G1139), which the ESV renders "demon-possessed", "possessed with demons" and "oppressed by a demon" (Mark
 5:15, 18; John 10:21). It occurs 13 times in the New Testament, all in the Gospels. Twelve describe
-people brought to Jesus for healing; the thirteenth is the crowd's argument over whether Jesus
+people Jesus healed; the thirteenth is the crowd's argument over whether Jesus
 Himself is one (John 10:21). None describes a disciple. Acts and the letters speak of spiritual conflict often and use other
 vocabulary. When Paul describes his own torment by "a messenger of Satan to harass me" (2 Corinthians
 12:7, ESV), the verb is κολαφίζω (*kolaphizō*, G2852), "to strike with the fist", the word used of the blows
-Jesus took at His trial (Matthew 26:67). The one time the New Testament describes a believer under
-Satan's attack, it describes blows from outside. A believer's body is "a temple of the Holy Spirit
+Jesus took at His trial (Matthew 26:67), blows from outside. A believer's body is "a temple of the Holy Spirit
 within you, whom you have from God" (1 Corinthians 6:19, ESV), and God "has delivered us from the
 domain of darkness and transferred us to the kingdom of his beloved Son" (Colossians 1:13, ESV).
 

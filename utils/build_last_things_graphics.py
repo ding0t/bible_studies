@@ -306,8 +306,8 @@ def two_stages():
         ("Signs before", "none: “in the twinkling of an eye”", "“immediately after the tribulation”"),
         ("Who sees", "not stated", "“every eye” (Rev 1:7)"),
         ("Judgment", "absent", "flaming fire; the sword"),
-        ("Resurrection", "central (1 Cor 15:52-53)", "absent"),
-        ("Purpose", "comfort (1 Thess 4:18)", "“to judge and make war”"),
+        ("Resurrection", "central (1 Cor 15:52-53)", "not in these passages"),
+        ("Purpose", "comfort (1 Thess 4:18)", "“he judges and makes war”"),
         ("Timing", "inferred", "stated (Matthew 24:29)"),
     ]
     cx = [40, 170, 440]

@@ -584,3 +584,20 @@ review_2026-09-28:
     - "Style/structure minors: divine pronouns capitalised (restrainer left lowercase -- contested referent), Church/bride casing, narrated-argument lines cut, antitheses in prayer/KT/bullets reworded, ten-virgins block quote replaced by one line on apantesis, Tribulation split into three sub-headings, outline updated."
     - "Not done (not in scope): Strong's tags for seven Greek words; bible_references frontmatter (Luke 17:28-30, 2 Peter 2:5-9, Jude 1:14-15 no longer cited in body; several body refs missing); discussion-question facets."
     - "validate: Check 23 now fires at 4,399 words vs 4,000; Check 20 sentence-length warning. mkdocs build --strict passes."
+
+review_2026-12-26:
+  skill: review-bible-study + read-bible-study (subagent), applied by the main session after author approval
+  author_decisions:
+    - "Add the first resurrection (Revelation 20:4-5) as the fifth post-tribulational argument, with the pretribulational answer from 1 Corinthians 15:23."
+  applied:
+    - "Marriage 'has come' four verses before heaven opens (Rev 19:7, 11), not two."
+    - "ESV wording corrected: Rev 19:11, Titus 2:13, 2 Thess 1:10, 2 Thess 2:3; Rev 19:11 also in two-stages-of-his-coming.svg."
+    - "2 Thess 1:6-7: one infinitive governs affliction and relief. Aorists at Rev 19:7 no longer said to report completed action (Rev 14:7). Apantesis widened by 1 Samuel 4:1 LXX."
+    - "Rev 3:10 ambiguity credited to the NIV Biblical Theology Study Bible. Thomas Ice link removed (404); the ESV Study Bible note on 2 Thess 2:5-7 carries the two genders."
+    - "Two-stages chart moved to the end of 'The features do sort'; new sub-headings."
+  open:
+    - "Over the 4,000-word budget: needs a simplify pass (restrainer section, church/saints count, Rev 15:6 variant, the double ending)."
+    - "'First-time revelation' (Key Takeaways) against John 14:3 on the same page."
+    - "Great White Throne 'the unsaved dead' stated flatly; judgment-seat-of-christ.md calls it an inference."
+    - "Discussion questions have no facet labels."
+    - "the-day-no-one-knows.md and bride-of-christ.md describe a wedding-pattern section this page no longer has."

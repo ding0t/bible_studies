@@ -38,7 +38,7 @@ stages:
       notes: |
         daimonizomai 13x, all Gospels; Luke's one use (8:36) pairs it with esothe (sozo).
         rhyomai: 15 NT verses, none an exorcism; aorist Col 1:13, present ptc 1 Thess 1:10, future
-        2 Tim 4:18, all three in 2 Cor 1:10. Resolves backlog decision "at conversion or at the
+        2 Tim 4:18; aorist and future both in 2 Cor 1:10. Resolves backlog decision "at conversion or at the
         cross": won at the cross (Col 2:14-15), received at conversion (Col 1:13), prayed (Matt
         6:13), completed (2 Tim 4:18).
         anthistemi: James 4:7, 1 Peter 5:9, Ephesians 6:13 (three apostles, one verb); Gal 2:11.
@@ -63,7 +63,7 @@ evidence:
   - {id: col-1-13-na28, what: "aorist errysato", tool: study_verse, args: {book: Col, chapter: 1, verse: 13, work_id: na28-greek-nt}, path: "0.text", expect_contains: "ἐρρύσατο", checked: 2026-11-26}
   - {id: 1thess-1-10-na28, what: "present participle rhyomenon", tool: study_verse, args: {book: 1Thess, chapter: 1, verse: 10, work_id: na28-greek-nt}, path: "0.text", expect_contains: "ῥυόμενον", checked: 2026-11-26}
   - {id: 2tim-4-18-na28, what: "future rhysetai", tool: study_verse, args: {book: 2Tim, chapter: 4, verse: 18, work_id: na28-greek-nt}, path: "0.text", expect_contains: "ῥύσεταί", checked: 2026-11-26}
-  - {id: 2cor-1-10-esv, what: "three tenses in one verse", tool: study_verse, args: {book: 2Cor, chapter: 1, verse: 10, work_id: esv-study-bible}, path: "0.text", expect_contains: "he will deliver us again", checked: 2026-11-26}
+  - {id: 2cor-1-10-esv, what: "past and future in one verse", tool: study_verse, args: {book: 2Cor, chapter: 1, verse: 10, work_id: esv-study-bible}, path: "0.text", expect_contains: "he will deliver us again", checked: 2026-11-26}
   - {id: col-2-14-esv, what: "legal demands", tool: study_verse, args: {book: Col, chapter: 2, verse: 14, work_id: esv-study-bible}, path: "0.text", expect_contains: "canceling the record of debt that stood against us with its legal demands", checked: 2026-11-26}
   - {id: eph-4-27-na28, what: "didote topon", tool: study_verse, args: {book: Eph, chapter: 4, verse: 27, work_id: na28-greek-nt}, path: "0.text", expect_contains: "δίδοτε τόπον", checked: 2026-11-26}
   - {id: rom-12-19-na28, what: "dote topon te orge", tool: study_verse, args: {book: Rom, chapter: 12, verse: 19, work_id: na28-greek-nt}, path: "0.text", expect_contains: "δότε τόπον τῇ ὀργῇ", checked: 2026-11-26}
@@ -96,3 +96,19 @@ resources_consulted:
   - "NA28 text for Luke 8:36, Col 1:13, 1 Thess 1:10, 2 Tim 4:18, Eph 4:27, Rom 12:19, John 16:6, Jas 4:7, 1 Pet 5:9, Eph 6:13"
 
 last_updated: "2026-11-26"
+
+review_2026-12-26:
+  skill: review-bible-study + read-bible-study (subagent), applied by the main session after author approval
+  author_decisions:
+    - "'harassed' for a believer, the ESV's word at 2 Corinthians 12:7; 'oppressed' is the ESV's rendering of daimonizomai in 7 of 13 uses."
+  applied:
+    - "2 Cor 1:10 holds two tenses in the SBLGNT/NA28 (errysato, rhysetai twice); the present is Byzantine only."
+    - "'The one time' claim corrected (Job 2:7; Luke 22:31), here and in verses-often-misquoted.md."
+    - "'No second word' corrected: Luke 6:18, Acts 5:16, Acts 10:38."
+    - "Luke 13:11 'had had a disabling spirit' added to the case for; Septuagint number for Psalm 96:5; Bradley summary softened to what her article says."
+    - "Unsourced quotation 'appropriating the work of Jesus on the cross' reworded without quotation marks; Saul (1 Samuel 16:14) added as an objection text, answered from the verse's own first half and John 14:16 (author approved)."
+    - "'What Scripture calls deliverance' moved ahead of the objection texts; new sub-headings."
+  open:
+    - "1 John 5:18: NA28 prints heauton; the page discloses the variant without saying so."
+    - "Matthew 12:43 is built on here; deliverance-and-the-edge-of-sorcery.md warns against building on it."
+    - "Matthew 6:13 may be 'the evil one'."
