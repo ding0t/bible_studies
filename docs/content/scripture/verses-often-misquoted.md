@@ -9,6 +9,7 @@ bible_references: ["1 Peter 3:13-17", "Isaiah 8:13", "1 Peter 1:3", "1 Peter 4:4
 date_created: 2026-10-01
 date_modified: 2026-12-26
 ai_provider_models:
+  - anthropic/claude-code
   - anthropic/claude-opus-5.5
 ---
 

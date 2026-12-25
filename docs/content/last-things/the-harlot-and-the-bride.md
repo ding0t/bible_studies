@@ -9,6 +9,7 @@ bible_references: ["Revelation 17:1-18", "Revelation 18:2-8", "Revelation 18:22-
 date_created: 2026-10-17
 date_modified: 2026-12-26
 ai_provider_models:
+  - anthropic/claude-code
   - anthropic/claude-opus-5.5
 ---
 

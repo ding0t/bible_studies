@@ -596,8 +596,21 @@ review_2026-12-26:
     - "Rev 3:10 ambiguity credited to the NIV Biblical Theology Study Bible. Thomas Ice link removed (404); the ESV Study Bible note on 2 Thess 2:5-7 carries the two genders."
     - "Two-stages chart moved to the end of 'The features do sort'; new sub-headings."
   open:
-    - "Over the 4,000-word budget: needs a simplify pass (restrainer section, church/saints count, Rev 15:6 variant, the double ending)."
     - "'First-time revelation' (Key Takeaways) against John 14:3 on the same page."
     - "Great White Throne 'the unsaved dead' stated flatly; judgment-seat-of-christ.md calls it an inference."
     - "Discussion questions have no facet labels."
     - "the-day-no-one-knows.md and bride-of-christ.md describe a wedding-pattern section this page no longer has."
+
+simplify_2026-12-26:
+  asked_for: "Author: to trim, look for repetition first; restructure as needed to reduce it."
+  words: "4,658 -> under 4,000 (validator Check 23)"
+  point: "Unchanged from the page's In one sentence line."
+  merged:
+    - "Post-tribulational arguments answered twice now live where their text is read: the meeting (apantesis), the trumpet and gathering (vocabulary), 'keep you from' with John 17:15 (Kept from the hour). 'Other end-times views' points to them and keeps two of its own (2 Thess 1:7; Rev 20:4-5)."
+    - "Imminence opens with the letters, then Matthew 24; 'One taken, one left' and the ten virgins folded in as links."
+    - "The argument from silence is made once, under the sequence markers. The two endings are one Conclusion."
+    - "Daniel 9:24 kept in 'Whose week it is' and dropped from the introduction. Bema foundation point kept once in the body and once in the closing line."
+  cut:
+    - "Church/saints count and chart (tribulation.md carries both); restrainer's detail (the-restrainer.md); bema occurrence list to three examples."
+  open:
+    - "Shortened sentences need the author's read; none adds a claim."
