@@ -19,6 +19,9 @@
 title = "Why We Need Saving"
 subtitle = "Sin and the God who came looking, in one minute"
 layout = [[300, 1], [300, 1, 1], [300, 1, 1]]
+phone = true
+share = { panel = 3 }
+phone_layout = [[440, 1], [330, 1], [330, 1], [330, 1], [330, 1]]
 note = "No one is drawn in the garden: God gives no form there, and Adam and Eve are drawn only once He has clothed them (Genesis 3:21). Genesis names no fruit and gives the serpent no shape before the curse."
 point = "God's commands are for your good, and sin calls His good evil. Every one of us went our own way, but God came looking: while you were still a sinner, His Son Jesus died for you (Romans 5:8)."
 
@@ -39,6 +42,19 @@ say = [
   { by = "lord", name = "the LORD God", from = [0.46, -0.1], style = "voice", text = "You may surely eat of *every tree* of the garden,", source = "esv", at = [0.26, 0.40], w = 170 },
   { by = "lord", name = "the LORD God", from = [0.56, -0.1], style = "voice", text = "for in the day that you eat of it you shall *surely die*.", source = "esv", at = [0.76, 0.30], w = 180 },
 ]
+[panel.phone]
+caption_w = 185
+props = [
+  { x = 0.10, s = 0.75 },
+  { x = 0.33, s = 0.65 },
+  { x = 0.58, s = 1.0 },
+  { x = 0.90, s = 0.75 },
+]
+say = [
+  { from = [0.86, -0.1], at = [0.69, 0.23], w = 170 },
+  { from = [0.60, 0.36], at = [0.33, 0.41], w = 180 },
+]
+
 
 [[panel]]
 ref = "Genesis 3:4-6"
@@ -74,6 +90,12 @@ say = [
   { by = "lord", name = "the LORD God", from = [0.62, -0.1], style = "voice", text = "*Where are you?*", source = "esv", at = [0.26, 0.46], w = 120 },
   { by = "man", name = "the man", from = [0.58, 0.74], text = "I was afraid, because I was naked, and *I hid myself*.", source = "esv", at = [0.72, 0.36], w = 150 },
 ]
+[panel.phone]
+caption_w = 150
+say = [
+  { from = [0.80, -0.1] },
+]
+
 
 [[panel]]
 ref = "Isaiah 53:6"
@@ -107,3 +129,11 @@ props = [
 say = [
   { by = "paul", name = "Paul", from = [1.05, 1.0], style = "text", text = "but God shows his love for us in that while we were still sinners, *Christ died for us*.", source = "esv", at = [0.29, 0.30], w = 170 },
 ]
+[panel.phone]
+props = [
+  { x = 0.76, s = 0.85 },
+]
+say = [
+  { at = [0.27, 0.27], w = 150 },
+]
+

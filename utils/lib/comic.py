@@ -3045,7 +3045,9 @@ def render(comic):
     if len(boxes) != len(comic["panel"]):
         raise SystemExit(f'{comic["slug"]}: layout has {len(boxes)} panels, file has {len(comic["panel"])}')
 
-    point_rows = fit(comic.get("point", ""), min(600, W - 100), 16)[0] if comic.get("point") else []
+    # A numbered book stays whole at a line's end ("1 Corinthians", never "1" and then "Corinthians").
+    point = re.sub(r"\b([123]) (?=[A-Z])", "\\1\u2060", comic.get("point", ""))
+    point_rows = [r.replace("\u2060", " ") for r in fit(point, min(600, W - 100), 16)[0]] if point else []
     note = comic.get("note", "Each panel names its verses; “condensed” marks words shortened from the ESV.")
     # A long note wraps inside the frame instead of running past it; each extra line adds height.
     note_rows = fit(note, W - 120, 12)[0] or [note]
@@ -3053,7 +3055,10 @@ def render(comic):
 
     out = svg_open(h, comic["title"], describe(comic))
     out.append(DEFS)
-    out += heading(comic["title"], comic.get("subtitle", ""), size=26 if W > PHONE_W else 20)
+    subtitle = comic.get("subtitle", "")
+    # A long subtitle shrinks to stay inside the phone version's frame.
+    out += heading(comic["title"], subtitle, size=26 if W > PHONE_W else 20,
+                   sub_size=min(15, round(2 * (W - 60) / max(len(subtitle), 1), 1)))
     # Column headers name what each column of panels is, when the columns run in parallel.
     for (bx, by_, bw_, _), label in zip(header_boxes, headers):
         out += banner(bx + bw_ / 2, by_ - 34 - (16 if subheaders else 0), min(bw_ - 40, len(label) * 9 + 20), label.upper(),

@@ -17,6 +17,9 @@
 title = "Justified"
 subtitle = "Two men prayed. Which one went home right with God?"
 layout = [[270, 1], [340, 3, 2], [350, 1, 1]]
+phone = true
+share = { panel = 4 }
+phone_layout = [[350, 1], [480, 1], [340, 1], [350, 1], [350, 1]]
 note = "Luke does not name the listeners in panel 1, and the two men are figures in Jesus' story. Their dress is a fixed choice."
 point = "The Pharisee brought his works. The tax collector brought his sin, and God justified him, apart from works, for the sake of His Son's blood. Trust Jesus from the heart, and you too are justified. It is God's gift: receive it with joy (Luke 18:14; 19:6; Romans 3:24-25; 4:5; 10:10)."
 
@@ -34,6 +37,15 @@ cast = [
 say = [
   { by = "jesus", text = "Two men went up into the temple to pray, one a Pharisee and the other a *tax collector*.", source = "esv", at = [0.43, 0.26], w = 230 },
 ]
+[panel.phone]
+cast = [
+  { s = 0.9 },
+  { s = 0.78 },
+]
+say = [
+  { at = [0.56, 0.19] },
+]
+
 
 [[panel]]
 ref = "Luke 18:11-13"
@@ -50,6 +62,16 @@ say = [
   { by = "pharisee", text = "God, I thank you that I am not like other men, extortioners, unjust, adulterers, or even like *this tax collector*.", source = "esv", at = [0.30, 0.13], w = 235 },
   { by = "pharisee", text = "I fast twice a week; I give tithes of all that I get.", source = "esv", at = [0.80, 0.13], w = 135 },
 ]
+[panel.phone]
+cast = [
+  { x = 0.12, s = 0.42 },
+  { x = 0.62, s = 0.7 },
+]
+say = [
+  { at = [0.52, 0.11], w = 250 },
+  { at = [0.29, 0.37], w = 150 },
+]
+
 
 [[panel]]
 ref = "Luke 18:13"

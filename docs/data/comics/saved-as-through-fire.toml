@@ -15,6 +15,9 @@
 title = "Saved as Through Fire"
 subtitle = "Two fires in one minute"
 layout = [[290, 1, 1], [300, 1], [310, 1, 1]]
+phone = true
+share = { panel = 3 }
+phone_layout = [[310, 1], [310, 1], [450, 1], [320, 1], [320, 1]]
 note = "Panels 3 and 5 draw Paul’s and Jude’s own pictures. Satan (Zechariah 3:1) has no recorded words and is not drawn."
 point = "A believer who builds with the world’s wisdom is saved, but only as through fire. God plucked Joshua from the fire and clothed him clean; so go after the drifting in mercy (1 Corinthians 3:15; Jude 23)."
 
@@ -33,6 +36,12 @@ say = [
   { by = "c1", text = "I follow Paul!", source = "esv", style = "shout", at = [0.32, 0.30], w = 95 },
   { by = "c3", text = "I follow Apollos!", source = "esv", style = "shout", at = [0.66, 0.58], w = 95 },
 ]
+[panel.phone]
+say = [
+  { at = [0.45, 0.225] },
+  { at = [0.56, 0.54] },
+]
+
 
 [[panel]]
 ref = "1 Corinthians 3:1-3"
@@ -65,6 +74,18 @@ cast = [
 say = [
   { by = "paul", name = "Paul", from = [1.05, 0.2], style = "text", text = "If anyone’s work is burned up, he will suffer loss, though he himself will be *saved*, but only as through fire.", source = "esv", at = [0.85, 0.36], w = 190 },
 ]
+[panel.phone]
+caption_w = 295
+props = [
+  { x = 0.32, s = 0.6 },
+]
+cast = [
+  { x = 0.76, s = 0.62 },
+]
+say = [
+  { at = [0.50, 0.33], w = 300 },
+]
+
 
 [[panel]]
 ref = "Zechariah 3:1-4"
