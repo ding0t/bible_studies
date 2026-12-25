@@ -1,0 +1,222 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 2136" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t d">
+<title id="t">The Woman at the Well</title>
+<desc id="d">A one-minute comic in 5 panels. Panel 1 (John 4:5-7): Jesus sits tired beside the stone rim of Jacob's well; a Samaritan woman walks up carrying a water jar. Caption: "Jacob's well at Sychar, about noon. John calls it a spring, πηγή." Jesus says: "Give me a drink." Note: "Watch who says which word. John 4 splits them by speaker; elsewhere the two can overlap." Panel 2 (John 4:11): The woman, jar in hand, speaks to Jesus; above her head a thought cloud shows a deep shaft cut through rock to water far below, with a rope and a jar let down. The woman pictures a deep shaft, labelled "φρέαρ: a shaft". The woman says: "Sir, you have nothing to draw water with, and the well is deep." Panel 3 (John 4:13-14): Jesus, seated, answers; above His head a thought cloud shows water rising out of the rock on its own and running over. Jesus pictures a spring rising out of the rock, labelled "πηγή: a spring". Jesus says: "The water that I will give him will become in him a spring of water welling up to eternal life." Panel 4 (John 4:15): The woman asks for the water; the thought cloud over her head still shows the shaft. The woman pictures the deep shaft again, labelled "φρέαρ". The woman says: "Sir, give me this water, so that I will not be thirsty or have to come here to draw water." Note: "The study's reading: she still pictures the shaft." Panel 5 (John 4:26-29): Jesus sits by the well; the woman's water jar stands on the ground where she left it, and she hurries away toward the town with a question mark over her head. Caption: "She leaves her water jar and goes into the town." Jesus says: "I who speak to you am he." The woman says: "Can this be the Christ?" The point: She came to a shaft; Jesus offered a spring, the Holy Spirit welling up inside whoever asks. Ask Him, and drink (John 4:10, 14; 7:39).</desc>
+<rect width="400" height="2136" fill="#faf6ec"/>
+<rect x="8" y="8" width="384" height="2120" fill="none" stroke="#3b2f1e" stroke-width="2.5"/>
+<rect x="14" y="14" width="372" height="2108" fill="none" stroke="#3b2f1e" stroke-width="0.8"/>
+<defs><radialGradient id="comic-glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#f6e2a0" stop-opacity="0.9"/><stop offset="1" stop-color="#f6e2a0" stop-opacity="0"/></radialGradient><radialGradient id="comic-white" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="comic-fire" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#f6b04a" stop-opacity="0.75"/><stop offset="1" stop-color="#f6b04a" stop-opacity="0"/></radialGradient></defs>
+<text x="200.0" y="50.0" font-size="20" fill="#3b2f1e" text-anchor="middle" font-weight="bold" letter-spacing="2">THE WOMAN AT THE WELL</text>
+<text x="200.0" y="78.0" font-size="11.7" fill="#6b5a3e" text-anchor="middle" font-style="italic">A shaft, a spring, and the One who gives it, in one minute</text>
+<path d="M50.0 92 H350.0" stroke="#3b2f1e" stroke-width="0.8"/>
+<circle cx="200.0" cy="92" r="3" fill="#3b2f1e"/>
+<defs><clipPath id="pane0"><rect x="0" y="0" width="340.0" height="390" rx="4"/></clipPath></defs>
+<g transform="translate(30.0 108.0)">
+<g clip-path="url(#pane0)">
+<defs><linearGradient id="sky0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfdbe6"/><stop offset="1" stop-color="#f3e2bd"/></linearGradient></defs>
+<rect width="340.0" height="390" fill="url(#sky0)"/>
+<rect x="0" y="309.4" width="340.0" height="80.6" fill="#d9cba4"/>
+<path d="M0 339.4 Q170.0 329.4 340.0 341.4 V390 H0 Z" fill="#cbb98c"/>
+<g transform="translate(136.0 341.4) scale(1.690)"><path d="M-40 0 V-30 H40 V0 Z" fill="#9a8f80" stroke="#5e5547" stroke-width="1.2"/><ellipse cx="0" cy="-30" rx="40" ry="8" fill="#b5ab9b" stroke="#5e5547" stroke-width="1.2"/><ellipse cx="0" cy="-30" rx="28" ry="4.5" fill="#2e2a24"/><path d="M-40 -20 h20 M-40 -30 v10" stroke="#5e5547" stroke-width="0.8" opacity="0.7"/><path d="M-20 -20 h20 M-20 -30 v10" stroke="#5e5547" stroke-width="0.8" opacity="0.7"/><path d="M0 -20 h20 M0 -30 v10" stroke="#5e5547" stroke-width="0.8" opacity="0.7"/><path d="M20 -20 h20 M20 -30 v10" stroke="#5e5547" stroke-width="0.8" opacity="0.7"/><path d="M-30 -10 h20 M-30 -20 v10" stroke="#5e5547" stroke-width="0.8" opacity="0.7"/><path d="M-10 -10 h20 M-10 -20 v10" stroke="#5e5547" stroke-width="0.8" opacity="0.7"/><path d="M10 -10 h20 M10 -20 v10" stroke="#5e5547" stroke-width="0.8" opacity="0.7"/><path d="M30 -10 h20 M30 -20 v10" stroke="#5e5547" stroke-width="0.8" opacity="0.7"/></g>
+<g transform="translate(54.4 341.4) scale(1.437 1.437)"><ellipse cx="0" cy="-12" rx="46" ry="70" fill="url(#comic-glow)"/><g transform="translate(0 40)"><path d="M-5 -74 L-12 -60 L6 -60" fill="none" stroke="#b9ab8c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M-5 -74 L-12 -60 L6 -60" fill="none" stroke="#c3bcac" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="-60" r="4.3" fill="#b88a62" stroke="#b9ab8c" stroke-width="0.8"/></g><path d="M-13 -38 Q0 -42 13 -38 Q15 -22 24 -10 Q28 -2 22 2 H-22 Q-28 -2 -24 -10 Q-15 -22 -13 -38 Z" fill="#efe6d2" stroke="#b9ab8c" stroke-width="1"/><path d="M-16 -8 Q0 -14 18 -8" fill="none" stroke="#00000030" stroke-width="1.2"/><g transform="translate(0 40)"><path d="M-14 -48 Q0 -44 15 -48 L15 -43 Q0 -39 -15 -43 Z" fill="#00000035"/><path d="M-13 -78 Q-6 -81 -2 -80 L12 -50 L5 -46 Q0 -60 -13 -70 Z" fill="#9b3b2c" stroke="#b9ab8c" stroke-width="0.8"/><rect x="-2" y="-82" width="7" height="6" fill="#b88a62"/><circle cx="2" cy="-90" r="12" fill="#b88a62" stroke="#b9ab8c" stroke-width="0.8"/><path d="M-10 -94 Q-6 -105 6 -103 Q13 -101 14 -95 Q5 -97 -1 -93 Q-3 -84 -6 -72 Q-12 -72 -14 -76 Q-12 -84 -10 -94 Z" fill="#3b2a1a"/><path d="M-3 -88 Q-5 -78 1 -72 Q7 -66 13 -69 Q17 -73 16 -86 Q14 -84 10 -85 Q5 -86 3 -83 Q1 -86 -3 -88 Z" fill="#3b2a1a"/><path d="M7 -86 Q11 -89 15.5 -86.5 Q15 -81 8 -82 Z" fill="#3b2a1a"/><path d="M7 -74 L12 -60 L-4 -58" fill="none" stroke="#b9ab8c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 -74 L12 -60 L-4 -58" fill="none" stroke="#efe6d2" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-4" cy="-58" r="4.3" fill="#b88a62" stroke="#b9ab8c" stroke-width="0.8"/></g></g>
+<g transform="translate(272.0 341.4) scale(-1.437 1.437)"><path d="M-5 -74 L-10 -54 L-10 -34" fill="none" stroke="#2a2016" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M-5 -74 L-10 -54 L-10 -34" fill="none" stroke="#64492f" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-10" cy="-34" r="4.3" fill="#c39a72" stroke="#2a2016" stroke-width="0.8"/><ellipse cx="-12" cy="0" rx="7" ry="3" fill="#5a3d22"/><ellipse cx="14" cy="0" rx="7" ry="3" fill="#5a3d22"/><path d="M-13 -78 Q-17 -40 -21 -2 Q0 3 21 -2 L21 -2 Q17 -40 13 -78 Q0 -83 -13 -78 Z" fill="#7a5a3a" stroke="#2a2016" stroke-width="1"/><path d="M-7 -60 Q-9 -30 -10 -4 M4 -62 Q6 -30 5 -2 M12 -50 Q15 -30 15 -4" fill="none" stroke="#00000030" stroke-width="1.2"/><path d="M-2 -66 Q-1 -36 -3 -4" fill="none" stroke="#ffffff30" stroke-width="1.6"/><path d="M-14 -48 Q0 -44 15 -48 L15 -43 Q0 -39 -15 -43 Z" fill="#00000035"/><rect x="-2" y="-82" width="7" height="6" fill="#c39a72"/><circle cx="2" cy="-90" r="12" fill="#c39a72" stroke="#2a2016" stroke-width="0.8"/><path d="M13 -98 Q2 -113 -12 -98 Q-18 -80 -20 -40 Q-21 -16 -18 -6 L-12 -8 Q-12 -40 -6 -74 Q2 -84 9 -92 Z" fill="#cdbf9e" stroke="#2a2016" stroke-width="0.9"/><path d="M7 -74 L14 -56 L20 -44" fill="none" stroke="#2a2016" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 -74 L14 -56 L20 -44" fill="none" stroke="#7a5a3a" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="-44" r="4.3" fill="#c39a72" stroke="#2a2016" stroke-width="0.8"/><g transform="translate(20.0 -40.0) scale(0.900)"><path d="M-5 -16 H5 V-13 Q9 -10 9 -5 Q9 0 0 0 Q-9 0 -9 -5 Q-9 -10 -5 -13 Z" fill="#e8dcc0" stroke="#8d7650" stroke-width="0.9"/><rect x="-4" y="-19" width="8" height="3" fill="#8d7650"/></g></g>
+<rect x="10.0" y="10.0" width="290.0" height="47.0" fill="#f6ecd0" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="20.0" y="30.0" font-size="14" fill="#3b2f1e" font-style="italic">Jacob's well at Sychar, about noon.</text>
+<text x="20.0" y="47.5" font-size="14" fill="#3b2f1e" font-style="italic">John calls it a spring, πηγή.</text>
+<rect x="10.0" y="61.0" width="290.0" height="58.9" fill="#faf6ec" stroke="#3b2f1e" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="20.0" y="79.5" font-size="12.5" fill="#3b2f1e" font-style="italic">Watch who says which word.</text>
+<text x="20.0" y="95.1" font-size="12.5" fill="#3b2f1e" font-style="italic">John 4 splits them by speaker;</text>
+<text x="20.0" y="110.8" font-size="12.5" fill="#3b2f1e" font-style="italic">elsewhere the two can overlap.</text>
+<path d="M89.4 219.9 L72.9 245.4 L107.4 219.9 Z" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="76.4" y="167.7" width="92.0" height="54.2" rx="16" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<path d="M89.4 219.9 L107.4 219.9" stroke="#fffdf7" stroke-width="3"/>
+<text x="122.4" y="191.2" font-size="14.5" fill="#3b2f1e" text-anchor="middle">Give me</text>
+<text x="122.4" y="209.3" font-size="14.5" fill="#3b2f1e" text-anchor="middle">a drink.</text>
+<rect x="255.0" y="364.0" width="79.0" height="20" rx="3" fill="#faf6ec" opacity="0.92"/>
+<text x="326.0" y="378.5" font-size="12" fill="#6b5a3e" text-anchor="end" font-style="italic">John 4:5-7</text>
+</g>
+<rect x="0" y="0" width="340.0" height="390" rx="4" fill="none" stroke="#3b2f1e" stroke-width="2.6"/>
+<text x="326.0" y="24.0" font-size="12" fill="#6b5a3e" text-anchor="end" font-weight="bold" stroke="#faf6ec" stroke-width="3" paint-order="stroke">1</text>
+</g>
+<defs><clipPath id="pane1"><rect x="0" y="0" width="340.0" height="340" rx="4"/></clipPath></defs>
+<g transform="translate(30.0 512.0)">
+<g clip-path="url(#pane1)">
+<defs><linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfdbe6"/><stop offset="1" stop-color="#f3e2bd"/></linearGradient></defs>
+<rect width="340.0" height="340" fill="url(#sky1)"/>
+<rect x="0" y="266.4" width="340.0" height="73.6" fill="#d9cba4"/>
+<path d="M0 296.4 Q170.0 286.4 340.0 298.4 V340 H0 Z" fill="#cbb98c"/>
+<g transform="translate(244.8 298.4) scale(-1.208 1.208)"><path d="M-5 -74 L-10 -54 L-10 -34" fill="none" stroke="#2a2016" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M-5 -74 L-10 -54 L-10 -34" fill="none" stroke="#64492f" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-10" cy="-34" r="4.3" fill="#c39a72" stroke="#2a2016" stroke-width="0.8"/><ellipse cx="-7" cy="0" rx="7" ry="3" fill="#5a3d22"/><ellipse cx="9" cy="0" rx="7" ry="3" fill="#5a3d22"/><path d="M-13 -78 Q-17 -40 -19 -2 Q0 3 19 -2 L19 -2 Q17 -40 13 -78 Q0 -83 -13 -78 Z" fill="#7a5a3a" stroke="#2a2016" stroke-width="1"/><path d="M-7 -60 Q-9 -30 -10 -4 M4 -62 Q6 -30 5 -2 M12 -50 Q15 -30 15 -4" fill="none" stroke="#00000030" stroke-width="1.2"/><path d="M-2 -66 Q-1 -36 -3 -4" fill="none" stroke="#ffffff30" stroke-width="1.6"/><path d="M-14 -48 Q0 -44 15 -48 L15 -43 Q0 -39 -15 -43 Z" fill="#00000035"/><rect x="-2" y="-82" width="7" height="6" fill="#c39a72"/><circle cx="2" cy="-90" r="12" fill="#c39a72" stroke="#2a2016" stroke-width="0.8"/><path d="M13 -98 Q2 -113 -12 -98 Q-18 -80 -20 -40 Q-21 -16 -18 -6 L-12 -8 Q-12 -40 -6 -74 Q2 -84 9 -92 Z" fill="#cdbf9e" stroke="#2a2016" stroke-width="0.9"/><path d="M7 -74 L14 -56 L20 -44" fill="none" stroke="#2a2016" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 -74 L14 -56 L20 -44" fill="none" stroke="#7a5a3a" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="-44" r="4.3" fill="#c39a72" stroke="#2a2016" stroke-width="0.8"/><g transform="translate(20.0 -40.0) scale(0.900)"><path d="M-5 -16 H5 V-13 Q9 -10 9 -5 Q9 0 0 0 Q-9 0 -9 -5 Q-9 -10 -5 -13 Z" fill="#e8dcc0" stroke="#8d7650" stroke-width="0.9"/><rect x="-4" y="-19" width="8" height="3" fill="#8d7650"/></g></g>
+<circle cx="201.4" cy="23.2" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="201.4" cy="129.2" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="229.9" cy="23.2" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="229.9" cy="129.2" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="258.4" cy="23.2" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="258.4" cy="129.2" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="286.9" cy="23.2" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="286.9" cy="129.2" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="315.4" cy="23.2" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="315.4" cy="129.2" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="201.4" cy="49.7" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="315.4" cy="49.7" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="201.4" cy="76.2" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="315.4" cy="76.2" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="201.4" cy="102.7" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="315.4" cy="102.7" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<rect x="201.4" y="23.2" width="114.0" height="106.0" fill="#fffdf7"/>
+<circle cx="255.2" cy="144.6" r="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="252.0" cy="154.1" r="3.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="248.8" cy="163.5" r="2.4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<g transform="translate(258.4 101.2) scale(0.900)"><path d="M-44 -66 H44 V0 H-44 Z" fill="#b9a27c" stroke="#7a6446" stroke-width="1"/><path d="M-44 -46 Q-20 -42 0 -46 T44 -44 M-44 -24 Q-14 -20 8 -25 T44 -22" fill="none" stroke="#8f7a58" stroke-width="1"/><path d="M-10 -66 V-6 H10 V-66 Z" fill="#3a2f24"/><path d="M-10 -12 H10 V-6 H-10 Z" fill="#5b88a8"/><path d="M-16 -70 H-10 V-64 H-16 Z M10 -70 H16 V-64 H10 Z" fill="#9a8f80" stroke="#5e5547" stroke-width="0.8"/><path d="M0 -76 V-30" stroke="#d8c8a0" stroke-width="1.2"/><path d="M-4 -30 H4 L3 -22 H-3 Z" fill="#b5835a" stroke="#6b4a2a" stroke-width="0.7"/><path d="M-6 -76 H6" stroke="#6b4a2a" stroke-width="2.4"/></g>
+<text x="258.4" y="119.2" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-style="italic">φρέαρ: a shaft</text>
+<path d="M135.6 192.4 L220.5 184.7 L153.6 192.4 Z" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="23.8" y="190.4" width="142.8" height="108.6" rx="16" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<path d="M135.6 192.4 L153.6 192.4" stroke="#fffdf7" stroke-width="3"/>
+<text x="95.2" y="213.9" font-size="14.5" fill="#3b2f1e" text-anchor="middle"><tspan>Sir, you have</tspan></text>
+<text x="95.2" y="232.0" font-size="14.5" fill="#3b2f1e" text-anchor="middle"><tspan>nothing to draw</tspan></text>
+<text x="95.2" y="250.2" font-size="14.5" fill="#3b2f1e" text-anchor="middle"><tspan>water with, and</tspan></text>
+<text x="95.2" y="268.3" font-size="14.5" fill="#3b2f1e" text-anchor="middle"><tspan>the </tspan><tspan font-weight="bold" fill="#8b1e1e">well</tspan><tspan> is</tspan></text>
+<text x="95.2" y="286.4" font-size="14.5" fill="#3b2f1e" text-anchor="middle"><tspan>deep.</tspan></text>
+<rect x="261.3" y="314.0" width="72.7" height="20" rx="3" fill="#faf6ec" opacity="0.92"/>
+<text x="326.0" y="328.5" font-size="12" fill="#6b5a3e" text-anchor="end" font-style="italic">John 4:11</text>
+</g>
+<rect x="0" y="0" width="340.0" height="340" rx="4" fill="none" stroke="#3b2f1e" stroke-width="2.6"/>
+<text x="12.0" y="329.0" font-size="12" fill="#6b5a3e" font-weight="bold" stroke="#faf6ec" stroke-width="3" paint-order="stroke">2</text>
+</g>
+<defs><clipPath id="pane2"><rect x="0" y="0" width="340.0" height="340" rx="4"/></clipPath></defs>
+<g transform="translate(30.0 866.0)">
+<g clip-path="url(#pane2)">
+<defs><linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfdbe6"/><stop offset="1" stop-color="#f3e2bd"/></linearGradient></defs>
+<rect width="340.0" height="340" fill="url(#sky2)"/>
+<rect x="0" y="266.4" width="340.0" height="73.6" fill="#d9cba4"/>
+<path d="M0 296.4 Q170.0 286.4 340.0 298.4 V340 H0 Z" fill="#cbb98c"/>
+<g fill="#a67c3d" opacity="0.55"><path d="M482.1 264.4 L206.9 268.9 L482.1 273.5 Z"/><path d="M479.7 311.9 L222.6 284.6 L477.9 325.4 Z"/><path d="M470.4 362.4 L235.6 304.3 L467.6 372.6 Z"/><path d="M463.4 386.4 L205.2 304.0 L458.4 400.6 Z"/><path d="M444.1 433.9 L214.6 324.4 L438.7 444.7 Z"/><path d="M418.6 478.5 L220.0 347.8 L413.4 485.9 Z"/><path d="M404.0 498.8 L191.2 337.7 L395.6 509.4 Z"/><path d="M370.0 537.2 L193.0 360.5 L362.4 544.5 Z"/><path d="M334.2 568.5 L190.0 384.8 L322.0 577.4 Z"/><path d="M310.7 585.0 L165.9 365.9 L300.5 591.5 Z"/><path d="M265.9 610.1 L159.5 388.3 L257.6 613.8 Z"/><path d="M221.7 627.6 L134.8 366.5 L208.7 631.6 Z"/><path d="M194.0 635.4 L131.4 384.6 L183.7 637.8 Z"/><path d="M147.2 643.7 L117.4 403.7 L132.2 645.1 Z"/><path d="M95.9 646.0 L100.7 375.0 L83.8 645.5 Z"/><path d="M67.2 644.2 L91.2 391.0 L58.2 643.2 Z"/><path d="M20.3 636.5 L71.2 404.3 L7.1 633.2 Z"/><path d="M-28.8 621.6 L64.4 371.5 L-38.7 617.7 Z"/><path d="M-51.9 612.0 L49.8 383.4 L-65.5 605.4 Z"/><path d="M-97.0 587.5 L26.1 389.1 L-107.1 580.9 Z"/><path d="M-138.4 557.1 L30.0 355.5 L-145.2 551.2 Z"/><path d="M-156.9 540.4 L12.2 361.7 L-166.5 530.8 Z"/><path d="M-191.3 502.3 L23.9 330.9 L-197.8 493.9 Z"/><path d="M-218.4 463.2 L2.0 328.0 L-225.9 450.1 Z"/><path d="M-232.2 438.0 L-17.0 327.7 L-237.5 427.1 Z"/><path d="M-252.0 390.7 L4.1 302.0 L-254.9 382.1 Z"/><path d="M-264.5 344.8 L-15.8 291.5 L-267.0 331.4 Z"/><path d="M-269.2 316.4 L-33.7 284.6 L-270.4 305.9 Z"/><path d="M-272.2 268.9 L-5.4 266.7 L-271.9 253.9 Z"/><path d="M-268.7 217.7 L-20.6 249.7 L-266.9 205.8 Z"/><path d="M-263.8 189.4 L-35.2 237.0 L-261.7 180.6 Z"/><path d="M-250.8 143.6 L-2.4 229.0 L-246.1 130.9 Z"/><path d="M-230.5 96.5 L-10.9 207.3 L-225.5 87.2 Z"/><path d="M-218.4 74.7 L18.6 214.7 L-210.3 61.9 Z"/><path d="M-189.0 32.6 L13.6 193.1 L-181.3 23.3 Z"/><path d="M-154.2 -5.1 L13.1 169.5 L-147.5 -11.3 Z"/><path d="M-135.5 -21.7 L38.7 185.9 L-124.9 -30.1 Z"/><path d="M-93.8 -51.6 L41.7 163.6 L-84.8 -57.1 Z"/><path d="M-51.9 -74.1 L49.5 140.9 L-38.0 -80.1 Z"/><path d="M-25.3 -85.0 L68.5 164.8 L-13.9 -89.0 Z"/><path d="M24.0 -99.4 L79.2 144.5 L32.8 -101.3 Z"/><path d="M71.0 -106.7 L94.6 125.6 L84.5 -107.7 Z"/><path d="M99.7 -108.2 L104.9 154.4 L110.2 -108.2 Z"/><path d="M147.2 -105.9 L122.2 138.9 L162.1 -103.9 Z"/><path d="M197.7 -96.7 L131.6 170.5 L209.3 -93.5 Z"/><path d="M225.2 -88.5 L144.1 156.9 L233.8 -85.6 Z"/><path d="M269.3 -70.6 L166.1 148.2 L281.4 -64.4 Z"/><path d="M313.9 -45.1 L165.0 181.4 L322.6 -39.1 Z"/><path d="M334.2 -30.6 L181.6 172.9 L346.0 -21.2 Z"/><path d="M372.7 3.3 L205.6 172.2 L381.1 12.0 Z"/><path d="M406.3 42.1 L193.9 203.6 L411.7 49.4 Z"/><path d="M420.6 62.5 L212.5 201.3 L427.9 74.0 Z"/><path d="M445.7 107.3 L235.7 209.2 L450.1 116.9 Z"/><path d="M463.4 151.5 L214.5 235.5 L467.8 165.9 Z"/><path d="M471.3 179.1 L232.9 239.7 L474.0 190.9 Z"/><path d="M480.1 229.7 L206.5 259.5 L480.9 238.7 Z"/></g>
+<g transform="translate(102.0 298.4) scale(1.473 1.473)"><ellipse cx="0" cy="-12" rx="46" ry="70" fill="url(#comic-glow)"/><g transform="translate(0 40)"><path d="M-5 -74 L-20 -64 L-32 -72" fill="none" stroke="#b9ab8c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M-5 -74 L-20 -64 L-32 -72" fill="none" stroke="#c3bcac" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-32" cy="-72" r="4.3" fill="#b88a62" stroke="#b9ab8c" stroke-width="0.8"/></g><path d="M-13 -38 Q0 -42 13 -38 Q15 -22 24 -10 Q28 -2 22 2 H-22 Q-28 -2 -24 -10 Q-15 -22 -13 -38 Z" fill="#efe6d2" stroke="#b9ab8c" stroke-width="1"/><path d="M-16 -8 Q0 -14 18 -8" fill="none" stroke="#00000030" stroke-width="1.2"/><g transform="translate(0 40)"><path d="M-14 -48 Q0 -44 15 -48 L15 -43 Q0 -39 -15 -43 Z" fill="#00000035"/><path d="M-13 -78 Q-6 -81 -2 -80 L12 -50 L5 -46 Q0 -60 -13 -70 Z" fill="#9b3b2c" stroke="#b9ab8c" stroke-width="0.8"/><rect x="-2" y="-82" width="7" height="6" fill="#b88a62"/><circle cx="2" cy="-90" r="12" fill="#b88a62" stroke="#b9ab8c" stroke-width="0.8"/><path d="M-10 -94 Q-6 -105 6 -103 Q13 -101 14 -95 Q5 -97 -1 -93 Q-3 -84 -6 -72 Q-12 -72 -14 -76 Q-12 -84 -10 -94 Z" fill="#3b2a1a"/><path d="M-3 -88 Q-5 -78 1 -72 Q7 -66 13 -69 Q17 -73 16 -86 Q14 -84 10 -85 Q5 -86 3 -83 Q1 -86 -3 -88 Z" fill="#3b2a1a"/><path d="M7 -86 Q11 -89 15.5 -86.5 Q15 -81 8 -82 Z" fill="#3b2a1a"/><path d="M7 -74 L22 -64 L36 -72" fill="none" stroke="#b9ab8c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 -74 L22 -64 L36 -72" fill="none" stroke="#efe6d2" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="36" cy="-72" r="4.3" fill="#b88a62" stroke="#b9ab8c" stroke-width="0.8"/></g></g>
+<circle cx="32.2" cy="26.6" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="32.2" cy="132.6" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="63.7" cy="26.6" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="63.7" cy="132.6" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="95.2" cy="26.6" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="95.2" cy="132.6" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="126.7" cy="26.6" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="126.7" cy="132.6" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="158.2" cy="26.6" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="158.2" cy="132.6" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="32.2" cy="53.1" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="158.2" cy="53.1" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="32.2" cy="79.6" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="158.2" cy="79.6" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="32.2" cy="106.1" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="158.2" cy="106.1" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<rect x="32.2" y="26.6" width="126.0" height="106.0" fill="#fffdf7"/>
+<circle cx="97.1" cy="154.1" r="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="99.1" cy="169.5" r="3.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="101.0" cy="185.0" r="2.4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<g transform="translate(95.2 104.6) scale(0.900)"><path d="M-46 0 Q-40 -16 -24 -18 Q-14 -26 0 -20 Q14 -27 26 -18 Q42 -16 46 0 Z" fill="#9a8f80" stroke="#5e5547" stroke-width="1"/><path d="M-3 -20 Q-6 -46 0 -62 Q6 -46 3 -20 Z" fill="#7fb3d5" stroke="#3f7298" stroke-width="1"/><path d="M0 -58 Q-18 -60 -26 -36 Q-30 -24 -34 -14 M0 -58 Q18 -60 26 -36 Q30 -24 34 -14" fill="none" stroke="#5b9cc8" stroke-width="3" stroke-linecap="round"/><path d="M-2 -50 Q-12 -50 -16 -36 M2 -50 Q12 -50 16 -36" fill="none" stroke="#a9d1ea" stroke-width="2" stroke-linecap="round"/><path d="M-44 -4 Q-30 -10 -14 -6 Q0 -2 14 -6 Q30 -10 44 -4 L46 0 H-46 Z" fill="#7fb3d5" stroke="#3f7298" stroke-width="0.8"/><circle cx="-36" cy="-20" r="1.6" fill="#a9d1ea"/><circle cx="37" cy="-22" r="1.6" fill="#a9d1ea"/></g>
+<text x="95.2" y="122.6" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-style="italic">πηγή: a spring</text>
+<path d="M168.2 211.8 L126.9 217.2 L168.2 227.8 Z" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="166.2" y="156.4" width="157.2" height="126.8" rx="16" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<path d="M168.2 211.8 L168.2 227.8" stroke="#fffdf7" stroke-width="3"/>
+<text x="244.8" y="179.9" font-size="14.5" fill="#3b2f1e" text-anchor="middle"><tspan>The water that I</tspan></text>
+<text x="244.8" y="198.0" font-size="14.5" fill="#3b2f1e" text-anchor="middle"><tspan>will give him</tspan></text>
+<text x="244.8" y="216.2" font-size="14.5" fill="#3b2f1e" text-anchor="middle"><tspan>will become in</tspan></text>
+<text x="244.8" y="234.3" font-size="14.5" fill="#3b2f1e" text-anchor="middle"><tspan>him a </tspan><tspan font-weight="bold" fill="#8b1e1e">spring</tspan><tspan> of</tspan></text>
+<text x="244.8" y="252.4" font-size="14.5" fill="#3b2f1e" text-anchor="middle"><tspan>water welling up</tspan></text>
+<text x="244.8" y="270.5" font-size="14.5" fill="#3b2f1e" text-anchor="middle"><tspan>to eternal life.</tspan></text>
+<rect x="242.4" y="314.0" width="91.6" height="20" rx="3" fill="#faf6ec" opacity="0.92"/>
+<text x="326.0" y="328.5" font-size="12" fill="#6b5a3e" text-anchor="end" font-style="italic">John 4:13-14</text>
+</g>
+<rect x="0" y="0" width="340.0" height="340" rx="4" fill="none" stroke="#3b2f1e" stroke-width="2.6"/>
+<text x="12.0" y="329.0" font-size="12" fill="#6b5a3e" font-weight="bold" stroke="#faf6ec" stroke-width="3" paint-order="stroke">3</text>
+</g>
+<defs><clipPath id="pane3"><rect x="0" y="0" width="340.0" height="340" rx="4"/></clipPath></defs>
+<g transform="translate(30.0 1220.0)">
+<g clip-path="url(#pane3)">
+<defs><linearGradient id="sky3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfdbe6"/><stop offset="1" stop-color="#f3e2bd"/></linearGradient></defs>
+<rect width="340.0" height="340" fill="url(#sky3)"/>
+<rect x="0" y="266.4" width="340.0" height="73.6" fill="#d9cba4"/>
+<path d="M0 296.4 Q170.0 286.4 340.0 298.4 V340 H0 Z" fill="#cbb98c"/>
+<g transform="translate(244.8 298.4) scale(-1.208 1.208)"><path d="M-5 -74 L-20 -64 L-32 -72" fill="none" stroke="#2a2016" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M-5 -74 L-20 -64 L-32 -72" fill="none" stroke="#64492f" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-32" cy="-72" r="4.3" fill="#c39a72" stroke="#2a2016" stroke-width="0.8"/><ellipse cx="-7" cy="0" rx="7" ry="3" fill="#5a3d22"/><ellipse cx="9" cy="0" rx="7" ry="3" fill="#5a3d22"/><path d="M-13 -78 Q-17 -40 -19 -2 Q0 3 19 -2 L19 -2 Q17 -40 13 -78 Q0 -83 -13 -78 Z" fill="#7a5a3a" stroke="#2a2016" stroke-width="1"/><path d="M-7 -60 Q-9 -30 -10 -4 M4 -62 Q6 -30 5 -2 M12 -50 Q15 -30 15 -4" fill="none" stroke="#00000030" stroke-width="1.2"/><path d="M-2 -66 Q-1 -36 -3 -4" fill="none" stroke="#ffffff30" stroke-width="1.6"/><path d="M-14 -48 Q0 -44 15 -48 L15 -43 Q0 -39 -15 -43 Z" fill="#00000035"/><rect x="-2" y="-82" width="7" height="6" fill="#c39a72"/><circle cx="2" cy="-90" r="12" fill="#c39a72" stroke="#2a2016" stroke-width="0.8"/><path d="M13 -98 Q2 -113 -12 -98 Q-18 -80 -20 -40 Q-21 -16 -18 -6 L-12 -8 Q-12 -40 -6 -74 Q2 -84 9 -92 Z" fill="#cdbf9e" stroke="#2a2016" stroke-width="0.9"/><path d="M7 -74 L22 -64 L36 -72" fill="none" stroke="#2a2016" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 -74 L22 -64 L36 -72" fill="none" stroke="#7a5a3a" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="36" cy="-72" r="4.3" fill="#c39a72" stroke="#2a2016" stroke-width="0.8"/></g>
+<rect x="10.0" y="10.0" width="150.0" height="58.9" fill="#faf6ec" stroke="#3b2f1e" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="20.0" y="28.5" font-size="12.5" fill="#3b2f1e" font-style="italic">The study's</text>
+<text x="20.0" y="44.1" font-size="12.5" fill="#3b2f1e" font-style="italic">reading: she still</text>
+<text x="20.0" y="59.8" font-size="12.5" fill="#3b2f1e" font-style="italic">pictures the shaft.</text>
+<circle cx="194.6" cy="23.2" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="194.6" cy="129.2" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="223.1" cy="23.2" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="223.1" cy="129.2" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="251.6" cy="23.2" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="251.6" cy="129.2" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="280.1" cy="23.2" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="280.1" cy="129.2" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="308.6" cy="23.2" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="308.6" cy="129.2" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="194.6" cy="49.7" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="308.6" cy="49.7" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="194.6" cy="76.2" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="308.6" cy="76.2" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="194.6" cy="102.7" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="308.6" cy="102.7" r="13" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<rect x="194.6" y="23.2" width="114.0" height="106.0" fill="#fffdf7"/>
+<circle cx="249.8" cy="144.6" r="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="247.9" cy="154.1" r="3.6" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<circle cx="246.1" cy="163.5" r="2.4" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<g transform="translate(251.6 101.2) scale(0.900)"><path d="M-44 -66 H44 V0 H-44 Z" fill="#b9a27c" stroke="#7a6446" stroke-width="1"/><path d="M-44 -46 Q-20 -42 0 -46 T44 -44 M-44 -24 Q-14 -20 8 -25 T44 -22" fill="none" stroke="#8f7a58" stroke-width="1"/><path d="M-10 -66 V-6 H10 V-66 Z" fill="#3a2f24"/><path d="M-10 -12 H10 V-6 H-10 Z" fill="#5b88a8"/><path d="M-16 -70 H-10 V-64 H-16 Z M10 -70 H16 V-64 H10 Z" fill="#9a8f80" stroke="#5e5547" stroke-width="0.8"/><path d="M0 -76 V-30" stroke="#d8c8a0" stroke-width="1.2"/><path d="M-4 -30 H4 L3 -22 H-3 Z" fill="#b5835a" stroke="#6b4a2a" stroke-width="0.7"/><path d="M-6 -76 H6" stroke="#6b4a2a" stroke-width="2.4"/></g>
+<text x="251.6" y="119.2" font-size="12.5" fill="#3b2f1e" text-anchor="middle" font-style="italic">φρέαρ</text>
+<path d="M157.6 207.2 L221.9 190.4 L157.6 223.2 Z" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="24.1" y="142.8" width="135.5" height="144.9" rx="16" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<path d="M157.6 207.2 L157.6 223.2" stroke="#fffdf7" stroke-width="3"/>
+<text x="91.8" y="166.3" font-size="14.5" fill="#3b2f1e" text-anchor="middle"><tspan>Sir, give me</tspan></text>
+<text x="91.8" y="184.4" font-size="14.5" fill="#3b2f1e" text-anchor="middle"><tspan>this water, so</tspan></text>
+<text x="91.8" y="202.5" font-size="14.5" fill="#3b2f1e" text-anchor="middle"><tspan>that I will</tspan></text>
+<text x="91.8" y="220.7" font-size="14.5" fill="#3b2f1e" text-anchor="middle"><tspan>not be thirsty</tspan></text>
+<text x="91.8" y="238.8" font-size="14.5" fill="#3b2f1e" text-anchor="middle"><tspan>or have to</tspan></text>
+<text x="91.8" y="256.9" font-size="14.5" fill="#3b2f1e" text-anchor="middle"><tspan>come here to</tspan></text>
+<text x="91.8" y="275.0" font-size="14.5" fill="#3b2f1e" text-anchor="middle"><tspan font-weight="bold" fill="#8b1e1e">draw water</tspan><tspan>.</tspan></text>
+<rect x="261.3" y="314.0" width="72.7" height="20" rx="3" fill="#faf6ec" opacity="0.92"/>
+<text x="326.0" y="328.5" font-size="12" fill="#6b5a3e" text-anchor="end" font-style="italic">John 4:15</text>
+</g>
+<rect x="0" y="0" width="340.0" height="340" rx="4" fill="none" stroke="#3b2f1e" stroke-width="2.6"/>
+<text x="12.0" y="329.0" font-size="12" fill="#6b5a3e" font-weight="bold" stroke="#faf6ec" stroke-width="3" paint-order="stroke">4</text>
+</g>
+<defs><clipPath id="pane4"><rect x="0" y="0" width="340.0" height="340" rx="4"/></clipPath></defs>
+<g transform="translate(30.0 1574.0)">
+<g clip-path="url(#pane4)">
+<defs><linearGradient id="sky4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfdbe6"/><stop offset="1" stop-color="#f3e2bd"/></linearGradient></defs>
+<rect width="340.0" height="340" fill="url(#sky4)"/>
+<rect x="0" y="266.4" width="340.0" height="73.6" fill="#d9cba4"/>
+<path d="M0 296.4 Q170.0 286.4 340.0 298.4 V340 H0 Z" fill="#cbb98c"/>
+<g transform="translate(102.0 298.4) scale(1.473)"><path d="M-40 0 V-30 H40 V0 Z" fill="#9a8f80" stroke="#5e5547" stroke-width="1.2"/><ellipse cx="0" cy="-30" rx="40" ry="8" fill="#b5ab9b" stroke="#5e5547" stroke-width="1.2"/><ellipse cx="0" cy="-30" rx="28" ry="4.5" fill="#2e2a24"/><path d="M-40 -20 h20 M-40 -30 v10" stroke="#5e5547" stroke-width="0.8" opacity="0.7"/><path d="M-20 -20 h20 M-20 -30 v10" stroke="#5e5547" stroke-width="0.8" opacity="0.7"/><path d="M0 -20 h20 M0 -30 v10" stroke="#5e5547" stroke-width="0.8" opacity="0.7"/><path d="M20 -20 h20 M20 -30 v10" stroke="#5e5547" stroke-width="0.8" opacity="0.7"/><path d="M-30 -10 h20 M-30 -20 v10" stroke="#5e5547" stroke-width="0.8" opacity="0.7"/><path d="M-10 -10 h20 M-10 -20 v10" stroke="#5e5547" stroke-width="0.8" opacity="0.7"/><path d="M10 -10 h20 M10 -20 v10" stroke="#5e5547" stroke-width="0.8" opacity="0.7"/><path d="M30 -10 h20 M30 -20 v10" stroke="#5e5547" stroke-width="0.8" opacity="0.7"/></g>
+<g transform="translate(163.2 298.4) scale(1.473)"><path d="M-5 -16 H5 V-13 Q9 -10 9 -5 Q9 0 0 0 Q-9 0 -9 -5 Q-9 -10 -5 -13 Z" fill="#e8dcc0" stroke="#8d7650" stroke-width="0.9"/><rect x="-4" y="-19" width="8" height="3" fill="#8d7650"/></g>
+<g transform="translate(51.0 298.4) scale(1.473 1.473)"><ellipse cx="0" cy="-12" rx="46" ry="70" fill="url(#comic-glow)"/><g transform="translate(0 40)"><path d="M-5 -74 L-20 -64 L-32 -72" fill="none" stroke="#b9ab8c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M-5 -74 L-20 -64 L-32 -72" fill="none" stroke="#c3bcac" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-32" cy="-72" r="4.3" fill="#b88a62" stroke="#b9ab8c" stroke-width="0.8"/></g><path d="M-13 -38 Q0 -42 13 -38 Q15 -22 24 -10 Q28 -2 22 2 H-22 Q-28 -2 -24 -10 Q-15 -22 -13 -38 Z" fill="#efe6d2" stroke="#b9ab8c" stroke-width="1"/><path d="M-16 -8 Q0 -14 18 -8" fill="none" stroke="#00000030" stroke-width="1.2"/><g transform="translate(0 40)"><path d="M-14 -48 Q0 -44 15 -48 L15 -43 Q0 -39 -15 -43 Z" fill="#00000035"/><path d="M-13 -78 Q-6 -81 -2 -80 L12 -50 L5 -46 Q0 -60 -13 -70 Z" fill="#9b3b2c" stroke="#b9ab8c" stroke-width="0.8"/><rect x="-2" y="-82" width="7" height="6" fill="#b88a62"/><circle cx="2" cy="-90" r="12" fill="#b88a62" stroke="#b9ab8c" stroke-width="0.8"/><path d="M-10 -94 Q-6 -105 6 -103 Q13 -101 14 -95 Q5 -97 -1 -93 Q-3 -84 -6 -72 Q-12 -72 -14 -76 Q-12 -84 -10 -94 Z" fill="#3b2a1a"/><path d="M-3 -88 Q-5 -78 1 -72 Q7 -66 13 -69 Q17 -73 16 -86 Q14 -84 10 -85 Q5 -86 3 -83 Q1 -86 -3 -88 Z" fill="#3b2a1a"/><path d="M7 -86 Q11 -89 15.5 -86.5 Q15 -81 8 -82 Z" fill="#3b2a1a"/><path d="M7 -74 L22 -64 L36 -72" fill="none" stroke="#b9ab8c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 -74 L22 -64 L36 -72" fill="none" stroke="#efe6d2" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="36" cy="-72" r="4.3" fill="#b88a62" stroke="#b9ab8c" stroke-width="0.8"/></g></g>
+<g transform="translate(278.8 298.4) scale(1.473 1.473)"><path d="M-5 -74 L-20 -64 L-32 -72" fill="none" stroke="#2a2016" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M-5 -74 L-20 -64 L-32 -72" fill="none" stroke="#64492f" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-32" cy="-72" r="4.3" fill="#c39a72" stroke="#2a2016" stroke-width="0.8"/><ellipse cx="-12" cy="0" rx="7" ry="3" fill="#5a3d22"/><ellipse cx="14" cy="0" rx="7" ry="3" fill="#5a3d22"/><path d="M-13 -78 Q-17 -40 -21 -2 Q0 3 21 -2 L21 -2 Q17 -40 13 -78 Q0 -83 -13 -78 Z" fill="#7a5a3a" stroke="#2a2016" stroke-width="1"/><path d="M-7 -60 Q-9 -30 -10 -4 M4 -62 Q6 -30 5 -2 M12 -50 Q15 -30 15 -4" fill="none" stroke="#00000030" stroke-width="1.2"/><path d="M-2 -66 Q-1 -36 -3 -4" fill="none" stroke="#ffffff30" stroke-width="1.6"/><path d="M-14 -48 Q0 -44 15 -48 L15 -43 Q0 -39 -15 -43 Z" fill="#00000035"/><rect x="-2" y="-82" width="7" height="6" fill="#c39a72"/><circle cx="2" cy="-90" r="12" fill="#c39a72" stroke="#2a2016" stroke-width="0.8"/><path d="M13 -98 Q2 -113 -12 -98 Q-18 -80 -20 -40 Q-21 -16 -18 -6 L-12 -8 Q-12 -40 -6 -74 Q2 -84 9 -92 Z" fill="#cdbf9e" stroke="#2a2016" stroke-width="0.9"/><path d="M7 -74 L22 -64 L36 -72" fill="none" stroke="#2a2016" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 -74 L22 -64 L36 -72" fill="none" stroke="#7a5a3a" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="36" cy="-72" r="4.3" fill="#c39a72" stroke="#2a2016" stroke-width="0.8"/></g>
+<text x="287.6" y="136.3" font-size="32.4" fill="#3b2f1e" text-anchor="middle" font-weight="bold">?</text>
+<rect x="10.0" y="10.0" width="240.0" height="47.0" fill="#f6ecd0" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="20.0" y="30.0" font-size="14" fill="#3b2f1e" font-style="italic">She leaves her water jar</text>
+<text x="20.0" y="47.5" font-size="14" fill="#3b2f1e" font-style="italic">and goes into the town.</text>
+<path d="M48.2 175.8 L55.7 194.0 L66.2 175.8 Z" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="35.2" y="105.4" width="106.5" height="72.4" rx="16" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<path d="M48.2 175.8 L66.2 175.8" stroke="#fffdf7" stroke-width="3"/>
+<text x="88.4" y="128.9" font-size="14.5" fill="#3b2f1e" text-anchor="middle">I who</text>
+<text x="88.4" y="147.0" font-size="14.5" fill="#3b2f1e" text-anchor="middle">speak to</text>
+<text x="88.4" y="165.2" font-size="14.5" fill="#3b2f1e" text-anchor="middle">you am he.</text>
+<path d="M251.6 177.8 L265.9 172.2 L251.6 193.8 Z" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="154.4" y="149.6" width="99.2" height="72.4" rx="16" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.8"/>
+<path d="M251.6 177.8 L251.6 193.8" stroke="#fffdf7" stroke-width="3"/>
+<text x="204.0" y="173.1" font-size="14.5" fill="#3b2f1e" text-anchor="middle"><tspan>Can this</tspan></text>
+<text x="204.0" y="191.2" font-size="14.5" fill="#3b2f1e" text-anchor="middle"><tspan>be the</tspan></text>
+<text x="204.0" y="209.3" font-size="14.5" fill="#3b2f1e" text-anchor="middle"><tspan font-weight="bold" fill="#8b1e1e">Christ</tspan><tspan>?</tspan></text>
+<rect x="242.4" y="314.0" width="91.6" height="20" rx="3" fill="#faf6ec" opacity="0.92"/>
+<text x="326.0" y="328.5" font-size="12" fill="#6b5a3e" text-anchor="end" font-style="italic">John 4:26-29</text>
+</g>
+<rect x="0" y="0" width="340.0" height="340" rx="4" fill="none" stroke="#3b2f1e" stroke-width="2.6"/>
+<text x="326.0" y="24.0" font-size="12" fill="#6b5a3e" text-anchor="end" font-weight="bold" stroke="#faf6ec" stroke-width="3" paint-order="stroke">5</text>
+</g>
+<path d="M110.0 1944 H290.0 L280.0 1957.0 L290.0 1970 H110.0 L120.0 1957.0 Z" fill="#8b1e1e"/>
+<text x="200.0" y="1962.0" font-size="14" fill="#faf6ec" text-anchor="middle" font-weight="bold" letter-spacing="1.5">THE POINT</text>
+<text x="200.0" y="1996.0" font-size="16" fill="#3b2f1e" text-anchor="middle" font-weight="bold">She came to a shaft; Jesus offered</text>
+<text x="200.0" y="2016.0" font-size="16" fill="#3b2f1e" text-anchor="middle" font-weight="bold">a spring, the Holy Spirit welling</text>
+<text x="200.0" y="2036.0" font-size="16" fill="#3b2f1e" text-anchor="middle" font-weight="bold">up inside whoever asks. Ask Him,</text>
+<text x="200.0" y="2056.0" font-size="16" fill="#3b2f1e" text-anchor="middle" font-weight="bold">and drink (John 4:10, 14; 7:39).</text>
+<text x="200.0" y="2080.0" font-size="12" fill="#6b5a3e" text-anchor="middle" font-style="italic">Each panel names its verses; “condensed”</text>
+<text x="200.0" y="2096.0" font-size="12" fill="#6b5a3e" text-anchor="middle" font-style="italic">marks words shortened from the ESV.</text>
+<text x="376.0" y="2114.0" font-size="11" fill="#6b5a3e" text-anchor="end" font-style="italic">A one-minute comic · the-way.lewy.au</text>
+</svg>

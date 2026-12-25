@@ -198,7 +198,8 @@ The roles anyone may fill, varied by `tone` so a crowd is not clones:
   boxes in the upper half: low down they run into the reference tag and are clipped.
 - **`*Starred words*`** are set bold and red. The stars are dropped for `--verify` and the alt text.
 - **`fire`**: `style = "fire"` with `to = <cast id>` draws fire from a mouth (Revelation 11:5); an
-  empty bubble with `picture = { what = "gift", n = 3 }` draws presents with no words.
+  empty bubble with `picture = { what = "gift", n = 3 }` draws presents with no words. On a
+  phone, `per_row = 6` stacks a long count in rows.
 
 ## Emphasis tools
 

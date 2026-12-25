@@ -2277,15 +2277,18 @@ def fit(s, width, size):
 
 PIC_STEP = {"kophinos": 14, "spyris": 23, "loaf": 20, "gift": 22, "shaft": 84, "spring": 96}
 PIC_H = 36
+PIC_ROW = 32
 
 
 def _picture_width(picture):
-    return picture["n"] * PIC_STEP.get(picture["what"], 24) if picture else 0
+    return min(picture["n"], picture.get("per_row", picture["n"])) * PIC_STEP.get(picture["what"], 24) if picture else 0
 
 
 def _picture_height(picture):
-    """A picture's room in its bubble: `h` for a tall one (a shaft, a spring), plus a line for `label`."""
-    return picture.get("h", PIC_H) + (18 if picture.get("caption") else 0)
+    """A picture's room in its bubble: `h` for a tall one (a shaft, a spring), plus a line for `label`.
+    `per_row` stacks a long count in rows, for a phone panel too narrow to line it up."""
+    rows = math.ceil(picture["n"] / picture.get("per_row", picture["n"]))
+    return picture.get("h", PIC_H) + PIC_ROW * (rows - 1) + (18 if picture.get("caption") else 0)
 
 
 def bubble(text_, x, y, w, target=None, style="speech", size=14.5, picture=None):
@@ -2359,10 +2362,13 @@ def bubble(text_, x, y, w, target=None, style="speech", size=14.5, picture=None)
         ty_ += lh
     if picture:
         step = PIC_STEP.get(picture["what"], 24)
-        px0 = x - step * (picture["n"] - 1) / 2
+        n, per_row = picture["n"], picture.get("per_row", picture["n"])
         base = y + h - 10 - (18 if picture.get("caption") else 0)
-        for k in range(picture["n"]):
-            out.append(PROPS[picture["what"]](px0 + k * step, base, picture.get("s", 0.8)))
+        for k in range(n):
+            row = k // per_row
+            in_row = min(per_row, n - row * per_row)
+            out.append(PROPS[picture["what"]](x + step * (k % per_row - (in_row - 1) / 2),
+                                              base - PIC_ROW * ((n - 1) // per_row - row), picture.get("s", 0.8)))
         if picture.get("caption"):
             # The word the thinker uses, under the thing it names: John 4's two words for one well.
             out.append(text(x, y + h - 10, picture["caption"], 12.5, "middle", None, italic=True))

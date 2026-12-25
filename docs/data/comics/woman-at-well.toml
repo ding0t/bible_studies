@@ -23,6 +23,9 @@
 title = "The Woman at the Well"
 subtitle = "A shaft, a spring, and the One who gives it, in one minute"
 layout = [[290, 1], [340, 1, 1], [330, 1, 1]]
+phone = true
+share = { panel = 3 }
+phone_layout = [[390, 1], [340, 1], [340, 1], [340, 1], [340, 1]]
 point = "She came to a shaft; Jesus offered a spring, the Holy Spirit welling up inside whoever asks. Ask Him, and drink (John 4:10, 14; 7:39)."
 
 [[panel]]
@@ -41,6 +44,19 @@ cast = [
 ]
 say = [
   { by = "jesus", text = "Give me a drink.", source = "esv", at = [0.28, 0.34], w = 140 },
+]
+[panel.phone]
+caption_w = 290
+aside_w = 290
+props = [
+  { x = 0.40 },
+]
+cast = [
+  { x = 0.16, s = 0.85 },
+  { x = 0.80, s = 0.85 },
+]
+say = [
+  { at = [0.36, 0.43] },
 ]
 
 [[panel]]
@@ -100,4 +116,16 @@ cast = [
 say = [
   { by = "jesus", text = "I who speak to you am he.", source = "esv", at = [0.22, 0.40], w = 120 },
   { by = "woman", text = "Can this be the *Christ*?", source = "esv", at = [0.60, 0.62], w = 110 },
+]
+[panel.phone]
+props = [
+  { x = 0.30 },
+  { x = 0.48 },
+]
+cast = [
+  { x = 0.15 },
+]
+say = [
+  { at = [0.26, 0.31] },
+  { at = [0.60, 0.44] },
 ]

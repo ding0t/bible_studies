@@ -6,6 +6,9 @@
 title = "Believe the works"
 subtitle = "John 9-10 in one minute"
 layout = "setting-exchange-evidence-verdict"
+phone = true
+share = { panel = 3 }
+phone_layout = [[420, 1], [300, 1], [300, 1], [455, 1], [350, 1]]
 point = "Jesus’ works are the Father's own. They show that the Father is in Him and He is in the Father, so you can believe the works and believe Him (John 10:38)."
 
 [[panel]]
@@ -22,6 +25,16 @@ say = [
   { by = "auth", text = "If you are the Christ, tell us plainly.", source = "esv", at = [0.80, 0.24], w = 210 },
   { by = "jesus", text = "I and the Father are one.", source = "esv", at = [0.48, 0.40], w = 190 },
 ]
+[panel.phone]
+caption_w = 290
+cast = [
+  { x = 0.20, s = 0.72 },
+  { x = 0.60, x2 = 0.92, s = 0.7 },
+]
+say = [
+  { at = [0.68, 0.235], w = 200 },
+  { at = [0.30, 0.40], w = 150 },
+]
 
 [[panel]]
 ref = "John 10:31-33"
@@ -32,7 +45,7 @@ cast = [
   { who = "authority", id = "auth", n = 3, x = 0.22, x2 = 0.78, face = "right", pose = ["shout", "raise", "hold"], holds = "stone" },
 ]
 say = [
-  { by = "auth", text = "You, a man, make yourself God! Stone him!", source = "condensed", style = "shout", at = [0.5, 0.06], w = 230 },
+  { by = "auth", text = "you, being a man, make yourself *God*.", source = "esv", style = "shout", at = [0.5, 0.06], w = 230 },
 ]
 
 [[panel]]
@@ -41,10 +54,10 @@ scene = "colonnade"
 sky = "winter"
 shows = "Jesus answers, arms open"
 cast = [
-  { who = "jesus", x = 0.42, face = "left", pose = "open" },
+  { who = "jesus", x = 0.42, face = "left", pose = "open", s = 0.88 },
 ]
 say = [
-  { by = "jesus", text = "The Father is in me and I am in the Father. Do not take my word for it: believe the works.", source = "condensed", at = [0.5, 0.05], w = 250 },
+  { by = "jesus", text = "even though you do not believe me, *believe the works*, that you may know and understand that the Father is in me and I am in the Father.", source = "esv", at = [0.5, 0.05], w = 295 },
 ]
 
 [[panel]]
@@ -52,7 +65,7 @@ ref = "John 9:7, 25-34"
 scene = "synagogue"
 sky = "day"
 flashback = true
-caption = "Earlier: Jesus gave sight to a man born blind. The authorities questioned the man."
+caption = "Earlier: Jesus gave sight to a man born blind. The authorities questioned the man, and cast him out."
 caption_w = 420
 shows = "outside the synagogue the healed man, hands raised, faces the authorities"
 cast = [
@@ -61,7 +74,17 @@ cast = [
 ]
 say = [
   { by = "man", text = "Though I was blind, now I see! If this man were not from God, he could do nothing.", source = "condensed", at = [0.27, 0.40], w = 270 },
-  { by = "auth", text = "Would you teach us? Out!", source = "condensed", style = "shout", at = [0.82, 0.07], w = 170 },
+  { by = "auth", text = "You were born in utter sin, and would you teach us?", source = "esv", style = "shout", at = [0.80, 0.07], w = 170 },
+]
+[panel.phone]
+caption_w = 290
+cast = [
+  { x = 0.24, s = 0.72 },
+  { x = 0.66, x2 = 0.90, s = 0.64 },
+]
+say = [
+  { at = [0.42, 0.21], w = 250 },
+  { at = [0.70, 0.39], w = 170 },
 ]
 
 [[panel]]
@@ -74,5 +97,13 @@ cast = [
   { who = "authority", id = "auth", n = 3, x = 0.60, x2 = 0.86, face = "left", pose = ["hold", "fold", "hold"], holds = "stone" },
 ]
 say = [
-  { by = "jesus", text = "God gave you His word and called you ‘gods’. But your works lead to death.", source = "condensed", at = [0.40, 0.06], w = 300 },
+  { by = "jesus", text = "Is it not written in your Law, ‘I said, you are gods’?", source = "esv", at = [0.40, 0.06], w = 300 },
+]
+[panel.phone]
+cast = [
+  { x = 0.18, s = 0.85 },
+  { x = 0.58, x2 = 0.90, s = 0.8 },
+]
+say = [
+  { at = [0.46, 0.05], w = 260 },
 ]

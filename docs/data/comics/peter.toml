@@ -7,6 +7,9 @@
 title = "Named a Rock"
 subtitle = "Simon Peter in one minute"
 layout = "call-pairs-mission"
+phone = true
+share = { panel = 5 }
+phone_layout = [[370, 1], [320, 1], [330, 1], [320, 1], [320, 1], [420, 1]]
 point = "Jesus named Peter a rock before he had earned it, prayed for him before he fell, and made his return his commission. When you fall and turn back, your return can strengthen others too: “when you have turned again, strengthen your brothers” (Luke 22:32)."
 
 [[panel]]
@@ -24,6 +27,16 @@ cast = [
 say = [
   { by = "jesus", text = "You are Simon the son of John. You shall be called Cephas.", source = "esv", at = [0.80, 0.08], w = 230 },
 ]
+[panel.phone]
+caption_w = 290
+cast = [
+  { x = 0.13, s = 0.78 },
+  { x = 0.37, s = 0.78 },
+  { x = 0.78, s = 0.78 },
+]
+say = [
+  { at = [0.60, 0.27] },
+]
 
 [[panel]]
 ref = "Matthew 16:13-16"
@@ -38,6 +51,14 @@ cast = [
 ]
 say = [
   { by = "peter", text = "You are the Christ, the Son of the living God.", source = "esv", at = [0.40, 0.30], w = 190 },
+]
+[panel.phone]
+cast = [
+  { s = 0.82 },
+  { s = 0.82 },
+]
+say = [
+  { at = [0.40, 0.23] },
 ]
 
 [[panel]]
@@ -54,6 +75,15 @@ cast = [
 say = [
   { by = "peter", text = "Far be it from you, Lord!", source = "esv", at = [0.25, 0.20], w = 130 },
   { by = "jesus", text = "Get behind me, Satan!", source = "esv", style = "shout", at = [0.74, 0.20], w = 140 },
+]
+[panel.phone]
+cast = [
+  { x = 0.26, s = 0.8 },
+  { x = 0.74, s = 0.8 },
+]
+say = [
+  { at = [0.25, 0.27] },
+  { at = [0.74, 0.27] },
 ]
 
 [[panel]]
@@ -110,4 +140,15 @@ cast = [
 ]
 say = [
   { by = "peter", text = "Repent and be baptized every one of you in the name of Jesus Christ for the forgiveness of your sins.", source = "esv", at = [0.47, 0.22], w = 320 },
+]
+[panel.phone]
+caption_w = 290
+cast = [
+  { x = 0.06, x2 = 0.14, s = 0.62 },
+  { x = 0.27, s = 0.72 },
+  { x = 0.60, x2 = 0.94, s = 0.66 },
+  { x = 0.68, x2 = 0.86, s = 0.60 },
+]
+say = [
+  { at = [0.52, 0.25], w = 290 },
 ]

@@ -13,6 +13,9 @@
 title = "Two Tables"
 subtitle = "The feeding of the 5,000 and the 4,000 in one minute"
 layout = "two-tables"
+phone = true
+share = { panel = 4 }
+phone_layout = [[380, 1], [380, 1], [500, 1], [400, 1], [290, 1]]
 point = "God fed Israel first, then the nations, to the full and from the same hands, and the true bread from heaven is His Son. So come to Jesus Himself, and count the baskets He has already filled for you (John 6:35; Mark 8:21)."
 
 [[panel]]
@@ -73,6 +76,16 @@ say = [
   { by = "crowd", text = "Sir, give us this bread always.", source = "esv", at = [0.80, 0.28], w = 190 },
   { by = "jesus", text = "I am the bread of life; whoever comes to me shall not hunger, and whoever believes in me shall never thirst.", source = "esv", at = [0.42, 0.28], w = 290 },
 ]
+[panel.phone]
+caption_w = 280
+cast = [
+  { x = 0.16, s = 0.68 },
+  { x = 0.52, x2 = 0.92, s = 0.62 },
+]
+say = [
+  { at = [0.80, 0.17], w = 100 },
+  { at = [0.29, 0.25], w = 160 },
+]
 
 [[panel]]
 ref = "Mark 8:14-20"
@@ -93,6 +106,17 @@ cast = [
 say = [
   { by = "peter", text = "Twelve.", source = "esv", style = "memory", picture = { what = "kophinos", n = 12 }, at = [0.26, 0.15], w = 120 },
   { by = "disciple", text = "Seven.", source = "esv", style = "memory", picture = { what = "spyris", n = 7 }, at = [0.75, 0.15], w = 120 },
+]
+[panel.phone]
+caption_w = 280
+cast = [
+  { x = 0.16, s = 0.7 },
+  { x = 0.46, s = 0.7 },
+  { x = 0.76, s = 0.7 },
+]
+say = [
+  { at = [0.30, 0.17], picture = { what = "kophinos", n = 12, per_row = 6 } },
+  { at = [0.74, 0.17], picture = { what = "spyris", n = 7, per_row = 4 } },
 ]
 
 [[panel]]
