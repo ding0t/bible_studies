@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Ephesians 5:22-33; Revelation 19:6-9; John 14:1-3"
 bible_references: ["Ephesians 5:22-33", "2 Corinthians 11:2", "John 3:29", "John 14:1-3", "John 14:23", "John 1:11", "Revelation 19:6-9", "Hosea 2:19-20", "Isaiah 54:5", "Matthew 9:15", "Jeremiah 3:14", "Isaiah 62:5", "Jeremiah 2:2", "Ezekiel 16:8-14", "Matthew 1:18-25", "Matthew 25:1-13", "Matthew 26:29", "Genesis 2:24", "Genesis 29:27", "Judges 14:10-12", "Ruth 2:12", "Ruth 3:9", "Ruth 4:9-10", "Ruth 4:14", "Tobit 7:13-16", "Exodus 23:20", "Deuteronomy 1:33", "Exodus 15:17", "Revelation 22:17", "Ephesians 3:1", "Ephesians 5:18", "Ephesians 6:20", "Revelation 1:4", "Revelation 21:1-9", "Isaiah 61:10", "Isaiah 25:6-8", "Jeremiah 31:32", "Tobit 8:19-20", "1 Thessalonians 4:16-18", "Ephesians 5:25-27", "Ephesians 1:13-14", "Ephesians 4:30", "Ephesians 3:3-6", "2 Corinthians 1:22", "2 Corinthians 5:5", "Genesis 38:17-20", "Genesis 38:25", "Colossians 1:22", "1 Peter 1:19", "Hebrews 9:14", "Titus 3:5", "Luke 22:20", "1 Corinthians 6:20", "Romans 6:9", "Philippians 1:6", "Matthew 25:6", "Acts 28:15", "Revelation 19:9", "Revelation 21:9", "Revelation 22:3-5", "Revelation 5:9", "Revelation 19:11", "Revelation 20:1-6", "Revelation 20:11-15", "Revelation 21:1", "Ezekiel 16:8-9", "1 Corinthians 6:11", "Revelation 21:24", "1 Peter 1:18-19", "Isaiah 25:6", "Exodus 6:7", "John 1:14", "1 Corinthians 10:16", "Hosea 2:16", "Acts 1:7", "Revelation 1:9", "Ruth 4:15-17", "Colossians 2:6", "Matthew 24:40-41"]
 date_created: 2026-09-01
-date_modified: 2026-11-22
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -534,8 +534,8 @@ Testament, all at Louw-Nida 15.78: the virgins roused at midnight and told "Come
 us" as Paul approached Rome (Acts 28:15, ESV); and this verse. One of the three is a wedding.
 
 The *NIV Biblical Theology Study Bible* reads it as the church escorting Christ down to earth (note
-on 1 Thessalonians 4:17). That reading is contested; [The Rapture of the Church](../last-things/rapture.md)
-sets out the case under the *apantēsis* objection. The permanence is Paul's point.
+on 1 Thessalonians 4:17). That reading is contested; [The Rapture of the Church](../last-things/rapture.md#apantesis-the-welcoming-party)
+sets out the case on *apantēsis*. The permanence is Paul's point.
 
 Then comes his instruction: "Therefore encourage one another with these words" (1 Thessalonians 4:18). The occasion
 was grief — the Thessalonians had buried believers and did not know what had become of them (*ESV
@@ -802,7 +802,7 @@ details add colour and cost credibility.
 - [The Parables of the Olivet Discourse](../last-things/olivet-discourse-parables.md) — the
   bridegroom of Matthew 25:1 in context, and the same deity argument run across three of God's
   reserved roles: husband, judge of the nations, and shepherd of Israel.
-- [The Rapture of the Church](../last-things/rapture.md) — the wedding-pattern sequence, the
+- [The Rapture of the Church](../last-things/rapture.md) — the
   pretribulational argument, the *apantēsis* objection at 1 Thessalonians 4:17, and where the
   marriage supper sits relative to the judgment seat of Christ.
 - [Assurance of Salvation](../salvation/assurance-of-salvation.md) — the doctrine this study's

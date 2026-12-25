@@ -8,7 +8,7 @@ draft: false
 primary_passage: "Matthew 24:36; Mark 13:32"
 bible_references: ["Matthew 24:36", "Mark 13:32", "Acts 1:7", "John 2:24-25", "John 21:17", "John 16:30", "Luke 2:52", "Hebrews 5:8", "Philippians 2:6-7", "Zechariah 14:7", "Matthew 25:1-13", "Matthew 24:42", "Matthew 24:45-46", "Matthew 25:19", "Matthew 25:40", "Romans 14:12"]
 date_created: 2026-09-04
-date_modified: 2026-11-15
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -149,7 +149,7 @@ declaration: "The head of the court says, 'Sanctified,' and all the people answe
 the argument needs: that "no one knows the day or hour" was a recognised idiom *meaning* Rosh
 Hashanah. And Jesus says day **or hour**, where the new-moon uncertainty concerns only the day.
 
-[The Rapture of the Church](../last-things/rapture.md) applies the same caution to the wedding pattern as a whole:
+[The Bride of Christ](../israel-and-church/bride-of-christ.md#what-popular-teaching-adds-and-what-the-type-stands-on) applies the same caution to the wedding pattern as a whole:
 the biblical use of betrothal *language* for Christ and the church (Ephesians 5:25-27; Revelation
 19:7-9) is solid ground; a custom-by-custom reconstruction of first-century practice is not, and
 should not be asked to carry an argument on its own.

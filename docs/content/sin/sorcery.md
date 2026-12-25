@@ -131,8 +131,7 @@ Then, without a break in the speech:
 > it is to him you shall listen — … 18 I will raise up for them a prophet like you from among their
 > brothers. And I will put my words in his mouth, and he shall speak to them all that I command him.
 
-The *ESV Study Bible* calls verses 15-19 "deliberately juxtaposed" with the prohibition: the nations
-listen to magicians; Israel is to listen to God's prophet. The *NIV Biblical Theology Study Bible*
+The *ESV Study Bible* calls verses 15-19 "deliberately juxtaposed" with the prohibition. The *NIV Biblical Theology Study Bible*
 calls the list the most complete inventory of occult practice in the Bible, given at this length to
 mark off the prophetic role from everything resembling it.
 
@@ -202,8 +201,7 @@ never appears without item 7, and the pair always concerns consulting the dead.
 ## Sorcery as the mark of the nations
 
 The verb <span dir="rtl">כָּשַׁף</span> (*kāšap*, H3784, "to practise sorcery") and its noun
-<span dir="rtl">כֶּשֶׁף</span> (*kešep*, H3785) occur twelve times between them. The distribution is
-the finding.
+<span dir="rtl">כֶּשֶׁף</span> (*kešep*, H3785) occur twelve times between them.
 
 Two are the legal texts themselves (Exodus 22:18; Deuteronomy 18:10). Of the remaining ten, eight
 attach to a foreign power or to an Israelite importing foreign religion: Egypt's court
@@ -252,6 +250,12 @@ Saul inquired of the LORD, the LORD did not answer him, either by dreams, or by 
 prophets" (1 Samuel 28:6). The *NIV Biblical Theology Study Bible* puts the irony sharply — Saul is
 both lawmaker and lawbreaker, since he had himself expelled the mediums from the land (1 Samuel 28:3).
 
+Samuel says Saul "inquired of the LORD", and Chronicles says he did not. The verbs differ. In 1 Samuel
+28:6 Saul *asks* the LORD (*šāʾal*); in the next verse it is the medium he will go and *seek*
+(*dāraš*). The Chronicler denies the second verb: Saul never sought the LORD. So both accounts can
+stand. Saul put a question to God, and when no answer came he took it elsewhere. The verbs can overlap,
+since 1 Chronicles 10:13 uses both of the medium, so this reading is likely and falls short of proof.
+
 ### Isaiah on Judah
 
 Isaiah 8:19 uses *dāraš* twice in a single verse, and closes on
@@ -265,7 +269,7 @@ His people are to seek, and He invites the asking. So bring your questions to Hi
 
 ## Chirping, muttering, and words in the mouth
 
-Isaiah adds a description of the practitioners that is easy to skim past. He calls them
+Isaiah calls the practitioners
 <span dir="rtl">מְצַפְצְפִים</span> (*məṣapṣəpîm*, H6850) and <span dir="rtl">מַהְגִּים</span>
 (*mahgîm*, H1897) — ESV's "chirp and mutter." The first verb is used elsewhere of birds; the second
 covers moaning, growling, and low unformed sound and, elsewhere, meditating on God's word (Joshua
@@ -282,8 +286,7 @@ either comes to pass or it does not, and Israel can check. Divination offers no 
 oracle vague enough to need interpreting is an oracle that cannot be falsified.
 
 Deuteronomy 13:1-5 supplies the companion test, and it is the more searching of the two: even when a
-sign *does* come true, if the one giving it leads you after other gods, "you shall not listen." A
-prediction being accurate was never sufficient warrant.
+sign *does* come true, if the one giving it leads you after other gods, "you shall not listen."
 
 ## What sorcery can and cannot do
 
@@ -416,8 +419,7 @@ brings down.
 The other two are exclusion lists. Sorcerers appear among those whose portion is the lake of fire
 (Revelation 21:8) and among those left "outside" the city (Revelation 22:15). In both, the company is consistent, and it is
 the company sorcery keeps throughout Scripture: idolaters, the sexually immoral, murderers, liars.
-Galatians 5:20 places it in the same neighbourhood, immediately after idolatry, and warns that those
-who practise such things "will not inherit the kingdom of God" (Galatians 5:21).
+Galatians gives the same warning: those who practise such things "will not inherit the kingdom of God" (Galatians 5:21).
 
 The *ESV Study Bible*'s note on Galatians 5:20 states the link between idolatry and sorcery better
 than a paraphrase would: both are attempts to reach the spiritual realm by humanly invented means,
@@ -432,7 +434,7 @@ Two things in this material are tied to Israel's own moment, and one is not.
 
 The techniques are dated. Extispicy, teraphim, reading the stars for a king's campaign — the
 methods behind such crafts belonged to an ancient Near Eastern world with its own apparatus.
-Their modern descendants look different. The prohibition was never about the equipment.
+Their modern descendants look different.
 
 ### The civil penalties
 
@@ -440,7 +442,7 @@ The civil penalties do not carry over. "You shall not permit a sorceress to live
 and "shall surely be put to death" (Leviticus 20:27) are the criminal law of a theocracy — a nation
 whose civil government and covenant worship were the same institution. The church is not that
 nation and has never been given that jurisdiction. The New Testament's own response to sorcery is
-visible and consistent: the practitioners themselves renounce it and burn what they own (Acts
+consistent: the practitioners themselves renounce it and burn what they own (Acts
 19:19), and the unrepentant are excluded from the kingdom (Galatians 5:21; Revelation 21:8). Not
 once is the church told to execute anyone. Reading Exodus 22:18 as a standing warrant — which is
 exactly what the witch trials did — takes a statute out of the legal system that gave it force and
@@ -450,8 +452,7 @@ verse at women.
 
 ### The prohibition itself
 
-The prohibition itself carries over completely. This is the part that does not need argument
-from continuity: Paul and John restate it with none of the theocratic machinery attached. Sorcery
+The prohibition itself carries over completely. Paul and John restate it with none of the theocratic machinery attached. Sorcery
 sits in the works of the flesh (Galatians 5:20) and among those outside the city (Revelation 21:8;
 22:15), addressed to churches scattered across the empire under Roman law. The command survives the
 change of covenant; the penalty was never the church's to carry.
@@ -461,8 +462,7 @@ change of covenant; the penalty was never the church's to carry.
 Sorcery is condemned in Scripture as a rival route: an attempt to obtain knowledge or power from a source other than the
 one God has appointed, and so a refusal of the way He has revealed for approaching Him.
 
-Deuteronomy 18 states this in its own structure. The nations listen to fortune-tellers; Israel is to
-listen to the Prophet God will raise up. God's answer to divination was, and is, Christ — the Prophet
+God's answer to divination was, and is, Christ — the Prophet
 like Moses, in whose mouth God put His words, and to whom the whole passage points. This is the
 doctrine of revelation: God has spoken, and spoken in His Son Jesus, so you may bring every question
 to Him and listen.

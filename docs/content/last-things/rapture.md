@@ -57,7 +57,7 @@ One view holds that the rapture — the *harpazo*, "catching up" — is a distin
 
 ### Be Transformed
 
-- **Think.** Notice any temptation to treat the rapture's *timing* as more settled than Scripture presents it. The counter-argument named below, Revelation 3:10's ambiguity, is a live one, and a conclusion is only as strong as its handling of it.
+- **Think.** Notice any temptation to treat the rapture's *timing* as more settled than Scripture presents it. Revelation 3:10, discussed below, can be read either way.
 - **Attitude.** 1 Thessalonians 4:18's whole point is comfort: "encourage one another with these words" is a command to bring grieving people hope.
 - **Do.** Paul's own application is "Therefore encourage one another with these words" (1 Thessalonians 4:18, ESV). This week, read 1 Thessalonians 4:13-18 aloud with a believer who is grieving or afraid, and tell them who is coming for them.
 
@@ -80,7 +80,7 @@ Lord Jesus, you promised to come again and take your own to yourself. Thank you 
 
 ## The word behind "rapture": ἁρπάζω
 
-The English word "rapture" doesn't translate anything directly — it comes from the Latin Vulgate's *rapiemur* ("we will be caught up"), itself a translation of the Greek verb used in 1 Thessalonians 4:17: **ἁρπάζω** (*harpazō*, har-PAD-zo, G726), "to seize, snatch, or catch away by force."
+The English word "rapture" comes from the Latin Vulgate's *rapiemur* ("we will be caught up"), itself a translation of the Greek verb used in 1 Thessalonians 4:17: **ἁρπάζω** (*harpazō*, har-PAD-zo, G726), "to seize, snatch, or catch away by force."
 
 **Where the word comes from.** In classical and koine Greek, ἁρπάζω is ordinary language for *sudden, forceful removal*: a wolf snatching prey, a robber seizing goods.
 
@@ -90,16 +90,12 @@ snatches sheep (John 10:12), and no one can *snatch* the Father's sheep out of H
 
 Five occurrences, in four passages, describe something more specific: a person suddenly carried off by God's power.
 
-- **2 Corinthians 12:2-4 (ESV)** — Paul describes himself (guardedly, in the third person) being "caught up" to the third heaven (2 Corinthians 12:2) and into paradise (2 Corinthians 12:4). He leaves the manner open: "whether in the body or out of the body I do not know" (2 Corinthians 12:2).
+- **2 Corinthians 12:2-4 (ESV)** — Paul, writing of himself in the third person, is "caught up" to the third heaven (2 Corinthians 12:2) and into paradise (2 Corinthians 12:4). He leaves the manner open: "whether in the body or out of the body I do not know" (2 Corinthians 12:2).
 - **Acts 8:39 (ESV)** — after baptizing the Ethiopian eunuch, "the Spirit of the Lord carried Philip away," and Philip "found himself at Azotus" (Acts 8:40).
 - **Revelation 12:5 (ESV)** — the male child (Christ) is "caught up to God and to his throne" at His ascension.
 - **1 Thessalonians 4:17 (ESV)** — the living, caught up together with the risen dead "to meet the Lord in the air."
 
 **Conclusion.** Every time ἁρπάζω describes God taking a person, the taking is sudden and real, and the person does nothing to bring it about. The verb leaves open whether the taking is bodily, as Paul says of his own. For the rapture the resurrection settles it: the dead are raised first (1 Thessalonians 4:16) and the living are changed (1 Corinthians 15:51-53). So the rapture is a sudden, bodily gathering of the Church.
-
-[We Shall All Be Changed](we-shall-all-be-changed.md) follows the body into 1 Corinthians 15:35-58, and
-[At Home with the Lord](at-home-with-the-lord.md) covers where the believing dead are until that
-trumpet sounds.
 
 This shows that God gathers His people with the whole force the word carries: no one can snatch you out of His hand (John 10:28-29), and one day He will snatch you up to be with Jesus Himself.
 
@@ -109,7 +105,7 @@ This shows that God gathers His people with the whole force the word carries: no
 >
 > 1 "Let not your hearts be troubled. Believe in God; believe also in me. 2 In my Father's house are many rooms. If it were not so, would I have told you that I go to prepare a place for you? 3 And if I go and prepare a place for you, **I will come again and will take you to myself, that where I am you may be also.** 4 And you know the way to where I am going."
 
-Christ is coming back *for His own*, personally, to take them where He is. Chuck Missler begins his own treatment of the "blessed hope" here.
+Christ is coming back *for His own*, personally, to take them where He is.
 
 This shows that God has tied your hope to a person: Jesus Himself is coming for you, so your heart need not be troubled (John 14:1).
 
@@ -207,7 +203,7 @@ Him, is shared, and the next section takes it up.
 
 [![Two stages of His coming: a dashed arc rises from the end of the church age to meet the Lord in the air; in heaven above the seven years are the judgment seat of Christ and the marriage of the Lamb; a solid arc descends at the end of the week to the earth; a table compares the two comings.](../assets/img/last-things/two-stages-of-his-coming.svg)](../assets/img/last-things/two-stages-of-his-coming.svg)
 
-*Select the chart to open it full size. The rising arc is dashed because the rapture's timing is
+*The rising arc is dashed because the rapture's timing is
 inferred; the descending arc is solid because Matthew 24:29 states it.*
 
 ### Does the Church ride out with Him?
@@ -254,7 +250,7 @@ This shows that God means *always* in 1 Thessalonians 4:17: once you are caught 
 
 ### What the sequence markers do and do not say
 
-One asymmetry cuts against the tidy reading. **Only the visible-coming passages carry an explicit
+**Only the visible-coming passages carry an explicit
 time-stamp.** Matthew 24:29 opens *εὐθέως δὲ μετὰ τὴν θλῖψιν τῶν ἡμερῶν ἐκείνων*, "immediately after
 the tribulation of those days". 1 Thessalonians 4 gives an order *within* the event (the dead rise,
 then the living are caught up) and none for the event itself.
@@ -365,9 +361,6 @@ her" (Revelation 19:8), a divine passive: given, and *consisting of* deeds, at t
 
 This shows that God clothes the bride by grace from first to last: Jesus is the foundation already laid, and the linen is His gift, so you can build on Jesus now knowing that what He assesses at the Bema He first gave you.
 
-[The Bride of Christ](../israel-and-church/bride-of-christ.md) follows the bride imagery from Hosea and
-Isaiah through Paul to the new Jerusalem.
-
 ## The whole sequence in one view
 
 On the pretribulational reading the events fall in this order. Two tracks run in parallel through the
@@ -378,7 +371,7 @@ coming, when she returns with Him.
 
 ## Other end-times views
 
-Serious, Bible-believing Christians hold other views.
+Bible-believing Christians hold other views.
 
 - **Post-tribulationism** holds that the rapture and the second coming are the same event, at the end of the tribulation. Three of its strongest arguments are weighed above, where their texts are read: [the meeting](#apantesis-the-welcoming-party), [the trumpet and the gathering](#the-vocabulary-does-not-sort), and ["keep you from"](#kept-from-the-hour). Two more are answered below.
 - **Mid-tribulationism** and **pre-wrath** views place the rapture partway through the seven years, usually before Revelation's later judgments pour out God's wrath.
@@ -404,9 +397,11 @@ This is the blessed hope: God will send Jesus for you, raise those who have died
 
 ## Discussion questions
 
-1. Matthew 24 gives detailed signs for the second coming and none for the rapture. How much weight can that silence carry, and what would it take to change your mind about it?
-2. Identifying "the restrainer" in 2 Thessalonians 2:6-7 is an open question among careful interpreters. Does not knowing the answer for certain change anything about how you'd live in light of this passage?
-3. Paul's stated purpose in 1 Thessalonians 4 is comfort for people grieving specific deaths. How well does the way you usually hear the rapture discussed match that purpose?
+1. **The language.** The believers who went out "to meet" Paul (*apantēsis*, Acts 28:15) turned back to Rome with him. Jesus says, "I will come again and will take you to myself" (John 14:3). What does each add to your picture of meeting the Lord in the air?
+2. **The text in its context.** Paul writes to people grieving specific deaths, so that they "may not grieve as others do who have no hope" (1 Thessalonians 4:13). How well does the way you usually hear the rapture discussed match that purpose?
+3. **Christ.** Paul says "the Lord himself will descend" (1 Thessalonians 4:16). What does it tell you about Jesus that He comes for His own Himself?
+4. **The hard part.** Matthew 24 gives signs before the second coming, and 1 Thessalonians 4 gives none for the rapture. Yet Paul promises relief "when the Lord Jesus is revealed from heaven with his mighty angels" (2 Thessalonians 1:7). How do you hold these texts together?
+5. **Be transformed.** "Therefore encourage one another with these words" (1 Thessalonians 4:18). Who is grieving a believer near you, and which of these words would you take to them?
 
 ## References & Recommended Reading
 
@@ -414,5 +409,7 @@ This is the blessed hope: God will send Jesus for you, raise those who have died
 - *ESV Study Bible* (Crossway, 2016) — notes on Revelation 3:10, 1 Thessalonians 4:17, 2 Thessalonians 2:6-7, and 2 Corinthians 5:10, consulted as an independent check; source of the corrected Bēma etymology ("the tribunal bench in the Roman courtroom"), the two views of Revelation 3:10, and the two genders of the restrainer (τὸ κατέχον, ὁ κατέχων), confirmed against this repo's own Greek text (SBLGNT).
 - *NIV Biblical Theology Study Bible* (Zondervan, 2018) — notes on Revelation 3:10 (the two senses of "keep you from"), 1 Thessalonians 4:17 (the *apantēsis* civic-welcome sense) and 2 Thessalonians 2:6-7 (the scholarly proposals for the restrainer), consulted independently of the ESV Study Bible above.
 - [The Trumpet Call of God](trumpet.md) — the trumpet imagery shared between 1 Thessalonians 4:16 and 1 Corinthians 15:52, and this site's model for tracing Revelation's imagery to its Old Testament source.
+- [We Shall All Be Changed](we-shall-all-be-changed.md) — the body of 1 Corinthians 15:35-58, and [At Home with the Lord](at-home-with-the-lord.md) — where the believing dead are until that trumpet sounds.
+- [The Bride of Christ](../israel-and-church/bride-of-christ.md) — the bride imagery from Hosea and Isaiah through Paul to the new Jerusalem.
 - [The Parables of the Olivet Discourse](olivet-discourse-parables.md) — the readiness Matthew 25's parable calls for, worked out in full.
 - [The Zadok Calendar](../feasts/zadok-calendar.md) — the chronological framework behind the seven-year tribulation reckoning above.

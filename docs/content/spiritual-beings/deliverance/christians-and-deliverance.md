@@ -249,8 +249,7 @@ The Spirit in you is greater than the spirit of the world, and He has made you n
 > 17 But he who is joined to the Lord becomes one spirit with him.
 
 *Not the soul alone.* A possession of the soul apart from the body has no pattern in Scripture. At
-the Gerasene demoniac's deliverance the spirits asked for bodies to enter, and the unclean spirit of
-Matthew 12:43 wanders through places.
+the Gerasene demoniac's deliverance the spirits asked for bodies to enter.
 
 > ✝️ Mark 5:12 (ESV)
 >
@@ -270,15 +269,19 @@ strong man?" (Matthew 12:29, ESV). His exorcisms are that plundering. The empty 
 Matthew 12 gives a house three states: held by the strong man, swept and left empty, or taken by the
 One who bound him. Jesus applies the empty house first to a nation: "So also will it be with this
 evil generation" (Matthew 12:45, ESV), a generation that watched His exorcisms and would not receive
-Him. The picture still describes a person, since "a person" is what the spirit leaves (Matthew
-12:43), and the application here draws on that. There is a place in a person made for the Holy
-Spirit. Left empty, it is a place a demon can occupy. A believer is the third house: the Spirit
+Him. His point is the emptiness, and the verse is no map of how spirits travel
+([Deliverance and the Edge of Sorcery](deliverance-and-the-edge-of-sorcery.md#annex-what-scripture-says-about-demons)
+gives the same caution). The picture still describes a person, since "a person" is what the spirit
+leaves (Matthew 12:43), and the application here draws on that. A person left empty is a house a demon
+can come back to. A believer is the third house: the Spirit
 fills it, and the strong man is bound.
 
 ### The danger of self-emptying
 
 So the danger of the swept house falls first on the unbeliever in a deliverance session. A spirit
-driven out of a life that is never given to Christ leaves the house empty. For the believer, the
+driven out of a life that is never given to Christ leaves the house empty, and Jesus says it returns
+with "seven other spirits more evil than itself," so that "the last state of that person is worse than
+the first" (Matthew 12:45, ESV). For the believer, the
 danger is the self-emptying itself. Scripture asks for the opposite posture before the devil: "Be
 sober-minded; be watchful" (1 Peter 5:8, ESV), and "be transformed by the renewal of your mind"
 (Romans 12:2, ESV). Paul's fear for believers was that their "thoughts will be led astray from a
