@@ -18,5 +18,6 @@ draft: false
 - [Heaven and Earth Will Pass Away](../../last-things/heaven-and-earth-will-pass-away.md) — 8:22
 - [Salt, Light and the Aroma of Christ](../../christian-life/salt-light-and-aroma.md) — 8:21
 - [Six Days of History](../../last-things/six-days-of-history.md) — 8:2
+- [The Zadok Calendar](../../feasts/zadok-calendar.md) — 8:3-4
 - [What World Population Declares: Biblical Chronology and the Arithmetic of Growth](../../chronology/world-population-declares-gods-creation-and-biblical-truth.md) — 8:17
 <!-- commentary-index:auto-end -->

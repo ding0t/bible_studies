@@ -9,6 +9,7 @@ bible_references: ["Numbers 17:1-13", "Numbers 16:3", "Numbers 16:5", "Numbers 1
 date_created: 2026-10-09
 date_modified: 2026-12-26
 ai_provider_models:
+  - anthropic/claude-code
   - anthropic/claude-opus-5.5
 ---
 

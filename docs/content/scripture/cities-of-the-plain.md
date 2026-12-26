@@ -9,6 +9,7 @@ bible_references: ["Genesis 10:19", "Genesis 13:10-13", "Ezekiel 16:46-55", "2 C
 date_created: 2026-10-06
 date_modified: 2026-12-26
 ai_provider_models:
+  - anthropic/claude-code
   - anthropic/claude-opus-5.5
 ---
 

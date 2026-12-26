@@ -4,10 +4,11 @@ category: "prophecy"
 description: "The 364-day priestly calendar of the Dead Sea Scrolls community: its year, sabbaticals, jubilees and ages, what Scripture says about the moon, and why I follow it while this site counts its years in ordinary solar years"
 tags: ["zadok", "calendar", "dead-sea-scrolls", "enoch", "jubilees", "chronology", "prophecy"]
 draft: false
-bible_references: ["Genesis 1:14-19", "Exodus 12:2", "Leviticus 23:4", "Leviticus 25:8-13", "2 Samuel 8:17", "1 Kings 2:35", "Ezekiel 44:15", "Daniel 9:24-27", "Psalm 104:19", "Psalm 81:3", "Numbers 28:11", "1 Samuel 20:5", "Ezekiel 46:1-6", "Colossians 2:16-17", "Romans 14:5-6"]
+bible_references: ["Genesis 1:14-19", "Exodus 12:2", "Leviticus 23:4", "Leviticus 25:8-13", "2 Samuel 8:17", "1 Kings 2:35", "Ezekiel 44:15", "Daniel 9:24-27", "Psalm 104:19-23", "Genesis 7:11", "Genesis 7:24", "Genesis 8:3-4", "Jeremiah 8:7", "Psalm 81:3", "Numbers 28:11", "1 Samuel 20:5", "Ezekiel 46:1-6", "Colossians 2:16-17", "Romans 14:5-6"]
 date_created: 2026-07-19
 date_modified: 2026-12-26
 ai_provider_models:
+  - anthropic/claude-code
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
   - anthropic/claude-sonnet-5
@@ -149,15 +150,24 @@ choice, since Scripture does not settle it. On this point I depart from the cale
 
 ## What Scripture says about the moon
 
-The strongest evidence against this calendar is in the Psalms. "He made the moon to mark the seasons" (Psalm 104:19, ESV). The Hebrew for "seasons" is
-<span dir="rtl">מוֹעֲדִים</span> (*moʿadim*, H4150), the word Leviticus 23 uses for the appointed feasts. Psalm 81:3 sounds the trumpet "at the new moon,
-at the full moon, on our feast day" (ESV). Israel offered sacrifices "at the beginnings of your months" (Numbers 28:11, ESV), David knew that "tomorrow is the new
-moon" (1 Samuel 20:5, ESV), and in Ezekiel's temple, where the sons of Zadok serve, the inner gate opens "on the day of the new moon" (Ezekiel 46:1, ESV).
+"He made the moon to mark the seasons" (Psalm 104:19, ESV). The Hebrew for "seasons" is <span dir="rtl">מוֹעֲדִים</span> (*moʿadim*,
+H4150), the word Leviticus 23 uses for the appointed feasts. Can a calendar that takes no notice of the moon stand beside that verse?
 
-Those who keep a 364-day year answer that the Hebrew for "new moon", <span dir="rtl">חֹדֶשׁ</span> (*chodesh*, H2320), can also mean the first day of a month. Jubilees uses
-its word that way: it speaks of "the new moon of the first month" inside a 364-day year (Jubilees 6:23, trans. Charles). That answers several of these texts.
-It does not answer Psalm 104:19, which names the moon itself. Genesis 1:14 gives the *moʿadim* to both lights, the sun and the moon. This is a large part of why I hold
-the calendar as a choice.
+**The reading that allows it.** *Moʿadim* are set times of any kind. The word is used of Isaac's birth "at the appointed time"
+(Genesis 18:14, ESV), and of the stork, who "knows her times" (Jeremiah 8:7, ESV). Psalm 104 is praising God for creation. Its next lines are about
+night, lions and the working day (Psalm 104:20-23), and it names no feast. On this reading the moon marks out time, as anyone can see, and
+the verse commands no calendar. The Flood account also counts by months longer than the moon's. From the seventeenth day of the second month to the seventeenth
+day of the seventh is five months, and Genesis gives them as 150 days (Genesis 7:11, 24; 8:3-4), thirty days to a month. Five months by the moon come to
+147 or 148. That supports the thirty-day month; it says nothing of the four added days.
+
+**What weighs on the other side.** Genesis 1:14 gives the *moʿadim* to both lights, the sun and the moon together. Psalm 81:3 ties the moon to a feast: "Blow the
+trumpet at the new moon, at the full moon, on our feast day" (ESV). Israel offered sacrifices "at the beginnings of your months" (Numbers 28:11,
+ESV), David knew that "tomorrow is the new moon" (1 Samuel 20:5, ESV), and in Ezekiel's temple, where the sons of Zadok serve, the inner gate opens "on the day
+of the new moon" (Ezekiel 46:1, ESV). The Hebrew there, <span dir="rtl">חֹדֶשׁ</span> (*chodesh*, H2320), is also the ordinary word for "month", so these last three can be
+read of a month's first day. Psalm 81:3 is harder to read that way, because it names the full moon too.
+
+Scripture allows the 364-day reading and does not require it. Genesis 1:14 and Psalm 81:3 lean toward the moon having a part in the feasts, so I hold this calendar as a
+choice.
 
 ## Why I use it
 
