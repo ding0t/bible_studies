@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Luke 24:27"
 bible_references: ["Micah 5:2", "Matthew 2:1-6", "2 Samuel 5:2", "Isaiah 53:5", "Isaiah 53:9", "Psalm 22:16-18", "John 19:23-24", "Matthew 27:57-60", "Daniel 9:24-27", "Luke 19:41-44", "Matthew 24:1-2", "Matthew 24:33-34", "Matthew 24:14-15", "Matthew 24:21", "Matthew 24:34", "Mark 13:1-8", "Mark 13:14-27", "Mark 13:32", "1 Thessalonians 4:16-17", "1 Thessalonians 5:9", "Revelation 19:11-16", "Revelation 20:1-6", "Colossians 2:16-17"]
 date_created: 2026-07-24
-date_modified: 2026-11-15
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -320,8 +320,8 @@ So Jesus treats Daniel 9:27 as still future from where He stands (see
 tribulation, such as has not been from the beginning of the world until now, no, and never will be"
 (Matthew 24:21, ESV; Mark 13:19 nearly verbatim). The AD 70 siege was severe in its own right. This
 is not describing it. Both Gospels close the same way. No one knows the day or hour, "not even the angels in heaven, nor
-the Son, but only the Father" (Mark 13:32, ESV). [The Day Is Near](day-is-near.md) works that out
-word by word.
+the Son, but only the Father" (Mark 13:32, ESV). [The Day No One Knows](../jesus/the-day-no-one-knows.md)
+works that out word by word.
 
 ## Prophecy yet to come
 
@@ -378,15 +378,14 @@ six-days-then-a-seventh pattern. It runs through the Sabbath as "a shadow of the
 (Colossians 2:16-17) and Hebrews 4's still-open Sabbath rest. It ends at Revelation 20's numbered
 thousand years.
 
-Read it there in full. That page also flags that the date arithmetic built on the pattern
-does not yet reconcile cleanly with this site's other chronology studies.
+Read it there in full.
 
 ## Larkin's chart: the whole shape at a glance
 
 Clarence Larkin's dispensational charts (first published in the 1910s-20s; now public domain) are
 the classic visual summary of everything above, from creation through the millennium, laid out as one
-continuous picture. [Charting End Times](prophecy-chart.md) rebuilds
-that chart as a finished diagram for this site, with the whole framework on one page.
+continuous picture. [Charting End Times](prophecy-chart.md) reproduces
+his charts and redraws them for this site.
 
 [![The seven thousand years on this site's chronology, from creation in 3959 BC to the year 6000 in AD 2042, the thousand years of Revelation 20, and an eighth day beyond.](../assets/img/last-things/seven-thousand-years.svg)](../assets/img/last-things/seven-thousand-years.svg)
 

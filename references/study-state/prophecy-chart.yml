@@ -44,3 +44,13 @@ last_updated: "2026-08-04"
 chronology_alignment_2026-10-01: >
   The paragraph on Larkin's dates now gives the site's line (creation 3959 BC, year 6000 in AD 2042). The site's single chronology line, and the reason for each date, is recorded in
   references/study-state/chronology-anchors.yml under chronology_line.
+
+review_2026-12-26:
+  skill: review-bible-study + read-bible-study (subagent), applied by the main session; author to read before publishing
+  applied:
+    - "Larkin's eras corrected from his plate: Conscience runs Eden to Abraham, Law from Abraham to Christ."
+    - "Jew, Gentile and Church redraw: Pentecost rests on 1 Corinthians 12:13, since the site reads Revelation 7:9 as tribulation believers (7:14); Revelation 19:11-21 and Matthew 25:31-46 moved from the Tribulation card to the return; Zechariah 14:5 replaced by Revelation 17:14."
+    - "Year 6000 now carries its caveat in the prose (Mark 13:32). Two-compartment Hades stated as the reading the site holds. Ephesians 4:9 weighed from the text."
+    - "In one sentence line, sub-headings, and links to The Tribulation and Chronology Anchors added."
+  open:
+    - "Title: 'Larkin's Charts, and Where This Site Differs' suggested. Backlog 5.11 (grow into a full study) advised against: Tribulation, Rapture and The Thousand Years cover it."

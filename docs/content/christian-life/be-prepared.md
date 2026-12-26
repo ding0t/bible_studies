@@ -5,9 +5,9 @@ description: "1 Peter 3:13-17 in its setting: the one imperative in verse 15 is 
 tags: ["1-peter", "isaiah", "apologetics", "hope", "suffering", "discipleship", "method/word-study", "lang/greek", "lang/hebrew", "person/peter"]
 draft: false
 primary_passage: "1 Peter 3:13-17"
-bible_references: ["1 Peter 3:13-17", "1 Peter 3:8-12", "1 Peter 3:18", "1 Peter 1:1", "1 Peter 1:3", "1 Peter 1:4", "1 Peter 1:5", "1 Peter 1:17", "1 Peter 1:21", "1 Peter 2:3", "1 Peter 2:11", "1 Peter 2:12", "1 Peter 2:18", "1 Peter 3:2", "1 Peter 4:3-4", "1 Peter 4:16", "Isaiah 8:12-13", "Psalm 34:12-16", "Acts 17:10-12", "Acts 21:20", "Acts 22:1", "Acts 25:16", "Colossians 4:5-6", "Luke 21:12-15", "Luke 6:15", "Titus 2:14", "Galatians 5:22-23", "Galatians 1:14", "1 Corinthians 9:3", "2 Corinthians 7:11", "Philippians 1:7", "Philippians 1:16", "2 Timothy 4:16", "Matthew 24:44", "Matthew 25:10"]
+bible_references: ["1 Peter 3:13-17", "1 Peter 3:8-12", "1 Peter 3:18", "1 Peter 1:1", "1 Peter 1:3", "1 Peter 1:4", "1 Peter 1:5", "1 Peter 1:17", "1 Peter 1:21", "1 Peter 2:3", "1 Peter 2:12", "1 Peter 2:18", "1 Peter 3:2", "1 Peter 4:3-4", "1 Peter 4:16", "Isaiah 8:12-13", "Psalm 34:12-16", "Acts 17:10-12", "Acts 21:20", "Acts 22:1", "Colossians 4:5-6", "Luke 21:12-15", "Luke 6:15", "Titus 2:14", "Galatians 5:22-23", "Galatians 1:14", "2 Timothy 4:16", "Matthew 24:44", "Matthew 25:10", "Luke 12:11-12", "Isaiah 7:1-6", "Isaiah 8:14", "Psalm 34:8", "1 Peter 2:8", "Romans 8:31"]
 date_created: 2024-05-24
-date_modified: 2026-11-15
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -42,13 +42,12 @@ on the throne you are answering from.
 > should be God's will, than for doing evil.
 
 **In one sentence:** Peter takes Isaiah's command to sanctify the LORD of hosts and names Jesus
-Christ as its object. He then tells frightened believers that the answer they owe their neighbours
-grows out of that enthronement. So your courage rests on who is Lord in your heart, and your reply
-to the person who asks rests on the hope He has already given you.
+Christ as its object, so your courage rests on who is Lord in your heart, and your answer on the hope
+He has already given you.
 
 **Put simply:** when someone asks you why you have hope, be able to tell them, gently and in a few
 honest sentences, that Jesus rose from the dead and God is keeping a future for you that nobody can
-take away (1 Peter 1:3-5). You do not have to start the conversation or win the argument. You have
+take away (1 Peter 1:3-5). This verse does not ask you to start the conversation or win the argument. You have
 to know who your Lord is, so that you have something to say when you are asked.
 
 ## Key Takeaways
@@ -58,10 +57,8 @@ to know who your Lord is, so that you have something to say when you are asked.
 ### Lessons about Jesus
 
 - **Jesus Christ is the LORD of hosts.** Isaiah 8:13 commands Israel to sanctify
-  <span dir="rtl">יְהוָה צְבָאוֹת</span> (*YHWH tsevaʾot*), "the LORD of hosts." The Greek Old
-  Testament has κύριον αὐτὸν ἁγιάσατε (*kyrion auton hagiasate*), "the Lord, Him, sanctify." Peter
-  keeps the verb and the grammar and writes κύριον δὲ τὸν Χριστὸν ἁγιάσατε — "sanctify the Lord, the Christ." He puts
-  the Son in the slot the Old Testament reserved for the divine name. See
+  <span dir="rtl">יְהוָה צְבָאוֹת</span> (*YHWH tsevaʾot*), "the LORD of hosts." Peter keeps
+  the command and puts the Son in the slot the Old Testament reserved for the divine name. See
   [below](#peter-puts-christ-where-isaiah-put-yhwh).
 - **He suffered for you before He asked anything of you.** The paragraph runs straight on into the
   atonement: "Christ also suffered once for sins, the righteous for the unrighteous, that he might
@@ -91,12 +88,9 @@ to know who your Lord is, so that you have something to say when you are asked.
 ### Be Transformed
 
 - **Think.** You already have an answer, because you already have a hope, and Peter has told you
-  what it is: God raised Jesus from the dead and keeps an inheritance for you (1 Peter 1:3-5, 1:21). A
-  Christian who says "I wouldn't know what to say" usually means "I have never said it out loud."
-  Say it out loud once this week, to yourself, in the car. Twenty seconds. That is the preparation
-  this verse asks for.
+  what it is: God raised Jesus from the dead and keeps an inheritance for you (1 Peter 1:3-5, 1:21).
 - **Attitude.** Settle who is Lord before the conversation, and the conversation stops being a
-  threat. The one imperative in verse 15 is addressed to your heart. Fear of
+  threat. Fear of
   the risen Christ and fear of the man in front of you cannot both sit on the throne. Put the risen
   Christ there this morning, before anyone asks you anything.
 - **Do.** Write out how God brought you to Christ and where Scripture says your hope comes from (1
@@ -114,37 +108,32 @@ to know who your Lord is, so that you have something to say when you are asked.
 
 ## Study outline
 
-- [Who Peter wrote to](#who-peter-wrote-to-and-what-was-happening-to-them). Five provinces of converts under slander, and the Psalm 34 quotation that leads into verse 13.
+- [Who Peter wrote to](#who-peter-wrote-to-and-what-was-happening-to-them). Five regions of converts under slander, and the Psalm 34 quotation that leads into verse 13.
 - [Zealots for the good](#zealots-for-the-good). Verse 13's ζηλωταί, and how "who is there to harm you?" sits beside verse 14.
-- [The command in verse 15](#the-command-in-verse-15). The one imperative, *sanctify*; Isaiah 8:13 with Christ in the place of the LORD of hosts; the τὸν θεόν variant.
-- [The answer you are asked for](#the-answer-you-are-asked-for). Ἀπολογία's eight uses, and the hope Peter has already defined in chapter 1.
+- [The command in verse 15](#the-command-in-verse-15). The one imperative, *sanctify*, and what "ready" means; Isaiah 8:13 with Christ in the place of the LORD of hosts; the τὸν θεόν variant.
+- [The answer you are asked for](#the-answer-you-are-asked-for). Ἀπολογία as a reply, and the hope Peter has already defined in chapter 1.
 - [Fear, given a new object](#fear-given-a-new-object). Φόβος five times in the letter, gentleness as fruit of the Spirit, and the good conscience.
-- [How readiness is actually built](#how-readiness-is-actually-built). The Bereans, Luke 21:14-15 set beside Peter, and ἕτοιμος.
+- [Answering outsiders](#answering-outsiders-and-the-words-jesus-gives). Colossians 4:5-6, the Bereans, and Luke 21:14-15 set beside Peter.
 - [When the answer costs you](#when-the-answer-costs-you). Verse 17's "if God should will it," and verse 18's substitution.
 - [Discussion questions](#discussion-questions).
 
 ## Who Peter Wrote To, and What Was Happening to Them
 
-### Five provinces and a bad reputation
+### Five regions and a bad reputation
 
 Peter addresses "those who are elect exiles of the Dispersion in Pontus, Galatia, Cappadocia, Asia,
-and Bithynia" (1 Peter 1:1) — five Roman provinces across what is now Turkey. The ESV Study Bible
+and Bithynia" (1 Peter 1:1) — five regions of the Roman world, in what is now Turkey. The ESV Study Bible
 dates the letter to about A.D. 62-63, written from Rome, before Nero's persecution of Christians in
 64. Most of the readers had come out of paganism: Peter speaks of their "former ignorance" (1 Peter 1:14)
 and "the futile ways inherited from your forefathers" (1 Peter 1:18).
 
 The pressure on them was social. The ESV Study Bible argues there was no empire-wide policy against
 Christians at this date, only "spasmodic and general outbursts." Peter's own words say the same
-thing. The verb in verse 16 is καταλαλέω (*katalaleō*, G2635), to speak against someone behind their back;
+thing. The verb in verse 16 is καταλαλέω (*katalaleō*, G2635), to speak against or slander;
 the participle beside it is ἐπηρεάζω (*epēreazō*, G1908), to abuse or threaten. Slander and insult, then —
 neighbours and relatives and masters, not yet magistrates. Peter has already told them to expect
 exactly this: "when they speak against you as evildoers, they may see your good deeds and glorify
 God" (1 Peter 2:12).
-
-So the person asking in verse 15 is usually someone standing close enough to notice. The word
-for the answer keeps its courtroom reach, though. The *NIV Cultural Backgrounds Study Bible* notes at 1 Peter 3:15
-that a defence is something Peter's readers "may eventually need even in court," pointing to 4:5-6
-and 4:15-16. Both are in view. The neighbour's question is where it starts.
 
 ### Where the paragraph sits in the letter
 
@@ -154,9 +143,7 @@ and his ears are open to their prayer" (1 Peter 3:12, quoting Psalm 34:15-16). I
 Lord" is YHWH — the Legacy Standard Bible footnotes the verse "In OT, Yahweh, cf. Ps 34:15."
 
 Then verse 13 picks up the psalm's own language — "let him turn away from evil and do good" (1 Peter 3:11)
-becomes "if you are zealous for what is good" (1 Peter 3:13). And three verses after quoting a psalm about
-YHWH, Peter writes κύριον δὲ τὸν Χριστόν. Inside one paragraph, the title moves from the God of
-Israel to Jesus, and Peter never pauses to defend the move.
+becomes "if you are zealous for what is good" (1 Peter 3:13).
 
 ## Zealots for the Good
 
@@ -165,10 +152,10 @@ Verse 13 has a word with an edge on it. "If you are zealous for what is good" tr
 one of the Twelve: "Simon who was called the Zealot" (Luke 6:15). In the New
 Testament it describes people burning about something: the Jerusalem believers "all zealous for the law" (Acts 21:20), Paul
 on his own past (Galatians 1:14), and the people Christ purifies for Himself, "zealous for good
-works" (Titus 2:14).
+works" (Titus 2:14). The Byzantine text reads μιμηταί here, "imitators", so the World English Bible
+has "imitators of that which is good."
 
-Peter's readers were a minority under pressure, and minorities under pressure produce zealots. Peter
-gives the zeal a different object. Be as consumed with doing good as anyone in your province is
+Peter gives his readers' zeal its object. Be as consumed with doing good as anyone in your province is
 consumed with anything.
 
 ### "Who is there to harm you?" and the final outcome
@@ -188,14 +175,24 @@ adjective with no verb of its own.
 
 So the order of the sentence is the order of the Christian life. Set Christ apart as Lord in your
 heart, and readiness is what that produces. Peter tells you who to enthrone, and then describes what
-a person with that Lord looks like when someone asks them a question.
+a person with that Lord looks like when someone asks them a question. Readiness is still required of
+you; it takes its force from the command it hangs on.
 
 **This is what God does for the frightened.** He gives them a Lord, and courage follows the Lord in.
+
+### ἕτοιμος: ready to be called on
+
+Ἕτοιμος pulls the same weight elsewhere. It is the word of Matthew 24:44, "you also must be ready,"
+and of the wise virgins at Matthew 25:10 — and in 1 Peter 1:5 it describes the salvation itself,
+"ready to be revealed in the last time." The salvation is ready; therefore be ready.
+[The Olivet Discourse](../last-things/olivet-discourse.md#what-ready-actually-means) follows the word
+through Jesus' parables, where readiness shows in conduct.
 
 ### Peter puts Christ where Isaiah put YHWH
 
 Verse 14 is already a quotation. "Have no fear of them, nor be troubled" comes from Isaiah 8:12,
-where the prophet is told not to share Judah's panic about the Assyrian threat:
+where the prophet is told not to share Judah's panic over the alliance of Syria and Israel (Isaiah
+7:1-6):
 
 > ✝️ Isaiah 8:12-13 (ESV)
 >
@@ -219,7 +216,7 @@ notes that the Greek of Isaiah 8:13 begins the same way as Peter's Greek "except
 expressly applies this divine role to Christ" (note on 1 Peter 3:15).
 
 There is no argument attached. Peter expected young churches in Bithynia to read a command
-addressed to the God of Israel and hear it re-aimed at a man they had never met who had been executed
+to honour the God of Israel as holy, and hear it name a man they had never met, who had been executed
 in Judea. He expected them to find nothing strange in it. **This shows that God the Son shares the
 name and the holiness of God the Father.** Peter assumes the deity of Christ inside an instruction
 about how to survive gossip.
@@ -233,9 +230,10 @@ God."
 
 The critical editions (SBLGNT, NA28) print τὸν Χριστόν, and the ESV, NIV, CSB, NASB and LSB follow
 them. **If the Byzantine reading were original, verse 15 would simply repeat Isaiah.** The argument
-above does not rest on this verse alone — verse 16 has "your good behavior in
-Christ," and the letter has already called Him "the Lord" in 1 Peter 2:3 — but this verse is where it is
-sharpest.
+above does not rest on this verse alone, because Peter has already done this twice. The Lord his
+readers have "tasted" (1 Peter 2:3) is the LORD of Psalm 34:8, and the next verse calls Him "a living
+stone." Isaiah 8:14, where the LORD of hosts becomes the stone of stumbling, is applied to Christ in
+1 Peter 2:8. Verse 15 is where it is sharpest.
 
 ## The Answer You Are Asked For
 
@@ -254,8 +252,10 @@ a charge. Elsewhere in the New Testament it is Paul's word on the steps of the A
 
 Peter takes that word and aims it at the neighbour over the fence. The one asking is "everyone who
 asks you," and the verb is αἰτέω (*aiteō*, G154), to ask or request. Your answer is a reply, given when it
-is wanted. Peter has not told you to open the conversation. He has told you to be the sort of person
-who has something to say when somebody else does.
+is wanted. The person asking is usually someone standing close enough to notice. The word keeps its
+courtroom reach, though: the *NIV Cultural Backgrounds Study Bible* notes at 1 Peter 3:15 that a
+defence is something Peter's readers "may eventually need even in court," pointing to 1 Peter 4:5-6
+and 4:15-16. Both are in view. The neighbour's question is where it starts.
 
 ### The hope they can see
 
@@ -289,7 +289,8 @@ fear" (1 Peter 3:16 in the Greek; the end of 3:15 in most English Bibles), which
 "respect". That is a fair rendering, but it hides that Peter wrote the same word he uses in 1 Peter 3:14.
 
 The fifth is 1 Peter 3:14, and it is the one Peter forbids: τὸν δὲ φόβον αὐτῶν μὴ φοβηθῆτε — "do not fear
-their fear." Peter does not tell frightened people to stop being afraid. He moves the fear. Take it
+their fear." The ESV takes that as fear *of* them; the CSB, the BSB and the WEB take it as *what they
+fear*, which is how Isaiah 8:12 reads. Peter does not tell frightened people to stop being afraid. He moves the fear. Take it
 off the neighbours who are talking about you and put it where Isaiah put it, on the Lord of hosts —
 who is, in Peter's next clause, Christ.
 
@@ -308,11 +309,14 @@ behavior in Christ may be put to shame." Συνείδησις ἀγαθή (*syne
 slander fail. An accusation needs somewhere to stick. A clean life gives it nowhere, and the shame
 eventually lands back on the accuser.
 
-## How Readiness Is Actually Built
+## Answering Outsiders, and the Words Jesus Gives
 
-### The Bereans examined daily
+### Paul and the Bereans
 
-The classic text on getting ready is Luke's note about a synagogue in Macedonia:
+Paul asks the Colossians for the same competence: "Walk in wisdom toward outsiders, making the best
+use of the time. Let your speech always be gracious, seasoned with salt, so that you may know how you
+ought to answer each person" (Colossians 4:5-6, ESV). Knowing how to answer comes from knowing the
+Scriptures, and Luke commends hearers in Macedonia who tested what they were told against them:
 
 > ✝️ Acts 17:11-12 (ESV)
 >
@@ -325,10 +329,7 @@ this is commended behaviour and not simply recorded behaviour. The verb ἀνα�
 to examine or investigate, and Luke says they did it καθ' ἡμέραν, day by day. They did it to Paul's
 preaching. They checked an apostle against Scripture, and Luke praised them for it.
 
-Verse 12 gives the result: "many of them therefore believed." The examining led somewhere. Paul's
-instruction to Colossae aims at the same competence — "Walk in wisdom toward outsiders, making the
-best use of the time. Let your speech always be gracious, seasoned with salt, so that you may know
-how you ought to answer each person" (Colossians 4:5-6, ESV).
+Verse 12 gives the result: "many of them therefore believed." The examining led somewhere.
 
 ### Jesus told them not to rehearse a speech
 
@@ -340,25 +341,17 @@ One sentence of Jesus' sounds like the opposite of 1 Peter 3:15:
 > you a mouth and wisdom, which none of your adversaries will be able to withstand or contradict.
 
 "How to answer" is ἀπολογηθῆναι (*apologēthēnai*, G626), the verb built on Peter's noun. The verb Jesus
-forbids is προμελετάω (*promeletaō*, G4304) — to rehearse or practise in advance, the word for preparing a
-set speech.
+forbids is προμελετάω (*promeletaō*, G4304) — to practise or think through in advance.
 
-Take what follows as a proposal; the sources here do not settle it. Jesus is describing arrest:
+Take what follows as a proposal. Jesus is describing arrest:
 "they will lay their hands on you and persecute you, delivering you up to the synagogues and
 prisons, and you will be brought before kings and governors for my name's sake" (Luke 21:12, ESV).
 Peter is describing a question. And what Jesus forbids is a scripted defence, while Peter commands a
 state — ἕτοιμοι is an adjective about what you are, not a noun for what you have written down. Then
-the two agree: know your Lord and your hope well enough to speak, and leave the actual words to the
-Holy Spirit who promised to supply them. The first leg is the weaker one, since the courtroom sense of
+the two agree: know your Lord and your hope well enough to speak, and leave the actual words to
+Jesus, who says "I will give you a mouth and wisdom" (Luke 21:15, ESV), and to the Holy Spirit, who
+"will teach you in that very hour what you ought to say" (Luke 12:12, ESV). The first leg is the weaker one, since the courtroom sense of
 ἀπολογία reaches into Peter's setting too.
-
-### ἕτοιμος: ready to be called on
-
-Ἕτοιμος pulls the same weight elsewhere. It is the word of Matthew 24:44, "you also must be ready,"
-and of the wise virgins at Matthew 25:10 — and in 1 Peter 1:5 it describes the salvation itself,
-"ready to be revealed in the last time." The salvation is ready; therefore be ready. To be ready in
-the New Testament is to be able to be called on, which is how
-[The Olivet Discourse](../last-things/olivet-discourse.md) reads it too.
 
 ## When the Answer Costs You
 
@@ -386,7 +379,8 @@ somebody else might be brought to God.
 ## Discussion Questions
 
 1. **The language.** Φόβος (*phobos*) occurs five times in 1 Peter, and only once is it forbidden:
-   "Have no fear of them" (1 Peter 3:14). Work through 1 Peter 1:17, 2:18, 3:2 and 3:16. What does
+   "Have no fear of them" (1 Peter 3:14). Work through 1 Peter 1:17, 2:18, 3:2 and
+   the word "respect" at the end of 3:15. What does
    the fear Peter commends do to the way you would answer someone hostile?
 2. **The text in its context.** Peter's readers were being slandered by their neighbours (1 Peter
    4:4), and the word he chose for their reply, ἀπολογία (*apologia*), is the word Paul used on the
@@ -424,8 +418,8 @@ somebody else might be brought to God.
   Acts genre lenses used here: read the occasion first, and treat a narrative precedent as
   commended only where the narrator says so.
 - Related studies on this site: [The Olivet Discourse](../last-things/olivet-discourse.md) on what
-  "ready" means across the New Testament, and
-  [Prayer: Communion with God](prayer-as-communion.md).
+  "ready" means in Jesus' parables, [Verses Often Misquoted](../scripture/verses-often-misquoted.md)
+  on 1 Peter 3:15, and [Prayer: Communion with God](prayer-as-communion.md).
 
 Scripture quotations marked ESV are from the ESV® Bible, copyright © by Crossway. WEB quotations are
 from the World English Bible (public domain). See [Copyright](../about/copyright.md) for the full

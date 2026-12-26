@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Genesis 5; Genesis 11:10-32"
 bible_references: ["Genesis 3:15", "Genesis 5:1-32", "Genesis 11:10-32", "Genesis 12:4", "Luke 3:23-38", "Matthew 1:1-17", "Acts 7:4", "Romans 5:12-21", "1 Corinthians 15:22", "1 Corinthians 15:45", "Genesis 4:25-26", "Genesis 10:25-29", "Genesis 46:17-18", "Exodus 6:16-20", "1 Chronicles 3:11-12", "Ruth 4:18-22", "1 Peter 3:20", "2 Peter 3:4-9", "Jude 1:14"]
 date_created: 2026-07-24
-date_modified: 2026-11-22
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -562,9 +562,8 @@ Years](four-hundred-and-eighty-years.md).
   Pseudepigrapha* 18 (2009)
 - James C. VanderKam, *Calendars in the Dead Sea Scrolls: Measuring Time* — on the broader
   Second Temple textual environment these traditions come from
-- [The Zadok Calendar](../feasts/zadok-calendar.md), [The Day is Near](../last-things/day-is-near.md), and
-  [Prophecy Events and Times](../last-things/prophecy-events-times.md) — this site's other chronology studies,
-  including the dsscalendar.org epoch The Day is Near used until 2026-10-01 (noted above)
+- [The Zadok Calendar](../feasts/zadok-calendar.md) and
+  [Prophecy Events and Times](../last-things/prophecy-events-times.md) — this site's other chronology studies
 - [The Prophetic Timeline](/timeline/#creation-flood) — these years plotted from creation to the
   Flood, with a row for each person; its [Family tree view](/timeline/#view=family) shows the same
   people by descent

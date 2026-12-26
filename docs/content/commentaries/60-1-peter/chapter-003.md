@@ -23,6 +23,7 @@ draft: false
 - [One Taken, One Left](../../last-things/one-taken-one-left.md) — 3:20
 - [Submission in Context](../../christian-life/submission-in-context.md) — 3:1-7
 - [Taken Before Judgment: Enoch, Noah, Lot and Elijah](../../last-things/taken-before-judgment.md) — 3:20
+- [The Day Is Near](../../last-things/day-is-near.md) — 3:20
 - [The Flood and the King Lists: Which Genesis Numbers to Trust](../../chronology/flood-and-the-king-lists.md) — 3:20
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 3:15
 - [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 3:9

@@ -14,6 +14,7 @@ draft: false
 
 - [They Were Given White Robes](../../last-things/they-were-given-white-robes.md) — 7:9-14 (primary passage)
 - [A New Heaven and a New Earth](../../last-things/new-heaven-and-new-earth.md) — 7:9
+- [Charting End Times](../../last-things/prophecy-chart.md) — 7:9-14
 - [Immediately After: Daniel's Seventieth Week and the Olivet Discourse](../../last-things/immediately-after.md) — 7:14
 - [Israel and the Church](../../israel-and-church/israel-and-the-church.md) — 7:1-9
 - [Tabernacles: God Dwelling with His People](../../feasts/tabernacles.md) — 7:9-17

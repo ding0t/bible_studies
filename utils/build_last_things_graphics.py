@@ -146,8 +146,8 @@ def seven_thousand_years():
         "A chart of history as a week of seven thousand-year days, on this site's chronology "
         "(creation 3959 BC, Masoretic numbers, Exodus 1446 BC). Each day is a band with its theme "
         "from Genesis 1 and its years. Day 1: creation, Adam dies AM 930, Enoch taken AM 987. Day 2: "
-        "the Flood AM 1656, Babel. Day 3: Abram's call, Jacob into Egypt, the Exodus in 1446 BC. Day "
-        "4: the temple begun in 966 BC, the kingdom divided, Jerusalem's fall in 586 BC, Cyrus's "
+        "the Flood AM 1656, Babel. Day 3: Abram's call, Jacob into Egypt, the Exodus in 1446 BC, the "
+        "temple begun in 966 BC. Day 4: the kingdom divided, Jerusalem's fall in 586 BC, Cyrus's "
         "decree, the Nativity, and the cross in AD 33. Day 5: the temple destroyed in AD 70 and the "
         "gospel to the nations. Day 6 runs to the year 6000, AD 2042 on this chronology, with today "
         "marked. Day 7 is the thousand years of Revelation 20. An eighth day, the new heaven and new "
@@ -1514,7 +1514,7 @@ def the_underworld():
                f'<rect x="-8" y="-8" width="16" height="8" fill="{CARD}" stroke="{INK}"/>'
                f'<path d="M-10 -8 L0 -14 L10 -8" fill="none" stroke="{INK}"/></g>')
     out += lines_at(fx - 8, fy - 30, ["THE FLOOD"], 10.5, weight="bold", anchor="middle")
-    out += lines_at(fx - 36, fy - 6, ["Sons of God", "Gen 6:1-4"], 10.5, anchor="end", italic=True, extra=HALO)
+    out += lines_at(fx - 8, fy - 64, ["Sons of God", "Gen 6:1-4"], 10.5, anchor="middle", italic=True, extra=HALO)
 
     # The realms of the dead.
     out.append(realm("paradise"))
@@ -2672,8 +2672,8 @@ def jew_gentile_church():
     trunk.append(_ribbon(cx, y_b, rc, y + 10, "#b89a6a", 30, 0.55))
     ly = ry = y
     left_rows = [
-        ("people", [("Jesus, then Pentecost", "title"), ("Jew and Gentile gathered into one body, “from every "
-                                                        "nation”", "body"), ("Acts 2 · Revelation 7:9", "ref")], False),
+        ("people", [("Jesus, then Pentecost", "title"), ("Jew and Gentile gathered “into one body”", "body"),
+                    ("Acts 2 · 1 Corinthians 12:13", "ref")], False),
         ("cloud", [("The Church caught out", "title"), ("“caught up together with them in the clouds”", "quote"),
                    ("1 Thessalonians 4:16-17", "ref")], False),
         ("bema", [("The judgment seat of Christ, the marriage feast", "title"),
@@ -2684,8 +2684,8 @@ def jew_gentile_church():
                                                           "body"), ("Luke 21:24", "ref")], False),
         ("tent_stars", [("Gathered back", "title"), ("“gather you from all the countries and bring you into your own land”", "quote"),
                         ("Ezekiel 36:24 · how and when: see the studies", "ref")], True),
-        ("flames", [("The Tribulation", "title"), ("judgment of the Jews and the nations", "body"),
-                    ("Revelation 19:11-21 · Matthew 25:31-46", "ref")], False),
+        ("flames", [("The Tribulation", "title"), ("Israel refined, the nations judged", "body"),
+                    ("Daniel 9:27 · Revelation 6-16", "ref")], False),
     ]
     lcards, rcards = [], []
     for rows, xs, store in ((left_rows, lx, lcards), (right_rows, rx, rcards)):
@@ -2709,8 +2709,9 @@ def jew_gentile_church():
     trunk.append(_ribbon(rc, rcards[-1] - 28, cx, conv, "#b89a6a", 30, 0.55))
     y = conv
     g, gh = node(cx - 220, y, 440, [("The Church returns with Christ", "title"),
-                                     ("“his feet shall stand on the Mount of Olives … and all the holy ones with him”",
-                                      "quote"), ("Zechariah 14:4-5 · Revelation 19:14", "ref")],
+                                     ("“those with him are called and chosen and faithful”", "quote"),
+                                     ("and He judges the nations", "body"),
+                                     ("Revelation 17:14; 19:11-21 · Matthew 25:31-46", "ref")],
                  icon="lightning", icon_size=40, stroke=GOLD_EDGE, fill=GOLD_TINT)
     body += g
     y += gh + 26
@@ -2723,25 +2724,25 @@ def jew_gentile_church():
     body += k
     y += kh + 30
     out = out[:4] + trunk + out[4:] + body
-    out += key_solid_dashed(W / 2 - 220, y, "Stated in the text", "How and when: argued in the studies")
+    out += key_solid_dashed(W / 2 - 220, y, "Event stated in the text", "How and when: argued in the studies")
     y += 46
-    note, nh = rows_svg(W / 2, y, [("A map of Larkin's chart, not a proof: each step is argued in The Rapture of the "
-                                    "Church and Bible Prophecy Essentials.", "muted")], W - 120, "middle")
+    note, nh = rows_svg(W / 2, y, [("A map of Larkin's chart, in this site's order. Each step is argued in the studies "
+                                    "linked on the page.", "muted")], W - 120, "middle")
     out += note
     y += nh + 40
-    c, ch = closing(y, "“a great multitude that no one could number, from every nation, from all tribes and "
-                       "peoples and languages”", "Revelation 7:9, ESV")
+    c, ch = closing(y, "“For in one Spirit we were all baptized into one body— Jews or Greeks, slaves or free”",
+                    "1 Corinthians 12:13, ESV")
     out += c
     h = y + ch + 40
     return _finish(out, h, "Jew, Gentile and Church",
                    "Larkin's relation of Jew, Gentile and Church, redrawn as two threads. From Noah's three sons "
                    "(Genesis 9:18-19; 10:32) comes Abraham's line, the Jews (Genesis 12:1-3). The thread forks. The "
-                   "Church: Jesus, then Pentecost, Jew and Gentile gathered into one body (Acts 2; Revelation 7:9); "
+                   "Church: Jesus, then Pentecost, Jew and Gentile gathered into one body (Acts 2; 1 Corinthians 12:13); "
                    "caught out (1 Thessalonians 4:16-17); the judgment seat of Christ and the marriage feast (1 "
                    "Corinthians 3:10-15; Revelation 19:7-9). Israel and the nations: scattered in AD 70 (Luke "
                    "21:24); gathered back (Ezekiel 36:24, dashed: how and when are argued in the studies); the "
-                   "Tribulation, judgment of the Jews and the nations (Revelation 19:11-21; Matthew 25:31-46). The "
-                   "threads meet when the Church returns with Christ (Zechariah 14:4-5; Revelation 19:14) and run "
+                   "Tribulation (Daniel 9:27; Revelation 6-16). The threads meet when the Church returns with Christ, "
+                   "who judges the nations (Revelation 17:14; 19:11-21; Matthew 25:31-46), and run "
                    "on as one into the Millennial Kingdom (Revelation 20:1-6).")
 
 

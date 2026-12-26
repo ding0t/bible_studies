@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Be Prepared: A Reason for the Hope That Is in You](../../christian-life/be-prepared.md) — 7:1-6
 - [Faith](../../salvation/faith.md) — 7:9
 - [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 7:14
 - [The Names of God](../../god/names-of-god.md) — 7:14

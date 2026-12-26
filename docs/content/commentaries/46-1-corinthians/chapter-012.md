@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Charting End Times](../../last-things/prophecy-chart.md) — 12:13
 - [Christians and Deliverance Ministry](../../spiritual-beings/deliverance/christians-and-deliverance.md) — 12:1-11
 - [Is Christ Divided?](../../christian-life/is-christ-divided.md) — 12:21-27
 - [Submission in Context](../../christian-life/submission-in-context.md) — 12:22-23

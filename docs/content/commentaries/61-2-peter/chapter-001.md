@@ -19,6 +19,7 @@ draft: false
 - [Pride](../../sin/pride.md) — 1:4
 - [Take Up Your Cross](../../christian-life/take-up-your-cross.md) — 1:16-18
 - [The Bright Morning Star: How Scripture Uses 'Star'](../../jesus/the-bright-morning-star.md) — 1:16-19
+- [The Day Is Near](../../last-things/day-is-near.md) — 1:16
 - [The Lord's Supper: Do This in Remembrance of Me](../../feasts/lords-supper.md) — 1:12-13
 - [Through a Glass, Darkly](../../christian-life/through-a-glass-darkly.md) — 1:16-19
 - [Weighing the Prophecies: The Ledger of the Prophecies of Christ in Depth](../../jesus/weighing-the-prophecies.md) — 1:21

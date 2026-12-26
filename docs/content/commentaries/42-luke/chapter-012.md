@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Be Prepared: A Reason for the Hope That Is in You](../../christian-life/be-prepared.md) — 12:11-12
 - [Faith](../../salvation/faith.md) — 12:28
 - [First Take the Log Out](../../christian-life/first-take-the-log-out.md) — 12:24
 - [Heaven and Earth Will Pass Away](../../last-things/heaven-and-earth-will-pass-away.md) — 12:39-40

@@ -179,3 +179,14 @@ evidence:
   - {id: mk13-32-esv, what: "Mark 13:32 ESV", tool: study_verse, args: {book: Mark, chapter: 13, verse: 32, work_id: esv-study-bible}, expect_contains: "nor the Son, but only the Father", checked: 2026-10-09}
   - {id: acts1-7-esv, what: "Acts 1:7 ESV", tool: study_verse, args: {book: Acts, chapter: 1, verse: 7, work_id: esv-study-bible}, expect_contains: "the Father has fixed by his own authority", checked: 2026-10-09}
   - {id: 2pet3-9-esv, what: "2 Peter 3:9 ESV", tool: study_verse, args: {book: 2Pet, chapter: 3, verse: 9, work_id: esv-study-bible}, expect_contains: "not wishing that any should perish, but that all should reach repentance", checked: 2026-10-09}
+
+review_2026-12-26:
+  skill: review-bible-study + read-bible-study (subagent), applied by the main session; author to read before publishing
+  applied:
+    - "New section 'How near: at the door' (James 5:8-9): engizo G1448, engys G1451, the Judge at the door. The page had promised to say how near and never did."
+    - "Order now promise, nearness, signs, Mark 13, 2 Peter 3, James 5. 2 Peter block quotes 3:3-10, including the hinge at 3:9 and the thief at 3:10."
+    - "makrothymeo / hypomone distinguished without the sharp split; Attitude and Prayer no longer call James 5:7 endurance (backlog decision)."
+    - "empaiktes derived from empaizo G1702. WEB differences listed. Mark 13 question no longer said to answer the disciples' 'when' (13:4 is about the temple)."
+    - "Who 'the Lord' is at 2 Peter 3:9: first marked debated; the author asked for context and prior use to be weighed first, and they settle it as Jesus. Of eight uses of kyrios before 3:8, six name Him (1:2, 8, 11, 14, 16; 2:20), 3:2 is His title 'Lord and Savior', and only 2:9 follows on from 'God' (2:4). 'His coming' (3:4) refers to 3:2 and matches 1:16; epangelia only at 3:4 and 3:9; makrothymeo 3:9 = makrothymia 'of our Lord' 3:15. On the other side: kyrios has no article at 2:9 and 3:8-10, and 3:8 echoes Psalm 90:4; 1 Peter 2:3 and 3:15 already apply LORD texts to Christ. The ESV and NIV study notes say 'God's patience' without arguing the point."
+    - "Four labelled discussion questions."
+    - "chronology.json entries that cited this page for the millennium, Satan's release and Pentecost repointed."

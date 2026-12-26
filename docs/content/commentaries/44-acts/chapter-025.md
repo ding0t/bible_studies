@@ -12,6 +12,5 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
-- [Be Prepared: A Reason for the Hope That Is in You](../../christian-life/be-prepared.md) — 25:16
 - [Christians and Deliverance Ministry](../../spiritual-beings/deliverance/christians-and-deliverance.md) — 25:16
 <!-- commentary-index:auto-end -->

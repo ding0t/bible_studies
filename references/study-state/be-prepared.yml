@@ -218,3 +218,15 @@ tidy_2026-09-26:
     11x NT, apologia 8x NT (the eight listed), elpis 3x in 1 Peter, zelotes G2207 6x. Prose diff
     shows only the lines above; validate clean on this file; mkdocs --strict clean, outline anchors
     all resolve.
+
+review_2026-12-26:
+  skill: review-bible-study + read-bible-study (subagent), applied by the main session; author to read before publishing
+  applied:
+    - "Isaiah 8:12's panic is over Syria and Israel (Isaiah 7:1-6), not Assyria."
+    - "Jesus gives the words (Luke 21:15) and the Spirit teaches them (Luke 12:12, added)."
+    - "Isaiah 8:13 is a command about God, addressed to people. Support for the title added from 1 Peter 2:3-4 (Psalm 34:8) and 2:8 (Isaiah 8:14)."
+    - "Verse 13 variant disclosed (Byzantine mimetai). 3:14 'their fear' given both readings."
+    - "Readiness section renamed and opened with Colossians 4:5-6; the Bereans tested a message and are no longer called preparers. hetoimos moved up to 'One imperative'."
+    - "Repeats merged: Christ in YHWH's place, one imperative, neighbour or courtroom."
+    - "Unused references removed from frontmatter (Acts 25:16, 1 Cor 9:3, 2 Cor 7:11, Phil 1:7, 1:16, 1 Peter 2:11)."
+  note: "The study's vivid second-person voice kept, per tidy_2026-09-26."

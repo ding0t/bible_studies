@@ -18,6 +18,7 @@ draft: false
 - [Adopted](../../salvation/adopted.md) — 8:14-17
 - [As the Snake Was Lifted Up: The Bronze Serpent and the Son of Man](../../jesus/as-the-snake-was-lifted.md) — 8:3
 - [Assurance of Salvation](../../salvation/assurance-of-salvation.md) — 8:1
+- [Be Prepared: A Reason for the Hope That Is in You](../../christian-life/be-prepared.md) — 8:31
 - [First Take the Log Out](../../christian-life/first-take-the-log-out.md) — 8:1
 - [Firstfruits: The Sheaf Waved on the Third Day](../../feasts/firstfruits.md) — 8:23
 - [Heaven and Earth Will Pass Away](../../last-things/heaven-and-earth-will-pass-away.md) — 8:18-25

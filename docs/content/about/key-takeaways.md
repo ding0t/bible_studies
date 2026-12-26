@@ -5,7 +5,7 @@ description: "What the Key Takeaways section at the top of every study is for, t
 tags: ["study-method", "key-takeaways", "transformation"]
 draft: false
 date_created: 2026-08-02
-date_modified: 2026-11-15
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -88,8 +88,7 @@ because both are God telling readers what to expect before it happens:
 Keep the two apart rather than blending them into one paragraph. A reader should be able to tell
 which one a given claim rests on. A type argues from resemblance. A prophecy argues from a stated
 prediction actually coming true. Conflating them overclaims one or the other. A study with only one
-of the two gets only that one subheading. See [Not every study needs all five](#not-every-study-
-needs-all-five) below.
+of the two gets only that one subheading. See [Not every study needs all five](#not-every-study-needs-all-five) below.
 
 ### Lessons about Jesus
 

@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Matthew 24; Mark 13; Luke 21"
 bible_references: ["Matthew 23:36-39", "Matthew 24:1-51", "Mark 13:1-37", "Mark 14:32-42", "Mark 14:50", "Luke 21:5-36", "Luke 19:41-44", "Daniel 9:24-27", "Daniel 11:31", "Daniel 12:1-11", "Zechariah 14:1-5", "Isaiah 13:9-10", "Joel 2:30-31", "Daniel 7:13-14", "Revelation 1:7", "1 Thessalonians 4:13-18", "1 Thessalonians 5:1-4", "2 Peter 3:3-13", "John 14:3", "Acts 1:9-12", "Matthew 25:19", "Exodus 22:26-27", "Matthew 10:35-36", "Micah 7:6"]
 date_created: 2026-08-29
-date_modified: 2026-12-20
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -471,7 +471,7 @@ Knows](../jesus/the-day-no-one-knows.md): the textual variant, the two natures, 
 that Jesus was quoting a Jewish wedding idiom.
 
 The short of it is that the verse is about **whose the date is**, not about what the Son is capable of
-knowing. Asked the same question again after the resurrection, when no question of incarnational
+knowing. Asked about the time again after the resurrection (Acts 1:6), when no question of incarnational
 limitation is in view, He answered the same way and named the reason: "it is not for you to know times
 or seasons that the Father has fixed by his own authority" (Acts 1:7, ESV). This is the sovereignty
 of God over history: the Father has fixed the day and kept it for Himself, so you can leave it with

@@ -14,6 +14,7 @@ draft: false
 
 - ["I Will Not Drink Again": The Last Supper and the Cups of Passover](../../feasts/last-supper-four-cups.md) — 25:1-13
 - [Be Prepared: A Reason for the Hope That Is in You](../../christian-life/be-prepared.md) — 25:10
+- [Charting End Times](../../last-things/prophecy-chart.md) — 25:31-46
 - [One Taken, One Left](../../last-things/one-taken-one-left.md) — 25:31-34
 - [Partakers of the Divine Nature](../../christian-life/partakers-of-the-divine-nature.md) — 25:21
 - [Salt, Light and the Aroma of Christ](../../christian-life/salt-light-and-aroma.md) — 25:1-13
