@@ -6,7 +6,7 @@ tags: ["nephilim", "genesis", "numbers", "giants", "sons-of-god", "old-testament
 questions: ["Who were the Nephilim?", "Who are the 'sons of God' in Genesis 6?"]
 draft: false
 primary_passage: "Genesis 6:1-4"
-bible_references: ["Genesis 6:1-8", "Genesis 9:19", "Genesis 14:5", "Numbers 13:22", "Numbers 13:25-33", "Deuteronomy 1:28", "Numbers 14:36-37", "Deuteronomy 2:10-11", "Deuteronomy 2:20-21", "Deuteronomy 3:11", "Deuteronomy 9:2", "Joshua 11:21-22", "Joshua 15:13-14", "Amos 2:9", "1 Samuel 17:4", "2 Samuel 21:15-22", "1 Chronicles 20:4-8", "Psalm 29:1", "Psalm 89:6", "Daniel 3:25-28", "Matthew 22:30", "Luke 17:26-27", "Job 1:6", "Job 2:1", "Job 38:7", "2 Peter 2:4-5", "Jude 1:6-7", "Matthew 24:37-39"]
+bible_references: ["Genesis 1:24-25", "Genesis 3:15", "Genesis 6:1-13", "Genesis 7:1", "Genesis 17:1", "Exodus 12:5", "Luke 3:36-38", "Hebrews 2:14", "Genesis 9:19", "Genesis 14:5", "Numbers 13:22", "Numbers 13:25-33", "Deuteronomy 1:28", "Numbers 14:36-37", "Deuteronomy 2:10-11", "Deuteronomy 2:20-21", "Deuteronomy 3:11", "Deuteronomy 9:2", "Joshua 11:21-22", "Joshua 15:13-14", "Amos 2:9", "1 Samuel 17:4", "2 Samuel 21:15-22", "1 Chronicles 20:4-8", "Psalm 29:1", "Psalm 89:6", "Daniel 3:25-28", "Matthew 22:30", "Luke 17:26-27", "Job 1:6", "Job 2:1", "Job 38:7", "2 Peter 2:4-5", "Jude 1:6-7", "Matthew 24:37-39"]
 date_created: 2026-08-04
 date_modified: 2026-12-26
 ai_provider_models:
@@ -54,6 +54,7 @@ and says nothing of any Nephilim today.
 
 - [Historical and literary context](#historical-and-literary-context). What Genesis 6 and Numbers 13 are each doing.
 - [Word studies](#word-studies). Nephilim, sons of God, mighty men, Rephaim, Anakim and the bad report.
+- [What had gone wrong before the flood?](#what-had-gone-wrong-before-the-flood) Mighty children, a boundary crossed, and all flesh corrupted.
 - [Did the Nephilim exist after the flood?](#did-the-nephilim-exist-after-the-flood) The clans are certain; their descent is one verse.
 - [Are the Nephilim still around?](#are-the-nephilim-still-around) The days of Noah, and where demons come from.
 - [What God has told us, and what He has left open](#what-god-has-told-us-and-what-he-has-left-open).
@@ -110,7 +111,7 @@ Three readings have been argued, each with its reasons:
 
 ### Mighty men, men of renown
 
-**Mighty men, men of renown,** <span dir="rtl">גִּבֹּרִים אֲשֶׁר מֵעוֹלָם אַנְשֵׁי הַשֵּׁם</span> (*gibborim... anshei ha-shem*). Genesis 6:4 identifies whoever is in view as *gibborim* (H1368, "mighty men," from a root meaning "strong"), further described as *anshei ha-shem*, "men of the name" or "men of renown." Whether that means the Nephilim themselves or their offspring from the sons-of-God union, the Hebrew syntax doesn't force a choice. *Gibbor* carries nothing inherently sinister. The same root describes David's own elite warriors, the *gibborim* of 2 Samuel 23, and God Himself ("Mighty God," *El Gibbor*, Isaiah 9:6). What made *these* gibborim notable enough for the narrator to name them isn't stated beyond "men of renown." The next verse gives the verdict on that whole world: "the wickedness of man was great in the earth" (Genesis 6:5, ESV).
+**Mighty men, men of renown,** <span dir="rtl">גִּבֹּרִים אֲשֶׁר מֵעוֹלָם אַנְשֵׁי הַשֵּׁם</span> (*gibborim... anshei ha-shem*). Genesis 6:4 identifies whoever is in view as *gibborim* (H1368, "mighty men," from a root meaning "strong"), further described as *anshei ha-shem*, "men of the name" or "men of renown." Whether that means the Nephilim themselves or their offspring from the sons-of-God union, the Hebrew syntax doesn't force a choice. *Gibbor* carries nothing inherently sinister. The same root describes David's own elite warriors, the *gibborim* of 2 Samuel 23, and God Himself ("Mighty God," *El Gibbor*, Isaiah 9:6). The next verse gives the verdict on that whole world: "the wickedness of man was great in the earth" (Genesis 6:5, ESV).
 
 ### Rephaim
 
@@ -123,6 +124,37 @@ Three readings have been argued, each with its reasons:
 ### Bad report (dibbah)
 
 **Bad report,** <span dir="rtl">דִּבָּה</span> (*dibbah*, H1681), is what the ten "brought to the people of Israel" (Numbers 13:32, ESV), and what they died for (Numbers 14:36-37). It is talk that damages someone's name. The word does not prove a thing false: Joseph brought a "bad report" of his brothers (Genesis 37:2, ESV). It condemns what the ten did to the land's good name and to Israel's faith, and it leaves their claim about the Nephilim without the narrator's support.
+
+## What had gone wrong before the flood?
+
+### Children of unusual might
+
+Genesis remembers these children for their might and their fame: "the mighty men who were of old, the men of renown" (Genesis 6:4, ESV). It says nothing of their height. If their
+fathers were heavenly beings, might beyond the ordinary is what you would expect. The word itself does not prove it, since David's soldiers are "mighty men" too
+(2 Samuel 23:8).
+
+### A boundary crossed
+
+God made the living creatures "according to their kinds" (Genesis 1:24-25, ESV). The sons of God crossed the line between heaven and earth. Jude says the angels "left their proper dwelling",
+and that Sodom, "likewise", "pursued unnatural desire" (Jude 1:6-7, ESV). In Greek that is σαρκὸς ἑτέρας (*sarkos heteras*), "other flesh". On this reading the marriages of Genesis 6 were themselves
+the unnatural thing.
+
+### All flesh corrupted
+
+"And God saw the earth, and behold, it was corrupt, for all flesh had corrupted their way on the earth" (Genesis 6:12, ESV). The Hebrew is <span dir="rtl">שָׁחַת</span> (*shachat*, H7843), "to
+ruin". It comes three times in Genesis 6:11-12, and then God uses it of His own judgment: "I will destroy them" (Genesis 6:13, ESV). They had ruined the earth, and He would bring that ruin on them. The animals died with them (Genesis 6:7).
+
+**Was man's bloodline corrupted?** It is a possible inference, and Scripture does not state it.
+
+- *For:* God had promised that the woman's offspring would bruise the serpent's head (Genesis 3:15), so Satan had reason to attack the human line. Noah was
+  "blameless in his generation" (Genesis 6:9, ESV), and the Hebrew, <span dir="rtl">תָּמִים</span> (*tamim*, H8549), is the word for a sacrifice "without blemish" (Exodus 12:5, ESV).
+- *Against:* "their way" is how they lived, and Genesis names the sin twice: "the earth was filled with violence" (Genesis 6:11, 13). God tells Abraham to be *tamim* as well: "walk before me, and be blameless" (Genesis 17:1, ESV).
+  Of Noah He says, "you are righteous before me" (Genesis 7:1, ESV).
+
+The book of 1 Enoch adds that the giants "began to sin against birds, and beasts" (1 Enoch 7:5, trans. Charles). It is not Scripture, and it does not describe the breeding of new creatures.
+
+**God kept the line.** Whatever the enemy meant to do, the promise came through. Luke traces Jesus back through Noah to Adam (Luke 3:36-38). He truly shared our "flesh and blood", "that through death he
+might destroy the one who has the power of death, that is, the devil" (Hebrews 2:14, ESV). This shows that God guards what He has promised, and no power in heaven or on earth can spoil it. You can trust Him with what He has promised you.
 
 ## Did the Nephilim exist after the flood?
 
