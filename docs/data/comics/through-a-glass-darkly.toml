@@ -15,6 +15,8 @@
 title = "Through a Glass, Darkly"
 subtitle = "Heavy with sleep, and then they saw His glory"
 layout = [[300, 1], [300, 1, 1], [300, 1, 1]]
+phone = true
+phone_layout = [[300, 1], [300, 1], [300, 1], [300, 1], [300, 1]]
 note = "Luke is the gospel that records the three heavy with sleep on the mountain (Luke 9:32)."
 point = "Now you see Jesus in the mirror of the gospel, and every glimpse is His gift. Wake, look to Him, and wait: then you will see Him face to face (1 Corinthians 13:12)."
 
@@ -33,6 +35,10 @@ cast = [
 ]
 say = [
   { by = "luke", name = "Luke", from = [0.95, -0.1], style = "text", text = "Peter and those who were with him were *heavy with sleep*", source = "esv", at = [0.42, 0.22], w = 200 },
+]
+[panel.phone]
+say = [
+  { at = [0.36, 0.20], w = 200 },
 ]
 
 [[panel]]
@@ -54,6 +60,10 @@ cast = [
 ]
 say = [
   { by = "luke", name = "Luke", from = [0.05, -0.1], style = "text", text = "but when they became *fully awake* they saw his glory", source = "esv", at = [0.30, 0.30], w = 150 },
+]
+[panel.phone]
+say = [
+  { at = [0.22, 0.20], w = 135 },
 ]
 
 [[panel]]

@@ -22,6 +22,8 @@
 title = "The Blessing He Was Still Giving"
 subtitle = "From Aaron's lifted hands to the face of God"
 layout = [[300, 1, 1], [300, 1, 1], [300, 1]]
+phone = true
+phone_layout = [[360, 1], [380, 1], [300, 1], [350, 1], [300, 1]]
 note = "Luke records no words for Zechariah, who could not speak, or for Jesus at Bethany, so neither has a speech bubble."
 point = "God told the priests to bless His people with His name. Jesus lifted His hands and blessed His own, and He was still blessing them when He was taken up. So you live under that blessing until you see His face (Luke 24:51; Revelation 22:4)."
 
@@ -40,6 +42,15 @@ cast = [
 say = [
   { by = "priest", text = "The LORD bless you and keep you; the LORD make *his face* to shine upon you", source = "esv", at = [0.62, 0.31], w = 215 },
 ]
+[panel.phone]
+cast = [
+  { x = 0.17, s = 0.8 },
+  { s = 0.66 },
+  { s = 0.66 },
+]
+say = [
+  { at = [0.65, 0.23], w = 200 },
+]
 
 [[panel]]
 ref = "Luke 1:21-22"
@@ -57,6 +68,15 @@ cast = [
 say = [
   { by = "luke", name = "Luke", from = [1.05, 1.0], style = "text", text = "when he came out, he was *unable to speak* to them,", source = "esv", at = [0.50, 0.52], w = 125 },
 ]
+[panel.phone]
+aside_w = 300
+cast = [
+  { s = 0.75 },
+  { s = 0.68 },
+]
+say = [
+  { at = [0.50, 0.32], w = 290 },
+]
 
 [[panel]]
 ref = "Luke 24:50"
@@ -71,6 +91,10 @@ cast = [
 ]
 say = [
   { by = "luke", name = "Luke", from = [1.05, 1.0], style = "text", text = "lifting up his hands he *blessed them.*", source = "esv", at = [0.70, 0.36], w = 150 },
+]
+[panel.phone]
+say = [
+  { at = [0.68, 0.20], w = 200 },
 ]
 
 [[panel]]
@@ -88,6 +112,13 @@ cast = [
 ]
 say = [
   { by = "luke", name = "Luke", from = [1.05, 1.0], style = "text", text = "*While he blessed them,* he parted from them and was carried up into heaven.", source = "esv", at = [0.27, 0.46], w = 150 },
+]
+[panel.phone]
+cast = [
+  { x = 0.30 },
+]
+say = [
+  { at = [0.27, 0.63], w = 165 },
 ]
 
 [[panel]]
@@ -107,4 +138,8 @@ cast = [
 ]
 say = [
   { by = "john", name = "Revelation", from = [1.05, 1.0], style = "text", text = "They will see *his face,* and his name will be on their foreheads.", source = "esv", at = [0.36, 0.27], w = 240 },
+]
+[panel.phone]
+say = [
+  { at = [0.36, 0.20], w = 240 },
 ]

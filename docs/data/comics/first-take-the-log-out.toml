@@ -20,6 +20,8 @@
 title = "First Take the Log Out"
 subtitle = "A carpenter's joke, and a king who did not see his own"
 layout = [[300, 1, 1], [300, 1, 1], [300, 3, 2]]
+phone = true
+phone_layout = [[300, 1], [300, 1], [300, 1], [300, 1], [300, 1], [300, 1]]
 note = "Panels 2 and 5 draw Jesus' overstatement as He says it; 2 Samuel 12 has no beam. The brother in Jesus' picture has no recorded words."
 point = "God alone judges, and He measures you with your own measure. Let Him take the log out of your eye first; then you will see clearly to help your brother, gently, as one forgiven (Matthew 7:2, 5; Psalm 51:13)."
 
@@ -37,6 +39,10 @@ cast = [
 ]
 say = [
   { by = "jesus", text = "Why do you see the speck that is in your brother's eye, but do not notice the *log* that is in your own eye?", source = "esv", at = [0.42, 0.33], w = 205 },
+]
+[panel.phone]
+say = [
+  { at = [0.50, 0.17], w = 300 },
 ]
 
 [[panel]]
@@ -87,6 +93,10 @@ cast = [
 say = [
   { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "and then you will *see clearly* to take the speck out of your brother's eye.", source = "esv", at = [0.56, 0.30], w = 200 },
 ]
+[panel.phone]
+say = [
+  { at = [0.50, 0.17], w = 280 },
+]
 
 [[panel]]
 ref = "2 Samuel 12:1-7"
@@ -103,6 +113,11 @@ cast = [
 say = [
   { by = "david", style = "shout", text = "the man who has done this *deserves to die*", source = "esv", at = [0.74, 0.66], w = 160 },
   { by = "nathan", text = "You are the man!", source = "esv", at = [0.2, 0.3], w = 90 },
+]
+[panel.phone]
+say = [
+  { at = [0.74, 0.62], w = 165 },
+  { at = [0.25, 0.22], w = 150 },
 ]
 
 [[panel]]

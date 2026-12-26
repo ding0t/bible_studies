@@ -5,7 +5,7 @@
 <rect x="8" y="8" width="384" height="2216" fill="none" stroke="#3b2f1e" stroke-width="2.5"/>
 <rect x="14" y="14" width="372" height="2204" fill="none" stroke="#3b2f1e" stroke-width="0.8"/>
 <defs><radialGradient id="comic-glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#f6e2a0" stop-opacity="0.9"/><stop offset="1" stop-color="#f6e2a0" stop-opacity="0"/></radialGradient><radialGradient id="comic-white" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="comic-fire" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#f6b04a" stop-opacity="0.75"/><stop offset="1" stop-color="#f6b04a" stop-opacity="0"/></radialGradient></defs>
-<text x="200.0" y="50.0" font-size="20" fill="#3b2f1e" text-anchor="middle" font-weight="bold" letter-spacing="2">GRACE FOR A PERSECUTOR</text>
+<text x="200.0" y="50.0" font-size="18.2" fill="#3b2f1e" text-anchor="middle" font-weight="bold" letter-spacing="2">GRACE FOR A PERSECUTOR</text>
 <text x="200.0" y="78.0" font-size="15" fill="#6b5a3e" text-anchor="middle" font-style="italic">What God gave the man who hunted His people</text>
 <path d="M50.0 92 H350.0" stroke="#3b2f1e" stroke-width="0.8"/>
 <circle cx="200.0" cy="92" r="3" fill="#3b2f1e"/>

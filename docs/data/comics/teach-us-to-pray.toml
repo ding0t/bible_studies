@@ -13,7 +13,8 @@
 
 title = "Teach Us to Pray"
 subtitle = "Luke 11:1-4 and a household's table, in one minute"
-layout = [[300, 1], [300, 1, 1], [300, 1, 1]]
+layout = [[300, 1], [330, 1, 1], [330, 1, 1]]
+phone = true
 note = "Luke gives none of the words Jesus prayed in 11:1, so the first panel has none. He names neither the place nor the disciple who asked."
 point = "The disciples asked to be taught after watching Jesus pray. Pray where your children can see you, and teach them the words He gave, one line at a time (Deuteronomy 6:7)."
 
@@ -38,12 +39,12 @@ caption = "When He finished, one of them asked."
 caption_w = 200
 shows = "a disciple speaking to Jesus, two others behind him"
 cast = [
-  { who = "jesus", x = 0.24, pose = "open", face = "right" },
-  { id = "asker", who = "disciple", x = 0.66, pose = "open", face = "left" },
-  { who = "disciple", x = 0.86, pose = "stand", face = "left", tone = 1, s = 0.92 },
+  { who = "jesus", x = 0.24, pose = "open", face = "right", s = 0.82 },
+  { id = "asker", who = "disciple", x = 0.66, pose = "open", face = "left", s = 0.76 },
+  { who = "disciple", x = 0.86, pose = "stand", face = "left", tone = 1, s = 0.72 },
 ]
 say = [
-  { by = "asker", name = "a disciple", text = "Lord, *teach us to pray*, as John taught his disciples.", source = "esv", at = [0.62, 0.30], w = 150 },
+  { by = "asker", name = "a disciple", text = "Lord, *teach us to pray*, as John taught his disciples.", source = "esv", at = [0.55, 0.20], w = 240 },
 ]
 
 [[panel]]
@@ -54,11 +55,11 @@ caption = "He said to them, \"When you pray, say:\""
 caption_w = 200
 shows = "Jesus teaching the disciples the first lines of the prayer"
 cast = [
-  { who = "jesus", x = 0.30, pose = "open", face = "right" },
-  { who = "disciple", n = 2, x = 0.66, x2 = 0.86, pose = ["stand", "fold"], face = "left" },
+  { who = "jesus", x = 0.30, pose = "open", face = "right", s = 0.82 },
+  { who = "disciple", n = 2, x = 0.66, x2 = 0.86, pose = ["stand", "fold"], face = "left", s = 0.76 },
 ]
 say = [
-  { by = "jesus", name = "Jesus", text = "*Father*, hallowed be your name. Your kingdom come.", source = "esv", at = [0.38, 0.30], w = 150 },
+  { by = "jesus", name = "Jesus", text = "*Father*, hallowed be your name. Your kingdom come.", source = "esv", at = [0.55, 0.20], w = 250 },
 ]
 
 [[panel]]
@@ -69,11 +70,11 @@ caption = "Then what to ask for."
 caption_w = 170
 shows = "Jesus going on with the prayer, the disciples listening"
 cast = [
-  { who = "jesus", x = 0.30, pose = "open", face = "right" },
-  { who = "disciple", n = 2, x = 0.66, x2 = 0.86, pose = ["fold", "stand"], face = "left" },
+  { who = "jesus", x = 0.30, pose = "open", face = "right", s = 0.82 },
+  { who = "disciple", n = 2, x = 0.66, x2 = 0.86, pose = ["fold", "stand"], face = "left", s = 0.76 },
 ]
 say = [
-  { by = "jesus", name = "Jesus", text = "Give us each day our *daily bread*, and forgive us our sins,", source = "esv", at = [0.68, 0.32], w = 150 },
+  { by = "jesus", name = "Jesus", text = "Give us each day our *daily bread*, and forgive us our sins,", source = "esv", at = [0.55, 0.17], w = 260 },
 ]
 
 [[panel]]
@@ -86,13 +87,13 @@ shows = "a father, a mother and two children at home with a loaf, praying togeth
 cast = [
   { who = "man", x = 0.18, pose = "fold", face = "right", stance = "sit" },
   { id = "child", who = "child", x = 0.42, pose = "fold", face = "right", stance = "sit" },
-  { who = "child", x = 0.62, pose = "fold", face = "left", stance = "sit", tone = 1 },
+  { id = "child2", who = "child", x = 0.62, pose = "fold", face = "left", stance = "sit", tone = 1 },
   { who = "woman", x = 0.84, pose = "fold", face = "left", stance = "sit" },
 ]
 props = [
   { what = "loaf", x = 0.52, s = 0.8 },
 ]
 say = [
-  { by = "child", name = "a child", text = "Our *Father* in heaven, hallowed be your name.", source = "esv", at = [0.30, 0.40], w = 115 },
-  { by = "deuteronomy", name = "Deuteronomy", from = [1.05, 1.0], style = "text", text = "You shall teach them diligently to your children", source = "esv", at = [0.79, 0.30], w = 105 },
+  { by = "child", name = "a child", text = "Our *Father* in heaven, hallowed be your name.", source = "esv", at = [0.45, 0.43], w = 230 },
+  { by = "deuteronomy", name = "Deuteronomy", from = [1.05, 1.0], style = "text", text = "You shall teach them diligently to your children", source = "esv", at = [0.69, 0.13], w = 190 },
 ]

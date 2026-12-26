@@ -18,6 +18,8 @@
 title = "Justified, Sanctified, Glorified"
 subtitle = "What God has done, is doing and will do in you, in one minute"
 layout = [[300, 1, 1], [320, 1, 1, 1]]
+phone = true
+phone_layout = [[300, 1], [300, 1], [300, 1], [300, 1], [320, 1]]
 note = "The Judge is drawn as light: God gives no form. Panel 4 is Hebrews 12:9's earthly father, the picture the verse uses for the Father."
 point = "God the Father declared you righteous in Christ when you believed, is making you holy by His Spirit now, and will finish it, body and all, when Christ appears. He has already written it as done (Romans 8:30)."
 
@@ -38,6 +40,11 @@ cast = [
 ]
 say = [
   { by = "paul", name = "Paul", from = [1.05, 1.0], style = "text", text = "brother goes to law against brother, and that *before unbelievers*?", source = "esv", at = [0.75, 0.17], w = 150 },
+]
+[panel.phone]
+caption_w = 290
+say = [
+  { at = [0.50, 0.20], w = 290 },
 ]
 
 [[panel]]
@@ -72,6 +79,10 @@ cast = [
 say = [
   { by = "paul", name = "Paul", from = [1.05, 1.0], style = "text", text = "It is God who justifies. Who is *to condemn*?", source = "esv", at = [0.50, 0.31], w = 150 },
 ]
+[panel.phone]
+say = [
+  { at = [0.33, 0.22], w = 190 },
+]
 
 [[panel]]
 ref = "Hebrews 12:9-10"
@@ -86,6 +97,10 @@ cast = [
 ]
 say = [
   { by = "hebrews", name = "Hebrews", from = [1.05, 1.0], style = "text", text = "he disciplines us for our good, that we may share *his holiness*.", source = "esv", at = [0.50, 0.30], w = 170 },
+]
+[panel.phone]
+say = [
+  { at = [0.50, 0.19], w = 290 },
 ]
 
 [[panel]]

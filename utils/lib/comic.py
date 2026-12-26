@@ -2985,6 +2985,19 @@ def phone_panel(p):
     return out
 
 
+def title_fit(title):
+    """(rows, type size, extra height) for a title inside the frame. On the phone page a long title
+    shrinks a little, and one that would shrink too far to read breaks near its middle instead."""
+    if W > PHONE_W:
+        return [title], 26, 0
+    room = lambda n: ((W - 60) / n - 2) / 0.74   # capitals run about 0.74 of the type size, spaced by 2
+    if room(len(title)) >= 17:
+        return [title], round(min(20, room(len(title))), 1), 0
+    cut = min((m.start() for m in re.finditer(" ", title)), key=lambda i: abs(i - len(title) / 2))
+    rows = [title[:cut], title[cut + 1:]]
+    return rows, round(min(20, room(max(map(len, rows)))), 1), 24
+
+
 def render_phone(comic):
     """The comic one panel per row at PHONE_W, each row as tall as its row in the wide layout. A
     comic asks for it with `phone = true`; `phone_layout` overrides the stacking. Panels drawn for a
@@ -3045,7 +3058,8 @@ def render(comic):
     # across the page, then the columns) gets the headers' space above it instead of at the top.
     header_row = comic.get("header_row", 0)
     head_space = (40 if headers else 0) + (16 if subheaders else 0)
-    boxes, bottom = panel_boxes(rows, 108 + (head_space if header_row == 0 else 0),
+    title_rows, title_size, title_space = title_fit(comic["title"])
+    boxes, bottom = panel_boxes(rows, 108 + title_space + (head_space if header_row == 0 else 0),
                                 {header_row: head_space} if header_row else None)
     header_boxes = boxes[sum(len(r) - 1 for r in rows[:header_row]):]
     if len(boxes) != len(comic["panel"]):
@@ -3063,7 +3077,9 @@ def render(comic):
     out.append(DEFS)
     subtitle = comic.get("subtitle", "")
     # A long subtitle shrinks to stay inside the phone version's frame.
-    out += heading(comic["title"], subtitle, size=26 if W > PHONE_W else 20,
+    if title_space:
+        out.append(text(W / 2, 46, title_rows[0].upper(), title_size, "middle", "bold", spacing="2"))
+    out += heading(title_rows[-1], subtitle, y=50 + title_space, size=title_size,
                    sub_size=min(15, round(2 * (W - 60) / max(len(subtitle), 1), 1)))
     # Column headers name what each column of panels is, when the columns run in parallel.
     for (bx, by_, bw_, _), label in zip(header_boxes, headers):
