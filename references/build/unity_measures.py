@@ -200,15 +200,17 @@ def measure_authorship(books: dict[str, dict]) -> dict:
 
 def openbible_links(conn, threshold: int):
     return conn.execute(
-        "SELECT from_book, from_chapter, to_book, to_chapter, votes FROM cross_references "
-        "WHERE work_id='openbible-crossrefs' AND votes >= ? AND from_book != to_book", (threshold,))
+        # DISTINCT because the upstream data stores every edge twice (export_links.py does the same)
+        "SELECT from_book, from_chapter, to_book, to_chapter, votes FROM ("
+        "SELECT DISTINCT from_book, from_chapter, from_verse, to_book, to_chapter, to_verse_start, to_verse_end, votes "
+        "FROM cross_references WHERE work_id='openbible-crossrefs' AND votes >= ? AND from_book != to_book)", (threshold,))
 
 
 def textual_links(conn):
     q = ",".join("?" * len(TEXTUAL_LINKS))
     return conn.execute(
         f"SELECT link_type, from_book, from_chapter, to_book, to_chapter FROM scripture_links "
-        f"WHERE link_type IN ({q})", TEXTUAL_LINKS)
+        f"WHERE strong = 1 AND link_type IN ({q})", TEXTUAL_LINKS)  # the weak matches are not quotations
 
 
 def gap_summary(gaps: list[float]) -> dict:
@@ -367,7 +369,7 @@ def measure_bookends(conn) -> dict:
               for w in gen.keys() & rev.keys() if 0 < nt_freq[w] <= 40]
     shared.sort(key=lambda x: (x["nt_occurrences"], x["lemma"]))
     crossrefs = conn.execute(
-        "SELECT COUNT(*), COALESCE(SUM(votes),0) FROM cross_references WHERE work_id='openbible-crossrefs' "
+        "SELECT COUNT(*), COALESCE(SUM(votes),0) FROM (SELECT DISTINCT * FROM cross_references) WHERE work_id='openbible-crossrefs' "
         "AND ((from_book='Gen' AND from_chapter<=3 AND to_book='Rev' AND to_chapter>=20) OR "
         "(from_book='Rev' AND from_chapter>=20 AND to_book='Gen' AND to_chapter<=3))").fetchone()
     return {"rare_shared_lemmas": shared, "openbible_crossrefs": {"rows": crossrefs[0],

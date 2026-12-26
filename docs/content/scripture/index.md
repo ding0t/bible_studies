@@ -126,7 +126,7 @@ The Bible about itself -- canon, manuscripts, translation, and the archaeology b
 
     ---
 
-    Literary criticism set out to divide the Bible into its sources, and by its own count it found more writers than the church had counted. This study reads Hebrews 1:1-2 and Isaiah 46:10, then measures the Bible as critics describe it: 38 to 44 writers over about eight centuries or more, one connected web of 72,000 cross-references, the same story at both ends, and prophecies written, and surviving in copies, before the events they name.
+    Literary criticism set out to divide the Bible into its sources, and by its own count it found more writers than the church had counted. This study reads Hebrews 1:1-2 and Isaiah 46:10, then measures the Bible as critics describe it: 38 to 44 writers over about eight centuries or more, one connected web of 36,000 cross-references, the same story at both ends, and prophecies written, and surviving in copies, before the events they name.
 
     [:octicons-arrow-right-24: Read](what-literary-criticism-declares.md)
 
@@ -134,7 +134,7 @@ The Bible about itself -- canon, manuscripts, translation, and the archaeology b
 
     ---
 
-    What 2,511 links derived from the Hebrew and Greek texts show about how Scripture quotes Scripture: the verses the New Testament quotes most, the book that quotes most densely, the psalm that may carry Paul's words, the gaps that turned out to be the method's, and the connections that leave no trace in the wording at all.
+    What 2,511 links derived from the Hebrew and Greek texts show about how Scripture quotes Scripture: the verses the New Testament quotes most, the book that quotes most densely, the psalm that may carry Paul's words, the gaps that turned out to be the method's, and the connections carried by meaning more than wording.
 
     [:octicons-arrow-right-24: Read](what-the-links-reveal.md)
 

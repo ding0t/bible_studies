@@ -5,9 +5,9 @@ description: "The apostle Jesus tested with an impossible catering question, who
 tags: ["apostles", "person/philip", "discipleship", "lang/greek", "john"]
 draft: false
 primary_passage: "John 6:5-7; John 14:8-11"
-bible_references: ["John 1:43-46", "John 12:20-22", "Matthew 10:3", "Mark 3:18", "Luke 6:14", "Acts 1:13", "Acts 21:8"]
+bible_references: ["John 1:43-46", "John 12:20-22", "Matthew 10:3", "Mark 3:18", "Luke 6:14", "Acts 1:13", "Acts 21:8", "Acts 8:1-14", "John 14:8-9"]
 date_created: 2026-08-08
-date_modified: 2026-09-27
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -15,9 +15,11 @@ ai_provider_models:
 
 # Philip
 
-Philip heads the second group of four in every list of the Twelve, and John gives him more dialogue
-than most of the others put together. What that dialogue shows is a practical man being repeatedly
+Philip heads the second group of four in every list of the Twelve, and John records
+four things he said, as many as he records from Thomas. What they show is a practical man being repeatedly
 stretched past what practicality can handle.
+
+**In one sentence:** Philip asked to see the Father, and Jesus told him that he had been looking at Him for three years.
 
 ## Key Takeaways
 
@@ -25,9 +27,10 @@ stretched past what practicality can handle.
 
 ### Lessons about Jesus
 
-Jesus asked Philip a question he already knew the answer to — "he said this to test him, for he
-himself knew what he would do" (John 6:6). The test was not to obtain information but to expose the
-size of the gap between the need and Philip's resources, right before filling it.
+**To see Jesus is to see the Father.** Philip asked, "Lord, show us the Father", and Jesus said, "Whoever has seen me has seen the Father" (John 14:8-9, ESV). No prophet
+could say that. This is the deity of Christ: the Son makes the Father known because He is one with Him (John 10:30). If you want to know what God is like, look at Jesus.
+
+Jesus also tests His own to teach them. He asked Philip where to buy bread, "for he himself knew what he would do" (John 6:6, ESV).
 
 ### Memory verse
 
@@ -47,7 +50,7 @@ Lord, we calculate when you ask us to trust, and we ask to see when you are alre
 front of us. Open our eyes to what is actually in the room. You have shown us the Father; help us to
 recognise him.
 
----
+--- In Jesus' name. Amen.
 
 ## The name
 
@@ -58,7 +61,8 @@ recognise him.
 
 **Do not confuse him with Philip the Evangelist**, one of the seven appointed in Acts 6 — the man
 who explains Isaiah to the Ethiopian official (Acts 8) and later hosts Paul at Caesarea with his
-four prophesying daughters (Acts 21:8-9). Two different men. Some later traditions about "Philip"
+four prophesying daughters (Acts 21:8-9). Two different men: when Philip went down to Samaria (Acts 8:5), the
+apostles had stayed in Jerusalem (Acts 8:1, 14). Some later traditions about "Philip"
 blur them, which is a good reason to hold those traditions loosely.
 
 ## Background
@@ -78,11 +82,10 @@ see" (John 1:46).
 
 ## What tradition says
 
-Later tradition connects Philip with ministry in Phrygia and with the city of Hierapolis, where he
-is said to have died. The early evidence here is genuinely tangled: second-century references to a
-"Philip" at Hierapolis may well concern **Philip the Evangelist and his prophesying daughters**
-(Acts 21:9) rather than the apostle, and the confusion is old rather than modern. Accounts of the
-manner of his death are late and vary.
+Two early voices place a Philip at Hierapolis in Phrygia, and they do not quite agree on which one. Polycrates, bishop of Ephesus late in the second century, speaks of "Philip, one of the
+twelve apostles, who sleeps in Hierapolis", with his daughters. Proclus, a little later, says that "four prophetesses, the daughters of Philip" were buried there with their
+father (both in Eusebius, *Church History* 3.31). Acts gives the four prophesying daughters to Philip the evangelist, "one of the seven" (Acts 21:8-9, ESV). So the two Philips were
+probably confused very early. Accounts of how he died are late and vary.
 
 ## Takeaway
 

@@ -11,6 +11,7 @@ batches:
   - {n: 3, studies: [holy-spirit/dreams-and-visions/index, scripture/how-to-read-the-bible, jesus/the-day-no-one-knows], state: "published 2026-12-26"}
   - {n: 4, studies: [scripture/verses-quoted-well, jesus/the-heavenly-pattern/almond, scripture/cities-of-the-plain], state: "published 2026-12-26"}
   - {n: 5, studies: [scripture/what-literary-criticism-declares, scripture/archaeological-sites, feasts/zadok-calendar], state: "published 2026-12-26"}
+  - {n: 6, studies: [spiritual-beings/nephilim, scripture/what-the-links-reveal, "biblical-figures: eleven short apostle pages (all but Peter and Paul)"], state: "published 2026-12-26"}
 partly_reviewed:
   - "Ten short apostle pages: reviewed together 2026-08-08; backlog 0.8 lists them for a closer look."
   - "scripture/what-the-links-reveal: figures checked 2026-10-20, argument not."

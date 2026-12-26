@@ -106,3 +106,16 @@ claims:
     what: per cent of Greek links admitted on alignment alone, no unique phrase, that are confirmed (method page)
     sql: "SELECT ROUND(100.0*AVG(corroborated)) FROM scripture_links WHERE link_type='quotation-greek' AND strong AND basis='alignment'"
     expect: 56
+
+word_budget: 4300
+word_budget_reason: "2026-12-26 review: the method's limits, the Greek Daniel and the evidence on Psalm 14 had to be stated."
+review_2026-12-26:
+  skill: review-bible-study (subagent), applied by the main session; author to read before publishing. First review of the argument.
+  figures_now: "457 New Testament to Old; Hebrews 65, Romans 61, Acts 82, Matthew 72; Hebrews to Jeremiah 12; distinct pairs by chapter: Psalm 118 11, Psalm 110 10, Deuteronomy 6 and Jeremiah 31 8; scroll links 150, Isaiah 106; deuterocanon 18 (2Esd 20:38 is Nehemiah)."
+  applied:
+    - "Recall stated: the rules find 176 of 477 answer-key quotations."
+    - "The cry from the cross does share words with Greek Psalm 22:1 (Matthew translates it); the phrase rule misses it. Also corrected in about/how-we-cross-reference.md."
+    - "Matthew 26:64 and 24:15 follow the Old Greek Daniel (DanOG in lxx-lemmas); the links compare Brenton's."
+    - "Greek Psalm 14: the texts favour copying from Romans (Psalm 53 lacks the lines; Paul's word oxeis for Isaiah's tachinoi)."
+    - "Exodus 28:17-21 added beside the foundation stones."
+  caution: "OpenBible rows are stored twice in cross_references: count DISTINCT."

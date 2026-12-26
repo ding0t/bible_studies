@@ -5,9 +5,9 @@ description: "The apostle who is last in every list: what his name probably mean
 tags: ["apostles", "person/judas-iscariot", "betrayal", "matthew", "john", "acts", "status/investigation"]
 draft: false
 primary_passage: "John 12:1-8; Matthew 26:14-16"
-bible_references: ["Matthew 10:4", "Mark 3:19", "Luke 6:16", "John 6:70-71", "John 13:21-30", "Matthew 27:3-10", "Acts 1:15-20", "Zechariah 11:12-13", "Psalm 41:9"]
+bible_references: ["Matthew 10:4", "Mark 3:19", "Luke 6:16", "John 6:70-71", "John 13:21-30", "Matthew 27:3-10", "Acts 1:15-20", "Zechariah 11:12-13", "Psalm 41:9", "John 6:64", "John 13:10-11", "John 17:12", "Acts 1:16-20"]
 date_created: 2026-08-08
-date_modified: 2026-10-09
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -19,6 +19,9 @@ He is named last in every list that contains him, and every list that names him 
 chosen with the others, sent out with the others, given authority over unclean spirits with the
 others. He is the reason the apostolic band had to be reconstituted before Pentecost.
 
+**In one sentence:** Judas walked with Jesus for three years without believing in Him, and Jesus, who knew it from the beginning, washed his feet and lost
+none of His own.
+
 ## Key Takeaways
 
 *(This section follows the [Key Takeaways](../about/key-takeaways.md) format — see that page for what each part is for.)*
@@ -27,7 +30,8 @@ others. He is the reason the apostolic band had to be reconstituted before Pente
 
 Jesus knew. "Did I not choose you, the twelve? And yet one of you is a devil" (John 6:70) is said
 roughly a year before the betrayal. He washed Judas' feet, seated him at the table, handed him the
-morsel, and called him friend in the garden.
+morsel, and called him friend in the garden. And He kept every one who was truly His: "not one of them has been lost except the son of destruction, that the
+Scripture might be fulfilled" (John 17:12, ESV).
 
 ### Memory verse
 
@@ -46,8 +50,7 @@ for and what you actually do when nobody is auditing.
 
 Lord, it is a fearful thing that a man could be this close to you for three years and be lost.
 Search us. Where we are managing an appearance while something rots underneath, expose it now while
-there is still time to repent, and keep us from the despair that could not believe you would
-forgive. In Jesus' name. Amen.
+there is still time to repent, and keep us from the despair that ran from you. In Jesus' name. Amen.
 
 ---
 
@@ -59,9 +62,9 @@ most common Jewish names of the period, and honourable: the name of a patriarch,
 Maccabeus. Two of the Twelve carried it, which is why John has to specify "Judas (not Iscariot)"
 elsewhere (John 14:22).
 
-**Iscariot**: <span lang="grc">Ἰσκαριώτης</span> (*Iskariōtēs*, G2469). The derivation is **disputed**. The two main proposals:
+**Iscariot**: <span lang="grc">Ἰσκαριώτης</span> (*Iskariōtēs*, G2469). Two derivations are proposed:
 
-1. **"Man of Kerioth"**: Hebrew <span dir="rtl">אִישׁ קְרִיּוֹת</span> *ish-Qeriyot*, a town in
+1. **"Man of Kerioth"**: Hebrew <span dir="rtl">אִישׁ קְרִיּוֹת</span> *ish-Qeriyot* (H376, H7152), from a town in
    southern Judah (Joshua 15:25). Strong's takes this reading. If correct, Judas would be the only Judean among the Twelve.
 2. **A link to the *sicarii***, the dagger-men of the later revolt, from Latin *sicarius*. This is
    chronologically awkward: the *sicarii* are attested as an organised group after Judas' lifetime.
@@ -112,23 +115,36 @@ Matthew and Acts describe the end differently.
 >
 > 18 (Now this man acquired a field with the reward of his wickedness, and falling headlong he burst open in the middle and all his bowels gushed out. 19 And it became known to all the inhabitants of Jerusalem, so that the field was called in their own language Akeldama, that is, Field of Blood.)
 
-Two differences: the manner of death (hanging / a fall), and who bought the field (the priests, in
-Matthew 27:7 / Judas, in Acts).
+They differ in three things: the manner of death (hanging / a fall), who bought the field (the priests, in
+Matthew 27:7 / Judas, in Acts), and what the name Field of Blood recalls (the "blood money", in Matthew 27:6-8 / the death, in Acts 1:19).
 
-The usual reconciliation is that the two describe different stages of one event (a hanging followed
-by the body falling), and that Acts speaks of Judas "acquiring" the field in the sense that it was
-bought with his money, which is how Matthew describes the priests using it. Both are
-reasonable readings, and neither is stated in the text; they are harmonisations. The accounts
-emphasise different things and are not obviously irreconcilable.
+On the field, Matthew himself supplies the answer: the priests "bought with them the potter's field" (Matthew 27:7, ESV), that is, with Judas'
+silver. The field was bought with his money, so Acts can say that he acquired it. On the death, the usual explanation is that he hanged himself and the body
+later fell. Neither writer says so, and neither denies what the other says.
+
+Peter then says why Luke tells it. The Scripture "had to be fulfilled", and he quotes two psalms of David: "May his camp become desolate", and "Let another take his
+office" (Acts 1:16, 20, ESV; Psalm 69:25; 109:8).
 
 Matthew's word for Judas' response: he "changed his mind":
-<span lang="grc">μεταμέλομαι</span> (*metamelomai*, G3338), regret or remorse. Matthew does not use
-<span lang="grc">μετανοέω</span> (*metanoeō*, G3340), the ordinary New Testament word for repentance. How much the word choice
-carries is contested: Matthew uses the same verb of the son who "changed his mind and went"
-(Matthew 21:29, ESV), a turn the parable commends. He
+<span lang="grc">μεταμέλομαι</span> (*metamelomai*, G3338), regret or a change of mind. Matthew does not use here
+<span lang="grc">μετανοέω</span> (*metanoeō*, G3340), the ordinary New Testament word for repentance. The word alone does not condemn him. Matthew
+uses the same verb of the son who "changed his mind and went" (Matthew 21:29, ESV), and Jesus commends that son. What Judas did with his regret is what counts. He
 felt the weight of it, said the true thing ("I have sinned by betraying innocent blood"), said it to
 the wrong people, and did not go back to Jesus. Peter denied and returned; Judas regretted and did
 not.
+
+## Was he ever a believer?
+
+John answers this plainly, in Jesus' own words.
+
+- **From the beginning.** "There are some of you who do not believe", Jesus said, and John adds that He "knew from the beginning who those were who did not believe, and who
+  it was who would betray him" (John 6:64, ESV).
+- **A year before.** "One of you is a devil" (John 6:70, ESV). He says *is*.
+- **At the supper.** "You are clean, but not every one of you" (John 13:10, ESV), and "I know whom I have chosen" (John 13:18, ESV).
+- **In His prayer.** Of those the Father gave Him, "not one of them has been lost except the son of destruction" (John 17:12, ESV).
+
+So Judas did not lose a salvation he once had. He had an office, a bag and a place at the table, and he did not believe. If you have come to Jesus, Judas is no
+picture of your future: Jesus keeps His own. See [Assurance of Salvation](../salvation/assurance-of-salvation.md).
 
 ## Chosen, and responsible
 
@@ -153,5 +169,5 @@ it is aimed at people who are already inside the room.
 Scripture quotations marked ESV are from the English Standard Version (Crossway). Etymology from
 *Strong's Greek Dictionary* (public domain), G2455 and G2469 — the latter giving "inhabitant of
 Kerioth" while noting the derivation is probable rather than certain — with *Strong's Hebrew
-Dictionary* H3063, H377 and H7149. The replacement of Judas and the apostolic qualification in
+Dictionary* H3063. Strong's points Iscariot to H377 and H7149; the Hebrew words printed above are H376 (*ish*, "man") and H7152 (*Qeriyot*). The replacement of Judas and the apostolic qualification in
 Acts 1:21-22 are treated in [The Twelve: Disciples and Apostles](twelve-apostles.md).

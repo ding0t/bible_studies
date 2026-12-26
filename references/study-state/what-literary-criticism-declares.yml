@@ -90,3 +90,7 @@ review_2026-12-26:
     - "New Testament testimony added (Matthew 24:15; John 5:46; 12:38-41). Style evidence on Isaiah stated at its real weight. Damaged Qumran copies disclosed. Almah's seven uses."
     - "unity-measures.json regenerated: the nativity moved from 5 BC to 2 BC."
   not_checked: "Copying dates of 4Q76 and the other scrolls."
+
+correction_2026-12-26:
+  - "OpenBible counts were doubled because the upstream data stores each link twice. unity_measures.py now counts DISTINCT: 36,047 (was 72,094), 432,949 (was 865,898), Genesis 1-3 with Revelation 20-22 25 links and 307 votes (was 50 and 614). Percentages and connectivity unchanged."
+  - "Quotation distances now use the 246 strong links only: medians 988 and 731 years."

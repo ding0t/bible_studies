@@ -28,4 +28,5 @@ draft: false
 - [The Two Witnesses](../../last-things/two-witnesses.md) — 12:7
 - [They Were Given White Robes](../../last-things/they-were-given-white-robes.md) — 12:1
 - [We Shall All Be Changed](../../last-things/we-shall-all-be-changed.md) — 12:2-3
+- [What the Scripture Links Reveal](../../scripture/what-the-links-reveal.md) — 12:11
 <!-- commentary-index:auto-end -->

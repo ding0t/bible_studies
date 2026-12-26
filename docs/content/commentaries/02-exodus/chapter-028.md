@@ -17,4 +17,5 @@ draft: false
 - [The Almond](../../jesus/the-heavenly-pattern/almond.md) — 28:36-38
 - [The Lampstand](../../jesus/the-heavenly-pattern/lampstand.md) — 28:4
 - [The New Jerusalem](../../last-things/new-jerusalem.md) — 28:17-21
+- [What the Scripture Links Reveal](../../scripture/what-the-links-reveal.md) — 28:17-21
 <!-- commentary-index:auto-end -->

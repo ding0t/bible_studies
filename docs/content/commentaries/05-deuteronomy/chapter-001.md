@@ -16,4 +16,5 @@ draft: false
 - [Pride](../../sin/pride.md) — 1:41-43
 - [The Bride of Christ](../../israel-and-church/bride-of-christ.md) — 1:33
 - [The Bright Morning Star: How Scripture Uses 'Star'](../../jesus/the-bright-morning-star.md) — 1:10
+- [The Nephilim: Sons of God and the Giants of Genesis](../../spiritual-beings/nephilim.md) — 1:28
 <!-- commentary-index:auto-end -->

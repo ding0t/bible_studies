@@ -4,7 +4,7 @@ category: "other"
 description: "Studies of particular people in Scripture."
 draft: false
 date_created: 2026-08-08
-date_modified: 2026-11-08
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -52,7 +52,7 @@ the subject, not the illustration.
 
     ---
 
-    One of the inner three, nicknamed Son of Thunder, and the only apostle whose death Scripture actually records.
+    One of the inner three, nicknamed Son of Thunder, and the only apostle whose martyrdom Scripture records.
 
     [:octicons-arrow-right-24: Read](james-son-of-zebedee.md)
 
@@ -60,7 +60,7 @@ the subject, not the illustration.
 
     ---
 
-    The Son of Thunder who never names himself, the apostle given care of Jesus' mother from the cross, and the one who wrote most of the New Testament's closing vision.
+    The Son of Thunder who never names himself, the apostle given care of Jesus' mother from the cross, and the one who wrote down the New Testament's closing vision.
 
     [:octicons-arrow-right-24: Read](john.md)
 
@@ -116,7 +116,7 @@ the subject, not the illustration.
 
     ---
 
-    The apostle whose only description is a political label — and why 'Simon the Canaanite' in older translations is a mistranslation worth correcting.
+    The apostle known by one word, zealot: what it means in Luke's own writing — and why 'Simon the Canaanite' in older translations is a mistranslation worth correcting.
 
     [:octicons-arrow-right-24: Read](simon-the-zealot.md)
 

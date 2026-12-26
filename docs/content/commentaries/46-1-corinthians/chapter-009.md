@@ -13,5 +13,6 @@ draft: false
 ## Studies referencing this chapter
 
 - [Is Christ Divided?](../../christian-life/is-christ-divided.md) — 9:5
+- [James son of Alphaeus](../../biblical-figures/james-son-of-alphaeus.md) — 9:5-6
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 9:25
 <!-- commentary-index:auto-end -->

@@ -16,6 +16,7 @@ draft: false
 - [Bible Prophecy Essentials](../../last-things/prophecy-essentials.md) — 27:57-60
 - [Dreams and Visions: Godly and Otherwise](../../holy-spirit/dreams-and-visions/index.md) — 27:19
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 27:62
+- [James son of Zebedee](../../biblical-figures/james-son-of-zebedee.md) — 27:56
 - [Judas Iscariot](../../biblical-figures/judas-iscariot.md) — 27:3-10
 - [Known Before, Seen After: Which Prophecies of Christ Were Understood, and When](../../jesus/known-before-seen-after.md) — 27:9-10
 - [Repentance](../../salvation/repentance.md) — 27:3-5

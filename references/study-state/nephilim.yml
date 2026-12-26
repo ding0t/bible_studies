@@ -71,3 +71,15 @@ resources_consulted:
   - {type: other, title: "MACULA Hebrew/Greek morphology + TWOT via bible-references MCP server", note: "Used for all Hebrew/Greek word-level tagging, Strong's numbers, and semantic-domain codes cited in word studies above."}
   - {type: other, title: "Ruth Hestrin and Miriam Tadmor, 'A Hoard of Tools and Weapons from Kefar Monash,' Israel Exploration Journal 13 (1963)", note: "Original excavation publication for the Kfar Monash spearheads (largest 66cm/2.05kg), found via WebSearch (Wikipedia's Kfar Monash Hoard article plus a search-engine summary citing Hestrin & Tadmor's dimensions directly) rather than read firsthand -- the primary journal article itself was not fetched. Flagged here so a future session knows this citation is second-hand and could be verified against the original IEJ article if the claim is ever challenged."}
 last_updated: "2026-08-04"
+
+review_2026-12-26:
+  skill: review-bible-study (subagent), applied by the main session; author to read before publishing. First full review.
+  applied:
+    - "Seven quotations labelled ESV were not the ESV (Numbers 13:32 twice; 2 Samuel 21:22; Deuteronomy 2:20; 2 Peter 2:5; Genesis 4:26; Isaiah 14:9). All re-read from study-notes.db."
+    - "Sons of God: every Old Testament use tabled (Job 1:6; 2:1; 38:7; Psalm 29:1; 89:6; Daniel 3:25; 4Q37 at Deuteronomy 32:8). Each view given reasons for and against. Leans to heavenly beings; the author to confirm."
+    - "'And also afterward' and whether the Nephilim were the children, both now treated. Moses omits the Nephilim when he retells the report (Deuteronomy 1:28)."
+    - "Septuagint: Brenton reads 'sons' at Genesis 6:2, Swete 'angels'; earlier note in this file is corrected by this. Its Numbers 13:33 lacks the clause on descent."
+    - "Goliath: 4Q51 and the Septuagint have four cubits and a span. Demons as spirits of giants is 1 Enoch 15:8-9, never Scripture."
+    - "Kfar Monash cut to a paragraph; its measurements could not be verified."
+
+author_decision_2026-12-26: "Approved the lean toward heavenly beings for the sons of God in Genesis 6."

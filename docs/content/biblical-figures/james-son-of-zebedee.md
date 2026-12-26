@@ -1,13 +1,13 @@
 ---
 title: "James son of Zebedee"
 category: "theology"
-description: "One of the inner three, nicknamed Son of Thunder, and the only apostle whose death Scripture actually records."
+description: "One of the inner three, nicknamed Son of Thunder, and the only apostle whose martyrdom Scripture records."
 tags: ["apostles", "person/james-son-of-zebedee", "discipleship", "mark", "acts", "martyrdom"]
 draft: false
 primary_passage: "Mark 10:35-45; Acts 12:1-2"
-bible_references: ["Mark 1:19-20", "Mark 3:17", "Mark 5:37", "Mark 9:2-8", "Mark 13:3", "Mark 14:33", "Luke 9:51-56", "Matthew 20:20-23"]
+bible_references: ["Mark 1:19-20", "Mark 3:17", "Mark 5:37", "Mark 9:2-8", "Mark 13:3", "Mark 14:33", "Luke 9:51-56", "Matthew 20:20-23", "Mark 10:41-45", "Matthew 27:56"]
 date_created: 2026-08-08
-date_modified: 2026-09-27
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -16,7 +16,9 @@ ai_provider_models:
 # James son of Zebedee
 
 He asked for a throne and was promised a cup. Roughly a decade later he became the first of the
-Twelve to die for the name — and the only one whose death the New Testament reports.
+Twelve to die for the name, and the only one whose martyrdom the New Testament records.
+
+**In one sentence:** James asked for a throne, and Jesus promised him a cup and then drank the deeper one Himself, giving His life "as a ransom for many".
 
 ## Key Takeaways
 
@@ -24,10 +26,9 @@ Twelve to die for the name — and the only one whose death the New Testament re
 
 ### Lessons about Jesus
 
-Jesus answered the ambition of James and John by redefining the request rather than refusing it:
-they would indeed share what he was about to go through, just not in the way they meant. He did not
-crush their desire for greatness; he told them what greatness costs and where it is actually
-located — "whoever would be great among you must be your servant" (Mark 10:43).
+Jesus answered the ambition of James and John by pointing to His own death. "Whoever would be great among you must be your servant", He said.
+"For even the Son of Man came not to be served but to serve, and to give his life as a ransom for many" (Mark 10:43-45, ESV). A ransom is the
+price that sets a captive free. This is the atonement in His own words: He paid with His life for ours. James would share His suffering. Only Jesus could pay the ransom.
 
 ### Memory verse
 
@@ -37,7 +38,7 @@ located — "whoever would be great among you must be your servant" (Mark 10:43)
 
 ### Be transformed
 
-Seven words. No martyrdom account, no last speech, no miracle at the execution — Luke gives James
+Seven words in Greek. No martyrdom account, no last speech, no miracle at the execution — Luke gives James
 the same brevity he gives a travel note. Faithfulness does not come with a guarantee of a
 significant-looking ending, and Scripture declines to dress this one up.
 
@@ -47,7 +48,7 @@ Lord, we ask for thrones more readily than we ask for cups. Teach us to want wha
 promise, and give us the courage of a man who asked for the wrong thing and then drank the right
 one anyway.
 
----
+--- In Jesus' name. Amen.
 
 ## The name
 
@@ -63,7 +64,8 @@ He is distinguished from the other apostle James by his father: **son of Zebedee
 A Galilean fisherman, working his father Zebedee's business with his brother John, in partnership
 with Simon and Andrew (Luke 5:10). Zebedee had hired servants (Mark 1:20), which suggests a
 business of some substance rather than subsistence fishing. Their mother appears in the narrative
-too (Matthew 20:20) and is likely the Salome named at the crucifixion (Mark 15:40).
+too (Matthew 20:20). She is likely the Salome named at the crucifixion, since Matthew has "the mother of the sons of Zebedee" where Mark
+has "Salome" (Matthew 27:56; Mark 15:40).
 
 Jesus gave the brothers a joint nickname:
 
@@ -89,9 +91,10 @@ His one substantial recorded speech is a request for status:
 >
 > 35 And James and John, the sons of Zebedee, came up to him and said to him, "Teacher, we want you to do for us whatever we ask of you." 36 And he said to them, "What do you want me to do for you?" 37 And they said to him, "Grant us to sit, one at your right hand and one at your left, in your glory."
 
-Jesus replies that they do not know what they are asking, and asks whether they can drink his cup.
-They say they can. He tells them they will — and that the seats are not his to assign (Mark
-10:38-40). The other ten are indignant, which is not obviously better.
+Jesus replies that they do not know what they are asking, and asks whether they can drink His cup.
+They say they can. He tells them they will — and that the seats are not His to assign (Mark
+10:38-40). The other ten are indignant, and Jesus teaches all twelve what greatness is
+(Mark 10:41-45).
 
 Then, in Acts, the payment of that promise:
 
@@ -100,12 +103,14 @@ Then, in Acts, the payment of that promise:
 > 1 About that time Herod the king laid violent hands on some who belonged to the church. 2 He killed James the brother of John with the sword,
 
 Herod Agrippa I, around AD 44. Execution by sword indicates beheading. Luke moves straight on to
-Peter's arrest — James's death is the setup for someone else's story, told in a subordinate clause.
+Peter's arrest — James's death is the setup for someone else's story, told in one sentence.
 
 ## What tradition says
 
 Because his death is recorded in Scripture, James needs less tradition than the others, and there
-is correspondingly less. A much later Spanish tradition connects him with evangelism in Iberia and
+is correspondingly less. One early story comes from Clement of Alexandria, writing about AD 200, as Eusebius reports it (*Church History* 2.9). The man who led James to the
+judgment-seat was moved by his testimony and confessed that he too was a Christian. On the way he asked James to forgive him. James said, "Peace be with thee," and
+kissed him, and both were beheaded. A much later Spanish tradition connects him with evangelism in Iberia and
 with the shrine at Santiago de Compostela; it has no early support and is hard to reconcile with an
 execution in Jerusalem in the mid-40s. Treat it as devotional history rather than evidence.
 
@@ -113,7 +118,7 @@ execution in Jerusalem in the mid-40s. Treat it as devotional history rather tha
 
 James asked for the seat at Christ's right hand and got the sword instead — and Jesus had told him
 plainly, years earlier, that this was the shape of the answer. He is the apostle who shows that the
-cup is not a metaphor.
+cup was real suffering, and that Jesus keeps company with those who drink it.
 
 ## References
 

@@ -22,5 +22,6 @@ draft: false
 - [Taken Before Judgment: Enoch, Noah, Lot and Elijah](../../last-things/taken-before-judgment.md) — 17:26-30
 - [The Cities of the Plain](../../scripture/cities-of-the-plain.md) — 17:28-32
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 17:10
+- [The Nephilim: Sons of God and the Giants of Genesis](../../spiritual-beings/nephilim.md) — 17:26-27
 - [Your Kingdom Come: The Kingdom Already Here and Not Yet Complete](../../last-things/your-kingdom-come.md) — 17:20-21
 <!-- commentary-index:auto-end -->

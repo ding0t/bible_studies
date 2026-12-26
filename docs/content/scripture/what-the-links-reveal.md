@@ -1,13 +1,13 @@
 ---
 title: "What the Scripture Links Reveal"
 category: "bible"
-description: "What 2,511 links derived from the Hebrew and Greek texts show about how Scripture quotes Scripture: the verses the New Testament quotes most, the book that quotes most densely, the psalm that may carry Paul's words, the gaps that turned out to be the method's, and the connections that leave no trace in the wording at all."
+description: "What 2,511 links derived from the Hebrew and Greek texts show about how Scripture quotes Scripture: the verses the New Testament quotes most, the book that quotes most densely, the psalm that may carry Paul's words, the gaps that turned out to be the method's, and the connections carried by meaning more than wording."
 tags: ["cross-references", "septuagint", "method/textual-criticism", "data", "lang/greek", "lang/hebrew"]
 draft: false
 primary_passage: "Luke 24:27"
-bible_references: ["Luke 24:27", "Hebrews 1:1", "Leviticus 19:18", "Psalm 110:1", "Psalm 118:22", "Psalm 118:26", "Genesis 2:24", "Jeremiah 31:31-34", "Hebrews 8:8-12", "Mark 12:30", "Deuteronomy 6:5", "Psalm 14:3", "Romans 3:10-18", "Exodus 25-31", "Exodus 35-40", "2 Kings 23:28", "2 Chronicles 36:22-23", "Ezra 1:1-3", "Micah 5:2", "Matthew 2:6", "John 10:34", "Psalm 82:6", "Mark 14:62", "Daniel 7:13", "Philippians 1:19", "Job 13:16", "1 Corinthians 15:54", "Isaiah 25:8", "Matthew 26:31", "Zechariah 13:7", "Matthew 27:46", "Psalm 22:1", "Jude 14-15", "1 Chronicles 16:8", "Psalm 105:1", "Revelation 21:19-20", "Matthew 24:15"]
+bible_references: ["Luke 24:27", "Hebrews 1:1", "Leviticus 19:18", "Psalm 110:1", "Psalm 118:22", "Psalm 118:26", "Genesis 2:24", "Jeremiah 31:31-34", "Hebrews 8:8-12", "Mark 12:30", "Deuteronomy 6:5", "Psalm 14:3", "Romans 3:10-18", "Exodus 25-31", "Exodus 35-40", "2 Kings 23:28", "2 Chronicles 36:22-23", "Ezra 1:1-3", "Micah 5:2", "Matthew 2:6", "John 10:34", "Psalm 82:6", "Mark 14:62", "Daniel 7:13", "Philippians 1:19", "Job 13:16", "1 Corinthians 15:54", "Isaiah 25:8", "Matthew 26:31", "Zechariah 13:7", "Matthew 27:46", "Psalm 22:1", "Jude 14-15", "1 Chronicles 16:8", "Psalm 105:1", "Revelation 21:19-20", "Matthew 24:15", "Exodus 28:17-21", "Revelation 21:12-14", "Isaiah 40:8", "Psalm 53:3", "Daniel 12:11"]
 date_created: 2026-10-19
-date_modified: 2026-11-15
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -22,10 +22,9 @@ words they quoted, and where the best-known connections leave no mark in the wor
 
 **In one sentence:** read as a whole, the links show the New Testament writers returning again and
 again to a handful of passages about the Son at God's right hand, the covenant made new and the
-neighbour to be loved, quoting them in the Greek their readers knew and sometimes from the Hebrew
-behind it, while a few of the most important connections in Scripture are carried by meaning and
-fulfilment and leave no trace in shared words, so the links point you to the text and leave the
-reading to you.
+neighbour to be loved, quoting them in the Greek their readers knew and sometimes following the Hebrew
+behind it, while some of the most important connections in Scripture are carried by meaning and
+fulfilment more than by shared phrases, so the links point you to the text and leave the reading to you.
 
 ## Key Takeaways
 
@@ -38,11 +37,11 @@ each part is for.)*
   love your neighbor as yourself" (Leviticus 19:18, ESV) is linked from six books: Matthew, Mark,
   Luke, Romans, Galatians and James. Jesus set it beside the Shema (Mark 12:29-31), and His apostles
   kept it there.
-- **Next comes the verse about where He is now.** Psalm 110:1, "Sit at my right hand, until I make
+- **Close behind is the verse about where He is now.** Psalm 110:1, "Sit at my right hand, until I make
   your enemies your footstool" (ESV), is linked from five books. Jesus quoted it Himself (Matthew
   22:44), and the apostles built on it.
-- **His cry from the cross stays in His own language.** "Eli, Eli, lema sabachthani?" (Matthew 27:46,
-  ESV) quotes Psalm 22:1 in the words Jesus spoke, so no Greek text can match it.
+- **His cry from the cross is Psalm 22:1.** Matthew keeps the sound of the words Jesus spoke, "Eli, Eli, lema
+  sabachthani?", and then translates them: "My God, my God, why have you forsaken me?" (Matthew 27:46, ESV).
 
 ### Memory verses
 
@@ -76,14 +75,14 @@ In Jesus' name. Amen.
 - [Where the numbers come from](#where-the-numbers-come-from). Five kinds of link, and the rules
   that make one strong.
 - [What exists](#what-exists). The most-quoted verses and chapter, the book that quotes most densely,
-  a saying with eight echoes, a psalm that may carry Paul's words, what "allusion" usually turns out
+  the Shema and its seven echoes, a psalm that may carry Paul's words, what "allusion" often turns out
   to be, and the Old Testament quoting itself.
-- [Gaps that were the method's](#gaps-that-were-the-methods). Short quotations, a phrase of everyday
+- [Quotations the first version missed](#quotations-the-first-version-missed). Short quotations, a phrase of everyday
   words, a psalm missed by one letter, and quotations that follow the Hebrew.
 - [What does not exist](#what-does-not-exist). Eight letters with no strong link, Revelation, the cry
   from the cross, Jude's Enoch, and the links nobody measured.
 - [What readers connect](#what-readers-connect). The cross-references people vote for most, and why
-  none of them share a word.
+  none of them is a quotation.
 - [What the links show about God](#what-the-links-show-about-god). The Word that holds together, and
   the One it is about.
 
@@ -109,14 +108,19 @@ Translation Notes, and against independent cross-references for precision. The d
 another 5,161 weaker Greek matches that no rule admits, and this study names them where they explain
 an absence. Each count below is recorded with the query that produces it, so it can be re-checked.
 
-Four of the five kinds cross the testaments: 446 links run from the New Testament to the Old. The
+The rules are strict, and they miss a great deal. Of the 477 quotations those two answer keys name, the rules find 176. Every
+ranking below is of the quotations the method can see. The Ten Commandments show the limit: "You shall not murder" is quoted
+in five New Testament books (Matthew 19:18; Mark 10:19; Luke 18:20; Romans 13:9; James 2:11), and at two Greek words it is too short to
+be linked.
+
+Four of the five kinds cross the testaments: 457 links run from the New Testament to the Old. The
 other 2,054 are the Old Testament quoting itself.
 
 ## What exists
 
 ### The most-quoted verses
 
-Five Old Testament verses are each linked from four or more New Testament books:
+Among the quotations the method finds, five Old Testament verses are each linked from four or more New Testament books:
 
 | Verse | Quoted in | What it says |
 |---|---|---|
@@ -135,31 +139,30 @@ hand. The Septuagint numbers these psalms 117 and 109, and the links record both
 
 ### The most-quoted chapter
 
-The single most-linked chapter is Jeremiah 31, the new covenant, with sixteen links. Hebrews quotes
-its promise at length twice (Hebrews 8:8-12; 10:16-17), and Matthew 2:18 quotes its Rachel weeping
-for her children. The count needs both numbering systems to see it: the Septuagint places these
-verses in its chapter 38. Psalm 118 follows with fourteen, Psalm 110 with thirteen, and Genesis 11
-with twelve, the last for a different reason: Luke's genealogy shares its names (see [Allusions are
-usually lists](#allusions-are-usually-lists)).
+Count each pair of verses once, set the genealogies aside, and the most-quoted chapter is Psalm 118, with eleven pairs, then
+Psalm 110 with ten. Both are about the Lord Jesus: the rejected stone, and the King at God's right hand. Deuteronomy 6 and
+Jeremiah 31 follow with eight each. Jeremiah 31, the new covenant, stands out for length. Hebrews quotes its promise twice (Hebrews
+8:8-12; 10:16-17), and Matthew 2:18 quotes its Rachel weeping for her children. The count needs both numbering
+systems to see it: the Septuagint places these verses in its chapter 38.
 
 ### The book that quotes most densely
 
-Measured against its length, Hebrews leans on the Old Testament more than any other book:
+Measured against its length, Hebrews quotes the Old Testament more densely than any other book:
 
 | Book | Strong links | Verses | Per 100 verses |
 |---|---|---|---|
 | Hebrews | 65 | 303 | 21.5 |
-| Romans | 57 | 430 | 13.3 |
+| Romans | 61 | 430 | 14.2 |
 | 1 Peter | 11 | 105 | 10.5 |
-| Acts | 78 | 1,002 | 7.8 |
-| Matthew | 70 | 1,068 | 6.6 |
+| Acts | 82 | 1,002 | 8.2 |
+| Matthew | 72 | 1,068 | 6.7 |
 
-Nearly half of Hebrews' links run to the Psalms, and thirteen more to Jeremiah. Psalm 95 ("Today, if
+Nearly half of Hebrews' links run to the Psalms, and twelve more to Jeremiah. Psalm 95 ("Today, if
 you hear his voice") is quoted in seven verses across Hebrews 3 and 4. The letter argues from the Old
 Testament line by line, which is what you would expect of a book written to show Jewish believers
 that Jesus is the priest and sacrifice their Scriptures promised.
 
-### One saying, eight echoes
+### The Shema and its seven echoes
 
 Mark 12:30, Jesus' answer to the question of the greatest commandment, links to eight different
 verses of Deuteronomy. One of them is the Shema itself (Deuteronomy 6:5). The other seven are places
@@ -170,7 +173,7 @@ command He chose is the refrain of the whole book.
 ### A psalm that may carry Paul's words
 
 Romans 3:13 matches the Greek of Psalm 13:3, which is the Septuagint's numbering of Psalm 14:3, with
-an alignment of 30. That is a strong match, and no cross-reference list records it. The reason shows
+an alignment of 30. That is a strong match, and neither of the lists we check it against records it. The reason shows
 when you read the two texts side by side.
 
 The Hebrew of Psalm 14:3, followed by the ESV, has one line:
@@ -180,7 +183,7 @@ The Hebrew of Psalm 14:3, followed by the ESV, has one line:
 > 3 They have all turned aside; together they have become corrupt; there is none who does good, not
 > even one.
 
-Brenton's Septuagint, the Greek text the links use, continues past that line with six more:
+Brenton's Septuagint, the Greek text the links use, continues past that line with several more:
 *τάφος ἀνεῳγμένος ὁ λάρυγξ αὐτῶν* ("their throat is an open grave") and on through "there is no fear
 of God before their eyes." Those are the lines Paul strings together in Romans 3:13-18. Paul drew the
 first of them from Psalm 5:9, Psalm 140:3 and Psalm 10:7 (the *NIV Cultural Backgrounds Study Bible*
@@ -188,14 +191,16 @@ on Romans 3:13-14), and the rest from Isaiah 59:7-8 and Psalm 36:1. In this Gree
 already assembled.
 
 What the data shows is settled: one Greek text of Psalm 14 contains Paul's catena and the Hebrew does
-not. Why is contested. The usual explanation is that Christian copyists, knowing Romans, filled out
-the psalm from it. The other is that Paul knew a Greek psalm already expanded this way. The links
-cannot decide between them, and a study quoting Psalm 14 from the Greek should say which text it is
-reading.
+not. Why? The usual explanation
+is that Christian copyists, knowing Romans, filled out the psalm from it. The other is that Paul knew a Greek psalm
+already expanded this way. The texts themselves favour the first. Psalm 53 is the same psalm, and its Greek has none of the extra lines. The lines
+stand in Paul's exact order. And where Paul shortens Isaiah 59:7, on feet that hurry to shed blood, he uses a word of his own for
+"swift" (*oxeis*), and the expanded psalm has Paul's word where Greek Isaiah has another (*tachinoi*). The second view remains possible. A study
+quoting Psalm 14 from the Greek should say which text it is reading.
 
-### Allusions are usually lists
+### Allusions are often lists
 
-The allusion class links verses that share several rare Greek words. Read through, most of its 103
+The allusion class links verses that share several rare Greek words. Read through, about four in ten of its 103
 links turn out to be lists:
 
 - **Genealogies.** 32 come from the genealogies of Jesus in Matthew 1 and Luke 3 sharing names with
@@ -203,15 +208,16 @@ links turn out to be lists:
 - **Places.** Acts 2:10 (the nations at Pentecost) and Acts 21:1 and 27:5 (Paul's sea routes) share
   place names with the list of cities in 1 Maccabees 15:23.
 - **Precious things.** The foundation stones of the New Jerusalem (Revelation 21:19-20) share their
-  gems with the covering of the king of Tyre in Eden (Ezekiel 28:13). The cargo of Babylon
+  gems with the covering of the king of Tyre in Eden (Ezekiel 28:13). The nearer source is one the method misses, because
+  Exodus spreads it over four verses: the high priest's breastpiece, twelve stones for the twelve tribes (Exodus 28:17-21). John's city has the
+  tribes on its gates and the apostles on its twelve foundations (Revelation 21:12-14). The cargo of Babylon
   (Revelation 18:13) shares its spices with the garden of the Song (Song of Songs 4:14), and so does
   Mary's nard at Bethany (John 12:3).
 
-So the allusion class finds lists more than echoes. That makes it most useful exactly where a list
-carries meaning: a genealogy that runs back to Adam, or a city whose foundations repeat the jewels of
-Eden.
+That makes the class most useful exactly where a list carries meaning: a genealogy that runs back to Adam, or a city whose
+foundations carry the stones the high priest wore over his heart.
 
-The class is also the only one that reaches the deuterocanon. Of its 103 links, 19 run to books such
+The class is also the only one with strong links to the deuterocanon. Of its 103 links, 18 run to books such
 as Wisdom, Sirach and the Maccabees. They are all shared vocabulary, so they show which words a
 New Testament writer shared with those books and say nothing about the books' authority. Paul at the
 Areopagus (Acts 17:29) and Wisdom 13:10's mockery of idols of gold and silver is the clearest.
@@ -219,8 +225,8 @@ Areopagus (Acts 17:29) and Wisdom 13:10's mockery of idols of gold and silver is
 ### The Old Testament quoting itself
 
 The 2,054 Hebrew links are the largest group, and the histories account for much of it: 1 Kings with
-2 Chronicles (217), 1 Kings with 2 Kings (196), 2 Kings with itself (147). The histories of Israel
-were written more than once, and the links trace the shared material: Isaiah 36-39 inside 2 Kings
+2 Chronicles (217), 1 Kings with 2 Kings (196), 2 Kings with itself (147). Within Kings, most of these are the
+set phrases that open and close each reign. Between Kings and Chronicles, the history of Israel was written twice, and the links trace the shared material: Isaiah 36-39 inside 2 Kings
 18-20, Jeremiah 52 inside 2 Kings 24-25, Psalm 18 inside 2 Samuel 22, Micah's mountain of the LORD
 inside Isaiah 2.
 
@@ -233,7 +239,7 @@ curtain by curtain and clasp by clasp. God had said "Exactly as I show you conce
 the tabernacle... so you shall make it" (Exodus 25:9, ESV), and the text records that they did, in
 the same words.
 
-**One in nine points to a book we do not have.** 229 of the 2,054 links join verses built on the
+**One in nine points to a book we do not have.** About 230 of the 2,054 links join verses built on the
 same formula:
 
 > ✝️ 2 Kings 23:28 (ESV)
@@ -254,21 +260,23 @@ the last book, so the Hebrew Bible closes on the decree's final words: "Let him 
 36:23, ESV).
 
 **The covenant renewed repeats the covenant given.** Among Exodus's self-links, the festival laws of
-Exodus 23 come back word for word in Exodus 34, after the golden calf, when God writes the covenant
+Exodus 23 come back nearly word for word in Exodus 34, after the golden calf, when God writes the covenant
 again on new tablets.
 
 ### The Dead Sea Scrolls
 
-148 links carry a reading from the Dead Sea Scrolls where a scroll differs from the Masoretic Hebrew
-at the quoted verse. 105 of them are Isaiah, because the Great Isaiah Scroll (1QIsaᵃ) preserves the
+150 links carry a reading from the Dead Sea Scrolls where a scroll differs from the Masoretic Hebrew
+at the quoted verse. 106 of them are Isaiah, because the Great Isaiah Scroll (1QIsaᵃ) preserves the
 whole book. When a quotation lands on Isaiah, the scroll reading is usually there to compare.
 
-## Gaps that were the method's
+## Quotations the first version missed
 
 The first version of this study, with 1,114 links, listed absences that looked like facts about
 Scripture. Testing them showed that several were facts about the method, and the method changed (the
 research is recorded in the repository, `docs/dev/link-detection-research.md`). Each change shows
 what kind of evidence a link is.
+
+### Short quotations and everyday words
 
 **Short quotations are often the famous ones.** James 2:8 ("You shall love your neighbor as
 yourself"), Romans 1:17 ("The righteous shall live by faith"), and Jesus' answers to the tempter
@@ -283,13 +291,15 @@ admits on its own, 83% are confirmed by independent cross-references.
 >
 > 34 Jesus answered them, "Is it not written in your Law, 'I said, you are gods'?"
 
-The shared Greek, *ἐγὼ εἶπα θεοί ἐστε*, is four of the commonest words in the language. No measure
+In the psalm God judges those He calls gods, because they judge unjustly (Psalm 82:1-7), and Jesus argues from the name the Law gives them. The shared Greek, *ἐγὼ εἶπα θεοί ἐστε*, is four of the commonest words in the language. No measure
 of rarity sees them. As a phrase, though, they occur in one Septuagint verse, and that uniqueness is
 the evidence, the same reasoning a plagiarism checker uses. The same rule finds Mark 14:62's "coming
-with the clouds of heaven" from Daniel 7:13 (Matthew's version, Matthew 26:64, paraphrases further and is
-still missed), and Paul's "this will turn out for my deliverance" (Philippians 1:19), which is the
+with the clouds of heaven" from Daniel 7:13 (Matthew 26:64 has "on the clouds",
+the wording of the older Greek Daniel; the links compare Brenton's Daniel, which has "with", as Mark does), and Paul's "this will turn out for my deliverance" (Philippians 1:19), which is the
 Septuagint of Job 13:16 word for word, though the ESV, translating the Hebrew, renders Job's line "This
-will be my salvation."
+will be my salvation." Job said it while hoping in God under trial (Job 13:15-16), and Paul said it in prison.
+
+### Bethlehem, and the song for the ark
 
 **Bethlehem is found.** Matthew 2:6 now links to Micah 5:2.
 
@@ -326,8 +336,10 @@ passages also come in runs, verse after verse, so a weaker match whose neighbour
 part of the borrowing. Of 266 verses in sixteen well-known parallels, the links now find 211, against
 68 before.
 
-**Some quotations follow the Hebrew.** Where the Septuagint reads differently from the Hebrew, a
-Greek-to-Greek method cannot see a New Testament writer who translated the Hebrew afresh. A new class
+### Quotations that follow the Hebrew
+
+Where the Septuagint reads differently from the Hebrew, a
+Greek-to-Greek method cannot see a New Testament writer who follows the Hebrew, whether he translated it himself or used another Greek version. A new class
 reads the Greek against the Hebrew through a vocabulary learned from the Septuagint translators' own
 choices, and only in verses that cite Scripture. It finds 59 links, 88% confirmed independently.
 Among them:
@@ -338,7 +350,8 @@ Among them:
 > to pass the saying that is written: "Death is swallowed up in victory."
 
 Paul's line renders Isaiah 25:8, "He will swallow up death forever" (ESV), where the Septuagint reads
-differently. The same class joins "I will strike the shepherd" (Matthew 26:31) to Zechariah 13:7.
+differently. The same class joins "I will strike the shepherd" (Matthew 26:31) to Zechariah 13:7,
+where the LORD calls the one struck "my shepherd" and "the man who stands next to me" (ESV).
 
 ## What does not exist
 
@@ -364,19 +377,19 @@ words: Gog and Magog (Revelation 20:8; Ezekiel 38:2), the gems, the spices.
 
 That fits what readers of Revelation have long observed. John never introduces a passage with "as it
 is written". He takes the Old Testament's images and words and rewrites them into his vision.
-Revelation is the most Old Testament book in the New Testament and the one a word-matching method
-finds hardest.
+Revelation alludes to the Old Testament more than any other New Testament book, and a word-matching method
+finds it hardest.
 
-### Ten Old Testament books the New Testament never strongly reaches
+### Nine Old Testament books with no strong link
 
-Judges, 1 Samuel, 2 Kings, Ezra, Nehemiah, Ecclesiastes, Lamentations, Obadiah, Nahum and Zephaniah
+Judges, 1 Samuel, 2 Kings, Ezra, Ecclesiastes, Lamentations, Obadiah, Nahum and Zephaniah
 have no strong link from the New Testament. For some, that matches what scholars find: Ecclesiastes is
 not quoted in the New Testament.
 
 **Daniel's "abomination of desolation"** is still missing. Jesus names Daniel when He speaks of "the
 abomination of desolation spoken of by the prophet Daniel" (Matthew 24:15, ESV). The shared Greek,
-*τὸ βδέλυγμα τῆς ἐρημώσεως*, is three or four words in a form that varies between Daniel's verses, so
-no rule admits it. The research found it by matching shared concepts, and it is a candidate for the
+*τὸ βδέλυγμα τῆς ἐρημώσεως*, is the wording of the older Greek Daniel at Daniel 12:11. The links compare Brenton's Daniel, which leaves out
+the second "the", so no rule admits it. The research found it by matching shared concepts, and it is a candidate for the
 next round.
 
 ### The cry from the cross
@@ -386,10 +399,10 @@ next round.
 > 46 And about the ninth hour Jesus cried out with a loud voice, saying, "Eli, Eli, lema
 > sabachthani?" that is, "My God, my God, why have you forsaken me?"
 
-Matthew gives Jesus' words as He spoke them, in Hebrew and Aramaic, written out in Greek letters, and
-then translates them. A Greek method has nothing to match, and the Hebrew method only reads verses
-that cite Scripture by formula. The most solemn quotation in the Gospels is invisible to the method,
-and the reason is that the evangelist kept the sound of the Lord's own voice.
+Matthew gives Jesus' words as He spoke them, in Hebrew and Aramaic written out in Greek letters, and
+then translates them. His Greek shares "my God", "why" and "forsaken" with the Greek of Psalm 22:1. The Greek psalm adds
+"attend to me" and orders the words differently, so the shared words form no phrase long enough for the rules. The link is plain to anyone who reads the
+two verses, and the method misses it.
 
 ### The links nobody measured
 
@@ -403,12 +416,12 @@ parallel is a single short line.
 ## What readers connect
 
 Alongside the derived links, the page shows traditional cross-references, ranked by how many people
-voted for them on OpenBible.info. Of 2,795 verses with such a cross-reference, 2,385 have no derived
-link at all.
+voted for them on OpenBible.info. The page shows only the best supported of these, on 2,795 verses, and 2,386 of those have no derived
+link. Some 433 of them point only from one New Testament book to another, which the derived links never compare.
 
-The most-voted ones are revealing. The top of the list joins Romans 8:29 to Ephesians 1:5 (1,268
+The most-voted ones are revealing. Near the top of the list are Romans 8:29 to Ephesians 1:5 (1,268
 votes), Isaiah 44:3 to Joel 2:28, Philippians 4:13 to Isaiah 41:10, and John 3:16 to Romans 5:8.
-They are well-loved verses joined to other well-loved verses on the same theme. None of them shares a
+They are well-loved verses joined to other well-loved verses on the same theme, and a few share a word, such as "predestined". None of them shares a
 quoted phrase. Readers connect Scripture by what it promises, and the word-matching method connects it
 by what it repeats. Both are real, and they answer different questions. The traditional list is the
 better guide to a theme; the derived links are the better guide to what a writer was actually
@@ -423,24 +436,24 @@ cross-references out by the date each book was written.
 **God speaks one word through many writers.** "Long ago, at many times and in many ways, God spoke
 to our fathers by the prophets" (Hebrews 1:1, ESV). The 2,054 links inside the Old Testament show that
 word handed on: Kings into Chronicles, Kings into Isaiah and Jeremiah, the tabernacle commanded and
-then built in the same words, Cyrus's decree closing one book and opening the next. This shows that
-God preserves His word across centuries and writers, and you can read it trusting that its parts
+then built in the same words, Cyrus's decree closing one book and opening the next. This is
+what Isaiah said would be true: "the word of our God will stand forever" (Isaiah 40:8, ESV). You can read it trusting that its parts
 belong together.
 
-**The Scriptures are about His Son and His people.** The verses quoted most are Psalm 110:1, the Son
-seated at the Father's right hand, and Leviticus 19:18, the love He commands. The chapter reached
-most is the new covenant of Jeremiah 31. The book that quotes most densely, Hebrews, uses them to show
+**The Scriptures are about His Son and His people.** Among the verses quoted most are Psalm 110:1, the Son
+seated at the Father's right hand, and Leviticus 19:18, the love He commands. The new covenant of Jeremiah 31 is quoted
+at the greatest length. The book that quotes most densely, Hebrews, uses them to show
 Jesus as the King and Priest the Scriptures promised. Jesus Himself opened the Scriptures this way on
 the road to Emmaus (Luke 24:27). The links make visible, in numbers, the shape He gave them.
 
 **God's word is not bound to one language.** Most of the New Testament's quotations follow the Greek
 Septuagint, a translation, and the apostles used it to preach Christ to people who read Greek. Others
-render the Hebrew afresh, as Paul did with "Death is swallowed up in victory." God spoke His word in
+follow the Hebrew, as Paul did with "Death is swallowed up in victory." God spoke His word in
 Hebrew and was content for it to be heard in Greek. So you may read your Bible in your own language
 and know that you hold His word.
 
-**What the wording cannot show, God still fulfils.** The cry from the cross and the Son of Man coming
-on the clouds in Matthew's paraphrase leave little or no trace in shared words. Their connections are
+**What the wording cannot show, God still fulfils.** The cry from the cross shares three words with
+the Greek psalm, and no rule could see it. Its connection, like the Son of Man coming on the clouds, is
 carried by history and fulfilment: the psalm prayed on the cross, the claim the high priest understood
 at once. A method can count words. Seeing that the One the Scriptures promised has come is the work of
 the Holy Spirit opening the eyes of the reader, and you can ask Him for it.
@@ -456,7 +469,7 @@ the Holy Spirit opening the eyes of the reader, and you can ask Him for it.
    1:13. What does each writer use the verse to say about Jesus?
 4. **The hard part.** One Greek text of Psalm 14 contains lines Paul quotes in Romans 3. How should
    a reader handle a verse whose wording differs between the Hebrew and the Greek?
-5. **Be transformed.** "You shall love your neighbor as yourself" is quoted in more New Testament
+5. **Be transformed.** "You shall love your neighbor as yourself" is linked from more New Testament
    books than any other Old Testament verse (Leviticus 19:18). Who is the neighbour you find hardest to
    love this week, and what would loving them as yourself look like?
 

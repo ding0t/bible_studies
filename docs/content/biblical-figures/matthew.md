@@ -5,9 +5,9 @@ description: "The tax collector who left the booth mid-shift, threw a party for 
 tags: ["apostles", "person/matthew", "discipleship", "repentance", "matthew"]
 draft: false
 primary_passage: "Matthew 9:9-13"
-bible_references: ["Mark 2:13-17", "Luke 5:27-32", "Matthew 10:3", "Mark 3:18", "Luke 6:15", "Acts 1:13", "Hosea 6:6"]
+bible_references: ["Mark 2:13-17", "Luke 5:27-32", "Matthew 10:3", "Mark 3:18", "Luke 6:15", "Acts 1:13", "Hosea 6:6", "Luke 5:28", "Luke 18:13"]
 date_created: 2026-08-08
-date_modified: 2026-10-09
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -15,9 +15,11 @@ ai_provider_models:
 
 # Matthew (Levi)
 
-Of all the Twelve, Matthew had the most to lose by following Jesus and the least chance of getting
-it back. A fisherman can return to his boat. A tax collector who walks away from his booth has
-handed his franchise to someone else permanently.
+Matthew was sitting at his work when Jesus called him. "And leaving everything, he rose and followed him" (Luke 5:28, ESV). A fisherman could go back to his
+boat. A tax collector who walked away from his booth had left it to someone else.
+
+**In one sentence:** Jesus called a despised tax collector from his booth with two words, ate at his table, and said, "I came not to call the righteous, but
+sinners."
 
 ## Key Takeaways
 
@@ -55,7 +57,9 @@ to your table. In Jesus' name. Amen.
 
 **Levi**: <span dir="rtl">לֵוִי</span> (*Lewi*, lay-VEE, H3878), "attached, joined" (Genesis 29:34). Mark
 and Luke call him Levi at his calling (Mark 2:14; Luke 5:27); Matthew's Gospel calls him Matthew in
-the same scene. Both names for one man is unremarkable for the period.
+the same scene. No verse says "Levi is Matthew", and the case is as good as certain. The three Gospels tell one event: the same booth, the same "Follow me", the
+same feast with tax collectors, the same answer about the sick (Matthew 9:9-13; Mark 2:14-17; Luke 5:27-32). Mark and Luke then list Matthew among the Twelve and never
+Levi, and Matthew's list calls him "the tax collector" (Matthew 10:3).
 
 Mark adds a detail: "he saw **Levi the son of Alphaeus** sitting at the tax booth"
 (Mark 2:14). Another apostle is called **James the son of Alphaeus**. Whether they were brothers is
@@ -65,21 +69,22 @@ sit in different groups of four. It is a loose end.
 ## Background
 
 A <span lang="grc">τελώνης</span> (*telōnēs*, G5057, tel-O-nace): a collector of public revenue, working
-the toll station at Capernaum, on the trade road through Galilee. The Roman system farmed out
-collection rights: the collector paid for the franchise and recouped it, plus profit, from whatever
+the toll station at Capernaum, on the trade road through Galilee. Galilee was ruled by Herod Antipas, Rome's client (Luke 3:1), so the tolls at
+Capernaum went to him. Collection rights were sold: the collector paid for the franchise and recouped it, plus profit, from whatever
 he could extract above the required amount. The structure invited extortion and generally received
 it.
 
 The social consequence was total. "Tax collectors and sinners" is a fixed phrase in the Gospels
 because the pairing needed no explanation. A *telōnēs* was regarded as both a thief and a
-collaborator with the occupying power, and was excluded from ordinary religious life.
+collaborator with the rulers Rome had set up, and was despised. In Jesus' parable the tax collector at the temple stands "far off" (Luke 18:13, ESV), and he is the one who
+goes home justified.
 
 That is the man whose name sits at position seven or eight in every list of the Twelve, two to four
-places from Simon the Zealot, whose political movement existed to drive out the empire Matthew worked for.
+places from Simon, a man known for his zeal.
 
 ## What Scripture records
 
-The call is three sentences long in all three Synoptics:
+The call takes one verse or two in each of the three Gospels:
 
 > ✝️ Matthew 9:9 (ESV)
 >
@@ -95,18 +100,15 @@ Matthew never speaks in Scripture. Beyond the call and the feast, he appears onl
 
 ## How he lists himself
 
-Compare the four lists. In Mark and Luke, Matthew is
-named **before** Thomas. In the Gospel of Matthew, he is placed **after** Thomas, and he is the only
-one of the four writers to attach "the tax collector" to the name (Matthew 10:3).
-
-Given that, on the traditional authorship below, this is the author's own list and his own name, moving himself down a place while adding
-the label everyone else left off is at minimum a distinctive editorial choice.
+In all four lists only one man has his old job attached: "Matthew the tax collector" (Matthew 10:3, ESV). Only Matthew's own
+Gospel does it. On the traditional authorship below, he wrote that about himself, and kept the label everyone else left off. His Gospel also puts him after Thomas, where Mark and
+Luke put him before. Acts puts him after Thomas too (Acts 1:13), so the order may mean little. The label is his alone.
 
 ## What tradition says
 
 Traditions about Matthew's later ministry are unusually scattered: Ethiopia, Persia, Parthia, and
-elsewhere appear in different sources, with correspondingly varied accounts of his death. There is
-no early consensus, and little that can be relied on.
+elsewhere appear in different sources, with varied accounts of his death. Eusebius says only that he preached first to the Hebrews, and wrote his Gospel when he was about to
+go to others (*Church History* 3.24.6).
 
 An early and better-attested tradition is literary. **Papias**, bishop of
 Hierapolis in the early second century, is quoted by Eusebius (*Church History* 3.39) as saying

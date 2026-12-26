@@ -18,4 +18,5 @@ draft: false
 - [The Cities of the Plain](../../scripture/cities-of-the-plain.md) — 14:1-10
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 14:22-24
 - [The Names of God](../../god/names-of-god.md) — 14:18-22
+- [The Nephilim: Sons of God and the Giants of Genesis](../../spiritual-beings/nephilim.md) — 14:5
 <!-- commentary-index:auto-end -->

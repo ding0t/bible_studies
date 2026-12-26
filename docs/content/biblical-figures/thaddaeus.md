@@ -5,9 +5,9 @@ description: "The apostle with two names and one recorded question — asked in 
 tags: ["apostles", "person/thaddaeus", "discipleship", "john", "status/investigation"]
 draft: false
 primary_passage: "John 14:22-24"
-bible_references: ["Matthew 10:3", "Mark 3:18", "Luke 6:16", "Acts 1:13", "Jude 1:1"]
+bible_references: ["Matthew 10:3", "Mark 3:18", "Luke 6:16", "Acts 1:13", "Jude 1:1", "Jude 1:17-18"]
 date_created: 2026-08-08
-date_modified: 2026-11-15
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -17,6 +17,9 @@ ai_provider_models:
 
 He appears at position ten or eleven in the lists under two different names, asks one question in the
 whole of Scripture, and vanishes. The question is a good one, and the answer to it is a promise.
+
+**In one sentence:** Thaddaeus asked why Jesus would not show Himself to the world, and Jesus answered that He and the Father would come and make Their home
+with whoever loves Him.
 
 ## Key Takeaways
 
@@ -82,7 +85,7 @@ and it is a disambiguation.
 
 The question comes in the upper room, after Jesus has said that whoever loves Him will be loved by
 His Father and that He will "manifest myself to him" (John 14:21). Thaddaeus catches the word *to
-him*. He has been expecting a Messiah who would be revealed publicly, to everyone, in a way that
+him*. He seems to expect a Messiah who would be revealed publicly, to everyone, in a way that
 settled the matter. Why the restriction?
 
 Jesus reframes the whole expectation. The manifestation is
@@ -93,8 +96,9 @@ to make their home with anyone who loves and obeys.
 
 No, on the most likely reading. The letter of Jude opens "Jude, a servant of Jesus Christ and
 brother of James" (Jude 1:1): *brother* of James. Luke calls this apostle
-<span lang="grc">Ἰούδας Ἰακώβου</span>, literally "Judas of James"; most modern translations supply
-*son*, the KJV supplies *brother*, so this argument rests on a contested reading. The
+<span lang="grc">Ἰούδας Ἰακώβου</span>, literally "Judas of James". Luke shows what he means by that. One verse earlier he writes "James of Alphaeus" in the same way, for
+James the *son* of Alphaeus (Luke 6:15), and when he means a brother he says so: "Andrew his brother" (Luke 6:14, ESV). So this is Judas the *son* of James, and the KJV's "brother" is a
+mistake. The writer of the letter also speaks of "the apostles" as a group he does not belong to: "They said to you" (Jude 1:17-18, ESV). The
 letter is generally attributed to Jude the brother of Jesus, named alongside James in Mark 6:3. The
 similarity of names is the whole basis of the confusion.
 
@@ -109,8 +113,8 @@ described as one of **the seventy**, not one of the Twelve (1.12).
 The editor of the standard English edition says Eusebius
 made the mistake himself: "Thaddeus is seen to be one of the Twelve, apparently identical with Jude
 and Lebbæus... Eusebius here sunders him from the apostles and makes him one of the Seventy,
-committing an error." Eusebius introduces it with <span lang="grc">φασί</span> (*phasi*, "they say"):
-he is passing on oral report, and he is the first known source for it. So the Edessa tradition may
+committing an error." Eusebius reports that Thaddaeus was one of the seventy with <span lang="grc">φασί</span> (*phasi*, "they say"). For the
+letters themselves he claims written records kept at Edessa (1.13.5). So the Edessa tradition may
 not concern this apostle at all.
 
 In Western devotion he became Saint Jude, patron of lost causes, a role with no ancient basis. See [Patristic Sources](../resources/patristic-sources.md) for how these are graded.

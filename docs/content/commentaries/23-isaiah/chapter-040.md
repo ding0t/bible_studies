@@ -20,4 +20,5 @@ draft: false
 - [The Flood and the King Lists: Which Genesis Numbers to Trust](../../chronology/flood-and-the-king-lists.md) — 40:8
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 40:10
 - [The Way](../../jesus/the-way.md) — 40:3
+- [What the Scripture Links Reveal](../../scripture/what-the-links-reveal.md) — 40:8
 <!-- commentary-index:auto-end -->

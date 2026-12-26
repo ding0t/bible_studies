@@ -18,6 +18,7 @@ draft: false
 - [Dreams and Visions: Godly and Otherwise](../../holy-spirit/dreams-and-visions/index.md) — 4:1-3
 - [First Take the Log Out](../../christian-life/first-take-the-log-out.md) — 4:1
 - [Hurt by the Church: Wolves, Weeds and the Good Shepherd](../../christian-life/hurt-by-the-church.md) — 4:1-3
+- [John son of Zebedee](../../biblical-figures/john.md) — 4:8
 - [Know the Truth](../../christian-life/know-the-truth.md) — 4:6
 - [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 4:17-18
 - [The Restrainer](../../last-things/the-restrainer.md) — 4:4

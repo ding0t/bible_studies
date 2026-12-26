@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Matthew 10:1-4; Mark 3:13-19; Luke 6:12-16; Acts 1:13"
 bible_references: ["John 1:35-51", "Matthew 4:18-22", "Luke 5:1-11", "Mark 6:7-13", "Matthew 19:28", "Revelation 21:12-14", "Ephesians 2:20", "Acts 1:15-26", "Matthew 10:5-6", "Mark 14:50", "Luke 22:24", "John 15:16", "John 12:20-22", "Titus 3:5"]
 date_created: 2026-08-08
-date_modified: 2026-11-15
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -45,8 +45,8 @@ is dissolved into the other.
   Both facts stand in the same passage.
 - **He renames people.** Simon becomes Peter, James and John become Sons of Thunder. Renaming is
   what God does to Abram and Jacob; Jesus does it on His own authority, at first meeting (John 1:42).
-- **He chose men who could not have chosen each other.** A tax collector working for Rome and a
-  Zealot sworn against it are two to four names apart in every list.
+- **He chose men who could not have chosen each other.** A tax collector under Rome's client king and a
+  man known for his zeal are two to four names apart in every list.
 
 ### Memory verses
 
@@ -311,7 +311,7 @@ supplies; where a meaning is uncertain, it is marked so.
 | 5 | Philip | <span lang="grc" data-strongs="G5376">Φίλιππος</span> | A Greek name — *philos* + *hippos*, "lover of horses" | Bethsaida, same town as Andrew and Peter |
 | 6 | Bartholomew | <span lang="grc" data-strongs="G918">Βαρθολομαῖος</span> | Aramaic *bar-Talmai*, "son of Talmai" — a patronymic, not a personal name | Traditionally identified with Nathanael of Cana (see below) |
 | 7 | Thomas | <span lang="grc" data-strongs="G2381">Θωμᾶς</span> | Aramaic <span dir="rtl">תְּאוֹמָא</span> (*teʾoma*), "twin"; Greek *Didymus* means the same (John 11:16) | Unrecorded; whose twin is never said |
-| 8 | Matthew | <span lang="grc" data-strongs="G3156">Μαθθαῖος</span> | <span dir="rtl">מַתִּתְיָה</span> (*Mattityah*, H4993), "gift of Yahweh"; also called Levi, "attached" | Tax collector (<span lang="grc" data-strongs="G5057">τελώνης</span>, *telōnēs*) under Rome |
+| 8 | Matthew | <span lang="grc" data-strongs="G3156">Μαθθαῖος</span> | <span dir="rtl">מַתִּתְיָה</span> (*Mattityah*, H4993), "gift of Yahweh"; also called Levi, "attached" | Tax collector (<span lang="grc" data-strongs="G5057">τελώνης</span>, *telōnēs*) under Herod Antipas |
 | 9 | James son of Alphaeus | <span lang="grc">Ἰάκωβος</span> | As above; *Alphaeus* is of uncertain derivation | Nothing recorded beyond the lists |
 | 10 | Thaddaeus / Judas son of James | <span lang="grc" data-strongs="G2280">Θαδδαῖος</span> | **Uncertain.** Strong's declines to derive it | Speaks once (John 14:22) |
 | 11 | Simon the Zealot | <span lang="grc">Καναναῖος</span> / <span lang="grc" data-strongs="G2208">Ζηλωτής</span> | Aramaic <span dir="rtl">קַנְאָן</span> (*qanʾan*), "zealous" — **not** "Canaanite" | Zealot, or of zealot temperament |
@@ -327,12 +327,7 @@ and Strong's itself flags that as an error, noting the word was mistaken for a d
 translates it into Greek for his readers: <span lang="grc">Ζηλωτής</span>, *Zēlōtēs*, "Zealot"
 (Luke 6:15).
 
-The ESV
-renders *Kananaios* as "Zealot" at both Matthew 10:4 and Mark 3:18, silently doing for the modern
-reader what Luke did for his, so an ESV reader sees one consistent man across all four
-lists and never encounters the problem. A KJV reader meets "Simon the Canaanite" in Matthew and
-Mark and "Simon Zelotes" in Luke, and has no way to tell from the English that these are the same
-word. If you are teaching from the KJV, correct it out loud.
+The full story of the word is in [Simon the Zealot](simon-the-zealot.md).
 
 **Bartholomew is probably Nathanael, but Scripture never says so.** The argument runs: *Bar-Talmai*
 is a patronymic ("son of Talmai"), so the man needs a personal name; Bartholomew appears in all
@@ -348,19 +343,18 @@ second name would have been useful because *Judas* had become unusable.
 
 ### A tax collector and a Zealot
 
-**Matthew** collected taxes for the Roman
-occupation; a <span lang="grc">τελώνης</span> was regarded as a collaborator and a thief, which is
+**Matthew** collected tolls at Capernaum under Herod Antipas, Rome's client
+ruler; a <span lang="grc">τελώνης</span> was regarded as a collaborator and a thief, which is
 why the phrase "tax collectors and sinners" needs no explanation in the Gospels. **Simon** was called
-the Zealot, which may mark membership of the movement of armed Jewish nationalism (attested as an
-organised party only from the revolt of AD 66) or a zealous temperament. That movement's programme
-was throwing Rome out, and its extreme wing later took to assassinating collaborators.
+the Zealot. Luke's other uses of the word mean zeal for God and His law (Acts 21:20; 22:3), and membership of the armed Zealot party, attested only from the revolt of AD 66, is possible and
+unproven ([Simon the Zealot](simon-the-zealot.md)).
 
-Under any normal circumstance these two men are enemies. Jesus put them in the same group of twelve
+Under any normal circumstance these two men would have kept apart. Jesus put them in the same group of twelve
 and kept them there for three years.
 
 In Mark and Luke, Matthew is listed *before* Thomas.
 In Matthew's list, he places himself *after* Thomas, and he is the only one of the four writers to
-attach "the tax collector" to his own name.
+attach "the tax collector" to his own name. Acts also puts him after Thomas (Acts 1:13), so the order may mean little; the label is his alone.
 
 ## Sent to Israel first
 

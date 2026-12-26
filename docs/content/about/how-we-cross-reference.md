@@ -5,7 +5,7 @@ description: "Scripture links on this site are derived from the biblical texts t
 tags: ["data", "method/textual-criticism", "cross-references", "septuagint", "transparency"]
 draft: false
 date_created: 2026-09-04
-date_modified: 2026-11-30
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -237,8 +237,8 @@ The rules together find 176 of 477, about three in eight. The hollow squares fal
   closing words in Greek, "credited to him for righteousness", also stand in Psalm 106:31, so the phrase is
   not unique and the formula rule cannot use it.
 - **Quotations that follow the Hebrew in few words**, such as Matthew 2:15 and John 19:37.
-- **What leaves no Greek to match**: the cry from the cross (Matthew 27:46) and Daniel's
-  "abomination of desolation" (Matthew 24:15).
+- **Shared words that form no long phrase**: the cry from the cross (Matthew 27:46), whose Greek orders Psalm 22:1
+  differently, and Daniel's "abomination of desolation" (Matthew 24:15), which follows an older Greek Daniel than the one compared.
 
 <div data-link-chart="key-ot"></div>
 
@@ -259,7 +259,7 @@ the same rows. The five kinds of link, the texts compared, and the current count
 | `quotation-greek` | SBL Greek New Testament | Brenton's 1851 Septuagint | 246 |
 | `allusion-lemma` | MACULA Greek lemmas | Septuagint lemmas | 103 |
 | `quotation-hebrew` | Delitzsch Hebrew New Testament | Westminster Leningrad Codex | 49 |
-| `quotation-crosslang` | MACULA Greek (Strong's numbers) | Westminster Leningrad Codex, through a lexicon learned from the Septuagint | 48 |
+| `quotation-crosslang` | MACULA Greek (Strong's numbers) | Westminster Leningrad Codex, through a lexicon learned from the Septuagint | 59 |
 
 All of these source texts are openly licensed, so anyone can rebuild the table. The
 [source catalogue](about-our-datasets.md) gives each one's licence and origin. The `inner-biblical`
@@ -378,9 +378,9 @@ counting it would turn holes into omissions.
 whole: the most-quoted verse and chapter, the book that quotes most densely, and the well-known
 connections that fall under the threshold or outside the data.
 
-Some connections no word method reaches. Matthew 24:15's "abomination of desolation" shares three or
-four words with Daniel in forms that vary between Daniel's verses. Matthew 27:46 gives Jesus' cry in
-Hebrew and Aramaic written out in Greek letters, so there is no Greek to match. Jude 14-15 quotes 1
+Some connections no word method reaches. Matthew 24:15's "abomination of desolation" follows the
+older Greek Daniel, and the links compare Brenton's, which differs by a word. Matthew 27:46 translates Jesus' cry into Greek that shares
+three words with the Greek of Psalm 22:1 in a different order, too short a phrase for the rules. Jude 14-15 quotes 1
 Enoch, which is not among the texts compared. And no links are computed from one New Testament book
 to another.
 

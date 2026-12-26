@@ -18,5 +18,6 @@ draft: false
 - [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 21:20-25
 - [Jesus and Women](../../jesus/jesus-and-women.md) — 21:9
 - [Philip](../../biblical-figures/philip.md) — 21:8
+- [Simon the Zealot](../../biblical-figures/simon-the-zealot.md) — 21:20
 - [What Languages Declare: Babel and the Arithmetic of Tongues](../../chronology/what-languages-declare.md) — 21:27-31
 <!-- commentary-index:auto-end -->

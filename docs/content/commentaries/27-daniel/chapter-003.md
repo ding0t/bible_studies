@@ -14,5 +14,6 @@ draft: false
 
 - [Faith](../../salvation/faith.md) — 3:17-18
 - [The Image and the Kingdoms: Daniel 2 and 7 Through History](../../last-things/the-image-and-the-kingdoms.md) — 3:1
+- [The Nephilim: Sons of God and the Giants of Genesis](../../spiritual-beings/nephilim.md) — 3:25-28
 - [True Worship](../../christian-life/true-worship.md) — 3:17-18
 <!-- commentary-index:auto-end -->

@@ -1,7 +1,7 @@
 ---
 title: "What Literary Criticism Declares: Many Writers, One Story"
 category: "bible"
-description: "Literary criticism set out to divide the Bible into its sources, and by its own count it found more writers than the church had counted. This study reads Hebrews 1:1-2 and Isaiah 46:10, then measures the Bible as critics describe it: 38 to 44 writers over about eight centuries or more, one connected web of 72,000 cross-references, the same story at both ends, and prophecies written, and surviving in copies, before the events they name."
+description: "Literary criticism set out to divide the Bible into its sources, and by its own count it found more writers than the church had counted. This study reads Hebrews 1:1-2 and Isaiah 46:10, then measures the Bible as critics describe it: 38 to 44 writers over about eight centuries or more, one connected web of 36,000 cross-references, the same story at both ends, and prophecies written, and surviving in copies, before the events they name."
 tags: ["hebrews", "isaiah", "1-peter", "luke", "daniel", "prophecy", "messianic-prophecy", "apologetics", "cross-references", "data", "dead-sea-scrolls", "septuagint", "method/textual-criticism", "method/word-study", "lang/greek", "lang/hebrew"]
 draft: false
 primary_passage: "Hebrews 1:1-2"
@@ -224,7 +224,7 @@ never met another. None had the finished book.
 
 OpenBible.info's cross-references record which verses readers find speak to each other, each with a
 count of the people who endorsed it. Taking only links at least ten people endorsed, there are
-**72,094** between different books.
+**36,047** between different books.
 
 - **Every book is joined to the whole.** The 66 books form one connected web. 1,431 of the 2,145
   possible pairs of books are linked directly; any book reaches any other in 1.33 steps on average.
@@ -238,26 +238,26 @@ The chart draws each of those links as an arc between the dates its two books we
 arcs span a thousand years or more. On the critical view's dates the arcs shorten, and the web
 holds.
 
-[![Two arc diagrams of the 72,094 cross-references ten or more readers endorse, each book placed at the middle of its date range on a line of time from 1500 BC to AD 150. On traditional dates 35% of the links reach back more than 500 years and 8% more than 1,000; on the latest critical dates 31% still reach back more than 500 years. Red arcs span 1,000 years or more, blue 500 to 1,000, grey under 500.](../assets/img/what-literary-criticism-declares/one-web.svg)](../assets/img/what-literary-criticism-declares/one-web.svg)
+[![Two arc diagrams of the 36,047 cross-references ten or more readers endorse, each book placed at the middle of its date range on a line of time from 1500 BC to AD 150. On traditional dates 35% of the links reach back more than 500 years and 8% more than 1,000; on the latest critical dates 31% still reach back more than 500 years. Red arcs span 1,000 years or more, blue 500 to 1,000, grey under 500.](../assets/img/what-literary-criticism-declares/one-web.svg)](../assets/img/what-literary-criticism-declares/one-web.svg)
 
 Cross-references are a reader's judgment. Quotations are a textual fact. The site's derived links
-find 5,407 places where the Greek New Testament shares a quoted run of words with the Greek Old
+find 246 places where the Greek New Testament quotes the Greek Old
 Testament, by the method [What the Scripture Links Reveal](what-the-links-reveal.md) sets out.
 
 | Greek quotations | Traditional dates | Critical dates |
 |---|---|---|
-| Median distance between writing of the two books | 988 years | 633 years |
-| Quotations reaching back more than 500 years | 92% | 88% |
-| Quotations reaching back more than 1,000 years | 45% | 16% |
+| Median distance between writing of the two books | 988 years | 731 years |
+| Quotations reaching back more than 500 years | 99% | 97% |
+| Quotations reaching back more than 1,000 years | 29% | 10% |
 
 A writer who quotes an earlier one chooses to. What this measures is the length of the reach: New
-Testament writers took their words from books written six to ten centuries before them, and found
+Testament writers took their words from books written seven to ten centuries before them, and found
 those books saying what they had seen happen.
 
 ### The two ends meet
 
 The Bible's first three chapters and its last three were written, on any dating, many centuries
-apart. Readers have connected them 50 times on OpenBible, with 614 endorsements between them. The
+apart. Readers have connected them 25 times on OpenBible, with 307 endorsements between them. The
 wording shows why. Comparing the Greek of Genesis 1-3 (the Septuagint) with the Greek of
 Revelation 20-22, these words occur in both, though each is rare in the New Testament:
 
@@ -506,10 +506,10 @@ declared the end from the beginning, and He has never yet failed to do what He s
   introductions; Psalms, Song of Songs and Revelation from its section introductions, with the *CSB
   Ancient Faith Study Bible* for Psalms' date range). A critical date is entered only where the
   source states one. Anonymous books count as one writer each, the choice that gives fewer writers.
-- **Cross-references.** OpenBible.info, 865,898 links, endorsed by at least ten readers for the
-  network figures. Until 2026-11-03 the site's copy had silently dropped Revelation's 35,032 links;
+- **Cross-references.** OpenBible.info, 432,949 links, endorsed by at least ten readers for the
+  network figures. Until 2026-11-03 the site's copy had silently dropped Revelation's 17,516 links;
   the figures here include them.
-- **Quotations.** The site's derived links (`quotation-greek`, 5,407 links): Greek New Testament
+- **Quotations.** The site's derived links (`quotation-greek`, the 246 strong links): Greek New Testament
   against the Septuagint, same words in the same language.
 - **Bookends.** Septuagint lemmas (Open Scriptures) for Genesis 1-3 against MACULA Greek lemmas for
   Revelation 20-22; New Testament counts from MACULA.

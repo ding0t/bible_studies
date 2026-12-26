@@ -1,13 +1,13 @@
 ---
 title: "Simon the Zealot"
 category: "theology"
-description: "The apostle whose only description is a political label — and why 'Simon the Canaanite' in older translations is a mistranslation worth correcting."
+description: "The apostle known by one word, zealot: what it means in Luke's own writing — and why 'Simon the Canaanite' in older translations is a mistranslation worth correcting."
 tags: ["apostles", "person/simon-the-zealot", "discipleship", "method/word-study", "lang/greek", "method/textual-criticism"]
 draft: false
 primary_passage: "Luke 6:15; Matthew 10:4"
-bible_references: ["Mark 3:18", "Acts 1:13", "Matthew 9:9", "Matthew 22:15-22"]
+bible_references: ["Mark 3:18", "Acts 1:13", "Matthew 9:9", "Matthew 22:15-22", "Titus 2:14", "Acts 21:20", "Acts 22:3", "Ephesians 2:14", "Numbers 25:13"]
 date_created: 2026-08-08
-date_modified: 2026-10-22
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -15,9 +15,11 @@ ai_provider_models:
 
 # Simon the Zealot
 
-Everything Scripture tells us about this man is contained in one word attached to his name, and
-that word is the most politically explosive description given to any of the Twelve. He never speaks.
-The label is the story.
+Everything Scripture tells us about this man is contained in one word attached to his name. He was the zealous one. He never speaks, and the word
+is the story.
+
+**In one sentence:** Jesus chose Simon the zealous and Matthew the tax collector for one table, because He came to make a people of His own, "zealous for
+good works".
 
 ## Key Takeaways
 
@@ -25,8 +27,9 @@ The label is the story.
 
 ### Lessons about Jesus
 
-Jesus put a Zealot and a tax collector in the same group of twelve and kept them there. The
-composition of the Twelve was itself a claim about what the kingdom does to enmity.
+Jesus "gave himself for us to redeem us from all lawlessness and to purify for himself a people for his own possession who are zealous for good works" (Titus 2:14, ESV). "Zealous" there is
+Simon's own word, *zēlōtēs*. Jesus takes a man's zeal and gives it a better object. He also makes peace between people: He put Simon and a tax collector in the same twelve and kept them there. This is
+reconciliation, and He bought it with His blood: "he himself is our peace" (Ephesians 2:14, ESV).
 
 ### Memory verse
 
@@ -36,9 +39,8 @@ composition of the Twelve was itself a claim about what the kingdom does to enmi
 
 ### Be transformed
 
-Simon's label marked a commitment about who should rule, whether he held it
-as a party member or by temperament (see below). He was called anyway, and so was the man on the other side. Whatever political division you
-consider disqualifying in a fellow believer, Jesus assembled a group that was worse.
+Peter calls believers to be "zealous for what is good" (1 Peter 3:13, ESV). Ask what you are known to be zealous for. Then think of the believer whose politics you find hardest, and remember
+that Jesus put Simon and Matthew at one table.
 
 ### Prayer
 
@@ -56,7 +58,7 @@ Acts 1:13).
 Matthew and Mark use a different word: <span lang="grc">Καναναῖος</span> (*Kananaios*,
 kah-nah-NAH-yoss, G2581). This is **not** Greek and has nothing to do with Canaan or with Cana. It is
 Aramaic, from <span dir="rtl">קַנְאָן</span> (*qanʾan*), from the root
-<span dir="rtl">קָנָא</span> (*qanaʾ*, H7065), "to be jealous, to be zealous."
+<span dir="rtl">קָנָא</span> (*qanaʾ*, H7065), "to be jealous, to be zealous"; Strong's compares its adjective, H7067, "jealous".
 
 The KJV rendered it "Simon the Canaanite," and Strong's own entry flags this directly as an error,
 noting the word was mistaken for a derivative of <span lang="grc">Χαναάν</span>, "Canaan." The two
@@ -75,23 +77,15 @@ more accurate, and a teacher working from an older version should correct it out
 
 ## Background: what a Zealot was
 
-There is a real historical question about how precisely to read the label.
+**How Luke uses the word.** Luke is the one who writes *zēlōtēs*, and he uses it twice more. The believers in Jerusalem "are all zealous for the law" (Acts 21:20, ESV), and Paul says he was "zealous for
+God" (Acts 22:3, ESV). The other New Testament writers use it the same way, of a person eager for something (1 Corinthians 14:12; Galatians 1:14; Titus 2:14; 1 Peter 3:13). So the text leans toward a
+man known for his zeal for God and His law, in the line of Phinehas, who "was jealous for his God" (Numbers 25:13, ESV).
 
-The **Zealots** as an organised revolutionary party are firmly attested at the time of the Jewish
-revolt against Rome (AD 66-70), decades *after* Simon was called. In Jesus' own ministry the term
-may describe a formal affiliation with an earlier nationalist movement, or it may describe a
-temperament: a man zealous for the law and for Israel's independence, in the tradition of Phinehas
-(Numbers 25:11) and the Maccabees.
+**Was he a member of the Zealot party?** It is possible, and nothing proves it. The **Zealots** as an organised party are firmly attested only at the
+revolt against Rome (AD 66-70), a generation after Simon was called. That movement held that Israel had no king but God, and that Rome should be resisted by force.
 
-Either way, the zealot outlook held that Israel had no king but God,
-that paying tribute to Caesar was a form of apostasy, and that the occupation should be resisted by
-force. Its extreme wing later took to assassinating Jewish collaborators in public places.
-
-**Matthew collected taxes for Rome.** The two men are named two to four places apart in every list.
-
-Then there is the question put to Jesus about whether it is lawful to pay taxes to
-Caesar (Matthew 22:15-22). Both men were likely standing there, though Matthew does not say so. Whatever answer Jesus gave was going to
-land hard on one of them.
+**Beside Matthew.** Either way, a man known for zeal for Israel's God would have had little time for a man who collected tolls for Rome's client king. The two are
+named two to four places apart in every list.
 
 ## What Scripture records
 
@@ -101,15 +95,14 @@ room after the ascension. He says nothing anywhere.
 ## What tradition says
 
 Very little that can be relied on. Later traditions send him to Persia, Egypt, North Africa, and
-(in a persistent British legend with no ancient support) to Britain. He is often paired with
+(in a persistent British legend) to Britain. He is often paired with
 Thaddaeus in martyrdom accounts, largely because they are adjacent in the lists. The sources are
 late and mutually contradictory.
 
 ## Takeaway
 
-Simon's inclusion is an argument made by arrangement. A man committed to
-driving Rome out, and a man who worked for Rome, spent three years in the same group of twelve
-under the same teacher. Neither is recorded as having demanded the other's removal.
+Simon's inclusion is an argument made by arrangement. A man known for his zeal for Israel's God, and a man who had collected taxes under Rome's
+client king, spent three years in the same group of twelve under the same Lord. Neither is recorded as having demanded the other's removal.
 
 ## References
 

@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [Is Christ Divided?](../../christian-life/is-christ-divided.md) — 17:20-21
+- [Judas Iscariot](../../biblical-figures/judas-iscariot.md) — 17:12
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 17:11-24
 - [Know the Truth](../../christian-life/know-the-truth.md) — 17:17
 - [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 17:17-19

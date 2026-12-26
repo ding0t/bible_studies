@@ -33,11 +33,11 @@ draft: false
 - [Chapter 19](chapter-019.md) — 10 study(ies)
 - [Chapter 20](chapter-020.md) — 9 study(ies)
 - [Chapter 21](chapter-021.md) — 14 study(ies)
-- [Chapter 22](chapter-022.md) — 10 study(ies)
+- [Chapter 22](chapter-022.md) — 11 study(ies)
 - [Chapter 23](chapter-023.md) — 18 study(ies)
 - [Chapter 24](chapter-024.md) — 33 study(ies)
 - [Chapter 25](chapter-025.md) — 16 study(ies)
 - [Chapter 26](chapter-026.md) — 24 study(ies)
-- [Chapter 27](chapter-027.md) — 14 study(ies)
+- [Chapter 27](chapter-027.md) — 15 study(ies)
 - [Chapter 28](chapter-028.md) — 17 study(ies)
 <!-- commentary-index:auto-end -->

@@ -5,9 +5,9 @@ description: "The apostle who is introduced three times and is bringing someone 
 tags: ["apostles", "person/andrew", "discipleship", "lang/greek", "john", "mark"]
 draft: false
 primary_passage: "John 1:35-42"
-bible_references: ["Matthew 4:18-20", "Mark 1:16-18", "Mark 13:3", "John 6:8-9", "John 12:20-22", "Acts 1:13"]
+bible_references: ["Matthew 4:18-20", "Mark 1:16-18", "Mark 13:3", "John 6:8-9", "John 12:20-22", "Acts 1:13", "John 12:23-24", "Mark 1:29"]
 date_created: 2026-08-08
-date_modified: 2026-09-27
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -19,15 +19,18 @@ Andrew appears by name only a handful of times, and on almost every occasion he 
 thing: bringing somebody else to Jesus. It is a small enough pattern that it could be coincidence,
 except that it includes the moment the entire apostolic band began.
 
+**In one sentence:** Andrew met the Lamb of God and at once went to fetch his brother, and the Lord he pointed people to answered them with
+His cross.
+
 ## Key Takeaways
 
 *(This section follows the [Key Takeaways](../about/key-takeaways.md) format — see that page for what each part is for.)*
 
 ### Lessons about Jesus
 
-Jesus received the people Andrew brought — a brother, a boy with a packed lunch, a group of
-foreigners — and none of them were screened first. Andrew's instinct that anyone could simply be
-brought turns out to have been correct.
+When some Greeks asked to see Jesus, Andrew and Philip told Him, and He answered with His cross: "unless a grain of wheat falls into
+the earth and dies, it remains alone; but if it dies, it bears much fruit" (John 12:24, ESV). Andrew had first heard Him called "the Lamb of God"
+(John 1:36, ESV). The nations could come because the Lamb would die for them.
 
 ### Memory verse
 
@@ -37,7 +40,7 @@ brought turns out to have been correct.
 
 ### Be transformed
 
-Andrew's whole recorded ministry is introductions. He brought Peter, and Peter preached at Pentecost
+Most of what Scripture records of Andrew is introductions. He brought Peter, and Peter preached at Pentecost
 to three thousand. If your contribution to the kingdom looks like putting other people in front of
 Jesus rather than standing in front of them yourself, you are in well-attested company.
 
@@ -46,7 +49,7 @@ Jesus rather than standing in front of them yourself, you are in well-attested c
 Lord, make us quick to bring people to you and slow to decide in advance whether you will want them.
 Give us Andrew's reflex — that the right response to finding you is to go and fetch somebody.
 
----
+--- In Jesus' name. Amen.
 
 ## The name
 
@@ -67,12 +70,12 @@ the first two disciples Jesus ever had — and the first, on any reading, to go 
 
 ## What Scripture records
 
-Three of Andrew's four named appearances are the same action:
+Three of the four scenes where Andrew acts on his own account show the same thing:
 
 - **He brings his brother.** Having spent one afternoon with Jesus, "he first found his own brother Simon" (John 1:41) and brought him. Peter — who heads every list of the Twelve — is in the group because Andrew went and got him.
-- **He brings the boy with the loaves.** Faced with a crowd of five thousand, it is Andrew who notices and reports: "There is a boy here who has five barley loaves and two fish, but what are they for so many?" (John 6:9). The question is half faith and half arithmetic, and Jesus used what he brought.
-- **He brings the Greeks.** When Gentile worshippers at the feast ask to see Jesus, they approach Philip, and Philip fetches Andrew, and the two of them go together (John 12:20-22).
-- **He asks about the end.** With Peter, James and John, he asks privately about the destruction of the temple (Mark 13:3) — the one occasion where the inner three become four.
+- **He points out the boy with the loaves.** Faced with a crowd of five thousand, it is Andrew who notices and reports: "There is a boy here who has five barley loaves and two fish, but what are they for so many?" (John 6:9). The question is half faith and half arithmetic, and Jesus used what he pointed to.
+- **He brings the Greeks.** When Gentile worshippers at the feast ask to see Jesus, they approach Philip, and Philip fetches Andrew, and the two of them go together (John 12:20-22). John does not say whether the Greeks met Him. He gives Jesus' answer: the grain of wheat that dies and bears much fruit (John 12:23-24).
+- **He asks about the end.** With Peter, James and John, he asks privately about the destruction of the temple (Mark 13:3) — here the inner three become four, as they were in his own house (Mark 1:29).
 
 After Acts 1:13 he disappears from the record entirely.
 
@@ -86,9 +89,9 @@ Eusebius, citing Origen, assigns Andrew the region north of the Black Sea:
 > — Eusebius, *Church History* 3.1, attributing the account to Origen's *Commentary on Genesis*
 
 "Scythia" here means the area north of the Black Sea. Later tradition has Andrew martyred by
-crucifixion at Patras in Achaia, though Schaff's editor notes that his activity in Greece "rests
+crucifixion at Patras in Achaia. An early list, wrongly credited to Hippolytus, says it was "on an olive tree" (*Ante-Nicene Fathers* 5). The editor of Eusebius notes that his activity in Greece "rests
 upon a late tradition." The familiar X-shaped cross — the saltire that became Scotland's flag, Andrew
-being its patron — is **medieval**; the Scottish connection itself "dates back only to the eighth
+being its patron — comes from later art; the Scottish connection itself "dates back only to the eighth
 century." Neither belongs in an account of the first century.
 
 Worth knowing how uncertain this whole field is. The same editor's verdict on apostolic traditions

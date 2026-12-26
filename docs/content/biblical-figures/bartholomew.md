@@ -7,7 +7,7 @@ draft: false
 primary_passage: "John 1:45-51"
 bible_references: ["Matthew 10:3", "Mark 3:18", "Luke 6:14", "Acts 1:13", "John 21:2"]
 date_created: 2026-08-08
-date_modified: 2026-10-09
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -19,6 +19,9 @@ Bartholomew appears in all four lists of the Twelve and does nothing in any of t
 one of the most memorable first conversations with Jesus in the Gospels and appears in no list at
 all. There is a good reason to think these are the same man, and a good reason not to state it as
 fact.
+
+**In one sentence:** Bartholomew is very probably Nathanael, the honest doubter whom Jesus knew before they met, and who answered,
+"Rabbi, you are the Son of God!"
 
 ## Key Takeaways
 
@@ -74,7 +77,7 @@ strands:
 3. **Position.** In Matthew, Mark and Luke, Bartholomew is named immediately after **Philip**; in John it is Philip who finds Nathanael and brings him to Jesus (John 1:45).
 4. **John 21:2** places Nathanael in a small group of named disciples at a resurrection appearance: "Simon Peter, Thomas (called the Twin), Nathanael of Cana in Galilee, the sons of Zebedee, and two others of his disciples." The company is apostolic.
 
-Taken together that is a strong inference, and it is the traditional identification. Hold it as very probably true;
+Taken together that is a strong inference. Hold it as very probably true;
 Scripture nowhere asserts it.
 
 ## What Scripture records
@@ -100,10 +103,9 @@ otherwise silent.
 
 ## What tradition says
 
-Traditions place Bartholomew's later ministry variously in Armenia, Mesopotamia, or India, and he is
-commonly said to have been flayed alive, an image that dominates his depiction in Western art. The
-sources are late and mutually inconsistent, and the geographic spread of the claims is itself a
-reason for caution.
+The earliest report is in Eusebius. He says that Pantaenus, a teacher of the late second century, went to "India" and found that Bartholomew
+"had preached to them, and left with them the writing of Matthew in the Hebrew language" (*Church History* 5.10). The editor doubts which land is
+meant. Armenia, Mesopotamia and the story that he was flayed alive come from later sources, which do not agree with one another.
 
 ## Takeaway
 
