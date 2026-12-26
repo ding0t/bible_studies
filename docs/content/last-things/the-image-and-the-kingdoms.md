@@ -9,6 +9,7 @@ bible_references: ["Daniel 2:1-49", "Daniel 3:1", "Daniel 3:17-18", "Daniel 4:17
 date_created: 2026-10-19
 date_modified: 2026-12-26
 ai_provider_models:
+  - anthropic/claude-code
   - anthropic/claude-opus-5.5
 ---
 

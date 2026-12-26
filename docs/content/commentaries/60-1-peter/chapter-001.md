@@ -17,6 +17,7 @@ draft: false
 - [Be Prepared: A Reason for the Hope That Is in You](../../christian-life/be-prepared.md) — 1:1
 - [Foretold Long Ago: Why Fulfilled Prophecy Proves Jesus Is the Christ](../../jesus/foretold-long-ago.md) — 1:10-12
 - [Heaven and Earth Will Pass Away](../../last-things/heaven-and-earth-will-pass-away.md) — 1:24-25
+- [How to Read the Bible](../../scripture/how-to-read-the-bible.md) — 1:10-12
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 1:2
 - [Known Before, Seen After: Which Prophecies of Christ Were Understood, and When](../../jesus/known-before-seen-after.md) — 1:10-12
 - [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 1:14-16

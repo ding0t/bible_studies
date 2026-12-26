@@ -26,4 +26,5 @@ draft: false
 - [The Tribulation: Daniel's Seventieth Week, Year by Year](../../last-things/tribulation.md) — 2:11
 - [The Trumpet Call of God](../../last-things/trumpet.md) — 2:1-11
 - [Weeks: Fifty Days to Pentecost](../../feasts/weeks.md) — 2:28-32
+- [Where Two or Three Are Gathered](../../israel-and-church/where-two-or-three-are-gathered.md) — 2:27
 <!-- commentary-index:auto-end -->

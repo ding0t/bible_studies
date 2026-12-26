@@ -1776,7 +1776,7 @@ def dwellings_across_the_ages():
         f"{bc(am['anchor_13'])} BC and built in the seventh day, the thousand years. The new Jerusalem in the "
         "eighth day, with no temple and no end. Which day each millennium is, is this site's reading.",
     )
-    out += heading("The Dwellings Across the Eight Days", "Every house God filled, or will fill, on one line of time", size=22)
+    out += heading("The Dwellings Across the Eight Days", "The houses of God on one line of time", size=22)
 
     # Lane headers.
     for i, words in enumerate(lanes):

@@ -782,16 +782,16 @@ def end_of_the_ages():
         "The end of the ages",
         "Two timelines. The first is the Jewish two-age frame of 1 Enoch 16:1 and 2 Esdras 7:43: this "
         "age and the age to come, divided by one judgment. The second is the New Testament's: a red span "
-        "marked 'the end of the ages' opens at the cross, where Hebrews 9:26 and 1 Corinthians 10:11 say "
-        "it has already come, and closes at Christ's return after Daniel's seventieth week, the 'close "
+        "marked 'the end of the ages' opens at Christ's first coming and the cross, where Hebrews 9:26 and 1 Corinthians 10:11 say "
+        "it has already come, and closes at Christ's return after Daniel's seventieth week, the 'end "
         "of the age' of Matthew 13:39-43 and 24:3. Between them runs the church age, under Matthew "
         "28:20's promise, 'I am with you all the days, to the end of the age.' A dashed arc rises from "
         "the end of the church age to the clouds, the rapture, placed by inference; a solid arc comes "
         "down at the end of the week, the return. Beyond the return is the age to come: the thousand "
         "years, dashed as its first stage by inference, and the new creation. Cards below sort the "
-        "texts by where they fall: at the cross, in the days between, and at His return.",
+        "texts by where they fall: at His first coming, in the days between, and at His return.",
     )
-    out += heading("The End of the Ages", "Opened at the cross, closed at His return")
+    out += heading("The End of the Ages", "Opened at His first coming, closed at His return")
 
     # A. The frame Jesus inherited: one break.
     out.append(text(W / 2, 138, "AS JEWISH TEACHING EXPECTED IT", 13, "middle", "bold", fill=MUTED,
@@ -802,7 +802,7 @@ def end_of_the_ages():
     out.append(f'<rect x="{split}" y="172" width="{W - 40 - split}" height="30" fill="{GOLD_TINT}" stroke="{GOLD_EDGE}"/>')
     out.append(text((split + W - 40) / 2, 192, "THE AGE TO COME", 14, "middle", "bold", spacing="1.5"))
     out.append(f'<path d="M{split} 160 V214" stroke="{RED}" stroke-width="3"/>')
-    out.append(text(split, 154, "Messiah · the judgment", 13, "middle", italic=True, fill=RED))
+    out.append(text(split, 154, "the judgment", 13, "middle", italic=True, fill=RED))
     out.append(text(W / 2, 232, "One line, one break · 1 Enoch 16:1 · 2 Esdras 7:43", 12.5, "middle",
                     italic=True, fill=MUTED))
     out.append(f'<path d="M{W / 2 - 220} 256 H{W / 2 + 220}" stroke="{INK}" stroke-width="0.6"/>')
@@ -822,7 +822,7 @@ def end_of_the_ages():
     out.append(text((xc + xr) / 2 - 40, sy - 10, "THE END OF THE AGES", 14, "middle", "bold", fill=RED,
                     spacing="1.5"))
     out.append(text(xc + 4, sy + 24, "“has come”", 13, italic=True, fill=RED))
-    out.append(text(xr - 4, sy + 24, "“the close of the age”", 13, "end", italic=True, fill=RED, extra=HALO))
+    out.append(text(xr - 4, sy + 24, "“the end of the age”", 13, "end", italic=True, fill=RED, extra=HALO))
 
     # Heaven: the cloud the church is caught up to, and from which He returns.
     out += cloud((xrap + xr) / 2, 482, 140)
@@ -866,13 +866,13 @@ def end_of_the_ages():
     out.append(f'<path d="M{xc} {ay - 8} V{ay + 8} M{xr} {ay - 8} V{ay + 8}" stroke="{BLUE}" stroke-width="2"/>')
     out.append(text((xc + xr) / 2, ay + 24, "“I am with you all the days, to the end of the age”", 13.5,
                     "middle", italic=True, fill=BLUE))
-    out.append(text((xc + xr) / 2, ay + 42, "Matthew 28:20 (lit.) · then “always with the Lord” (1 Thess 4:17)",
+    out.append(text((xc + xr) / 2, ay + 42, "Matthew 28:20 (lit.) · then with Him always (1 Thess 4:17)",
                     12.5, "middle", fill=MUTED))
 
     # Where each text falls.
     cy0 = ay + 78
     cols = [
-        (30, "AT THE CROSS", [
+        (30, "AT HIS FIRST COMING", [
             (["The end of the ages", "has come"], "Heb 9:26 · 1 Cor 10:11", False),
             (["“In these last days”", "God has spoken"], "Heb 1:2", False),
             (["Rescued from the", "present evil age"], "Gal 1:4", False),

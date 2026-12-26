@@ -1,0 +1,21 @@
+# State file for jesus/the-day-no-one-knows.md. Created at its first full review, 2026-12-26; the study was forked from the Olivet Discourse on 2026-09-04.
+slug: the-day-no-one-knows
+status: published
+target_path: docs/content/jesus/the-day-no-one-knows.md
+genre: gospel
+primary_passages: ["Mark 13:32", "Matthew 24:36"]
+thesis: "Jesus says that in His life on earth even He, the Son, did not know the day, because the Father has kept it in His own authority; so you can leave the date with Him and be found at your work."
+word_budget: 4000
+settled:
+  - "The Son did not know the day: the verse says so, and Mark shows Jesus both knowing (2:8; 10:33-34; 13:23) and asking (5:30-32; 9:21; 11:13)."
+  - "One Person, fully God and fully man; the 'how' is left unexplained."
+  - "Acts 1:7 gives the Father's authority and says nothing of the risen Son's knowledge."
+  - "Neither the wedding saying nor the Rosh Hashanah idiom has an ancient source."
+variant: "Matthew 24:36 'nor the Son': printed by SBLGNT, NA28, Westcott-Hort and Tischendorf; omitted by the Byzantine text and the Textus Receptus (KJV, NKJV, WEB, MSB). 'The Father only' stands either way. Undisputed in Mark 13:32."
+sibling_studies: [olivet-discourse, day-is-near, day-is-a-thousand-years, bride-of-christ, trumpets]
+review_2026-12-26:
+  skill: review-bible-study + read-bible-study (subagent), applied by the main session; author to read before publishing. First full review.
+  applied:
+    - "'The verse is not a statement that the Son is ignorant' withdrawn; the page denied what the verse says. Rebuilt from Mark, then Philippians 2:7, then the Father's authority (Mark 10:40; Matthew 20:23; Acts 1:7)."
+    - "Same wording corrected in olivet-discourse.md and day-is-near.md."
+    - "Unsourced quotation 'not categorically proven' cut. m. Rosh Hashanah 2:6 restated. bride-of-christ.md described accurately. Variant moved to its own section. Discussion questions added."

@@ -18,4 +18,5 @@ draft: false
 - [Deliverance and the Edge of Sorcery](../../spiritual-beings/deliverance/deliverance-and-the-edge-of-sorcery.md) — 5:7-9
 - [James son of Zebedee](../../biblical-figures/james-son-of-zebedee.md) — 5:37
 - [John son of Zebedee](../../biblical-figures/john.md) — 5:37
+- [The Day No One Knows](../../jesus/the-day-no-one-knows.md) — 5:30-32
 <!-- commentary-index:auto-end -->

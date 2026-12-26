@@ -9,6 +9,7 @@ bible_references: ["Joshua 10:12-14", "1 Kings 5:1-12", "1 Kings 6:1", "1 Kings 
 date_created: 2026-08-22
 date_modified: 2026-12-26
 ai_provider_models:
+  - anthropic/claude-code
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
   - anthropic/claude-sonnet-5

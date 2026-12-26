@@ -14,6 +14,7 @@ draft: false
 
 - [Idolatry](../../sin/idolatry.md) — 10:14-22 (primary passage)
 - ["I Will Not Drink Again": The Last Supper and the Cups of Passover](../../feasts/last-supper-four-cups.md) — 10:16
+- [As the Snake Was Lifted Up: The Bronze Serpent and the Son of Man](../../jesus/as-the-snake-was-lifted.md) — 10:9-11
 - [Deliverance and the Edge of Sorcery](../../spiritual-beings/deliverance/deliverance-and-the-edge-of-sorcery.md) — 10:20-21
 - [Israel and the Church](../../israel-and-church/israel-and-the-church.md) — 10:18
 - [Sin and Sexual Immorality](../../sin/sexual-immorality.md) — 10:13-14

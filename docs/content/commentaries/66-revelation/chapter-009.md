@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [The Trumpet Call of God](../../last-things/trumpet.md) — 9:1-21 (primary passage)
 - [Idolatry](../../sin/idolatry.md) — 9:20
 - [Repentance](../../salvation/repentance.md) — 9:20-21
 - [Sin and Sorcery](../../sin/sorcery.md) — 9:21

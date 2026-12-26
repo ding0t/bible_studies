@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Exodus 3:13-15"
 bible_references: ["Exodus 3:11-15", "Exodus 6:2-8", "Exodus 33:18-19", "Exodus 34:5-7", "Genesis 14:18-22", "Genesis 15:2", "Genesis 15:7", "Genesis 16:13", "Genesis 17:1-2", "Genesis 22:7-14", "Exodus 15:23-26", "Exodus 17:15", "Judges 6:22-24", "1 Samuel 1:10-11", "Ruth 1:20", "Isaiah 7:14", "Isaiah 9:6", "Isaiah 10:21", "Jeremiah 23:5-6", "Jeremiah 33:16", "Numbers 13:16", "Matthew 1:21-23", "Matthew 27:46", "John 8:58", "John 17:11", "Philippians 2:9-11", "Isaiah 45:23", "Joel 2:32", "Romans 10:13", "Matthew 28:19", "Genesis 4:26", "Isaiah 42:8", "1 Samuel 1:3", "Numbers 21:8-9", "Isaiah 11:10", "John 1:29", "John 3:14", "2 Corinthians 5:21", "1 Corinthians 1:30", "Exodus 17:9-11", "Genesis 49:25", "Numbers 14:17-19", "Genesis 1:1", "Isaiah 6:1", "Judges 6:12"]
 date_created: 2026-10-18
-date_modified: 2026-11-16
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -345,7 +345,7 @@ the word from the pole to the cross.
 Reading the three together as one picture of Christ is this study's own reading. No verse cites
 another, and Jesus names only the serpent (John 3:14). The reading rests on the text. Each *nes* is
 raised where people in danger can see it: over a battle Israel could not win alone, over a camp
-dying of snakebite, and over the nations. Each time, what is lifted up saves those who look to it.
+dying of snakebite, and over the nations. In the camp, everyone who looked at what was lifted up on it lived.
 In Exodus 17 the battle was fought by Joshua (Exodus 17:9), the first man in Scripture to bear the
 name Jesus was later given, while Moses stood on the hill with "the staff of God" (Exodus 17:9, ESV). Israel's banner over that battle was God
 Himself, and the pole God told Moses to raise in the camp foreshadowed His Son lifted up for all to

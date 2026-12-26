@@ -17,6 +17,7 @@ draft: false
 - [A New Heaven and a New Earth](../../last-things/new-heaven-and-new-earth.md) — 2:7
 - [Assurance of Salvation](../../salvation/assurance-of-salvation.md) — 2:1-10
 - [Faith](../../salvation/faith.md) — 2:8-9
+- [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 2:11-16
 - [Idolatry](../../sin/idolatry.md) — 2:1-3
 - [Justified](../../salvation/justified.md) — 2:8-10
 - [Partakers of the Divine Nature](../../christian-life/partakers-of-the-divine-nature.md) — 2:8-10

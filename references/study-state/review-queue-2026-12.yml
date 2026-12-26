@@ -1,0 +1,17 @@
+# Studies with no full review recorded, found 2026-12-26 by checking every published page's state file.
+# The author approved working through them in batches of three. Show each batch before publishing it.
+status: in-progress
+method: >
+  One read-only reviewer per study (review-bible-study and read-bible-study), findings checked by the main
+  session, fixes applied, a dated review_ block in the study's state file, then the author reads and approves.
+batches:
+  - {n: 0, studies: [last-things/trumpet, israel-and-church/hebrew-roots, feasts/feasts], state: "published 2026-12-26"}
+  - {n: 1, studies: [last-things/prophecy-essentials, last-things/end-of-the-age, jesus/as-the-snake-was-lifted], state: "published 2026-12-26"}
+  - {n: 2, studies: [scripture/verses-often-misquoted, last-things/ezekiels-temple, israel-and-church/where-two-or-three-are-gathered], state: "published 2026-12-26"}
+  - {n: 3, studies: [holy-spirit/dreams-and-visions/index, scripture/how-to-read-the-bible, jesus/the-day-no-one-knows], state: "published 2026-12-26"}
+  - {n: 4, studies: [scripture/verses-quoted-well, jesus/the-heavenly-pattern/almond, scripture/cities-of-the-plain], state: queued}
+  - {n: 5, studies: [scripture/what-literary-criticism-declares, scripture/archaeological-sites, feasts/zadok-calendar], state: queued}
+partly_reviewed:
+  - "Ten short apostle pages: reviewed together 2026-08-08; backlog 0.8 lists them for a closer look."
+  - "scripture/what-the-links-reveal: figures checked 2026-10-20, argument not."
+  - "spiritual-beings/nephilim: marked done 2026-08-04 with no note of what was checked."

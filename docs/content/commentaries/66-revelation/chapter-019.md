@@ -23,6 +23,7 @@ draft: false
 - [Jesus and Women](../../jesus/jesus-and-women.md) — 19:7-8
 - [Melchizedek in Second Temple Judaism](../../scripture/melchizedek-in-second-temple-judaism.md) — 19:11-16
 - [Psalms, Hymns and Spiritual Songs](../../christian-life/psalms-hymns-and-spiritual-songs.md) — 19:1-8
+- [The Appointed Times](../../feasts/feasts.md) — 19:7-11
 - [The Bright Morning Star: How Scripture Uses 'Star'](../../jesus/the-bright-morning-star.md) — 19:15
 - [The Cups Jesus Drank](../../jesus/the-cups-jesus-drank.md) — 19:9
 - [The Harlot and the Bride](../../last-things/the-harlot-and-the-bride.md) — 19:1-9
@@ -34,7 +35,6 @@ draft: false
 - [The Rapture of the Church](../../last-things/rapture.md) — 19:11-16
 - [The Thousand Years: What the Saints Do When Christ Reigns](../../last-things/the-thousand-years.md) — 19:11-21
 - [The Tribulation: Daniel's Seventieth Week, Year by Year](../../last-things/tribulation.md) — 19:7-16
-- [The Trumpet Call of God](../../last-things/trumpet.md) — 19:11-16
 - [True Worship](../../christian-life/true-worship.md) — 19:10
 - [Your Kingdom Come: The Kingdom Already Here and Not Yet Complete](../../last-things/your-kingdom-come.md) — 19:11-16
 <!-- commentary-index:auto-end -->

@@ -17,6 +17,7 @@ draft: false
 - [Bread of Life: The Feeding of the 5,000 and the 4,000](../../jesus/bread-of-life-feeding-the-multitudes.md) — 4:1-4
 - [Fasting](../../christian-life/fasting.md) — 4:1-4
 - [Forgive Us Our Debts](../../christian-life/forgiveness.md) — 4:20
+- [How to Read the Bible](../../scripture/how-to-read-the-bible.md) — 4:1-11
 - [Immediately After: Daniel's Seventieth Week and the Olivet Discourse](../../last-things/immediately-after.md) — 4:20
 - [Is Christ Divided?](../../christian-life/is-christ-divided.md) — 4:21
 - [Prayer: Communion with God](../../christian-life/prayer-as-communion.md) — 4:4
@@ -26,6 +27,7 @@ draft: false
 - [Tabernacles: God Dwelling with His People](../../feasts/tabernacles.md) — 4:14-16
 - [Take Up Your Cross](../../christian-life/take-up-your-cross.md) — 4:8-10
 - [Teaching the Lord's Prayer at Home](../../christian-life/teaching-the-lords-prayer-at-home.md) — 4:1-11
+- [The Day No One Knows](../../jesus/the-day-no-one-knows.md) — 4:2
 - [The Lord's Prayer: What Jesus Taught Us About How to Pray](../../christian-life/lords-prayer.md) — 4:1-4
 - [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 4:18-22
 - [The Twelve: Disciples and Apostles](../../biblical-figures/twelve-apostles.md) — 4:18-22

@@ -471,9 +471,8 @@ That sentence raises a real question about Christ's own knowledge, worked throug
 Knows](../jesus/the-day-no-one-knows.md): the textual variant, the two natures, and the popular claim
 that Jesus was quoting a Jewish wedding idiom.
 
-The short of it is that the verse is about **whose the date is**, not about what the Son is capable of
-knowing. Asked about the time again after the resurrection (Acts 1:6), when no question of incarnational
-limitation is in view, He answered the same way and named the reason: "it is not for you to know times
+The short of it is that in His life on earth the Son did not know the day, and that the date is **the Father's**.
+Asked about the time again after the resurrection (Acts 1:6), He named the reason: "it is not for you to know times
 or seasons that the Father has fixed by his own authority" (Acts 1:7, ESV). This is the sovereignty
 of God over history: the Father has fixed the day and kept it for Himself, so you can leave it with
 Him and give your attention to what He has given you to do.

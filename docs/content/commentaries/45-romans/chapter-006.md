@@ -15,6 +15,7 @@ draft: false
 - [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 6:1-22 (primary passage)
 - ["I Will Not Drink Again": The Last Supper and the Cups of Passover](../../feasts/last-supper-four-cups.md) — 6:18
 - [Grace](../../salvation/grace.md) — 6:1-2
+- [How to Read the Bible](../../scripture/how-to-read-the-bible.md) — 6:14
 - [Jesus, Priest in the Order of Melchizedek](../../jesus/melchizedek-priesthood.md) — 6:10
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 6:1-2
 - [The Bride of Christ](../../israel-and-church/bride-of-christ.md) — 6:9

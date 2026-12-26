@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Genesis 1:1; John 3:16; Hebrews 11:1"
 bible_references: ["Genesis 1:1-3", "John 1:1-3", "Psalm 33:6", "Hebrews 11:3", "Revelation 4:11", "John 3:14-19", "John 1:14", "John 1:18", "1 John 4:9-10", "Romans 5:8", "Hebrews 10:35-39", "Hebrews 11:1-6", "Hebrews 11:39-40", "Hebrews 12:2", "Hebrews 1:3", "Hebrews 3:14", "Hebrews 10:38", "Habakkuk 2:4", "Hebrews 11:40", "John 1:10", "Exodus 34:6-7", "Numbers 21:8-9"]
 date_created: 2026-10-01
-date_modified: 2026-11-15
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -149,7 +149,8 @@ of the gospel in the entire Bible."
 **The words.**
 
 - Οὕτως (*houtōs*, G3779, "thus, in this way"). The ESV's "so" can be read as degree ("so much") or
-  as manner ("in this way"). Translators divide too: the CSB and LSB footnote "in this way", and the NLT footnotes "so much".
+  as manner ("in this way"). Translators divide too: the CSB and NLT print the manner reading and
+  footnote "so much"; the ESV and LSB print "so", and the LSB footnotes "in this way".
   The *NIV Biblical Theology Study Bible* holds both, "In this way," emphasizing "the intensity of
   God's love." The manner reading ties verse 16 to
   the serpent of verse 14: God loved the world in this way, by lifting up His Son. The degree reading

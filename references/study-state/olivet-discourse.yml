@@ -780,3 +780,5 @@ evidence:
   - {id: josephus-war-7-3, what: "'laid even with the ground' is War 7.3, of the rest of the wall", tool: web, args: {url: "https://lexundria.com/j_bj/7.3/wst"}, expect_contains: "so thoroughly laid even with the ground", checked: 2026-12-20}
   - {id: josephus-war-4-433, what: "Jordan in flood is War 4.433", tool: web, args: {url: "https://lexundria.com/j_bj/4.433/wst"}, expect_contains: "augmented lately by rains", checked: 2026-12-20}
   - {id: josephus-war-4-435, what: "the slaughter at the Jordan is War 4.435", tool: web, args: {url: "https://lexundria.com/j_bj/4.435/wst"}, expect_contains: "fifteen thousand of them were slain", checked: 2026-12-20}
+
+jewish_wedding_claim_note_2026-12-26: "The Day No One Knows no longer says the claim's conclusion is right: 'disclaiming nothing' is wrong, since Mark 13:32 says the Son did not know. Only 'the Father sets the day' stands (Acts 1:7). The study's own short summary was changed to match."

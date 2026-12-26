@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [Ancient Texts and Manuscripts](../../scripture/ancient-texts-manuscripts.md) — 18:31-38
+- [As the Snake Was Lifted Up: The Bronze Serpent and the Son of Man](../../jesus/as-the-snake-was-lifted.md) — 18:32
 - [Know the Truth](../../christian-life/know-the-truth.md) — 18:37-38
 - [Passover: When I See the Blood](../../feasts/passover.md) — 18:28
 - [The Cups Jesus Drank](../../jesus/the-cups-jesus-drank.md) — 18:11

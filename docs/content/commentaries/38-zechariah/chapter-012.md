@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [As the Snake Was Lifted Up: The Bronze Serpent and the Son of Man](../../jesus/as-the-snake-was-lifted.md) — 12:10
 - [Foretold Long Ago: Why Fulfilled Prophecy Proves Jesus Is the Christ](../../jesus/foretold-long-ago.md) — 12:10
 - [Israel and the Church](../../israel-and-church/israel-and-the-church.md) — 12:10
 - [Israel's Regathering and Refining](../../israel-and-church/israels-regathering-and-refining.md) — 12:10

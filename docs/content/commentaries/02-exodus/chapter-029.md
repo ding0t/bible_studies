@@ -13,4 +13,5 @@ draft: false
 ## Studies referencing this chapter
 
 - [Justified](../../salvation/justified.md) — 29:38-42
+- [The Appointed Times](../../feasts/feasts.md) — 29:43
 <!-- commentary-index:auto-end -->

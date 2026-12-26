@@ -53,7 +53,7 @@ four slogans that bind believers are burdens He lifts.
 - **Jesus drove out the spirit the disciples could not, with a word** (Mark 9:25). His people are
   "delivered ... from the domain of darkness" (Colossians 1:13, ESV) already.
 - **Jesus became a curse for you.** "Christ redeemed us from the curse of the law by becoming a curse
-  for us" (Galatians 3:13, ESV), so no curse from your family line rests on you.
+  for us" (Galatians 3:13, ESV). If He has borne the curse God's own law pronounces, no lesser one is left to hold you.
 
 ### Memory verses
 
@@ -152,7 +152,7 @@ understanding His word where He placed it. The next section is how.
 ## How to read a quoted verse
 
 Every entry below follows the same shape: the verse (ESV), how it is often used, what it says in
-its paragraph, keywords for both readings, and the full study on this site. The method behind it is
+its paragraph, keywords for both readings, and the full study where the site has one. The method behind it is
 on [How to Read the Bible](how-to-read-the-bible.md): what a text meant to its first readers comes
 before what it means now, and the paragraph is the unit of meaning.
 
@@ -179,7 +179,8 @@ answer the sceptic and win the exchange.
 
 **What it says.** Verse 15 has one imperative, ἁγιάσατε (*hagiasate*, G37), "sanctify", which
 the ESV renders "honor ... as holy." "Prepared" is ἕτοιμοι (*hetoimoi*, G2092, "ready"), an
-adjective with no verb of its own; it describes the believer the command produces. Peter builds the
+adjective with no verb of its own; it describes the believer the command produces. Readiness is still
+required of you, and it takes its force from the command it hangs on. Peter builds the
 sentence from Isaiah 8:12-13. "Have no fear of them, nor be troubled" (1 Peter 3:14, ESV) is
 Isaiah's warning against fearing what the people feared, and where Isaiah went on to the LORD of
 hosts, Peter puts Christ. (The later Byzantine manuscripts read "God" here; the earlier text reads
@@ -216,31 +217,23 @@ or more pray it.
 steps: go to him alone, then take "one or two others", then tell the church. The "two or three
 witnesses" of verse 16 come from Deuteronomy 19:15, the law's rule that one witness is never enough
 to establish a charge. Verse 20's "two or three" picks up those witnesses. The "anything" of verse 19
-is πρᾶγμα (*pragma*, G4229), a matter or case, the word Paul uses for a lawsuit between believers in
-1 Corinthians 6:1. When the church gathers in Jesus' name to deal with a brother's sin, heaven stands
+is πρᾶγμα (*pragma*, G4229), a general word for a matter, and the paragraph says which matter: the
+brother's case. When the church gathers in Jesus' name to deal with a brother's sin, heaven stands
 behind the decision it reaches on earth, and Jesus stands among them as they make it. Paul's
 instruction for a discipline case in Corinth sounds like an echo of the same promise: "When you are assembled in the name of the Lord
 Jesus and my spirit is present, with the power of our Lord Jesus" (1 Corinthians 5:4, ESV). The
 *ESV Study Bible* and the *NIV Biblical Theology Study Bible* both read verse 20 in this setting.
 
-**What is contested.** Whether verses 19-20 also state a general promise about prayer. The *NIV
-Cultural Backgrounds Study Bible* allows that "the principle that God answers prayer is broader" and
-still ties the two or three to the witnesses; the *NLT Life Application Study Bible* reads verse 19
-as believers praying together in general. Nobody disputes that Jesus is present when a few believers
-pray: He promised His disciples, "I am with you always, to the end of the age" (Matthew 28:20, ESV).
-The small meeting can rest on that verse. **The verdict:** saying Jesus is with a gathering
-of believers is fair, and rests on Matthew 28:20. Treating "two or three" as the threshold for His
+**The verdict:** saying Jesus is with a gathering of believers is fair, and rests on "I am with you always, to the
+end of the age" (Matthew 28:20, ESV). Treating "two or three" as the threshold for His
 presence, or as a multiplier on prayer, is out of context: Jesus prayed alone and commanded private
-prayer (Matthew 14:23; 6:6).
+prayer (Matthew 14:23; 6:6). Some readers also hear a general promise about prayer in verse 19; the full study weighs it.
 
-**What the slogan loses.** Jesus is speaking the language of God's own presence. A saying in the
-Mishnah, attributed to Rabbi Hananiah ben Teradion in the second century, runs: "if two sit
-together and there are words of Torah [spoken] between them, then the Shekhinah abides among them"
-(m. Avot 3:2, trans. Joshua Kulp). The saying is later than Matthew; it shows how Jewish teachers
-spoke of God's presence. Jesus puts Himself where that saying puts the Shekhinah, the presence of
-God dwelling with His people. That is a claim to deity, made about the work of church discipline. The
+**What the slogan loses.** Jesus is speaking the language of God's own presence: "The LORD your God is in your midst" (Zephaniah 3:17,
+ESV). Later Jewish teachers spoke the same way of the Shekhinah, God's dwelling presence, resting on two who
+sit over words of Torah (m. Avot 3:2). Jesus says, "there am I." That is a claim to deity, made about the work of church discipline. The
 paragraph's aim is "you have gained your brother" (Matthew 18:15), and Peter's question about
-forgiving seventy-seven times follows straight on (Matthew 18:21-22). So when your church has to
+how often to forgive follows straight on, with Jesus' answer, "seventy-seven times" (Matthew 18:21-22, ESV). So when your church has to
 confront sin in love, the Son of God is in the room, and heaven stands behind the outcome.
 
 **Keywords.** As used: small groups, prayer meetings, attendance, presence. In context: church
@@ -293,7 +286,8 @@ body. Paul used the same pair of adjectives in 1 Corinthians 2:14-15, where the 
 "spiritual person" are both flesh and blood and differ in who governs them. The risen Jesus settles
 it: "Touch me, and see. For a spirit does not have flesh and bones as you see that I have" (Luke
 24:39, ESV). And Paul names the agent: "he who raised Christ Jesus from the dead will also give life
-to your mortal bodies through his Spirit who dwells in you" (Romans 8:11, ESV). The Spirit who lives
+to your mortal bodies through his Spirit who dwells in you" (Romans 8:11, ESV). "Flesh and blood cannot inherit the kingdom"
+(1 Corinthians 15:50) speaks of the body as it is now, perishable; the full study takes that verse up. The Spirit who lives
 in you now will raise the body that was buried and fill it with His life.
 
 **Keywords.** As used: immaterial afterlife, disembodied heaven, ghosts. In context: bodily
@@ -322,8 +316,8 @@ picture of Jesus: "he went out, bearing his own cross" (John 19:17, ESV).
 The sentence has three commands, and the follower does all three: deny himself (ἀπαρνέομαι,
 *aparneomai*, G533), take up his cross (αἴρω, *airō*, G142), and follow. Luke adds "daily" (Luke
 9:23). In Luke 14:27 Jesus uses βαστάζω (*bastazō*, G941), "bear": "Whoever does not bear his own
-cross and come after me cannot be my disciple" (ESV). The English phrase "my cross to bear" comes
-from that verse. Its meaning has turned round.
+cross and come after me cannot be my disciple" (ESV). The English phrase "my cross to bear" echoes
+that verse, and its meaning has turned round.
 
 **What the slogan loses.** In the slogan the cross happens to you, and it centres on you: my
 trouble, my patience. In Jesus' saying you pick the cross up because you are following Him, and it
@@ -336,6 +330,8 @@ promise of life.
 
 **Keywords.** As used: hardship, misfortune, suffering, putting up with it. In context:
 discipleship, self-denial, following Jesus, the cross, losing and saving your life, the gospel.
+
+**Full study:** [Take Up Your Cross](../christian-life/take-up-your-cross.md).
 
 ### Exodus 20:7: "Don't take the Lord's name in vain"
 
@@ -350,27 +346,30 @@ discipleship, self-denial, following Jesus, the cross, losing and saving your li
 vain" is <span dir="rtl">לַשָּׁוְא</span> (*lashshav*, H7723): for emptiness, for nothing, for a
 lie. Deuteronomy's Ten Commandments use the same word for a "false" witness (Deuteronomy 5:20).
 Psalm 24:4 puts the two words together for the man who may stand in God's holy place: he "does not
-lift up his soul to what is false and does not swear deceitfully" (ESV). So the commandment is
-about carrying God's name falsely, and its first target was the oath: "You shall not swear by my
-name falsely, and so profane the name of your God" (Leviticus 19:12, ESV). The *ESV Study Bible*
-and the *NIV Biblical Theology Study Bible* both read it first as invoking God to back a lie.
+lift up his soul to what is false and does not swear deceitfully" (ESV). Exodus itself uses the pair for speech: "You shall not spread a false report" (Exodus 23:1, ESV). So the command
+begins with what you say in God's name, and its first target was the oath: "You shall not swear by my
+name falsely, and so profane the name of your God" (Leviticus 19:12, ESV). The Law forbids abusing the Name outright as well
+(Leviticus 24:16).
 
-Israel also carried the name. After the priestly blessing God said, "So shall they put my name upon
+The verb can also mean to carry, as Aaron "shall bear their names before the LORD" (Exodus 28:12, ESV), and Israel carried
+God's name. After the priestly blessing God said, "So shall they put my name upon
 the people of Israel, and I will bless them" (Numbers 6:27, ESV). Prophets who said "Thus says the
 LORD" when He had not spoken were "prophesying lies in my name" (Jeremiah 14:14, ESV).
 
-**What the slogan loses.** The commandment reaches every place you put God's name: a promise made
+**What the slogan loses.** By extension the commandment reaches every place you put God's name: a promise made
 "before God", a "God told me" He never told you, a church that bears His name, and a life lived
 under "the honorable name by which you were called" (James 2:7, ESV). Paul turned Isaiah 52:5 on
 his own people: "The name of God is blasphemed among the Gentiles because of you" (Romans 2:24,
 ESV). Jesus' answer is speech that needs no oath to be believed: "Let what you say be simply 'Yes'
 or 'No'" (Matthew 5:37, ESV). **The verdict:** keeping God's name out of your swearing is right,
-and Paul rules out "corrupting talk" anyway (Ephesians 4:29). Stopping there is out of context. The
-command is to carry His name truthfully, in what you say and how you live, and the LORD "will not
+and Paul rules out "corrupting talk" anyway (Ephesians 4:29). Stopping there makes the command too small. It
+asks you to use His name truthfully in what you say, and to carry it truly in how you live, and the LORD "will not
 hold him guiltless" who carries it emptily.
 
 **Keywords.** As used: swearing, profanity, cursing, blasphemy. In context: oaths, honesty, false
 prophecy, "God told me", bearing the name, Christian witness.
+
+**Full study:** [The Priestly Blessing](../israel-and-church/the-priestly-blessing.md), on the name put on Israel.
 
 ## Burdens added
 
@@ -386,12 +385,12 @@ The burden follows quickly: if the answer has not come, you have not fasted enou
 **What it says.** The KJV reads, "This kind can come forth by nothing, but by prayer and fasting"
 (Mark 9:29, KJV). The ESV, NIV, CSB, NASB and LSB have "prayer" alone, because the critical Greek
 texts (NA28, SBLGNT), which weigh the earliest manuscripts most heavily, end the verse at ἐν
-προσευχῇ ("by prayer"); the Byzantine text and the Textus Receptus add "and fasting". The unfoldingWord ULT records the same split. The story itself names
+προσευχῇ ("by prayer"); the Byzantine text and the Textus Receptus add "and fasting". The story itself names
 the disciples' problem. Jesus called the scene a "faithless generation" (Mark 9:19, ESV), the father
 cried "I believe; help my unbelief!" (Mark 9:24, ESV), and Matthew gives Jesus' answer to the
 disciples plainly: "Because of your little faith" (Matthew 17:20, ESV). Jesus then drove the spirit
-out with a word (Mark 9:25). The lesson is dependence on God, and prayer is what dependence sounds
-like.
+out with a word (Mark 9:25). So "this kind" does teach that some spirits are harder to drive out, and Jesus' answer to that is prayer. The lesson is dependence
+on God, and it stands on either reading of the verse.
 
 Isaiah 58:6, "to loose the bonds of wickedness ... and to break every yoke" (ESV), is often read the
 same way. In context the bonds and yokes are the ones the fasters had fastened on their own workers
@@ -424,7 +423,8 @@ people Jesus healed; the thirteenth is the crowd's argument over whether Jesus
 Himself is one (John 10:21). None describes a disciple. Acts and the letters speak of spiritual conflict often and use other
 vocabulary. When Paul describes his own torment by "a messenger of Satan to harass me" (2 Corinthians
 12:7, ESV), the verb is κολαφίζω (*kolaphizō*, G2852), "to strike with the fist", the word used of the blows
-Jesus took at His trial (Matthew 26:67), blows from outside. A believer's body is "a temple of the Holy Spirit
+Jesus took at His trial (Matthew 26:67), blows from outside. One verse suggests this
+more than it proves it. A believer's body is "a temple of the Holy Spirit
 within you, whom you have from God" (1 Corinthians 6:19, ESV), and God "has delivered us from the
 domain of darkness and transferred us to the kingdom of his beloved Son" (Colossians 1:13, ESV).
 
@@ -464,8 +464,8 @@ fix its meaning.
 
 - **It names whom it means: "those who hate me".** In covenant language, to hate the King is to be
   disloyal to Him (NIV Biblical Theology Study Bible, note on Exodus 20:5). The love in the next verse
-  falls on "those who love me and keep my commandments". The children in view are children who go
-  on hating.
+  falls on "those who love me and keep my commandments". The warning is for a family that goes on
+  hating Him.
 - **It is weighted toward mercy.** Judgment reaches "the thirds and the fourths"; love reaches
   "thousands", which Moses spells out as "to a thousand generations" (Deuteronomy 7:9, ESV).
 - **The Law limits it.** "Fathers shall not be put to death because of their children, nor shall
@@ -473,7 +473,7 @@ fix its meaning.
   (Deuteronomy 24:16, ESV). King Amaziah obeyed it when he spared the sons of his father's murderers
   (2 Kings 14:6).
 
-The oldest Jewish reading says the same. Targum Onkelos, the Aramaic rendering read in the
+An early Jewish reading says the same. Targum Onkelos, the Aramaic rendering read in the
 synagogues and written down by about the third century, has "visiting the sins of the fathers on
 rebellious children ... of those who hate me, when the children go on sinning after their fathers"
 (Exodus 20:5; translated from the Aramaic). When the exiles made a proverb of it, "The fathers have
@@ -493,11 +493,14 @@ Bible). Either way the reach is short and the condition is stated.
 **What the burden costs.** A believer is told that a curse they did nothing to earn sits on them
 until a ministry finds it. Scripture says where the iniquity goes. The LORD is the God
 <span dir="rtl">נֹשֵׂא עָוֺן</span> (*nōśēʾ ʿāwōn*), "forgiving iniquity" (Exodus 34:7, ESV),
-literally "bearing" it. Ezekiel uses the same verb, <span dir="rtl">נָשָׂא</span> (*nāśāʾ*, H5375), for
+literally "bearing" it. That verse goes on to repeat the warning of Exodus 20:5, and Moses prayed the whole of it
+back to God when Israel refused the land (Numbers 14:18). God pardoned, and brought the children in (Numbers 14:20,
+31). Ezekiel uses the same verb, <span dir="rtl">נָשָׂא</span> (*nāśāʾ*, H5375), for
 the son who "shall not suffer for the iniquity of the father" (Ezekiel 18:20, ESV). And "Christ
-redeemed us from the curse of the law by becoming a curse for us" (Galatians 3:13, ESV). If you are
+redeemed us from the curse of the law by becoming a curse for us" (Galatians 3:13, ESV). Paul means the curse God's law pronounces on every lawbreaker
+(Galatians 3:10). If Christ has borne that one, no lesser curse is left to hold you. If you are
 in Christ, you are "a new creation" (2 Corinthians 5:17, ESV). Your family's sins are a history to
-grieve and a pattern to refuse. Christ has borne the curse.
+grieve and a pattern to refuse.
 
 **Keywords.** As used: generational curses, bloodline, family patterns, breaking curses. In context:
 the second commandment, covenant loyalty, each for his own sin, the curse Christ bore.
@@ -522,25 +525,24 @@ wages a talent (ESV Study Bible, note on Matthew 18:24). The same servant then c
 servant over "a hundred denarii" (Matthew 18:28, ESV), about a hundred days' wages (Matthew 20:2).
 
 "Tormentors" is βασανισταῖς, from βασανιστής (*basanistēs*, bah-sah-nis-TAYS, G930), its only use in
-the New Testament. They are the king's jailers, and in Gentile courts jailers tortured a debtor to
-extract payment (NIV Cultural Backgrounds Study Bible, note on Matthew 18:34). They serve the king
+the New Testament. They are the king's jailers, and some Gentile rulers used torture, sometimes to extort money from a
+prisoner's friends (NIV Cultural Backgrounds Study Bible, note on Matthew 18:34). They serve the king
 and carry out his sentence. "Until he should pay all his debt" means never, since the debt could not
 be paid (NIV Biblical Theology Study Bible, note on Matthew 18:34). Jesus states the point Himself:
 "So also my heavenly Father will do to every one of you, if you do not forgive your brother from your
 heart" (Matthew 18:35, ESV). The parable is about the judgment of God on an unforgiving heart.
 
 **What is settled and what is argued.** Settled: the jailers belong to the story, and the sentence
-is final. Argued: whom the servant stands for. One reading takes him as a forgiven believer. The
-other fits "There is therefore now no condemnation for those who are in Christ Jesus" (Romans 8:1,
-ESV): a man who does not forgive "shows that his own heart has not experienced God's forgiveness"
-(ESV Study Bible, note on Matthew 18:35). Neither reading makes the sentence a season of torment that
+is final. Argued: whom the servant stands for. Some take him as a forgiven believer. This page takes him as a man the
+king's mercy never reached inside. Jesus asks for forgiveness "from your heart" (Matthew 18:35), and Matthew has already
+said that the tree is known by its fruit (Matthew 12:33). For those in Christ, "there is therefore now no
+condemnation" (Romans 8:1, ESV). Neither reading makes the sentence a season of torment that
 a session can end.
 
 **What the burden costs.** A believer in pain is told the pain is a demon with a right to be there.
 The parable points to the king instead. He forgave first, out of pity, a debt no one could pay
 (Matthew 18:27). God has done that for you in Christ, "canceling the record of debt that stood
 against us" (Colossians 2:14, ESV). So forgive, "as God in Christ forgave you" (Ephesians 4:32, ESV).
-You forgive because you have been forgiven a debt you could never pay.
 
 **Keywords.** As used: tormentors, unforgiveness, legal right, demonic access. In context: parable,
 the king's mercy, the unpayable debt, forgiving from the heart.
@@ -549,11 +551,10 @@ the king's mercy, the unpayable debt, forgiving from the heart.
 
 ## Discussion questions
 
-1. **Language.** In 1 Peter 3:15 the one command is "sanctify." How does reading "be prepared" as a
-   description, with no command of its own, change what you would do to obey the verse?
-2. **Context.** Matthew 18:20 closes a paragraph about confronting a brother's sin. What does it
+1. **The language.** In 1 Peter 3:15 the one command is "sanctify", and "prepared" hangs on it. How does that order change what you would do to obey the verse?
+2. **The text in its context.** Matthew 18:20 closes a paragraph about confronting a brother's sin. What does it
    mean to you that Jesus attaches His presence to that conversation in particular?
-3. **The text in its context.** Jesus called the crowd to take up the cross straight after Peter
+3. **The road.** Jesus called the crowd to take up the cross straight after Peter
    rebuked Him for foretelling His death (Mark 8:31-34). How does that order change what "my cross
    to bear" should mean?
 4. **Christ.** Three of these verses say something about who Jesus is: the LORD of hosts, God
@@ -561,20 +562,21 @@ the king's mercy, the unpayable debt, forgiving from the heart.
    completely for you?
 5. **The hard part.** Matthew 18:19-20 may also carry a broader promise about prayer. How would you
    hold the discipline setting and the broader promise together without letting one erase the other?
-6. **You.** Is there a burden you have carried because of a verse quoted to you — fasting, a fear of
+6. **Be transformed.** Is there a burden you have carried because of a verse quoted to you — fasting, a fear of
    demons, a curse on your family, or something else? Read its paragraph. What does the text actually ask of you?
 
 ## References & Recommended Reading
 
-- **ESV Study Bible** (Crossway) — ESV verse text throughout; notes on Exodus 20:7, Genesis 3:2-3, Mark 8:34, Matthew 18:16-20, John 8:32
+- **ESV Study Bible** (Crossway) — ESV verse text throughout; notes on Exodus 20:7, Genesis 3:2-3, Mark 8:34, Matthew 18:16-20, 18:24, John 8:32
   and 1 Peter 3:15-17.
-- **NIV Biblical Theology Study Bible** (Zondervan) — notes on Exodus 20:7, Genesis 3:3, Mark 8:34 and Matthew 18:16-20.
-- **NIV Cultural Backgrounds Study Bible** (Zondervan) — notes on Matthew 4:6 and Matthew 18:19-20, including the
-  Mishnah parallel.
+- **NIV Biblical Theology Study Bible** (Zondervan) — notes on Exodus 20:5 and 20:7, Genesis 3:3, Mark 8:34, Matthew 18:16-20 and 18:34.
+- **NIV Cultural Backgrounds Study Bible** (Zondervan) — notes on Exodus 20:5, Matthew 4:6, 18:19-20 (the
+  Mishnah parallel) and 18:34.
+- **Targum Onkelos** — Exodus 20:5, translated from the Aramaic for this page.
 - **NLT Life Application Study Bible** (Tyndale) — note on Matthew 18:19.
 - **Mishnah, Avot 3:2** — trans. Joshua Kulp, *Mishnah Yomit*, via Sefaria (CC-BY).
 - **MACULA Greek (SBLGNT)** and **unfoldingWord ULT/UGNT** — occurrence counts and word alignment.
-- **KJV** — quoted once, for the Mark 9:29 reading.
+- **KJV** — quoted for the Mark 9:29 and Matthew 18:34 wordings.
 
 ### On this site
 

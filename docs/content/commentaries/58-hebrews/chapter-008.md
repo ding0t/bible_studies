@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 8:5
 - [Israel and the Church](../../israel-and-church/israel-and-the-church.md) — 8:8-10
 - [Jesus, Priest in the Order of Melchizedek](../../jesus/melchizedek-priesthood.md) — 8:1-13
 - [The Ark of the Covenant](../../jesus/the-heavenly-pattern/ark.md) — 8:5

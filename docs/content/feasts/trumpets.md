@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Leviticus 23:23-25"
 bible_references: ["Leviticus 23:23-25", "Numbers 29:1-6", "Numbers 10:1-10", "Leviticus 25:9", "Psalm 81:3", "Ezekiel 40:1", "Exodus 2:24", "Exodus 19:16-20", "Exodus 24:12", "Numbers 23:21", "Psalm 47:5-7", "Psalm 89:15", "Proverbs 30:27", "Daniel 12:1-2", "Jude 9", "Isaiah 27:13", "1 Corinthians 15:51-53", "1 Thessalonians 4:16-17", "Revelation 1:10-13", "Revelation 4:1", "Revelation 11:12-15", "Matthew 24:30-31", "Matthew 24:36", "Matthew 24:42-44", "Joel 2:1", "Joel 2:15"]
 date_created: 2025-08-10
-date_modified: 2026-11-15
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -106,7 +106,7 @@ In Jesus' name. Amen.
 ## The day in Israel's calendar
 
 Leviticus 23 sets out Israel's year as one calendar. Passover, Unleavened Bread and Firstfruits fall
-in the first month. Weeks comes fifty days after Firstfruits. Then the seventh month holds three:
+in the first month. Weeks comes on the fiftieth day, counting from Firstfruits. Then the seventh month holds three:
 Trumpets on the first day, the Day of Atonement on the tenth (Leviticus 23:27), and Tabernacles from
 the fifteenth (Leviticus 23:34). Yom Teruah opens that autumn cluster. The ESV Study Bible's note
 on Leviticus 23:23-25 reads its blasts as a call to prepare for "the most sacred month" of the

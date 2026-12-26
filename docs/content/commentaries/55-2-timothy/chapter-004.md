@@ -15,6 +15,7 @@ draft: false
 - [Be Prepared: A Reason for the Hope That Is in You](../../christian-life/be-prepared.md) — 4:16
 - [Christians and Deliverance Ministry](../../spiritual-beings/deliverance/christians-and-deliverance.md) — 4:18
 - [Forgive Us Our Debts](../../christian-life/forgiveness.md) — 4:14-16
+- [How to Read the Bible](../../scripture/how-to-read-the-bible.md) — 4:3
 - [Hurt by the Church: Wolves, Weeds and the Good Shepherd](../../christian-life/hurt-by-the-church.md) — 4:10-17
 - [Run the Race: Come to Me, All Who Are Weary](../../christian-life/run-the-race.md) — 4:10-17
 - [Test the Spirits: Recognising False Teachers and Wolves](../../christian-life/test-the-spirits.md) — 4:3-4

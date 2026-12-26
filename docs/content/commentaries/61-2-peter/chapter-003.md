@@ -18,6 +18,7 @@ draft: false
 - [A Thousand Years in Your Sight](../../last-things/a-thousand-years-in-your-sight.md) — 3:4
 - [Genealogy and Times: From Creation to Christ](../../chronology/genealogy-times.md) — 3:4-9
 - [Heaven and Earth Will Pass Away](../../last-things/heaven-and-earth-will-pass-away.md) — 3:1-14
+- [How to Read the Bible](../../scripture/how-to-read-the-bible.md) — 3:15-17
 - [Immediately After: Daniel's Seventieth Week and the Olivet Discourse](../../last-things/immediately-after.md) — 3:7-13
 - [Partakers of the Divine Nature](../../christian-life/partakers-of-the-divine-nature.md) — 3:18
 - [Repentance](../../salvation/repentance.md) — 3:9

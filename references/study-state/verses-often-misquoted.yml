@@ -147,3 +147,13 @@ evidence:
   - {id: eph-4-32-esv, what: "as God in Christ forgave you", tool: study_verse, args: {book: Eph, chapter: 4, verse: 32, work_id: esv-study-bible}, path: "0.text", expect_contains: "as God in Christ forgave you", checked: 2026-11-27}
   - {id: matt-18-34-kjv, what: "KJV tormentors", tool: bible_verse, args: {book: Matt, chapter: 18, verse: 34, translation: kjv}, path: "text", expect_contains: "delivered him to the tormentors", checked: 2026-11-27}
   - {id: basanistes-count, what: "βασανιστής once in the NT", tool: bible_concordance, args: {strongs: G930}, expect_count: 1, checked: 2026-11-27}
+
+review_2026-12-26:
+  skill: review-bible-study + read-bible-study (subagent), applied by the main session; author to read before publishing. First full review.
+  applied:
+    - "Matthew 18:21-22: Peter asked 'as many as seven times?'; the seventy-seven is Jesus' answer. The torture note says 'some Gentile rulers', not jailers in Gentile courts."
+    - "Exodus 34:7 repeats the warning of 20:5: now said, with Numbers 14:18-20, 31. Galatians 3:10 supplies the step from the law's curse to any lesser one."
+    - "Exodus 20:7: Exodus 23:1 pairs the same verb and noun for speech; 'carry' kept as an extension (Exodus 28:12)."
+    - "1 Peter 3:15: readiness still required, agreeing with be-prepared.md. pragma is a general word. Matthew 18:34: the servant read as one mercy never reached inside (Matthew 12:33; 18:35)."
+    - "Full-study links added for Mark 8:34 and Exodus 20:7. Study-Bible survey at Matthew 18:20 cut; the full study holds it."
+  open: "How common each misuse is has no source; the ten are familiar to the author."

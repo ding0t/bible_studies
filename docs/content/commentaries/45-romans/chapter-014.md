@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [First Take the Log Out](../../christian-life/first-take-the-log-out.md) — 14:4
+- [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 14:5-6
 - [In Humility](../../christian-life/humility.md) — 14:11
 - [Is Christ Divided?](../../christian-life/is-christ-divided.md) — 14:1-6
 - [Partakers of the Divine Nature](../../christian-life/partakers-of-the-divine-nature.md) — 14:17

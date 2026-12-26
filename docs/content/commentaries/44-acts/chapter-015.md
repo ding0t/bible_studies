@@ -12,7 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
-- [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 15:10-11
+- [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 15:1-29
 - [Hurt by the Church: Wolves, Weeds and the Good Shepherd](../../christian-life/hurt-by-the-church.md) — 15:37-39
 - [Israel's Regathering and Refining](../../israel-and-church/israels-regathering-and-refining.md) — 15:14-16
 - [Repentance](../../salvation/repentance.md) — 15:7-9

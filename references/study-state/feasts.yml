@@ -48,3 +48,13 @@ review_2026-10-02:
     - "hebrew-roots.md links feasts.md with the stale title 'Jewish Feasts and Prophecy' (not edited; out of scope)."
     - "review_gaps: Numbers 28-29 (the offerings for each feast, quoted by Lev 23) never cited -- fair for an overview; a lead for the per-feast studies."
 last_updated: "2026-10-02"
+
+review_2026-12-26:
+  skill: review-bible-study + read-bible-study (subagent), applied by the main session; author to read before publishing
+  applied:
+    - "Zechariah 14:16 names Booths alone; Passover and the seventh-month feast in the kingdom are Ezekiel 45:21-25."
+    - "Convocations: Passover and the sheaf have none of their own (Leviticus 23:5, 9-14). Weeks is the fiftieth day, counted inclusively (also firstfruits.md, trumpets.md and the wheel)."
+    - "Firstfruits link is Paul's word, not a stated feast. Tabernacles: keeping prophesied, dwelling an echo. Matthew 24:36 added against date-setting."
+    - "Colossians 2:16 read from 2:14 and the Old Testament list (1 Chronicles 23:31; Hosea 2:11). 'Statute forever' is Israel's (Exodus 12:14)."
+    - "Days of Awe argument restated. Wheel gloss is 'the appointed feasts of the LORD'; Zechariah 12:10 marked inferred."
+  not_applied: "'Every month began at the new moon' left as it stands beside the Zadok calendar page; the author's call."

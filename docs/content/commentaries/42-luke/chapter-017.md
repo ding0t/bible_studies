@@ -22,6 +22,5 @@ draft: false
 - [Taken Before Judgment: Enoch, Noah, Lot and Elijah](../../last-things/taken-before-judgment.md) — 17:26-30
 - [The Cities of the Plain](../../scripture/cities-of-the-plain.md) — 17:28-32
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 17:10
-- [Where Two or Three Are Gathered](../../israel-and-church/where-two-or-three-are-gathered.md) — 17:3
 - [Your Kingdom Come: The Kingdom Already Here and Not Yet Complete](../../last-things/your-kingdom-come.md) — 17:20-21
 <!-- commentary-index:auto-end -->

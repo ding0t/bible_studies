@@ -21,5 +21,6 @@ draft: false
 - [The Mustard Seed and the Leaven: A Small Kingdom That Fills the Whole](../../last-things/the-mustard-seed-and-the-leaven.md) — 12:1
 - [The Parables of the Olivet Discourse](../../last-things/olivet-discourse-parables.md) — 12:35-48
 - [Unleavened Bread: A New Lump](../../feasts/unleavened-bread.md) — 12:1
+- [Where Two or Three Are Gathered](../../israel-and-church/where-two-or-three-are-gathered.md) — 12:52
 - [Your Kingdom Come: The Kingdom Already Here and Not Yet Complete](../../last-things/your-kingdom-come.md) — 12:32
 <!-- commentary-index:auto-end -->

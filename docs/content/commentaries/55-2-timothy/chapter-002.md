@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [How to Read the Bible](../../scripture/how-to-read-the-bible.md) — 2:15 (primary passage)
 - [Faith](../../salvation/faith.md) — 2:13
 - [First Take the Log Out](../../christian-life/first-take-the-log-out.md) — 2:24-26
 - [Repentance](../../salvation/repentance.md) — 2:25

@@ -5,9 +5,9 @@ description: "Matthew 18:20 is often said in church as though Jesus comes, or pr
 tags: ["matthew", "prayer", "worship", "church", "church-discipline", "reconciliation", "dead-sea-scrolls", "mishnah", "method/word-study", "lang/greek", "lang/hebrew"]
 draft: false
 primary_passage: "Matthew 18:15-20"
-bible_references: ["Matthew 18:1-14", "Matthew 18:21-35", "Leviticus 19:17", "Deuteronomy 19:15", "Deuteronomy 17:7", "Matthew 16:18-19", "John 20:23", "Matthew 1:23", "Matthew 28:19-20", "Matthew 9:9-11", "Matthew 10:3", "Matthew 22:34", "Matthew 26:57", "1 Corinthians 5:4-5", "1 Corinthians 5:11", "1 Corinthians 6:1", "1 Corinthians 6:19", "2 Corinthians 2:6-8", "Galatians 6:1", "2 Thessalonians 3:14-15", "1 Timothy 5:19-20", "Luke 17:3", "Matthew 6:6", "Matthew 14:23", "Mark 1:35", "James 5:16-18", "John 14:13-14", "Romans 8:26-27", "Hebrews 7:25", "Hebrews 10:24-25", "Acts 4:24-31", "Acts 12:5", "Romans 13:4", "Matthew 20:2", "Matthew 7:5"]
+bible_references: ["Matthew 18:1-14", "Matthew 18:21-35", "Leviticus 19:17", "Deuteronomy 19:15", "Deuteronomy 17:7", "Matthew 16:18-19", "John 20:23", "Matthew 1:23", "Matthew 28:19-20", "Matthew 9:9-11", "Matthew 10:3", "Matthew 22:34", "Matthew 26:57", "1 Corinthians 5:4-5", "1 Corinthians 5:11", "1 Corinthians 6:1", "1 Corinthians 6:19", "2 Corinthians 2:5-8", "2 Corinthians 1:11", "Matthew 9:10-13", "Matthew 21:31", "Zephaniah 3:17", "Joel 2:27", "Exodus 20:24", "John 14:23", "Romans 8:34", "Luke 12:52", "Galatians 6:1", "2 Thessalonians 3:14-15", "1 Timothy 5:19-20", "Matthew 6:6", "Matthew 14:23", "Mark 1:35", "James 5:16-18", "John 14:13-14", "Romans 8:26-27", "Hebrews 7:25", "Hebrews 10:24-25", "Acts 4:24-31", "Acts 12:5", "Romans 13:4", "Matthew 20:2", "Matthew 7:5"]
 date_created: 2026-10-01
-date_modified: 2026-11-15
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -23,8 +23,7 @@ to deal with him, the Son of God is in the room.
 
 **In one sentence:** Jesus gives His church a way to go after a brother who has sinned — alone, then
 with witnesses, then together — and promises that when it gathers in His name to do it, He, God with
-us, stands among them; so you can confront sin as an act of love. And you can pray alone knowing He
-is with you, because His presence was never waiting for a second person to arrive.
+us, stands among them; so you can confront sin as an act of love, and pray alone knowing He is with you.
 
 > ✝️ Matthew 18:15-20 (ESV)
 >
@@ -48,9 +47,8 @@ what each part is for.)*
 - **Jesus is Immanuel, God with us.** Matthew opens with that name (Matthew 1:23) and closes with "I
   am with you always" (Matthew 28:20). Matthew 18:20 stands between them and says it of the church
   gathered to deal with sin.
-- **Jesus speaks of His presence the way Israel spoke of God's.** Later Jewish teaching said God's
-  Shekhinah rests among those who study His law together, even two, even one (m. Avot 3:2, 3:6).
-  Jesus says, "there am I."
+- **Jesus speaks of His presence the way Israel spoke of God's.** "The LORD your God is in your midst"
+  (Zephaniah 3:17, ESV). Jesus says, "there am I among them."
 - **Jesus is the shepherd who goes after the one.** The paragraph follows the parable of the lost
   sheep (Matthew 18:12-14), and its first aim is "you have gained your brother" (Matthew 18:15).
 - **Jesus prayed alone.** "He went up on the mountain by himself to pray" (Matthew 14:23, ESV). The
@@ -106,20 +104,19 @@ How the verse is used in church, judged against its paragraph:
 
 - **"Jesus is with us as we gather to pray and worship." Fair.** It is true, and it is a reasonable
   thing to say at the start of a meeting. The promise it rests on is Matthew 28:20, "I am with you
-  always", which covers every gathering of His disciples and every disciple alone. Matthew 18:20
+  always", which covers every gathering of His disciples. He promises the same to one: "we will come to him and make
+  our home with him" (John 14:23, ESV). Matthew 18:20
   states something more specific, about the church dealing with a brother's sin.
 - **"Jesus comes once two or three are here." Out of context.** The verse names no threshold for
   Jesus' presence. "Two or three" is the number of witnesses the law required to establish a charge
   (Deuteronomy 19:15), the number verse 16 has just named.
 - **"Prayer is more effective with two or more." Out of context.** Verse 19's "if two of you agree"
   belongs to the same case: the two or three are the witnesses, agreeing about a matter of
-  discipline. Nowhere does Scripture make God's hearing depend on how many are asking. Jesus prayed
-  alone, commanded private prayer, and James holds up one man's prayer as the example of "great
-  power" (James 5:16-17).
+  discipline. Jesus prayed alone and commanded private prayer (Matthew 14:23; 6:6), and
+  James's example of a prayer with "great power" is one man's (James 5:16-17).
 - **"Praying together matters." Fair, on other grounds.** The church prayed together and God
   answered (Acts 4:24-31; 12:5), and believers are told not to neglect meeting (Hebrews 10:24-25).
-  Praying together is commended for what it does among believers: it joins them in one request and
-  encourages them.
+  Scripture commends it for the love it stirs and the thanks it brings to God (2 Corinthians 1:11).
 
 The sections below set out the evidence for each verdict.
 
@@ -184,8 +181,8 @@ sin in general. The steps are the same either way.
 or three witnesses." This is Deuteronomy 19:15: "Only on the evidence of two witnesses or of three
 witnesses shall a charge be established" (ESV). One or two others plus you makes two or three. The
 *ESV Study Bible* and the *NIV Biblical Theology Study Bible* both note that these are witnesses of
-the conversation: they hear what is said and whether the brother listens. They protect him as much
-as they press him, since a charge one person cannot establish goes no further. **This is where "two
+the conversation: they hear what is said and whether the brother listens. The rule Jesus quotes is about establishing a
+charge, so they protect him as much as they press him: a charge one person cannot establish goes no further. **This is where "two
 or three" comes from.** By verse 20 the reader has already met the number once, as witnesses.
 
 ### Step three: the church
@@ -201,14 +198,15 @@ my church" (ESV), a future tense. Jesus is laying down how a church not yet gath
 
 If he will not listen even to the church, "let him be to you as a Gentile and a tax collector." The
 *ESV Study Bible* reads this as exclusion from the fellowship. Paul draws the line at the table:
-"not even to eat with such a one" (1 Corinthians 5:11, ESV). How far that goes is contested. The
-*NIV Biblical Theology Study Bible* holds that removal does not mean no further contact, only losing
-the place reserved for believers. Paul himself says to "warn him as a brother"
-(2 Thessalonians 3:15, ESV). The phrase also says how. The church's earliest tradition names this
-Gospel's author as Matthew, whom Jesus called from the tax booth (Matthew 9:9). This Gospel alone
-lists him as "Matthew the tax collector" (Matthew 10:3, ESV). The *NIV Biblical Theology Study
-Bible* draws the conclusion: Jesus treats tax collectors with compassion and does not treat them as
-disciples until they repent. The removed brother becomes someone to win, the way Jesus won Matthew.
+"not even to eat with such a one" (1 Corinthians 5:11, ESV). Paul limits the rule to one "who
+bears the name of brother", and does not ask believers to avoid sinners outside the church (1 Corinthians 5:9-11, ESV). He adds,
+"warn him as a brother" (2 Thessalonians 3:15, ESV).
+
+The phrase also says how. In Matthew, Gentiles and tax collectors stand outside the community (Matthew 5:46-47; 6:7),
+and Jesus goes to them. He ate with tax collectors, and when He was blamed for it He said, "I came not to call the righteous,
+but sinners" (Matthew 9:10-13, ESV). His enemies called Him their "friend" (Matthew 11:19), and He told the chief priests
+that tax collectors were entering the kingdom ahead of them (Matthew 21:31). This Gospel alone lists its own apostle as
+"Matthew the tax collector" (Matthew 10:3, ESV). The removed brother becomes someone to win, the way Jesus won Matthew.
 
 ## Binding and loosing
 
@@ -222,9 +220,10 @@ The church holds a matter against a person or releases it.
 **How the translations divide.** The verbs are δέω (*deō*, G1210, "bind") and λύω (*lyō*, G3089,
 "loose"), in an unusual form, ἔσται δεδεμένα, a future perfect passive. The LSB footnotes it "Gr
 fut. pft. pass." The NASB and LSB render it "shall have been bound", the CSB "will have been bound",
-and the ESV and NIV "shall/will be bound". Read the first way, the church declares a judgment heaven
-has already made; read the second, heaven ratifies the church's decision. The CSB footnotes the
-second reading, so its translators held both open. Both readings put the church's authority under
+and the ESV and NIV "shall/will be bound". The form describes a
+settled state: what the church binds will stand bound in heaven. It does not say when heaven's decision was made. Luke
+12:52 uses the same form for a household that "will be ... divided", and that division begins "from now on". The NASB, LSB and
+CSB wording brings out heaven's decision coming first, and the CSB footnotes the other rendering. Both readings put the church's authority under
 heaven's, exercised "through the application of his Word" (*ESV Study Bible*, note on
 Matthew 16:19).
 
@@ -235,8 +234,8 @@ Matthew 16:19).
 "If two of you agree on earth about anything they ask, it will be done for them by my Father in
 heaven" (Matthew 18:19, ESV). "Agree" is συμφωνέω (*symphōneō*, G4856), the word Matthew uses again
 for the vineyard owner "agreeing with the laborers for a denarius a day" (Matthew 20:2, ESV). It is
-a settled agreement about terms. "Anything" is πρᾶγμα (*pragma*, G4229), a matter or case; Paul uses
-the same word for a dispute between believers taken to court (1 Corinthians 6:1). Then verse 20
+a settled agreement about terms. "Anything" is περὶ παντὸς πράγματος, "about any matter". πρᾶγμα (*pragma*, G4229) is a general word
+for a matter, and the context supplies which one. Then verse 20
 gives the reason, "For where two or three are gathered in my name."
 
 - **"Gathered"** is συνάγω (*synagō*, G4863), the verb behind *synagogue*. Matthew uses it 24 times,
@@ -245,44 +244,42 @@ gives the reason, "For where two or three are gathered in my name."
   Him (Matthew 26:57, ESV). What makes this gathering different is the next phrase.
 - **"In my name"** is εἰς τὸ ἐμὸν ὄνομα, literally "into my name", the same construction as
   "baptizing them in [into] the name of the Father and of the Son and of the Holy Spirit"
-  (Matthew 28:19, ESV). To gather into His name is to meet as people who belong to Him and act under
+  (Matthew 28:19, ESV). Matthew has used it before of receiving someone "because he is a prophet", literally "into a
+  prophet's name" (Matthew 10:41, ESV). To gather into His name is to meet as people who belong to Him and act under
   His authority.
 
-The *NIV Biblical Theology Study Bible* says directly that the two or three "correspond to the two
-or three witnesses of v. 16." The *ESV Study Bible* reads verse 20 as Jesus present "as they seek
-unity in rendering decisions." The *NIV Cultural Backgrounds Study Bible* passes on a suggestion.
-Under the law "the hand of the witnesses shall be first against him" (Deuteronomy 17:7, ESV). Here
-Jesus has the witnesses pray.
+The *ESV Study Bible*, the *NIV Biblical Theology Study Bible* and the *NIV Cultural Backgrounds Study Bible* all tie the two or
+three to the witnesses of verse 16.
 
-### What is contested
+### What they are asking about
 
-Whether verses 19-20 also carry a general promise about prayer. The *NIV Cultural Backgrounds Study
-Bible* allows that "the principle that God answers prayer is broader," while still tying the two or
-three to the witnesses. The *NLT Life Application Study Bible* reads verse 19 as believers praying
-together in general. The case for the wider reading is "anything" and "ask", which sound like prayer
-language (Matthew 7:7). The case for the narrower is *pragma*, the "two or three" of verse 16, and
-the earth-and-heaven pairing carried over from verse 18. This study reads the promise in the
-discipline setting. Even read widely, the verse promises an answer to agreement; it says nothing
-about two voices being heard where one is not.
+Verse 19 is about prayer: two people ask, and the Father answers. What are they asking about? The paragraph answers. "Again
+I say to you" takes up verse 18, and keeps its pairing of earth and heaven. Verse 16 has just named the "two or three". And
+verse 20 is joined on with "For". They are asking about the brother's case.
+
+Some hear a general promise about prayer as well, because "anything" is wide (the *NLT Life Application Study Bible* reads it so).
+Even read widely, the verse promises an answer to agreement; it says nothing
+about two voices being heard where one is not. And the promise reaches the whole church of verse 17 from below: even the
+smallest number that can establish a charge has Jesus with it.
 
 ### "There am I among them"
 
-Verse 20 is a claim to deity. Two sayings in the Mishnah, from the second century, describe God's
-presence with those who give themselves to His word. Rabbi Hananiah ben Teradion: "if two sit
+Verse 20 is a claim to deity. Israel's Scriptures say of the LORD what Jesus says here of Himself. "The LORD your God is
+in your midst" (Zephaniah 3:17, ESV). "You shall know that I am in the midst of Israel" (Joel 2:27, ESV). And God joined His
+coming to His name: "In every place where I cause my name to be remembered I will come to you and bless you" (Exodus
+20:24, ESV).
+
+Later Jewish teachers spoke the same way. Rabbi Hananiah ben Teradion: "if two sit
 together and there are words of Torah [spoken] between them, then the Shekhinah abides among them"
 (m. Avot 3:2). Rabbi Halafta counts down from ten, the number of a congregation, through five, three
-and two. Then he ends: "How do we know that the same is true even of one?" (m. Avot 3:6; both trans.
-Joshua Kulp). The sayings are later than Matthew and show how Jews spoke of the Shekhinah, God's
-dwelling presence. Even there, the presence does not wait for a number; the rabbis took it down to
-one.
+and two, and ends with one, proving it from that same verse of Exodus (m. Avot 3:6; both trans.
+Joshua Kulp). Even there, the presence does not wait for a number.
 
 Where those teachers say the Shekhinah rests among them, Jesus says, "there am I." The *ESV Study
 Bible* calls the verse an affirmation of omnipresence and therefore of deity. Matthew frames his
 Gospel with that presence. It opens with Immanuel, "which means, God with us" (Matthew 1:23, ESV).
 It closes with "I am with you always, to the end of the age" (Matthew 28:20, ESV). Between them,
-Jesus promises to stand among His church when it gathers in His name to deal with sin. The God who
-was with Israel in the tabernacle is with His church in His Son. He is in the room when a church
-must decide what to do about a brother.
+Jesus promises to stand among His church when it gathers in His name to deal with sin.
 
 ## Praying alone, praying together
 
@@ -306,7 +303,7 @@ Scripture grounds the hearing of prayer in God, never in the size of the group.
   (Hebrews 7:25, ESV).
 
 So a believer praying alone is not alone. The Son is with you always (Matthew 28:20), the Holy
-Spirit lives in you (1 Corinthians 6:19), and Jesus intercedes for you at the Father's right hand.
+Spirit lives in you (1 Corinthians 6:19), and Jesus intercedes for you at the Father's right hand (Romans 8:34).
 Your prayer in your room reaches the same Father as the prayer of a full church, through the same
 Son.
 
@@ -319,28 +316,31 @@ him was made to God by the church" (Acts 12:5, ESV). And believers are told, "le
 stir up one another to love and good works, not neglecting to meet together" (Hebrews 10:24-25,
 ESV). The *ESV Study Bible* notes there that perseverance "is thus also a community endeavor."
 
-That is the reason to pray together: you carry one another's burdens, you agree in one request, and
-you are encouraged to keep going. It is a reason drawn from love for one another. Neither Acts nor
-Hebrews says that the number of people praying moves God further.
+Paul gives a reason for many to pray: "You also must help us by prayer, so that many will give thanks on our behalf for the
+blessing granted us through the prayers of many" (2 Corinthians 1:11, ESV). Many people asking means many people thanking God when He
+answers. And James tells you to "pray for one another" (James 5:16, ESV). So pray together out of love for one another, and
+for the thanks God will receive.
 
 ## Then and now
 
 **What carries over.** The order (privately, then with witnesses, then the church), the standard of
-evidence, and the goal of gaining a brother. The apostles practised it. A church "assembled in the
-name of the Lord Jesus ... with the power of our Lord Jesus" excluded a man for his salvation
-(1 Corinthians 5:4-5, ESV). It was then told to "forgive and comfort him" when he repented
-(2 Corinthians 2:6-8, ESV). Paul commands gentleness (Galatians 6:1). He warns, "Do not regard him
+evidence, and the goal of gaining a brother. The apostles practised it. Paul has a church "assembled in the
+name of the Lord Jesus ... with the power of our Lord Jesus" remove a man, "so that his spirit may be saved"
+(1 Corinthians 5:4-5, ESV). "Assembled" is συνάγω, the verb of Matthew 18:20, with Jesus' name beside it, in a case of
+discipline: the closest thing in the letters to an apostle's own reading of the verse. Later Paul told the same church, of a man it had
+punished, to "forgive and comfort him, or he may be overwhelmed by excessive sorrow" (2 Corinthians 2:7, ESV). Paul commands gentleness (Galatians 6:1). He warns, "Do not regard him
 as an enemy, but warn him as a brother" (2 Thessalonians 3:15, ESV). He applies the two-or-three
 rule to charges against elders (1 Timothy 5:19-20).
 
 **Whom it protects.** Matthew 18:15-17 governs a brother's sin within the church, and it commands
 the one who goes; nothing in it silences the one who was wronged. It is sometimes turned that way: a
 person who has been harmed is told they may not speak until they have confronted the one who harmed
-them alone. Step two already brings others in. The witnesses guard everyone from a charge that rests
+them alone. Paul did not require it: when a grave and public sin was reported to him, he acted on it at once (1 Corinthians
+5:1-5). The witnesses guard everyone from a charge that rests
 on one voice. Paul applies the same rule to elders (1 Timothy 5:19-20), so a leader is neither
 condemned on rumour nor shielded from a charge that stands. Where a wrong is also a crime, the
 governing authority is "God's servant for your good" (Romans 13:4, ESV), and nothing in Matthew 18
-sets that aside.
+sets that aside. [Hurt by the Church](../christian-life/hurt-by-the-church.md#when-the-harm-is-a-crime) takes this further.
 
 **What follows it.** Peter asks how often he must forgive. The chapter ends, "So also my heavenly
 Father will do to every one of you, if you do not forgive your brother from your heart" (Matthew
@@ -378,7 +378,8 @@ Father will do to every one of you, if you do not forgive your brother from your
 ### On this site
 
 - [Verses Often Misquoted](../scripture/verses-often-misquoted.md)
-- [Prayer as Communion](../christian-life/prayer-as-communion.md)
+- [Prayer: Communion with God](../christian-life/prayer-as-communion.md)
+- [Forgive Us Our Debts](../christian-life/forgiveness.md), on Matthew 18:21-35
 - [Israel and the Church](israel-and-the-church.md), on ἐκκλησία and *qahal*
 - [Matthew](../biblical-figures/matthew.md), the tax collector
 - [Humility](../christian-life/humility.md), on Matthew 18:1-4

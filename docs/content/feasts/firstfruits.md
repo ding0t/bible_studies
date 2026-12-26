@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Leviticus 23:9-14"
 bible_references: ["Leviticus 23:9-14", "Leviticus 23:15-16", "Leviticus 23:5-8", "Leviticus 23:43", "Leviticus 7:30", "Joshua 5:10-12", "Numbers 33:3", "Leviticus 23:14", "Exodus 12:14", "1 Corinthians 15:20-23", "Romans 8:23", "Romans 11:16", "James 1:1", "James 1:18", "Revelation 14:4", "Colossians 1:18", "Revelation 1:5", "John 12:24", "John 19:31", "Matthew 28:1", "Ruth 1:22", "Ruth 2:23", "Numbers 28:26", "Exodus 34:22", "Numbers 15:20-21"]
 date_created: 2026-09-07
-date_modified: 2026-11-24
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -132,7 +132,7 @@ barley harvest" to "the end of the barley and wheat harvests." So Firstfruits si
 of the harvest year.
 
 **The name "firstfruits" covers two feasts.** This barley sheaf is one. But Numbers 28:26 calls the
-Feast of **Weeks** — Pentecost, fifty days later — "the day of the firstfruits, when you offer a grain
+Feast of **Weeks** — Pentecost, the fiftieth day — "the day of the firstfruits, when you offer a grain
 offering of new grain to the LORD," and Exodus 34:22 calls that same feast "the firstfruits of wheat
 harvest." Two crops, two dates, one name, and a reader who looks the term up in a concordance will
 find both. This study is about the first of them, the barley sheaf of Leviticus 23:9-14, which is the

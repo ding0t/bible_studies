@@ -75,7 +75,7 @@ the Holy Spirit as peers.
 | **Feasts** | *Appointed times* | 263 | The biblical feasts and calendars: their Old Testament instruction, their observance, and their fulfilment |
 | **Biblical figures** | *(Biography)* | — | Studies of particular people in Scripture — the twelve disciples, the patriarchs, the prophets, the kings |
 | **Teaching** | Homiletics | 251, 252 | Teaching the Bible to others: guidance on preparing to teach, teaching material, and sermon notes |
-| **Blog** | — | — | The author's personal notes and testimony, kept apart from the studies: dream accounts first |
+| **Blog** | — | — | The author's personal notes and testimony, kept apart from the studies |
 | **Learn Hebrew** | — | 492.4 | A course in reading the Hebrew Bible, taken in order: the alphabet and vowels, pronunciation, printable writing sheets and word cards |
 | **Learn Greek** | — | 487 | The Greek alphabet of the New Testament, its pronunciation and uncial script, and printable word cards |
 | **Resources** | — | — | Guides to external material: source catalogues, study aids, and reference tools |

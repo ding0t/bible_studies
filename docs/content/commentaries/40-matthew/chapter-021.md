@@ -25,4 +25,5 @@ draft: false
 - [The Names of Jesus](../../jesus/names-of-jesus.md) — 21:42
 - [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 21:33-41
 - [The Way](../../jesus/the-way.md) — 21:32
+- [Where Two or Three Are Gathered](../../israel-and-church/where-two-or-three-are-gathered.md) — 21:31
 <!-- commentary-index:auto-end -->

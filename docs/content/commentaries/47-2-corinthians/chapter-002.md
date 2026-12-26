@@ -15,5 +15,5 @@ draft: false
 - [Salt, Light and the Aroma of Christ](../../christian-life/salt-light-and-aroma.md) — 2:14-16 (primary passage)
 - [Forgive Us Our Debts](../../christian-life/forgiveness.md) — 2:6-11
 - [Repentance](../../salvation/repentance.md) — 2:7
-- [Where Two or Three Are Gathered](../../israel-and-church/where-two-or-three-are-gathered.md) — 2:6-8
+- [Where Two or Three Are Gathered](../../israel-and-church/where-two-or-three-are-gathered.md) — 2:5-8
 <!-- commentary-index:auto-end -->

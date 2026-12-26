@@ -274,3 +274,13 @@ evidence:
   - {id: num10-esvsb-long-notes, what: "ESVSB: blowing = long notes, alarm = staccato", tool: study_note, args: {book: Num, chapter: 10, verse: 3, work_id: esv-study-bible}, expect_contains: "blowing involves long notes, whereas sounding an alarm is done with staccato blasts", checked: 2026-10-09}
   - {id: mt24-31-nkjvcbsb, what: "CBSB: 'His angels' indicates His deity", tool: study_note, args: {book: Matt, chapter: 24, verse: 31, work_id: nkjv-cultural-backgrounds-study-bible}, expect_contains: "indicates His deity", checked: 2026-10-09}
   - {id: rev8-cbsb-chart, what: "CBSB chart compares plagues, trumpets and bowls (two Revelation cycles)", tool: study_note, args: {book: Rev, chapter: 8, verse: 7, work_id: nkjv-cultural-backgrounds-study-bible}, expect_contains: "Many of the trumpet judgments, like many of the bowls", checked: 2026-10-09}
+
+review_2026-12-26:
+  skill: review-bible-study + read-bible-study (subagent), applied by the main session; author to read before publishing
+  applied:
+    - "New section on 'last' (eschatos): 1 Corinthians 15:8, 26, 45 and 52. It closes the church's waiting and death's hold (15:23, 54); the other side's case (Isaiah 25:8 / 27:13) given."
+    - "Joel's locusts: war-horses, chariots and lions' teeth only (1:6; 2:4-5). Crowns, faces, hair and king are John's. Corrects this file's 2026-08-04 entry."
+    - "Mystery of 1 Corinthians 15:51 is the change of the living, with the dead raised."
+    - "Paul gives no timing: the pretribulational placement marked as inference, linked to rapture.md. Matthew 24:31 grounded in 24:15-20, 23:37 and Deuteronomy 30:4."
+    - "Shofar and silver trumpet overlap (Hosea 5:8; Psalm 98:6). Counter-examples to 'never incidental' (2 Samuel 15:10; Matthew 6:2). Abaddon = Destruction. Numbers 10 notes were swapped."
+    - "Then and now lands on Amos 3:6-7. Questions labelled. primary_passage made parseable. salpinx throughout."

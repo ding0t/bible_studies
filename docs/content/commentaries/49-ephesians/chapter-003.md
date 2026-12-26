@@ -14,7 +14,9 @@ draft: false
 
 - [Prayer: Communion with God](../../christian-life/prayer-as-communion.md) — 3:14-21 (primary passage)
 - [Adopted](../../salvation/adopted.md) — 3:6
+- [Bible Prophecy Essentials](../../last-things/prophecy-essentials.md) — 3:4-6
 - [Grace](../../salvation/grace.md) — 3:2
+- [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 3:4-6
 - [Israel and the Church](../../israel-and-church/israel-and-the-church.md) — 3:1-9
 - [Paul: Apostle to the Gentiles](../../biblical-figures/paul.md) — 3:1-8
 - [Teaching the Lord's Prayer at Home](../../christian-life/teaching-the-lords-prayer-at-home.md) — 3:20-21

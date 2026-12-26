@@ -305,3 +305,14 @@ read_2026-09-26:
     - "Divine pronouns are lowercase throughout the author's prose (him, his, himself for Jesus and the Father), against the capitalisation rule; the new thesis line capitalises."
     - "Discussion question 1 uses 'rather than a stand-alone verse' (virtue-contrast pattern)."
     - "Not verified by this pass; the study's last review should be checked before relying on it."
+
+review_2026-12-26:
+  skill: review-bible-study + read-bible-study (subagent), applied by the main session; author to read before publishing
+  esv_check: "Done; it was left open on 2026-08-15 when study-notes.db was offline. Found 2 Corinthians 5:21 misquoted as 'to be sin for us'."
+  supersedes: "2026-08-15 'every saying before the cross uses hypsoo' (John 2:19, 10:17-18, 12:24 do not) and 'only pisteuo + en' (en auto can go with 'have life', ASV and NIV)."
+  jesus_states: "The lifting up, the 'must', and life for whoever believes (John 3:14-15; 6:40)."
+  study_infers: "The likeness without venom (rests on Romans 8:3), Genesis 3:15 joined to the pole, the ophis chain, nabat from Numbers 21:9 to Zechariah 12:10."
+  applied:
+    - "Added 1 Corinthians 10:9-11, John 6:40, John 12:31-32 and 12:38-41, the two verbs for looking, Wisdom 16:7, Justin Dialogue 94. Uraeus paragraph cut: no primary source."
+    - "Setting is after Hormah (Numbers 21:1-3), so not a generation of unbelief only. Who named Nehushtan left open. Where Jesus' words end noted."
+    - "CSB and NLT print the manner reading at John 3:16: corrected here and in verses-quoted-well.md. names-of-god.md: only Numbers 21 has lookers saved."

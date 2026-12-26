@@ -15,6 +15,7 @@ draft: false
 - [Be Prepared: A Reason for the Hope That Is in You](../../christian-life/be-prepared.md) — 17:10-12
 - [Foretold Long Ago: Why Fulfilled Prophecy Proves Jesus Is the Christ](../../jesus/foretold-long-ago.md) — 17:2-3
 - [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 17:11
+- [How to Read the Bible](../../scripture/how-to-read-the-bible.md) — 17:10-12
 - [Idolatry](../../sin/idolatry.md) — 17:16-29
 - [Known Before, Seen After: Which Prophecies of Christ Were Understood, and When](../../jesus/known-before-seen-after.md) — 17:3
 - [Repentance](../../salvation/repentance.md) — 17:30-31

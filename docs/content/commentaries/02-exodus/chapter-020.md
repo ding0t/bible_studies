@@ -22,5 +22,6 @@ draft: false
 - [Six Days of History](../../last-things/six-days-of-history.md) — 20:11
 - [The King on a Donkey: The Humble Beast from Abraham to the Triumphal Entry](../../jesus/the-king-on-a-donkey.md) — 20:17
 - [True Worship](../../christian-life/true-worship.md) — 20:3-6
+- [Where Two or Three Are Gathered](../../israel-and-church/where-two-or-three-are-gathered.md) — 20:24
 - [Why We Need Saving](../../sin/why-we-need-saving.md) — 20:17
 <!-- commentary-index:auto-end -->

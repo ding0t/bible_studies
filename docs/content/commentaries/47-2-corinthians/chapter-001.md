@@ -21,4 +21,5 @@ draft: false
 - [The Bride of Christ](../../israel-and-church/bride-of-christ.md) — 1:22
 - [The Names of the Holy Spirit](../../holy-spirit/names-of-the-holy-spirit.md) — 1:22
 - [Unleavened Bread: A New Lump](../../feasts/unleavened-bread.md) — 1:12
+- [Where Two or Three Are Gathered](../../israel-and-church/where-two-or-three-are-gathered.md) — 1:11
 <!-- commentary-index:auto-end -->

@@ -156,3 +156,13 @@ read_2026-09-26:
 evidence:
   - {id: 2sam5-2-esv, what: "the shepherd line is the LORD's word as the tribes recall it at Hebron, not Nathan's", tool: study_verse, args: {book: 2Sam, chapter: 5, verse: 2, work_id: esv-study-bible}, expect_contains: "And the LORD said to you, ‘You shall be shepherd of my people Israel", checked: 2026-10-09}
   - {id: mt24-5-esv, what: "many will come and lead many astray", tool: study_verse, args: {book: Matt, chapter: 24, verse: 5, work_id: esv-study-bible}, expect_contains: "they will lead many astray", checked: 2026-10-09}
+
+review_2026-12-26:
+  skill: review-bible-study + read-bible-study (subagent), applied by the main session; author to read before publishing. First full review.
+  applied:
+    - "The withdrawn 'exact week' claim had survived here in five places after the 2026-12-26 correction went live; all now read the spring of AD 33. Also the-king-on-a-donkey.md."
+    - "harpazo: false claim ('only of removals to heaven') replaced with Acts 8:39, 2 Corinthians 12:2-4, Revelation 12:5."
+    - "Isaiah 53 grounded in Acts 8:32-35, 1 Peter 2:24 and Luke 22:37. Psalm 22: David's lament and Christ's (John 19:24; Hebrews 2:12); 5/6HevPs added at 22:16; no New Testament writer quotes 22:16."
+    - "Micah 5:2: 7:14 and the BSB's 'days of eternity' weighed; Matthew's 'by no means least' and Micah 5:4 explained. Luke 21 added as the third Olivet account."
+    - "The gap argued from Daniel 9:26. Misquotations at Matthew 24:5 and 1 Thessalonians 5:9 fixed. Five labelled questions."
+  not_checked: "Payne's book; the date of the Nahal Hever scroll."

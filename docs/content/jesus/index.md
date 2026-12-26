@@ -4,7 +4,7 @@ category: "other"
 description: "God the Son: who Jesus is and what He did, including Old Testament prophecy fulfilled in Him."
 draft: false
 date_created: 2026-08-07
-date_modified: 2026-12-20
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -130,7 +130,7 @@ Old Testament promised Him. It sits between [God the Father](../god/index.md) an
 
     ---
 
-    "Nor the Son" — what Mark 13:32 and Matthew 24:36 do and do not say about Christ's knowledge. The textual variant, the two natures, the Father's prerogative, and whether Jesus was quoting a Jewish wedding idiom.
+    "Nor the Son" — what Mark 13:32 and Matthew 24:36 say about Christ's knowledge. What Mark shows Jesus knowing and asking, one Person fully God and fully man, whose the day is, and whether Jesus was quoting a Jewish wedding idiom.
 
     [:octicons-arrow-right-24: Read](the-day-no-one-knows.md)
 

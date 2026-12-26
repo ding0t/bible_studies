@@ -14,6 +14,7 @@ draft: false
 
 - [Bible Prophecy Essentials](../../last-things/prophecy-essentials.md) — 24:27 (primary passage)
 - [Foretold Long Ago: Why Fulfilled Prophecy Proves Jesus Is the Christ](../../jesus/foretold-long-ago.md) — 24:44 (primary passage)
+- [How to Read the Bible](../../scripture/how-to-read-the-bible.md) — 24:27 (primary passage)
 - [Known Before, Seen After: Which Prophecies of Christ Were Understood, and When](../../jesus/known-before-seen-after.md) — 24:44-46 (primary passage)
 - [What the Scripture Links Reveal](../../scripture/what-the-links-reveal.md) — 24:27 (primary passage)
 - [Forgive Us Our Debts](../../christian-life/forgiveness.md) — 24:47

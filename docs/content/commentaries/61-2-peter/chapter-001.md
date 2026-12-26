@@ -16,6 +16,7 @@ draft: false
 - [Assurance of Salvation](../../salvation/assurance-of-salvation.md) — 1:5-11
 - [Foretold Long Ago: Why Fulfilled Prophecy Proves Jesus Is the Christ](../../jesus/foretold-long-ago.md) — 1:16-21
 - [Heaven and Earth Will Pass Away](../../last-things/heaven-and-earth-will-pass-away.md) — 1:16
+- [How to Read the Bible](../../scripture/how-to-read-the-bible.md) — 1:16-21
 - [Pride](../../sin/pride.md) — 1:4
 - [Take Up Your Cross](../../christian-life/take-up-your-cross.md) — 1:16-18
 - [The Bright Morning Star: How Scripture Uses 'Star'](../../jesus/the-bright-morning-star.md) — 1:16-19

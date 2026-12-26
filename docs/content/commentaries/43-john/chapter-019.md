@@ -16,6 +16,7 @@ draft: false
 - [The Cups Jesus Drank](../../jesus/the-cups-jesus-drank.md) — 19:28-30 (primary passage)
 - ["I Will Not Drink Again": The Last Supper and the Cups of Passover](../../feasts/last-supper-four-cups.md) — 19:28-30
 - [Ancient Texts and Manuscripts](../../scripture/ancient-texts-manuscripts.md) — 19:14
+- [As the Snake Was Lifted Up: The Bronze Serpent and the Son of Man](../../jesus/as-the-snake-was-lifted.md) — 19:37
 - [Bible Prophecy Essentials](../../last-things/prophecy-essentials.md) — 19:23-24
 - [Faith](../../salvation/faith.md) — 19:30
 - [Firstfruits: The Sheaf Waved on the Third Day](../../feasts/firstfruits.md) — 19:31
@@ -26,6 +27,7 @@ draft: false
 - [Known Before, Seen After: Which Prophecies of Christ Were Understood, and When](../../jesus/known-before-seen-after.md) — 19:28
 - [Passover: When I See the Blood](../../feasts/passover.md) — 19:14
 - [The Appointed Times](../../feasts/feasts.md) — 19:36
+- [The Day No One Knows](../../jesus/the-day-no-one-knows.md) — 19:28
 - [The Day of Atonement: Once a Year, Once for All](../../feasts/day-of-atonement.md) — 19:37
 - [Three Days and Three Nights](../../jesus/three-days-and-three-nights.md) — 19:14
 - [Verses Often Misquoted](../../scripture/verses-often-misquoted.md) — 19:17

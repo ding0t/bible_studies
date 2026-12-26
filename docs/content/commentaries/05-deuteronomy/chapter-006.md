@@ -14,6 +14,7 @@ draft: false
 
 - [Teaching the Lord's Prayer at Home](../../christian-life/teaching-the-lords-prayer-at-home.md) — 6:6-7 (primary passage)
 - [Biblical Numerology](../../scripture/numerology.md) — 6:4
+- [How to Read the Bible](../../scripture/how-to-read-the-bible.md) — 6:16
 - [Prayer: Communion with God](../../christian-life/prayer-as-communion.md) — 6:6-7
 - [True Worship](../../christian-life/true-worship.md) — 6:13
 - [Verses Often Misquoted](../../scripture/verses-often-misquoted.md) — 6:13

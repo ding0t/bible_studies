@@ -1,0 +1,23 @@
+# State file for scripture/how-to-read-the-bible.md. Created at its first review, 2026-12-26; no earlier trail exists.
+slug: how-to-read-the-bible
+status: published
+target_path: docs/content/scripture/how-to-read-the-bible.md
+genre: topical
+thesis: "Ask what a passage meant to its first hearers before you ask what it means for you, and let its context and the rest of Scripture decide, so that you hear what God said."
+word_budget: 2800
+word_budget_reason: "A method page many others link to, kept short on purpose."
+link_targets_to_keep: ["#reading-by-genre", "#ask-these-questions-in-order", "#scriptures-own-example-the-temptation"]
+settled:
+  - "2 Peter 1:20 speaks of where prophecy came from: 1:16 (myths), 1:21 (gar) and phero at 1:17, 18 and 21. epilysis occurs only here."
+sibling_studies: [translations, original-language-data, verses-often-misquoted, verses-quoted-well, preparing-to-teach, scribe-trained-for-the-kingdom, study-skills, glossary]
+resources_consulted:
+  - {type: book, title: "How to Read the Bible for All Its Worth, 4th ed.", author: "Fee and Stuart", note: "The two questions, their order, the genre approach and commentaries last are theirs. The eisegesis section, the priority of the author's own usage, and the place given to prophecy and Israel are this site's."}
+review_2026-12-26:
+  skill: review-bible-study + read-bible-study (subagent), applied by the main session; author to read before publishing. First review.
+  applied:
+    - "The page had called 2 Peter 1:20 contested on a study note, breaking the site's own rule. The rule (author's earlier use and context first) is now stated in question 4."
+    - "Corban, the summary of Nehemiah 8, Acts 17 and 2 Timothy 2:15, and the translations pointer corrected. Argument from etymology dropped for exegeomai and orthotomeo."
+    - "Prophecy may exceed its first hearers (Daniel 12:8-9; 1 Peter 1:10-12); parables may have more than one point (Matthew 13:36-43); the Law was given to Israel (Psalm 147:19-20; Romans 6:14); Israel's promises stay Israel's."
+    - "Added: In one sentence, dependence on the Spirit, four practice questions, a prayer, references in frontmatter."
+open_questions:
+  - "Full Key Takeaways section left out as a method page; the author's call."

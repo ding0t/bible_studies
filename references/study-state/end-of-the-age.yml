@@ -143,3 +143,11 @@ evidence:
 # Not replayable through the registry: Old Greek Daniel synteleia 23x (references/open-data/greek-resources/LxxLemmas/DanOG.js,
 # incl. 9:27 x4, 12:4, 12:13 x2); Theodotion 6x (DanTh.js; also lxx-lemmas Dan via bible_concordance).
 last_updated: "2026-10-03"
+
+review_2026-12-26:
+  skill: review-bible-study + read-bible-study (subagent), applied by the main session; author to read before publishing. First review.
+  applied:
+    - "Thesis: the disciples, not Jesus, say 'the end of the age' at Matthew 24:3. Harvest and net come before it (Matthew 13)."
+    - "Daniel's time of the end is still ahead (Daniel 12:1-4); 'opened at the cross' withdrawn. The opening is Christ's first coming with the cross as its decisive act, and joining it to Matthew's close is labelled an inference."
+    - "2 Esdras 7:28-33 has a 400-year reign of Messiah before the judgment. AD 70 view named and answered. eklampo links Matthew 13:43 to Theodotion's Daniel 12:3."
+    - "Chart: 'the end of the age', 'At His first coming', 'the judgment'. Questions labelled."

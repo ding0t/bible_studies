@@ -6,9 +6,9 @@ tags: ["ezekiel", "revelation", "hebrews", "zechariah", "ezra", "haggai", "acts"
 questions: ["Has Ezekiel's temple been built?", "Why does Ezekiel's temple have sacrifices after the cross?", "Who is the prince in Ezekiel 44-48?"]
 draft: false
 primary_passage: "Ezekiel 40:1-48:35"
-bible_references: ["Ezekiel 8:1-11:25", "Ezekiel 16:62-63", "Ezekiel 20:40-41", "Ezekiel 34:11-24", "Ezekiel 36:22-28", "Ezekiel 37:22-28", "Ezekiel 39:28-29", "Zechariah 6:12-13", "Zechariah 14:4-9", "Zechariah 14:16", "Haggai 2:3-9", "Ezra 3:12", "Ezra 6:3", "Ezra 6:18", "Isaiah 9:6", "Daniel 9:25", "Isaiah 61:1-2", "Luke 4:16-21", "Hosea 5:15", "Jeremiah 30:9", "Leviticus 16:34", "Numbers 6:13-14", "Numbers 28:11", "Matthew 23:37-24:3", "Luke 19:37-44", "Luke 19:10", "Luke 20:35-36", "Luke 22:15-16", "John 1:14", "John 7:37-39", "John 10:11-16", "Acts 1:9-12", "Acts 5:31", "Acts 21:23-26", "2 Corinthians 6:16-7:1", "Hebrews 9:7", "Hebrews 9:13", "Hebrews 10:4", "Hebrews 10:18", "Revelation 1:15", "Revelation 11:1-2", "Revelation 20:1-9", "Revelation 21:1-4", "Revelation 21:10-27", "Revelation 22:1-4"]
+bible_references: ["Ezekiel 8:1-11:25", "Ezekiel 16:62-63", "Ezekiel 20:40-41", "Ezekiel 34:11-24", "Ezekiel 36:22-28", "Ezekiel 37:22-28", "Ezekiel 39:28-29", "Zechariah 6:12-13", "Zechariah 14:4-9", "Zechariah 14:16", "Haggai 2:3-9", "Ezra 3:12", "Ezra 6:3", "Ezra 6:18", "Isaiah 9:6", "Daniel 9:25", "Isaiah 61:1-2", "Luke 4:16-21", "Hosea 5:15", "Jeremiah 30:9", "Leviticus 16:34", "Numbers 6:13-14", "Numbers 28:11", "Matthew 23:37-24:3", "Luke 19:37-44", "Luke 19:10", "Luke 20:35-36", "Luke 22:15-16", "John 1:14", "John 7:37-39", "John 10:11-16", "Acts 1:9-12", "Acts 5:31", "Acts 21:23-26", "2 Corinthians 6:16-7:1", "Joel 3:18", "Hebrews 9:7", "Hebrews 9:10-14", "Hebrews 10:9-11", "Hebrews 10:4", "Hebrews 10:18", "Revelation 1:15", "Revelation 11:1-2", "Revelation 20:1-9", "Revelation 21:1-4", "Revelation 21:10-27", "Revelation 22:1-4"]
 date_created: 2026-11-25
-date_modified: 2026-12-10
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -17,9 +17,9 @@ ai_provider_models:
 
 *The glory comes back to stay*
 
-In 573 BC Ezekiel had lived in Babylon for twenty-five years. The temple in Jerusalem had been ashes
-for fourteen. Then "the hand of the LORD was upon me," he writes, "and he brought me to the city…
-and set me down on a very high mountain" (Ezekiel 40:1-2, ESV). What he saw there fills nine
+In 573 BC Ezekiel was in his twenty-fifth year of exile in Babylon. The temple in Jerusalem had been burned
+thirteen years before. Then "the hand of the LORD was upon me," he writes, "and he brought me to the city. In visions of
+God he brought me to the land of Israel, and set me down on a very high mountain" (Ezekiel 40:1-2, ESV). What he saw there fills nine
 chapters: a temple measured gate by gate, the glory of God coming home, a river that heals the Dead
 Sea, a land shared among twelve tribes, and a city whose name is "The LORD Is There" (Ezekiel 48:35,
 ESV).
@@ -38,7 +38,8 @@ each part is for.)*
 ### Types & Prophecy
 
 - **Ezekiel 40-48 is a prophecy still waiting.** Ten of its details are tested below against four
-  candidate fulfilments. Only the thousand years of Revelation 20 meets all ten.
+  candidate fulfilments. The thousand years of Revelation 20 meets nine from other texts, and nothing excludes the
+  tenth. No other candidate comes close.
 - **One prophecy can span two comings.** Jesus read Isaiah 61 and stopped before "the day of
   vengeance" (Luke 4:19). Ezekiel's glory has the same shape: it came to the temple in person in
   Jesus and left the house "desolate" (Matthew 23:38). The return of Ezekiel 43 is still ahead.
@@ -76,8 +77,8 @@ each part is for.)*
 ### Be Transformed
 
 - **Think.** The point of the house is the One who lives in it (Ezekiel 43:7). He lives in His people
-  now: "we are the temple of the living God" (2 Corinthians 6:16, ESV), where Paul quotes Ezekiel
-  37:27.
+  now: "we are the temple of the living God" (2 Corinthians 6:16, ESV), where Paul draws on Ezekiel
+  37:27 and Leviticus 26:11-12.
 - **Attitude.** Let grace make you ashamed in the way Ezekiel means. The house was shown "that they
   may be ashamed of their iniquities" (Ezekiel 43:10, ESV), and the shame follows forgiveness: "when
   I atone for you for all that you have done" (Ezekiel 16:63, ESV).
@@ -100,7 +101,7 @@ In Jesus' name. Amen.
   and why Ezekiel was shown a house.
 - [The glory leaves, the glory returns](#the-glory-leaves-the-glory-returns). The frame of the whole
   book, the chapters that build to the temple, and the road Jesus walked.
-- [The tour](#the-tour). The house, the altar, the shut gate, the land, and the river.
+- [What Ezekiel was shown](#what-ezekiel-was-shown). The house, the altar, the shut gate, the land, and the river.
 - [Has it been fulfilled?](#has-it-been-fulfilled) Ten details tested against four candidates.
 - [How the New Testament reads it](#how-the-new-testament-reads-it). Each use, labelled.
 - [Near, far, and the two stages](#near-far-and-the-two-stages). The join in Isaiah 61, the offer
@@ -191,14 +192,14 @@ Between the leaving and the return, the book builds toward the house in order:
    the house of Israel" (Ezekiel 39:28-29, ESV).
 
 Chapters 40-48 then show the sanctuary of Ezekiel 37:26. They come after the gathering, the
-cleansing, the outpoured Spirit and the defeat of the last enemy. Ezekiel had said the same thing
+cleansing, the outpoured Spirit and the defeat of Gog. Ezekiel had said the same thing
 earlier: "on my holy mountain… there I will accept them… when I bring you out from the peoples"
 (Ezekiel 20:40-41, ESV). [Israel's Regathering and Refining](../israel-and-church/israels-regathering-and-refining.md)
 follows that order through Ezekiel 36-38.
 
 ### The same road, walked by Jesus
 
-Ezekiel 11:23 does not name the mountain east of the city. Zechariah does, and he uses Ezekiel's
+Ezekiel 11:23 does not name the mountain east of the city. Zechariah does, and he shares Ezekiel's
 words:
 
 | Ezekiel 11:23 | Zechariah 14:4 |
@@ -236,7 +237,7 @@ observation.
 of Jesus' departure or His return. The shared words and the shared mountain are in the text. The
 link between them is an inference.
 
-## The tour
+## What Ezekiel was shown
 
 ### The house, the altar and the shut gate
 
@@ -254,8 +255,8 @@ link between them is an inference.
 Several things in Moses' tabernacle and Solomon's temple are missing. The concordance finds no ark
 (H727), no lampstand (H4501), no veil (H6532) and no mercy seat (H3727) anywhere in Ezekiel, and no
 "high priest". There is a wooden altar that the guide calls "the table that is before the LORD"
-(Ezekiel 41:22, ESV), the subject of [The Table](../jesus/the-heavenly-pattern/table.md). Light
-comes from the glory itself: "the earth shone with his glory" (Ezekiel 43:2, ESV). In John's city,
+(Ezekiel 41:22, ESV), the subject of [The Table](../jesus/the-heavenly-pattern/table.md). The house
+has windows (Ezekiel 41:16), and when the glory comes "the earth shone with his glory" (Ezekiel 43:2, ESV). In John's city,
 "its lamp is the Lamb" (Revelation 21:23, ESV), which is where
 [The Lampstand](../jesus/the-heavenly-pattern/lampstand.md#ezekiels-temple) left the question.
 
@@ -263,15 +264,16 @@ comes from the glory itself: "the earth shone with his glory" (Ezekiel 43:2, ESV
 
 ### Why so much detail
 
-Ezekiel 40-42 measures the house in 102 verses, nearly as many as the LORD gave Moses for the tabernacle
+Ezekiel measures the house in 102 verses (Ezekiel 40:5-42:20; 43:13-17; 46:19-24), nearly as many as the LORD gave Moses for the tabernacle
 (Exodus 25-27; 30). The detail is a builder's brief. Ezekiel is to write the design down "so that they may
 keep its complete design and all its statutes and may carry them out" (Ezekiel 43:11, BSB). The city John
 sees comes "down out of heaven from God" finished (Revelation 21:2, ESV), in fourteen verses.
 
 [![Who builds it: a bar for each house, as long as the verses that give its measures. The tabernacle, 104 verses and 80 more as built (Exodus 25-27; 30; 36-38); Solomon's temple, 74 and 39 retold (1 Kings 6-7; 2 Chronicles 3-4); the second temple, 2 (Ezra 6:3-4); Ezekiel's temple, 102 (Ezekiel 40:5-42:20; 43:13-17; 46:19-24); the temple John measures, 2 (Revelation 11:1-2); the new Jerusalem, 14 (Revelation 21:10-21; 22:1-2). The houses people build to God's pattern carry the most; the city God builds comes down finished (Revelation 21:2; Hebrews 11:10).](../assets/img/last-things/who-builds-it.svg)](../assets/img/last-things/who-builds-it.svg)
 
-The measures agree with each other. The parts of every gate, court and room add up to the totals Ezekiel
-gives, so a reader with a reed can check the plan; the strips under the plan above do the sums.
+The measures agree closely. The parts of a gate, and of the whole square, add up to the totals Ezekiel
+gives, and the strips under the plan above do the sums. The house comes one cubit short in the Hebrew, which reads 11 at
+Ezekiel 40:49 where the Septuagint reads 12.
 
 The measures also draw lines. Each wall, gate and flight of steps marks how near a person may come, and the
 land is laid out in rings around the house. The priests are to "teach my people the difference between the
@@ -297,7 +299,7 @@ links himself (Ezekiel 43:7-9; 44:6-15).
 > was waist-deep. 5 Again he measured a thousand, and it was a river that I could not pass through,
 > for the water had risen. It was deep enough to swim in, a river that could not be passed through.
 
-The water starts as a trickle from under the threshold (Ezekiel 47:1-2). It has no tributary, and it
+The water starts as a trickle from under the threshold (Ezekiel 47:1-2). No tributary is named, and it
 deepens anyway. It flows down to the Arabah and into the Dead Sea, and the sea comes alive: "Fishermen
 will stand beside the sea. From Engedi to Eneglaim it will be a place for the spreading of nets"
 (Ezekiel 47:10, ESV). Trees on both banks "bear fresh fruit every month… and their leaves for
@@ -307,7 +309,8 @@ Not all of it is healed: "its swamps and marshes will not become fresh; they are
 salt" (Ezekiel 47:11, ESV). People in that land will still need salt. Ezekiel's priests salt the
 offerings (Ezekiel 43:24).
 
-Zechariah saw the same water from Jerusalem: "living waters shall flow out from Jerusalem, half of
+Joel names its source: "a fountain shall come forth from the house of the LORD" (Joel 3:18, ESV). Zechariah saw living
+water too, from Jerusalem and running to two seas: "living waters shall flow out from Jerusalem, half of
 them to the eastern sea and half of them to the western sea" (Zechariah 14:8, ESV). In the next verse
 "the LORD will be king over all the earth" (Zechariah 14:9, ESV).
 
@@ -323,20 +326,20 @@ places this vision has been said to be fulfilled.
 | Detail | Reference | Second temple | Christ and the church | The thousand years | The new Jerusalem |
 |---|---|---|---|---|---|
 | Built to Ezekiel's plan | Ezekiel 43:10-11 | fails (Ezra 6:3, 18) | fails | meets (Zechariah 6:12-13) | fails (Revelation 21:22) |
-| The glory enters and fills it | Ezekiel 43:2-5 | fails | partly (John 1:14) | meets (Isaiah 24:23) | meets (Revelation 21:11) |
+| The glory enters and fills it | Ezekiel 43:2-5 | partly (Malachi 3:1; Matthew 23:38) | partly (John 1:14) | meets (Isaiah 24:23) | meets (Revelation 21:11) |
 | On a very high mountain | Ezekiel 40:2 | fails | fails | meets (Isaiah 2:2) | meets (Revelation 21:10) |
 | No exile left among the nations | Ezekiel 39:28 | fails | fails | meets (Isaiah 11:11-12) | meets |
 | A river freshens the Dead Sea, marshes left for salt | Ezekiel 47:8-11 | fails | partly (John 7:38) | meets (Zechariah 14:8) | fails (Revelation 21:1) |
 | Priests marry and mourn their dead | Ezekiel 44:22, 25 | meets | fails | meets (Isaiah 65:20) | fails (Revelation 21:4) |
 | Offerings for one who sins by error | Ezekiel 45:20 | meets | fails | meets (Zechariah 14:21) | fails (Revelation 21:27) |
-| A prince with sons and an inheritance | Ezekiel 46:16-18 | fails | fails | meets (unspecified) | fails |
+| A prince with sons and an inheritance | Ezekiel 46:16-18 | fails | fails | open: nothing excludes it | fails |
 | Twelve tribes in strips, sojourners inheriting | Ezekiel 47:13-48:29 | fails | fails | meets (Matthew 19:28) | partly (Revelation 21:12) |
 | The LORD dwells there forever | Ezekiel 43:7; 48:35 | fails | partly (2 Corinthians 6:16) | meets (Zechariah 8:3) | meets (Revelation 21:3) |
 
-In the thousand-years column, each reference is another text giving that kingdom the same detail.
-Zechariah gives the house its builder, the Branch; its plan is in Ezekiel alone. No other text gives
-the kingdom a prince with sons, so that cell reads "unspecified": the kingdom meets it because nothing
-in that kingdom rules it out.
+In the thousand-years column, each reference is another text giving that kingdom the same kind of detail; none gives
+every particular Ezekiel does. Zechariah gives the house its builder, the Branch; its plan is in Ezekiel alone. No other
+text gives the kingdom a prince with sons, so that cell is left open. Where a "fails" has no reference beside it, no text gives that
+candidate the detail.
 
 ### The second temple
 
@@ -347,7 +350,8 @@ with a loud voice when they saw the foundation of this house being laid" (Ezra 3
 asked, "Is it not as nothing in your eyes?" (Haggai 2:3, ESV), and promised a glory still to come:
 "I will fill this house with glory" (Haggai 2:7, ESV).
 
-No verse says the glory filled the second temple, as it had filled the tabernacle (Exodus 40:34-35)
+The LORD came to that house in person in Jesus (Malachi 3:1), and left it (Matthew 23:38). No verse says the glory
+filled it to stay, as it had filled the tabernacle (Exodus 40:34-35)
 and Solomon's house (2 Chronicles 7:1-2). The Talmud lists five things the second temple lacked,
 and "the Divine Presence" is one of them (*b. Yoma* 21b, William Davidson Edition, CC-BY-NC). Most of
 the exiles stayed in the nations (Esther lives in Susa), so Ezekiel 39:28 was not met either.
@@ -358,7 +362,9 @@ Christ is the glory in person: "the Word became flesh and dwelt among us, and we
 (John 1:14, ESV). He called His body the temple (John 2:19-21), and Paul calls the church "the temple
 of the living God" (2 Corinthians 6:16, ESV). These are real fulfilments of the presence promise.
 They leave the rest untouched: the land, the tribes, the river, the prince and his sons, the priests'
-marriages. None of those has a figurative signal in the text, and the man with the measuring reed
+marriages. Readers who take them as figures point
+out that Ezekiel saw them "in visions of God" (Ezekiel 40:2, ESV). He used the same words when he was shown the real temple's
+real sins (Ezekiel 8:3). Nothing in the vision marks these details as figures, and the man with the measuring reed
 measures to the cubit (Ezekiel 40:5).
 
 ### The new Jerusalem
@@ -375,7 +381,8 @@ ignorance" (Ezekiel 45:20, ESV).
 ### The thousand years
 
 The kingdom of Revelation 20 has all of this. Christ reigns on the earth (Revelation 20:4-6). Death
-still comes, though late: "the young man shall die a hundred years old" (Isaiah 65:20, ESV). The
+still comes, though late: "the young man shall die a hundred years old" (Isaiah 65:20, ESV; whether that verse
+describes this kingdom is [contested](new-heaven-and-new-earth.md)). The
 nations "go up year after year to worship the King" (Zechariah 14:16, ESV). "The mountain of the
 house of the LORD shall be established as the highest of the mountains" (Isaiah 2:2, ESV). This is
 the reading the site holds, set out in [The Thousand Years](the-thousand-years.md#the-temple-ezekiel-saw).
@@ -391,7 +398,7 @@ each is labelled here by what the writer claims.
 | New Testament text | What it takes from Ezekiel | Kind of use |
 |---|---|---|
 | Revelation 21:10-22:2 | The high mountain (Ezekiel 40:2), twelve gates named for the tribes (Ezekiel 48:31), the measuring (Ezekiel 40:3), the river and trees for healing (Ezekiel 47:1-12) | Imagery reused, with changes: no temple, no sea, no death |
-| 2 Corinthians 6:16 | "I will be their God, and they shall be my people" (Ezekiel 37:27) | Application to the church, with no fulfilment formula |
+| 2 Corinthians 6:16 | "I will be their God, and they shall be my people" (Ezekiel 37:27, with Leviticus 26:11-12) | Application to the church, with no fulfilment formula |
 | Revelation 1:15 | "Like the sound of many waters" (Ezekiel 43:2) | Imagery: the voice of the glory is the voice of Christ |
 | Revelation 3:12 | The name of the city (Ezekiel 48:35) | Imagery reused for the new Jerusalem |
 | Revelation 11:1-2 | Measuring the temple (Ezekiel 40:3) | Imagery, for a temple in the tribulation |
@@ -400,8 +407,8 @@ each is labelled here by what the writer claims.
 The Greek shows two things. In Revelation 1:15, "his voice was like the roar of many
 waters" is φωνὴ ὑδάτων πολλῶν (*phōnē hydatōn pollōn*). That follows the Hebrew of Ezekiel 43:2,
 <span dir="rtl">כְּקוֹל מַיִם רַבִּים</span> (*keqol mayim rabbim*). The Septuagint of Ezekiel 43:2
-has "the voice of the camp, like the voice of many doubling" and no waters. John is reading
-Ezekiel's own words and hearing them in Jesus' voice. And in 2 Corinthians 6:16 Paul applies Ezekiel
+has "the voice of the camp, like the voice of many doubling" and no waters, though its Ezekiel 1:24 has "the voice of much water". John's phrase
+matches the Hebrew, and he hears it in Jesus' voice. And in 2 Corinthians 6:16 Paul applies Ezekiel
 37:27 to the church. Then he draws the consequence: "let us cleanse ourselves from every defilement"
 (2 Corinthians 7:1, ESV). Paul does not say Ezekiel's sanctuary will never be built.
 
@@ -525,20 +532,26 @@ verb beside it in Ezekiel 43:20 and 45:18 is <span dir="rtl">חִטֵּא</span>
 
 ### What Ezekiel leaves out
 
-Hebrews builds its argument on four things: the high priest, the veil, the mercy seat and the yearly
-day of blood. "Into the second only the high priest goes, and he but once a year, and not without
-taking blood, which he offers for himself and for the unintentional sins of the people" (Hebrews
-9:7, ESV). Ezekiel 40-48 has none of the four. There is no high priest, no veil, no mercy seat and no
-Day of Atonement; the concordance finds <span dir="rtl">כִּפֻּרִים</span> (*kippurim*, H3725)
-nowhere in Ezekiel.
+Hebrews 9 argues from the high priest, the second curtain and the yearly day of blood. "Into the second only the high
+priest goes, and he but once a year, and not without taking blood, which he offers for himself and for the unintentional
+sins of the people" (Hebrews 9:7, ESV). Ezekiel 40-48 has none of the three, and no mercy seat; the concordance finds <span dir="rtl">כִּפֻּרִים</span>
+(*kippurim*, H3725) nowhere in Ezekiel. Hebrews also speaks of the priest who "stands daily at his service"
+(Hebrews 10:11, ESV), and Ezekiel does have a daily offering (Ezekiel 46:13). So the absences narrow the
+difficulty and do not remove it.
 
 ### What Hebrews closes, and what it grants
 
 Hebrews closes one thing: offerings that take away sin. "It is impossible for the blood of bulls and
-goats to take away sins" (Hebrews 10:4, ESV). That was never true, before the cross or after it.
+goats to take away sins" (Hebrews 10:4, ESV). No animal offering ever did that, before the cross or after it.
 Hebrews also grants the old offerings a real effect: "the blood of goats and bulls… sanctify for the
 purification of the flesh" (Hebrews 9:13, ESV). Cleansing the flesh and the place is what Ezekiel's
 "purify" and "make atonement for the altar" describe.
+
+**The strongest objection** is in the same chapters. Hebrews 9:10 says the old washings were "imposed until the time of
+reformation" (ESV), and Hebrews 10:9 that Christ "does away with the first in order to establish the second" (ESV). Ezekiel's
+offerings also "make atonement for them", the people (Ezekiel 45:15, 17), as well as for the altar and the house. The cleansing reading answers that Hebrews is
+speaking of the Sinai covenant and of the conscience, which only Christ's blood can purify (Hebrews 9:14). Scripture does not say outright how
+Ezekiel's offerings fit, and this study does not claim more than that.
 
 ### What the apostles did after the cross
 
@@ -547,8 +560,9 @@ them and pay their expenses, so that they may shave their heads" (Acts 21:24, ES
 ended a Nazirite vow, and the law for it includes "one ewe lamb a year old without blemish as a sin
 offering" (Numbers 6:14, ESV). Paul did it: he "purified himself along with them and went into the
 temple, giving notice when the days of purification would be fulfilled and the offering presented for
-each one of them" (Acts 21:26, ESV). The apostle who wrote that Christ's sacrifice was once for all
-paid for offerings in the temple. Luke calls them *purification*, ἁγνισμός (*hagnismos*, G49).
+each one of them" (Acts 21:26, ESV). Paul had written that Christ "died to sin, once for all" (Romans 6:10, ESV), and he agreed to pay for these
+offerings. Luke calls the days *purification*, ἁγνισμός (*hagnismos*, G49), and the gift an *offering*, προσφορά (*prosphora*,
+G4376), the word of Hebrews 10:18. The crowd seized Paul before the seven days ended (Acts 21:27).
 
 ### Cleansing, and remembering
 
@@ -671,7 +685,7 @@ the price of His nearness.
 | The thousand years | "The place of my throne… where I will dwell" | Ezekiel 43:7 |
 | The new creation | "Its temple is the Lord God the Almighty and the Lamb" | Revelation 21:22 |
 
-[![The dwellings across the eight days: a chart of every house God filled or will fill, on this site's chronology, with time running down through seven thousand-year days and an eighth. The presence: Eden (Genesis 3:8); the tabernacle from 1445 BC (Exodus 40:34); Solomon's temple (2 Chronicles 7:1); gone in 592 BC (Ezekiel 10-11) and absent from the second temple; in Jesus (John 1:14); in His people now (1 Corinthians 3:16); filling Ezekiel's temple in the thousand years (Ezekiel 43:5); and the light of the new Jerusalem (Revelation 21:23). The tabernacle 1445-959 BC; Solomon's temple 966-586 BC; the second temple 536 BC to AD 70, defiled in 167 BC and rebuilt by Herod from 20 BC; the temple of His body (John 2:21); the church; a temple defiled before His return, undated (2 Thessalonians 2:4); Ezekiel's temple, seen in 573 BC and built in the seventh day; and the new Jerusalem in the eighth, with no end. An enlarged strip shows 1500 BC to AD 100. Matching days to millennia is the site's reading.](../assets/img/last-things/dwellings-across-the-ages.svg)](../assets/img/last-things/dwellings-across-the-ages.svg)
+[![The dwellings across the eight days: a chart of the houses of God on this site's chronology, with time running down through seven thousand-year days and an eighth. The presence: Eden (Genesis 3:8); the tabernacle from 1445 BC (Exodus 40:34); Solomon's temple (2 Chronicles 7:1); gone in 592 BC (Ezekiel 10-11) and absent from the second temple; in Jesus (John 1:14); in His people now (1 Corinthians 3:16); filling Ezekiel's temple in the thousand years (Ezekiel 43:5); and the light of the new Jerusalem (Revelation 21:23). The tabernacle 1445-959 BC; Solomon's temple 966-586 BC; the second temple 536 BC to AD 70, defiled in 167 BC and rebuilt by Herod from 20 BC; the temple of His body (John 2:21); the church; a temple defiled before His return, undated (2 Thessalonians 2:4); Ezekiel's temple, seen in 573 BC and built in the seventh day; and the new Jerusalem in the eighth, with no end. An enlarged strip shows 1500 BC to AD 100. Matching days to millennia is the site's reading.](../assets/img/last-things/dwellings-across-the-ages.svg)](../assets/img/last-things/dwellings-across-the-ages.svg)
 
 The last line of Ezekiel names the city: "The LORD Is There" (Ezekiel 48:35, ESV), <span
 dir="rtl">יְהוָה שָׁמָּה</span> (*YHWH shammah*). The last chapter of the Bible finishes the same
@@ -700,7 +714,7 @@ Keep His house clean, and wait for the day His name is true of the whole earth.
    23:39). What does the "until" tell you about His return?
 4. **The hard part.** Hebrews says "there is no longer any offering for sin" (Hebrews 10:18), and
    Ezekiel's prince provides "the sin offerings… to make atonement on behalf of the house of Israel"
-   (Ezekiel 45:17). Paul paid for purification offerings after the cross (Acts 21:26). How do you
+   (Ezekiel 45:17). Paul agreed to pay for offerings in the temple after the cross (Acts 21:24-26). How do you
    hold these texts together?
 5. **Be transformed.** Paul read Ezekiel 37:27 and concluded, "let us cleanse ourselves from every
    defilement of body and spirit" (2 Corinthians 7:1). What would it look like for you to treat your
@@ -731,8 +745,8 @@ of Ezekiel would have been suppressed because its contents, in many details, con
 Torah". He took three hundred jugs of oil to an upper room and stayed there until he had reconciled
 them (*b. Shabbat* 13b; *b. Menachot* 45a). Of Ezekiel 45:18, Rabbi Yohanan said, "This passage is
 indeed difficult, and in the future Elijah the prophet will interpret it." Rabbi Yosei read it of the
-offerings at the inauguration "in the days of Ezra" (*b. Menachot* 45a). Both readings were offered,
-and neither treated the vision as already built.
+offerings at the inauguration "in the days of Ezra" (*b. Menachot* 45a). Rabbi Yosei's
+answer places that one verse in the second temple; Rabbi Yohanan's leaves it to be explained.
 
 ### Jewish readers
 
@@ -747,13 +761,13 @@ and neither treated the vision as already built.
 
 - **Justin Martyr** (about AD 155): "there will be a resurrection of the dead, and a thousand years in
   Jerusalem, which will then be built, adorned, and enlarged, [as] the prophets Ezekiel and Isaiah
-  and others declare" (*Dialogue with Trypho* 80, ANF vol. 1).
+  and others declare" (*Dialogue with Trypho* 80, ANF vol. 1). He adds in the same chapter that many good Christians think otherwise.
 - **Irenaeus** (about AD 180): Jerusalem rebuilt in the kingdom, then the new Jerusalem after it, and
   of the promises, "nothing is capable of being allegorized, but all things are stedfast, and true,
   and substantial" (*Against Heresies* 5.35.2, ANF vol. 1).
 - ***Epistle of Barnabas* 16** (early second century) makes the temple the believer's heart, in a
-  chapter that calls the Jews "wretched". The figurative reading of the temple arrives alongside
-  contempt for the people the promise was made to.
+  chapter that calls the Jews "wretched". Paul uses the same figure (1 Corinthians 3:16) and keeps God's
+  promises to Israel with it (Romans 11:28-29).
 
 ## References & Recommended Reading
 

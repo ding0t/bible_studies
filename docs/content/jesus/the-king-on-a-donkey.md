@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Zechariah 9:9-10; Matthew 21:1-11"
 bible_references: ["Genesis 12:16", "Genesis 22:3-5", "Genesis 32:15", "Genesis 42:26-27", "Genesis 45:23", "Genesis 49:8-12", "Exodus 4:20", "Exodus 13:13", "Exodus 20:17", "Exodus 23:4-5", "Exodus 23:12", "Exodus 34:20", "Numbers 16:15", "Numbers 19:2", "Numbers 22:21-33", "Deuteronomy 5:14", "Deuteronomy 17:16", "Deuteronomy 21:3", "Deuteronomy 22:4", "Deuteronomy 22:10", "Judges 5:10", "Judges 10:4", "Judges 12:14", "Judges 15:15-16", "1 Samuel 6:7", "1 Samuel 9:3-20", "1 Samuel 12:3", "1 Samuel 25:18-20", "2 Samuel 15:30", "2 Samuel 16:1-2", "1 Kings 1:33-38", "1 Kings 13:24-28", "2 Kings 4:22-24", "Job 1:3", "Job 42:12", "Psalm 20:7", "Psalm 118:25-26", "Proverbs 26:3", "Isaiah 1:3", "Isaiah 31:1", "Isaiah 62:11", "Zechariah 14:4", "Mark 11:1-10", "Luke 2:7-16", "Luke 13:15-16", "Luke 19:29-41", "John 12:12-16", "Matthew 2:13-15", "Matthew 11:29", "Acts 1:11-12", "Philippians 2:8", "1 Peter 1:18-19", "2 Peter 2:16", "Revelation 19:11", "Genesis 22:13", "Numbers 18:15-17", "Mark 11:3-7", "Matthew 21:10-11", "Zechariah 1:1", "Zechariah 9:1", "Zechariah 9:8", "Zechariah 9:11", "Colossians 1:20", "1 Samuel 9:1"]
 date_created: 2026-11-08
-date_modified: 2026-11-27
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -269,7 +269,7 @@ All four Gospels tell it (Matthew 21:1-11; Mark 11:1-10; Luke 19:29-40; John 12:
   BSB). David had climbed the same Mount of Olives weeping as he fled the city (2 Samuel 15:30);
   Jesus came down it weeping over the city He entered. That is an echo in reverse, and Luke does
   not point to it. [Prophecy: Events and Times](../last-things/prophecy-events-times.md#the-flagship-calculation-daniels-seventy-weeks-to-the-triumphal-entry)
-  counts Daniel's seventy weeks to this day.
+  counts Daniel's sixty-nine weeks to the spring of this same year.
 - **John** says Jesus found "a young donkey" and sat on it, quoting "Do not be afraid, O Daughter of
   Zion" (John 12:14-15, BSB), and admits the disciples "did not understand these things" until
   "after Jesus was glorified" (John 12:16, BSB).

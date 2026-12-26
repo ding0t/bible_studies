@@ -146,3 +146,14 @@ evidence:
   - {id: ezek48-9-mt-ten-thousand, what: "Hebrew of 48:9 gives the portion for the LORD 10,000 broad", tool: bible_verse, args: {book: Ezek, chapter: 48, verse: 9, translation: morphhb-wlc}, expect_contains: "עֲשֶׂ֥רֶת אֲלָפִֽים", checked: 2026-12-03}
   - {id: ezek48-9-esv-twenty-thousand, what: "ESV 48:9 reads 20,000 against the Hebrew 10,000", tool: study_verse, args: {book: Ezek, chapter: 48, verse: 9, work_id: esv-study-bible}, expect_contains: "20,000 in breadth", checked: 2026-12-03}
 last_updated: "2026-12-03"
+
+review_2026-12-26:
+  skill: review-bible-study + read-bible-study (subagent), applied by the main session; author to read before publishing. First full review.
+  settled_positions_kept: "Thousand-year temple; the prince a mortal ruler; the offerings lean to cleansing."
+  applied:
+    - "'In visions of God' restored at Ezekiel 40:2 (it had been cut by an ellipsis) and answered from 8:3."
+    - "Ledger: the prince with sons is open, not met, for the thousand years; the second temple partly meets the glory (Malachi 3:1; Matthew 23:38). Nine meet, nothing excludes the tenth."
+    - "Hebrews 9:10 and 10:9, the strongest objection, stated. Hebrews 9:5 sets the mercy seat aside; 10:11 has the daily priest, and Ezekiel has a daily offering."
+    - "Acts 21: hagnismos is the days, prosphora the offering (Hebrews 10:18's word); Paul was seized before the seven days ended. 'Once for all' from Romans 6:10."
+    - "Joel 3:18 added. House a cubit short in the Hebrew of 40:49. b. Menachot 45a: Rabbi Yosei places 45:18 in Ezra's day. Barnabas and Paul on the temple figure. Justin: many good Christians think otherwise."
+  fork_candidates: "'Who Is Ezekiel's Prince?' (931 words, already complete) first; then 'The House Measured' (six plates); then 'The same road, walked by Jesus'. The author's decision."

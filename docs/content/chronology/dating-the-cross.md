@@ -10,6 +10,7 @@ bible_references: ["Galatians 4:4-5", "Exodus 12:2", "Exodus 12:6", "Leviticus 2
 date_created: 2026-11-23
 date_modified: 2026-12-26
 ai_provider_models:
+  - anthropic/claude-code
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
   - anthropic/claude-sonnet-5

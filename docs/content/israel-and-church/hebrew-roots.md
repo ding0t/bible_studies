@@ -5,9 +5,9 @@ description: "Christianity as the faith of Israel followed through to its Messia
 tags: ["method/typology", "lang/hebrew", "lang/greek", "torah", "feasts", "messianic-prophecy"]
 draft: false
 primary_passage: "Colossians 2:16-17"
-bible_references: ["2 Timothy 3:16-17", "2 Timothy 3:8", "Luke 24:25-27", "Luke 24:44", "Matthew 5:17-18", "Hebrews 10:1", "1 Corinthians 5:7-8", "Leviticus 23:2-4", "Genesis 2:2-3", "Psalm 119:105", "Romans 15:4", "Acts 17:11", "Galatians 5:1-4", "Acts 15:10-11", "Romans 5:14", "John 2:13", "John 7:10", "Jude 1:9", "Jude 1:14-15", "Deuteronomy 34:5-7", "Acts 24:14", "John 1:41", "John 4:22", "John 4:25", "Acts 17:2-3", "Luke 1:32-33", "Acts 1:6-11", "Acts 2:30-36", "Acts 3:18-22", "Acts 8:32-35", "Romans 9:4-5", "Romans 15:8-9", "Romans 1:3", "Galatians 3:16", "Hebrews 7:14", "Matthew 1:1", "Matthew 1:22-23", "Matthew 2:5-6", "Matthew 21:4-5", "Mark 1:2-3", "2 Corinthians 1:20", "Micah 5:2", "Isaiah 7:14", "Isaiah 53:7-8", "Zechariah 9:9", "Zechariah 14:4", "Psalm 2:2", "Psalm 16:10", "Psalm 110:1", "Daniel 9:25-26", "Leviticus 4:3", "1 Samuel 24:6"]
+bible_references: ["2 Timothy 3:16-17", "2 Timothy 3:8", "Luke 24:25-27", "Luke 24:44", "Matthew 5:17-18", "Hebrews 10:1", "1 Corinthians 5:7-8", "Leviticus 23:2-4", "Genesis 2:2-3", "Psalm 119:105", "Romans 15:4", "Acts 17:11", "Galatians 5:1-4", "Acts 15:1-29", "Acts 21:20-25", "Romans 11:13-18", "Ephesians 2:11-16", "Ephesians 3:4-6", "Colossians 2:14", "Hebrews 7:12", "Hebrews 8:5", "Romans 14:5-6", "Exodus 31:17", "Malachi 3:1", "Revelation 3:21", "Romans 5:14", "John 2:13", "John 7:10", "Jude 1:9", "Jude 1:14-15", "Deuteronomy 34:5-7", "Acts 24:14", "John 1:41", "John 4:22", "John 4:25", "Acts 17:2-3", "Luke 1:32-33", "Acts 1:6-11", "Acts 2:30-36", "Acts 3:18-22", "Acts 8:32-35", "Romans 9:4-5", "Romans 15:8-9", "Romans 1:3", "Galatians 3:16", "Hebrews 7:14", "Matthew 1:1", "Matthew 1:22-23", "Matthew 2:5-6", "Matthew 21:4-5", "Mark 1:2-3", "2 Corinthians 1:20", "Micah 5:2", "Isaiah 7:14", "Isaiah 53:7-8", "Zechariah 9:9", "Zechariah 14:4", "Psalm 2:2", "Psalm 16:10", "Psalm 110:1", "Daniel 9:25-26", "Leviticus 4:3", "1 Samuel 24:6"]
 date_created: 2025-05-21
-date_modified: 2026-10-31
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -22,15 +22,15 @@ of our fathers, believing everything laid down by the Law and written in the Pro
 ESV). He worshipped the God of Abraham, Isaac and Jacob, he believed the whole of Israel's
 Scriptures, and the Jesus he preached was the Messiah those Scriptures had promised.
 
-**Christianity is the faith God gave Israel, followed through to its Messiah: Jesus of Nazareth is
+**In one sentence:** Christianity is the faith God gave Israel, followed through to its Messiah: Jesus of Nazareth is
 the Messiah Israel's Scriptures promised, and the New Testament shows Him meeting what they required
 of Him, in His line, His birth, His ministry, His suffering and His rising, with His reign on David's
-throne kept for His return.**
+throne kept for His return, so you can read the Old Testament as your own instruction and find Him in it.
 
 Jesus's Bible, and the apostles' Bible, was the Hebrew Scriptures. Paul tells Timothy that "all
 Scripture is breathed out by God and profitable for teaching, for reproof, for correction, and for
 training in righteousness" (2 Timothy 3:16). The "Scripture" he has first in view there is the Old
-Testament. The New Testament was still being written, and no collection of it yet existed. When the
+Testament, "the sacred writings" Timothy had known "from childhood" (2 Timothy 3:15, ESV). When the
 risen Christ explained Himself to two confused disciples on the Emmaus road, He opened the Scriptures
 they already had (Luke 24:27, below), and the Old Testament still does that job for the church today.
 
@@ -45,7 +45,7 @@ Jesus from Israel's own Scriptures, "explaining and proving that it was necessar
 suffer and to rise from the dead" (Acts 17:3).
 
 **Type.** The Old Testament's institutions function as **σκιά** (*skia*, skee-AH, G4639), shadow:
-its sacrifices, its priesthood, its appointed feasts (Hebrews 10:1; Colossians 2:17).
+its sacrifices (Hebrews 10:1), its priesthood (Hebrews 8:5), its appointed feasts (Colossians 2:17).
 
 A shadow is cast by something real. It becomes recognisable once you see the object casting it,
 which is why the New Testament keeps reaching back into the Old to say what Christ fulfils.
@@ -60,8 +60,8 @@ fulfilled (Luke 24:27, 44).
   and God will yet give Him "the throne of his father David" (Luke 1:32).
 - He treated the Old Testament as the authoritative text He had come to fulfil (Matthew 5:17).
 - He read Himself out of it, in His own words, on the day of His resurrection (Luke 24:27).
-- He kept its appointed feasts (John 2:13; 7:10), and the apostles read His death and resurrection
-  through the one they were keeping when He died (1 Corinthians 5:7).
+- He kept its appointed feasts (John 2:13; 7:10), and Paul reads His death through
+  the Passover: "Christ, our Passover lamb, has been sacrificed" (1 Corinthians 5:7, ESV).
 
 ### Memory verses
 
@@ -89,27 +89,23 @@ fulfilled (Luke 24:27, 44).
   Scriptures daily to see if these things were so" (Acts 17:11). They searched the Old Testament to
   test a message about Jesus.
 - **Do.** This week, take one Old Testament text a New Testament writer quotes and read it in its
-  own chapter. Then pray the promise it carries over the thing you are enduring, since "whatever was
-  written in former days was written for our instruction, that through endurance and through the
-  encouragement of the Scriptures we might have hope" (Romans 15:4, ESV).
+  own chapter. Then pray the promise it carries over the thing you are enduring (Romans 15:4).
 
 ### Prayer
 
 Father, long before Bethlehem you wrote your Son Jesus into the Scriptures your people carried for
 more than a thousand years, so that when He came He had a witness. Thank you that the book He opened
 on the Emmaus road is a book I can still open. Give me the Bereans' eagerness to search what was
-written for my instruction, and to recognise in it the substance your Son told me it was pointing to.
+written for my instruction, and to recognise your Son in it.
 In Jesus' name. Amen.
 
 ## Study outline
 
 - [Jesus, the Messiah Israel was promised](#jesus-the-messiah-israel-was-promised). The word, what
   the Scriptures required of Him, what His return completes, and the line from Israel to the nations.
-- [Cautions](#cautions). The "Hebrew Roots" movement, and binding Gentile believers to the Torah.
+- [The Hebrew Roots movement](#the-hebrew-roots-movement-and-what-gentiles-are-asked-to-keep). What it teaches, and what the apostles asked Gentile believers to keep.
 - [Key features](#key-features). Shadows and types, Torah, the festivals, creation, prophecy, and
   extra-biblical Jewish texts.
-- [Why this still matters for the church today](#why-this-still-matters-for-the-church-today).
-  Romans 15:4.
 - [Discussion questions](#discussion-questions). Six, for a group or on your own.
 
 ## Jesus, the Messiah Israel was promised
@@ -155,10 +151,12 @@ heaven must receive Jesus "until the time for restoring all the things about whi
 mouth of his holy prophets long ago" (Acts 3:21, ESV).
 
 When that reign begins is contested. Many read Peter at Pentecost (Acts 2:30-36) as announcing David's
-throne already taken at the ascension, and the reign as Christ's present rule from heaven. This site
-reads it as future: Jesus sits now at the Father's right hand, and takes David's throne over a
-restored Israel when He returns "in the same way as you saw him go into heaven" (Acts 1:11, ESV; see
-[Israel and the Church](israel-and-the-church.md)). Both readings agree on the Person. Jesus has met
+throne already taken: God's oath to David is fulfilled in the resurrection, and Christ reigns from heaven
+now. This site reads the reign on David's throne as future. Luke names those He will reign over, "the house of Jacob"
+(Luke 1:33). The apostles still asked about the kingdom for Israel after forty days of teaching on the
+kingdom (Acts 1:3, 6), and Jesus corrected nothing in the question but the timing. And Jesus Himself sets
+two thrones apart: "I will grant him to sit with me on my throne, as I also conquered and sat down with my
+Father on his throne" (Revelation 3:21, ESV). Both readings agree on the Person. Jesus has met
 every qualification the Scriptures set for the Messiah, and the promises still outstanding rest on
 Him: "all the promises of God find their Yes in him" (2 Corinthians 1:20, ESV).
 
@@ -174,30 +172,50 @@ circumcised to show God's truthfulness, in order to confirm the promises given t
 in order that the Gentiles might glorify God for his mercy" (Romans 15:8-9, ESV). **This shows that
 God keeps His word.** He swore to Abraham and to David, and He kept it in Jesus, in the open, in a
 form His people could check against what He had written. A Gentile believer worships the God of
-Israel through Israel's Messiah and reads Israel's Scriptures as their own instruction (Romans 15:4).
+Israel through Israel's Messiah and reads Israel's Scriptures as their own instruction (Romans 15:4). The Church they are joined to is new: Christ
+made "one new man in place of the two" (Ephesians 2:15, ESV), a mystery "not made known to the sons of men in other
+generations" (Ephesians 3:5, ESV).
 So you may trust the promises God has not yet completed on the strength of the ones He already has.
 
-## Cautions
+## The Hebrew Roots movement, and what Gentiles are asked to keep
 
-Two different things share the phrase "Hebrew roots," and this study is about the first.
+Two different things share the phrase "Hebrew roots". Studying the Old Testament's shadows and types, its
+Torah, its feasts and its prophecy is what Jesus and the apostles did, and it is the subject of this page.
+"Hebrew Roots" is also the name of a movement. It has no single creed, and this site parts from it at two points.
 
-1. **Studying the Old Testament's shadows and types, its Torah, its feasts, and its prophecy**, the
-   subject of the rest of this page, is what Jesus and the apostles did, and it is what this section
-   of the site is for.
-2. **"Hebrew Roots" as a theological movement** teaches things this site does not hold, chiefly that
-   the Church *is* Israel, or that Gentile believers are a scattered tribe of Israel rediscovering its
-   identity. Scripture sends the gospel to the nations *as* nations. [Israel and the
-   Church](israel-and-the-church.md) sets out why Scripture keeps the two distinct, and nothing below
-   blurs that line.
+### Are Gentile believers lost Israelites?
 
-A related error runs the other direction: treating study of the Torah as grounds for requiring
-Gentile believers to keep it. Paul's warning against it is some of his sharpest language: "if you
-accept circumcision, Christ will be of no advantage to you… you are severed from Christ, you who
-would be justified by the law" (Galatians 5:2-4). The Jerusalem council reached the same conclusion
-by a gentler route, refusing to place on Gentile disciples "a yoke… that neither our fathers nor we
-have been able to bear" (Acts 15:10). Studying what the Torah reveals about God's character, and what
-it foreshadows in Christ, is this page's subject; binding Gentile believers to keep it is the error
-both texts are written against.
+Some in the movement teach that Gentile believers are the scattered northern tribes of Israel
+rediscovering who they are. Paul tells his Gentile readers something else. He calls them "you Gentiles", "a
+wild olive shoot" grafted in among the natural branches (Romans 11:13, 17, ESV). They had been "alienated from
+the commonwealth of Israel and strangers to the covenants of promise" (Ephesians 2:12, ESV). James says God
+"visited the Gentiles, to take from them a people for his name" (Acts 15:14, ESV). You come to Israel's
+Messiah as you are, from the nations He promised to bless. [Israel and the
+Church](israel-and-the-church.md) sets out why Scripture keeps the two distinct, and [Israel's
+Regathering](israels-regathering-and-refining.md) reads the two sticks of Ezekiel 37 and Hosea's "Not My
+People" of Israel herself.
+
+### Must Gentile believers keep the Torah?
+
+The movement teaches that believers from the nations should keep the Torah. 119 Ministries states it
+carefully: "We believe Yahweh's instructions were not abolished," and also, "We cannot earn forgiveness or
+salvation by our works" (*Faith Statement*). Its texts are Matthew 5:17-19 and Romans 3:31.
+
+The Jerusalem council met over that very demand: "It is necessary to circumcise them and to order them to
+keep the law of Moses" (Acts 15:5, ESV). Peter called it "a yoke on the neck of the disciples that neither our
+fathers nor we have been able to bear" (Acts 15:10, ESV). The council then wrote to the Gentiles, "it has
+seemed good to the Holy Spirit and to us to lay on you no greater burden than these requirements" (Acts
+15:28, ESV), and named four (Acts 15:29). Years later thousands of Jewish believers in Jerusalem were still
+"zealous for the law", and the elders repeated the same four for the Gentiles (Acts 21:20, 25). The Torah
+was never laid on them.
+
+Paul covers food, feasts and Sabbath in one sentence, and the cross is his reason. God cancelled "the record
+of debt that stood against us", nailing it to the cross. "Therefore let no one pass judgment on you in
+questions of food and drink, or with regard to a festival or a new moon or a Sabbath" (Colossians 2:14, 16,
+ESV). A believer is free to keep a day "in honor of the Lord", and free to leave it (Romans 14:5-6). [The
+Appointed Times](../feasts/feasts.md#shadow-and-substance) works this through. Where law-keeping becomes the
+ground of standing with God, Paul's language is some of his sharpest: "You are severed from Christ, you who
+would be justified by the law" (Galatians 5:4, ESV).
 
 ## Key features
 
@@ -218,23 +236,27 @@ through in full.
 **Torah**, <span dir="rtl">תּוֹרָה</span> (*torah*, toh-RAH, H8451), is usually rendered "law" in
 English. TWOT glosses it *direction*, a noun from <span dir="rtl">יָרָה</span> (*yarah*, yah-RAH,
 H3384), a verb that can mean to point out or to teach. Jesus held every letter of it in place: "Not
-an iota, not a dot, will pass from the Law until all is accomplished" (Matthew 5:18). The psalmist
-had already called God's word a lamp to walk by (Psalm 119:105).
+an iota, not a dot, will pass from the Law until all is accomplished" (Matthew 5:18), and He warned against
+relaxing the least of its commandments (Matthew 5:19). He also said why He came: "to fulfill" the Law and the
+Prophets (Matthew 5:17, ESV). Matthew uses that verb, πληρόω (*plēroō*, G4137), twelve times of Scripture coming to
+its fulfilment, from the virgin's son (Matthew 1:22) to the thirty pieces of silver (Matthew 27:9). Hebrews names what
+follows: "when there is a change in the priesthood, there is necessarily a change in the law as well"
+(Hebrews 7:12, ESV). **So the Torah stands as Scripture to its last stroke, and it reaches its goal in
+Christ.** Read it as the psalmist did, as a lamp to walk by (Psalm 119:105), and look for Him in it.
 
 ### Festivals
 
 **Moed**, <span dir="rtl">מוֹעֵד</span> (*moed*, moh-ED, H4150, "appointed time"), is the word behind
-"the appointed feasts of the LORD" (Leviticus 23:4). Each one is a holy convocation, kept on its own
-calendar date every year, and the New Testament reads at least one of them as already fulfilled:
-"Christ, our Passover lamb, has been sacrificed. Let us therefore celebrate the festival… with the
-unleavened bread of sincerity and truth" (1 Corinthians 5:7-8). The [Feasts](../feasts/feasts.md)
+"the appointed feasts of the LORD" (Leviticus 23:4). Each has its set time in Israel's year, and the New Testament ties three of them to Christ's first coming:
+Passover (1 Corinthians 5:7), Firstfruits (1 Corinthians 15:20) and Weeks (Acts 2:1). The [Feasts](../feasts/feasts.md)
 section works through all seven in full. This page makes a narrower point: a church unfamiliar with
 what a feast was foreshadowing cannot recognise it being fulfilled.
 
 ### Creation
 
 The seven-day pattern is set at creation, before Israel receives a single command. "On the seventh
-day God finished his work… and he rested on the seventh day" (Genesis 2:2).
+day God finished his work… and he rested on the seventh day" (Genesis 2:2). The Sabbath command came later, at Sinai, as "a sign forever
+between me and the people of Israel" (Exodus 31:17, ESV).
 
 [A Day Is a Thousand Years](../last-things/day-is-a-thousand-years.md#six-days-of-history) follows
 that week through the whole of history, and [The Zadok Calendar](../feasts/zadok-calendar.md) traces
@@ -262,17 +284,14 @@ readers who knew the book, and he draws on it as a true example on this one poin
 
 Five verses earlier he alludes to another non-biblical work without naming it. The archangel Michael
 "disputing about the body of Moses" (Jude 9) has no source in the Old Testament's account of Moses's
-death (Deuteronomy 34:5-7). Which work Jude drew on is contested. Two study Bibles name the
-*Assumption of Moses*; the *ESV Study Bible* suggests "perhaps a lost section of a work called
-Testament of Moses." The Jewish work that survives under those titles (R. H. Charles published it as
-the *Assumption of Moses*) breaks off before Moses dies (12:8), so the dispute is not in what
-remains. Origen names the book: "The Ascension of Moses (a little treatise, of which the Apostle Jude
-makes mention in his Epistle)" (*De Principiis* 3.2.1). Either way, Jude expects his readers to
+death (Deuteronomy 34:5-7). Which work Jude drew on is contested. Origen names it
+"The Ascension of Moses (a little treatise, of which the Apostle Jude makes mention in his Epistle)" (*De
+Principiis* 3.2.1), and what survives of the *Assumption of Moses* breaks off before Moses dies. Either way, Jude expects his readers to
 recognise a story his letter does not stop to explain.
 
 Paul does the same with names. "Jannes and Jambres opposed Moses" (2 Timothy 3:8) names Pharaoh's
-magicians from Exodus 7, who go unnamed in Exodus. The names come from early extrabiblical Jewish
-writings (*ESV Study Bible*, note on 2 Timothy 3:8), and Paul expects Timothy to recognise them
+magicians from Exodus 7, who go unnamed in Exodus. The Damascus Document, found among the Dead Sea Scrolls, already knows the pair, as "Yohanah and his
+brother" (CD 5.18-19, this study's rendering), and Paul expects Timothy to recognise them
 without explanation.
 
 The Mishnah is a different case. It was redacted around AD 200, after the New Testament, so no New
@@ -283,15 +302,6 @@ feasts, and how much of that a first-century Jew would already have known is deb
 therefore cites it as background: the four cups of the Passover Seder in [The Last Supper and the
 Cups of Passover](../feasts/last-supper-four-cups.md), and the shofar procedure behind [the Feast of
 Trumpets](../feasts/trumpets.md).
-
-## Why this still matters for the church today
-
-Paul says why. "Whatever was written in former days was written for our instruction" (Romans 15:4).
-He writes that of the Old Testament, to a church centuries after it was first written, and he calls
-it instruction.
-
-A church that treats the Old Testament as solved background reading loses what Paul says you still
-need for endurance and hope.
 
 ## Discussion questions
 
@@ -306,11 +316,11 @@ need for endurance and hope.
 3. **Christ.** Jesus opened the Hebrew Scriptures to explain Himself on the Emmaus road (Luke 24:27)
    before a single Gospel had been written. What does that say about how much of the church's
    Christology was already available before the New Testament existed?
-4. **The law.** Jesus said that "not an iota, not a dot, will pass from the Law until all is
+4. **The hard part.** Jesus said that "not an iota, not a dot, will pass from the Law until all is
    accomplished" (Matthew 5:18). At the Jerusalem council Peter refused to place "a yoke on the neck
    of the disciples that neither our fathers nor we have been able to bear" (Acts 15:10). What place
    does the Torah have in a Gentile believer's life when both texts are read together?
-5. **The hard part.** At Pentecost Peter says God swore to David "that he would set one of his
+5. **The text in its context.** At Pentecost Peter says God swore to David "that he would set one of his
    descendants on his throne" and that Jesus is now "exalted at the right hand of God" (Acts 2:30,
    33). Weeks earlier Jesus left the question of restoring the kingdom to Israel with "times or
    seasons that the Father has fixed" (Acts 1:6-7), and Peter later says heaven must receive Jesus
@@ -340,8 +350,8 @@ need for endurance and hope.
   Jewish writing, not from Exodus itself).
 - *CSB Ancient Faith Study Bible* (Holman) — book introduction to Jude, naming the *Assumption of
   Moses* as Jude's likely source at v. 9 alongside its quotation of 1 Enoch at vv. 14-15.
-- *NLT Life Application Study Bible*, third edition (Tyndale, 2019) — note on Jude 9, concurring on
-  *The Assumption of Moses*.
+- 119 Ministries, [Faith Statement](https://www.119ministries.com/about-us/faith-statement/) — a Torah-keeping
+  ministry's own words, read 26 December 2026.
 
 **Extra-biblical witnesses**
 

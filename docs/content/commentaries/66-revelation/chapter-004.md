@@ -22,7 +22,6 @@ draft: false
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 4:10-11
 - [The Lampstand](../../jesus/the-heavenly-pattern/lampstand.md) — 4:5
 - [The Tribulation: Daniel's Seventieth Week, Year by Year](../../last-things/tribulation.md) — 4:1
-- [The Trumpet Call of God](../../last-things/trumpet.md) — 4:1
 - [The Two Witnesses](../../last-things/two-witnesses.md) — 4:1
 - [They Were Given White Robes](../../last-things/they-were-given-white-robes.md) — 4:4
 - [True Worship](../../christian-life/true-worship.md) — 4:8-11

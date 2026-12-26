@@ -14,6 +14,7 @@ draft: false
 
 - [A New Heaven and a New Earth](../../last-things/new-heaven-and-new-earth.md) — 12:2
 - [Feast of Trumpets: Yom Teruah](../../feasts/trumpets.md) — 12:1-2
+- [How to Read the Bible](../../scripture/how-to-read-the-bible.md) — 12:8-9
 - [Immediately After: Daniel's Seventieth Week and the Olivet Discourse](../../last-things/immediately-after.md) — 12:1
 - [Israel's Regathering and Refining](../../israel-and-church/israels-regathering-and-refining.md) — 12:1
 - [Precious Stones in Scripture](../../god/precious-stones.md) — 12:3

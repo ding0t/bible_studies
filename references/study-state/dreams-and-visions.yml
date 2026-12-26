@@ -170,3 +170,12 @@ evidence:
   - {id: jer-23-32-esv, what: "v.32 'I did not send them or charge them'", tool: study_verse, args: {book: Jer, chapter: 23, verse: 32, work_id: esv-study-bible}, path: "0.text", expect_contains: "I did not send them or charge them", checked: 2026-10-09}
   - {id: jer-23-40-esv, what: "Jeremiah 23 runs to v.40, so v.32 is not the closing verse", tool: study_verse, args: {book: Jer, chapter: 23, verse: 40, work_id: esv-study-bible}, path: "0.text", expect_contains: "everlasting reproach", checked: 2026-10-09}
   - {id: matt-1-20-esv, what: "Matt 1:20 instructs Joseph to take Mary as wife (not a protective warning)", tool: study_verse, args: {book: Matt, chapter: 1, verse: 20, work_id: esv-study-bible}, path: "0.text", expect_contains: "do not fear to take Mary as your wife", checked: 2026-10-09}
+
+review_2026-12-26:
+  skill: review-bible-study + read-bible-study (subagent), applied by the main session; author to read before publishing. First full review.
+  applied:
+    - "Genesis 37: the brothers and Jacob understood at once (37:8, 10); Genesis' own verdict is 42:6, 9. Joseph gave no interpretation. Four dreams direct Joseph, one the magi."
+    - "Acts: Cornelius' vision came first; Peter was perplexed and the Spirit and events made it plain (10:17-20, 28, 34); Paul's companions concluded together (16:10); Ananias and Saul added (9:10-12)."
+    - "Joel 2 / Acts 2: the Spirit poured out, the signs of sun and moon still ahead."
+    - "A dream from God is God speaking (Numbers 12:6); the straw is 'lying dreams' (Jeremiah 23:32). Deuteronomy 18:22 added beside 13:1-5. Christ test from 1 John 4:2. Jude's 'authority' is the Lord's (Jude 1:4)."
+    - "Pointer to the three dream accounts removed: they are drafts on purpose. Hebrew words for vision added. God-shows sentences for Joseph, Daniel and Acts 10. Heading renamed."

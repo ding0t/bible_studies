@@ -15,6 +15,7 @@ draft: false
 - [Biblical Numerology](../../scripture/numerology.md) — 119 (primary passage)
 - [Ancient Texts and Manuscripts](../../scripture/ancient-texts-manuscripts.md) — 119:89
 - [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 119:105
+- [How to Read the Bible](../../scripture/how-to-read-the-bible.md) — 119:18
 - [Know the Truth](../../christian-life/know-the-truth.md) — 119:160
 - [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 119:9-11
 - [Those Who Sigh and Groan: A Heart After God's Own](../../christian-life/those-who-sigh-and-groan.md) — 119:136

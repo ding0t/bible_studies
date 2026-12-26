@@ -56,9 +56,9 @@ FEASTS = [
     ("passover", ["Passover"], 0, 14, "full", "Nisan 14", "1 Cor 5:7", 140),
     ("unleavened-bread", ["Unleavened", "Bread"], 0, 15, "full", "Nisan 15–21", "1 Cor 5:8", 170),
     ("firstfruits", ["Firstfruits"], 0, 17, "full", "after the Sabbath", "1 Cor 15:20", 200),
-    ("weeks", ["Weeks"], 2, 6, "full", "fifty days on", "Acts 2:1", 230),
+    ("weeks", ["Weeks"], 2, 6, "full", "the fiftieth day", "Acts 2:1", 230),
     ("trumpets", ["Trumpets"], 6, 1, "new", "Tishri 1", "1 Thess 4:16?", 330),
-    ("day-of-atonement", ["Atonement"], 6, 10, "half", "Tishri 10", "Heb 9:12; Zech 12:10", 0),
+    ("day-of-atonement", ["Atonement"], 6, 10, "half", "Tishri 10", "Heb 9:12; Zech 12:10?", 0),
     ("tabernacles", ["Tabernacles"], 6, 15, "new", "Tishri 15–21", "Zech 14:16", 30),
 ]
 
@@ -251,8 +251,9 @@ def wheel():
     out.append(f'<circle cx="{cx}" cy="{cy}" r="{r_core}" fill="#efe2c4" stroke="{GOLD_EDGE}" stroke-width="1.5"/>')
     out.append(f'<text x="{cx}" y="{cy - 22}" text-anchor="middle" font-size="26" fill="{INK}" direction="rtl">מועדי יהוה</text>')
     out.append(f'<text x="{cx}" y="{cy + 6}" text-anchor="middle" font-size="15" fill="{INK}">moʿade YHWH</text>')
-    out.append(f'<text x="{cx}" y="{cy + 26}" text-anchor="middle" font-size="13" font-style="italic" fill="{MUTED}">“my appointed feasts”</text>')
-    out.append(f'<text x="{cx}" y="{cy + 44}" text-anchor="middle" font-size="13" fill="{MUTED}">Leviticus 23:2</text>')
+    out.append(f'<text x="{cx}" y="{cy + 26}" text-anchor="middle" font-size="13" font-style="italic" fill="{MUTED}">“the appointed feasts</text>')
+    out.append(f'<text x="{cx}" y="{cy + 41}" text-anchor="middle" font-size="13" font-style="italic" fill="{MUTED}">of the LORD”</text>')
+    out.append(f'<text x="{cx}" y="{cy + 59}" text-anchor="middle" font-size="13" fill="{MUTED}">Leviticus 23:2</text>')
 
     by_slug = {f[0]: f for f in FEASTS}
     first_angle, weeks_angle = by_slug["passover"][-1], by_slug["weeks"][-1]

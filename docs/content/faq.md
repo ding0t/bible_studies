@@ -5,7 +5,7 @@ description: "Short answers to the questions readers arrive with — who writes 
 tags: ["faq", "reference"]
 draft: false
 date_created: 2026-09-05
-date_modified: 2026-11-28
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -129,15 +129,16 @@ The distinctive outcomes follow from that:
 
 No. Two different things share that phrase. Studying the Old Testament's types, its Torah, its
 feasts and its prophecy is what Jesus and the apostles did, and this site does a lot of it. The
-*movement* called Hebrew Roots teaches something else — that the Church simply is Israel, or that
-Gentile believers are a scattered tribe recovering their identity — and this site does not hold
-that. → [Cautions](israel-and-church/hebrew-roots.md#cautions)
+*movement* called Hebrew Roots teaches that believers from the nations should keep the Torah, and some in
+it teach that Gentile believers are Israel's scattered tribes. This site holds neither.
+→ [The Hebrew Roots movement](israel-and-church/hebrew-roots.md#the-hebrew-roots-movement-and-what-gentiles-are-asked-to-keep)
 
 ### Do you think Christians have to keep the Torah or the feasts?
 
-No, and Paul's warning against it is his sharpest language anywhere (Galatians 5:2-4). Studying what
-the Torah reveals about God's character, and what it foreshadows in Christ, is not the same as being
-bound to keep it. → [Cautions](israel-and-church/hebrew-roots.md#cautions)
+No. The Jerusalem council settled it for Gentile believers (Acts 15:28-29), and Paul says "let no one pass
+judgment on you" over food, a festival or a Sabbath (Colossians 2:16, ESV). You are free to study the Torah
+for what it shows of God and of Christ, and free to keep a day in honour of the Lord (Romans 14:5-6).
+→ [The Hebrew Roots movement](israel-and-church/hebrew-roots.md#the-hebrew-roots-movement-and-what-gentiles-are-asked-to-keep)
 
 ### Do you treat 1 Enoch, the Apocrypha or the Dead Sea Scrolls as Scripture?
 

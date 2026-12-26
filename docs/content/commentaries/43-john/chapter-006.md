@@ -16,6 +16,7 @@ draft: false
 - [Philip](../../biblical-figures/philip.md) — 6:5-7 (primary passage)
 - ["I Will Not Drink Again": The Last Supper and the Cups of Passover](../../feasts/last-supper-four-cups.md) — 6:53-58
 - [Andrew](../../biblical-figures/andrew.md) — 6:8-9
+- [As the Snake Was Lifted Up: The Bronze Serpent and the Son of Man](../../jesus/as-the-snake-was-lifted.md) — 6:40
 - [Assurance of Salvation](../../salvation/assurance-of-salvation.md) — 6:37-40
 - [Faith](../../salvation/faith.md) — 6:28-29
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 6:4

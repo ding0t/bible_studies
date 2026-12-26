@@ -26,6 +26,7 @@ draft: false
 - [Justified](../../salvation/justified.md) — 9:18-21
 - [Melchizedek in Second Temple Judaism](../../scripture/melchizedek-in-second-temple-judaism.md) — 9:24-27
 - [Prayer: Communion with God](../../christian-life/prayer-as-communion.md) — 9:2-23
+- [The Appointed Times](../../feasts/feasts.md) — 9:27
 - [The End of the Age](../../last-things/end-of-the-age.md) — 9:27
 - [The Image and the Kingdoms: Daniel 2 and 7 Through History](../../last-things/the-image-and-the-kingdoms.md) — 9:24-27
 - [The Names of Jesus](../../jesus/names-of-jesus.md) — 9:25-26

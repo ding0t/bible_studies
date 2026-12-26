@@ -115,3 +115,12 @@ resources_consulted:
   - {type: other, title: "Mishnah Avot 3:2, 3:6", author: "Joshua Kulp, Mishnah Yomit, Sefaria (CC-BY)", note: "3:6 counts ten, five, three, two, one -- verified via Sefaria API 2026-10-01"}
   - {type: other, title: "bible-text.db", author: "MACULA SBLGNT/WLC, unfoldingWord ULT/UGNT, LXX lemmas", note: "interlinear, counts, trace"}
 last_updated: "2026-10-01"
+
+review_2026-12-26:
+  skill: review-bible-study + read-bible-study (subagent), applied by the main session; author to read before publishing. First full review.
+  applied:
+    - "2 Corinthians 2 no longer said to be the man of 1 Corinthians 5; the text does not say so."
+    - "2 Corinthians 1:11, the obvious objection, added: many pray so that many give thanks."
+    - "Binding and loosing: the form is a settled state and does not date heaven's decision (Luke 12:52)."
+    - "The case for the discipline setting rests on the paragraph's links, not on pragma. 1 Corinthians 5:4 uses synago in Jesus' name in a discipline case."
+    - "Gentile and tax collector from Matthew's own usage (5:46-47; 9:10-13; 11:19; 21:31) and 1 Corinthians 5:9-11. Deity from Zephaniah 3:17, Joel 2:27 and Exodus 20:24 first, Mishnah after."

@@ -57,3 +57,12 @@ revision_2026-10-09_messiah_first:
   left_for_author:
     - "Contested timing of the Davidic throne (Acts 2:30-36) is stated both ways and resolved toward the statement of faith's End times position; check the wording suits you."
     - "Not run: refresh_frontmatter_provenance.py and commentary_index.py (bible_references grew) -- run both before committing."
+
+review_2026-12-26:
+  skill: review-bible-study + read-bible-study (subagent), applied by the main session; author to read before publishing
+  applied:
+    - "Cautions rebuilt as 'The Hebrew Roots movement, and what Gentiles are asked to keep': Torah-keeping named as the movement's own claim, quoted from 119 Ministries' Faith Statement (read 2026-12-26), and answered from Acts 15:5-29, Acts 21:25 and Colossians 2:14-16. The council's ruling is 15:28-29; 15:10 is Peter."
+    - "Lost tribes answered from Romans 11:13, 17, Ephesians 2:12 and Acts 15:14. No primary two-house statement was reachable, so it is attributed to 'some in the movement'."
+    - "Matthew 5:17-19 answered: pleroo, 12 of Matthew's 16 uses of Scripture fulfilled; Hebrews 7:12."
+    - "David's throne: grounds given (Luke 1:33; Acts 1:3-7; Revelation 3:21), still marked contested. The Church is new (Ephesians 2:15; 3:5)."
+    - "Festivals: three feasts tied to the first coming. Sabbath a sign to Israel (Exodus 31:17). Jannes and Jambres: CD 5.18-19. FAQ answers brought into line."

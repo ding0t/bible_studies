@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Matthew 13:36-43; Matthew 24:3; Matthew 28:20"
 bible_references: ["Matthew 13:24-30", "Matthew 13:36-43", "Matthew 13:47-50", "Matthew 24:3", "Matthew 24:14-15", "Matthew 24:29-31", "Matthew 28:18-20", "Matthew 12:32", "Daniel 9:27", "Daniel 12:4", "Daniel 12:13", "Hebrews 1:2", "Hebrews 9:26-28", "1 Corinthians 10:11", "Galatians 1:4", "Romans 12:2", "Titus 2:12-13", "1 Thessalonians 4:17", "Revelation 3:10", "Revelation 7:9-14"]
 date_created: 2026-10-03
-date_modified: 2026-10-31
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -16,13 +16,12 @@ ai_provider_models:
 
 The disciples sat with Jesus on the Mount of Olives and asked Him about "the end of the age"
 (Matthew 24:3, ESV). Matthew's Gospel closes on the same words. "I am with you always, to the end of
-the age" (Matthew 28:20, ESV). Between those two sentences sit a harvest, a net and the coming of the
-Son of Man. Then Hebrews says the end of the ages has already come.
+the age" (Matthew 28:20, ESV). Earlier in the Gospel Jesus had used them to explain a harvest and a
+net (Matthew 13:39-40, 49). Then Hebrews says the end of the ages has already come.
 
-**In one sentence:** Jesus took Daniel's word for the end and named three things by it: the harvest
-that separates the righteous from the wicked, His own coming, and the limit of His promise to be with
-you every day; the apostles say that end began at the cross, so you live between its opening and its
-close.
+**In one sentence:** Matthew uses Daniel's word for the end for three things: the harvest that separates the
+righteous from the wicked, the coming of Jesus, and the limit of His promise to be with you every day; Hebrews
+and Paul say the end of the ages has already come, so you live between its opening and its close.
 
 This study covers the line between the two ages: what the New Testament calls its close, and when.
 The age on the far side of the line is in [A New Heaven and a New Earth](new-heaven-and-new-earth.md#the-age-to-come).
@@ -37,11 +36,12 @@ thousand years, is in [A Day Is a Thousand Years](day-is-a-thousand-years.md).
 
 **Prophecy.** Daniel was told to seal his book "until the time of the end" (Daniel 12:4, ESV). Both
 Greek versions of Daniel call that end the συντέλεια (*synteleia*), and Jesus uses the same word for
-the close of this age (Matthew 24:3). The close comes when the Son of Man sends His angels to gather
+the close of this age (Matthew 13:39-40, 49; 28:20). The close comes when the Son of Man sends His angels to gather
 and to separate (Matthew 13:41; 24:31).
 
 **Prophecy fulfilled.** Christ "has appeared once for all at the end of the ages to put away sin by
-the sacrifice of himself" (Hebrews 9:26, ESV). The end Daniel waited for opened at the cross.
+the sacrifice of himself" (Hebrews 9:26, ESV). Daniel was told that "an anointed one
+shall be cut off" (Daniel 9:26, ESV). The time of the end he sealed his book for is still ahead (Daniel 12:1-4).
 
 ### Lessons about Jesus
 
@@ -51,8 +51,8 @@ the sacrifice of himself" (Hebrews 9:26, ESV). The end Daniel waited for opened 
 - **Jesus is God with you.** He promises His presence "all the days" (Matthew 28:20). Only God is
   everywhere at once, and Matthew opened his Gospel calling Jesus "Immanuel … God with us" (Matthew
   1:23, ESV).
-- **Jesus ended one thing and will end another.** His sacrifice opened the end of the ages (Hebrews
-  9:26). His second appearing will close it, "to save those who are eagerly waiting for him" (Hebrews
+- **Jesus dealt with sin once and is coming to save.** He "put away sin by the sacrifice of himself"
+  (Hebrews 9:26, ESV), and He will appear a second time, "to save those who are eagerly waiting for him" (Hebrews
   9:28, ESV).
 
 ### Memory verses
@@ -69,7 +69,7 @@ the sacrifice of himself" (Hebrews 9:26, ESV). The end Daniel waited for opened 
 
 ### Be Transformed
 
-- **Think.** This age has a date on it. God fixed its end, began it at the cross, and will finish it
+- **Think.** This age has a date on it. God fixed its end, and will finish it
   when Jesus comes. You belong to the age that is coming.
 - **Attitude.** Live unhurried and unafraid. The Lord of the harvest is with you every day until He
   returns, and He sorts the field Himself.
@@ -91,7 +91,7 @@ In Jesus' name. Amen.
 - [Two ages](#two-ages). The frame Jesus' hearers already held: this age, the age to come, and one
   judgment between them.
 - [Daniel's word for the end](#daniels-word-for-the-end). Where Matthew's συντέλεια comes from.
-- [Matthew's three hinges](#the-harvest-at-the-close-of-the-age). The harvest and the net (Matthew 13),
+- [The harvest at the close of the age](#the-harvest-at-the-close-of-the-age), and Matthew's other two uses. The harvest and the net (Matthew 13),
   the disciples' question (Matthew 24:3), and the promise "all the days" (Matthew 28:20), with the
   question of where the church is at the close.
 - [The end has already come](#the-end-has-already-come). Hebrews 9:26 and 1 Corinthians 10:11, and
@@ -122,6 +122,8 @@ Thousand Years](day-is-a-thousand-years.md#the-talmud-the-world-runs-on-a-sabbat
 through that count, and [The Zadok Calendar](../feasts/zadok-calendar.md#the-enoch-wheels-140-jubilees)
 the jubilees it is reckoned in. This study needs only the line itself.
 
+2 Esdras also places a reign of Messiah, four hundred years long, before that judgment (2 Esdras 7:28-33).
+
 One line, one break: that is the top half of the chart below. The New Testament keeps the two ages
 and finds that the break between them has a beginning and a close.
 
@@ -133,13 +135,14 @@ Legacy Standard Bible footnotes Matthew 13:39 and 24:3 "Or consummation". αἰ�
 age, a span of time, and the SBLGNT uses it 122 times.
 
 **The phrase belongs to Matthew.** συντέλεια occurs six times in the New Testament: Matthew 13:39,
-40, 49; 24:3; 28:20, and Hebrews 9:26. Mark and Luke never use it.
+40, 49; 24:3; 28:20, and Hebrews 9:26. Mark and Luke never use the noun; Mark's form of the disciples' question has its verb,
+συντελεῖσθαι (*synteleisthai*, G4931, Mark 13:4).
 
 **It is Daniel's word.** The angel told Daniel, "shut up the words and seal the book, until the time of
 the end" (Daniel 12:4, ESV). The Hebrew is <span dir="rtl">עַד־עֵת קֵץ</span> (*ad-et qets*), "until
-the time of the end", from קֵץ (*qets*, H7093), "end". Both Greek translations of Daniel render it
+the time of the end", from <span dir="rtl">קֵץ</span> (*qets*, H7093), "end". Both Greek translations of Daniel render it
 ἕως καιροῦ συντελείας, "until the time of the *synteleia*". The Old Greek, made before Christ, uses
-συντέλεια 23 times in the book. Theodotion's later version keeps it at the points that matter here:
+συντέλεια 23 times in the book. Theodotion's later version often prefers another word, πέρας, and keeps συντέλεια at the points that matter here:
 the end of the seventieth week (Daniel 9:27), the time of the end (Daniel 12:4), and Daniel's own
 rising "at the end of the days" (Daniel 12:13, ESV).
 
@@ -155,7 +158,7 @@ cross.
 
 ## The harvest at the close of the age
 
-The first three uses come together, in the two parables Jesus explained to His disciples in private
+The first three uses come together, in two of the parables Jesus explained to His disciples in private
 (Matthew 13:36).
 
 ### The weeds and the wheat
@@ -178,7 +181,8 @@ Four things are fixed. The field is the world (Matthew 13:38). Both grow in it t
 The angels do the separating, and the Son of Man sends them. The wicked are removed first, and the
 righteous are left to shine. "Shine like the sun" echoes Daniel again: "those who are wise shall shine
 like the brightness of the sky above" (Daniel 12:3, ESV), one verse before the sealed book and the time
-of the end.
+of the end. The verb is ἐκλάμπω (*eklampō*, G1584), its only use in the New Testament, and Theodotion's Daniel has it in
+that verse.
 
 ### The net
 
@@ -212,12 +216,12 @@ On the Mount of Olives the disciples asked, "Tell us, when will these things be,
 sign of your coming and of the end of the age?" (Matthew 24:3, ESV).
 
 The Greek puts the two nouns under one article: τῆς σῆς παρουσίας καὶ συντελείας τοῦ αἰῶνος, "the
-your-coming-and-close-of-the-age". παρουσία (*parousia*, G3952) is an arrival, the word for a king's
+your-coming-and-close-of-the-age". παρουσία (*parousia*, G3952) is an arrival or presence, and it could name a king's formal
 visit. The grammar pairs the coming and the close as one subject of one question. It does not by
 itself prove they are a single event, since the rule that would require that applies to persons, and
 these are things. The rest of the chapter does the joining.
 
-Jesus answers in order. First come wars, famines and false messiahs, which are "the beginning of the
+Jesus answers in order. First come false messiahs, wars and famines, which are "the beginning of the
 birth pains" (Matthew 24:8, ESV). Then "this gospel of the kingdom will be proclaimed throughout the
 whole world as a testimony to all nations, and then the end will come" (Matthew 24:14, ESV). Then
 Daniel's abomination (Matthew 24:15) and a tribulation without equal (Matthew 24:21). Then:
@@ -237,8 +241,10 @@ Daniel 9:27, and the coming is Christ's visible return at its end (Revelation 19
 placement rests on three things in the text: Daniel's word in the disciples' question, Daniel's
 abomination in Jesus' answer, and "immediately after the tribulation" before the coming. Readers who
 see no future seventieth week place the close at the same return, with the tribulation spread across
-the whole church age. Both put the end of the age at Christ's coming in glory. That coming also
-opens the age to come, which [A New Heaven and a New Earth](new-heaven-and-new-earth.md#where-the-thousand-years-fits)
+the whole church age. Both put the end of the age at Christ's coming in glory. Others read the close of the age as the fall of
+Jerusalem in AD 70. Matthew's other uses stand against that: the angels' harvest, and the limit of a promise made to a
+church that is still making disciples. Christ's coming also
+opens the age to come (Matthew 19:28; Luke 20:35), which [A New Heaven and a New Earth](new-heaven-and-new-earth.md#where-the-thousand-years-fits)
 follows through the thousand years to the new creation.
 
 [The Olivet Discourse](olivet-discourse.md) works through the whole answer, and
@@ -288,13 +294,14 @@ faith becomes presence face to face. The case for the timing itself rests on oth
 apostles stand for the church, "all the days" has no break in it, so the church is on earth until the
 end of the age. They count this verse among their strongest.
 
-This study holds the dispensational reading with moderate confidence, because Matthew 28:20 neither
+This site holds the timing on those other texts. How Matthew 28:20 fits it is an inference, held with moderate
+confidence, because the verse neither
 names a rapture nor rules one out. Both readings agree on the part you need for today. Jesus is with
 you this day, and every day after it, until He comes.
 
 ## The end has already come
 
-Matthew puts the end of the age at the harvest. Two letters put it in the past.
+Matthew puts the end of the age at the harvest. Two letters say it has already come.
 
 > ✝️ Hebrews 9:26-28 (ESV)
 >
@@ -315,24 +322,25 @@ study in [A Day Is a Thousand Years](day-is-a-thousand-years.md#the-last-days-ar
 which places the last days in the week of history. This section follows the other phrase, "the end of
 the ages".
 
-So the end of the ages has two points in the New Testament. It opened when Christ "appeared once for
-all … by the sacrifice of himself" (Hebrews 9:26). It closes when He "will appear a second time"
-(Hebrews 9:28). Hebrews counts them: ἅπαξ (*hapax*, G530), "once", for the first, and ἐκ δευτέρου
-(*ek deuterou*), "a second time", for the next.
+Put the two together and the end of the ages has an opening and a close. That is an inference, and a
+sound one. Hebrews says it had come when Christ "appeared once for all" to put away sin (Hebrews 9:26, ESV):
+at His first coming, with the cross as its decisive act. Matthew puts its close at His return. And Hebrews counts the
+two appearings: ἅπαξ (*hapax*, G530), "once", for the first, and ἐκ δευτέρου
+(*ek deuterou*), "a second time", for the next (Hebrews 9:28).
 The ESV Study Bible reads Hebrews 9:26 this way: the end of the ages was inaugurated by Christ's death
 and awaits its consummation at His return (*ESV Study Bible*, on Hebrews 9:25-26). The NIV Biblical
-Theology Study Bible says the same of 1 Corinthians 10:11.
+Theology Study Bible says the same on Hebrews 9:26, and counts Jesus' incarnation, death and exaltation together as
+the start.
 
-This is settled teaching across the traditions. The disagreement is over what fills the span between
+The traditions widely agree on this. The disagreement is over what fills the span between
 the two points, and the dispensational answer is the church age followed by Daniel's seventieth week.
 
-[![A Larkin-style chart in two parts. Above, the Jewish two-age frame: this age and the age to come, divided by a single judgment, from 1 Enoch 16:1 and 2 Esdras 7:43. Below, the New Testament version: a red span marked the end of the ages opens at the cross, where it 'has come' (Hebrews 9:26; 1 Corinthians 10:11), and closes at Christ's return after Daniel's seventieth week, 'the close of the age' (Matthew 13:39-43; 24:3). The church age runs between them under Matthew 28:20's 'all the days'. A dashed arc carries the church up to the clouds before the week, placed by inference; a solid arc brings Christ down at its end. Beyond the return come the thousand years, dashed as the first stage of the age to come, and the new creation. Cards sort the texts by where they fall.](../assets/img/last-things/end-of-the-ages.svg)](../assets/img/last-things/end-of-the-ages.svg)
+[![A Larkin-style chart in two parts. Above, the Jewish two-age frame: this age and the age to come, divided by a single judgment, from 1 Enoch 16:1 and 2 Esdras 7:43. Below, the New Testament version: a red span marked the end of the ages opens at Christ's first coming and the cross, where it 'has come' (Hebrews 9:26; 1 Corinthians 10:11), and closes at Christ's return after Daniel's seventieth week, 'the end of the age' (Matthew 13:39-43; 24:3). The church age runs between them under Matthew 28:20's 'all the days'. A dashed arc carries the church up to the clouds before the week, placed by inference; a solid arc brings Christ down at its end. Beyond the return come the thousand years, dashed as the first stage of the age to come, and the new creation. Cards sort the texts by where they fall.](../assets/img/last-things/end-of-the-ages.svg)](../assets/img/last-things/end-of-the-ages.svg)
 
-**This shows that God has already begun to finish this age, and He began with the cross.** The sin
-that would have had to be dealt with "repeatedly since the foundation of the world" was put away once
-(Hebrews 9:26). That is the atonement, and it is the first act of the end. So the second act is
-certain. You wait for Christ "not to deal with sin but to save" (Hebrews 9:28), because the sin was
-dealt with when the end began.
+**This shows that God has already begun to finish this age, and He began with the cross.** Christ
+did not have to "suffer repeatedly since the foundation of the world"; He put sin away once (Hebrews 9:26, ESV). That is the atonement, and it is the first act of the end. So the second act is
+certain. You wait for Christ "not to deal with sin but to save" (Hebrews 9:28), because the sin has been
+dealt with.
 
 ## Living in this age
 
@@ -355,7 +363,8 @@ Romans 12:2 uses the same noun:
 > you may discern what is the will of God, what is good and acceptable and perfect.
 
 "This world" is τῷ αἰῶνι τούτῳ (*tō aiōni toutō*), "this age". The ESV, NIV, NASB, LSB, NKJV, WEB and
-ASV all translate it "world". The CSB alone keeps "Do not be conformed to this age" (Romans 12:2, CSB).
+ASV all translate it "world". Of these versions the CSB keeps "Do not be conformed to this age" (Romans 12:2,
+CSB) in its text, and the LSB footnotes "Or age".
 "World" is a fair translation, and αἰών does sometimes mean the world as it now runs. But "age" keeps
 the time in it. Paul's command assumes the two ages: do not take the shape of an age that is ending,
 when you belong to the one that is coming. If you read Romans 12 in the ESV or NIV, read "age" where
@@ -363,24 +372,24 @@ it says "world" and the command carries its date.
 
 **This shows that God transforms you ahead of time.** The renewing of your mind is the age to come
 arriving in you before it arrives in the world (Hebrews 6:5). So every time you refuse the shape of
-this age, you are living the end of the ages that Christ opened at the cross.
+this age, you are living as someone the age to come has already claimed.
 
 ## Discussion Questions
 
-1. συντέλεια means a completion, the point where a thing is finished. Daniel's angel sealed the book
+1. **The language.** συντέλεια means a completion, the point where a thing is finished. Daniel's angel sealed the book
    "until the time of the end" (Daniel 12:4). What did Daniel have to do while he waited (Daniel
    12:13), and what does that ask of you?
-2. In Matthew 13:30 the master refuses to let his servants pull up the weeds. Why does he wait, and
+2. **The text in its context.** The disciples put "your coming" and "the end of the age" in one question (Matthew
+   24:3). Where in Matthew 24 does Jesus join the two?
+3. **The harvest.** In Matthew 13:30 the master refuses to let his servants pull up the weeds. Why does he wait, and
    what does that tell you about the work Jesus gives His people now?
-3. The disciples put "your coming" and "the end of the age" in one question (Matthew 24:3). Where in
-   Matthew 24 does Jesus join the two, and what comes between the question and the answer?
-4. Matthew 28:20 runs "to the end of the age", and this site holds that the church is caught up before
-   the tribulation. Read the two parts of the dispensational answer and the case against it. Which
-   points does the text settle, and which does it leave open?
-5. Hebrews says Christ appeared "at the end of the ages" (Hebrews 9:26). What changes in how you read
-   the news if the end has already begun?
-6. Romans 12:2 says "Do not be conformed to this age." Name one way this age has shaped your habits.
-   What would it look like this week to live as someone who belongs to the age to come?
+4. **Christ.** Hebrews says Christ appeared "once for all at the end of the ages" and "will appear a second time"
+   (Hebrews 9:26, 28, ESV). What does each appearing do about sin?
+5. **The hard part.** Jesus promises to be with His disciples "to the end of the age" (Matthew 28:20, ESV), and Paul
+   says the church will be caught up, "and so we will always be with the Lord" (1 Thessalonians 4:17, ESV). How do
+   you hold the two promises together?
+6. **Be transformed.** Romans 12:2 says "Do not be conformed to this age" (CSB). Name one way this age has shaped your
+   habits. What would it look like this week to live as someone who belongs to the age to come?
 
 ## References & Recommended Reading
 
@@ -396,7 +405,7 @@ this age, you are living the end of the ages that Christ opened at the cross.
 - **CSB Ancient Faith Study Bible** (Holman) — footnotes on Matthew 28:20 and 1 Corinthians 10:11.
   Christian Standard Bible text of Romans 12:2.
 - R. H. Charles, trans., *The Book of Enoch* (Oxford, 1912), 16:1; *2 Esdras* in the King James
-  Apocrypha, 7:43 and 8:1. Both in the public domain.
+  Apocrypha, 7:28-33, 7:43 and 8:1. Both in the public domain.
 - Original-language data from this project's `bible-text.db` — MACULA Greek (SBLGNT) for συντέλεια and
   αἰών; MACULA Hebrew (WLC) for Daniel 12:4 and 12:13; the Brenton Septuagint and the LXX lemma files
   for the Old Greek and Theodotion versions of Daniel.

@@ -20,6 +20,7 @@ draft: false
 - [Faith](../../salvation/faith.md) — 11:6
 - [Firstfruits: The Sheaf Waved on the Third Day](../../feasts/firstfruits.md) — 11:16
 - [Grace](../../salvation/grace.md) — 11:2-6
+- [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 11:13-18
 - [Immediately After: Daniel's Seventieth Week and the Olivet Discourse](../../last-things/immediately-after.md) — 11:25-26
 - [Israel's Regathering and Refining](../../israel-and-church/israels-regathering-and-refining.md) — 11:26-27
 - [Know the Truth](../../christian-life/know-the-truth.md) — 11:1

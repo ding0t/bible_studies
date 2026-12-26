@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [The Trumpet Call of God](../../last-things/trumpet.md) — 8:6-13 (primary passage)
 - [How God Answers Prayer](../../christian-life/how-god-answers-prayer.md) — 8:3-5
 - [The Bright Morning Star: How Scripture Uses 'Star'](../../jesus/the-bright-morning-star.md) — 8:12
 - [The Golden Altar of Incense](../../jesus/the-heavenly-pattern/incense-altar.md) — 8:3-5

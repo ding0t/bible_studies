@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [The Trumpet Call of God](../../last-things/trumpet.md) — 11:15-19 (primary passage)
 - [The Two Witnesses](../../last-things/two-witnesses.md) — 11:1-14 (primary passage)
 - [Ezekiel's Temple: The Glory Comes Back to Stay](../../last-things/ezekiels-temple.md) — 11:1-2
 - [Feast of Trumpets: Yom Teruah](../../feasts/trumpets.md) — 11:12-15

@@ -14,6 +14,7 @@ draft: false
 
 - [Faith](../../salvation/faith.md) — 3:14-22
 - [Heaven and Earth Will Pass Away](../../last-things/heaven-and-earth-will-pass-away.md) — 3:3
+- [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 3:21
 - [Know the Truth](../../christian-life/know-the-truth.md) — 3:14
 - [Pride](../../sin/pride.md) — 3:14-18
 - [Repentance](../../salvation/repentance.md) — 3:19-20

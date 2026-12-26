@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 3:1
 - [Sin and Sorcery](../../sin/sorcery.md) — 3:5
 - [The Angel of the LORD: God the Son Before Bethlehem](../../jesus/the-angel-of-the-lord.md) — 3:1
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 3:16-18

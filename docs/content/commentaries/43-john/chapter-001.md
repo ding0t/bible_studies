@@ -23,6 +23,7 @@ draft: false
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 1:29-34
 - [Grace](../../salvation/grace.md) — 1:14-18
 - [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 1:41
+- [How to Read the Bible](../../scripture/how-to-read-the-bible.md) — 1:18
 - [Hurt by the Church: Wolves, Weeds and the Good Shepherd](../../christian-life/hurt-by-the-church.md) — 1:11
 - [Is Christ Divided?](../../christian-life/is-christ-divided.md) — 1:1
 - [Know the Truth](../../christian-life/know-the-truth.md) — 1:14

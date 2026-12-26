@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [At Home with the Lord](../../last-things/at-home-with-the-lord.md) — 4:16-18
+- [How to Read the Bible](../../scripture/how-to-read-the-bible.md) — 4:2
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 4:16-18
 - [Know the Truth](../../christian-life/know-the-truth.md) — 4:4
 - [Precious Stones in Scripture](../../god/precious-stones.md) — 4:6

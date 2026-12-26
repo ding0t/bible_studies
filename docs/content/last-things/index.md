@@ -6,6 +6,7 @@ draft: false
 date_created: 2026-08-07
 date_modified: 2026-12-26
 ai_provider_models:
+  - anthropic/claude-code
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
 ---
@@ -245,7 +246,7 @@ End-times prophecy, read dispensationally.
 
     ---
 
-    What shofar and chatsotsrah meant in ancient Israel, the pattern of divine action a trumpet blast consistently signals across the Old Testament, and how Revelation's seven trumpets escalate that pattern toward the kingdom's arrival.
+    What shofar and chatsotsrah meant in ancient Israel, how often a trumpet blast signals that God is acting, what 'the last trumpet' is in 1 Corinthians 15, and how Revelation's seven trumpets escalate that pattern toward the kingdom's arrival.
 
     [:octicons-arrow-right-24: Read](trumpet.md)
 

@@ -30,6 +30,7 @@ draft: false
 - [Reading the Song of Songs](../../wisdom/reading-the-song-of-songs.md) — 24:20
 - [Taken Before Judgment: Enoch, Noah, Lot and Elijah](../../last-things/taken-before-judgment.md) — 24:29
 - [Test the Spirits: Recognising False Teachers and Wolves](../../christian-life/test-the-spirits.md) — 24:4-5
+- [The Appointed Times](../../feasts/feasts.md) — 24:36
 - [The Bride of Christ](../../israel-and-church/bride-of-christ.md) — 24:40-41
 - [The Bright Morning Star: How Scripture Uses 'Star'](../../jesus/the-bright-morning-star.md) — 24:29-30
 - [The Day Is Near](../../last-things/day-is-near.md) — 24:3-14
