@@ -9,6 +9,7 @@ bible_references: ["John 11:7-16", "John 14:5-6", "John 21:2", "Matthew 10:3", "
 date_created: 2026-08-08
 date_modified: 2026-12-26
 ai_provider_models:
+  - anthropic/claude-code
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
 ---

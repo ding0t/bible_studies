@@ -9,6 +9,7 @@ bible_references: ["Matthew 4:18-20", "Mark 1:16-18", "Mark 13:3", "John 6:8-9",
 date_created: 2026-08-08
 date_modified: 2026-12-26
 ai_provider_models:
+  - anthropic/claude-code
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
 ---

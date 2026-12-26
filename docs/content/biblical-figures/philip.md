@@ -9,6 +9,7 @@ bible_references: ["John 1:43-46", "John 12:20-22", "Matthew 10:3", "Mark 3:18",
 date_created: 2026-08-08
 date_modified: 2026-12-26
 ai_provider_models:
+  - anthropic/claude-code
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
 ---

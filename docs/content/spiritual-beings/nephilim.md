@@ -10,6 +10,7 @@ bible_references: ["Genesis 6:1-8", "Genesis 9:19", "Genesis 14:5", "Numbers 13:
 date_created: 2026-08-04
 date_modified: 2026-12-26
 ai_provider_models:
+  - anthropic/claude-code
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
   - anthropic/claude-sonnet-5
@@ -72,7 +73,7 @@ Numbers 13:25-33 has a different, equally clear job. It is the spies' report fro
 
 **What the word means.** The root is probably *naphal* (<span dir="rtl">נָפַל</span>, H5307), "to fall". Some take it as "fallen ones", others as "those who fall upon" people, meaning attackers. The Septuagint, the oldest translation, has *gigantes* (γίγαντες), "giants". It uses the same Greek word for the *gibborim*, the "mighty men", later in Genesis 6:4, and for Nimrod, "a mighty man" (Genesis 10:8), so it can mean a mighty warrior. Great height comes from Numbers 13:32-33. Genesis 6 says nothing of their size.
 
-**Were they the children of these unions?** Genesis does not say so. It says the Nephilim "were on the earth in those days", when the sons of God came in to the daughters of man, and that children were born. The mighty men may be the children, the Nephilim, or both. The Jewish books 1 Enoch (7:2) and Jubilees (5:1) make the children giants. Those books are not Scripture.
+**Were they the children of these unions?** Probably, though Genesis stops short of saying so. The verse names the Nephilim alongside these unions and their children, and then says, "These were the mighty men who were of old" (Genesis 6:4, ESV). It can also be read to mean that the Nephilim were already there. The Jewish books 1 Enoch (7:2) and Jubilees (5:1) make the children giants. Those books are not Scripture.
 
 **"And also afterward."** After what? "Those days" are the days when man multiplied and the sons of God took wives (Genesis 6:1-2). The flood is first announced in Genesis 6:7. So "afterward" most naturally runs on from those days, while the unions went on. Some hear an aside that looks ahead to Numbers 13:33. The verse itself does not mention the flood.
 

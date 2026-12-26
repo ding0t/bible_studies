@@ -9,6 +9,7 @@ bible_references: ["Matthew 10:3", "Mark 3:18", "Luke 6:14", "Acts 1:13", "John 
 date_created: 2026-08-08
 date_modified: 2026-12-26
 ai_provider_models:
+  - anthropic/claude-code
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
 ---
