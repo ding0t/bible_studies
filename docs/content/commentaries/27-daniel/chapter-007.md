@@ -16,6 +16,7 @@ draft: false
 - [Dreams and Visions: Godly and Otherwise](../../holy-spirit/dreams-and-visions/index.md) — 7:1
 - [First Take the Log Out](../../christian-life/first-take-the-log-out.md) — 7:22
 - [Immediately After: Daniel's Seventieth Week and the Olivet Discourse](../../last-things/immediately-after.md) — 7:13-14
+- [Prophecy Events and Times](../../last-things/prophecy-events-times.md) — 7:25
 - [The Names of Jesus](../../jesus/names-of-jesus.md) — 7:13-14
 - [The New Jerusalem](../../last-things/new-jerusalem.md) — 7:14
 - [The Olivet Discourse](../../last-things/olivet-discourse.md) — 7:13-14

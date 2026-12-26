@@ -9,6 +9,7 @@ bible_references: ["Matthew 23:36-39", "Matthew 24:1-51", "Mark 13:1-37", "Mark 
 date_created: 2026-08-29
 date_modified: 2026-12-26
 ai_provider_models:
+  - anthropic/claude-code
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
   - anthropic/claude-sonnet-5

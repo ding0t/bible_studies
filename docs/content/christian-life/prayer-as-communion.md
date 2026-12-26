@@ -5,9 +5,9 @@ description: "What prayer is (a child's communion with the Father), in the order
 tags: ["matthew", "luke", "john", "acts", "daniel", "ephesians", "colossians", "1-timothy", "1-thessalonians", "hebrews", "exodus", "psalms", "discipleship", "method/word-study", "lang/greek", "lang/aramaic", "person/daniel", "person/paul"]
 draft: false
 primary_passage: "Ephesians 3:14-21"
-bible_references: ["Ephesians 3:14-21", "Daniel 6:10-11", "Daniel 9:2-23", "Daniel 2:17-23", "Romans 8:15-16", "Galatians 4:6-7", "Mark 3:14", "John 17:3", "John 17:20-21", "Psalm 42:1-2", "Psalm 16:11", "Matthew 6:8-13", "Luke 22:42", "Exodus 16:4", "Exodus 16:19-21", "Deuteronomy 8:3", "Matthew 4:4", "John 4:34", "Hebrews 10:19-22", "Hebrews 4:16", "Hebrews 7:25", "Hebrews 5:7", "Philippians 4:6-7", "Romans 12:1-2", "1 John 5:14", "Psalm 37:4", "John 15:7", "Psalm 66:18-19", "James 4:2-3", "Mark 1:35-37", "Luke 5:16", "Luke 6:12", "Matthew 14:23", "Daniel 6:3-5", "Daniel 6:22", "John 17:5", "2 Kings 25:9", "1 Kings 8:10-11", "Colossians 2:7", "1 Kings 8:48-49", "Jeremiah 29:10-13", "Jeremiah 25:11-12", "Ephesians 2:21-22", "Colossians 1:19", "Colossians 2:9-10", "Ephesians 3:1", "Ephesians 4:1", "Philippians 2:10", "Exodus 32:11-14", "Nehemiah 2:4-5", "Acts 4:24-31", "Ephesians 2:18", "John 16:23-24", "Acts 7:59", "2 Corinthians 12:8-9", "Romans 8:26-27", "Matthew 6:5-6", "Acts 1:14", "Acts 12:5", "1 Timothy 2:1-2", "1 Timothy 2:5-6", "Colossians 4:2", "1 Thessalonians 5:16-18", "Luke 11:5-13", "Luke 18:1-8", "Deuteronomy 6:6-7"]
+bible_references: ["Ephesians 3:14-21", "Daniel 6:10-11", "Daniel 9:2-23", "Daniel 2:17-23", "Romans 8:15-16", "Galatians 4:6-7", "Mark 3:14", "John 17:3", "John 17:20-21", "Psalm 42:1-2", "Psalm 16:11", "Matthew 6:8-13", "Luke 22:42", "Exodus 16:4", "Exodus 16:19-24", "Deuteronomy 8:3", "Matthew 4:4", "John 4:34", "Hebrews 10:19-22", "Hebrews 4:16", "Hebrews 7:25", "Hebrews 5:7", "Hebrews 13:20", "Philippians 4:6-7", "Romans 12:1-2", "1 John 5:14", "Psalm 37:4", "John 15:7", "Psalm 66:18-19", "James 4:2-3", "Mark 1:35-37", "Luke 5:16", "Luke 6:12", "Matthew 14:23", "Daniel 6:3-5", "Daniel 6:22", "John 17:5", "2 Kings 25:9", "1 Kings 8:10-11", "Colossians 2:7", "1 Kings 8:48-49", "Jeremiah 29:10-13", "Jeremiah 25:11-12", "Ephesians 2:21-22", "Colossians 1:19", "Colossians 2:9-10", "Ephesians 3:1", "Philippians 2:10", "Exodus 32:11-14", "Nehemiah 2:4-5", "Acts 4:24-31", "Ephesians 2:18", "John 16:23-24", "Acts 7:59", "John 14:13-14", "1 Corinthians 1:2", "2 Corinthians 12:8-9", "Romans 8:26-27", "Matthew 6:5-6", "Acts 1:14", "Acts 12:5", "1 Timothy 2:1-2", "1 Timothy 2:5-6", "1 Thessalonians 5:16-18", "Luke 11:5-13", "Luke 18:1-8", "Deuteronomy 6:6-7"]
 date_created: 2024-10-06
-date_modified: 2026-12-22
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-code
   - anthropic/claude-opus-5
@@ -19,9 +19,9 @@ ai_provider_models:
 # Prayer: Communion with God
 
 An old man kneels at an open window in Babylon, facing a city that has lain in ruins for
-decades. He does it three times a day. The day the king signs a law that makes it a capital crime, he
+decades. He does it three times a day. When he learns that the king has signed a law that makes it a capital crime, he
 goes home and does it again, "as he had done previously" (Daniel 6:10, ESV). Six centuries later
-a prisoner bends his knees "before the Father" and asks that people he has never met would
+a prisoner bends his knees "before the Father" and asks that the believers he is writing to would
 know a love too large to know (Ephesians 3:14-19).
 
 Each man is keeping company with God.
@@ -142,7 +142,7 @@ come to Him on the days you feel nothing, because the willingness to pray is His
 > washed with pure water.
 
 The curtain is the one before the Most Holy Place, the blood is Jesus', and the writer's conclusion
-is an instruction to pray: **draw near**, προσέρχομαι (*proserchomai*, pros-ER-kho-my, G4334). Hebrews
+is an invitation to come to God: **draw near**, προσέρχομαι (*proserchomai*, pros-ER-kho-my, G4334). Hebrews
 4:16 attaches the promise: "let us then with confidence draw near to the throne of grace, that we may
 receive mercy and find grace to help in time of need" (ESV). That cost is the **atonement**. **The
 Father opened the way to Himself through the blood of His Son**, and the Son "always lives to make
@@ -152,17 +152,23 @@ cost that much to open.
 ### Whom to pray to
 
 Jesus taught prayer to the Father: "Pray then like this: Our Father in heaven" (Matthew 6:9, ESV),
-and "whatever you ask of the Father in my name, he will give it to you" (John 16:23, ESV). Paul puts
+and "whatever you ask of the Father in my name, he will give it to you" (John 16:23, ESV). ("In that day you will ask nothing of me", in the same verse, is about the questions
+they had been wanting to ask Him; John 16:19, 30.) Paul puts
 the whole Trinity in one sentence: "through him we both have access in one Spirit to the Father"
-(Ephesians 2:18, ESV). Paul's word for "access" is προσαγωγή (*prosagōgē*, G4318), being brought in
-and presented, as at court.
+(Ephesians 2:18, ESV). Paul's word for "access" is προσαγωγή (*prosagōgē*, G4318), being brought in:
+those "far off have been brought near by the blood of Christ" (Ephesians 2:13, ESV).
 
-Prayer to Jesus is also in the New Testament and is never corrected. Stephen died praying "Lord
-Jesus, receive my spirit" (Acts 7:59, ESV), and Paul pleaded with the Lord about his thorn and was
-answered, "My grace is sufficient for you" (2 Corinthians 12:8-9, ESV). The Spirit helps from
-within: He "intercedes for us with groanings too deep for words" (Romans 8:26, ESV). No prayer in the
-New Testament is addressed to the Spirit; that is an argument from silence, which is why this study
-describes His part as help given to the one praying. **Make the Father your habit, because Jesus
+Jesus also invites you to ask Him: "If you ask me anything in my name, I will do it" (John 14:14, ESV).
+Some manuscripts leave out "me", and one verse earlier He has already said who will answer: "this I will
+do." The first Christians prayed to Him. Stephen died praying "Lord Jesus, receive my spirit" (Acts 7:59,
+ESV). Paul pleaded three times with the Lord about his thorn, and the Lord who answered, "my power is made
+perfect in weakness", is Jesus, for Paul calls that power "the power of Christ" (2 Corinthians 12:8-9,
+ESV). He describes Christians everywhere as "all those who in every place call upon the name of our Lord
+Jesus Christ" (1 Corinthians 1:2, ESV).
+
+The Spirit helps from within: He "intercedes for us with groanings too deep for words" (Romans 8:26,
+ESV). He is God (Acts 5:3-4). The New Testament records no prayer addressed to Him and no rule against
+one; what it describes is His help as you pray. **Make the Father your habit, because Jesus
 taught it, and speak to the Son freely, because Scripture does.**
 
 ## Your will be done: you seek His will first
@@ -188,8 +194,9 @@ works through that verse.
 
 **This shows that God's purpose in your praying includes your sanctification: He conforms your will
 to His and acts through the surrendered will.** Gethsemane was prayed perfectly and the cup stayed.
-Hebrews says Jesus "was heard because of his reverence" (Hebrews 5:7, ESV), and the *ESV Study
-Bible* reads the answer as the resurrection (note on Hebrews 5:7). So you can bring every request
+Hebrews says Jesus prayed "to him who was able to save him from death, and he was heard because of his
+reverence" (Hebrews 5:7, ESV). He died, and God "brought again from the dead our Lord Jesus" (Hebrews
+13:20, ESV): the Father's answer was the resurrection. So you can bring every request
 and leave the outcome with a Father whose will is wiser than yours.
 
 [![A one-minute comic in 5 panels. Panel 1 (Luke 22:41-42): at night on the Mount of Olives Jesus kneels alone, the sleeping disciples a stone's throw off. Caption: "The Mount of Olives. He withdraws a stone’s throw, kneels and prays." Jesus says: "Father, if you are willing, remove this cup from me. Nevertheless, not my will, but yours, be done." Panel 2 (Matthew 26:40-41): Jesus stands over Peter, who has been sleeping. Jesus says: "Watch and pray that you may not enter into temptation." Panel 3 (Matthew 26:42): Jesus kneels again alone, praying. Caption: "A second time, the words He taught them (Matthew 6:10):". Jesus says: "My Father, if this cannot pass unless I drink it, your will be done." Panel 4 (Luke 23:33, 46): three crosses on a rise under a darkened sky. Caption: "The cup is not taken away. His last words are a prayer." Jesus says: "Father, into your hands I commit my spirit!" Panel 5 (Hebrews 5:7; Luke 24:5-6): the tomb open at dawn, its stone rolled back. Caption: "“He was heard because of his reverence.” (Hebrews 5:7)". The two men at the tomb says: "He is not here, but has risen." Note: "Heard: read here, with the ESV Study Bible, as the resurrection." The point: The Father did not take the cup from His Son Jesus. He heard Him, and He raised Him from the dead. So you can pray “your will be done” and leave the outcome with Him (Hebrews 5:7).](../assets/img/comics/not-my-will.svg)](../assets/img/comics/not-my-will.svg)
@@ -254,7 +261,8 @@ is where you give it.
 ### Daily bread
 
 God fed Israel in the wilderness with bread that came "a day's portion every day" (Exodus 16:4,
-ESV). It could not be stored: kept overnight "it bred worms and stank" (Exodus 16:20, ESV). "Morning
+ESV). Kept overnight against Moses' word "it bred worms and stank" (Exodus 16:20, ESV); only the Sabbath's
+portion, gathered the day before, stayed good (Exodus 16:22-24). "Morning
 by morning they gathered it" (Exodus 16:21, ESV). Moses told the next generation what it had been
 for: "that he might make you know that man does not live by bread alone, but man lives by every word
 that comes from the mouth of the LORD" (Deuteronomy 8:3, ESV). The *ESV Study Bible* reads the manna
@@ -283,8 +291,7 @@ The Gospels show His prayer life by reporting what He did:
 | **Submitting a real request** | "remove this cup from me. Nevertheless, not my will, but yours, be done" (Luke 22:42) |
 
 Luke 5:16's "would" is a Greek **periphrastic imperfect**, ἦν ὑποχωρῶν καὶ προσευχόμενος, literally
-"He was withdrawing and praying": the form for repeated, customary action. It describes His
-routine. And it cost Him. After the whole town gathered at His door, Mark has Him gone before dawn,
+"He was withdrawing and praying": the form for repeated, customary action. And it cost Him. After the whole town gathered at the door (Mark 1:33), Mark has Him gone before dawn,
 and Simon and the others κατεδίωξεν Him (*katadiōkō*, G2614, "hunted down"; Mark 1:36), a verb found
 nowhere else in the New Testament. "Everyone is looking for you" (Mark 1:37, ESV).
 
@@ -315,7 +322,7 @@ doing before this." He changed nothing. The window had a reason too. Solomon had
 His people if, captive "in the land of their enemies", they would "pray to you toward their land…
 the city that you have chosen, and the house that I have built for your name" (1 Kings 8:48, ESV).
 The *ESV Study Bible* calls Daniel's practice "consciously fulfilling" that prayer (note on Daniel
-6:10). The house was rubble; Daniel prayed toward the promise. And on the day the decree was
+6:10). The house was rubble; Daniel prayed toward the promise. And knowing the decree was
 signed, he gave thanks.
 
 ### Keep asking, and keep talking
@@ -325,9 +332,9 @@ and Paul uses it of his own habit of remembering churches (Romans 1:9; 1 Thessal
 means again and again through the day, with no long gaps. Hang short prayers on what you already
 do: waking, the kettle, the car, a meal, the moment before a hard conversation.
 
-Jesus told two parables about not giving up. A man knocks at midnight for bread, and his friend gets
+Jesus told two parables to keep you asking. A man knocks at midnight for bread, and his friend gets
 up "because of his impudence" (Luke 11:8, ESV), ἀναίδεια (*anaideia*, G335), shamelessness, found
-only here in the New Testament. "How much more will the heavenly Father give the Holy Spirit to
+only here in the New Testament. Jesus draws the lesson: "ask... seek... knock" (Luke 11:9, ESV), commands in the Greek present, which means keep on doing it. "How much more will the heavenly Father give the Holy Spirit to
 those who ask him!" (Luke 11:13, ESV). A widow wears down an unjust judge, and Luke gives the point
 first: "they ought always to pray and not lose heart" (Luke 18:1, ESV). If a sleepy neighbour and a
 corrupt judge give way, your Father will. **This shows that God wants to be asked again.** When an
@@ -345,7 +352,7 @@ and intercession placed where the rest of the New Testament puts them:
 1. **Recognise who you are speaking to.** "Our Father in heaven, hallowed be your name." Say
    something true about Him first, as Daniel did (Daniel 9:4).
 2. **Thank Him** for what He has already done, "with thanksgiving" (Philippians 4:6). Daniel gave
-   thanks the day the decree was signed.
+   thanks with the decree against him already signed.
 3. **Hand over your will.** "Your will be done." Ask what He wants before you tell Him what you want.
 4. **Ask for today.** "Give us this day our daily bread." Real needs, plainly said.
 5. **Name other people.** Pray Ephesians 3:16-19 over them by name.
@@ -353,7 +360,7 @@ and intercession placed where the rest of the New Testament puts them:
    from evil."
 
 It takes twenty seconds if that is all you have, and will hold half an hour if you stay at each
-step. Jesus said "pray *like this*" (Matthew 6:9).
+step. Jesus said, "Pray then like this" (Matthew 6:9, ESV).
 
 ### Paul on his knees: Ephesians 3:14-21
 
@@ -396,7 +403,7 @@ named from, and you are His.
 
 #### What he asks
 
-Each request opens into the next, and each Person of the Trinity is in it:
+Each step opens into the next, and each Person of the Trinity is in it:
 
 1. **Strength by the Spirit, inside.** "Strengthened with power through his Spirit in your inner
    being" (Ephesians 3:16). The inner being is the seat of consciousness and moral being, the heart (*NIV
@@ -410,10 +417,9 @@ Each request opens into the next, and each Person of the Trinity is in it:
 3. **Rooted and grounded in love.** ῥιζόω (*rhizoō*, G4492, "root") occurs only here and in
    Colossians 2:7, and θεμελιόω (*themelioō*, G2311) is to lay a foundation. A tree and a building:
    love is the soil they grow in and the ground they are built on.
-4. **Strength to grasp it.** The breadth, length, height and depth (Ephesians 3:18). Paul does not say what
-   the four measure, and readers differ. The *ESV Study Bible* takes them as "the immeasurable
-   dimensions of God's riches in Christ" (note on Ephesians 3:17-18), and the next clause points to the love
-   of Christ. It is grasped "with all the saints": no one comprehends it alone.
+4. **Strength to grasp it.** The breadth, length, height and depth (Ephesians 3:18). Paul does not name what
+   the four measure, but love stands on both sides of them: "rooted and grounded in love" comes before
+   (Ephesians 3:17), and "to know the love of Christ" comes after (Ephesians 3:19). It is grasped "with all the saints": no one comprehends it alone.
 5. **To know a love beyond knowing.** "To know the love of Christ that surpasses knowledge" (Ephesians 3:19).
    The paradox is deliberate. The love is too great ever to be fully known, and it can be truly
    known (*NIV Biblical Theology Study Bible*, note on Ephesians 3:19).
@@ -454,10 +460,10 @@ do more.
 > quiet life, godly and dignified in every way.
 
 The four nouns are δεήσεις (*deēseis*, G1162, asking out of need), προσευχάς (*proseuchas*, G4335,
-prayer in general), ἐντεύξεις (*enteuxeis*, G1783, approaching on someone's behalf) and εὐχαριστίας
+prayer in general), ἐντεύξεις (*enteuxeis*, G1783, petition, here for others) and εὐχαριστίας
 (*eucharistias*, G2169, thanksgiving). The *ESV Study Bible* reads them as piled up "for their
 cumulative impact" (note on 1 Timothy 2:1): four angles on one call to pray for everyone, kings
-included. Most prayer lives are heavy on the first and light on the last two. Paul gives the ground
+included. Which of the four is missing from your own prayers? Paul gives the ground
 four verses on: "there is one mediator between God and men, the man Christ Jesus" (1 Timothy 2:5,
 ESV). Philippians 4:6 gives the scope: "in everything."
 
@@ -468,20 +474,20 @@ against those who pray "that they may be seen by others" (Matthew 6:5, ESV). Yet
 word in the prayer Jesus then teaches is plural: *our* Father, give *us*, forgive *us*. The early
 church prayed together as a matter of course: "with one accord… devoting themselves to prayer" (Acts
 1:14, ESV), and "earnest prayer for him was made to God by the church" (Acts 12:5, ESV). Daniel
-prayed alone at his window and with his friends in his house. You need both: the shut door keeps
-prayer honest, and the gathering keeps the "our". [Where Two or Three Are
-Gathered](../israel-and-church/where-two-or-three-are-gathered.md) treats praying together.
+prayed alone at his window and with his friends in his house.
 
 In Daniel 2, facing execution with the rest of Babylon's
-wise men, he went home and told Hananiah, Mishael and Azariah "to seek mercy from the God of heaven
+wise men, Daniel went home and told Hananiah, Mishael and Azariah "to seek mercy from the God of heaven
 concerning this mystery" (Daniel 2:18, ESV). When the answer came, he blessed God before he went
 anywhere near the king: "To you, O God of my fathers, I give thanks and praise… for you have made
 known to us the king's matter" (Daniel 2:23, ESV). He asked together, and he thanked first.
 
+You need both: the shut door keeps
+prayer honest, and the gathering keeps the "our". [Where Two or Three Are
+Gathered](../israel-and-church/where-two-or-three-are-gathered.md) treats praying together.
+
 ??? note "Aside: two more who prayed"
 
-    - **Moses** argued from God's own promises: "Remember Abraham, Isaac, and Israel… to whom you swore
-      by your own self", and "the LORD relented" (Exodus 32:13-14, ESV).
     - **Nehemiah** prayed in the space between a king's question and his answer: "I prayed to the God
       of heaven. And I said to the king…" (Nehemiah 2:4-5, ESV).
     - **The church under threat** began with God's sovereignty, "Sovereign Lord, who made the heaven
@@ -513,7 +519,7 @@ at Home](teaching-the-lords-prayer-at-home.md) is a guide for families, a line a
 5. **The hard part.** Jesus prayed "remove this cup" and the cup stayed (Luke 22:42). Hebrews says He
    "was heard" (Hebrews 5:7). How do you hold those two verses together when your own prayer is not
    answered the way you asked?
-6. **The text in its context.** Manna could not be stored overnight (Exodus 16:20), and Jesus taught
+6. **The text in its context.** Manna kept overnight went bad, except for the Sabbath (Exodus 16:20, 24), and Jesus taught
    His disciples to ask for bread "this day" (Matthew 6:11). What do you need to ask your Father for
    today?
 7. **Be transformed.** Choose one person and pray Ephesians 3:16-19 for them by name every day this
@@ -535,7 +541,7 @@ at Home](teaching-the-lords-prayer-at-home.md) is a guide for families, a line a
 **Study Bibles consulted:**
 
 - *ESV Study Bible* (Crossway, 2008): Exodus 16:4; Daniel 2:14-24, 6:10, 9:1-27; Ephesians
-  3:14-15, 3:17-18; 1 Timothy 2:1; Hebrews 5:7.
+  3:14-15, 3:17-18; 1 Timothy 2:1; Hebrews 5:7 (which also reads the answer as the resurrection).
 - *NIV Biblical Theology Study Bible* (Zondervan, 2018): Ephesians 3:14-21, 3:14-15, 3:16, 3:17, 3:19.
 - *NIV Cultural Backgrounds Study Bible* (Zondervan, 2016): Daniel 6:10; Ephesians 3:14.
 

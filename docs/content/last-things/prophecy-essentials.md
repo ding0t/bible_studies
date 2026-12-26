@@ -9,6 +9,7 @@ bible_references: ["Micah 5:2", "Matthew 2:1-6", "2 Samuel 5:2", "Isaiah 53:5", 
 date_created: 2026-07-24
 date_modified: 2026-12-26
 ai_provider_models:
+  - anthropic/claude-code
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
   - anthropic/claude-sonnet-5
@@ -241,15 +242,15 @@ detail about divided clothing. Both named centuries before either could have bee
 fact. You do not have to settle the "was this meant as prediction" question to see that the details
 are real and checkable.
 
-### Daniel's seventy weeks: the countdown to the exact week
+### Daniel's seventy weeks: the countdown to the year of the cross
 
 This is worked out in full in [Prophecy, calendar, and the anchors of biblical
 history](prophecy-events-times.md), with independently-dated Persian court records as the anchor. A
 decree in Artaxerxes' twentieth year (Nehemiah 2:1-8), a reign the Elephantine papyri date
-independently, run through Daniel 9:25's stated 69 "weeks" of years, lands within days of the week
-Jesus rode into Jerusalem as king: AD 33 on Harold Hoehner's reckoning from 444 BC, which this site
-follows (Sir Robert Anderson's from 445 BC reaches AD 32). That page gives the full case, including where the
-calculation is disputed (the exact day) and where it isn't (the shape of the result). See [Prophecy yet to come](#prophecy-yet-to-come) below for the
+independently, run through Daniel 9:25's stated 69 "weeks" of years, reaches the spring of AD 33, when
+Jesus rode into Jerusalem as king and was cut off. That is Harold Hoehner's reckoning from 444 BC, which this site
+follows for the year (Sir Robert Anderson's from 445 BC reaches AD 32). That page gives the full case, including
+why the count fixes the year and leaves the day open. See [Prophecy yet to come](#prophecy-yet-to-come) below for the
 seventieth week that page stops short of, which is still future.
 
 ### Jesus's own prophecy, fulfilled within His hearers' lifetime

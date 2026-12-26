@@ -8,7 +8,7 @@ draft: false
 primary_passage: "Mark 15:42"
 bible_references: ["Galatians 4:4-5", "Exodus 12:2", "Exodus 12:6", "Leviticus 23:5-6", "Deuteronomy 16:1", "Psalm 104:19", "Mark 15:42", "Luke 23:54", "John 19:14", "John 19:31", "John 19:42", "Matthew 27:62", "Matthew 12:40", "Luke 24:21", "Matthew 16:21", "Matthew 17:23", "Matthew 20:19", "Luke 9:22", "Luke 18:33", "Luke 24:7", "Luke 24:46", "Acts 10:40", "1 Corinthians 15:4", "Mark 8:31", "Mark 9:31", "Mark 10:34", "Matthew 27:63-64", "Genesis 1:5", "Leviticus 23:32", "Luke 23:56", "Mark 16:1-2", "Luke 3:1-2", "John 1:29-34", "John 2:12-13", "John 2:20", "John 5:1", "John 6:4", "John 11:55", "John 19:12", "Daniel 9:25-27", "Nehemiah 1:1", "Nehemiah 2:1-8", "Ezra 7:27", "Revelation 11:2-3", "Acts 18:12", "Galatians 1:18", "Galatians 2:1", "Matthew 27:45", "Matthew 27:51", "Mark 15:33", "Luke 23:44-45", "Joel 2:31", "Acts 2:20", "1 Corinthians 5:7", "Mark 7:3-4", "Romans 5:6", "John 13:1", "Jonah 1:17", "John 2:19", "Matthew 26:61", "Matthew 27:40", "Mark 14:58", "Mark 15:29", "Mark 11:15-17", "Luke 19:45-46"]
 date_created: 2026-11-23
-date_modified: 2026-12-20
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -291,10 +291,11 @@ tabulates them. The reckoning this site follows makes two choices:
 Sir Robert Anderson ran the 173,880 days from 14 March 445 BC (*The Coming Prince*, 1894). He reached
 10 Nisan, which he calculated as Sunday 6 April AD 32, and took it for the Triumphal Entry. His
 calculation is why AD 32 is still proposed. Harold Hoehner moved the end of the count a year later.
-On Anderson's own numbers, an AD 32 crucifixion falls on the wrong weekday for a Friday Passover, as
-the table above shows. Hoehner counted from Nehemiah's Nisan in 444 BC to 10 Nisan, Monday 30 March
+The new moon gives AD 32 no Friday Passover, as
+the table above shows. Hoehner counted from 5 March 444 BC, his date for Nehemiah's Nisan, to 10 Nisan, Monday 30 March
 AD 33. [Prophecy: Events and Times](../last-things/prophecy-events-times.md#the-arithmetic) sets out
-both sums and the two-to-four-day slack in each.
+both sums. Counted strictly, neither closes to the day. Nisan 444 BC began on 3 April, and the
+count from it ends between 24 April and 22 May AD 33: the prophecy gives the year, and the Gospels give the day.
 
 The other classic reckoning counts 483 solar years from Ezra's decree in 457 BC to AD 27. Its
 advocates take AD 27 for Jesus' baptism. They place the cross three and a half years later, in AD 30

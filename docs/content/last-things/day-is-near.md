@@ -9,6 +9,7 @@ bible_references: ["Revelation 1:3", "James 5:7-11", "2 Peter 3:3-13", "2 Peter 
 date_created: 2024-05-29
 date_modified: 2026-12-26
 ai_provider_models:
+  - anthropic/claude-code
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
   - anthropic/claude-sonnet-5

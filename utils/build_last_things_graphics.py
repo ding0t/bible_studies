@@ -347,14 +347,15 @@ def seventy_weeks():
         "Daniel's seventy weeks",
         "A chart of Daniel 9:24-27 on this site's reckoning, read top to bottom. Seventy weeks, 490 "
         "years, are decreed about Daniel's people and city. The first sixty-nine weeks run from the "
-        "decree to restore Jerusalem, 1 Nisan 444 BC (Nehemiah 2:1-8), in two parts, seven weeks and "
-        "sixty-two weeks, to 10 Nisan AD 33, when the King enters Jerusalem (Harold Hoehner's count, "
+        "decree to restore Jerusalem, Nisan 444 BC (Nehemiah 2:1-8), in two parts, seven weeks and "
+        "sixty-two weeks, to the spring of AD 33, when the King enters Jerusalem (Harold Hoehner's years, "
         "which this site follows). The Messiah is cut off after the sixty-ninth week (Daniel 9:26), "
         "and the city and sanctuary are destroyed in AD 70. A break marks the gap, the church age, "
         "which was not revealed to Daniel (Ephesians 3:5). The seventieth week, still future, is drawn "
         "larger: a covenant for one week, the abomination at its middle, and the decreed end, when "
         "the King returns to the Mount of Olives (Daniel 9:27; Zechariah 14:4). A note gives the "
-        "arithmetic: 69 weeks of 360-day years is 173,880 days.",
+        "arithmetic: 69 weeks of 360-day years is 173,880 days, which reaches the year and does not fix the "
+        "day.",
     )
     out += heading("Daniel's Seventy Weeks",
                    "“Seventy weeks are decreed about your people and your holy city” (Daniel 9:24)")
@@ -396,8 +397,8 @@ def seventy_weeks():
         r.append(text(sx1 + 54, y + 5 + len(rows) * 18, ref, 12.5, fill=MUTED, italic=True))
         return r
 
-    out += event(y_dec, ["1 Nisan 444 BC: the decree", "“to restore and build Jerusalem”"], "Nehemiah 2:1-8; Daniel 9:25")
-    out += event(y69 - 24, ["10 Nisan AD 33: the King enters Jerusalem", "the sixty-nine weeks complete (Hoehner)"],
+    out += event(y_dec, ["Nisan 444 BC: the decree", "“to restore and build Jerusalem”"], "Nehemiah 2:1-8; Daniel 9:25")
+    out += event(y69 - 24, ["Spring, AD 33: the King enters Jerusalem", "the sixty-nine weeks complete"],
                  "Luke 19:41-44; Daniel 9:25")
     out += event(y69 + 40, ["“An anointed one shall be cut off", "and shall have nothing”: the cross, AD 33"],
                  "Daniel 9:26", color=RED)
@@ -414,9 +415,9 @@ def seventy_weeks():
     ny = w1 + 66
     note, _ = bracket_note(28, ny, W - 56, [
         "69 weeks × 7 years × 360 days = 173,880 days",
-        "1 Nisan 444 BC to 10 Nisan AD 33 is Harold Hoehner's count, which this site follows; Sir Robert",
-        "Anderson counted 445 BC to AD 32. Counted directly, both intervals run 2-4 days long, and both",
-        "land in Passion Week. The seventieth week is future: its length is stated, its start withheld.",
+        "From Nisan 444 BC they reach the spring of AD 33 (Harold Hoehner's years, which this site follows).",
+        "Nehemiah 2:1 names the month and no day, so the count gives the year and leaves the day open. Sir",
+        "Robert Anderson counted 445 BC to AD 32. The seventieth week is future: its length is stated, its start withheld.",
     ], size=13)
     out += note
     out.append(credit(h))

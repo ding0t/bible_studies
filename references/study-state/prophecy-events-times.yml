@@ -190,3 +190,22 @@ simplify_2026-11-23:
   forked: "The crucifixion darkness could not have been a solar eclipse, and A separate, real event that same evening (the 3 April AD 33 lunar eclipse), moved verbatim to chronology/dating-the-cross.md#the-sky-that-day, with a one-line pointer here."
   merged: "Its 'Three days and three nights' subsection is now a two-sentence pointer to the new study's weekday section. The removed text said the New Testament states 'on the third day' eight times; the count, in three-days-and-three-nights and now dating-the-cross, is nine."
   changed_here: "Joshua's 'crucifixion-eclipse work below' now reads 'the 1983 crucifixion-eclipse calculation'; Humphreys-Waddington 1983 and Schaefer 1990 moved to the new study's references; bible_references lost Joel 2:31, Matthew 27:45, Mark 15:33, Luke 23:44-45, Acts 2:20."
+
+review_2026-12-26:
+  skill: review-bible-study + read-bible-study (subagent), applied by the main session; author to read before publishing
+  recomputed: "Julian day numbers: 5 Mar 444 BC + 173,880 = Thu 26 Mar AD 33; 14 Mar 445 BC + 173,880 = Fri 4 Apr AD 32; 5 Mar 444 BC to 30 Mar AD 33 = 173,884. New moon 1 Apr 444 BC (ephem): Nisan 1 about 3 April by the equinox rule, so the count would end about 24 April AD 33. The count gives the year, never the week."
+  applied:
+    - "'Lands on the exact week' withdrawn here and in prophecy-essentials, the-image-and-the-kingdoms, immediately-after, dating-the-cross, chronology.json, prophecies-of-christ.toml and the seventy-weeks chart. 10 Nisan = 30 March now rests on the Friday Passover."
+    - "Genesis 29:27 dropped as a parallel for weeks of years: it is Leah's bridal week (29:28-30). Daniel 9:2 sets the unit."
+    - "Misquotations of Amos 8:5 and 2 Kings 4:23 corrected. Anderson's working checked in his own footnote (inclusive days, 116 leap days). AD 32: 14 Nisan is Monday 14 April."
+    - "Ration tablets confirm Jehoiachin, not the year of his release. Hillel II marked as later tradition. Belshazzar is named in Nabonidus' inscriptions, not in the Chronicle."
+    - "Verdicts given: Friday (Mark 15:42; Luke 24:21), Amos 8:9 judgment (5:18-20), Joshua 10 a lengthened day."
+    - "Calendar section shortened. Added: In one sentence, Key Takeaways, Study outline, discussion questions."
+  not_checked: "Printed Hoehner, Thiele, Stern, VanderKam and Molnar; Hoehner's 173,855 + 25 is from secondary summaries."
+sixty_nine_weeks_2026-12-26:
+  asked: "The author asked for the start and end dates that meet the prophecy, and whether 360-day years were used (they were: 69 x 7 x 360 = 173,880)."
+  finding: "Nisan 444 BC ran 3 April to 1 May (Parker and Dubberstein, van Gent's data file), so 173,880 days end 24 April to 22 May AD 33, 21 to 49 days after the cross. Backwards from 30 March AD 33 = 9 March 444 BC, which is 5 Nisan only if Nisan began 5 March (Hoehner)."
+  why_not_5_march: "All fourteen Elephantine double dates (Horn and Wood 1954, Table 1) match the tables within a day; AP 13 (2 Kislev, Nov 446) and AP 14 (14 Ab, Aug 440) bracket 444, and an early Nisan would need three leap months between 5 March 444 and August 440. No 1 Nisan before 23 March in 500-400 BC."
+  decree: "Ezra 4:21, 'that this city be not rebuilt, until a decree is made by me', added as the strongest text for Nehemiah 2. Other decrees in 360-day years: Cyrus 62 BC, Darius 43/42 BC, Ezra AD 20 (AD 27 in ordinary years); Nehemiah in 445 gives AD 32, no Friday Passover."
+  dependency: "444 needs Artaxerxes' accession counted after Tishri 465. Xerxes died August 465 (BM 32234); AP 6 (2 January 464) still calls it the beginning of the reign. Recorded in chronology-anchors.md entry 20."
+  not_followed: "Young, JETS 65.3 (2022): Ezra 458 BC + 490 ordinary years = AD 33, all seventy weeks fulfilled at the cross. This site keeps the seventieth week future."

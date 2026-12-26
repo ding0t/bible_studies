@@ -4,7 +4,7 @@ category: "other"
 description: "End-times prophecy, read dispensationally."
 draft: false
 date_created: 2026-08-07
-date_modified: 2026-12-20
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -157,7 +157,7 @@ End-times prophecy, read dispensationally.
 
     ---
 
-    Anchoring Bible chronology to independently-dated history, pivoting forward and back from those anchors, and calculating Daniel's 70 weeks to the Triumphal Entry
+    Anchoring Bible chronology to independently-dated history, working forward and back from those anchors, and counting Daniel's seventy weeks from Nehemiah's decree to the spring of AD 33
 
     [:octicons-arrow-right-24: Read](prophecy-events-times.md)
 

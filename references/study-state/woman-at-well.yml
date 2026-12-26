@@ -308,3 +308,13 @@ comic: >-
   docs/data/comics/woman-at-well.toml, 2026-10-13: five panels; thought clouds show the shaft (φρέαρ,
   the woman, 4:11, 15) against the spring (πηγή, Jesus, 4:14). Every ESV bubble passes --verify; the
   by-speaker split is marked in an aside as John's staging, as the study marks it.
+
+review_2026-12-26:
+  skill: review-bible-study + read-bible-study (subagent), applied by the main session; author to read before publishing
+  applied:
+    - "Nicodemus speaks again at John 7:50-51 and 19:39: 'last heard asking' corrected. Only Moses sits at the well (Exodus 2:15)."
+    - "Sixth hour settled as noon from John 11:9 and 4:30, 35; the inference that she was an outcast marked as inference (John 4:39)."
+    - "Five marriages: the text does not say how they ended. Reviewer's appeal to echo in 1 Corinthians 5:1 not used: the same verb covers the five real marriages in John 4:18."
+    - "John 4:26: 'I am he', the Messiah, settled by John 1:20, 3:28 and 4:25; Isaiah 52:6 LXX (ego eimi autos ho lalon) replaces the NLT footnote."
+    - "4:22 'salvation is from the Jews' kept in the present tense (Romans 9:4-5). dei at 4:4 supported by 4:34. Samaritan Pentateuch Exodus 20:21 cited for the prophet like Moses."
+    - "Repeats merged; heading renamed 'Must: from where to how'."

@@ -15,6 +15,7 @@ draft: false
 - [Foretold Long Ago: Why Fulfilled Prophecy Proves Jesus Is the Christ](../../jesus/foretold-long-ago.md) — 45:21 (primary passage)
 - [Ancient Texts and Manuscripts](../../scripture/ancient-texts-manuscripts.md) — 45:1-4
 - [In Humility](../../christian-life/humility.md) — 45:22-23
+- [Prophecy Events and Times](../../last-things/prophecy-events-times.md) — 45:13
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 45:23
 - [The Names of God](../../god/names-of-god.md) — 45:23
 - [What Literary Criticism Declares: Many Writers, One Story](../../scripture/what-literary-criticism-declares.md) — 45:21

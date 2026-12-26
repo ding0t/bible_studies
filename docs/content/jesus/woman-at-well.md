@@ -5,9 +5,9 @@ description: "An exegetical study of John 4:1-42: the two Greek words English fl
 tags: ["john", "samaritan-woman", "living-water", "method/word-study", "lang/greek", "person/jesus", "holy-spirit", "worship", "method/textual-criticism"]
 draft: false
 primary_passage: "John 4:1-42"
-bible_references: ["John 3:22-30", "John 7:37-39", "John 1:39", "John 1:46", "John 8:58", "Jeremiah 2:13", "Jeremiah 17:13", "Zechariah 14:8", "Isaiah 12:3", "Isaiah 44:3", "Ezekiel 47:1-6", "Genesis 24:10-27", "Genesis 29:1-12", "Exodus 2:15-21", "Deuteronomy 18:15-18", "Deuteronomy 27:4", "Deuteronomy 11:29", "2 Kings 17:24-41", "Genesis 33:18-20", "Joshua 24:32", "Exodus 3:14", "Luke 14:5", "Revelation 9:1-2", "John 3:9", "John 2:19-21", "Matthew 5:35", "Zechariah 14:16", "Revelation 21:22", "John 2:8-9", "John 8:22", "John 8:24-28", "John 9:9", "John 18:35", "Matthew 12:23", "Genesis 24:42-45", "Genesis 26:19", "Leviticus 14:6"]
+bible_references: ["John 3:22-30", "John 7:37-39", "John 1:39", "John 1:46", "John 8:58", "Jeremiah 2:13", "Jeremiah 17:13", "Zechariah 14:8", "Isaiah 12:3", "Isaiah 44:3", "Ezekiel 47:1-6", "Genesis 24:10-27", "Genesis 29:1-12", "Exodus 2:15-21", "Deuteronomy 18:15-18", "Deuteronomy 27:4", "Deuteronomy 11:29", "2 Kings 17:24-41", "Genesis 33:18-20", "Joshua 24:32", "Exodus 3:14", "Luke 14:5", "Revelation 9:1-2", "John 3:9", "John 2:19-21", "Matthew 5:35", "Zechariah 14:16", "Revelation 21:22", "John 2:8-9", "John 8:22", "John 8:24-28", "John 9:9", "John 18:35", "Matthew 12:23", "Genesis 24:42-45", "Genesis 26:19", "Leviticus 14:6", "Isaiah 52:6", "John 11:9", "Romans 9:4-5"]
 date_created: 2025-04-25
-date_modified: 2026-11-15
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -17,8 +17,7 @@ ai_provider_models:
 # The Woman at the Well
 
 Jesus asks a Samaritan woman for a drink He has no bucket to reach. Then He offers her water, and
-she spends the rest of the conversation talking about equipment and real estate — your bucket, our
-well, that mountain.
+she answers with equipment and real estate: your bucket, our well, that mountain.
 
 **John 4 uses two Greek words English prints as one. The woman calls Jacob's well a φρέαρ
 (*phrear*), a shaft sunk to reach water; the narrator and Jesus call it a πηγή (*pēgē*), a spring.
@@ -42,39 +41,34 @@ tells this story for ages 8 to 16, with its own comic.
 
 ### Types & Prophecy
 
-**Type.** A man sits at a well in a foreign country, a woman comes to draw water, and a betrothal
+**Type.** A man comes to a well in a foreign country, a woman comes for water, and a betrothal
 follows. That is the shape of Genesis 24 (Abraham's servant and Rebekah, where a drink is requested
-too, Genesis 24:17), Genesis 29 (Jacob and Rachel) and Exodus 2 (Moses and Zipporah) — and John has just had the Baptist
+too, Genesis 24:17), Genesis 29 (Jacob and Rachel) and Exodus 2 (Moses, who sits down by the well as Jesus does, and Zipporah; Exodus 2:15) — and John has just had the Baptist
 call Jesus "the bridegroom" who "has the bride" (John 3:29), two paragraphs earlier. Jesus steps
 into the scene and redirects it: the bride He leaves with is a village. Nobody in the text names the
 pattern, unlike the bronze serpent, where [Jesus names it Himself](as-the-snake-was-lifted.md) (John
 3:14) — the resemblance here is in the staging.
 
-**Prophecy.** The Samaritans held only the Torah, and looked for the prophet like Moses of
-Deuteronomy 18:15-18 rather than a son of David. The woman's "I know that Messiah is coming" (John 4:25)
-is that expectation, and Jesus answers it directly. Jesus makes a prediction of His own in John 4:21 — an
+**Prophecy.** The woman's "I know that Messiah is coming ... he will tell us all things" (John 4:25, ESV)
+echoes the prophet like Moses, who "shall speak to them all that I command him" (Deuteronomy 18:18, ESV),
+and Jesus tells her He is the one. Jesus makes a prediction of His own in John 4:21 — an
 hour when the Father is worshipped neither on Gerizim nor in Jerusalem.
 
 ### Lessons about Jesus
 
 - **He is the spring itself.** Jeremiah's indictment names God as "the spring of
   living waters" (Jeremiah 2:13; 17:13), and the Septuagint renders it with πηγή — the noun John
-  puts in Jesus's mouth at John 4:14. The woman argues about which ancestors dug the right hole and
-  worshipped on the right hill while the spring her nation forsook sits on the wall asking her for a
-  drink.
-- **What He gives renews itself.** "Everyone who drinks of this water will be thirsty
-  again" (John 4:13) — that is what a shaft delivers. What He gives "will become in him a spring of water
+  puts in Jesus's mouth at John 4:14. At the feast Jesus says where to drink: "let him come to me"
+  (John 7:37, ESV).
+- **What He gives renews itself.** It "will become in him a spring of water
   welling up to eternal life" (John 4:14). John names the gift three chapters later: the Spirit (John 7:39).
 - **He hands it over as a gift, and the only prerequisite He names is asking.** τὴν δωρεὰν τοῦ θεοῦ,
   "the gift of God" (John 4:10) — "you would have asked him, and he would have given you living water."
   She has no bucket either, and it stops being the problem.
-- **He exposes her sin, and keeps talking to her.** The order in John 4:16-26 is disclosure, then
-  worship, then His own identity. The sin is named first, and the offer of living water stands with
-  it on the table.
-- **John 4:26 is the first ἐγώ εἰμι on Jesus's lips in the Gospel.** John records the phrase 23
-  more times, 22 of them Jesus's own, and the seven sayings with a predicate (the bread, the light,
-  the door, the shepherd, the resurrection, the way, the vine) begin at John 6:35. The first goes to a
-  woman standing alone at a well.
+- **He exposes her sin, and keeps talking to her.** The sin is named first (John 4:16-18), and the offer of
+  living water still stands.
+- **John 4:26 is the first ἐγώ εἰμι on Jesus's lips in the Gospel.** He first says "I am"
+  to a Samaritan woman at a well, and tells her plainly that He is the Messiah.
 - **John uses the noun "Saviour" exactly once**, at John 4:42, and it is Samaritans who say it: "this is
   indeed the Savior of the world."
 
@@ -105,30 +99,29 @@ hour when the Father is worshipped neither on Gerizim nor in Jerusalem.
 
 ### Prayer
 
-Father, you are spirit, and you are seeking worshippers. You are the spring my people traded for
-cisterns we cut ourselves, and I have dug my own and found them empty. Give me the living water your
+Father, you are spirit, and you are seeking worshippers. You are the spring your people traded for
+cisterns they cut themselves, and I have dug my own and found them empty. Give me the living water your
 Son Jesus offered her, your Holy Spirit, a spring you set inside me. When Jesus tells me the truth
-about my sin, let me hear it the way she did: confess it, and keep talking to you. In Jesus' name.
+about my sin, let me stay and listen as she did, confess it, and keep talking to you. In Jesus' name.
 Amen.
 
 ## Study outline
 
 - [Where this sits in John](#where-this-sits-in-john). Nicodemus and the woman as a pair, the bridegroom, why Jesus "had to" go through Samaria, and a Jew asking a Samaritan for a drink.
-- [The two words English calls "well"](#the-two-words-english-calls-well). πηγή and φρέαρ, then [Jeremiah's two evils](#jeremiahs-two-evils), [living water](#living-water-is-the-spirit) and [what she asks for](#what-she-asks-for-instead). [What the English versions do with it](#what-the-english-versions-do-with-it) comes first.
+- [The two words English calls "well"](#the-two-words-english-calls-well). πηγή and φρέαρ, [what the English versions do with them](#what-the-english-versions-do-with-it), [Jeremiah's two evils](#jeremiahs-two-evils), [living water](#living-water-is-the-spirit) and [what she asks for](#what-she-asks-for-instead).
 - [Five husbands](#five-husbands-a-count-of-marriages). The allegorical reading of 2 Kings 17, and what John's text supports.
 - [Worship: the question relocated](#worship-the-question-relocated). Gerizim and Deuteronomy 27:4, then *where* one must worship turned into *how*.
-- ["I am, the one speaking to you"](#i-am-the-one-speaking-to-you). The first ἐγώ εἰμι on Jesus's lips in John, and whether it carries Exodus 3:14.
+- ["I am, the one speaking to you"](#i-am-the-one-speaking-to-you). The first ἐγώ εἰμι on Jesus's lips in John: He is the Messiah, in words Isaiah gives to the LORD.
 - [A hesitant witness, and a two-day stay](#a-hesitant-witness-and-a-two-day-stay). The water jar, her tentative question, and a town that believed.
 - [The theological principle](#the-theological-principle), what is cultural and what is not, and [discussion questions](#discussion-questions). Six questions, for a group or on your own.
 
 ## Where this sits in John
 
 John 4 is the second of a pair. In chapter 3 a man comes to Jesus: Nicodemus, a Pharisee and teacher
-of Israel, who arrives at night, is told he must be born again, and is last heard asking "How can
-these things be?" (John 3:9). In chapter 4 Jesus comes to a woman: a Samaritan, unnamed, probably at
-midday, with no religious standing at all, who ends up bringing her town to Him. The contrast runs
-through sex, nation, standing and who comes to whom, and the hour sharpens it if "the sixth hour" is
-noon (see below).
+of Israel, who arrives at night, is told he must be born again, and ends his part of the conversation asking "How can
+these things be?" (John 3:9). In chapter 4 Jesus comes to a woman: a Samaritan, unnamed, at midday,
+with no standing in Jewish eyes, who ends up bringing her town to Him. The contrast runs
+through sex, nation, standing, the hour, and who comes to whom.
 
 Between them sits the Baptist's last speech, which is what sets up the well. He calls Jesus
 **ὁ νυμφίος** (*ho nymphios*, "the bridegroom"), the one who "has the bride" (John 3:29). Then Jesus
@@ -145,26 +138,27 @@ goes and sits at a well.
 
 "He had to" is **ἔδει** (*edei*, G1163, "it was necessary"). The road itself was the ordinary one:
 Josephus has Galileans crossing Samaria as the usual three-day route to Judea (*Antiquities* 20.118;
-*Wars* 2.232; *Life* 269), and the ESV Study Bible says Jesus "had to pass this way because of
-geography" (note on John 4:4). The same note adds that the word may also mark God's plan, and John's
-usage supports that. **δεῖ** occurs ten times in this Gospel (John 3:7, 3:14, 3:30, 4:4, 4:20, 4:24, 9:4,
+*Wars* 2.232; *Life* 269). Yet in this same chapter Jesus says, "My food is to do the will of him who
+sent me and to accomplish his work" (John 4:34, ESV), and John's use of the word points the same way.
+**δεῖ** occurs ten times in this Gospel (John 3:7, 3:14, 3:30, 4:4, 4:20, 4:24, 9:4,
 10:16, 12:34, 20:9), and seven of them mark what must happen because God has determined it: you
-*must* be born again, the Son of Man *must* be lifted up, He *must* increase, the Son of Man *must*
+*must* be born again, the Son of Man *must* be lifted up, He *must* increase, He *must*
 rise. The other three are in this chapter: John 4:4, and the woman's *must* at 4:20 with Jesus's answer
-at 4:24 ([below](#the-same-word-a-different-question)). Both senses can stand at John 4:4: the shortest
+at 4:24 ([below](#must-from-where-to-how)). Both senses can stand at John 4:4: the shortest
 road, and the road God had set. (The word's pop-up counts only this past-tense form, because the
 underlying data files the present δεῖ separately, so it shows fewer uses than these ten.)
 
 Sychar is usually identified with Askar, about a mile from the well on the slope of Mount Ebal; the
-well is still there, and still over thirty metres deep — which is her objection in John 4:11. The hour is
-disputed. "The sixth hour" is noon on Jewish reckoning, the hottest part of the day, and since women
-normally drew together, a woman drawing alone at noon is usually read as one unwelcome in the group.
-The Legacy Standard Bible's footnote at John 4:6 allows "Perhaps 6 p.m. Roman time or noon Jewish time",
-and the solitary-woman inference stands or falls with noon.
+well is still there, and still over thirty metres deep — which is her objection in John 4:11. "The sixth
+hour" is noon: Jesus counts "twelve hours in the day" (John 11:9, ESV), and there is still light afterwards
+for the town to walk out and for Jesus to point at the fields (John 4:30, 35). (The Legacy Standard
+Bible's footnote allows "Perhaps 6 p.m. Roman time".) Women usually drew at evening (Genesis 24:11), so
+many infer that she was unwelcome in the group. John does not say so, and her town listened to her
+(John 4:39).
 
 ### A Jew asking a Samaritan for a drink
 
-She is startled before any word about water is spoken: "How is it that you, a Jew, ask for a drink
+She is startled at the request itself: "How is it that you, a Jew, ask for a drink
 from me, a woman of Samaria?" (John 4:9, ESV). John's aside, "Jews have no dealings with Samaritans", uses
 **<span data-strongs="G4798">συγχρῶνται</span>**, which can mean more narrowly "share use of"; the
 CSB footnotes "Or do not share vessels with". Many Jews held Samaritans to be continually unclean, so
@@ -183,9 +177,8 @@ different nouns, and they divide by who is speaking.
 | 4:12 | the woman | **φρέαρ** | the same |
 | 4:14 | Jesus | **πηγή** | a spring |
 
-The narrator calls it Jacob's *spring*. The woman, both times she speaks of it, calls it a *shaft* —
-in this study's own rendering, "you have nothing to draw with, and the shaft is deep" (John 4:11), "are
-you greater than our father Jacob, who gave us the shaft?" (John 4:12). φρέαρ is rare in the New
+In this study's own rendering, the woman says "you have nothing to draw with, and the shaft is deep"
+(John 4:11), and "are you greater than our father Jacob, who gave us the shaft?" (John 4:12). φρέαρ is rare in the New
 Testament: outside these two verses it appears only at Luke 14:5 and, four times, of the shaft of the
 abyss in Revelation 9:1-2.
 
@@ -194,9 +187,7 @@ of water welling up to eternal life" (John 4:14). A spring, relocated inside the
 
 The difference between the words should not be pressed further than John's use of them. The
 Septuagint of Genesis 24 calls Rebekah's one water source both πηγή (Genesis 24:13, 16, 42-45) and φρέαρ
-(Genesis 24:11, 20), and Isaac's servants dig a φρέαρ of "living water" (Genesis 26:19). What is firm is the
-split by speaker in John 4 and the word Jesus chooses at John 4:14. The spring-against-shaft contrast is
-John's staging, carried by who says which word.
+(Genesis 24:11, 20), and Isaac's servants dig a φρέαρ of "living water" (Genesis 26:19). The spring-against-shaft contrast is John's staging, carried by who says which word.
 
 ### What the English versions do with it
 
@@ -300,10 +291,11 @@ confirms it, and what she draws from it is that He has knowledge she did not giv
 that you are a prophet".
 
 Her "I have no husband" is true and closes the topic. Jesus reopens it, agrees with her twice ("you
-are right", "what you have said is true"), and fills in the rest. What He exposes is sin: "the one
-you now have is not your husband" means the present relationship is not a marriage (ESV Study Bible,
-note on John 4:18). She does not deny it. He names it and keeps talking, and the conversation goes on to
-worship, water and His own identity with the sin on the table. That is conviction, and the Jesus who
+are right", "what you have said is true"), and fills in the rest. He does not say how the five marriages
+ended; death and divorce are both possible. What He exposes is the present: "the one
+you now have is not your husband" (John 4:18, ESV). She is with a man who is not
+her husband, and that is sin. She does not deny it. He names it and keeps talking, and the conversation goes on to
+worship and to His own identity. That is conviction, and the Jesus who
 exposes the sin is the one offering the sinner living water. The next thing she does is start asking
 Him theology.
 
@@ -333,11 +325,11 @@ The Masoretic Text names the mountain **Ebal**; the Samaritan Pentateuch names *
 Gerizim is also the mountain of blessing in Deuteronomy 11:29, and Jacob built an altar at nearby
 Shechem (Genesis 33:18-20), where Joseph was buried (Joshua 24:32). The Samaritans put their temple
 on Gerizim, and the Hasmonean ruler John Hyrcanus destroyed it about a century and a half before this
-conversation. Her
+conversation (ESV Study Bible, note on John 4:20-21). Her
 "our fathers worshiped on this mountain" rests on a real textual and historical claim, and she is
 standing next to its ruins.
 
-### The same word, a different question
+### "Must": from where to how
 
 Her verse 20 uses **δεῖ** — Jerusalem is "the place where one *must* worship". Jesus's verse 24 uses
 the same word: those who worship God "*must* worship in spirit and truth". She asks *where* one must
@@ -346,8 +338,8 @@ worship; He answers *how*. Two of John's ten uses of δεῖ sit four verses apa
 Verse 21 removes both mountains, and verse 22 still awards the
 Jewish claim outright — "you worship what you do not know; we worship what we know, for salvation is
 from the Jews", where the "you" is plural, addressed to Samaritans generally rather than to her. The
-Samaritan claim is wrong, and the Jerusalem claim is right about the past: salvation came through
-the Jews. What changes is the ground of access. From "now" (John 4:23) the Father is reached through the
+Samaritan claim is wrong and the Jewish claim is right: salvation *is* from the Jews, in the present tense, because
+the promises and the Christ Himself come through Israel (Romans 9:4-5). What changes is the ground of access. From "now" (John 4:23) the Father is reached through the
 Son, whose body is the temple (John 2:21), and not by standing on the right mountain. That does not
 end Jerusalem's future. Jesus still calls it "the city of the great King" (Matthew 5:35), and the
 prophets see the nations going up there to worship the King in person (Zechariah 14:16). The place
@@ -367,8 +359,10 @@ more natural one in this Gospel.
 > 25 The woman said to him, "I know that Messiah is coming (he who is called Christ). When he comes,
 > he will tell us all things." 26 Jesus said to her, "I who speak to you am he."
 
-The Samaritans kept only the Torah, so the figure she expects is the prophet like Moses of
-Deuteronomy 18:15-18 — one who would "tell us all things". Jesus answers in that register and exceeds it.
+The Samaritans kept only the Torah, and their copy of it repeats God's promise of a prophet like Moses at
+Sinai itself, after Exodus 20:21 (Samaritan Pentateuch), as well as at Deuteronomy 18:18. That prophet
+"shall speak to them all that I command him" (Deuteronomy 18:18, ESV), and the Messiah she expects "will
+tell us all things". He is the likeliest source of her hope, and Jesus answers it directly.
 
 The Greek is **Ἐγώ εἰμι, ὁ λαλῶν σοι** — "I am, the one speaking to you." **This is the first
 ἐγώ εἰμι on Jesus's lips in John's Gospel.** John records the phrase 23 more times, 22 of them
@@ -376,11 +370,14 @@ Jesus's own (the other is the healed blind man, John 9:9): the bread, the light,
 the resurrection, the way, the vine, and the bare "before Abraham was, I am" at 8:58. This one, first,
 is spoken to a lone Samaritan woman with no one else present.
 
-Whether it carries the weight of Exodus 3:14 is unsettled. In context it answers her sentence about
-the Messiah, so "I am he" is the natural sense — but the NLT's footnote at John 4:26 offers "The 'I AM'
-is here" and "I am the LORD", and cross-references Exodus 3:14, so the divine-name reading is a live
-translator's option as well as a commentator's. The absolute use, with no predicate at all, comes at
-John 8:24 and 8:28 and is unmistakable at 8:58; what John 4:26 establishes is that the formula starts here. [The Names of
+The conversation gives its meaning. She has just named the Messiah, and Jesus says "I am he". John has
+prepared for it: the Baptist has said twice, "I am not the Christ" (John 1:20; 3:28, ESV). Here, for the
+first time in this Gospel, Jesus says that He is, and He says it to her.
+
+His words also have an older ring. In the Septuagint of Isaiah 52:6 the LORD promises that His people
+will know His name, "for I am he, the one speaking" (ἐγώ εἰμι αὐτὸς ὁ λαλῶν, this study's rendering), and
+Jesus says Ἐγώ εἰμι, ὁ λαλῶν σοι. The bare "I am" returns, for example at John 8:24 and 8:28, and is
+unmistakable at John 8:58. [The Names of
 God](../god/names-of-god.md#i-will-be) sets out Exodus 3:14 itself.
 
 ## A hesitant witness, and a two-day stay
@@ -391,9 +388,8 @@ God](../god/names-of-god.md#i-will-be) sets out Exodus 3:14 itself.
 > man who told me all that I ever did. Can this be the Christ?"
 
 She asked in John 4:15 never to have to come back and draw. Thirteen verses later she walks back to town
-and the **ὑδρία**, the water jar, stays at the well. John does not say why she left it. He does say
-she came for water and left without it, and the verb is **ἀφίημι** (*aphiēmi*, G863) — the same one that opened the
-chapter when Jesus "left" Judea (John 4:3).
+and the **ὑδρία**, the water jar, stays at the well. John does not say why she left it, only that
+she came for water and went without it.
 
 Her question is framed with **μήτι** (*mēti*, G3385), a particle that normally expects the answer
 *no*. John uses it twice more — the crowd asking "will he kill himself?" (John 8:22) and Pilate's "am I a
@@ -473,9 +469,10 @@ worshipped in spirit and truth wherever His people are.
 - **MACULA Greek Linguistic Datasets** (Clear Bible) — lemma, morphology and Louw-Nida domains for
   the word studies; the source of the δεῖ, ἀντλέω and κοπιάω occurrence lists.
 - **Westminster Leningrad Codex** and the **Samaritan Pentateuch** — the Deuteronomy 27:4
-  Ebal/Gerizim comparison.
+  Ebal/Gerizim comparison, and the promise of the prophet at Exodus 20:21.
 - **Open Scriptures Septuagint lemmas** — the LXX's use of πηγή at Jeremiah 2:13, 17:13 and Isaiah
   12:3, and of ἀντλέω at Genesis 24, Exodus 2 and Isaiah 12:3.
+- **Brenton's Septuagint** (Greek text) — Isaiah 52:6 and Exodus 2:15.
 - **unfoldingWord Literal Text** (ULT) word alignment — checking which Greek word each English word
   renders before resting a point on the English.
 
@@ -484,20 +481,17 @@ Jeremiah 2:13 and Isaiah 12:3. Renderings of John 4:6, 4:11 and 4:14 compared ac
 LSB, WEB, ASV and BSB. See [Bible Translations & Source Texts](../scripture/translations.md) and
 [copyright](../about/copyright.md).
 
-**Commentaries and background** (consulted after the exegesis above, and they corrected it — see the
-paragraph on ἔδει and on the sixth hour):
+**Commentaries and background** (consulted after the exegesis above, to check it):
 
 - **ESV Study Bible** (Crossway) — notes on John 4:4 (the δεῖ pattern), 4:5-6 (Sychar, Jacob's
-  well), 4:9 (Samaritan uncleanness and the narrower sense of συγχρῶνται), 4:18 (the present relationship
-not a marriage), 4:20-24.
+  well), 4:9 (Samaritan uncleanness and the narrower sense of συγχρῶνται) and 4:20-24 (the temple on
+  Gerizim).
 - **NIV Cultural Backgrounds Study Bible** (Zondervan) — notes on John 4:4 (the Josephus citations
   for the Samaria route), 4:6 (the hour and the woman drawing alone), 4:16 (the well betrothal scenes), 4:19 and
   4:25 (Samaritan messianic expectation).
 - **CSB Ancient Faith Study Bible** (Holman) and **Legacy Standard Bible** (Three Sixteen
   Publishing) — translators' footnotes at John 4:6, 4:9, 4:14, 4:23 and 4:24, which is where the
   disputed hour and the "Or spring" alternative came from.
-- **NLT Life Application Study Bible** (Tyndale) — the translators' footnote at John 4:26 offering "The
-  'I AM' is here" and cross-referencing Exodus 3:14.
 - **J. N. Darby's translation** — "fountain" at John 4:6 and "well" at 4:11.
 - **Josephus**, *Antiquities* 20.118; *Wars of the Jews* 2.232; *Life* 269 — cited via the Cultural
   Backgrounds note above for the ordinary Judea-to-Galilee route through Samaria.

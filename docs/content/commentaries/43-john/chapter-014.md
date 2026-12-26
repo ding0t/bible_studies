@@ -23,6 +23,7 @@ draft: false
 - [Foretold Long Ago: Why Fulfilled Prophecy Proves Jesus Is the Christ](../../jesus/foretold-long-ago.md) — 14:29
 - [Know the Truth](../../christian-life/know-the-truth.md) — 14:6
 - [One Taken, One Left](../../last-things/one-taken-one-left.md) — 14:3
+- [Prayer: Communion with God](../../christian-life/prayer-as-communion.md) — 14:13-14
 - [The Lord's Prayer: What Jesus Taught Us About How to Pray](../../christian-life/lords-prayer.md) — 14:13
 - [The Lord's Supper: Do This in Remembrance of Me](../../feasts/lords-supper.md) — 14:26
 - [The Names of Jesus](../../jesus/names-of-jesus.md) — 14:6

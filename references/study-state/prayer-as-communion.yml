@@ -99,3 +99,12 @@ simplify_2026-10-26:
     - "Group sheet follow-ups (plan bar, even answer lines, Q4 black box, two-page option, guided path) come next, built on this spine."
 be_transformed_do_2026-10-26:
   note: "Author asked for the Do line to carry a simplified four-step form of 'A pattern to pray by': (1) Our Father, recognise and thank; (2) Your will; (3) Today, for yourself and others; (4) Forgive and keep (Matthew 6:12-13). Forgiveness folded into step 4 so the four steps keep every petition of the Lord's Prayer; the author's own list named protection and guidance only. Replaced 'This week, pray Ephesians 3:16-19 by name for one person, and for yourself', which Q7 still asks."
+
+review_2026-12-26:
+  skill: review-bible-study + read-bible-study (subagent), applied by the main session; author to read before publishing
+  applied:
+    - "Prayer to Jesus stated from the texts: John 14:13-14 (with the variant), Acts 7:59, 2 Corinthians 12:8-9 ('the power of Christ' identifies the Lord), 1 Corinthians 1:2. John 16:23a explained from 16:19, 30."
+    - "The Spirit: He is God (Acts 5:3-4); no prayer to Him is recorded and none is forbidden."
+    - "Hebrews 5:7 argued from Hebrews 13:20. Ephesians 3:18's dimensions read from the love on both sides (3:17, 19)."
+    - "Manna: the Sabbath portion kept (Exodus 16:22-24), also on the youth page. Daniel 6:10 'when Daniel knew', not the day it was signed. Ephesians: 'people he has never met' removed (Acts 20:31)."
+    - "Daniel 2 moved before the summary it supports; the repeated Moses aside dropped."
