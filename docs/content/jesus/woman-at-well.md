@@ -9,7 +9,6 @@ bible_references: ["John 3:22-30", "John 7:37-39", "John 1:39", "John 1:46", "Jo
 date_created: 2025-04-25
 date_modified: 2026-12-26
 ai_provider_models:
-  - anthropic/claude-code
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
   - anthropic/claude-sonnet-5

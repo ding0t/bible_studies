@@ -9,7 +9,6 @@ bible_references: ["Genesis 5:1-32", "Genesis 7:11", "Genesis 11:10-32", "Genesi
 date_created: 2026-08-22
 date_modified: 2026-12-26
 ai_provider_models:
-  - anthropic/claude-code
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
 ---

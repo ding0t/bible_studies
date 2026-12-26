@@ -9,7 +9,6 @@ bible_references: ["Luke 24:27", "Hebrews 1:1", "Leviticus 19:18", "Psalm 110:1"
 date_created: 2026-10-19
 date_modified: 2026-12-26
 ai_provider_models:
-  - anthropic/claude-code
   - anthropic/claude-opus-5.5
 ---
 

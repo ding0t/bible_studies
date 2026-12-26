@@ -9,7 +9,6 @@ bible_references: ["Genesis 1:1-3", "John 1:1-3", "Psalm 33:6", "Hebrews 11:3", 
 date_created: 2026-10-01
 date_modified: 2026-12-26
 ai_provider_models:
-  - anthropic/claude-code
   - anthropic/claude-opus-5.5
 ---
 

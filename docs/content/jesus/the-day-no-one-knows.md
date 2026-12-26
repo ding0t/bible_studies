@@ -10,7 +10,6 @@ bible_references: ["Matthew 24:36", "Mark 13:32", "Acts 1:7", "John 2:24-25", "J
 date_created: 2026-09-04
 date_modified: 2026-12-26
 ai_provider_models:
-  - anthropic/claude-code
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
   - anthropic/claude-sonnet-5

@@ -10,7 +10,6 @@ bible_references: ["John 14:1-4", "Matthew 24:36-44", "Matthew 25:1-13", "1 Cori
 date_created: 2024-04-23
 date_modified: 2026-12-26
 ai_provider_models:
-  - anthropic/claude-code
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
   - anthropic/claude-sonnet-5

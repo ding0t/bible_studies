@@ -9,7 +9,6 @@ bible_references: ["Ephesians 5:22-33", "2 Corinthians 11:2", "John 3:29", "John
 date_created: 2026-09-01
 date_modified: 2026-12-26
 ai_provider_models:
-  - anthropic/claude-code
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
   - anthropic/claude-sonnet-5

@@ -10,7 +10,6 @@ bible_references: ["Genesis 1:24-25", "Genesis 3:15", "Genesis 6:1-13", "Genesis
 date_created: 2026-08-04
 date_modified: 2026-12-26
 ai_provider_models:
-  - anthropic/claude-code
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
   - anthropic/claude-sonnet-5

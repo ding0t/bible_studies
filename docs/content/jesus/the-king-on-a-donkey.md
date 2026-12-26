@@ -9,7 +9,6 @@ bible_references: ["Genesis 12:16", "Genesis 22:3-5", "Genesis 32:15", "Genesis 
 date_created: 2026-11-08
 date_modified: 2026-12-26
 ai_provider_models:
-  - anthropic/claude-code
   - anthropic/claude-opus-5.5
 ---
 

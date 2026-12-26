@@ -9,7 +9,6 @@ bible_references: ["Numbers 10:1-10", "Numbers 31:6", "Exodus 19:16-19", "Leviti
 date_created: 2025-05-21
 date_modified: 2026-12-26
 ai_provider_models:
-  - anthropic/claude-code
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
   - anthropic/claude-sonnet-4.5

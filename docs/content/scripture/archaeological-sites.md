@@ -9,7 +9,6 @@ bible_references: ["Joshua 3:15", "Joshua 6:20-26", "Joshua 11:10-13", "Judges 1
 date_created: 2026-01-24
 date_modified: 2026-12-26
 ai_provider_models:
-  - anthropic/claude-code
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
   - anthropic/claude-sonnet-4.5

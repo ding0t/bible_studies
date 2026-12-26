@@ -7,7 +7,6 @@ draft: false
 date_created: 2026-09-05
 date_modified: 2026-12-26
 ai_provider_models:
-  - anthropic/claude-code
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
 ---

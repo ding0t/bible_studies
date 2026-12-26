@@ -8,7 +8,6 @@ bible_references: ["Matthew 12:43-44", "Matthew 12:28", "Ephesians 1:14", "1 Pet
 date_created: 2024-04-23
 date_modified: 2026-12-26
 ai_provider_models:
-  - anthropic/claude-code
   - anthropic/claude-opus-4.8
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5

@@ -9,7 +9,6 @@ bible_references: ["Mark 1:19-20", "Mark 3:17", "Mark 5:37", "Mark 9:2-8", "Mark
 date_created: 2026-08-08
 date_modified: 2026-12-26
 ai_provider_models:
-  - anthropic/claude-code
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
 ---

@@ -9,7 +9,6 @@ bible_references: ["Exodus 17:9-15", "John 3:1-21", "John 3:16", "John 8:28", "J
 date_created: 2026-07-22
 date_modified: 2026-12-26
 ai_provider_models:
-  - anthropic/claude-code
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
   - anthropic/claude-sonnet-5

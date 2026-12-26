@@ -10,7 +10,6 @@ bible_references: ["Matthew 4:1-11", "Psalm 91:1-16", "Deuteronomy 6:16", "Exodu
 date_created: 2026-01-11
 date_modified: 2026-12-26
 ai_provider_models:
-  - anthropic/claude-code
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
   - anthropic/claude-sonnet-5

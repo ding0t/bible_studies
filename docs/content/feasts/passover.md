@@ -9,7 +9,6 @@ bible_references: ["Exodus 12:1-14", "Exodus 12:21-27", "Exodus 12:43-49", "Exod
 date_created: 2026-10-02
 date_modified: 2026-12-26
 ai_provider_models:
-  - anthropic/claude-code
   - anthropic/claude-opus-5.5
 ---
 

@@ -8,9 +8,8 @@ draft: false
 primary_passage: "Romans 6:1-22"
 bible_references: ["Isaiah 6:1-8", "John 12:41", "Leviticus 11:44-45", "Leviticus 19:1-18", "Leviticus 20:7-8", "1 Peter 1:14-16", "Hebrews 10:10-39", "Hebrews 3:12-19", "Hebrews 4:2", "Hebrews 9:19-20", "Luke 8:11-15", "1 Corinthians 7:14", "John 17:17-19", "1 Corinthians 6:11", "1 Corinthians 1:2", "1 Corinthians 1:30", "1 Corinthians 5:7", "Ephesians 5:8", "Acts 20:32", "Acts 26:18", "Romans 15:16", "Romans 6:1-22", "Romans 4:3-8", "Colossians 3:1-14", "Ephesians 4:22-24", "Romans 12:1-2", "Matthew 17:2", "2 Corinthians 3:18", "Galatians 5:16-25", "Romans 8:2-16", "Ezekiel 36:24-28", "Ezekiel 37:14", "Philippians 2:12-13", "Romans 7:5-25", "1 John 1:8-10", "1 John 2:1", "1 John 3:2-9", "1 Thessalonians 5:23-24", "Hebrews 12:5-14", "Psalm 119:9-11", "1 Thessalonians 4:1-8", "Philippians 1:6", "Philippians 3:10-15", "2 Corinthians 7:1", "Galatians 3:3", "1 Thessalonians 3:13", "1 Corinthians 1:8", "1 John 4:17-18", "1 Kings 8:46", "James 3:2", "Matthew 5:48", "Matthew 6:11-12", "Deuteronomy 30:6"]
 date_created: 2026-12-22
-date_modified: 2026-12-24
+date_modified: 2026-12-26
 ai_provider_models:
-  - anthropic/claude-code
   - anthropic/claude-opus-5.5
 ---
 

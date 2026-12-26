@@ -54,6 +54,13 @@ PROVENANCE_FIELDS = ("date_created", "date_modified", "ai_provider_models")
 TRAILER = re.compile(r"^(?P<name>.+?)\s*<[^@]*@(?P<domain>[^.>]+)")
 
 
+# Co-author names that are not models, each with the reason it is skipped. Anything listed here is
+# also dropped from a page that already carries it.
+NOT_MODELS = {
+    "anthropic/claude-code": "the tool's name: some commits credit Claude Code without naming the model behind it",
+}
+
+
 def model_slug(trailer_value: str) -> str | None:
     match = TRAILER.match(trailer_value.strip())
     if not match:
@@ -212,7 +219,7 @@ def main() -> int:
             created = modified = today
         elif str(path.relative_to(REPO_ROOT)) in dirty:
             modified = today
-        models = sorted(set(models) | set(existing_models(fm_lines)))
+        models = sorted((set(models) | set(existing_models(fm_lines))) - NOT_MODELS.keys())
 
         rebuilt = f"---\n{render(strip_provenance(fm_lines), created, modified, models)}\n---\n{body}"
         if rebuilt == text:

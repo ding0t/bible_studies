@@ -9,7 +9,6 @@ bible_references: ["Leviticus 23:9-14", "Leviticus 23:15-16", "Leviticus 23:5-8"
 date_created: 2026-09-07
 date_modified: 2026-12-26
 ai_provider_models:
-  - anthropic/claude-code
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
   - anthropic/claude-sonnet-5

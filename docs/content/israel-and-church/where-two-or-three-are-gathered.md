@@ -9,7 +9,6 @@ bible_references: ["Matthew 18:1-14", "Matthew 18:21-35", "Leviticus 19:17", "De
 date_created: 2026-10-01
 date_modified: 2026-12-26
 ai_provider_models:
-  - anthropic/claude-code
   - anthropic/claude-opus-5.5
 ---
 

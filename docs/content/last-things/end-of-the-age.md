@@ -9,7 +9,6 @@ bible_references: ["Matthew 13:24-30", "Matthew 13:36-43", "Matthew 13:47-50", "
 date_created: 2026-10-03
 date_modified: 2026-12-26
 ai_provider_models:
-  - anthropic/claude-code
   - anthropic/claude-opus-5.5
 ---
 

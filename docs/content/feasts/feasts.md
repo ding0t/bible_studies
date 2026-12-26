@@ -9,7 +9,6 @@ bible_references: ["Leviticus 23:1-4", "Leviticus 23:22", "Leviticus 23:27-28", 
 date_created: 2025-08-10
 date_modified: 2026-12-26
 ai_provider_models:
-  - anthropic/claude-code
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
   - anthropic/claude-sonnet-4.5
@@ -158,6 +157,10 @@ The wheel below sets the seven in Israel's year, beginning with Nisan on the lef
 moon, since every month began at the new moon: full for the four spring feasts, which the New
 Testament ties to His first coming, half for the Day of Atonement, whose sacrifice is finished and whose national day is
 ahead, and outlined for the two still waiting. The next two sections give the case for each.
+
+The wheel follows the calendar in common Jewish use in Jesus' day, with its months set by the moon. The author follows another by choice, the 364-day
+priestly year, whose months are counted without it. [The Zadok Calendar](zadok-calendar.md#what-scripture-says-about-the-moon) weighs
+the two from Scripture.
 
 ![A wheel of the Hebrew year, beginning with Nisan on the left and running clockwise through twelve months with their Hebrew names and approximate Gregorian months, ringed by the seasons: spring's barley and wheat harvest, the dry summer, autumn's ingathering and early rain, and the winter rains. Around the outside each feast is a moon with its picture, joined to its day. The spring feasts are full gold moons, fulfilled at His first coming: Passover, a blood-marked doorway (1 Corinthians 5:7); Unleavened Bread, a pierced flat loaf (1 Corinthians 5:8); Firstfruits, a barley sheaf (1 Corinthians 15:20); Weeks, two loaves (Acts 2:1). A dashed line crosses the summer harvest to the seventh month, awaiting His return: Trumpets, a ram's horn, an outlined moon (1 Thessalonians 4:16, inferred); the Day of Atonement, the mercy seat sprinkled with blood, a half moon (Hebrews 9:12; Zechariah 12:10, inferred); Tabernacles, a booth of branches under a star, an outlined moon (Zechariah 14:16).](../assets/img/feasts/feasts-year-wheel.svg)
 

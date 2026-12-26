@@ -8,9 +8,8 @@ draft: false
 primary_passage: "Luke 15:11-32"
 bible_references: ["Luke 15:1-32", "Genesis 41:42", "Luke 24:46-47", "Acts 2:36-41", "Acts 3:19-26", "Acts 5:31", "Acts 10:43-48", "Acts 11:17-21", "Acts 15:7-9", "Acts 16:31", "Acts 17:30-31", "Acts 20:21", "Acts 26:18-20", "Mark 1:15", "Luke 3:7-14", "Luke 7:13", "Luke 10:33", "Luke 13:3", "Luke 17:4", "Luke 19:1-10", "Luke 22:31-32", "Luke 22:61-62", "Matthew 21:28-32", "Matthew 27:3-5", "John 13:10", "John 20:31", "John 21:7", "John 6:37", "Romans 2:4", "Romans 4:5", "2 Corinthians 7:8-11", "2 Corinthians 2:7", "2 Timothy 2:25", "1 Thessalonians 1:9", "Ephesians 2:8-10", "Hebrews 6:1-6", "Hebrews 12:16-17", "Hebrews 3:15", "1 John 1:7-9", "1 John 2:1-2", "Revelation 2:4-5", "Revelation 2:21-22", "Revelation 3:19-20", "Revelation 9:20-21", "Joel 2:12-14", "Ezekiel 18:30-32", "Ezekiel 36:26-27", "Jeremiah 31:18-20", "Zechariah 12:10", "1 Samuel 15:24-30", "1 Chronicles 10:13", "2 Samuel 12:13", "Psalm 51:1-17", "Genesis 27:34-38", "Exodus 22:1", "Leviticus 6:2-5", "Leviticus 11:7", "2 Peter 3:9"]
 date_created: 2026-12-24
-date_modified: 2026-12-24
+date_modified: 2026-12-26
 ai_provider_models:
-  - anthropic/claude-code
   - anthropic/claude-opus-5.6
 ---
 

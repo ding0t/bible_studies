@@ -8,7 +8,6 @@ bible_references: ["Genesis 1:1-2:3", "Exodus 20:11", "Colossians 2:16-17", "Heb
 date_created: 2024-05-29
 date_modified: 2026-12-26
 ai_provider_models:
-  - anthropic/claude-code
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
   - anthropic/claude-sonnet-5

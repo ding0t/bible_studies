@@ -9,7 +9,6 @@ bible_references: ["Matthew 10:3", "Luke 6:15", "Mark 2:14", "Mark 15:40", "John
 date_created: 2026-08-08
 date_modified: 2026-12-26
 ai_provider_models:
-  - anthropic/claude-code
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
 ---

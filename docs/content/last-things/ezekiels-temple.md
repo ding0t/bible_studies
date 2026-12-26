@@ -10,7 +10,6 @@ bible_references: ["Ezekiel 8:1-11:25", "Ezekiel 16:62-63", "Ezekiel 20:40-41", 
 date_created: 2026-11-25
 date_modified: 2026-12-26
 ai_provider_models:
-  - anthropic/claude-code
   - anthropic/claude-opus-5.5
 ---
 

@@ -9,7 +9,6 @@ bible_references: ["Leviticus 23:15-22", "Leviticus 23:10", "Leviticus 2:11-12",
 date_created: 2026-10-02
 date_modified: 2026-12-26
 ai_provider_models:
-  - anthropic/claude-code
   - anthropic/claude-opus-5.5
 ---
 

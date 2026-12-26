@@ -8,9 +8,8 @@ draft: false
 primary_passage: "Romans 8:28-30"
 bible_references: ["1 Corinthians 6:9-11", "Romans 8:28-34", "Romans 5:1-2", "Romans 5:6-9", "Romans 3:23-26", "Romans 4:3-8", "Romans 4:25", "Romans 6:1-2", "Romans 6:19-22", "Romans 8:1-17", "Romans 8:18-27", "Luke 7:29", "Luke 7:35", "Deuteronomy 25:1", "Exodus 23:7", "Proverbs 17:15", "Isaiah 5:23", "Isaiah 53:11-12", "Genesis 15:6", "2 Corinthians 5:21", "Philippians 3:9", "Galatians 2:16-17", "Titus 3:4-7", "James 2:18-24", "Matthew 12:37", "Romans 8:39", "Philippians 3:5", "1 Corinthians 15:49", "Matthew 6:9", "Leviticus 20:7-8", "1 Corinthians 1:2", "1 Corinthians 1:30", "1 Corinthians 5:7", "Acts 26:18", "Hebrews 10:10-14", "Hebrews 2:11", "Hebrews 12:9-14", "1 Thessalonians 4:3-8", "2 Thessalonians 2:13-14", "1 Peter 1:2", "2 Corinthians 3:18", "Philippians 2:12-13", "1 Thessalonians 5:23-24", "1 Thessalonians 3:13", "Philippians 1:6", "Philippians 3:12", "2 Corinthians 4:16-18", "Psalm 73:24", "Colossians 3:3-4", "1 John 3:2-3", "Philippians 3:20-21", "1 Corinthians 15:51-53", "1 Thessalonians 4:16-17", "Ephesians 1:3-14", "Leviticus 23:10-11", "1 Corinthians 8:6", "Romans 9:5", "Titus 2:13", "John 17:11-24", "John 15:1-2", "1 Peter 1:15-17", "1 Peter 5:10", "1 Peter 1:3", "Romans 6:4", "Matthew 13:43", "Philippians 2:11", "Galatians 4:4-7", "2 Corinthians 5:18", "Romans 9:4"]
 date_created: 2026-12-21
-date_modified: 2026-12-22
+date_modified: 2026-12-26
 ai_provider_models:
-  - anthropic/claude-code
   - anthropic/claude-opus-5.5
 ---
 

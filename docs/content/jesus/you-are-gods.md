@@ -9,7 +9,6 @@ bible_references: ["Psalm 82:1-8", "John 10:22-39", "John 9:22", "John 9:34-41",
 date_created: 2026-10-11
 date_modified: 2026-12-26
 ai_provider_models:
-  - anthropic/claude-code
   - anthropic/claude-opus-5.5
 ---
 
