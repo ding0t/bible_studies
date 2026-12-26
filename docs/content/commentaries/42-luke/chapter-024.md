@@ -17,6 +17,7 @@ draft: false
 - [How to Read the Bible](../../scripture/how-to-read-the-bible.md) — 24:27 (primary passage)
 - [Known Before, Seen After: Which Prophecies of Christ Were Understood, and When](../../jesus/known-before-seen-after.md) — 24:44-46 (primary passage)
 - [What the Scripture Links Reveal](../../scripture/what-the-links-reveal.md) — 24:27 (primary passage)
+- [Archaeological Sites](../../scripture/archaeological-sites.md) — 24:5-6
 - [Forgive Us Our Debts](../../christian-life/forgiveness.md) — 24:47
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 24:21
 - [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 24:25-27

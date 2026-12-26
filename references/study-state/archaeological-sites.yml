@@ -1,0 +1,20 @@
+# State file for scripture/archaeological-sites.md. Created 2026-12-26, when the 2026-01 catalogue was reviewed for the first time and rewritten as a study. No earlier phases are backfilled.
+slug: archaeological-sites
+status: published
+target_path: docs/content/scripture/archaeological-sites.md
+genre: topical
+thesis: "The ground keeps turning up the places, builders and burnings Scripture names; some finds settle a point, others support it or fit it, and all of them lead back to the God who acted there."
+word_budget: 4200
+review_2026-12-26:
+  skill: review-bible-study (subagent), then rewritten by the main session; author to read before publishing.
+  kept: "All 17 sites, their numbering, the map and all 23 pictures with credits (licences matched to Commons by the reviewer)."
+  changed:
+    - "About 40 unlabelled NIV quotations replaced by ESV, each read from study-notes.db. Each site now has a verdict: settles, supports, fits or open."
+    - "Josephus, War 7.1.1: what Titus kept on the west was city wall, not the Western Wall."
+    - "Hazor: two burnings (Petrovich 2008, quoting the 2001 excavation report). Jericho: Garstang c. 1400, Kenyon c. 1550, Wood c. 1400, radiocarbon late 17th or 16th century BC."
+    - "Magdala has two synagogues. Siloam pool identification disputed (Szanton 2023, read). Western Stone 250-300 tonnes. El-Araj and et-Tell set side by side. Holy Sepulchre quarry and garden."
+    - "Joshua 11:13 added: only Hazor of the mound cities was burned."
+  read_in_summary_only: ["Bruins and van der Plicht 1995", "Gezer PLOS ONE 2023", "Wood 1990", "boat radiocarbon", "Western Stone weight", "Holy Sepulchre 2025 reports", "el-Araj mosaic"]
+open_questions:
+  - "Ai (Joshua 8:28) has no entry of its own."
+  - "Tell Deir Alla, noted in the-donkey-and-her-prophet.yml, could be an eighteenth site."

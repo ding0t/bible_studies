@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Archaeological Sites](../../scripture/archaeological-sites.md) — 26:26
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 26:18
 - [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 26:18
 - [Paul: Apostle to the Gentiles](../../biblical-figures/paul.md) — 26:12-18

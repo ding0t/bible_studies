@@ -26,6 +26,7 @@ draft: false
 - [Chapter 16](chapter-016.md) — 3 study(ies)
 - [Chapter 17](chapter-017.md) — 3 study(ies)
 - [Chapter 19](chapter-019.md) — 1 study(ies)
+- [Chapter 20](chapter-020.md) — 1 study(ies)
 - [Chapter 21](chapter-021.md) — 1 study(ies)
 - [Chapter 24](chapter-024.md) — 1 study(ies)
 - [Chapter 25](chapter-025.md) — 1 study(ies)

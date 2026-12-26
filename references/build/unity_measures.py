@@ -88,6 +88,7 @@ def years_between(earlier: int, later: int) -> int:
 # Witnesses whose date no theory of authorship moves. The prologue to Sirach, written in "the
 # thirty-eighth year of King Euergetes" (about 132 BC), says "the law itself, and the prophecies,
 # and the rest of the books" were already read in Greek. The Great Isaiah Scroll is c. 125 BC.
+# The grandson reached Egypt in 132 BC and translated after that, so this is the earliest it can be; the page says "late 2nd century BC".
 SIRACH_PROLOGUE = -132
 GREAT_ISAIAH_SCROLL = -125
 QUMRAN_FALLS = 68

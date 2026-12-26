@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Genesis 11:10-32"
 bible_references: ["Genesis 5:1-32", "Genesis 7:11", "Genesis 11:10-32", "Genesis 12:4", "Exodus 12:40-41", "1 Kings 6:1", "Acts 7:4", "Galatians 3:17"]
 date_created: 2026-08-22
-date_modified: 2026-11-30
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -125,7 +125,7 @@ The manuscript question and the epoch are independent. Nothing about choosing a 
 - [The Prophetic Timeline](/timeline/) — this line drawn as a chart, with the Septuagint and Samaritan readings switchable for comparison.
 - [Genealogy and Times](genealogy-times.md) — the manuscript evidence for the elastic zone, and the three timeline variants.
 - [Chronology Anchors](chronology-anchors.md) — the forty-one datable events below Abraham, with tiers and error bars.
-- [The Zadok Calendar](../feasts/zadok-calendar.md) — the calendar these Anno Mundi years are counted in, and the four epoch scenarios.
+- [The Zadok Calendar](../feasts/zadok-calendar.md) — the 364-day priestly calendar the author follows; these Anno Mundi years are ordinary solar years.
 - [A Day Is a Thousand Years](../last-things/day-is-a-thousand-years.md) — the millennial-week reading, and why the epoch question bears on it.
 - `docs/data/genealogy/` — the source data. Per-tradition textual facts in `antediluvian.json` and `patriarchal.json`, anchoring decisions in `index.json`, and derived years in `generated/`, all produced by `references/build/genealogy_chronology.py`.
 - **ESV Bible** (Crossway) — all scripture verified against `study-notes.db`.

@@ -14,6 +14,7 @@ draft: false
 
 - [Where Jesus Stopped Reading: Isaiah 61 in the Synagogue at Nazareth](../../jesus/where-jesus-stopped-reading.md) — 4:16-30 (primary passage)
 - [A New Heaven and a New Earth](../../last-things/new-heaven-and-new-earth.md) — 4:17-19
+- [Archaeological Sites](../../scripture/archaeological-sites.md) — 4:16
 - [Deliverance and the Edge of Sorcery](../../spiritual-beings/deliverance/deliverance-and-the-edge-of-sorcery.md) — 4:41
 - [Ezekiel's Temple: The Glory Comes Back to Stay](../../last-things/ezekiels-temple.md) — 4:16-21
 - [Fasting](../../christian-life/fasting.md) — 4:1-2

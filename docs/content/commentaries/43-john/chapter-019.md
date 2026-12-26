@@ -16,6 +16,7 @@ draft: false
 - [The Cups Jesus Drank](../../jesus/the-cups-jesus-drank.md) — 19:28-30 (primary passage)
 - ["I Will Not Drink Again": The Last Supper and the Cups of Passover](../../feasts/last-supper-four-cups.md) — 19:28-30
 - [Ancient Texts and Manuscripts](../../scripture/ancient-texts-manuscripts.md) — 19:14
+- [Archaeological Sites](../../scripture/archaeological-sites.md) — 19:17-42
 - [As the Snake Was Lifted Up: The Bronze Serpent and the Son of Man](../../jesus/as-the-snake-was-lifted.md) — 19:37
 - [Bible Prophecy Essentials](../../last-things/prophecy-essentials.md) — 19:23-24
 - [Faith](../../salvation/faith.md) — 19:30

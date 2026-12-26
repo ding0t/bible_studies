@@ -13,4 +13,5 @@ draft: false
 ## Studies referencing this chapter
 
 - [Ancient Texts and Manuscripts](../../scripture/ancient-texts-manuscripts.md) — 1:21
+- [Archaeological Sites](../../scripture/archaeological-sites.md) — 1:27-29
 <!-- commentary-index:auto-end -->

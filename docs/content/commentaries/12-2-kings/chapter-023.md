@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Archaeological Sites](../../scripture/archaeological-sites.md) — 23:29
 - [Passover: When I See the Blood](../../feasts/passover.md) — 23:21-22
 - [Sin and Sorcery](../../sin/sorcery.md) — 23:24
 - [The Bright Morning Star: How Scripture Uses 'Star'](../../jesus/the-bright-morning-star.md) — 23:5

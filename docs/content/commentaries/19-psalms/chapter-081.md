@@ -13,4 +13,5 @@ draft: false
 ## Studies referencing this chapter
 
 - [Feast of Trumpets: Yom Teruah](../../feasts/trumpets.md) — 81:3
+- [The Zadok Calendar](../../feasts/zadok-calendar.md) — 81:3
 <!-- commentary-index:auto-end -->

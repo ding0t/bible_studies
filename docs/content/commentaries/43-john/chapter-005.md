@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - ["You Are Gods": Psalm 82, John 10 and the Authority God Lends](../../jesus/you-are-gods.md) — 5:22-23
+- [Archaeological Sites](../../scripture/archaeological-sites.md) — 5:2-3
 - [Assurance of Salvation](../../salvation/assurance-of-salvation.md) — 5:24
 - [First Take the Log Out](../../christian-life/first-take-the-log-out.md) — 5:22-30
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 5:1

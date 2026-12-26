@@ -69,7 +69,7 @@ No entry below is Elastic. That tier begins at Abraham and runs backward, and it
 
 The AM column (*anno mundi*, "year of the world") counts ordinary solar years from creation, with
 creation's own year as AM 0 in 3959 BC, so AD 1 is AM 3959. It is the count the Prophetic Timeline
-prints, and what [The Zadok Calendar](../feasts/zadok-calendar.md) calls a Zadok year. That epoch is
+prints, and what this site used to call a Zadok year, after [the Zadok calendar](../feasts/zadok-calendar.md). That epoch is
 the Masoretic chain of Genesis 5 and 11 anchored on an Exodus of 1446 BC, which 1 Kings 6:1's 480
 years give when counted back from entry 1. Until 2026-10-01 the site counted from Ussher's 4004 BC. His Exodus of 1491 BC came from
 his date of 1012 BC for entry 1, which he reached by adding the kings' reigns end to end; [Why Not

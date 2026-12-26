@@ -18,6 +18,7 @@ draft: false
 - [A Thousand Years in Your Sight](../../last-things/a-thousand-years-in-your-sight.md) — 1:14
 - [Adopted](../../salvation/adopted.md) — 1:12-13
 - [Ancient Texts and Manuscripts](../../scripture/ancient-texts-manuscripts.md) — 1:1
+- [Archaeological Sites](../../scripture/archaeological-sites.md) — 1:44-46
 - [Dating the Nativity: 3/2 BC](../../chronology/dating-the-nativity.md) — 1:29
 - [Ezekiel's Temple: The Glory Comes Back to Stay](../../last-things/ezekiels-temple.md) — 1:14
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 1:29-34

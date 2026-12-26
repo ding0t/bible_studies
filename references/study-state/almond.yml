@@ -187,3 +187,11 @@ resources_consulted:
   - {type: commentary, title: "NIV Cultural Backgrounds Study Bible", author: "Zondervan", note: "Jer 1:11 same consonants; Heb 9:4 follows the tabernacle description."}
   - {type: lexicon, title: "Theological Wordbook of the Old Testament", author: "Harris, Archer, Waltke", note: "2451 shaqad / 2451a shaqed; 1090b luz."}
 last_updated: "2026-10-09"
+
+review_2026-12-26:
+  skill: review-bible-study + read-bible-study (subagent), applied by the main session; author to read before publishing. First full review.
+  applied:
+    - "Each chief's own name was on his staff (Numbers 17:2). Dathan and Abiram's households, and Korah's sons who lived (16:27-33; 26:11). Case for twelve or thirteen staffs from Numbers 1 and 7."
+    - "perach (17 uses) and tsits (14): in the books of Moses only the lampstand, this staff and Aaron's plate. The link is stronger than the page had said, and still 'likely, not stated'."
+    - "Justin does not connect the staff with resurrection; Cyril of Jerusalem 18.12 does, of the general resurrection. Acts 13:33 joins Psalm 2:7 to God raising Jesus."
+    - "Exodus gives no meaning for the almond shape. Meribah weighed from the text. Among the first trees to blossom."

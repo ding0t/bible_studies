@@ -12,5 +12,6 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Archaeological Sites](../../scripture/archaeological-sites.md) — 11:10-13
 - [The Nephilim: Sons of God and the Giants of Genesis](../../spiritual-beings/nephilim.md) — 11:21-22
 <!-- commentary-index:auto-end -->

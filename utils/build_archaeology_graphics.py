@@ -75,11 +75,11 @@ PLACES = [
 ]
 
 SOUTH_ROWS = [
-    ("Sodom", "Bab edh-Dhra", "burned; never resettled"),
-    ("Gomorrah", "Numeira", "burned; never resettled"),
-    ("Admah", "Feifa", "burned; never resettled"),
-    ("Zeboiim", "Khanazir", "burned; never resettled"),
-    ("Zoar (Bela)", "es-Safi", "spared; Byzantine Zoara"),
+    ("Sodom", "Bab edh-Dhra", "town destroyed, then abandoned"),
+    ("Gomorrah", "Numeira", "town burned; not resettled"),
+    ("Admah", "Feifa", "cemetery; no town found"),
+    ("Zeboiim", "Khanazir", "tombs; no town found"),
+    ("Zoar (Bela)", "es-Safi", "cemetery; Byzantine Zoara"),
 ]
 
 
@@ -116,8 +116,8 @@ def cities_of_the_plain():
         "and Madaba, where the sixth-century mosaic map shows Zoar. es-Safi, Byzantine Zoara and on this "
         "study's reading biblical Zoar, is a gold ring at the south-east corner. Dashed red rings mark the "
         "four southern sites Joel Kramer proposes for the burned cities: Bab edh-Dhra (Sodom), Numeira "
-        "(Gomorrah), Feifa (Admah) and Khanazir (Zeboiim), all Early Bronze Age towns that burned and were "
-        "never lived in again. A dashed grey ring marks Tall el-Hammam, the northern proposal. A table "
+        "(Gomorrah), Feifa (Admah) and Khanazir (Zeboiim). The first two are excavated Early Bronze Age towns "
+        "that were destroyed; at Feifa and Khanazir only cemeteries of that age have been found. A dashed grey ring marks Tall el-Hammam, the northern proposal. A table "
         "pairs each city with its proposed site. A note gives the date of the overthrow on this site's "
         f"chronology, AM {am} or {bc} BC, against the earlier conventional dates of the excavated sites."
     )

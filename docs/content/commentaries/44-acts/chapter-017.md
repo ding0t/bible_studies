@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Archaeological Sites](../../scripture/archaeological-sites.md) — 17:22-31
 - [Be Prepared: A Reason for the Hope That Is in You](../../christian-life/be-prepared.md) — 17:10-12
 - [Foretold Long Ago: Why Fulfilled Prophecy Proves Jesus Is the Christ](../../jesus/foretold-long-ago.md) — 17:2-3
 - [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 17:11

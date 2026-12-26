@@ -9,6 +9,7 @@ bible_references: ["Leviticus 23:23-25", "Numbers 29:1-6", "Numbers 10:1-10", "L
 date_created: 2025-08-10
 date_modified: 2026-12-26
 ai_provider_models:
+  - anthropic/claude-code
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
   - anthropic/claude-sonnet-4.5

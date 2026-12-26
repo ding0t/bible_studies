@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - ["You Are Gods": Psalm 82, John 10 and the Authority God Lends](../../jesus/you-are-gods.md) — 9:22
+- [Archaeological Sites](../../scripture/archaeological-sites.md) — 9:7
 - [Hurt by the Church: Wolves, Weeds and the Good Shepherd](../../christian-life/hurt-by-the-church.md) — 9:34-35
 - [Is Christ Divided?](../../christian-life/is-christ-divided.md) — 9:16
 - [Salt, Light and the Aroma of Christ](../../christian-life/salt-light-and-aroma.md) — 9:5

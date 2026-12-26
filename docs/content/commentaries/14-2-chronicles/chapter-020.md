@@ -14,4 +14,5 @@ draft: false
 
 - [Faith](../../salvation/faith.md) — 20:1-22
 - [Fasting](../../christian-life/fasting.md) — 20:3-4
+- [The Cities of the Plain](../../scripture/cities-of-the-plain.md) — 20:2
 <!-- commentary-index:auto-end -->

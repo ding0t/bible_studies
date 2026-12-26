@@ -23,7 +23,7 @@ draft: false
 - [Chapter 12](chapter-012.md) — 1 study(ies)
 - [Chapter 13](chapter-013.md) — 1 study(ies)
 - [Chapter 14](chapter-014.md) — 3 study(ies)
-- [Chapter 16](chapter-016.md) — 4 study(ies)
+- [Chapter 16](chapter-016.md) — 5 study(ies)
 - [Chapter 17](chapter-017.md) — 1 study(ies)
 - [Chapter 18](chapter-018.md) — 3 study(ies)
 - [Chapter 20](chapter-020.md) — 3 study(ies)
@@ -43,6 +43,7 @@ draft: false
 - [Chapter 43](chapter-043.md) — 3 study(ies)
 - [Chapter 44](chapter-044.md) — 1 study(ies)
 - [Chapter 45](chapter-045.md) — 4 study(ies)
+- [Chapter 46](chapter-046.md) — 1 study(ies)
 - [Chapter 47](chapter-047.md) — 4 study(ies)
 - [Chapter 48](chapter-048.md) — 1 study(ies)
 <!-- commentary-index:auto-end -->

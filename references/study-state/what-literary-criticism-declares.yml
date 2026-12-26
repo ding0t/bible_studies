@@ -79,3 +79,14 @@ resolved_2026-11-04:
   - "Graphic drawn: utils/build_criticism_graphics.py -> assets/img/what-literary-criticism-declares/one-web.svg, arcs from unity-measures.json links.<scheme>.arcs; embedded under 'One web'."
   - "Regathering fork not needed: israel-and-church/israels-regathering-and-refining.md (published) already weighs 1948; Part four now says why it is left out of the test and links its #about-1948."
 last_updated: "2026-11-04"
+
+review_2026-12-26:
+  skill: review-bible-study (subagent), applied by the main session; author to read before publishing. First full review.
+  applied:
+    - "Aramaic word counts recounted from morphhb-wlc: Daniel 3,599 (was 2,172), Ezra 1,212 (was 1,149)."
+    - "Sirach's prologue: 132 BC is the year the grandson came to Egypt; he translated afterwards. Table now 'late 2nd century BC'."
+    - "'Latest critical date' claimed more than the sources give for Zechariah and the psalms; the page now says 'latest date our sources report', and names the second-Zechariah view (CSB and ESV SB introductions)."
+    - "44 writers is this study's own tally, a minimum. Span on stated dates about eight centuries, 856 years at the widest. Five letters of Paul, not three."
+    - "New Testament testimony added (Matthew 24:15; John 5:46; 12:38-41). Style evidence on Isaiah stated at its real weight. Damaged Qumran copies disclosed. Almah's seven uses."
+    - "unity-measures.json regenerated: the nativity moved from 5 BC to 2 BC."
+  not_checked: "Copying dates of 4Q76 and the other scrolls."

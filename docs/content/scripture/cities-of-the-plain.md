@@ -5,18 +5,18 @@ description: "Four cities overthrown by fire and one spared: what Genesis says a
 tags: ["method/archaeology", "biblical-sites", "excavations", "apologetics", "genesis", "deuteronomy", "isaiah", "jeremiah", "luke", "2-peter", "jude", "person/lot", "person/abraham", "method/word-study", "lang/hebrew", "lang/greek"]
 draft: false
 primary_passage: "Genesis 19:15-30"
-bible_references: ["Genesis 10:19", "Genesis 13:10-13", "Genesis 14:1-10", "Genesis 18:14", "Genesis 18:20-32", "Genesis 19:15-30", "Deuteronomy 29:23", "Deuteronomy 34:3", "Isaiah 1:9", "Isaiah 13:19-20", "Isaiah 15:5", "Jeremiah 48:34", "Jeremiah 49:18", "Jeremiah 50:40", "Hosea 11:8", "Amos 4:11", "Zephaniah 2:9", "Matthew 11:23-24", "Luke 17:28-32", "2 Thessalonians 1:7-8", "2 Peter 2:6-9", "2 Peter 3:7", "Jude 1:7", "Revelation 14:10", "Revelation 21:8"]
+bible_references: ["Genesis 10:19", "Genesis 13:10-13", "Ezekiel 16:46-55", "2 Chronicles 20:2", "Genesis 17:1", "Genesis 14:1-10", "Genesis 18:14", "Genesis 18:20-32", "Genesis 19:15-30", "Deuteronomy 29:23", "Deuteronomy 34:3", "Isaiah 1:9", "Isaiah 13:19-20", "Isaiah 15:5", "Jeremiah 48:34", "Jeremiah 49:18", "Jeremiah 50:40", "Hosea 11:8", "Amos 4:11", "Zephaniah 2:9", "Matthew 11:23-24", "Luke 17:28-32", "2 Thessalonians 1:7-8", "2 Peter 2:6-9", "2 Peter 3:7", "Jude 1:7", "Revelation 14:10", "Revelation 21:8"]
 date_created: 2026-10-06
-date_modified: 2026-10-31
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
 
 # The cities of the plain
 
-Five kings ruled the plain at the south end of the Salt Sea. Genesis names their cities: Sodom,
-Gomorrah, Admah, Zeboiim, and "Bela (that is, Zoar)" (Genesis 14:2, ESV). In Abraham's ninety-ninth
-year the LORD rained sulphur and fire on the plain. Four of the cities burned. The fifth, the little
+Five kings ruled the plain by the Salt Sea. Genesis names their cities: Sodom,
+Gomorrah, Admah, Zeboiim, and "Bela (that is, Zoar)" (Genesis 14:2, ESV). When Abraham was ninety-nine
+the LORD rained sulphur and fire on the plain. Four of the cities burned. The fifth, the little
 one Lot asked for, was left standing.
 
 The rest of Scripture keeps that difference. The four are never rebuilt. Zoar is still a town when
@@ -103,13 +103,14 @@ watered everywhere like the garden of the LORD, like the land of Egypt, in the d
 (Genesis 13:10, ESV). Genesis adds at once: "This was before the LORD destroyed Sodom and Gomorrah."
 
 The Hebrew behind "Jordan Valley" is <span dir="rtl">כִּכָּר</span> (*kikkar*, H3603), "a circle." The
-CSB and LSB footnote it "Lit circle": a round, level plain. The same word names "the cities of the
+CSB and LSB footnote it "Lit circle": a round, level plain. The CSB adds that this is probably the plain where the Jordan enters the
+Dead Sea; [where the cities were](#where-were-the-burned-cities) is weighed below. The same word names "the cities of the
 valley" where Lot pitched his tent (Genesis 13:12) and the land God overthrew (Genesis 19:25, 28-29).
 
 Genesis 14 places the five kings together. They "joined forces in the Valley of Siddim (that is, the
 Salt Sea)" (Genesis 14:3, ESV), and "the Valley of Siddim was full of bitumen pits" (Genesis 14:10,
 ESV). Bitumen still rises from the Dead Sea floor and washes up on its shores. Josephus describes the
-lake casting up "black clods of bitumen" shaped "like headless bulls" (*Jewish War* 4.8.4, Whiston).
+lake casting up "black clods of bitumen" that "resemble both in shape and bigness headless bulls" (*Jewish War* 4.8.4, Whiston).
 The cities also mark the Canaanites' south-eastern border, running from Gaza "in the direction of
 Sodom, Gomorrah, Admah, and Zeboiim" (Genesis 10:19, ESV).
 
@@ -131,6 +132,15 @@ very grave, I will go down to see" (Genesis 18:20-21, ESV). Abraham pleaded for 
 ground of God's own character: "Shall not the Judge of all the earth do what is just?" (Genesis
 18:25, ESV). He came down from fifty righteous to ten, and the LORD answered every step: "For the
 sake of ten I will not destroy it" (Genesis 18:32, ESV).
+
+### Why Sodom was judged
+
+The men of Sodom were "wicked, great sinners against the LORD" (Genesis 13:13, ESV). When the angels came to Lot's
+house, the men of the city surrounded it, "both young and old", demanding to have his guests for sex, and pressed forward to break down the
+door (Genesis 19:4-9, ESV). Jude names the sin: they "indulged in sexual immorality and pursued unnatural desire" (Jude 7,
+ESV). Peter speaks of "sensual conduct" and "lawless deeds" (2 Peter 2:7-8, ESV). Ezekiel names what lay around it: they "had
+pride, excess of food, and prosperous ease, but did not aid the poor and needy. They were haughty and did an abomination before
+me" (Ezekiel 16:49-50, ESV). Scripture holds the charges together.
 
 ### "Is it not a little one?"
 
@@ -209,12 +219,12 @@ Jeremiah 49:18; 50:40; Amos 4:11). Isaiah 1:7 is the sixth.
 
 The prophets turned the empty valley into a byword. "As when God overthrew Sodom and Gomorrah and
 their neighboring cities, declares the LORD, so no man shall dwell there, and no son of man shall
-sojourn in her" (Jeremiah 50:40, ESV). Isaiah said the same of Babylon: "It will never be inhabited
+sojourn in her" (Jeremiah 50:40, ESV): that is spoken against Babylon, with Sodom as the pattern. Isaiah had said the same: "It will never be inhabited
 or lived in for all generations" (Isaiah 13:20, ESV). Hosea heard God say, "How can I make you like
-Admah? How can I treat you like Zeboiim?" (Hosea 11:8, ESV), and his compassion grew warm at the
+Admah? How can I treat you like Zeboiim?" (Hosea 11:8, ESV), and His compassion grew warm at the
 thought.
 
-Jewish writers before Christ said the waste was still visible. The Wisdom of Solomon speaks of "the
+Jewish writers in the centuries around Christ said the waste was still visible. The Wisdom of Solomon speaks of "the
 waste land that smoketh" as a testimony "even to this day" (Wisdom 10:7, KJV Apocrypha). It also says
 the fire fell "upon the five cities" (Wisdom 10:6), naming the whole league where Genesis 19:21 and
 Deuteronomy 29:23 exempt Zoar. Josephus wrote that "the traces [or shadows] of the five cities are
@@ -231,7 +241,8 @@ from the Arabians (*Antiquities* 14.1.4).
 After Genesis 19, Zoar is the only one of the five that Scripture names as a place where people live.
 Its name occurs ten times in nine verses: six in Genesis, then Deuteronomy 34:3, Isaiah 15:5 and
 Jeremiah 48:34. The four burned cities
-appear only as the overthrow, a warning and a byword.
+appear as the overthrow, a warning and a byword. Ezekiel looks past the ruin, to a day when God says He "will restore ...
+the fortunes of Sodom and her daughters" beside Jerusalem's own (Ezekiel 16:53, ESV).
 
 ![A green oasis of palms and gardens below bare desert mountains](../assets/img/cities-of-the-plain/ghor-es-safi.jpg){ loading=lazy }
 *Ghor es-Safi, Byzantine Zoara, below the mountains of Moab. The palms still grow where the Madaba
@@ -279,32 +290,54 @@ Photo: [JoTB](https://commons.wikimedia.org/wiki/File:Lot%27s_cave_1.jpg), [CC B
 *Inside Lot's Cave. Photo: [Happa](https://commons.wikimedia.org/wiki/File:Lot_cave.JPG), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), via Wikimedia Commons.*
 
 Christians of the sixth century placed Zoar at the south-east corner of the Dead Sea, and the town
-was still there for them to draw. That fits Genesis exactly. It does not prove the Byzantine town
-sits on the Bronze Age one, and the study marks that as a likelihood.
+was still there for them to draw. That fits the southern case. No town earlier than the Nabataean and Roman periods has yet
+been found at es-Safi, only a large Early Bronze Age cemetery (MacDonald, *East of the Jordan*), so the link from the Byzantine town
+back to Lot's is likely and not proven.
 
 ## Where were the burned cities?
 
-No inscription names Sodom, so every identification is a proposal. Two cases are argued.
+No inscription names Sodom, so every identification is a proposal. Two cases are argued. Begin with the text.
+
+### What Scripture says about the place
+
+- **The name reaches both ways.** *Kikkar* is used of this valley seven times in Genesis (Genesis 13:10-12; 19:17, 25, 28-29).
+  From Nebo Moses saw "the Plain, that is, the Valley of Jericho the city of palm trees, as far as Zoar" (Deuteronomy 34:3,
+  ESV): one plain, running from Jericho to Zoar.
+- **For the north.** Lot looked out from near Bethel and "journeyed east" (Genesis 13:11, ESV), toward the Jordan opposite
+  Jericho.
+- **For the south.** Lot's own view ran "in the direction of Zoar" (Genesis 13:10, ESV), and he moved his tent "as far as Sodom"
+  (Genesis 13:12, ESV). The kings met in "the Valley of Siddim (that is, the Salt Sea)" (Genesis 14:3, ESV), after the eastern army
+  had come up from Kadesh through Hazazon-tamar, which is En-gedi, on the sea's western shore (Genesis 14:7-8; 2 Chronicles 20:2). Zoar is a Moabite town (Isaiah
+  15:5). And Ezekiel gives the direction from Jerusalem: Samaria lies "to the north of you", and Sodom "to the south of you"
+  (Ezekiel 16:46, ESV).
+
+On balance the texts point south. Burton MacDonald, who directed the archaeological survey of the south-eastern plain,
+reaches the same judgment: there is support both ways, and "the majority of the texts favor a southern location"
+(*East of the Jordan*, p. 59).
 
 ### The southern case
 
-Joel Kramer of Expedition Bible argues for five Early Bronze Age sites along the plain south-east of
+Joel Kramer of Expedition Bible matches the five cities to five sites with Early Bronze Age remains, along the plain south-east of
 the Dead Sea:
 
-| City | Proposed site | After the destruction |
+| City | Proposed site | What has been found |
 |---|---|---|
-| Sodom | Bab edh-Dhra | burned; never resettled |
-| Gomorrah | Numeira | burned; never resettled |
-| Admah | Feifa | burned; never resettled |
-| Zeboiim | Khanazir | burned; never resettled |
-| Zoar (Bela) | es-Safi | lived on; Byzantine Zoara |
+| Sodom | Bab edh-Dhra | walled town destroyed; sparse occupation after it, then abandoned |
+| Gomorrah | Numeira | town burned; not resettled |
+| Admah | Feifa | large Early Bronze Age cemetery; no town of that age found |
+| Zeboiim | Khanazir | Early Bronze Age tombs; no town found |
+| Zoar (Bela) | es-Safi | Early Bronze Age cemetery; Byzantine Zoara |
 
-That is the pattern Genesis, Deuteronomy and the prophets describe: four towns burned and left empty,
-one town spared that went on. It also fits the geography. The valley is the Salt Sea's (Genesis
-14:3); it has bitumen (Genesis 14:10); Zoar is a Moabite town (Isaiah 15:5); and Josephus and the
-Madaba Map put Zoar at the south-east end.
+Two of the five, Bab edh-Dhra and Numeira, are excavated towns that were destroyed. At the other three the surveys
+and digs of the 1980s and 1990s found cemeteries and "no evidence of Early Bronze Age settlements", and the fort at Feifa proved
+to be from the Iron Age (MacDonald, *East of the Jordan*, p. 61). So the places given to Admah, Zeboiim and Zoar rest on the line
+of sites along the plain, on their cemeteries, and on Zoar's name. That four cities burned and one was spared is what Genesis,
+Deuteronomy and the prophets say; the ground has so far shown two.
 
-The excavators found the fire. Walter Rast and Thomas Schaub dug the town at Bab edh-Dhra from 1975
+The silence afterwards is striking. Once the towns fell, the south-eastern plain "remained uninhabited for more than a thousand
+years" (MacDonald, p. 56), much as the prophets describe it. The same silence means that the Zoar of Moses' day is still to be found.
+
+The excavators found destruction. Walter Rast and Thomas Schaub dug the town at Bab edh-Dhra from 1975
 to 1981. Its north-east gate was destroyed by fire, with charcoal, ash and fallen brick. At Numeira
 they found burnt debris in almost every area, in places a metre thick over collapsed mudbrick, with
 the pottery still on the house floors. Kramer's videos show burned pottery and charcoal at the sites, consistent with destruction by
@@ -327,10 +360,13 @@ Photo: [Deg777](https://commons.wikimedia.org/wiki/File:Bab_edh-Dhra_gate_overlo
 ### The northern case
 
 Steven Collins argues that Sodom was Tall el-Hammam, a large Middle Bronze Age city north-east of the
-Dead Sea, in the Jordan Valley opposite Jericho. The case rests on Genesis 13:10: Lot looked out from
-near Bethel over "the Jordan Valley," which the northern case reads as the plain north of the sea.
+Dead Sea, in the Jordan Valley opposite Jericho. The case rests on Genesis 13:10-11: Lot looked out from
+near Bethel over "the Jordan Valley" and went east, which the northern case reads as the plain north of the sea. On this site's
+reading Tall el-Hammam is Shittim, Israel's camp before crossing the Jordan ([The Donkey and Her
+Prophet](../biblical-figures/the-donkey-and-her-prophet.md)).
 A 2021 paper in *Scientific Reports* claimed a cosmic airburst destroyed the city. The journal
-retracted it on 24 April 2025, judging that its data did not support the airburst.
+retracted it on 24 April 2025, its editors no longer having confidence that the conclusions are reliable. That does not by itself decide
+which city the mound was, or when it fell.
 
 ![A large mound above the green Jordan Valley, with Jericho on the far horizon](../assets/img/cities-of-the-plain/tall-el-hammam.jpg){ loading=lazy }
 *Tall el-Hammam above the Jordan Valley, the northern proposal for Sodom. Photo: [Deg777](https://commons.wikimedia.org/wiki/File:Tall_el-Hammam_overlooking_the_Jordan_Valley_2007.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons.*
@@ -338,15 +374,16 @@ retracted it on 24 April 2025, judging that its data did not support the airburs
 ### The dates
 
 This is the contested point, and both cases have to answer it. This site's chronology places the
-overthrow in Abraham's ninety-ninth year, the year before Isaac's birth (Genesis 18:14; 21:5): AM
+overthrow when Abraham was ninety-nine, the year before Isaac's birth (Genesis 17:1; 18:14; 21:5): AM
 2107, or 1852 BC on the [Prophetic Timeline](../timeline.md). The excavators date the end of Bab
 edh-Dhra to about 2350 BC and Numeira earlier. Kris Udd has argued for lowering both, to about
 2000-1950 BC for Bab edh-Dhra. Tall el-Hammam's destruction is dated about 1650 BC, after Abraham.
 
 Two measuring systems are being laid side by side: the Masoretic numbers of Genesis and the
 conventional pottery dating of the Early Bronze Age. Where they disagree, this study holds to the
-text, and treats the identification of the sites as the open question. On the southern sites the
-pattern of four burned and one spared fits Genesis closely. The dates remain the case's weak point.
+text, and treats the identification of the sites as the open question. The southern case
+has the direction, the sea, the bitumen and two destroyed towns. Its weak points are the dates, and the three sites where no town has
+been found.
 
 ## The sulphur balls
 
@@ -395,8 +432,7 @@ foot of Masada. The sulphur in each is 27 to 29 parts per thousand lighter, by i
 than the gypsum wrapped around it. That is the known signature of bacteria turning the gypsum's
 sulphate into sulphur. Iron and manganese levels change step by step toward each nodule, and the dark
 rims are iron rust. They concluded that the nodules grew inside the gypsum after it was laid down.
-Nodules formed this way are found in gypsum in many places: Sicily's old sulphur mines, the Tarnobrzeg
-deposits in Poland, and the cap rock over the salt domes of the Texas and Louisiana coast.
+The paper compares them with the sulphur formed the same way in Sicily.
 
 ![Pale grey layered rock with fine wavy bands, in a dry riverbed](../assets/img/cities-of-the-plain/lisan-formation-layers.jpg){ loading=lazy }
 *The Lisan Formation in Nahal Peratsim near the Dead Sea: thin layers laid down in the old lake.
@@ -468,20 +504,20 @@ The site's studies of that fire take it from here:
 So the overthrow is good news to you if you belong to Jesus. The God who held the fire until Lot was
 inside Zoar has promised to rescue you. Jesus bore God's wrath against your sin at the cross, the
 propitiation for it, and He "delivers us from the wrath to come" (1 Thessalonians 1:10, ESV). And if
-you have not come to Him, the plain south of the Salt Sea is God's warning: the cities are real, the
+you have not come to Him, the plain by the Salt Sea is God's warning: the cities are real, the
 fire was real, and He is patient today.
 
 ## Discussion Questions
 
-1. Lot calls Zoar <span dir="rtl">מִצְעָר</span>, "a little one," twice, and the town is named for it.
+1. **The language.** Lot calls Zoar <span dir="rtl">מִצְעָר</span>, "a little one," twice, and the town is named for it.
    What does God's answer to that small request show you about how He hears prayer?
-2. Deuteronomy 29:23 names four overthrown cities and leaves out Zoar, and Zoar reappears in Isaiah
+2. **The text in its context.** Deuteronomy 29:23 names four overthrown cities and leaves out Zoar, and Zoar reappears in Isaiah
    15:5 and Jeremiah 48:34. Why does it matter that the record keeps the difference?
-3. Jesus told Capernaum that Sodom "would have remained until this day" if it had seen His works
+3. **Christ.** Jesus told Capernaum that Sodom "would have remained until this day" if it had seen His works
    (Matthew 11:23). What does that say about the people who hear the gospel now?
-4. The sulphur balls are contested, and the burned southern towns have a dating problem. How do you
+4. **The hard part.** The sulphur balls are contested, and the southern sites have a dating problem, and three of them have yielded only cemeteries. How do you
    hold archaeology that supports Scripture alongside archaeology that is still argued over?
-5. "Remember Lot's wife" (Luke 17:32). What are you tempted to look back at?
+5. **Be transformed.** "Remember Lot's wife" (Luke 17:32). What are you tempted to look back at?
 
 ## References & Recommended Reading
 
@@ -496,6 +532,9 @@ fire was real, and He is patient today.
   (public domain).
 - **Wisdom of Solomon** 10:6-7, KJV Apocrypha.
 - **Madaba Mosaic Map**, legends translated at [ToposText](https://topostext.org/work/788).
+- **Burton MacDonald**, [*"East of the Jordan": Territories and Sites of the Hebrew
+  Scriptures*](https://www.bu.edu/asor/pubs/books-monographs/macdonald.pdf) (ASOR, 2000), pp. 45-61 — the cities of the plain, by the director of the
+  Southern Ghors survey. He treats some phrases of Genesis as later glosses, which this study does not.
 - **Walter E. Rast and R. Thomas Schaub**, excavation reports on Bab edh-Dhra and Numeira (Expedition
   to the Dead Sea Plain).
 - **Joel P. Kramer**, Expedition Bible, [*Sodom Burned, Zoar Did NOT*](https://www.youtube.com/watch?v=QjPcSQUY2W0)
@@ -517,4 +556,4 @@ fire was real, and He is patient today.
 - [Archaeological Sites](archaeological-sites.md) — the wider survey of sites that corroborate
   Scripture.
 - [Taken Before Judgment](../last-things/taken-before-judgment.md) — Lot brought out before the fire.
-- [The Prophetic Timeline](../timeline.md) — the overthrow placed in Abraham's ninety-ninth year.
+- [The Prophetic Timeline](../timeline.md) — the overthrow placed when Abraham was ninety-nine.

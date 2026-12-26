@@ -155,3 +155,13 @@ publish_together:
   - "docs/data/chronology.json sodom_overthrown (study_ref scripture/cities-of-the-plain) -- chronology.test.js fails while the study is a draft, and CI runs npm test"
   - "A link from scripture/archaeological-sites.md to this study -- validator Check 24 errors on a published page linking a draft"
 last_updated: "2026-10-08"
+
+review_2026-12-26:
+  skill: review-bible-study + read-bible-study (subagent), applied by the main session; author to read before publishing. First full review.
+  source_read: "Burton MacDonald, 'East of the Jordan' (ASOR, 2000), pp. 45-61, read in full text from bu.edu."
+  applied:
+    - "'Burned; never resettled' was claimed of four towns. MacDonald p. 61 n. 12: 'no evidence of Early Bronze Age settlements' at es-Safi, Feifa or Khanazir, only cemeteries; the Feifa fort is Iron II. Table, map and argument corrected. Bab edh-Dhra and Numeira stand as destroyed towns."
+    - "Southern case now argued from the text first: Genesis 13:10-12; 14:3, 7-8; Deuteronomy 34:3; Isaiah 15:5; Ezekiel 16:46. MacDonald p. 59: 'the majority of the texts favor a southern location'. The plain was uninhabited for over a thousand years afterwards (p. 56), which also leaves the Zoar of Moses' day unfound."
+    - "New section: why Sodom was judged (Genesis 13:13; 19:4-9; Jude 7; 2 Peter 2:7-8; Ezekiel 16:49-50). Ezekiel 16:53 added."
+    - "CSB footnote given whole, Josephus quoted exactly, Tall el-Hammam as Shittim linked, retraction wording matched to the notice as reported."
+  not_checked: "The retraction note's own page; Rast and Schaub 2003 at source; the Kramer and Kennedy quotations."

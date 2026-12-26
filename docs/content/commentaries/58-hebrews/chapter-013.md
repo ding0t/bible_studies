@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [A Thousand Years in Your Sight](../../last-things/a-thousand-years-in-your-sight.md) — 13:8
+- [Archaeological Sites](../../scripture/archaeological-sites.md) — 13:12-13
 - [Faith](../../salvation/faith.md) — 13:7
 - [Is Christ Divided?](../../christian-life/is-christ-divided.md) — 13:21
 - [Prayer: Communion with God](../../christian-life/prayer-as-communion.md) — 13:20

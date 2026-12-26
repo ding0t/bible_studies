@@ -12,5 +12,6 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Archaeological Sites](../../scripture/archaeological-sites.md) — 3:15
 - [The Ark of the Covenant](../../jesus/the-heavenly-pattern/ark.md) — 3:3-4
 <!-- commentary-index:auto-end -->

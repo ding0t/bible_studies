@@ -5,9 +5,9 @@ description: "Numbers 17 to Hebrews 7: the almond, whose Hebrew name sounds like
 tags: ["numbers", "exodus", "jeremiah", "psalms", "romans", "hebrews", "temple", "priesthood", "resurrection", "person/aaron", "method/typology", "method/word-study", "lang/hebrew", "lang/greek"]
 draft: false
 primary_passage: "Numbers 17:1-13"
-bible_references: ["Numbers 17:1-13", "Numbers 16:3", "Numbers 16:5", "Numbers 16:10", "Numbers 16:46-48", "Numbers 18:1-7", "Numbers 20:8-11", "Exodus 25:31-36", "Exodus 28:36-38", "Exodus 39:30", "Leviticus 8:9", "Numbers 8:4", "Jeremiah 1:11-12", "Jeremiah 31:28", "Ecclesiastes 12:5", "Genesis 43:11", "Genesis 30:37", "Psalm 110:2", "Psalm 110:4", "1 Kings 8:9", "Romans 1:4", "Hebrews 5:4-6", "Hebrews 7:15-16", "Hebrews 9:4", "Exodus 37:17-20", "Exodus 27:21", "Numbers 16:41", "Numbers 16:49", "Hebrews 7:20-25", "Psalm 2:7", "Jeremiah 1:6-8", "2 Chronicles 5:10"]
+bible_references: ["Numbers 17:1-13", "Numbers 16:3", "Numbers 16:5", "Numbers 16:10", "Numbers 16:46-48", "Numbers 18:1-7", "Numbers 20:8-11", "Exodus 25:31-36", "Exodus 28:36-38", "Exodus 39:30", "Leviticus 8:9", "Numbers 8:4", "Jeremiah 1:11-12", "Jeremiah 31:28", "Ecclesiastes 12:5", "Genesis 43:11", "Genesis 30:37", "Psalm 110:2", "Psalm 110:4", "1 Kings 8:9", "Romans 1:4", "Hebrews 5:4-6", "Hebrews 7:15-16", "Hebrews 9:4", "Exodus 37:17-20", "Exodus 27:21", "Numbers 16:41", "Numbers 16:49", "Hebrews 7:20-25", "Psalm 2:7", "Jeremiah 1:6-8", "2 Chronicles 5:10", "Numbers 1:44-47", "Numbers 7:2-3", "Numbers 16:27-35", "Numbers 26:11", "Acts 13:33", "Isaiah 40:6"]
 date_created: 2026-10-09
-date_modified: 2026-11-07
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -34,9 +34,9 @@ flower.
 
 **In one sentence:** God put the almond, whose Hebrew name sounds like "watching," into His tent
 twice: as the lampstand's gold blossoms, and as Aaron's dead staff that budded, flowered and bore
-ripe almonds in one night to end the argument over whom He had chosen to come near Him. Both show
-the God who watches over His word to perform it, and who settled the priesthood for good by raising
-Jesus, the High Priest appointed "by the power of an indestructible life" (Hebrews 7:16, ESV).
+ripe almonds in one night to end the argument over whom He had chosen to come near Him. God told Jeremiah
+what the name says of Him, that He watches over His word to perform it, and He settled the priesthood for good by raising
+Jesus, the High Priest appointed "by the power of an indestructible life" (Hebrews 7:16, ESV), so you may come near to God through Him.
 
 This page belongs to [The Heavenly Pattern](index.md). It takes up the almond where [The
 Lampstand](lampstand.md#the-almond-a-tree-that-watches) leaves it.
@@ -117,7 +117,7 @@ The Hebrew for almond is <span dir="rtl">שָׁקֵד</span> (*shaqed*, shah-KAI
 <span dir="rtl">שָׁקַד</span> (*shaqad*, shah-KAHD, H8245) means "to watch, be wakeful." The
 *Theological Wordbook of the Old Testament* files both under one root (entry 2451), and the NIV
 *Cultural Backgrounds Study Bible* notes that they share the same consonants (note on Jeremiah 1:11).
-The almond is the first tree to blossom after winter, which is why, the *ESV Study Bible* says, it
+The almond is among the first trees to blossom after winter, which is why, the *ESV Study Bible* says, it
 "was said to 'watch for spring'" (note on Jeremiah 1:11-12).
 
 ### Jeremiah's almond branch
@@ -148,11 +148,8 @@ Hebrew verb in that clause is disputed. The Open Scriptures morphology tags it a
 "to blossom") and most English versions. A second word, <span dir="rtl">לוּז</span> (*luz*, H3869), names the almond once, among
 the rods Jacob peeled (Genesis 30:37).
 
-These verses hold the two sides of the tree. The almond blossoms first, and so it watches for spring.
-On the majority reading of Ecclesiastes 12:5 it also blossoms white, and so marks a life near its
-end. The *ESV Study Bible* hears a third note in the white: in Aaron's staff the blossoms "symbolize
-purity, holiness, and God himself, which are all associated with the priesthood" (note on Numbers
-17:1-13). In Aaron's staff God put the almond on the side of life.
+The *ESV Study Bible* suggests the blossoms on Aaron's staff may also stand for purity and holiness (note on Numbers
+17:1-13); Numbers does not mention their colour or give them a meaning.
 
 ## An almond tree of gold
 
@@ -167,7 +164,7 @@ almond blossoms":
 
 The word occurs six times, every one of them in the lampstand's description (Exodus 25 and 37). Each
 cup had a calyx and a "flower," <span dir="rtl">פֶּרַח</span> (*perach*, PEH-rakh, H6525).
-[The Lampstand](lampstand.md) follows the furnishing from Sinai to Revelation and draws it from the
+Exodus does not say why God chose the almond. [The Lampstand](lampstand.md) follows the furnishing from Sinai to Revelation and draws it from the
 text. Before Aaron's staff ever budded, a golden almond tree in flower stood in the same tent, and Aaron tended its lamps "from evening to morning" (Exodus 27:21, ESV).
 
 ## Whom God chooses
@@ -187,8 +184,9 @@ Moses saw what the Levites were after: "would you seek the priesthood also?" (Nu
 He put the matter in God's hands: "In the morning the LORD will show who is his, and who is holy, and
 will bring him near to him. The one whom he chooses he will bring near to him" (Numbers 16:5, ESV).
 
-God answered with judgment. The ground swallowed Korah's household, fire consumed the two hundred
-and fifty, and a plague broke out against the people who blamed Moses and Aaron for it (Numbers 16:41). Aaron ran into the
+God answered with judgment. The ground swallowed Dathan and Abiram with their households, and Korah's
+people with them (Numbers 16:27, 31-33), though Korah's sons lived (Numbers 26:11). Fire consumed the two hundred
+and fifty (Numbers 16:35), and a plague broke out against the people who blamed Moses and Aaron for it (Numbers 16:41). Aaron ran into the
 crowd with his censer and "stood between the dead and the living, and the plague was stopped"
 (Numbers 16:48, ESV). [The Golden Altar of
 Incense](incense-altar.md#aaron-between-the-dead-and-the-living) takes up that scene.
@@ -205,13 +203,13 @@ man's name on his staff, and write Aaron's name on Levi's (Numbers 17:2-3). Then
 > grumblings of the people of Israel, which they grumble against you."
 
 The word for staff is <span dir="rtl">מַטֶּה</span> (*matteh*, mah-TEH, H4294). It is also the
-ordinary word for "tribe": of its 111 occurrences in Numbers, most mean the tribes. Each chief laid down the emblem of his tribe, and the tribe's name was on the wood.
+ordinary word for "tribe": of its 111 occurrences in Numbers, most mean the tribes. Each chief laid down the emblem of his tribe, with his own name written on the wood (Numbers 17:2).
 
 The chapter says "twelve staffs" and adds that "the staff of Aaron was among their staffs" (Numbers
-17:6, ESV). Whether Aaron's makes twelve or thirteen is not settled. The *ESV Study Bible* thinks the
-twelve "probably do not include Aaron's," since the census lists of Numbers 1 and 7 already have
-twelve tribes without Levi, which makes thirteen (note on Numbers 17:6). Read the other way, Aaron's
-staff is one of the twelve. The test works the same way on either count.
+17:6, ESV). Whether Aaron's makes twelve or thirteen is not settled. Numbers has already counted twelve chiefs without Levi (Numbers 1:44,
+47; 7:2-3), which would make Aaron's the thirteenth, and the *ESV Study Bible* thinks this likelier (note on Numbers 17:6). Yet God asks
+for "twelve staffs" and in the same breath has Aaron's name written on Levi's (Numbers 17:2-3), which can be read as one of the
+twelve. The test works the same way on either count.
 
 The question Korah raised was who may come near to God. God's answer was to choose, and to show His
 choice where everyone could see it, in a way no man could fake.
@@ -222,7 +220,8 @@ choice where everyone could see it, in a way no man could fake.
 
 ### Four verbs
 
-Numbers 17:8 piles up four verbs, and two of them carry their own noun. The staff "had sprouted"
+Numbers 17:8 piles up four verbs, and two of its nouns echo them: *perach*, "bud", answers *parach*, "sprouted", and *tsits*,
+"blossom", answers *tsuts*, "blossomed". The staff "had sprouted"
 (<span dir="rtl">פָּרַח</span>, *parach*, H6524); it "brought out buds" (<span dir="rtl">יָצָא</span>,
 *yatsa*, H3318, with the noun <span dir="rtl">פֶּרַח</span>, *perach*); it "blossomed blossoms"
 (<span dir="rtl">צוּץ</span>, *tsuts*, H6692, with the noun <span dir="rtl">צִיץ</span>, *tsits*,
@@ -231,8 +230,8 @@ ripeness"). The ESV smooths these into "put forth buds and produced blossoms, an
 almonds." The Hebrew lets the verb and its noun echo each other, as English does with "blossomed
 blossoms." The *NIV Biblical
 Theology Study Bible* observes that budding or even blossoming might happen in a night, but ripe
-fruit cannot (note on Numbers 17:8). The other staffs were taken back unchanged
-(Numbers 17:9). Only the staff with Aaron's name on it showed life.
+fruit cannot (note on Numbers 17:8). The other staffs were taken back (Numbers 17:9)
+unchanged. Only the staff with Aaron's name on it showed life.
 
 ### The words it shares
 
@@ -246,10 +245,11 @@ Two of those nouns reach into the rest of the tent.
   (Exodus 28:36, ESV; also Exodus 39:30; Leviticus 8:9). It shone on his forehead "that they may be
   accepted before the LORD" (Exodus 28:38, ESV). The staff blossomed with the same word Aaron wore.
 
-The shared words are certain. *Perach* and *tsits* are also ordinary Hebrew for a bud and a flower, and Numbers 17:8 may use them only
-because they describe a branch in bloom. Taken with the almond itself, three things in the tent bore
-one picture: the tree of light Aaron tended, the plate he wore, and the staff that bore his name. It
-is likely, and not stated, that Israel was meant to see the three together.
+The shared words are certain, and rarer than they look. In the books of Moses *perach* names only the lampstand's flowers and this
+bud, and its one earlier use in Numbers is the lampstand (Numbers 8:4). *Tsits* names only Aaron's plate and this blossom. The prophets use both words of
+ordinary flowers (Isaiah 5:24; 40:6), so the words alone do not prove the link. Taken with the almond itself, three things in
+the tent bore one picture: the tree of light Aaron tended, the plate he wore, and the staff that bore his name. It is likely, and
+not stated, that Israel was meant to see the three together.
 
 ### The almond's own word
 
@@ -284,11 +284,11 @@ was always God's appointment, from the fathers at their altars to the sons of Aa
 
 ### Where it went
 
-The staff appears once more, possibly. At Meribah, "Moses took the staff from before the LORD, as he
-commanded him" (Numbers 20:9, ESV), and then "struck the rock with his staff twice" (Numbers 20:11,
-ESV). The *NIV Biblical Theology Study Bible* thinks the staff "from before the LORD" is most likely
-the one that budded (note on Numbers 20:9). Verse 11 calls it "his staff," which suggests Moses' own
-rod, so the identification is uncertain.
+The staff may appear once more in Numbers. At Meribah, "Moses took the staff from before the LORD, as he
+commanded him" (Numbers 20:9, ESV). "From before the LORD" is where Aaron's staff was kept (Numbers 17:9-10), and Moses calls the
+people "rebels" (Numbers 20:10), the word for whom the staff was a sign (Numbers 17:10). Against it, he "struck the rock with his staff
+twice" (Numbers 20:11, ESV), which suggests Moses' own rod. The *NIV Biblical Theology Study Bible* favours Aaron's (note on Numbers 20:9). The
+identification is uncertain.
 
 Hebrews lists "Aaron's staff that budded" (Hebrews 9:4, ESV) with the manna and the tablets in the
 ark, where Numbers says "before the testimony" and 1 Kings 8:9 says the ark held only the tablets by
@@ -313,7 +313,7 @@ Hebrews draws the principle that Numbers 17 proved and applies it to Jesus:
 Korah's company tried to take the priesthood for themselves. Jesus received it from the Father, who
 spoke Psalm 2:7 over Him and swore Psalm 110:4 (Hebrews 7:20-21). Psalm 110 has its own *matteh*: "The LORD
 sends forth from Zion your mighty scepter" (Psalm 110:2, ESV), the staff of the priest-king two
-verses before he is sworn "a priest forever." The shared word is real. Whether the psalmist meant
+verses before He is sworn "a priest forever." The shared word is real. Whether the psalmist meant
 Aaron's staff to be heard in it, the text does not say. [Jesus, Priest in the Order of
 Melchizedek](../melchizedek-priesthood.md) works through how Hebrews reads that psalm.
 
@@ -333,16 +333,17 @@ priest died (Hebrews 7:23). Jesus' rests on something else:
 ### The type, and its limits
 
 God settled Aaron's
-priesthood by bringing life out of dead wood overnight, in the presence of the testimony. God settled
-His Son's priesthood by raising Him from the dead, and Jesus "was declared to be the Son of God in
-power ... by his resurrection from the dead" (Romans 1:4, ESV). Both times the sign was life where
-there had been none, and both times it ended the argument over whom God had chosen.
+priesthood by bringing life out of dead wood overnight, in the presence of the testimony. He swore His Son's priesthood by an
+oath (Hebrews 7:20-21) and raised Him from the dead to hold it forever (Hebrews 7:24). Jesus "was declared to be the Son of God in
+power ... by his resurrection from the dead" (Romans 1:4, ESV). Hebrews and Paul point the same way with one psalm: "You are my Son, today I
+have begotten you" is quoted for His appointment as High Priest (Hebrews 5:5) and for God "raising Jesus" (Acts 13:33, ESV). Both
+times the sign was life where there had been none, and both times it was God's own answer to whom He had chosen.
 
 That resemblance is what makes Aaron's staff a type. Hebrews names the staff (Hebrews 9:4) and states
 the principle (Hebrews 5:4), but it never says "the staff pictured the resurrection," so the connection is a likely reading
-and an unstated one. The early church made it. Justin Martyr wrote that "Aaron's rod, which
-blossomed, declared him to be the high priest" (*Dialogue with Trypho* 86), and the *Apostolic
-Constitutions* argue from it to the resurrection itself: "He that made Aaron's dry rod put forth
+and an unstated one. Early Christian writers heard resurrection in the staff, and
+applied it to the raising of the dead. Cyril of Jerusalem asked, "Did Aaron's rod rise, as it were, from the dead, and shall not Aaron
+himself be raised?" (*Catechetical Lectures* 18.12), and the *Apostolic Constitutions* say, "He that made Aaron's dry rod put forth
 buds, will raise us up in glory" (5.7). [We Shall All Be
 Changed](../../last-things/we-shall-all-be-changed.md) follows the resurrection God has promised to
 everyone who belongs to Jesus.
@@ -358,6 +359,7 @@ Each connection, sorted by how directly Scripture makes it:
 | Jesus is priest by an indestructible life | Hebrews 7:16 | Stated |
 | Aaron's staff was kept with the ark | Hebrews 9:4; Numbers 17:10 | Stated; inside the ark or before it is debated |
 | The staff, the lampstand and Aaron's plate share *perach* and *tsits* | Exodus 25:33; 28:36; Numbers 17:8 | The words are stated; the intended link is likely |
+| The lampstand's almond cups recall "watching" | Exodus 25:33; Jeremiah 1:11-12 | An inference from the pun; not stated in Exodus |
 | The almond in Numbers 17 recalls "watching" | Numbers 17:8; 18:1-7 | A suggestion (NIV BTSB); the guard verb differs |
 | Moses struck the rock with Aaron's staff | Numbers 20:9-11 | Possible; verse 11 says "his staff" |
 | The staff pictures the resurrection of Jesus | Numbers 17:8; Romans 1:4 | A type by resemblance; not stated in the New Testament |
@@ -378,11 +380,11 @@ intercession" for those who "draw near to God through him" (Hebrews 7:25, ESV).
 2. **The text in its context.** After the plague of Numbers 16, why did God keep the staff "lest
    they die" (Numbers 17:10)?
 3. **Christ.** Aaron's staff and Jesus' resurrection both show God's choice by giving life (Numbers
-   17:8; Romans 1:4); no New Testament writer joins them. What does Jesus' "indestructible life"
+   17:8; Romans 1:4). What does Jesus' "indestructible life"
    (Hebrews 7:16) hold that the staff never could?
 4. **The hard part.** The staff's *perach* is the lampstand's "flower" (Exodus 25:33); its *tsits*
-   names Aaron's gold plate (Exodus 28:36). Both are also ordinary words for bud and flower. What in
-   Numbers 17 would show whether the echo was meant?
+   names Aaron's gold plate (Exodus 28:36). In the books of Moses the two words are used of almost
+   nothing else, and the prophets use them of ordinary flowers. How strong does that make the echo?
 5. **Be transformed.** Israel cried, "Are we all to perish?" (Numbers 17:13). How would you answer
    that for someone today, from Hebrews 7:25?
 
@@ -408,8 +410,8 @@ intercession" for those who "draw near to God through him" (Hebrews 7:25, ESV).
   <span dir="rtl">צִיץ</span> (H6731); WEB verse text.
 - ***The Septuagint***, Brenton's edition (public domain) — Numbers 17:23 (English 17:8), for
   βλαστάνω.
-- Justin Martyr, ***Dialogue with Trypho*** 86, and the ***Constitutions of the Holy Apostles***
-  5.7, in the *Ante-Nicene Fathers* (vols. 1 and 7; public domain). Extra-biblical; cited as the
+- Cyril of Jerusalem, ***Catechetical Lectures*** 18.12, in the *Nicene and Post-Nicene Fathers* (series 2, vol. 7), and the ***Constitutions
+  of the Holy Apostles*** 5.7, in the *Ante-Nicene Fathers* (vol. 7; both public domain). Extra-biblical; cited as the
   early church's reading, never as Scripture.
 
 ### On this site

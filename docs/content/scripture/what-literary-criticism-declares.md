@@ -1,13 +1,13 @@
 ---
 title: "What Literary Criticism Declares: Many Writers, One Story"
 category: "bible"
-description: "Literary criticism set out to divide the Bible into its sources, and by its own count it found more writers than the church had counted. This study reads Hebrews 1:1-2 and Isaiah 46:10, then measures the Bible as critics describe it: 38 to 44 writers over more than 850 years, one connected web of 72,000 cross-references, the same story at both ends, and prophecies written, and surviving in copies, before the events they name."
+description: "Literary criticism set out to divide the Bible into its sources, and by its own count it found more writers than the church had counted. This study reads Hebrews 1:1-2 and Isaiah 46:10, then measures the Bible as critics describe it: 38 to 44 writers over about eight centuries or more, one connected web of 72,000 cross-references, the same story at both ends, and prophecies written, and surviving in copies, before the events they name."
 tags: ["hebrews", "isaiah", "1-peter", "luke", "daniel", "prophecy", "messianic-prophecy", "apologetics", "cross-references", "data", "dead-sea-scrolls", "septuagint", "method/textual-criticism", "method/word-study", "lang/greek", "lang/hebrew"]
 draft: false
 primary_passage: "Hebrews 1:1-2"
 bible_references: ["Isaiah 46:9-10", "Isaiah 41:21-23", "Isaiah 45:21", "Isaiah 48:3-5", "Deuteronomy 18:21-22", "1 Peter 1:10-12", "2 Peter 1:19-21", "Luke 24:25-27", "Luke 24:44-45", "Genesis 2:9-10", "Genesis 3:17", "Genesis 3:22-24", "Revelation 20:2", "Revelation 22:1-3", "Isaiah 44:28", "Isaiah 45:1", "Ezra 1:1-4", "Jeremiah 25:11-12", "Jeremiah 26:18", "Micah 3:12", "Daniel 8:20-22", "Micah 5:2", "Matthew 2:1-6", "Isaiah 7:14", "Isaiah 9:1-2", "Isaiah 53:5", "Isaiah 53:9", "Isaiah 53:12", "Zechariah 9:9", "Zechariah 11:12-13", "Zechariah 12:10", "Psalm 22:16", "Psalm 22:18", "Psalm 16:10", "Psalm 34:20", "Exodus 12:46", "John 19:23-24", "John 19:36-37", "Malachi 3:1", "Daniel 9:25-26", "Luke 21:20-24", "Mark 13:2", "1 Kings 13:2", "2 Kings 23:15-16", "2 Timothy 3:16", "Jeremiah 43:8-13"]
 date_created: 2026-11-04
-date_modified: 2026-12-16
+date_modified: 2026-12-26
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -17,14 +17,14 @@ ai_provider_models:
 For two hundred years literary criticism has read the Bible the way a geologist reads a cliff: layer
 by layer, source by source, hand by hand. It took Moses' five books apart into sources finished in
 the fifth century BC. It gave Isaiah three authors and moved Daniel four centuries later. It said
-Paul did not write three of the letters that carry his name. Each step multiplied the writers.
+Paul did not write five of the letters that carry his name. Each step multiplied the writers.
 
 Scripture had already said there were many. "Long ago, at many times and in many ways, God spoke
 to our fathers by the prophets" (Hebrews 1:1, ESV). This study takes the critics' count at its
 word, measures what those many writers produced, and asks what the result declares.
 
-**In one sentence:** By literary criticism's own count the Bible is the work of many writers across
-more than eight centuries, and the measurements show one connected story whose prophecies were
+**In one sentence:** Even as literary criticism describes it, the Bible is the work of many writers across
+about eight centuries, and the measurements show one connected story whose prophecies were
 written, and survive in copies, before the events they name, which is what Scripture says of
 itself: God spoke "at many times and in many ways", declaring the end from the beginning, and has
 now spoken to us by His Son.
@@ -38,9 +38,9 @@ now spoken to us by His Son.
 - **Prophecy as God's own test.** The LORD challenges the idols: "Tell us what is to come hereafter,
   that we may know that you are gods" (Isaiah 41:23, ESV). He stakes His claim to be God on
   declaring events before they happen (Isaiah 46:10).
-- **Thirteen prophecies of Jesus pass the hardest test.** Each was written before the latest date
-  any critic assigns it, and the Greek translation of the Prophets existed by about 132 BC. Three
-  survive in the Great Isaiah Scroll, copied about 125 BC.
+- **Thirteen prophecies of Jesus pass the hardest test.** Each was written before the
+  event, even on the latest date our sources report from critics. Three survive in the Great Isaiah
+  Scroll, copied about 125 BC.
 
 ### Lessons about Jesus
 
@@ -180,18 +180,21 @@ Bible*'s introductions report its main conclusions where they differ from the tr
 
 The same introductions argue for the traditional view in each case, and the study notes that "in
 recent decades … scholars have become increasingly uncertain" about the Pentateuch's late sources
-(introduction to Genesis). This study leaves those questions open. It takes the critical view at
-its strongest and runs every measure on its dates as well.
+(introduction to Genesis). The New Testament has its own
+testimony. Jesus names "the prophet Daniel" (Matthew 24:15, ESV) and says of Moses, "he wrote of me" (John 5:46,
+ESV). John quotes Isaiah 53:1 and Isaiah 6:10 together, from both halves of the book, and says, "Isaiah said these
+things" (John 12:38-41, ESV). We take their word. For the measurements we lay it aside, and run every one on the critics' dates as well.
 
 ### What its own count gives
 
-The traditional view gives the Bible 38 writers: 27 named, 11 anonymous. The critical view gives
-44, because Isaiah becomes three, Daniel passes to an unknown writer of the second century, and six
-letters pass to four unnamed writers. The critical view adds writers. It removes none.
+The traditional view gives the Bible 38 writers: 27 named, 11 anonymous. Change only what those
+introductions name, and the critical view gives at least 44: Isaiah becomes three, Daniel passes to an unknown
+writer of the second century, and six letters pass to four unnamed writers. That tally is this study's own. The
+separate sources critics find in the Pentateuch, and the second writer many find in Zechariah 9-14, would raise it.
 
 On dates, the critical view itself places First Isaiah in the late eighth century BC and its latest
-New Testament date, for 1 Peter, under Trajan (to AD 117). Even using only the dates the critics
-state, the writing spans at least **856 years**. On the traditional dates, from Moses to John, it
+New Testament date, for 1 Peter, under Trajan (to AD 117). Using only the dates the critics
+state, the writing spans about eight centuries, **856 years** at the widest. On the traditional dates, from Moses to John, it
 spans **1,545 years** (1446 BC to AD 100).
 
 ## Part three: what the measurements say
@@ -203,12 +206,12 @@ Bible* and *CSB Ancient Faith Study Bible* introductions (the Annex has the deta
 
 | | Traditional view | Critical view |
 |---|---|---|
-| Writers | 38 (27 named) | 44 (26 named) |
-| Span of writing | 1,545 years | at least 856 years |
+| Writers | 38 (27 named) | at least 44 (26 named) |
+| Span of writing | 1,545 years | up to 856 years, on stated dates |
 | Languages | Hebrew (39 books), Greek (27), Aramaic portions | the same |
 | Places of writing | Asia, Europe, Africa | the same |
 
-The Aramaic is counted from the Hebrew text's own tagging: 2,172 words of Daniel (2:4b-7:28), 1,149
+The Aramaic is counted from the Hebrew text's own tagging: 3,599 words of Daniel (2:4b-7:28), 1,212
 of Ezra (4:8-6:18; 7:12-26), one verse of Jeremiah (10:11) and two words of Genesis (31:47). Africa
 is Egypt, where Jeremiah gave his last oracles at Tahpanhes (Jeremiah 43:8-44:30). Europe is
 Corinth, Macedonia and Rome, where Paul wrote nine of his thirteen letters and Peter wrote both of his.
@@ -292,21 +295,22 @@ The same measure, applied to Isaiah, does not divide it. The distance between Is
 is 0.71. The two halves of Exodus are 1.14 apart, of 2 Kings 1.12, of 1 Chronicles 0.97 and of 1
 Samuel 0.77. Isaiah's halves sit in the middle of ordinary single books (fifth of thirteen splits
 measured), and well below the 1.14 typical between two different books. This does not prove Isaiah
-wrote both halves: a measure of common words is blunt, and genre moves it. It does show that on this
-evidence the case for dividing Isaiah rests on its content, chiefly its predictions, and its style
-gives that case nothing.
+wrote both halves: a measure of common words is blunt, and genre moves it. Critics give three
+reasons for dividing the book: chapters 40-66 assume the exile, their style differs, and their predictions would
+have meant little in Isaiah's own day. On this measure the second reason is weak. Four of the twelve books compared
+are more divided than Isaiah, and eight are less.
 
 ### A control: books outside the canon
 
 The books outside the 66 that the Septuagint carries (Wisdom, Sirach, Tobit, Judith, the Maccabees
-and others) come from the same people and the same centuries. If later writers simply quoted
+and others) come from the same people, most of them from the centuries between the Testaments. If later writers simply quoted
 whatever Jewish books they knew, the New Testament should reach them about as often.
 
 Run the same test both ways, a run of five words in the same order with at least three content
 words, and the New Testament reaches 101 of the 22,310 verses of the canonical Septuagint (4.5 per
 thousand) and 6 of the 6,311 verses outside it (1.0 per thousand), all in 2 and 4 Maccabees. The
 New Testament writers quote the books that are in the canon about four and a half times as densely
-as the books from the same era that are not.
+as the later Jewish books that are not.
 
 ## Part four: prophecy, a test of its own
 
@@ -316,17 +320,18 @@ Cross-references show connection. Prophecy can show something the critics' model
 text that names an event before it happens. The test has three dates.
 
 1. **When it was written**, on the traditional view.
-2. **The latest date any critic gives it.** This is the date chosen to make the prophecy as late as
-   possible. Critics place Daniel in 167-164 BC and Isaiah 40-55 in the middle of the sixth century.
+2. **The latest date our sources report from critics**, or the book's own latest date where they report
+   none. This is the date chosen to make the prophecy as late as possible. Critics place Daniel in 167-164 BC and Isaiah 40-55 in the middle of the sixth century.
 3. **The oldest surviving witness to the text**, a date no theory of authorship can move. The
-   prologue to Sirach, written "in the thirty-eighth year of King Euergetes" (about 132 BC), says
+   prologue to Sirach, whose writer came to Egypt "in the thirty-eighth year of King Euergetes" (132 BC)
+   and translated the book after that, says
    that "the law itself, and the prophecies, and the rest of the books" were already read in Greek
    (Sirach, prologue; this study's translation of Brenton's Greek, αὐτὸς ὁ νόμος, καὶ αἱ προφητεῖαι,
    καὶ τὰ λοιπὰ τῶν βιβλίων). Ben Sira himself, a generation or two earlier, names "the
    twelve prophets" as a set (Sirach 49:10). The Great Isaiah Scroll from Qumran was copied about
    125 BC, and every Qumran scroll was hidden before the site fell in AD 68.
 
-Twenty prophecies that Scripture itself says were fulfilled go through all three. One more is set
+Twenty prophecies, most of them with a fulfilment Scripture itself records, go through all three. One more is set
 aside before the test begins: 1 Kings 13:2 names Josiah three centuries ahead, but the book that
 records it was finished after Josiah lived, so it cannot count here.
 
@@ -334,45 +339,49 @@ records it was finished after Josiah lived, so it cannot count here.
 
 | Prophecy | What it names | Fulfilled | Latest critical date | Years ahead | Oldest witness |
 |---|---|---|---|---|---|
-| Micah 5:2 | Bethlehem | c. 2 BC | c. 700 BC | 698 | Greek, by 132 BC; Qumran |
+| Micah 5:2 | Bethlehem | c. 2 BC | c. 700 BC | 698 | Greek, late 2nd century BC; Qumran |
 | Isaiah 7:14 † | a virgin's son | c. 2 BC | c. 700 BC | 698 | Great Isaiah Scroll, 125 BC |
 | Isaiah 9:1-2 | Galilee | AD 29 | c. 700 BC | 728 | Great Isaiah Scroll, 125 BC |
-| Malachi 3:1 | the forerunner | AD 29 | c. 430 BC | 458 | Greek, by 132 BC; Qumran |
-| Zechariah 9:9 | the king on a donkey | AD 33 | c. 450 BC | 482 | Greek, by 132 BC |
-| Zechariah 11:12-13 | thirty pieces of silver | AD 33 | c. 450 BC | 482 | Greek, by 132 BC |
-| Psalm 22:18 | lots for his clothing | AD 33 | collection closed c. 450 BC | 482 | Greek, by 132 BC |
-| Psalm 22:16 † | hands and feet | AD 33 | the same | 482 | Greek, by 132 BC; Qumran |
-| Exodus 12:46; Psalm 34:20 | no bone broken | AD 33 | the same | 482 | Greek, by 132 BC; Qumran |
-| Zechariah 12:10 | the pierced one | AD 33 | c. 450 BC | 482 | Greek, by 132 BC; Qumran |
+| Malachi 3:1 | the forerunner | AD 29 | c. 430 BC | 458 | Greek, late 2nd century BC; Qumran |
+| Zechariah 9:9 | the king on a donkey | AD 33 | c. 450 BC | 482 | Greek, late 2nd century BC |
+| Zechariah 11:12-13 | thirty pieces of silver | AD 33 | c. 450 BC | 482 | Greek, late 2nd century BC |
+| Psalm 22:18 | lots for his clothing | AD 33 | collection closed c. 450 BC | 482 | Greek, late 2nd century BC |
+| Psalm 22:16 † | hands and feet | AD 33 | the same | 482 | Greek, late 2nd century BC; Qumran |
+| Exodus 12:46; Psalm 34:20 | no bone broken | AD 33 | the same | 482 | Greek, late 2nd century BC; Qumran |
+| Zechariah 12:10 | the pierced one | AD 33 | c. 450 BC | 482 | Greek, late 2nd century BC; Qumran |
 | Isaiah 53:5, 9, 12 | the servant pierced, with the rich in death | AD 33 | c. 540 BC | 572 | Great Isaiah Scroll, 125 BC |
-| Psalm 16:10 | not abandoned to the grave | AD 33 | the psalter's c. 450 BC | 482 | Greek, by 132 BC |
-| Daniel 9:25-26 † | the anointed one cut off | AD 33 | 164 BC | 196 | Greek, by 132 BC |
+| Psalm 16:10 | not abandoned to the grave | AD 33 | the psalter's c. 450 BC | 482 | Greek, late 2nd century BC |
+| Daniel 9:25-26 † | the anointed one cut off | AD 33 | 164 BC | 196 | Greek, late 2nd century BC |
 
 † contested, as explained below. The years ahead are measured from the latest critical date, or from
-the latest date of the book where critics give none.
+the latest date of the book where our sources report none. Many scholars give Zechariah 9-14 to a later writer, but
+our sources state no date for him. Sirach 49:10 already knows the Twelve as a set, so his work still stood
+more than a century and a half before the cross. "Qumran" means that part of the verse survives there. At Micah 5:2, Zechariah 12:10
+and Psalm 22:16 the key words are lost.
 
-All thirteen were written before the event on the critics' own dates. All thirteen were in Greek
-before Jesus was born, on the prologue's witness. Three can be held in the hand: the Great Isaiah
-Scroll contains Isaiah 7:14, 9:1-2 and the whole of Isaiah 53, copied more than a century and a half
-before the cross. "He was pierced for our transgressions; he was crushed for our iniquities" (Isaiah
-53:5, ESV) was on that scroll in Qumran's caves when Jesus was born.
+All thirteen were written before the event on every date in the table. Nine stand in the Law or the Prophets, which the
+prologue names as read in Greek; the psalms and Daniel fall under its "rest of the books". Three can be held in the hand: the Great Isaiah
+Scroll contains Isaiah 7:14, 9:1-2 and the whole of Isaiah 53. "He was pierced for our transgressions; he was crushed
+for our iniquities" (Isaiah 53:5, ESV) was on that scroll more than a century before Jesus was born.
 
 Three readings are contested, and the case on each side belongs on the page.
 
 - **Isaiah 7:14.** <span dir="rtl">עַלְמָה</span> (*almah*, H5959) means a young woman of marriageable
   age; the Septuagint, in Greek before Jesus was born, renders it παρθένος (*parthenos*, G3933),
-  "virgin", the word Matthew quotes (Matthew 1:23). Those who read Isaiah 7:14 of a birth in Ahaz's own day point to the sign's
+  "virgin", the word Matthew quotes (Matthew 1:23). The Hebrew word occurs seven times, and the first is Rebekah
+  (Genesis 24:43), "a maiden whom no man had known" (Genesis 24:16, ESV). Matthew states that Jesus' birth fulfils the verse (Matthew 1:22-23). What stays
+  open is whether a child of Ahaz's day was also meant. Those who read Isaiah 7:14 of a birth in Ahaz's own day point to the sign's
   timing in 7:15-16; those who read it of Jesus point to 9:6-7, where the child carries the names of
   God.
 - **Psalm 22:16.** The Masoretic Text reads <span dir="rtl">כָּאֲרִי</span> (*ka'ari*), "like a
   lion", my hands and feet. The Septuagint reads ὤρυξαν, "they dug", and a psalms scroll from Nahal
   Hever reads a verb from <span dir="rtl">כרה</span>, "to dig", with five words of the verse
-  surviving. The ESV, NASB, CSB and NIV all print "pierced". No New Testament writer quotes this
-  line, so the table counts it last.
+  surviving. The ESV, NASB, CSB and NIV all read "pierce" or "pierced". No New Testament writer quotes this
+  line, so the argument does not rest on it.
 - **Daniel 9:25-26.** The text sets out weeks of years, but where they begin and how they are counted
-  is disputed. The site's chronology follows Harold Hoehner, counting from Artaxerxes' decree in
-  444 BC to AD 33; others count from 538 or 457 BC. Even on the critics' date of 164 BC, the anointed
-  one is "cut off" two centuries later.
+  is disputed. The site's chronology follows Harold Hoehner's decree and year, counting from Artaxerxes in
+  444 BC to the spring of AD 33 ([Prophecy Events and Times](../last-things/prophecy-events-times.md) shows the working); others count from 538 or 457 BC. Even on the critics' date of 164 BC, the anointed
+  one is "cut off" two centuries later. None of the eight Daniel scrolls from Qumran preserves these verses.
 
 ### Fulfilled in Old Testament history
 
@@ -390,6 +399,9 @@ reason for those dates: the ESV Study Bible's introduction to Daniel notes that 
 argued "because of its detailed prophecies" of the second century. A prophecy fulfilled before its
 oldest surviving copy cannot settle the argument, because the date of writing is the thing in
 dispute.
+
+Jeremiah 25 is counted from the finished book. The oracle itself is dated to Jehoiakim's fourth year, about 605 BC
+(Jeremiah 25:1), some 66 years ahead.
 
 Micah 3:12 stands on any date. Jeremiah 26:18 quotes it by name, a century after Micah and before
 Jerusalem fell, so a second book attests the prophecy before the event. The Medes are named against
@@ -421,8 +433,7 @@ weighs 1948 as a stage toward that promise and gives the views on both sides.
 ### What the test shows
 
 The test asks one thing: was it written down, and does it survive, before it happened? For the
-thirteen prophecies of Jesus, yes, on every date anyone gives, and for three of them a manuscript
-you can stand in front of says so. This shows that God does what He said in Isaiah 46:10. He
+thirteen prophecies of Jesus, yes, and for three of them a manuscript you can stand in front of says so. This shows that God does what He said in Isaiah 46:10. He
 declared the end from the beginning, and He declared it in public, in writing, centuries ahead, so
 that no one could say "My idol did them".
 
@@ -443,14 +454,13 @@ that no one could say "My idol did them".
 - **No number measures a miracle.** This study gives no odds. Probabilities multiplied across
   prophecies assume the prophecies are independent and that only the fulfilled ones were counted,
   and neither can be shown. [How unlikely by chance?](../jesus/foretold-long-ago.md#how-unlikely-by-chance)
-  lets you set the chance yourself and names both, and a third. What can be measured is structure and dates, and the inference to an Author is a
+  lets you set the chance yourself, and names these two limits and one more. What can be measured is structure and dates, and the inference to an Author is a
   conclusion from them, which Part five draws.
 
 ## Part five: what literary criticism declares
 
 Literary criticism set out to show that the Bible came from many hands, and it did. It found more
-writers than the church had counted, writing in three languages on three continents, across more
-than eight centuries on the critics' own dates. Its own tools confirm that those writers wrote
+writers than the church had counted, across about eight centuries on the critics' own dates. Its own tools confirm that those writers wrote
 differently.
 
 Then the measurements show what those writers made. Their books form one web in which every writer

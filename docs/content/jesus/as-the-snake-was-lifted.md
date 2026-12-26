@@ -9,6 +9,7 @@ bible_references: ["Exodus 17:9-15", "John 3:1-21", "John 3:16", "John 8:28", "J
 date_created: 2026-07-22
 date_modified: 2026-12-26
 ai_provider_models:
+  - anthropic/claude-code
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
   - anthropic/claude-sonnet-5
@@ -183,11 +184,11 @@ what was just said — and it reuses the frame of 3:15: **ἵνα πᾶς ὁ π
 **πιστεύων εἰς αὐτόν**, "believing in him", and inserts **μὴ ἀπόληται ἀλλά**, "should not perish but." What 3:16 supplies
 is the motive and the cost behind the lifting up: God loved the world, and gave His Son. On the
 manner reading of **οὕτως** (G3779, "in this way": God loved the world by giving His Son as Moses lifted
-the serpent), the most quoted verse in the Bible is the explanation of the bronze serpent. That
-reading is contested. The CSB and NLT print the manner reading and footnote the other, "so much", which
-hears the size of the love; the ESV and LSB print "so", and the LSB footnotes "in this way". Both readings put the giving of the Son at the centre, and the
-connection to John 3:14-15 holds on either, because 3:16 opens with "for". See [Verses Quoted
-Well](../scripture/verses-quoted-well.md) for the two readings side by side.
+the serpent), the most quoted verse in the Bible is the explanation of the bronze serpent. John's own use points that way: he
+has the word fourteen times, and the other thirteen all mean "in this way" or "likewise", including "so must the Son of Man be
+lifted up" (John 3:14). The CSB and NLT print that reading and footnote the other ("this much", CSB; "so much", NLT). The size of the love is
+seen in the size of the gift. See [Verses Quoted
+Well](../scripture/verses-quoted-well.md) for the evidence.
 
 **A textual note on John 3:15.** The WEB reads "that whoever believes in him should not perish, but have
 eternal life" (John 3:15, WEB). "Should not perish" comes from John 3:16 and entered John 3:15 in the later Greek text. The ESV
@@ -314,8 +315,8 @@ elsewhere in Scripture, and does not rest on the serpent typology alone.
    killing Israel yet carrying no venom (Numbers 21:9), show you about what Jesus took on at the
    cross?
 4. **The hard part.** John 3:16 opens "For God so loved the world" with οὕτως, two verses after "as
-   Moses lifted up the serpent" (John 3:14). The word can mean "in this way" or "so much." How does
-   each reading change what John 3:16 says about God's love?
+   Moses lifted up the serpent" (John 3:14). John's other uses of the word all mean "in this
+   way" or "likewise". How does "God loved the world in this way" change what you hear in John 3:16?
 5. **Nehushtan.** Hezekiah broke in pieces the bronze serpent that Moses had made, "for until those
    days the people of Israel had made offerings to it" (2 Kings 18:4). Which God-given good thing in
    your life is closest to becoming the thing you trust in place of Him?

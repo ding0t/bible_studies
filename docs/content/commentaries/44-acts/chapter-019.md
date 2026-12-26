@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Archaeological Sites](../../scripture/archaeological-sites.md) — 19:29-31
 - [Deliverance and the Edge of Sorcery](../../spiritual-beings/deliverance/deliverance-and-the-edge-of-sorcery.md) — 19:13-20
 - [Is Christ Divided?](../../christian-life/is-christ-divided.md) — 19:1
 - [Scribes and Pharisees: a Trade and a School](../../scripture/scribes-and-pharisees.md) — 19:35

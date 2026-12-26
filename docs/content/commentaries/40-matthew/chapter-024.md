@@ -22,6 +22,7 @@ draft: false
 - [When Love Grows Cold: The Falling Away and the Remnant](../../christian-life/when-love-grows-cold.md) — 24:9-13 (primary passage)
 - [A Day Is a Thousand Years](../../last-things/day-is-a-thousand-years.md) — 24:44
 - [A New Heaven and a New Earth](../../last-things/new-heaven-and-new-earth.md) — 24:3
+- [Archaeological Sites](../../scripture/archaeological-sites.md) — 24:1-2
 - [Be Prepared: A Reason for the Hope That Is in You](../../christian-life/be-prepared.md) — 24:44
 - [Bible Prophecy Essentials](../../last-things/prophecy-essentials.md) — 24:1-2
 - [Dating the Nativity: 3/2 BC](../../chronology/dating-the-nativity.md) — 24:20

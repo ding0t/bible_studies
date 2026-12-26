@@ -148,7 +148,7 @@ What types are seen as shadows of a truth.
 - [Chapter 14](chapter-014.md) — 6 study(ies)
 - [Chapter 15](chapter-015.md) — 10 study(ies)
 - [Chapter 16](chapter-016.md) — 3 study(ies)
-- [Chapter 17](chapter-017.md) — 6 study(ies)
+- [Chapter 17](chapter-017.md) — 7 study(ies)
 - [Chapter 18](chapter-018.md) — 5 study(ies)
 - [Chapter 19](chapter-019.md) — 7 study(ies)
 - [Chapter 20](chapter-020.md) — 2 study(ies)

@@ -10144,16 +10144,16 @@
     "specific": [
      "place"
     ],
-    "fulfilled": -5,
+    "fulfilled": -2,
     "written_traditional": -700,
     "written_critical": -700,
-    "years_ahead_traditional": 695,
-    "years_ahead_critical": 695,
+    "years_ahead_traditional": 698,
+    "years_ahead_critical": 698,
     "qumran": [
      "4Q81"
     ],
     "earliest_copy": "Greek translation, Sirach prologue",
-    "years_ahead_of_copy": 127,
+    "years_ahead_of_copy": 130,
     "manuscript_before": false
    },
    {
@@ -10164,16 +10164,16 @@
     "specific": [
      "manner"
     ],
-    "fulfilled": -5,
+    "fulfilled": -2,
     "written_traditional": -681,
     "written_critical": -700,
-    "years_ahead_traditional": 676,
-    "years_ahead_critical": 695,
+    "years_ahead_traditional": 679,
+    "years_ahead_critical": 698,
     "qumran": [
      "1Qisaa"
     ],
     "earliest_copy": "Greek translation, Sirach prologue",
-    "years_ahead_of_copy": 127,
+    "years_ahead_of_copy": 130,
     "manuscript_before": true
    },
    {

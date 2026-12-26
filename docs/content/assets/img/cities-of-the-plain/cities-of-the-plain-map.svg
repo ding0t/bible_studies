@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1604" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t d">
 <title id="t">The cities of the plain: the southern case</title>
-<desc id="d">Map of the Dead Sea and its shores, with the shallow southern basin and the Lisan peninsula. Settled places are solid dots: Jericho, Bethel, Hebron, En-gedi, Masada, Mount Sodom, Mount Nebo and Madaba, where the sixth-century mosaic map shows Zoar. es-Safi, Byzantine Zoara and on this study's reading biblical Zoar, is a gold ring at the south-east corner. Dashed red rings mark the four southern sites Joel Kramer proposes for the burned cities: Bab edh-Dhra (Sodom), Numeira (Gomorrah), Feifa (Admah) and Khanazir (Zeboiim), all Early Bronze Age towns that burned and were never lived in again. A dashed grey ring marks Tall el-Hammam, the northern proposal. A table pairs each city with its proposed site. A note gives the date of the overthrow on this site's chronology, AM 2107 or 1852 BC, against the earlier conventional dates of the excavated sites.</desc>
+<desc id="d">Map of the Dead Sea and its shores, with the shallow southern basin and the Lisan peninsula. Settled places are solid dots: Jericho, Bethel, Hebron, En-gedi, Masada, Mount Sodom, Mount Nebo and Madaba, where the sixth-century mosaic map shows Zoar. es-Safi, Byzantine Zoara and on this study's reading biblical Zoar, is a gold ring at the south-east corner. Dashed red rings mark the four southern sites Joel Kramer proposes for the burned cities: Bab edh-Dhra (Sodom), Numeira (Gomorrah), Feifa (Admah) and Khanazir (Zeboiim). The first two are excavated Early Bronze Age towns that were destroyed; at Feifa and Khanazir only cemeteries of that age have been found. A dashed grey ring marks Tall el-Hammam, the northern proposal. A table pairs each city with its proposed site. A note gives the date of the overthrow on this site's chronology, AM 2107 or 1852 BC, against the earlier conventional dates of the excavated sites.</desc>
 <rect width="720" height="1604" fill="#faf6ec"/>
 <rect x="8" y="8" width="704" height="1588" fill="none" stroke="#3b2f1e" stroke-width="2.5"/>
 <rect x="14" y="14" width="692" height="1576" fill="none" stroke="#3b2f1e" stroke-width="0.8"/>
@@ -63,23 +63,23 @@
 <rect x="40" y="1190.2548986769434" width="640" height="26" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
 <text x="48.0" y="1208.3" font-size="14" fill="#3b2f1e" font-weight="bold">Sodom</text>
 <text x="198.0" y="1208.3" font-size="14" fill="#8b1e1e">Bab edh-Dhra?</text>
-<text x="348.0" y="1208.3" font-size="14" fill="#3b2f1e" font-style="italic">burned; never resettled</text>
+<text x="348.0" y="1208.3" font-size="14" fill="#3b2f1e" font-style="italic">town destroyed, then abandoned</text>
 <rect x="40" y="1220.2548986769434" width="640" height="26" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
 <text x="48.0" y="1238.3" font-size="14" fill="#3b2f1e" font-weight="bold">Gomorrah</text>
 <text x="198.0" y="1238.3" font-size="14" fill="#8b1e1e">Numeira?</text>
-<text x="348.0" y="1238.3" font-size="14" fill="#3b2f1e" font-style="italic">burned; never resettled</text>
+<text x="348.0" y="1238.3" font-size="14" fill="#3b2f1e" font-style="italic">town burned; not resettled</text>
 <rect x="40" y="1250.2548986769434" width="640" height="26" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
 <text x="48.0" y="1268.3" font-size="14" fill="#3b2f1e" font-weight="bold">Admah</text>
 <text x="198.0" y="1268.3" font-size="14" fill="#8b1e1e">Feifa?</text>
-<text x="348.0" y="1268.3" font-size="14" fill="#3b2f1e" font-style="italic">burned; never resettled</text>
+<text x="348.0" y="1268.3" font-size="14" fill="#3b2f1e" font-style="italic">cemetery; no town found</text>
 <rect x="40" y="1280.2548986769434" width="640" height="26" fill="#fffdf7" stroke="#3b2f1e" stroke-width="0.8"/>
 <text x="48.0" y="1298.3" font-size="14" fill="#3b2f1e" font-weight="bold">Zeboiim</text>
 <text x="198.0" y="1298.3" font-size="14" fill="#8b1e1e">Khanazir?</text>
-<text x="348.0" y="1298.3" font-size="14" fill="#3b2f1e" font-style="italic">burned; never resettled</text>
+<text x="348.0" y="1298.3" font-size="14" fill="#3b2f1e" font-style="italic">tombs; no town found</text>
 <rect x="40" y="1310.2548986769434" width="640" height="26" fill="#f6ecd0" stroke="#3b2f1e" stroke-width="0.8"/>
 <text x="48.0" y="1328.3" font-size="14" fill="#3b2f1e" font-weight="bold">Zoar (Bela)</text>
 <text x="198.0" y="1328.3" font-size="14" fill="#a67c3d">es-Safi</text>
-<text x="348.0" y="1328.3" font-size="14" fill="#3b2f1e" font-style="italic">spared; Byzantine Zoara</text>
+<text x="348.0" y="1328.3" font-size="14" fill="#3b2f1e" font-style="italic">cemetery; Byzantine Zoara</text>
 <rect x="40.0" y="1366.3" width="640.0" height="61" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
 <text x="48.0" y="1384.7" font-size="13.5" fill="#3b2f1e" font-weight="bold">Settled: Zoar outlived the overthrow.</text>
 <text x="48.0" y="1401.7" font-size="13.5" fill="#3b2f1e">Isaiah 15:5 and Jeremiah 48:34 name it as a Moabite town; Josephus (Antiquities 1.204)</text>

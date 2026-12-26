@@ -1,0 +1,21 @@
+# State file for feasts/zadok-calendar.md. Created at its first review, 2026-12-26. Earlier trail: genealogy-calendar-review.yml (2026-08-22) and the am_not_zadok note in chronology-anchors.yml (2026-11-22).
+slug: zadok-calendar
+status: published
+target_path: docs/content/feasts/zadok-calendar.md
+genre: topical
+thesis: "A 364-day priestly year built in sevens, kept by the Dead Sea Scrolls community; the author follows it by choice, while the site counts its years from creation in ordinary solar years."
+word_budget: 4000
+settled:
+  - "The author's choice, stated as a minority position. The page weighs the evidence and does not argue the author out of it."
+  - "Anno Mundi years are solar. No jubilees are counted forward from creation."
+  - "Passovers of AD 26-36 and the feast wheel use new-moon months, the calendar in common Jewish use in Jesus' day."
+evidence_read: "1QS 5:2; 1QpHab 11:4-8; 4Q252 2:3 (364, 14 of 15 words extant); 11Q5 27; 4Q320 4 iii (dss_text). 1 Enoch 72, 74:12, 82:11; Jubilees 6:23-38 (Charles). No calendar scroll names Zadok."
+review_2026-12-26:
+  skill: review-bible-study (subagent), applied by the main session; author to read before publishing. First full review.
+  applied:
+    - "The page said the site counts its years in this calendar's sabbaticals and jubilees; it does not. Also corrected in chronology/index.md, combined-timeline.md and chronology-anchors.md."
+    - "New section on Scripture's evidence for the moon (Psalm 104:19; 81:3; Numbers 28:11; 1 Samuel 20:5; Ezekiel 46:1), with the answer from chodesh and its limit."
+    - "Leap week is dsscalendar.org's; 1 Enoch 74:12 and Jubilees 6:31-32 allow none. The name Zadok is an inference. Jubilees counts 49. Zadok under David and Solomon. Colossians 2:16-17 faced."
+for_the_author:
+  - "Is there an answer to Psalm 104:19 the page should give?"
+  - "feasts.md could carry a short clause at 'every month began at the new moon' pointing here."

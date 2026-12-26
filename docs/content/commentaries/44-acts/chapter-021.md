@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Archaeological Sites](../../scripture/archaeological-sites.md) — 21:28-29
 - [Be Prepared: A Reason for the Hope That Is in You](../../christian-life/be-prepared.md) — 21:20
 - [Ezekiel's Temple: The Glory Comes Back to Stay](../../last-things/ezekiels-temple.md) — 21:23-26
 - [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 21:20-25

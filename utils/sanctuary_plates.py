@@ -753,7 +753,7 @@ def build_almond():
     # 2. Four verbs.
     y2 = 550
     body.append(section_head(W, y2, 'One night, four verbs (Numbers 17:8)',
-                             'Two verbs carry their own noun, as in “blossomed blossoms.” Numbers does not say whether '
+                             'Two of the nouns echo verbs, as in “blossomed blossoms.” Numbers does not say whether '
                              'all four stages stood on the staff at once.'))
     # (English, verb, verb transliteration, the noun it takes, noun transliteration). Two verbs carry
     # their own noun ("brought out buds", "blossomed blossoms"), and those nouns are the words the

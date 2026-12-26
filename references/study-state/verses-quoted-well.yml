@@ -96,3 +96,13 @@ resources_consulted:
   - {type: other, title: "LSB and CSB footnotes", note: "Heb 11:1 alternate renderings."}
   - {type: other, title: "bible-text.db", author: "MACULA SBLGNT, unfoldingWord UHB/ULT", note: "Counts and interlinear."}
 last_updated: "2026-10-01"
+
+review_2026-12-26:
+  skill: review-bible-study + read-bible-study (subagent), applied by the main session; author to read before publishing. First full review.
+  settled:
+    - "houtos at John 3:16 is manner: John's other thirteen uses all mean 'in this way' or 'likewise' (3:14 two verses earlier). Also changed in as-the-snake-was-lifted.md. No longer contested."
+    - "hypostasis at Hebrews 11:1 is assurance, from 3:14 and 10:35-39."
+  applied:
+    - "Central claim restated: each verse is a complete statement, since John 3:16 begins with 'for' and Genesis 1:1 is read as the first event."
+    - "CSB footnote at John 3:16 is 'this much'; the earlier correction the same day had credited it with 'so much' here and in the bronze serpent study."
+    - "bara: in its basic form. Case on both sides of 'When God began to create'. elenchos is proof. Outline added, questions labelled, companion count is ten."
