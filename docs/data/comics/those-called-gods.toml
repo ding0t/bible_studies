@@ -18,7 +18,10 @@
 
 title = "Those Called Gods"
 subtitle = "Who carries the name, and who holds it"
-layout = [[300, 1, 1], [310, 1], [300, 1, 1], [300, 1, 1]]
+layout = [[340, 1, 1], [390, 1], [300, 1, 1], [300, 1, 1]]
+phone = true
+share = { panel = 7 }
+phone_layout = [[330, 1], [350, 1], [460, 1], [330, 1], [320, 1], [320, 1], [320, 1]]
 note = "The One on the throne is drawn as light; the angel in Daniel 10 as a voice."
 point = "Every power that carries the name “god” was made through the Son, answers to God, and was disarmed at the cross. So fear none of them, and worship the Son, whose throne is forever (Colossians 2:15; Hebrews 1:8)."
 
@@ -46,11 +49,11 @@ aside = "Here ʾĕlōhîm takes a plural verb: the judges."
 aside_w = 300
 shows = "three judges seated, two men standing before them with a dispute"
 cast = [
-  { who = "man", id = "judges", name = "the judges", n = 3, x = 0.56, x2 = 0.88, face = "left", stance = "sit", pose = ["fold", "point", "fold"] },
-  { who = "man", id = "parties", name = "the two parties", n = 2, x = 0.10, x2 = 0.26, face = "right", pose = ["open", "point"], tone = 2 },
+  { who = "man", id = "judges", name = "the judges", n = 3, x = 0.56, x2 = 0.88, face = "left", stance = "sit", pose = ["fold", "point", "fold"], s = 0.85 },
+  { who = "man", id = "parties", name = "the two parties", n = 2, x = 0.10, x2 = 0.27, face = "right", pose = ["fold", "open"], tone = 2, s = 0.8 },
 ]
 say = [
-  { by = "moses", name = "the Law", from = [0.5, -0.1], style = "text", text = "The case of both parties shall *come before God*.", source = "esv", at = [0.66, 0.36], w = 180 },
+  { by = "moses", name = "the Law", from = [0.5, -0.1], style = "text", text = "The case of both parties shall *come before God*.", source = "esv", at = [0.5, 0.26], w = 270 },
 ]
 
 [[panel]]
@@ -64,13 +67,25 @@ aside = "Who they are is contested: judges, heavenly powers, or Israel at Sinai.
 aside_w = 300
 shows = "a throne of light; before it a row of judges stand with heads bowed"
 props = [
-  { what = "throne", x = 0.84, s = 1.1 },
+  { what = "throne", x = 0.84, s = 0.9 },
 ]
 cast = [
-  { who = "man", id = "gods", name = "the gods of the psalm", n = 5, x = 0.18, x2 = 0.62, face = "right", pose = ["fold", "stand", "fold", "hold", "fold"] },
+  { who = "man", id = "gods", name = "the gods of the psalm", n = 5, x = 0.18, x2 = 0.62, face = "right", pose = ["fold", "stand", "fold", "hold", "fold"], s = 0.78 },
 ]
 say = [
   { by = "god", name = "God", from = [0.84, 0.35], style = "voice", text = "You are gods, sons of the Most High, all of you; nevertheless, *like men you shall die*.", source = "esv", at = [0.42, 0.06], w = 330 },
+]
+[panel.phone]
+caption_w = 310
+aside_w = 310
+props = [
+  { x = 0.80, s = 0.6 },
+]
+cast = [
+  { x = 0.10, x2 = 0.56, s = 0.62 },
+]
+say = [
+  { at = [0.46, 0.26], w = 290, from = [0.80, 0.55] },
 ]
 
 [[panel]]

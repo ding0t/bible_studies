@@ -20,7 +20,10 @@
 
 title = "The King Comes Twice"
 subtitle = "A donkey and a white horse, in one minute"
-layout = [[300, 1, 1], [300, 1, 1], [300, 1, 1], [46, 1]]
+layout = [[340, 1, 1], [300, 1, 1], [350, 1, 1], [46, 1]]
+phone = true
+share = { panel = 1 }
+phone_layout = [[340, 1], [340, 1], [310, 1], [310, 1], [350, 1], [350, 1], [46, 1]]
 headers = ["He came on a donkey", "He comes on a white horse"]
 numbers = false
 note = "Jesus is drawn on the colt, which Mark, Luke and John say He sat on. The diadems are Revelation 19:12's; the eyes like fire, the robe dipped in blood and the sword from His mouth are left to the text."
@@ -34,14 +37,14 @@ caption = "Jesus comes down the Mount of Olives on a colt."
 caption_w = 260
 shows = "Jesus rides a donkey's colt with cloaks on its back down a hillside; disciples walk ahead raising their hands"
 props = [
-  { what = "colt", x = 0.68, s = 0.95 },
+  { what = "colt", x = 0.74, s = 0.8 },
 ]
 cast = [
-  { who = "jesus", x = 0.66, stance = "sit", dy = -0.198, face = "right", pose = "stand" },
-  { who = "disciple", id = "crowd", name = "the crowd of disciples", n = 2, x = 0.08, x2 = 0.24, face = "right", pose = ["praise", "raise"], s = 0.9 },
+  { who = "jesus", x = 0.723, stance = "sit", dy = -0.167, face = "right", pose = "stand", s = 0.84 },
+  { who = "disciple", id = "crowd", name = "the crowd of disciples", n = 2, x = 0.10, x2 = 0.30, face = "right", pose = ["praise", "raise"], s = 0.72 },
 ]
 say = [
-  { by = "crowd", style = "shout", text = "Blessed is the King who comes in the name of the Lord! *Peace in heaven*", source = "esv", at = [0.30, 0.37], w = 140 },
+  { by = "crowd", style = "shout", text = "Blessed is the King who comes in the name of the Lord! *Peace in heaven*", source = "esv", at = [0.36, 0.17], w = 220 },
 ]
 
 [[panel]]
@@ -51,7 +54,7 @@ horizon = 0.62
 sky = "day"
 grade = "warm"
 caption = "Heaven opened, and a white horse."
-caption_w = 210
+caption_w = 170
 shows = "Jesus rides a white horse out of opened heaven, many crowns on His head, with gold light behind"
 burst = { on = "jesus", color = "gold" }
 props = [
@@ -62,7 +65,11 @@ cast = [
   { who = "jesus", x = 0.27, stance = "sit", dy = -0.308, face = "right", pose = "stand" },
 ]
 say = [
-  { by = "john", name = "John", from = [1.05, 0.2], style = "text", text = "in righteousness he *judges and makes war*.", source = "esv", at = [0.77, 0.44], w = 140 },
+  { by = "john", name = "John", from = [1.05, 0.2], style = "text", text = "in righteousness he *judges and makes war*.", source = "esv", at = [0.77, 0.05], w = 130 },
+]
+[panel.phone]
+say = [
+  { at = [0.76, 0.05], w = 130 },
 ]
 
 [[panel]]
@@ -112,15 +119,20 @@ caption = "Jerusalem is stirred: “Who is this?”"
 caption_w = 150
 shows = "Jesus on the colt in a city street; a man in the crowd answers"
 props = [
-  { what = "colt", x = 0.34, s = 0.95 },
+  { what = "colt", x = 0.26, s = 0.8 },
 ]
 cast = [
-  { who = "jesus", x = 0.32, stance = "sit", dy = -0.198, face = "right", pose = "stand" },
-  { who = "man", id = "crowd", name = "a man in the crowd", x = 0.92, face = "left", pose = "point", tone = 2 },
+  { who = "jesus", x = 0.243, stance = "sit", dy = -0.167, face = "right", pose = "stand", s = 0.84 },
+  { who = "man", id = "crowd", name = "a man in the crowd", x = 0.88, face = "left", pose = "point", tone = 2, s = 0.68 },
 ]
 say = [
-  { by = "matthew", name = "Matthew", from = [1.05, 0.2], style = "text", text = "Behold, your *king* is coming to you, humble", source = "esv", at = [0.74, 0.15], w = 150 },
-  { by = "crowd", text = "This is the prophet Jesus, from Nazareth of Galilee.", source = "esv", at = [0.61, 0.45], w = 140 },
+  { by = "matthew", name = "Matthew", from = [1.05, 0.2], style = "text", text = "Behold, your *king* is coming to you, humble", source = "esv", at = [0.75, 0.04], w = 150 },
+  { by = "crowd", text = "This is the prophet Jesus, from Nazareth of Galilee.", source = "esv", at = [0.70, 0.27], w = 180 },
+]
+[panel.phone]
+say = [
+  { at = [0.75, 0.04], w = 150 },
+  { at = [0.66, 0.28], w = 200 },
 ]
 
 [[panel]]
@@ -130,9 +142,9 @@ horizon = 0.62
 sky = "day"
 grade = "warm"
 caption = "The name on His robe."
-caption_w = 160
+caption_w = 140
 shot = "medium"
-camera = { on = "jesus", zoom = 1.5, at = [0.34, 0.42] }
+camera = { on = "jesus", zoom = 1.35, at = [0.32, 0.46] }
 shows = "Jesus on the white horse, nearer, crowns on His head"
 props = [
   { what = "white_horse", x = 0.46, s = 1.0 },
@@ -142,10 +154,17 @@ cast = [
   { who = "jesus", x = 0.43, stance = "sit", dy = -0.308, face = "right", pose = "stand" },
 ]
 say = [
-  { by = "john", name = "John", from = [1.05, 0.2], style = "text", text = "On his robe and on his thigh he has a name written, *King of kings* and Lord of lords.", source = "esv", at = [0.76, 0.34], w = 150 },
+  { by = "john", name = "John", from = [1.05, 0.2], style = "text", text = "On his robe and on his thigh he has a name written, *King of kings* and Lord of lords.", source = "esv", at = [0.72, 0.03], w = 165 },
+]
+[panel.phone]
+say = [
+  { at = [0.72, 0.03], w = 165 },
 ]
 
 [[panel]]
 kind = "thread"
 text = "βασιλεύς, “king”: the same word at both comings"
 at = [0.25, 0.75]
+[panel.phone]
+text = "βασιλεύς, “king”: both times"
+at = [0.5]

@@ -177,6 +177,9 @@ The roles anyone may fill, varied by `tone` so a crowd is not clones:
   row, and `subheaders` a small italic line under each (the span of each day, in three-days).
   `first_column_past = true` colours the first column sepia, to match `flashback = true` on its
   panels.
+- **`phone_order = [1, 4, 2, 5]`** is the order a phone reads the panels in, for a wide comic read down
+  its columns; `phone_layout` is then in that order (`three-days`: night, then day). On a tally,
+  `[panel.phone]` with `below = true` puts the caption under the strip.
 - **`header_row = 1`** sets the column headers over a later row, for a comic that opens on one
   full-width setting panel and then runs in two columns (`the-unforgiving-servant`: Peter's question,
   then the servant before the king beside the fellow servant before the servant). The headers' space

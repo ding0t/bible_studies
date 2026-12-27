@@ -10,7 +10,11 @@
 
 title = "Three Days, Two Nights"
 subtitle = "The week as the Hebrew calendar counts it, sunset to sunset"
-layout = "day-by-day"
+layout = [[260, 1, 1, 1], [300, 1, 1, 1], [110, 1]]
+phone = true
+share = { panel = 6 }
+phone_order = [1, 4, 2, 5, 3, 6, 7]
+phone_layout = [[270, 1], [280, 1], [270, 1], [280, 1], [290, 1], [330, 1], [180, 1]]
 headers = ["The Preparation", "The Sabbath", "The first day"]
 numbers = false
 subheaders = ["Thursday sunset → Friday sunset", "Friday sunset → Saturday sunset", "Saturday sunset → Sunday sunset"]
@@ -31,6 +35,9 @@ cast = [
   { who = "jesus", x = 0.52, face = "right", stance = "sit", pose = "open", s = 0.75 },
   { who = "disciple", id = "d2", name = "a disciple", x = 0.82, face = "left", stance = "sit", s = 0.75, tone = 1 },
 ]
+[panel.phone]
+caption = "Thursday sunset: the Passover meal, the arrest, the trials."
+caption_w = 300
 
 [[panel]]
 ref = "Mark 15:46"
@@ -43,6 +50,9 @@ shows = "the tomb at night, its stone rolled across the entrance"
 props = [
   { what = "tomb_sealed", x = 0.5, s = 0.8 },
 ]
+[panel.phone]
+caption = "Friday sunset: in the tomb, the stone rolled against it."
+caption_w = 300
 
 [[panel]]
 ref = "Mark 16:1"
@@ -57,6 +67,9 @@ cast = [
 ]
 
 # --- the daylight --------------------------------------------------------------------------------
+[panel.phone]
+caption = "Saturday sunset: “When the Sabbath was past,” the women buy spices."
+caption_w = 300
 
 [[panel]]
 ref = "Mark 15:33-46"
@@ -69,6 +82,9 @@ shows = "three crosses on a rise under a darkened sky"
 props = [
   { what = "crosses", x = 0.5, s = 0.75 },
 ]
+[panel.phone]
+caption = "Friday: “the day before the Sabbath.” Crucified, buried before evening."
+caption_w = 300
 
 [[panel]]
 ref = "Luke 23:56"
@@ -83,6 +99,9 @@ props = [
 cast = [
   { who = "woman", id = "women", name = "the women", n = 3, x = 0.18, x2 = 0.72, face = "right", stance = "sit", s = 0.75 },
 ]
+[panel.phone]
+caption = "Saturday: “On the Sabbath they rested according to the commandment.”"
+caption_w = 300
 
 [[panel]]
 ref = "Mark 16:2; Luke 24:13-21"
@@ -102,6 +121,17 @@ say = [
 ]
 
 # --- the count -------------------------------------------------------------------------------------
+[panel.phone]
+caption = "Sunday: at sunrise the tomb is empty. Later, on the road to Emmaus:"
+caption_w = 300
+cast = [
+  { s = 0.68 },
+  { s = 0.68 },
+  { s = 0.68 },
+]
+say = [
+  { at = [0.5, 0.22], w = 260 },
+]
 
 [[panel]]
 kind = "tally"
@@ -119,3 +149,5 @@ marks = [
   { icon = "sun", fill = "part", label = "Day 3\npart" },
   { icon = "moon", style = "dashed", label = "Night 3" },
 ]
+[panel.phone]
+below = true

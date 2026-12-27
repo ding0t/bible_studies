@@ -17,7 +17,10 @@
 
 title = "True Worship"
 subtitle = "Who refuses it, who demands it, and who receives it"
-layout = [[290, 1, 1], [290, 1, 1], [270, 1], [300, 1]]
+layout = [[330, 1, 1], [330, 1, 1], [350, 1], [380, 1]]
+phone = true
+share = { panel = 2 }
+phone_layout = [[330, 1], [330, 1], [340, 1], [330, 1], [420, 1], [450, 1]]
 headers = ["Refused", "Received"]
 note = "The angel and the One on the throne are drawn as a voice and as light; the beast is not drawn."
 point = "Worship belongs to God alone. Angels and apostles refuse it, the beast demands it, and Jesus receives it because He is God. So bow before the Father and the Lamb with your whole life (John 4:23; Revelation 5:13)."
@@ -30,11 +33,11 @@ caption = "Cornelius falls at his feet. Peter refuses it."
 caption_w = 230
 shows = "Peter lifting up Cornelius, a centurion, who has fallen at his feet"
 cast = [
-  { who = "peter", x = 0.30, face = "right", pose = "open", tag = "Peter" },
-  { who = "soldier", id = "cornelius", name = "Cornelius", x = 0.66, face = "left", stance = "kneel", pose = "fold" },
+  { who = "peter", x = 0.30, face = "right", pose = "open", tag = "Peter", s = 0.86 },
+  { who = "soldier", id = "cornelius", name = "Cornelius", x = 0.70, face = "left", stance = "kneel", pose = "fold", s = 0.86 },
 ]
 say = [
-  { by = "peter", text = "Stand up; *I too am a man*.", source = "esv", at = [0.58, 0.36], w = 140 },
+  { by = "peter", text = "Stand up; *I too am a man*.", source = "esv", at = [0.46, 0.24], w = 220 },
 ]
 
 [[panel]]
@@ -48,11 +51,11 @@ props = [
   { what = "hull", x = 0.04, x2 = 0.94, y = 0.97, front = true },
 ]
 cast = [
-  { who = "jesus", x = 0.20, face = "right", pose = "open", s = 0.8, tag = "Jesus" },
-  { who = "disciple", id = "disciples", name = "the disciples", n = 3, x = 0.52, x2 = 0.84, face = "left", stance = "kneel", pose = ["fold", "praise", "fold"], s = 0.8 },
+  { who = "jesus", x = 0.20, face = "right", pose = "open", s = 0.72, tag = "Jesus" },
+  { who = "disciple", id = "disciples", name = "the disciples", n = 3, x = 0.52, x2 = 0.84, face = "left", stance = "kneel", pose = ["fold", "praise", "fold"], s = 0.72 },
 ]
 say = [
-  { by = "disciples", text = "Truly you are the *Son of God*.", source = "esv", at = [0.62, 0.34], w = 150 },
+  { by = "disciples", text = "Truly you are the *Son of God*.", source = "esv", at = [0.66, 0.17], w = 190 },
 ]
 
 [[panel]]
@@ -66,11 +69,11 @@ aside = "The angel is drawn as a voice."
 aside_w = 180
 shows = "John kneeling, a voice of light speaking from above him"
 cast = [
-  { who = "john", x = 0.22, face = "right", stance = "kneel", pose = "look_up", tag = "John" },
+  { who = "john", x = 0.18, face = "right", stance = "kneel", pose = "look_up", tag = "John", s = 0.82 },
 ]
 say = [
-  { by = "angel", name = "the angel", from = [0.66, -0.1], style = "voice", text = "You must not do that! I am a *fellow servant* with you.", source = "esv", at = [0.55, 0.42], w = 175 },
-  { by = "angel", name = "the angel", from = [0.90, -0.1], style = "voice", text = "*Worship God.*", source = "esv", at = [0.84, 0.74], w = 90 },
+  { by = "angel", name = "the angel", from = [0.68, -0.1], style = "voice", text = "You must not do that! I am a *fellow servant* with you.", source = "esv", at = [0.54, 0.27], w = 180 },
+  { by = "angel", name = "the angel", from = [0.92, -0.1], style = "voice", text = "*Worship God.*", source = "esv", at = [0.84, 0.66], w = 90 },
 ]
 
 [[panel]]
@@ -86,12 +89,12 @@ props = [
   { what = "tomb", x = 0.10, s = 0.7 },
 ]
 cast = [
-  { who = "jesus", x = 0.42, face = "right", pose = "open", look = "radiant" },
-  { who = "magdalene", x = 0.66, face = "left", stance = "kneel", pose = "look_up" },
-  { who = "woman", id = "othermary", name = "the other Mary", x = 0.84, face = "left", stance = "kneel", pose = "fold", tone = 1 },
+  { who = "jesus", x = 0.42, face = "right", pose = "open", look = "radiant", s = 0.85 },
+  { who = "magdalene", x = 0.68, face = "left", stance = "kneel", pose = "look_up", s = 0.85 },
+  { who = "woman", id = "othermary", name = "the other Mary", x = 0.84, face = "left", stance = "kneel", pose = "fold", tone = 1, s = 0.85 },
 ]
 say = [
-  { by = "jesus", text = "Greetings!", source = "esv", at = [0.62, 0.44], w = 100 },
+  { by = "jesus", text = "Greetings!", source = "esv", at = [0.46, 0.26], w = 100 },
 ]
 
 [[panel]]
@@ -108,10 +111,22 @@ props = [
   { what = "idol", x = 0.84, s = 1.0 },
 ]
 cast = [
-  { who = "man", id = "world", name = "the world", n = 6, x = 0.10, x2 = 0.68, face = "right", stance = "kneel", pose = ["fold", "raise", "fold", "fold", "raise", "fold"] },
+  { who = "man", id = "world", name = "the world", n = 6, x = 0.10, x2 = 0.68, face = "right", stance = "kneel", pose = ["fold", "raise", "fold", "fold", "raise", "fold"], s = 0.7 },
 ]
 say = [
-  { by = "world", style = "shout", text = "Who is like the beast, and *who can fight against it?*", source = "esv", at = [0.40, 0.44], w = 220 },
+  { by = "world", style = "shout", text = "Who is like the beast, and *who can fight against it?*", source = "esv", at = [0.40, 0.33], w = 300 },
+]
+[panel.phone]
+caption_w = 300
+aside_w = 300
+props = [
+  { x = 0.86, s = 0.72 },
+]
+cast = [
+  { n = 4, x = 0.10, x2 = 0.62, s = 0.58, pose = ["fold", "raise", "fold", "fold"] },
+]
+say = [
+  { at = [0.46, 0.31], w = 280 },
 ]
 
 [[panel]]
@@ -124,13 +139,26 @@ caption_w = 420
 shows = "a throne of light; elders in white kneel before it with their crowns laid down, and a great crowd kneels behind them"
 burst = { on = "elders", color = "gold" }
 props = [
-  { what = "throne", x = 0.84, s = 1.1 },
+  { what = "throne", x = 0.84, s = 0.92 },
   { what = "crown", x = 0.60, x2 = 0.70, n = 3, s = 1.1 },
 ]
 cast = [
-  { who = "robed", id = "elders", name = "the elders", n = 4, x = 0.30, x2 = 0.54, face = "right", stance = "kneel", pose = "fold" },
+  { who = "robed", id = "elders", name = "the elders", n = 4, x = 0.32, x2 = 0.54, face = "right", stance = "kneel", pose = "fold", s = 0.8 },
   { who = "robed", id = "multitude", name = "every creature", n = 7, x = 0.04, x2 = 0.30, depth = 0.5, face = "right", stance = "kneel", pose = ["praise", "fold"] },
 ]
 say = [
-  { by = "multitude", text = "To him who sits on the throne and to the Lamb be *blessing and honor and glory and might* forever and ever!", source = "esv", at = [0.30, 0.38], w = 260 },
+  { by = "multitude", text = "To him who sits on the throne and to the Lamb be *blessing and honor and glory and might* forever and ever!", source = "esv", at = [0.33, 0.17], w = 340 },
+]
+[panel.phone]
+caption_w = 300
+props = [
+  { x = 0.80, s = 0.55 },
+  { x = 0.52, x2 = 0.62, n = 2, s = 0.7 },
+]
+cast = [
+  { n = 3, x = 0.20, x2 = 0.46, s = 0.55 },
+  { n = 4, x = 0.05, x2 = 0.30, s = 0.8 },
+]
+say = [
+  { at = [0.5, 0.20], w = 310 },
 ]

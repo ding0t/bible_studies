@@ -24,7 +24,10 @@
 
 title = "A Priest Forever"
 subtitle = "Melchizedek, the oath, and the priest who never dies"
-layout = [[300, 1], [300, 1, 1], [300, 3, 2]]
+layout = [[300, 1], [345, 1, 1], [330, 3, 2]]
+phone = true
+share = { panel = 4 }
+phone_layout = [[430, 1], [345, 1], [330, 1], [370, 1], [330, 1]]
 note = "Genesis does not describe Melchizedek's dress, so his colours are a fixed choice. It records no words of Abram to him, so the comic gives him none."
 point = "God swore that Jesus would be a priest forever, and He is: risen, seated in heaven, His one sacrifice finished. So draw near to God through Him with confidence (Hebrews 7:27, 25; 4:16)."
 
@@ -48,6 +51,20 @@ cast = [
 say = [
   { by = "melchizedek", text = "Blessed be Abram by *God Most High*, Possessor of heaven and earth;", source = "esv", at = [0.84, 0.36], w = 190 },
 ]
+[panel.phone]
+caption_w = 300
+aside_w = 300
+props = [
+  { x = 0.86, x2 = 0.94, s = 0.8 },
+  { x = 0.40, x2 = 0.50, s = 0.6 },
+]
+cast = [
+  { x = 0.20, s = 0.68 },
+  { x = 0.70, s = 0.68 },
+]
+say = [
+  { at = [0.60, 0.28], w = 270 },
+]
 
 [[panel]]
 ref = "Hebrews 7:23"
@@ -57,11 +74,11 @@ caption = "Then the Law: priests from Levi, one after another."
 caption_w = 170
 shows = "a line of priests in white; the first is fading away"
 cast = [
-  { who = "priest", id = "gone", name = "a priest who has died", x = 0.10, face = "right", pose = "fold", look = "faded", s = 0.8 },
-  { who = "priest", id = "priests", name = "the priests who followed", n = 3, x = 0.24, x2 = 0.44, face = "right", pose = ["fold", "hold", "stand"], s = 0.8 },
+  { who = "priest", id = "gone", name = "a priest who has died", x = 0.08, face = "right", pose = "fold", look = "faded", s = 0.68 },
+  { who = "priest", id = "priests", name = "the priests who followed", n = 3, x = 0.20, x2 = 0.40, face = "right", pose = ["fold", "hold", "stand"], s = 0.68 },
 ]
 say = [
-  { by = "hebrews", name = "Hebrews", from = [1.05, 1.0], style = "text", text = "The former priests were many in number, because they were *prevented by death* from continuing in office,", source = "esv", at = [0.75, 0.38], w = 160 },
+  { by = "hebrews", name = "Hebrews", from = [1.05, 1.0], style = "text", text = "The former priests were many in number, because they were *prevented by death* from continuing in office,", source = "esv", at = [0.75, 0.28], w = 162 },
 ]
 
 [[panel]]
@@ -98,6 +115,17 @@ cast = [
 say = [
   { by = "hebrews", name = "Hebrews", from = [1.05, 1.0], style = "text", text = "he holds his priesthood permanently, because he *continues forever*.", source = "esv", at = [0.21, 0.42], w = 160 },
 ]
+[panel.phone]
+props = [
+  { x = 0.84, s = 0.75 },
+  { x = 0.58, s = 0.75 },
+]
+cast = [
+  { x = 0.58, s = 0.75, dy = -0.117 },
+]
+say = [
+  { at = [0.5, 0.17], w = 300 },
+]
 
 [[panel]]
 ref = "Hebrews 4:16"
@@ -107,9 +135,9 @@ caption = "So you can come to God through Him."
 caption_w = 200
 shows = "a woman and a man kneeling in prayer at night"
 cast = [
-  { who = "woman", id = "w", name = "a believer praying", x = 0.18, face = "right", stance = "kneel", pose = "fold", tone = 1 },
-  { who = "man", id = "m", name = "a believer praying", x = 0.38, face = "right", stance = "kneel", pose = "look_up", tone = 2 },
+  { who = "woman", id = "w", name = "a believer praying", x = 0.28, face = "right", stance = "kneel", pose = "fold", tone = 1, s = 0.85 },
+  { who = "man", id = "m", name = "a believer praying", x = 0.60, face = "right", stance = "kneel", pose = "look_up", tone = 2, s = 0.85 },
 ]
 say = [
-  { by = "hebrews", name = "Hebrews", from = [1.05, 1.0], style = "text", text = "Let us then *with confidence* draw near to the throne of grace,", source = "esv", at = [0.72, 0.42], w = 124 },
+  { by = "hebrews", name = "Hebrews", from = [1.05, 1.0], style = "text", text = "Let us then *with confidence* draw near to the throne of grace,", source = "esv", at = [0.5, 0.21], w = 225 },
 ]

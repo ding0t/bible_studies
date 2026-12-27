@@ -1593,12 +1593,11 @@ def prop_rainbow(x, y, s):
     return "".join(out)
 
 
-# Nebuchadnezzar's image (Daniel 2:31-33), shared by the comics and the History Chart's Daniel plate
-# (utils/build_chart_sprites.py), so both draw one image. In its own units it is 120 wide and 320 tall,
-# with each part's band fixed so the chart can rule a line from a part to its kingdom: head 8-52, chest
-# and arms 52-118, middle and thighs 118-178, legs 178-268, feet 268-300. Faceless like the cast, and no
-# crown or ornament: Daniel gives the metals and nothing more. Each metal has a texture of its own as
-# well as a colour, so the parts stay apart printed in grey.
+# Nebuchadnezzar's image (Daniel 2:31-33) for the comics, 120 wide and 320 tall in its own units: head
+# 8-52, chest and arms 52-118, middle and thighs 118-178, legs 178-268, feet 268-300. Faceless like the
+# cast, and no crown or ornament: Daniel gives the metals and nothing more. Each metal has a texture of
+# its own as well as a colour, so the parts stay apart printed in grey. The Daniel's kingdoms chart has a
+# sculpted figure of its own (utils/build_statue.py).
 STATUE_GOLD, STATUE_GOLD_EDGE = "#d9a820", "#8a6510"
 STATUE_SILVER, STATUE_SILVER_EDGE = "#c9ced3", "#6e757c"
 STATUE_BRONZE, STATUE_BRONZE_EDGE = "#b8743a", "#6e4520"
@@ -2566,20 +2565,23 @@ def _moon(x, y, r, style):
 
 def draw_tally(i, box, p):
     """A counting strip: suns and moons in order, sunsets between the days, one label under each.
-    A mark with style "dashed" is one the count needs and the text does not give."""
+    A mark with style "dashed" is one the count needs and the text does not give. `below = true` sets
+    the caption under the strip, for a phone, where there is no room beside it."""
     x, y, w, h = box
     marks = p["marks"]
-    span = p.get("span", 0.64) * w
+    below = p.get("below")
+    span = w - 28 if below else p.get("span", 0.64) * w
+    strip = 104 if below else h
     out = [f'<g transform="translate({x:.1f} {y:.1f})">',
            f'<rect width="{w:.1f}" height="{h}" rx="4" fill="{CARD}" stroke="{INK}" stroke-width="2.6"/>']
     slots = [m for m in marks if not m.get("sunset")]
     step = span / len(slots)
-    cx, cy = 14 + step / 2, h * 0.42
+    cx, cy = 14 + step / 2, strip * 0.42
     for m in marks:
         if m.get("sunset"):
             sx = cx - step / 2
-            out.append(f'<path d="M{sx:.1f} 14 V{h - 16:.1f}" stroke="{SEPIA}" stroke-width="1.4" stroke-dasharray="3 3"/>'
-                       + text(sx, h - 6, "sunset", 10, "middle", fill=SEPIA, italic=True))
+            out.append(f'<path d="M{sx:.1f} 14 V{strip - 16:.1f}" stroke="{SEPIA}" stroke-width="1.4" stroke-dasharray="3 3"/>'
+                       + text(sx, strip - 6, "sunset", 10, "middle", fill=SEPIA, italic=True))
             continue
         if m["icon"] == "sun":
             out.append(_sun(cx, cy, 11, m.get("fill", "full")))
@@ -2590,9 +2592,9 @@ def draw_tally(i, box, p):
             out.append(text(cx, cy + 30 + k * 13, line, 11.5, "middle", "bold" if k == 0 else None, fill=col))
         cx += step
     if p.get("caption"):
-        tx = 14 + span + 14
+        tx = 14 if below else 14 + span + 14
         rows, _ = fit(p["caption"], w - tx - 14, 13.5)
-        ty = h / 2 - (len(rows) - 1) * 8.5 + 4
+        ty = strip + 22 if below else h / 2 - (len(rows) - 1) * 8.5 + 4
         for r in rows:
             out.append(text(tx, ty, r, 13.5, weight="bold"))
             ty += 17
@@ -3013,18 +3015,23 @@ def render_phone(comic):
     """The comic one panel per row at PHONE_W, each row as tall as its row in the wide layout. A
     comic asks for it with `phone = true`; `phone_layout` overrides the stacking. Panels drawn for a
     two-column row fit unchanged; a full-width panel's bubbles are placed for 660px, so it takes a
-    taller row in `phone_layout` and a [panel.phone] table (phone_panel)."""
+    taller row in `phone_layout` and a [panel.phone] table (phone_panel). `phone_order` lists the
+    panels in the order a phone reads them, for a wide comic read down its columns; `phone_layout` is
+    then in that order too."""
     global W
     layout = comic.get("layout", "setting-exchange-reveal")
     rows = LAYOUTS[layout] if isinstance(layout, str) else layout
     stacked = comic.get("phone_layout") or [[row[0], 1] for row in rows for _ in row[1:]]
+    order = comic.get("phone_order") or range(1, len(comic["panel"]) + 1)
+    if sorted(order) != list(range(1, len(comic["panel"]) + 1)):
+        raise SystemExit("phone_order must name every panel once")
     wide = W
     W = larkin.W = PHONE_W
     try:
         # Column headers name columns, and stacked panels have none: a comic with headers gives each
         # panel its own caption in [panel.phone] instead.
         return render(dict(comic, headers=[], subheaders=[], header_row=0, layout=stacked,
-                           panel=[phone_panel(p) for p in comic["panel"]]))
+                           panel=[phone_panel(comic["panel"][n - 1]) for n in order]))
     finally:
         W = larkin.W = wide
 
@@ -3036,7 +3043,8 @@ def render_share(comic):
     rows = LAYOUTS[layout] if isinstance(layout, str) else layout
     n = comic["share"]["panel"] - 1
     stacked = comic.get("phone_layout") or [[row[0], 1] for row in rows for _ in row[1:]]
-    pw, ph = PHONE_W - 2 * MARGIN, stacked[n][0]
+    row = list(comic["phone_order"]).index(n + 1) if comic.get("phone_order") else n
+    pw, ph = PHONE_W - 2 * MARGIN, stacked[row][0]
     k = min(570 / ph, 600 / pw)
     x0, right = 30, 1170
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" font-family="{larkin.SERIF}">',
