@@ -25,5 +25,5 @@ draft: false
 - [Chapter 32](chapter-032.md) — 3 study(ies)
 - [Chapter 33](chapter-033.md) — 1 study(ies)
 - [Chapter 35](chapter-035.md) — 1 study(ies)
-- [Chapter 36](chapter-036.md) — 4 study(ies)
+- [Chapter 36](chapter-036.md) — 5 study(ies)
 <!-- commentary-index:auto-end -->

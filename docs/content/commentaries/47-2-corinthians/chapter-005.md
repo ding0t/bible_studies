@@ -27,6 +27,7 @@ draft: false
 - [Submission in Context](../../christian-life/submission-in-context.md) — 5:17
 - [Take Up Your Cross](../../christian-life/take-up-your-cross.md) — 5:10
 - [The Bride of Christ](../../israel-and-church/bride-of-christ.md) — 5:5
+- [The King's Invitation: The Wedding Feast of Matthew 22](../../salvation/the-kings-invitation.md) — 5:20
 - [The Names of God](../../god/names-of-god.md) — 5:21
 - [The Names of the Holy Spirit](../../holy-spirit/names-of-the-holy-spirit.md) — 5:5
 - [The Rapture of the Church](../../last-things/rapture.md) — 5:10

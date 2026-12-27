@@ -119,7 +119,7 @@ Both were angry at mercy shown to someone else.
 
 ## "Because I am good"
 
-The master speaks to one of them, and calls him "Friend". It is ἑταῖρος (*hetairos*, G2083), found three times in the New Testament, all in Matthew. It is a courteous word, and each time the one addressed is in the wrong: this worker, the wedding guest with no wedding garment (Matthew 22:12), and Judas in the garden (Matthew 26:50). Then he gives three answers.
+The master speaks to one of them, and calls him "Friend". It is ἑταῖρος (*hetairos*, G2083), found three times in the New Testament, all in Matthew. It is a courteous word, and each time the one addressed is in the wrong: this worker, the wedding guest with no wedding garment (Matthew 22:12; [The King's Invitation](the-kings-invitation.md)), and Judas in the garden (Matthew 26:50). Then he gives three answers.
 
 ### "I am doing you no wrong"
 

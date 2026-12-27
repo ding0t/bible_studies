@@ -12,5 +12,6 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [The King's Invitation: The Wedding Feast of Matthew 22](../../salvation/the-kings-invitation.md) — 1:7-8
 - [The Trumpet Call of God](../../last-things/trumpet.md) — 1:14-16
 <!-- commentary-index:auto-end -->

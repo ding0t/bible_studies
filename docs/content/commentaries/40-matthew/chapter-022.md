@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [The King's Invitation: The Wedding Feast of Matthew 22](../../salvation/the-kings-invitation.md) — 22:1-14 (primary passage)
 - ["I Will Not Drink Again": The Last Supper and the Cups of Passover](../../feasts/last-supper-four-cups.md) — 22:1-14
 - [Jesus, Priest in the Order of Melchizedek](../../jesus/melchizedek-priesthood.md) — 22:41-45
 - [Simon the Zealot](../../biblical-figures/simon-the-zealot.md) — 22:15-22

@@ -20,6 +20,7 @@ draft: false
 - [Run the Race: Come to Me, All Who Are Weary](../../christian-life/run-the-race.md) — 23:4-5
 - [Scribes and Pharisees: a Trade and a School](../../scripture/scribes-and-pharisees.md) — 23:1-36
 - [The Fig Tree and This Generation](../../last-things/fig-tree-and-this-generation.md) — 23:36
+- [The King's Invitation: The Wedding Feast of Matthew 22](../../salvation/the-kings-invitation.md) — 23:34-39
 - [The New Jerusalem](../../last-things/new-jerusalem.md) — 23:37
 - [The Olivet Discourse](../../last-things/olivet-discourse.md) — 23:36-39
 - [The Scribe Trained for the Kingdom](../../scripture/scribe-trained-for-the-kingdom.md) — 23:34

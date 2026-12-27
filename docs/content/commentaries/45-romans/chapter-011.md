@@ -28,6 +28,7 @@ draft: false
 - [The Appointed Times](../../feasts/feasts.md) — 11:25-27
 - [The Day of Atonement: Once a Year, Once for All](../../feasts/day-of-atonement.md) — 11:25-27
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 11:6
+- [The King's Invitation: The Wedding Feast of Matthew 22](../../salvation/the-kings-invitation.md) — 11:1-2
 - [The Kinsman Redeemer: Boaz, Ruth, and the Right to Buy Back](../../jesus/kinsman-redeemer.md) — 11:26
 - [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 11:29
 - [The Labourers in the Vineyard: Is Your Eye Evil Because I Am Good?](../../salvation/the-labourers-in-the-vineyard.md) — 11:29

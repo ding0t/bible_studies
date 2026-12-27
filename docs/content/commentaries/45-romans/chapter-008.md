@@ -33,6 +33,7 @@ draft: false
 - [Take Up Your Cross](../../christian-life/take-up-your-cross.md) — 8:5
 - [The Donkey and Her Prophet: How God Turned a Hired Curse into a Star](../../biblical-figures/the-donkey-and-her-prophet.md) — 8:31-34
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 8:1
+- [The King's Invitation: The Wedding Feast of Matthew 22](../../salvation/the-kings-invitation.md) — 8:28-30
 - [The Names of the Holy Spirit](../../holy-spirit/names-of-the-holy-spirit.md) — 8:2
 - [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 8:32
 - [The Unforgiving Servant: A Debt No Servant Could Pay](../../salvation/the-unforgiving-servant.md) — 8:1

@@ -19,6 +19,7 @@ draft: false
 - [Salt, Light and the Aroma of Christ](../../christian-life/salt-light-and-aroma.md) — 13:47
 - [Sin and Sorcery](../../sin/sorcery.md) — 13:4-12
 - [The Almond](../../jesus/the-heavenly-pattern/almond.md) — 13:33
+- [The King's Invitation: The Wedding Feast of Matthew 22](../../salvation/the-kings-invitation.md) — 13:46-47
 - [The Thousand Years: What the Saints Do When Christ Reigns](../../last-things/the-thousand-years.md) — 13:33
 - [Those Who Sigh and Groan: A Heart After God's Own](../../christian-life/those-who-sigh-and-groan.md) — 13:22
 - [Walking in His Will](../../christian-life/walking-in-his-will.md) — 13:2

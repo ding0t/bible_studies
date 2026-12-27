@@ -16,6 +16,7 @@ draft: false
 - [Forgive Us Our Debts](../../christian-life/forgiveness.md) — 13:4
 - [Hurt by the Church: Wolves, Weeds and the Good Shepherd](../../christian-life/hurt-by-the-church.md) — 13:3-4
 - [Submission in Context](../../christian-life/submission-in-context.md) — 13:3-4
+- [The King's Invitation: The Wedding Feast of Matthew 22](../../salvation/the-kings-invitation.md) — 13:14
 - [The Restrainer](../../last-things/the-restrainer.md) — 13:4
 - [The Unforgiving Servant: A Debt No Servant Could Pay](../../salvation/the-unforgiving-servant.md) — 13:4
 - [Through a Glass, Darkly](../../christian-life/through-a-glass-darkly.md) — 13:11-12

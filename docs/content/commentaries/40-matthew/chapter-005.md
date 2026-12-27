@@ -23,6 +23,7 @@ draft: false
 - [Precious Stones in Scripture](../../god/precious-stones.md) — 5:14-16
 - [Scribes and Pharisees: a Trade and a School](../../scripture/scribes-and-pharisees.md) — 5:20
 - [Sin and Sexual Immorality](../../sin/sexual-immorality.md) — 5:27-28
+- [The King's Invitation: The Wedding Feast of Matthew 22](../../salvation/the-kings-invitation.md) — 5:45
 - [The Lampstand](../../jesus/the-heavenly-pattern/lampstand.md) — 5:14-16
 - [The Restrainer](../../last-things/the-restrainer.md) — 5:13-14
 - [The Scribe Trained for the Kingdom](../../scripture/scribe-trained-for-the-kingdom.md) — 5:17-20

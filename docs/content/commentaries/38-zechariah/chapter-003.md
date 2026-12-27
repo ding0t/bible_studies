@@ -17,6 +17,7 @@ draft: false
 - [The Angel of the LORD: God the Son Before Bethlehem](../../jesus/the-angel-of-the-lord.md) — 3:1-5
 - [The Bright Morning Star: How Scripture Uses 'Star'](../../jesus/the-bright-morning-star.md) — 3:8
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 3:4
+- [The King's Invitation: The Wedding Feast of Matthew 22](../../salvation/the-kings-invitation.md) — 3:3-5
 - [The Lampstand](../../jesus/the-heavenly-pattern/lampstand.md) — 3:4
 - [The Names of Jesus](../../jesus/names-of-jesus.md) — 3:8
 - [They Were Given White Robes](../../last-things/they-were-given-white-robes.md) — 3:3-5

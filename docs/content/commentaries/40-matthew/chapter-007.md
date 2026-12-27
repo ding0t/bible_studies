@@ -20,6 +20,7 @@ draft: false
 - [Salt, Light and the Aroma of Christ](../../christian-life/salt-light-and-aroma.md) — 7:24-27
 - [Simon Peter](../../biblical-figures/peter.md) — 7:24-25
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 7:2
+- [The King's Invitation: The Wedding Feast of Matthew 22](../../salvation/the-kings-invitation.md) — 7:21-23
 - [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 7:7-8
 - [The Unforgiving Servant: A Debt No Servant Could Pay](../../salvation/the-unforgiving-servant.md) — 7:2
 - [The Way](../../jesus/the-way.md) — 7:13-14

@@ -20,7 +20,7 @@ series:
       why: "Matthew 18:23-35: a debt no servant could pay, cancelled, and the forgiveness it demands."
     - study: salvation/the-labourers-in-the-vineyard.md
       why: "Matthew 20:1-16: the master's generosity, and the last who are first."
-    - planned: "The Wedding Feast for the King's Son"
+    - study: salvation/the-kings-invitation.md
       why: "Matthew 22:1-14: servants sent twice, the invitation thrown wide, and the wedding garment."
     - study: last-things/olivet-discourse-parables.md
       why: "Matthew 25:1-13: the ten virgins, read with the other parables of watchfulness."

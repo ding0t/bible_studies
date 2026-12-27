@@ -1,0 +1,126 @@
+# One-minute comic for docs/content/salvation/the-kings-invitation.md.
+# Drawn by: python3 utils/build_comics.py the-kings-invitation
+# ESV wording verified against study-notes.db (esv-study-bible), 2026-12-27.
+#
+# The parable in five beats, then the call that is still open. The king sends (Matthew 22:4); the invited
+# walk away to a farm and a business (22:5); the roads, "as many as you find" (22:9-10); the hall full of
+# guests in wedding clothes, and one man without (22:11-12). The burned city (22:7) and the killed servants
+# (22:6) are left to the study: they need the care it gives them. The invited and the guests from the roads
+# are given no words by Jesus, so they are given none here.
+# The wedding garments are drawn white so the one without can be seen; Matthew names no colour, and the
+# note says so. The last panel is Isaiah 61:10's garment, held out by Jesus: the study's reading of what
+# the garment is, so an aside marks it. The ragged man is one of those from the road in panel 3.
+
+title = "The King's Invitation"
+subtitle = "“Come to the wedding feast”"
+layout = [[330, 1], [310, 1, 1], [350, 1], [310, 1]]
+phone = true
+share = { panel = 1 }
+phone_layout = [[390, 1], [330, 1], [340, 1], [400, 1], [450, 1]]
+note = "The king is a figure in Jesus' story. Matthew gives the wedding garment no colour or shape; it is drawn white so you can see who has none."
+point = "The King has prepared everything for His Son's wedding, and He is still calling. Come when He calls, and come in the clothes He gives (Matthew 22:4, 11-12)."
+
+[[panel]]
+ref = "Matthew 22:2-4"
+scene = "colonnade"
+sky = "day"
+caption = "Jesus told this story in the temple."
+caption_w = 260
+shows = "a king stands before his palace and sends out two servants"
+cast = [
+  { who = "king", id = "king", name = "the king", x = 0.24, face = "right", pose = "point", tag = "The king", s = 0.9 },
+  { who = "man", id = "servants", name = "the servants", n = 2, x = 0.70, x2 = 0.86, face = "right", stance = "walk", tone = 1, s = 0.85 },
+]
+say = [
+  { by = "king", text = "See, I have prepared my dinner ... and *everything is ready*. Come to the wedding feast.", source = "condensed", at = [0.24, 0.23], w = 260 },
+]
+[panel.phone]
+cast = [
+  { x = 0.24, s = 0.85 },
+  { x = 0.66, x2 = 0.86, s = 0.8 },
+]
+say = [
+  { at = [0.42, 0.20], w = 280 },
+]
+
+[[panel]]
+ref = "Matthew 22:3-5"
+scene = "plain"
+sky = "day"
+caption = "The invited guests."
+caption_w = 160
+shows = "a servant calls after two invited men, who walk away with their backs to him"
+cast = [
+  { who = "man", id = "servant", name = "a servant", x = 0.18, face = "right", pose = "open", tone = 1, s = 0.82 },
+  { who = "man", id = "invited", name = "the invited guests", n = 2, x = 0.62, x2 = 0.84, face = "right", stance = "walk", tone = 3, s = 0.82 },
+]
+say = [
+  { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "they *paid no attention* and went off, one to his farm, another to his business", source = "esv", at = [0.5, 0.20], w = 240 },
+]
+
+[[panel]]
+ref = "Matthew 22:9-10"
+scene = "street"
+sky = "day"
+caption = "The people on the roads."
+caption_w = 190
+shows = "a servant calls a woman, a ragged man and a child on the road"
+cast = [
+  { who = "man", id = "servant", name = "a servant", x = 0.16, face = "right", pose = "open", tone = 1, s = 0.82 },
+  { who = "woman", id = "woman", x = 0.50, face = "left", pose = "stand", s = 0.82 },
+  { who = "lost_son", id = "ragged", name = "a ragged man", x = 0.70, face = "left", pose = "open", s = 0.82 },
+  { who = "child", id = "child", name = "a child", x = 0.86, face = "left", pose = "stand", s = 0.82 },
+]
+say = [
+  { by = "king", name = "The king", from = [0.5, -0.1], style = "text", text = "invite to the wedding feast *as many as you find*.", source = "esv", at = [0.5, 0.20], w = 230 },
+]
+
+[[panel]]
+ref = "Matthew 22:11-12"
+scene = "colonnade"
+sky = "dusk"
+caption = "The hall is full, “both bad and good”."
+caption_w = 300
+shows = "guests in white wedding garments stand in the hall; the king faces one man in his everyday clothes, whose head is bowed"
+cast = [
+  { who = "king", id = "king", name = "the king", x = 0.20, face = "right", pose = "open", s = 0.9 },
+  { who = "man", id = "without", name = "the man without a wedding garment", x = 0.52, face = "left", pose = "fold", tone = 0, bow = true, s = 0.9 },
+  { who = "robed", id = "guests", name = "the guests", n = 4, x = 0.68, x2 = 0.95, face = "left", s = 0.85 },
+]
+say = [
+  { by = "king", text = "Friend, how did you get in here *without a wedding garment*?", source = "esv", at = [0.21, 0.23], w = 240 },
+]
+[panel.phone]
+cast = [
+  { x = 0.18, s = 0.8 },
+  { x = 0.48, s = 0.8 },
+  { x = 0.66, x2 = 0.92, s = 0.66 },
+]
+say = [
+  { at = [0.40, 0.19], w = 270 },
+]
+
+[[panel]]
+ref = "Isaiah 61:10; Revelation 22:17"
+scene = "hills"
+sky = "dawn"
+aside = "This study reads the garment as the righteousness God gives in Christ."
+shows = "Jesus holds out a white robe to the ragged man from the road, who opens his hands"
+cast = [
+  { who = "jesus", x = 0.20, face = "right", pose = "offer", holds = "robe" },
+  { who = "lost_son", id = "ragged", name = "the ragged man", x = 0.48, face = "left", pose = "open" },
+]
+say = [
+  { by = "isaiah", name = "Isaiah", from = [0.5, -0.1], style = "text", text = "he has *clothed me with the garments of salvation*", source = "esv", at = [0.80, 0.18], w = 210 },
+  { by = "john", name = "Revelation", from = [0.5, -0.1], style = "text", text = "The Spirit and the Bride say, “*Come.*”", source = "esv", at = [0.80, 0.48], w = 200 },
+]
+[panel.phone]
+aside_w = 300
+cast = [
+  { x = 0.24, s = 0.85 },
+  { x = 0.72, s = 0.85 },
+]
+say = [
+  { at = [0.50, 0.17], w = 290 },
+  { at = [0.50, 0.34], w = 290 },
+]

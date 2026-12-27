@@ -386,7 +386,7 @@ respect my son'" (Matthew 21:37, ESV). Mark keeps the Father's heart in the line
 other, a beloved son" (Mark 12:6, ESV). The Greek is ἕνα εἶχεν, "one he had", the same verb as the
 merchant's "all that he had" (πάντα ὅσα εἶχεν, Matthew 13:46). The king of the wedding feast sent his
 servants, and "again he sent other servants", and then sent them to the roads to invite "as many as
-you find" (Matthew 22:4, 9, ESV). Over Jerusalem Jesus wept: "How often would I have gathered your
+you find" (Matthew 22:4, 9, ESV; [The King's Invitation](the-kings-invitation.md)). Over Jerusalem Jesus grieved: "How often would I have gathered your
 children together as a hen gathers her brood under her wings, and you were not willing!" (Matthew
 23:37, ESV).
 

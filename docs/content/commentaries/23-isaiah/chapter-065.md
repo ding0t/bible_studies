@@ -16,6 +16,7 @@ draft: false
 - [Heaven and Earth Will Pass Away](../../last-things/heaven-and-earth-will-pass-away.md) — 65:17
 - [How God Answers Prayer](../../christian-life/how-god-answers-prayer.md) — 65:17-24
 - [Know the Truth](../../christian-life/know-the-truth.md) — 65:16
+- [The King's Invitation: The Wedding Feast of Matthew 22](../../salvation/the-kings-invitation.md) — 65:9-15
 - [The Lord's Supper: Do This in Remembrance of Me](../../feasts/lords-supper.md) — 65:11
 - [The Thousand Years: What the Saints Do When Christ Reigns](../../last-things/the-thousand-years.md) — 65:17-25
 <!-- commentary-index:auto-end -->

@@ -37,6 +37,7 @@ draft: false
 - [The Bright Morning Star: How Scripture Uses 'Star'](../../jesus/the-bright-morning-star.md) — 24:29-30
 - [The Day Is Near](../../last-things/day-is-near.md) — 24:3-14
 - [The Image and the Kingdoms: Daniel 2 and 7 Through History](../../last-things/the-image-and-the-kingdoms.md) — 24:15
+- [The King's Invitation: The Wedding Feast of Matthew 22](../../salvation/the-kings-invitation.md) — 24:22-31
 - [The Nephilim: Sons of God and the Giants of Genesis](../../spiritual-beings/nephilim.md) — 24:37-39
 - [The Parables of the Olivet Discourse](../../last-things/olivet-discourse-parables.md) — 24:3
 - [The Rapture of the Church](../../last-things/rapture.md) — 24:36-44

@@ -23,6 +23,7 @@ draft: false
 - [Taken Before Judgment: Enoch, Noah, Lot and Elijah](../../last-things/taken-before-judgment.md) — 3:10
 - [The End of the Age](../../last-things/end-of-the-age.md) — 3:10
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 3:5
+- [The King's Invitation: The Wedding Feast of Matthew 22](../../salvation/the-kings-invitation.md) — 3:17-18
 - [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 3:12
 - [The Lord's Prayer: What Jesus Taught Us About How to Pray](../../christian-life/lords-prayer.md) — 3:10
 - [The New Jerusalem](../../last-things/new-jerusalem.md) — 3:12

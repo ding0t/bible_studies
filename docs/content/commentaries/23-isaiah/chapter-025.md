@@ -17,6 +17,7 @@ draft: false
 - [Bread of Life: The Feeding of the 5,000 and the 4,000](../../jesus/bread-of-life-feeding-the-multitudes.md) — 25:6-9
 - [Charting End Times](../../last-things/prophecy-chart.md) — 25:6
 - [The Bride of Christ](../../israel-and-church/bride-of-christ.md) — 25:6-8
+- [The King's Invitation: The Wedding Feast of Matthew 22](../../salvation/the-kings-invitation.md) — 25:6-9
 - [The Lord's Supper: Do This in Remembrance of Me](../../feasts/lords-supper.md) — 25:6-8
 - [The Trumpet Call of God](../../last-things/trumpet.md) — 25:8
 - [We Shall All Be Changed](../../last-things/we-shall-all-be-changed.md) — 25:8

@@ -19,6 +19,7 @@ draft: false
 - [Idolatry](../../sin/idolatry.md) — 12:15-21
 - [Justified](../../salvation/justified.md) — 12:14
 - [The Bride of Christ](../../israel-and-church/bride-of-christ.md) — 12:36-37
+- [The King's Invitation: The Wedding Feast of Matthew 22](../../salvation/the-kings-invitation.md) — 12:20
 - [The Mustard Seed and the Leaven: A Small Kingdom That Fills the Whole](../../last-things/the-mustard-seed-and-the-leaven.md) — 12:1
 - [The Parables of the Olivet Discourse](../../last-things/olivet-discourse-parables.md) — 12:35-48
 - [Unleavened Bread: A New Lump](../../feasts/unleavened-bread.md) — 12:1

@@ -24,6 +24,7 @@ draft: false
 - [The Bright Morning Star: How Scripture Uses 'Star'](../../jesus/the-bright-morning-star.md) — 3:8
 - [The Combined Timeline: One Line, Two Zones](../../chronology/combined-timeline.md) — 3:17
 - [The Donkey and Her Prophet: How God Turned a Hired Curse into a Star](../../biblical-figures/the-donkey-and-her-prophet.md) — 3:13-14
+- [The King's Invitation: The Wedding Feast of Matthew 22](../../salvation/the-kings-invitation.md) — 3:27
 - [They Were Given White Robes](../../last-things/they-were-given-white-robes.md) — 3:27
 - [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 3:13
 - [Verses Often Misquoted](../../scripture/verses-often-misquoted.md) — 3:13

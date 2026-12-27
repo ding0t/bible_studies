@@ -89,6 +89,14 @@ Grace, redemption, assurance, and what happens at death.
 
     [:octicons-arrow-right-24: Read](saved-as-through-fire.md)
 
+-   __The King's Invitation: The Wedding Feast of Matthew 22__
+
+    ---
+
+    Matthew 22:1-14: a king prepares his son's wedding, the invited refuse, the roads are emptied into the hall, and one man is found without a wedding garment. Who refused, what the burned city does and does not say about Israel, the echo of Zephaniah 1, what the garment is, and what 'many are called, but few are chosen' means: come when He calls, and come in the clothes He gives.
+
+    [:octicons-arrow-right-24: Read](the-kings-invitation.md)
+
 -   __The Labourers in the Vineyard: Is Your Eye Evil Because I Am Good?__
 
     ---

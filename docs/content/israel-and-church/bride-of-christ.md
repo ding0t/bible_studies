@@ -638,7 +638,7 @@ invited to the marriage supper of the Lamb" (Revelation 19:9, ESV): dispensation
 read those guests as a company distinct from the bride, with Old Testament and tribulation saints
 among them, while the *ESV Study Bible* reads the invited as believers who belong to the bride
 herself (note on Revelation 19:9-10). Revelation says which blessing they receive and never says which company
-they are.
+they are. Jesus' parable about invited guests is its own study, [The King's Invitation](../salvation/the-kings-invitation.md).
 
 ### Where the thousand years falls
 

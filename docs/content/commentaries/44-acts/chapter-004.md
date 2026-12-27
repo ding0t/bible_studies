@@ -18,6 +18,7 @@ draft: false
 - [Justified](../../salvation/justified.md) — 4:11
 - [Known Before, Seen After: Which Prophecies of Christ Were Understood, and When](../../jesus/known-before-seen-after.md) — 4:27-28
 - [Prayer: Communion with God](../../christian-life/prayer-as-communion.md) — 4:24-31
+- [The King's Invitation: The Wedding Feast of Matthew 22](../../salvation/the-kings-invitation.md) — 4:4
 - [The Names of Jesus](../../jesus/names-of-jesus.md) — 4:11-12
 - [The Thousand Years: What the Saints Do When Christ Reigns](../../last-things/the-thousand-years.md) — 4:25-27
 - [The Way](../../jesus/the-way.md) — 4:12
