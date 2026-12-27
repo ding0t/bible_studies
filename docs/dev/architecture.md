@@ -32,6 +32,13 @@ short. `AGENTS.md` keeps the rules that break things if forgotten.
   `chronology.test.js` checks against the dates. It also fails on an event citing Scripture that no
   entry dates. Add the entry with the event. A known disagreement is a `tension`, reported rather
   than failed.
+- **The undated future has one list and two axes.** `future_sequence.events` in `chronology.json`
+  drives the measured views (`#week70`, `#millennium`) and the step-by-step view (`#last-days`,
+  `LastDays.jsx`). An event with an `at` sits on the measured axis; one without has only a place in
+  the order. `scenes` lists the seven stages and the events each holds, and `chronology.test.js`
+  checks that every `study_ref`, `also` link and thread link opens a published page at a real
+  heading, so renaming a heading a stage points to fails the tests. Pictures come from
+  `utils/lib/last_days_art.py` and `docs/data/chart-vignettes.toml`.
 - **The site is served from `the-way.lewy.au` at its root** — a Cloudflare Workers Custom Domain,
   not `github.io/bible_studies` (stale and orphaned since the September 2026 migration; no longer
   built, no longer the custom domain, no longer even resolving there). Site-absolute URLs therefore

@@ -7,7 +7,7 @@ draft: false
 hide:
   - toc
 date_created: 2026-08-24
-date_modified: 2026-10-26
+date_modified: 2026-12-27
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -58,9 +58,24 @@ the years Jesus was on earth) or type any range of years, and the list under the
 day by day and hour by hour: Passion Week, Thursday night's betrayal and trials, the crucifixion
 from the third hour to the ninth, the three days and nights, the resurrection morning, and the
 fifty days to Pentecost, each set against the Hebrew day and the appointed feast it fell on. The address bar keeps
-the period (for example `/timeline/#christ`), so a view can be shared. Two further periods,
-Daniel's seventieth week and the millennium, are drawn on their own undated axis: Scripture gives
-their lengths and their order, and keeps their start hidden.
+the period (for example `/timeline/#christ`), so a view can be shared.
+
+### The last days, step by step
+
+[**The last days**](/timeline/#last-days) walks from the church age to the eighth day in seven
+stages: the Lord catching up His own, the seven years, His return, the thousand years, the great
+white throne, and the new creation. Each step has a picture, its verse, how certain its placing is,
+and links to the studies that treat it. Go through with Next and Back or the arrow keys, press Play
+to let it run, or select any point on the map.
+
+Four lines cross the map, with heaven above, the earth in the middle and the pit beneath: the Bride,
+Israel, the nations and the dragon. Follow one to read its whole story in a row. The Bride's runs
+[from betrothed to home](/timeline/#last-days&follow=church). **Copy link** shares the step you are
+on, so a group can open the same one.
+
+Two further periods, [Daniel's seventieth week](/timeline/#week70) and [the
+millennium](/timeline/#millennium), draw the same events to scale on an undated axis. Scripture
+gives their lengths and their order, and keeps their start hidden (Mark 13:32).
 
 ### People and the family tree
 

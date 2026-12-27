@@ -222,6 +222,7 @@ export function propheticOutline({ topic }) {
           certainty: e.certainty,
           note: e.note,
           study: e.study_ref ? studyLink(e.study_ref) : undefined,
+          also: e.also?.map((l) => studyLink(l.ref)),
         })),
     },
     daniels_kingdoms: CHRONOLOGY.kingdoms

@@ -1720,7 +1720,282 @@
     }
   ],
   "future_sequence": {
-    "note": "UNDATED. Scripture gives the lengths (Daniel 9:27; Revelation 11-13; Daniel 12:11-12; Revelation 20) and withholds the start (Mark 13:32; Acts 1:7), so the axis counts years of 360 days from the covenant of Daniel 9:27 and carries no Gregorian or Anno Mundi date. The order follows this site's studies: The Rapture of the Church (the sequence diagram), Immediately After, Two Witnesses, The Trumpet Call of God and The Restrainer. certainty: 'stated' = the text gives it; 'site-reading' = this site's pretribulational, dispensational reading; 'contested' = where it falls is not stated and readings differ.",
+    "note": "UNDATED. Scripture gives the lengths (Daniel 9:27; Revelation 11-13; Daniel 12:11-12; Revelation 20) and withholds the start (Mark 13:32; Acts 1:7), so the axis counts years of 360 days from the covenant of Daniel 9:27 and carries no Gregorian or Anno Mundi date. The order follows this site's studies: The Rapture of the Church (the sequence diagram), Immediately After, Two Witnesses, The Trumpet Call of God and The Restrainer. certainty: 'stated' = the text gives it; 'site-reading' = this site's pretribulational, dispensational reading; 'contested' = where it falls is not stated and readings differ. An event with no 'at' has a place in the order and no measured place on the axis, so only the step-by-step view (scenes, #last-days) shows it. scenes: the seven stages of that view, each listing its events in order; threads follow the church, Israel and the nations (1 Corinthians 10:32), and the dragon, through all seven; an event sits on the thread of its track unless `thread` names another. `picture` names the plate to show when it is not the event's own id.",
+    "scenes": [
+      {
+        "id": "church_age",
+        "label": "The church age",
+        "length": "Until He comes; the day is hidden",
+        "refs": "Mark 13:32",
+        "summary": "You are here. Christ is gathering a people from every nation and making them ready.",
+        "events": [
+          "betrothed"
+        ],
+        "threads": {
+          "church": {
+            "title": "Betrothed",
+            "text": "Bought, promised to one husband, and being made ready.",
+            "refs": "2 Corinthians 11:2",
+            "study_ref": "israel-and-church/bride-of-christ#2-betrothed-already-yours"
+          },
+          "israel": {
+            "title": "Hardened in part",
+            "text": "A partial hardening, until the fullness of the Gentiles comes in.",
+            "refs": "Romans 11:25",
+            "study_ref": "israel-and-church/israel-and-the-church#what-romans-11-says-is-still-ahead-for-israel"
+          },
+          "nations": {
+            "title": "Hearing the gospel",
+            "text": "The gospel is going out to all nations, and Gentiles are grafted in.",
+            "refs": "Matthew 28:19; Romans 11:17",
+            "study_ref": "israel-and-church/israel-and-the-church#the-olive-tree-of-romans-11"
+          },
+          "dragon": {
+            "title": "Prowling, accusing",
+            "text": "He accuses the brothers before God, and prowls like a roaring lion.",
+            "refs": "Revelation 12:10; 1 Peter 5:8",
+            "study_ref": "last-things/tribulation"
+          }
+        }
+      },
+      {
+        "id": "caught_up",
+        "label": "Caught up",
+        "length": "No interval given",
+        "refs": "1 Thessalonians 4:13-18",
+        "summary": "The Lord comes for His own, the dead in Christ first and then the living, and they are with Him from then on.",
+        "events": [
+          "rapture",
+          "bema"
+        ],
+        "threads": {
+          "church": {
+            "title": "Fetched",
+            "text": "He takes her to Himself, that where He is she may be also.",
+            "refs": "John 14:3",
+            "study_ref": "israel-and-church/bride-of-christ#6-fetched-still-ahead"
+          },
+          "israel": {
+            "title": "One week left",
+            "text": "The last of Daniel's seventy weeks is decreed for his people and his city.",
+            "refs": "Daniel 9:24, 27",
+            "study_ref": "last-things/tribulation"
+          },
+          "nations": {
+            "title": "A restraint removed",
+            "text": "He who restrains is out of the way, and the lawless one is revealed.",
+            "refs": "2 Thessalonians 2:7-8",
+            "study_ref": "last-things/the-restrainer"
+          },
+          "dragon": {
+            "title": "Held back for now",
+            "text": "The mystery of lawlessness is at work, and is restrained until the time.",
+            "refs": "2 Thessalonians 2:6-7",
+            "study_ref": "last-things/the-restrainer"
+          }
+        }
+      },
+      {
+        "id": "seven_years",
+        "label": "Seven years",
+        "length": "2 × 1,260 days",
+        "refs": "Daniel 9:27; Revelation 11-13",
+        "summary": "On earth, seals, trumpets and bowls. In heaven, the marriage of the Lamb is announced as the week closes.",
+        "events": [
+          "covenant",
+          "two_witnesses",
+          "judgments",
+          "abomination",
+          "great_tribulation",
+          "marriage_of_lamb",
+          "marriage_supper"
+        ],
+        "more": "week70",
+        "threads": {
+          "church": {
+            "title": "Married",
+            "text": "The marriage of the Lamb has come, and she is clothed in fine linen.",
+            "refs": "Revelation 19:7-8",
+            "study_ref": "israel-and-church/bride-of-christ#7-married-and-feasting-still-ahead"
+          },
+          "israel": {
+            "title": "Refined",
+            "text": "A time of distress for Jacob, 'yet he shall be saved out of it.'",
+            "refs": "Jeremiah 30:7",
+            "study_ref": "israel-and-church/israels-regathering-and-refining#a-time-of-distress-for-jacob"
+          },
+          "nations": {
+            "title": "Judged, and called",
+            "text": "Judgments fall, and a multitude from every nation comes out in white robes.",
+            "refs": "Revelation 7:9-14",
+            "study_ref": "last-things/they-were-given-white-robes"
+          },
+          "dragon": {
+            "title": "Thrown down to earth",
+            "text": "Cast out of heaven, in great wrath, because he knows his time is short.",
+            "refs": "Revelation 12:9, 12",
+            "study_ref": "last-things/tribulation"
+          }
+        }
+      },
+      {
+        "id": "the_return",
+        "label": "The King returns",
+        "length": "Then 30 and 45 days more",
+        "refs": "Revelation 19:11-21; Daniel 12:11-12",
+        "summary": "Heaven opens, and He comes with the armies of heaven. Israel looks on Him, and the nations stand before Him.",
+        "events": [
+          "second_coming",
+          "look_pierced",
+          "israel_restored",
+          "nations_judged",
+          "days_1290",
+          "days_1335"
+        ],
+        "threads": {
+          "church": {
+            "title": "Coming with Him",
+            "text": "She appears with Him in glory.",
+            "refs": "Colossians 3:4",
+            "study_ref": "last-things/immediately-after"
+          },
+          "israel": {
+            "title": "My Husband",
+            "text": "She looks on the one she pierced, and is brought home.",
+            "refs": "Zechariah 12:10; Hosea 2:16",
+            "study_ref": "israel-and-church/wife-of-the-lamb#the-name-she-calls-him-hosea-216"
+          },
+          "nations": {
+            "title": "Before His throne",
+            "text": "The King separates the sheep from the goats.",
+            "refs": "Matthew 25:31-32",
+            "study_ref": "last-things/olivet-discourse-parables#the-sheep-and-the-goats-2531-46"
+          },
+          "dragon": {
+            "title": "His armies fall",
+            "text": "The beast and the false prophet are thrown into the lake of fire.",
+            "refs": "Revelation 19:19-20",
+            "study_ref": "last-things/the-thousand-years#after-the-rider-on-the-white-horse"
+          }
+        }
+      },
+      {
+        "id": "thousand_years",
+        "label": "The thousand years",
+        "length": "1,000 years",
+        "refs": "Revelation 20:1-6",
+        "summary": "Christ reigns on the earth from Zion, with Satan shut away and the nations taught.",
+        "events": [
+          "satan_bound",
+          "first_resurrection",
+          "millennium",
+          "kingdom_temple",
+          "nations_booths"
+        ],
+        "threads": {
+          "church": {
+            "title": "Reigning with Him",
+            "text": "A wife shares her Husband's kingdom, as priests of God and of Christ.",
+            "refs": "Revelation 20:6",
+            "study_ref": "israel-and-church/wife-of-the-lamb#reigning-with-him"
+          },
+          "israel": {
+            "title": "Home, with the glory",
+            "text": "The LORD dwells in the midst of the people of Israel.",
+            "refs": "Ezekiel 43:7",
+            "study_ref": "last-things/ezekiels-temple"
+          },
+          "nations": {
+            "title": "Taught at Zion",
+            "text": "They go up year after year to worship the King.",
+            "refs": "Zechariah 14:16",
+            "study_ref": "last-things/the-thousand-years#the-nations-keep-booths"
+          },
+          "dragon": {
+            "title": "Bound in the pit",
+            "text": "Shut and sealed, so that he might not deceive the nations any longer.",
+            "refs": "Revelation 20:1-3",
+            "study_ref": "last-things/the-thousand-years#the-dragon-bound"
+          }
+        }
+      },
+      {
+        "id": "last_judgment",
+        "label": "The great white throne",
+        "length": "'A little while', unmeasured",
+        "refs": "Revelation 20:7-15",
+        "summary": "One last rebellion, one last judgment, and death itself is destroyed.",
+        "events": [
+          "satan_released",
+          "great_white_throne",
+          "kingdom_delivered"
+        ],
+        "threads": {
+          "church": {
+            "title": "Beyond the second death",
+            "text": "Over her the second death has no power.",
+            "refs": "Revelation 20:6",
+            "study_ref": "last-things/judgment-seat-of-christ#two-judgments"
+          },
+          "israel": {
+            "title": "The beloved city kept",
+            "text": "Surrounded, and defended by fire from heaven.",
+            "refs": "Revelation 20:9",
+            "study_ref": "last-things/new-jerusalem#the-beloved-city"
+          },
+          "nations": {
+            "title": "Deceived, and judged",
+            "text": "Many follow Satan at his release, and the dead are judged by what they had done.",
+            "refs": "Revelation 20:8, 12",
+            "study_ref": "last-things/the-thousand-years#the-release-and-the-last-rebellion"
+          },
+          "dragon": {
+            "title": "Released, and ended",
+            "text": "He deceives once more, and is thrown into the lake of fire for good.",
+            "refs": "Revelation 20:7-10",
+            "study_ref": "last-things/the-thousand-years#the-release-and-the-last-rebellion"
+          }
+        }
+      },
+      {
+        "id": "the_eighth_day",
+        "label": "The eighth day",
+        "length": "No end",
+        "refs": "Revelation 21-22",
+        "summary": "A new heaven and a new earth, and God living with His people for good.",
+        "events": [
+          "new_creation",
+          "new_jerusalem",
+          "eighth_day"
+        ],
+        "threads": {
+          "church": {
+            "title": "Home",
+            "text": "The Bride, the wife of the Lamb: God's house is among His people.",
+            "refs": "Revelation 21:3, 9",
+            "study_ref": "israel-and-church/bride-of-christ#8-homed-still-ahead"
+          },
+          "israel": {
+            "title": "Named on the gates",
+            "text": "The twelve tribes are written on the gates of the city.",
+            "refs": "Revelation 21:12",
+            "study_ref": "israel-and-church/wife-of-the-lamb#one-city-and-every-people-in-it"
+          },
+          "nations": {
+            "title": "Walking in the light",
+            "text": "The kings of the earth bring their glory into it.",
+            "refs": "Revelation 21:24",
+            "study_ref": "last-things/new-jerusalem#the-nations"
+          },
+          "dragon": {
+            "title": "Gone",
+            "text": "Nothing accursed is there, and nothing unclean ever enters.",
+            "refs": "Revelation 21:27; 22:3",
+            "study_ref": "last-things/new-jerusalem#light-open-gates-and-nothing-unclean"
+          }
+        }
+      }
+    ],
     "events": [
       {
         "id": "rapture",
@@ -1730,7 +2005,22 @@
         "refs": "1 Thessalonians 4:16-17; 1 Corinthians 15:51-53",
         "certainty": "site-reading",
         "study_ref": "last-things/rapture",
-        "note": "Before the week begins, on this site's pretribulational reading. Scripture gives no interval between the rapture and the covenant, so its place on this axis is schematic."
+        "note": "Before the week begins, on this site's pretribulational reading. Scripture gives no interval between the rapture and the covenant, so its place on this axis is schematic.",
+        "study_label": "The Rapture of the Church",
+        "also": [
+          {
+            "ref": "israel-and-church/bride-of-christ#6-fetched-still-ahead",
+            "label": "The Bride of Christ: fetched"
+          },
+          {
+            "ref": "last-things/trumpet",
+            "label": "The Trumpet Call of God"
+          }
+        ],
+        "verse": {
+          "ref": "1 Thessalonians 4:17",
+          "text": "Then we who are alive, who are left, will be caught up together with them in the clouds to meet the Lord in the air, and so we will always be with the Lord."
+        }
       },
       {
         "id": "bema",
@@ -1740,8 +2030,20 @@
         "label": "The Bema: believers' works assessed",
         "refs": "2 Corinthians 5:10; 1 Corinthians 3:11-15",
         "certainty": "site-reading",
-        "study_ref": "last-things/rapture",
-        "note": "In heaven while the week runs on earth (the parallel track in The Rapture of the Church)."
+        "study_ref": "last-things/judgment-seat-of-christ#the-judgment-seat",
+        "note": "The believer's works are weighed and rewarded (1 Corinthians 3:11-15). In heaven while the week runs on earth, on this site's reading; the text gives the judgment and leaves its day unnamed.",
+        "study_label": "The Judgment Seat of Christ",
+        "also": [
+          {
+            "ref": "last-things/judgment-seat-of-christ#two-judgments",
+            "label": "Two judgments, side by side"
+          }
+        ],
+        "verse": {
+          "ref": "2 Corinthians 5:10",
+          "text": "For we must all appear before the judgment seat of Christ, so that each one may receive what is due for what he has done in the body, whether good or evil."
+        },
+        "picture": "bema_seat"
       },
       {
         "id": "marriage_of_lamb",
@@ -1750,8 +2052,23 @@
         "label": "The marriage of the Lamb",
         "refs": "Revelation 19:7-9",
         "certainty": "stated",
-        "study_ref": "last-things/rapture",
-        "note": "Announced in Revelation 19:7-9, immediately before the rider on the white horse (19:11)."
+        "study_ref": "israel-and-church/bride-of-christ#7-married-and-feasting-still-ahead",
+        "note": "A great multitude in heaven announces it (Revelation 19:6-8), immediately before heaven opens for the rider on the white horse (Revelation 19:11). Her fine linen is granted to her.",
+        "study_label": "The Bride of Christ: married, and feasting",
+        "also": [
+          {
+            "ref": "israel-and-church/wife-of-the-lamb#bride-then-wife",
+            "label": "The Wife of the Lamb: bride, then wife"
+          },
+          {
+            "ref": "last-things/the-harlot-and-the-bride",
+            "label": "The Harlot and the Bride"
+          }
+        ],
+        "verse": {
+          "ref": "Revelation 19:7",
+          "text": "Let us rejoice and exult and give him the glory, for the marriage of the Lamb has come, and his Bride has made herself ready …"
+        }
       },
       {
         "id": "covenant",
@@ -1761,7 +2078,18 @@
         "refs": "Daniel 9:27",
         "certainty": "stated",
         "study_ref": "last-things/immediately-after",
-        "note": "'He shall make a strong covenant with many for one week' -- seven years of 360 days. This is day 0 of the axis."
+        "note": "One week is seven years of 360 days. This is day 0 of the axis.",
+        "study_label": "Immediately After",
+        "also": [
+          {
+            "ref": "last-things/tribulation",
+            "label": "The Tribulation"
+          }
+        ],
+        "verse": {
+          "ref": "Daniel 9:27",
+          "text": "And he shall make a strong covenant with many for one week, and for half of the week he shall put an end to sacrifice and offering."
+        }
       },
       {
         "id": "judgments",
@@ -1771,8 +2099,20 @@
         "label": "Seals, trumpets and bowls",
         "refs": "Revelation 6; 8-9; 11:15-19; 16",
         "certainty": "contested",
-        "study_ref": "last-things/trumpet",
-        "note": "Revelation gives the order of the three cycles; where each falls within the seven years is not stated, and readings differ. Shown across the whole week for that reason."
+        "study_ref": "last-things/tribulation",
+        "note": "Revelation gives the order of the three cycles; where each falls within the seven years is not stated, and readings differ. Shown across the whole week for that reason.",
+        "study_label": "The Tribulation",
+        "also": [
+          {
+            "ref": "last-things/trumpet",
+            "label": "The Trumpet Call of God"
+          }
+        ],
+        "verse": {
+          "ref": "Revelation 6:1",
+          "text": "Now I watched when the Lamb opened one of the seven seals, and I heard one of the four living creatures say with a voice like thunder, “Come!”"
+        },
+        "picture": "seals_1_4"
       },
       {
         "id": "two_witnesses",
@@ -1783,7 +2123,12 @@
         "refs": "Revelation 11:3-13",
         "certainty": "contested",
         "study_ref": "last-things/two-witnesses",
-        "note": "1,260 days, in either the first or the second half of the week. Scripture does not say which, and both are held."
+        "note": "1,260 days, in either the first or the second half of the week. Scripture does not say which, and both are held.",
+        "study_label": "Two Witnesses",
+        "verse": {
+          "ref": "Revelation 11:3",
+          "text": "And I will grant authority to my two witnesses, and they will prophesy for 1,260 days, clothed in sackcloth."
+        }
       },
       {
         "id": "abomination",
@@ -1793,7 +2138,18 @@
         "refs": "Daniel 9:27; Matthew 24:15; 2 Thessalonians 2:4",
         "certainty": "stated",
         "study_ref": "last-things/the-restrainer",
-        "note": "'For half of the week he shall put an end to sacrifice and offering' (Daniel 9:27). Day 1,260."
+        "note": "'For half of the week he shall put an end to sacrifice and offering' (Daniel 9:27). Day 1,260.",
+        "study_label": "The Restrainer",
+        "also": [
+          {
+            "ref": "last-things/olivet-discourse",
+            "label": "The Olivet Discourse"
+          }
+        ],
+        "verse": {
+          "ref": "Matthew 24:15",
+          "text": "So when you see the abomination of desolation spoken of by the prophet Daniel, standing in the holy place (let the reader understand) …"
+        }
       },
       {
         "id": "great_tribulation",
@@ -1804,7 +2160,19 @@
         "refs": "Matthew 24:21-22; Revelation 13:5; 11:2; 12:6, 14",
         "certainty": "site-reading",
         "study_ref": "last-things/immediately-after",
-        "note": "42 months = 1,260 days = 'a time, and times, and half a time', read as the second half of the week."
+        "note": "42 months = 1,260 days = 'a time, and times, and half a time', read as the second half of the week.",
+        "study_label": "Immediately After",
+        "also": [
+          {
+            "ref": "last-things/tribulation",
+            "label": "The Tribulation"
+          }
+        ],
+        "verse": {
+          "ref": "Matthew 24:21",
+          "text": "For then there will be great tribulation, such as has not been from the beginning of the world until now, no, and never will be."
+        },
+        "picture": "beast_mark"
       },
       {
         "id": "second_coming",
@@ -1814,7 +2182,18 @@
         "refs": "Matthew 24:29-31; Revelation 19:11-16",
         "certainty": "stated",
         "study_ref": "last-things/immediately-after",
-        "note": "'Immediately after the tribulation of those days' (Matthew 24:29). The Church returns with Him (Revelation 19:14; Colossians 3:4). Armageddon and the beast's end follow (Revelation 16:16; 19:19-20)."
+        "note": "'Immediately after the tribulation of those days' (Matthew 24:29). The Church returns with Him (Revelation 19:14; Colossians 3:4). Armageddon and the beast's end follow (Revelation 16:16; 19:19-20).",
+        "study_label": "Immediately After",
+        "also": [
+          {
+            "ref": "last-things/the-thousand-years#after-the-rider-on-the-white-horse",
+            "label": "The Thousand Years: after the rider on the white horse"
+          }
+        ],
+        "verse": {
+          "ref": "Revelation 19:11",
+          "text": "Then I saw heaven opened, and behold, a white horse! The one sitting on it is called Faithful and True, and in righteousness he judges and makes war."
+        }
       },
       {
         "id": "days_1290",
@@ -1823,8 +2202,19 @@
         "label": "1,290 days from the abomination",
         "refs": "Daniel 12:11",
         "certainty": "contested",
-        "study_ref": "last-things/olivet-discourse",
-        "note": "Thirty days past the week's end. What the extra thirty days mark is not stated; readings include the cleansing of the temple and the judgment of the nations."
+        "study_ref": "last-things/the-thousand-years#the-days-after-the-1260",
+        "note": "Thirty days past the week's end. What the extra thirty days mark is not stated; readings include the cleansing of the temple and the judgment of the nations.",
+        "study_label": "The Thousand Years: the days after the 1,260",
+        "also": [
+          {
+            "ref": "last-things/tribulation#one-span-counted-three-ways",
+            "label": "The Tribulation: one span, counted three ways"
+          }
+        ],
+        "verse": {
+          "ref": "Daniel 12:11",
+          "text": "And from the time that the regular burnt offering is taken away and the abomination that makes desolate is set up, there shall be 1,290 days."
+        }
       },
       {
         "id": "days_1335",
@@ -1833,8 +2223,19 @@
         "label": "1,335 days: \"Blessed is he who waits\"",
         "refs": "Daniel 12:12",
         "certainty": "contested",
-        "study_ref": "last-things/olivet-discourse",
-        "note": "Seventy-five days past the week's end; its content is not stated."
+        "study_ref": "last-things/the-thousand-years#the-days-after-the-1260",
+        "note": "Seventy-five days past the week's end; its content is not stated.",
+        "study_label": "The Thousand Years: the days after the 1,260",
+        "also": [
+          {
+            "ref": "last-things/tribulation#one-span-counted-three-ways",
+            "label": "The Tribulation: one span, counted three ways"
+          }
+        ],
+        "verse": {
+          "ref": "Daniel 12:12",
+          "text": "Blessed is he who waits and arrives at the 1,335 days."
+        }
       },
       {
         "id": "millennium",
@@ -1845,7 +2246,22 @@
         "refs": "Revelation 20:1-6",
         "certainty": "stated",
         "study_ref": "last-things/the-thousand-years",
-        "note": "'A thousand years', named six times in Revelation 20:2-7."
+        "note": "'A thousand years', named six times in Revelation 20:2-7.",
+        "study_label": "The Thousand Years",
+        "also": [
+          {
+            "ref": "israel-and-church/wife-of-the-lamb#reigning-with-him",
+            "label": "The Wife of the Lamb: reigning with Him"
+          },
+          {
+            "ref": "last-things/the-thousand-years#what-the-saints-do",
+            "label": "What the saints do"
+          }
+        ],
+        "verse": {
+          "ref": "Revelation 20:6",
+          "text": "Blessed and holy is the one who shares in the first resurrection! Over such the second death has no power, but they will be priests of God and of Christ, and they will reign with him for a thousand years."
+        }
       },
       {
         "id": "satan_released",
@@ -1854,8 +2270,20 @@
         "label": "Satan released for a little while",
         "refs": "Revelation 20:3, 7-10",
         "certainty": "stated",
-        "study_ref": "last-things/the-thousand-years",
-        "note": "After the thousand years; the length of 'a little while' is not given."
+        "study_ref": "last-things/the-thousand-years#the-release-and-the-last-rebellion",
+        "note": "After the thousand years Satan deceives the nations once more, Gog and Magog; fire falls, and he is thrown into the lake of fire (Revelation 20:7-10). The length of 'a little while' is not given.",
+        "study_label": "The Thousand Years: the release and the last rebellion",
+        "also": [
+          {
+            "ref": "last-things/new-heaven-and-new-earth#after-the-thousand-years",
+            "label": "A New Heaven and a New Earth: after the thousand years"
+          }
+        ],
+        "verse": {
+          "ref": "Revelation 20:9",
+          "text": "And they marched up over the broad plain of the earth and surrounded the camp of the saints and the beloved city, but fire came down from heaven and consumed them …"
+        },
+        "thread": "dragon"
       },
       {
         "id": "great_white_throne",
@@ -1864,8 +2292,23 @@
         "label": "The Great White Throne",
         "refs": "Revelation 20:11-15",
         "certainty": "stated",
-        "study_ref": "last-things/rapture",
-        "note": "The dead judged by what they had done."
+        "study_ref": "last-things/judgment-seat-of-christ#the-great-white-throne",
+        "note": "The dead are judged by what they had done, and Death and Hades are thrown into the lake of fire (Revelation 20:12-14). This site places the fire of 2 Peter 3:10-12 here.",
+        "study_label": "The Judgment Seat of Christ: the great white throne",
+        "also": [
+          {
+            "ref": "last-things/new-heaven-and-new-earth#the-last-page-of-the-old-creation",
+            "label": "The last page of the old creation"
+          },
+          {
+            "ref": "last-things/new-heaven-and-new-earth#where-peters-fire-falls",
+            "label": "Where Peter's fire falls"
+          }
+        ],
+        "verse": {
+          "ref": "Revelation 20:11",
+          "text": "Then I saw a great white throne and him who was seated on it. From his presence earth and sky fled away, and no place was found for them."
+        }
       },
       {
         "id": "new_creation",
@@ -1874,8 +2317,23 @@
         "label": "New heaven and new earth",
         "refs": "Revelation 21:1-4",
         "certainty": "stated",
-        "study_ref": "last-things/rapture",
-        "note": "God dwells with His people; the eternal state."
+        "study_ref": "last-things/new-heaven-and-new-earth",
+        "note": "The first heaven and earth have passed away, and God lives with His people. Death, mourning, crying and pain are gone (Revelation 21:1-4).",
+        "study_label": "A New Heaven and a New Earth",
+        "also": [
+          {
+            "ref": "last-things/new-heaven-and-new-earth#god-pitches-his-tent",
+            "label": "God pitches His tent"
+          },
+          {
+            "ref": "israel-and-church/bride-of-christ#8-homed-still-ahead",
+            "label": "The Bride of Christ: homed"
+          }
+        ],
+        "verse": {
+          "ref": "Revelation 21:3",
+          "text": "Behold, the dwelling place of God is with man. He will dwell with them, and they will be his people, and God himself will be with them as their God."
+        }
       },
       {
         "id": "lamb_scroll",
@@ -1896,7 +2354,7 @@
         "refs": "Revelation 6:9-11",
         "certainty": "contested",
         "study_ref": "last-things/tribulation",
-        "note": "The fifth seal: told to rest 'a little longer, until the number of their fellow servants and their brothers should be complete' (6:11). Placed by its order in Revelation; the text does not date it.",
+        "note": "The fifth seal: told to rest 'a little longer, until the number of their fellow servants and their brothers should be complete' (Revelation 6:11). Placed by its order in Revelation; the text does not date it.",
         "detail": true
       },
       {
@@ -1907,7 +2365,7 @@
         "refs": "Revelation 12:7-12",
         "certainty": "contested",
         "study_ref": "last-things/tribulation",
-        "note": "The dragon and his angels are thrown to the earth, and 'woe to you, O earth' follows because 'he knows that his time is short' (12:12). Placed by its order in Revelation; the text does not date it.",
+        "note": "The dragon and his angels are thrown to the earth, and 'woe to you, O earth' follows because 'he knows that his time is short' (Revelation 12:12). Placed by its order in Revelation; the text does not date it.",
         "detail": true
       },
       {
@@ -1918,7 +2376,7 @@
         "refs": "Revelation 7:9-17",
         "certainty": "contested",
         "study_ref": "last-things/tribulation",
-        "note": "John sees them in chapter 7, but the elder calls them the ones coming out of the great tribulation, a present participle (7:14): a company still arriving out of the second half. Drawn where they arrive.",
+        "note": "John sees them in chapter 7, but the elder calls them the ones coming out of the great tribulation, a present participle (Revelation 7:14): a company still arriving out of the second half. Drawn where they arrive.",
         "detail": true
       },
       {
@@ -1953,7 +2411,7 @@
         "refs": "Revelation 8:7-9:21",
         "certainty": "contested",
         "study_ref": "last-things/tribulation",
-        "note": "The first half closes with the verdict on the survivors: they 'did not repent' (9:20-21). Placed by its order in Revelation; the text does not date it.",
+        "note": "The first half closes with the verdict on the survivors: they 'did not repent' (Revelation 9:20-21). Placed by its order in Revelation; the text does not date it.",
         "detail": true
       },
       {
@@ -1976,7 +2434,7 @@
         "refs": "Revelation 15:1; 16:1-21",
         "certainty": "contested",
         "study_ref": "last-things/tribulation",
-        "note": "Seven angels with the last plagues, the sea dead and the rivers blood, until 'It is done!' (16:17). Placed by its order in Revelation; the text does not date it.",
+        "note": "Seven angels with the last plagues, the sea dead and the rivers blood, until 'It is done!' (Revelation 16:17). Placed by its order in Revelation; the text does not date it.",
         "detail": true
       },
       {
@@ -1998,7 +2456,7 @@
         "refs": "Revelation 16:12-16",
         "certainty": "contested",
         "study_ref": "last-things/tribulation",
-        "note": "The Euphrates is dried up to prepare the way for the kings of the east, and the kings of the whole world are gathered for the great day (16:12-16). Placed by its order in Revelation; the text does not date it.",
+        "note": "The Euphrates is dried up to prepare the way for the kings of the east, and the kings of the whole world are gathered for the great day (Revelation 16:12-16). Placed by its order in Revelation; the text does not date it.",
         "detail": true
       },
       {
@@ -2009,7 +2467,7 @@
         "refs": "Revelation 7:3-8",
         "certainty": "contested",
         "study_ref": "last-things/tribulation",
-        "note": "An angel halts the four winds 'until we have sealed the servants of our God on their foreheads' (7:3): twelve thousand from each tribe named. Placed by its order in Revelation; the text does not date it.",
+        "note": "An angel halts the four winds 'until we have sealed the servants of our God on their foreheads' (Revelation 7:3): twelve thousand from each tribe named. Placed by its order in Revelation; the text does not date it.",
         "detail": true
       },
       {
@@ -2032,7 +2490,7 @@
         "refs": "Revelation 12:6, 14; Matthew 24:16",
         "certainty": "stated",
         "study_ref": "last-things/tribulation",
-        "note": "'The woman fled into the wilderness, where she has a place prepared by God' for 1,260 days, 'a time, and times, and half a time' (12:6, 14). Jesus told those in Judea to flee to the mountains at the abomination (Matthew 24:15-16).",
+        "note": "'The woman fled into the wilderness, where she has a place prepared by God' for 1,260 days, 'a time, and times, and half a time' (Revelation 12:6, 14). Jesus told those in Judea to flee to the mountains at the abomination (Matthew 24:15-16).",
         "detail": true
       },
       {
@@ -2053,9 +2511,281 @@
         "label": "They look on Him whom they have pierced",
         "refs": "Zechariah 12:10; Revelation 1:7",
         "certainty": "stated",
-        "study_ref": "last-things/tribulation",
-        "note": "'I will pour out on the house of David... a spirit of grace and pleas for mercy, so that, when they look on me, on him whom they have pierced, they shall mourn' (Zechariah 12:10).",
-        "detail": true
+        "study_ref": "israel-and-church/israels-regathering-and-refining#the-one-they-pierced",
+        "note": "The LORD speaks, and He is the one pierced. John writes 'every eye will see him, even those who pierced him' (Revelation 1:7).",
+        "detail": true,
+        "study_label": "Israel's Regathering and Refining: the one they pierced",
+        "also": [
+          {
+            "ref": "last-things/tribulation",
+            "label": "The Tribulation"
+          }
+        ],
+        "verse": {
+          "ref": "Zechariah 12:10",
+          "text": "And I will pour out on the house of David and the inhabitants of Jerusalem a spirit of grace and pleas for mercy, so that, when they look on me, on him whom they have pierced, they shall mourn for him, as one mourns for an only child, and weep bitterly over him, as one weeps over a firstborn."
+        }
+      },
+      {
+        "id": "betrothed",
+        "track": "church",
+        "label": "The Bride betrothed, and being made ready",
+        "refs": "2 Corinthians 11:2; Ephesians 5:25-27",
+        "certainty": "stated",
+        "study_ref": "israel-and-church/bride-of-christ#2-betrothed-already-yours",
+        "note": "The price is paid and the promise is binding. Christ is preparing a place (John 14:2-3) and preparing her, 'having cleansed her by the washing of water with the word' (Ephesians 5:26).",
+        "study_label": "The Bride of Christ: betrothed",
+        "also": [
+          {
+            "ref": "israel-and-church/bride-of-christ#5-preparing-where-you-are-now",
+            "label": "Preparing: where you are now"
+          },
+          {
+            "ref": "israel-and-church/israel-and-the-church",
+            "label": "Israel and the Church"
+          }
+        ],
+        "verse": {
+          "ref": "2 Corinthians 11:2",
+          "text": "For I feel a divine jealousy for you, since I betrothed you to one husband, to present you as a pure virgin to Christ."
+        }
+      },
+      {
+        "id": "marriage_supper",
+        "track": "church",
+        "label": "The marriage supper of the Lamb",
+        "refs": "Revelation 19:9; Matthew 26:29; Luke 12:36; 22:18; Isaiah 25:6-8",
+        "certainty": "contested",
+        "study_ref": "israel-and-church/bride-of-christ#the-marriage-in-heaven-and-a-supper-with-no-date-given",
+        "note": "Revelation gives the invitation and names no time. Some place the supper in heaven with the marriage, as in the parable where the master comes home from the wedding feast (Luke 12:36). Others place it on earth as the kingdom opens, since Jesus put off the cup 'until the kingdom of God comes' (Luke 22:18) and Isaiah sets the feast 'on this mountain' (Isaiah 25:6). It stands here by its order in Revelation.",
+        "study_label": "The Bride of Christ: the marriage, and the supper",
+        "also": [
+          {
+            "ref": "israel-and-church/bride-of-christ#the-guests-at-the-marriage-supper-a-contested-identification",
+            "label": "The guests at the supper"
+          },
+          {
+            "ref": "israel-and-church/wife-of-the-lamb#two-suppers",
+            "label": "The Wife of the Lamb: two suppers"
+          },
+          {
+            "ref": "feasts/last-supper-four-cups",
+            "label": "The Last Supper and the Cups of Passover"
+          },
+          {
+            "ref": "feasts/lords-supper",
+            "label": "The Lord's Supper"
+          }
+        ],
+        "verse": {
+          "ref": "Revelation 19:9",
+          "text": "Blessed are those who are invited to the marriage supper of the Lamb."
+        }
+      },
+      {
+        "id": "israel_restored",
+        "track": "israel",
+        "label": "Israel saved, and calling the LORD 'My Husband'",
+        "refs": "Romans 11:26-27; Hosea 2:16-20; Isaiah 62:4-5",
+        "certainty": "site-reading",
+        "study_ref": "israel-and-church/wife-of-the-lamb#the-name-she-calls-him-hosea-216",
+        "note": "The promise is Israel's, and Hosea sets it 'in that day'. This site reads the day as her national turning at His coming, when 'all Israel will be saved' (Romans 11:26). God keeps a marriage covenant after His wife has broken it.",
+        "study_label": "The Wife of the Lamb: the name she calls Him",
+        "also": [
+          {
+            "ref": "israel-and-church/wife-of-the-lamb#one-city-and-every-people-in-it",
+            "label": "One city, and every people in it"
+          },
+          {
+            "ref": "israel-and-church/israel-and-the-church#what-romans-11-says-is-still-ahead-for-israel",
+            "label": "What Romans 11 says is still ahead for Israel"
+          },
+          {
+            "ref": "israel-and-church/israels-regathering-and-refining#all-israel-will-be-saved",
+            "label": "All Israel will be saved"
+          }
+        ],
+        "verse": {
+          "ref": "Hosea 2:16",
+          "text": "And in that day, declares the LORD, you will call me ‘My Husband,’ and no longer will you call me ‘My Baal.’"
+        }
+      },
+      {
+        "id": "nations_judged",
+        "track": "earth",
+        "label": "The nations gathered before the King",
+        "refs": "Matthew 25:31-46; Joel 3:2, 12",
+        "certainty": "site-reading",
+        "study_ref": "last-things/olivet-discourse-parables#the-sheep-and-the-goats-2531-46",
+        "note": "'When the Son of Man comes in his glory' (Matthew 25:31) sets this at His return. Those on His right inherit the kingdom (Matthew 25:34). That it falls within Daniel's extra days is an inference.",
+        "study_label": "The Sheep and the Goats",
+        "also": [
+          {
+            "ref": "last-things/the-thousand-years#who-lives-in-the-kingdom",
+            "label": "The Thousand Years: who lives in the kingdom"
+          }
+        ],
+        "verse": {
+          "ref": "Matthew 25:32",
+          "text": "Before him will be gathered all the nations, and he will separate people one from another as a shepherd separates the sheep from the goats."
+        }
+      },
+      {
+        "id": "satan_bound",
+        "track": "earth",
+        "label": "Satan bound for the thousand years",
+        "refs": "Revelation 20:1-3",
+        "certainty": "stated",
+        "study_ref": "last-things/the-thousand-years#the-dragon-bound",
+        "note": "Five verbs close him in: seized, bound, threw, shut, sealed. The purpose is 'that he might not deceive the nations any longer' (Revelation 20:3). Readers who hold that the thousand years is the present age place this at the cross.",
+        "study_label": "The Thousand Years: the dragon bound",
+        "also": [
+          {
+            "ref": "last-things/the-thousand-years#three-readings-of-the-thousand-years",
+            "label": "Three readings of the thousand years"
+          }
+        ],
+        "verse": {
+          "ref": "Revelation 20:2",
+          "text": "And he seized the dragon, that ancient serpent, who is the devil and Satan, and bound him for a thousand years …"
+        },
+        "thread": "dragon"
+      },
+      {
+        "id": "first_resurrection",
+        "track": "church",
+        "label": "Thrones, and the first resurrection",
+        "refs": "Revelation 20:4-6; Daniel 7:22",
+        "certainty": "stated",
+        "study_ref": "last-things/the-thousand-years#thrones-and-the-first-resurrection",
+        "note": "John names the martyrs of the beast's reign, who 'came to life and reigned with Christ for a thousand years' (Revelation 20:4). He leaves those on the thrones unnamed.",
+        "study_label": "The Thousand Years: thrones and the first resurrection",
+        "also": [
+          {
+            "ref": "last-things/they-were-given-white-robes",
+            "label": "They Were Given White Robes"
+          }
+        ],
+        "verse": {
+          "ref": "Revelation 20:4",
+          "text": "Then I saw thrones, and seated on them were those to whom the authority to judge was committed."
+        }
+      },
+      {
+        "id": "kingdom_temple",
+        "track": "israel",
+        "label": "The temple Ezekiel saw, and the glory returning",
+        "refs": "Ezekiel 40-48; 43:1-7",
+        "certainty": "site-reading",
+        "study_ref": "last-things/ezekiels-temple",
+        "note": "This site reads Ezekiel's house as standing in the thousand years. What its offerings mean beside the cross stays open, and the study gives the answers held.",
+        "study_label": "Ezekiel's Temple",
+        "also": [
+          {
+            "ref": "last-things/the-thousand-years#the-temple-ezekiel-saw",
+            "label": "The Thousand Years: the temple Ezekiel saw"
+          }
+        ],
+        "verse": {
+          "ref": "Ezekiel 43:7",
+          "text": "Son of man, this is the place of my throne and the place of the soles of my feet, where I will dwell in the midst of the people of Israel forever."
+        }
+      },
+      {
+        "id": "nations_booths",
+        "track": "earth",
+        "label": "The nations go up to learn, and keep Booths",
+        "refs": "Isaiah 2:2-4; Zechariah 14:16-19",
+        "certainty": "site-reading",
+        "study_ref": "last-things/the-thousand-years#the-nations-keep-booths",
+        "note": "Survivors of the nations come 'that he may teach us his ways', and beat their swords into plowshares (Isaiah 2:3-4). The feast has seven days, and then an eighth.",
+        "study_label": "The Thousand Years: the nations keep Booths",
+        "also": [
+          {
+            "ref": "last-things/the-thousand-years#the-nations-come-to-be-taught",
+            "label": "The nations come to be taught"
+          },
+          {
+            "ref": "feasts/tabernacles#zechariah-14",
+            "label": "Tabernacles: Zechariah 14"
+          }
+        ],
+        "verse": {
+          "ref": "Zechariah 14:16",
+          "text": "Then everyone who survives of all the nations that have come against Jerusalem shall go up year after year to worship the King, the LORD of hosts, and to keep the Feast of Booths."
+        }
+      },
+      {
+        "id": "kingdom_delivered",
+        "track": "church",
+        "label": "The Son hands the kingdom to the Father",
+        "refs": "1 Corinthians 15:24-28",
+        "certainty": "site-reading",
+        "study_ref": "last-things/new-heaven-and-new-earth#the-son-hands-over-the-kingdom",
+        "note": "'The last enemy to be destroyed is death' (1 Corinthians 15:26), and death goes into the lake of fire at Revelation 20:14, so this site places the handing over there. His reign goes on: 'of his kingdom there will be no end' (Luke 1:33).",
+        "study_label": "A New Heaven and a New Earth: the Son hands over the kingdom",
+        "also": [
+          {
+            "ref": "last-things/your-kingdom-come",
+            "label": "Your Kingdom Come"
+          }
+        ],
+        "verse": {
+          "ref": "1 Corinthians 15:24",
+          "text": "Then comes the end, when he delivers the kingdom to God the Father after destroying every rule and every authority and power."
+        }
+      },
+      {
+        "id": "new_jerusalem",
+        "track": "church",
+        "label": "The holy city comes down, prepared as a bride",
+        "refs": "Revelation 21:2, 9-14",
+        "certainty": "stated",
+        "study_ref": "last-things/new-jerusalem",
+        "note": "The angel promises 'the Bride, the wife of the Lamb' and shows John a city (Revelation 21:9-10). The twelve tribes are named on its gates, the twelve apostles on its foundations, and the nations walk by its light (Revelation 21:12, 14, 24).",
+        "study_label": "The New Jerusalem",
+        "also": [
+          {
+            "ref": "last-things/new-jerusalem#why-a-city-is-called-the-bride",
+            "label": "Why a city is called the Bride"
+          },
+          {
+            "ref": "israel-and-church/wife-of-the-lamb#why-the-whole-city-is-called-the-bride",
+            "label": "The Wife of the Lamb: why the whole city is called the bride"
+          }
+        ],
+        "verse": {
+          "ref": "Revelation 21:2",
+          "text": "And I saw the holy city, new Jerusalem, coming down out of heaven from God, prepared as a bride adorned for her husband."
+        }
+      },
+      {
+        "id": "eighth_day",
+        "track": "earth",
+        "label": "The eighth day: a beginning with no end",
+        "refs": "Revelation 22:5; Leviticus 23:36, 39",
+        "certainty": "site-reading",
+        "study_ref": "last-things/new-heaven-and-new-earth#the-eighth-day",
+        "note": "The Feast of Booths runs seven days and then keeps an eighth, 'a solemn rest' (Leviticus 23:39). Scripture never calls the new creation the eighth day; early Christians read the pattern that way, and this site holds it as typology.",
+        "study_label": "A New Heaven and a New Earth: the eighth day",
+        "also": [
+          {
+            "ref": "last-things/new-heaven-and-new-earth#booths-the-millennium-and-the-eighth",
+            "label": "Booths, the millennium and the eighth"
+          },
+          {
+            "ref": "last-things/day-is-a-thousand-years",
+            "label": "A Day Is a Thousand Years"
+          },
+          {
+            "ref": "israel-and-church/wife-of-the-lamb#the-rest-that-is-left-over",
+            "label": "The Wife of the Lamb: the rest that is left over"
+          }
+        ],
+        "verse": {
+          "ref": "Revelation 22:5",
+          "text": "And night will be no more. They will need no light of lamp or sun, for the Lord God will be their light, and they will reign forever and ever."
+        }
       }
     ]
   },

@@ -155,6 +155,8 @@ const refs = new Set(
     ...CHRONOLOGY.genesis_markers,
     ...CHRONOLOGY.future_sequence.events,
     ...CHRONOLOGY.passion_sequence.events,
+    ...CHRONOLOGY.future_sequence.scenes.flatMap((x) => Object.values(x.threads)),
+    ...CHRONOLOGY.future_sequence.events.flatMap((x) => (x.also ?? []).map((l) => ({ study_ref: l.ref }))),
   ]
     .map((x) => x.study_ref)
     .filter(Boolean)

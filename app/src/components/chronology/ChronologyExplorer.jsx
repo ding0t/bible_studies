@@ -28,6 +28,7 @@ import TimeChart from './TimeChart';
 import PersonPanel from './PersonPanel';
 import DetailPanel from './DetailPanel';
 import FutureSequence from './FutureSequence';
+import LastDays from './LastDays';
 import DatedSequence from './DatedSequence';
 import PassionChart from './PassionChart';
 import WeekChart from './WeekChart';
@@ -65,16 +66,21 @@ function readHash() {
   return out;
 }
 
-function writeHash({ period, person, view, fallbackView, chartOptions }) {
+function writeHash({ period, person, view, fallbackView, chartOptions, journey }) {
   if (typeof window === 'undefined') return;
   const parts = [];
   if (period && period !== 'week') parts.push(period);
   if (view && view !== fallbackView) parts.push(`view=${view}`);
   if (person) parts.push(`person=${person}`);
   if (view === 'chart' && chartOptions) parts.push(...chartOptions);
+  if (view === 'timeline' && period === 'last-days') parts.push(...journey);
   const hash = parts.length ? `#${parts.join('&')}` : ' ';
   window.history.replaceState(null, '', hash === ' ' ? window.location.pathname : hash);
 }
+
+// The undated events have two homes: the step-by-step view holds the ones its stages name, and the
+// week's own axis holds the scenes inside the seven years.
+const JOURNEY_IDS = new Set(CHRONOLOGY.future_sequence.scenes.flatMap((s) => s.events));
 
 // The end of a range as a reader should see it. The eighth day counts no years, and a year past
 // today is not dated (Mark 13:32), so neither gets a calendar year.
@@ -84,7 +90,7 @@ function rangeEndLabel(amEnd, epochId) {
   return formatGregorian(amToGregorian(Math.round(amEnd), epochId));
 }
 
-export default function ChronologyExplorer({
+function Explorer({
   events = [],
   initialPeriod = null,
   initialView = null,
@@ -111,6 +117,7 @@ export default function ChronologyExplorer({
       : fallbackView
   );
   const [chartOptions, setChartOptions] = useState([]);
+  const [journey, setJourney] = useState([]);
   const [personId, setPersonId] = useState(() => initialPerson ?? fromHash.person ?? null);
   const [custom, setCustom] = useState(null);
   const [fromText, setFromText] = useState('');
@@ -129,8 +136,9 @@ export default function ChronologyExplorer({
         view,
         fallbackView,
         chartOptions,
+        journey,
       }),
-    [periodId, personId, view, custom, fallbackView, chartOptions]
+    [periodId, personId, view, custom, fallbackView, chartOptions, journey]
   );
 
   const genealogyPeople = useMemo(() => loadGenealogyPeople(), []);
@@ -274,6 +282,12 @@ export default function ChronologyExplorer({
   // #event=<id> opens one event's panel, so a study can link a row of its table to the timeline.
   // Without a period in the link, the view centres on the event.
   useEffect(() => {
+    const undated = CHRONOLOGY.future_sequence.events.find((x) => x.id === fromHash.event);
+    if (undated) {
+      if (!fromHash.period) setPeriodId(JOURNEY_IDS.has(undated.id) ? 'last-days' : 'week70');
+      setSelected({ kind: 'future', ...undated });
+      return;
+    }
     const e = fromHash.event && loadEvents().find((x) => x.id === fromHash.event);
     if (!e || e.am == null) return;
     if (!fromHash.period) showRange(e.am - 40, e.am + 40);
@@ -416,6 +430,13 @@ export default function ChronologyExplorer({
               width={width}
               selected={selected}
               setSelected={setSelected}
+            />
+          ) : isFuture && periodId === 'last-days' ? (
+            <LastDays
+              initialEvent={fromHash.event}
+              initialFollow={fromHash.follow}
+              onHashParts={setJourney}
+              onOpenPeriod={choosePeriod}
             />
           ) : isFuture ? (
             <FutureSequence
@@ -630,13 +651,32 @@ export default function ChronologyExplorer({
         )}
       </div>
 
-      <p className="hc-controls" style={{ fontSize: '0.8rem', color: theme.textMuted, marginTop: '1rem' }}>
-        Anno Mundi (years since creation) on this site's chronology: the Masoretic numbers, creation
-        3959 BC — the "a day is a thousand years" frame (2 Peter 3:8). Pick a period or type a range
-        to zoom, or a person to follow their life; filled anchor markers are Fixed, hollow ones
-        Anchored or Bracketed, and whiskers show the error bar. Turn on the Septuagint, the
-        Samaritan Pentateuch or the dsscalendar.org epoch to compare.
-      </p>
+      {!isFuture && (
+        <p className="hc-controls" style={{ fontSize: '0.8rem', color: theme.textMuted, marginTop: '1rem' }}>
+          Anno Mundi (years since creation) on this site's chronology: the Masoretic numbers, creation
+          3959 BC — the "a day is a thousand years" frame (2 Peter 3:8). Pick a period or type a range
+          to zoom, or a person to follow their life; filled anchor markers are Fixed, hollow ones
+          Anchored or Bracketed, and whiskers show the error bar. Turn on the Septuagint, the
+          Samaritan Pentateuch or the dsscalendar.org epoch to compare.
+        </p>
+      )}
     </div>
   );
+}
+
+// A link inside the page to another view (#last-days&event=rapture) changes only the hash, so start
+// again from the new one. The explorer's own writes use replaceState, which fires no hashchange.
+export default function ChronologyExplorer(props) {
+  const [visit, setVisit] = useState(0);
+  useEffect(() => {
+    const onHashChange = () => {
+      const { period, event, view } = readHash();
+      if (!period && !event && !view) return;
+      setVisit((v) => v + 1);
+      document.getElementById('timeline-root')?.scrollIntoView();
+    };
+    window.addEventListener('hashchange', onHashChange);
+    return () => window.removeEventListener('hashchange', onHashChange);
+  }, []);
+  return <Explorer key={visit} {...props} />;
 }

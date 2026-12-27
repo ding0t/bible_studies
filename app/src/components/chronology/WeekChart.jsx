@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { CHRONOLOGY } from '../../utils/chronology';
 import { SHEET, packRows, placeCallouts, textWidth } from '../../utils/historyChart';
-import { CERTAINTY_META, chip, studyUrl, theme } from './shared';
+import { CERTAINTY_META, chip, studyLinks, theme } from './shared';
 
 // The printable chart for Daniel's seventieth week: seven years of 360 days counted from the covenant
 // of Daniel 9:27, drawn from the same future_sequence the Timeline reads. A picture over the years for
@@ -320,11 +320,11 @@ export default function WeekChart({ period }) {
               {cert && ` · ${cert}`}
             </div>
             {selected.note && <p style={{ fontSize: '0.85rem', margin: '0 0 0.5rem' }}>{selected.note}</p>}
-            {selected.study_ref && (
-              <a href={studyUrl(selected.study_ref.split('#')[0])} style={{ fontSize: '0.85rem' }}>
-                Read the study
+            {studyLinks(selected).map((l) => (
+              <a key={l.url} href={l.url} style={{ fontSize: '0.85rem', marginRight: '1rem' }}>
+                {l.label}
               </a>
-            )}
+            ))}
           </div>
           <button style={chip(false, '#64748b')} onClick={() => setSelected(null)} aria-label="Close">Close</button>
         </div>

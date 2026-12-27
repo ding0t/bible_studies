@@ -1,6 +1,6 @@
 import React from 'react';
 import { amToGregorian, CHRONOLOGY } from '../../utils/chronology';
-import { VARIANT_META, CERTAINTY_META, formatGregorian, studyUrl } from './shared';
+import { VARIANT_META, CERTAINTY_META, formatGregorian, studyLinks, studyUrl } from './shared';
 import Harmony from './Harmony';
 
 const RECORDS = new Map([...CHRONOLOGY.artifacts, ...CHRONOLOGY.anchors].map((a) => [a.id, a]));
@@ -119,14 +119,15 @@ export default function DetailPanel({ selected, theme, activeEpochs, markerDate 
             {selected.refs} · {CERTAINTY_META[selected.certainty].label}
           </div>
           <p style={{ margin: 0 }}>{selected.note}</p>
-          {selected.study_ref && (
+          {studyLinks(selected).map((l) => (
             <a
-              href={studyUrl(selected.study_ref)}
-              style={{ color: theme.primary, fontSize: '0.85rem' }}
+              key={l.url}
+              href={l.url}
+              style={{ color: theme.primary, fontSize: '0.85rem', marginRight: '1rem' }}
             >
-              Read the study →
+              {l.label} →
             </a>
-          )}
+          ))}
         </>
       )}
     </div>

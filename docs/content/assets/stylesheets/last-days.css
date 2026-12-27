@@ -1,0 +1,147 @@
+/* The timeline's step-by-step last days (docs/content/timeline.md#last-days), drawn by
+ * app/src/components/chronology/LastDays.jsx. Colours go through --color-* (tools.css) so they follow
+ * the palette; the four threads need a value for each scheme. */
+
+[data-md-color-scheme] {
+  --ld-church: #7c3aed;
+  --ld-israel: #1d5fa8;
+  --ld-nations: #b45309;
+  --ld-dragon: #b3202a;
+}
+
+[data-md-color-scheme="slate"] {
+  --ld-church: #c4a5ff;
+  --ld-israel: #8cc0f5;
+  --ld-nations: #f3b26b;
+  --ld-dragon: #ff8f8f;
+}
+
+.ld-note {
+  margin: 0 0 0.75rem;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.ld-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.ld-bar [aria-disabled="true"] { opacity: 0.4; cursor: default; }
+.ld-count { font-size: 0.8rem; color: var(--color-text-muted); font-variant-numeric: tabular-nums; }
+
+.ld-follow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  align-items: center;
+  margin-left: auto;
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.ld-thread {
+  padding: 0.35rem 0.7rem;
+  border: 1.5px solid var(--ld);
+  border-radius: 999px;
+  color: var(--ld);
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.ld-thread[aria-pressed="true"] { background: var(--ld); color: var(--md-default-bg-color); font-weight: 700; }
+
+.ld button:focus-visible,
+.ld a:focus-visible { outline: 2px solid var(--md-accent-fg-color); outline-offset: 2px; }
+
+.ld-scroller {
+  overflow-x: auto;
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+}
+
+.ld-map { min-width: 45rem; }
+.ld-heads, .ld-story { display: grid; grid-template-columns: repeat(7, 1fr); }
+
+.ld-heads button, .ld-story button {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.5rem 0.55rem;
+  text-align: left;
+  line-height: 1.25;
+  cursor: pointer;
+  border-left: 1px solid var(--color-border);
+  color: var(--color-text);
+}
+
+.ld-heads button:first-child, .ld-story button:first-child { border-left: 0; }
+.ld-heads b, .ld-story b { font-size: 0.8rem; }
+.ld-heads small, .ld-story small { font-size: 0.68rem; color: var(--color-text-muted); }
+.ld-heads button:hover, .ld-story button:hover { background: var(--color-card-hover); }
+.ld-heads [aria-current] { background: var(--color-selected-bg); }
+.ld-story { border-top: 3px solid var(--ld); }
+.ld-story b { color: var(--ld); }
+.ld-story [aria-current] { background: color-mix(in srgb, var(--ld) 14%, transparent); }
+
+.ld-svg { display: block; width: 100%; height: auto; }
+.ld-zone-0 { fill: #7fa8e0; fill-opacity: 0.16; }
+.ld-zone-100 { fill: #a9b073; fill-opacity: 0.14; }
+.ld-zone-228 { fill: #2a1d2c; fill-opacity: 0.2; }
+[data-md-color-scheme="slate"] .ld-zone-228 { fill: #000; fill-opacity: 0.4; }
+.ld-zone-label { font-size: 11px; font-weight: 700; fill: var(--color-text-muted); }
+.ld-now { fill: var(--color-text); fill-opacity: 0.05; transition: x 0.6s ease; }
+.ld-rule { stroke: var(--color-border-strong); stroke-width: 1; stroke-dasharray: 3 4; }
+.ld-line { fill: none; stroke: var(--ld); stroke-width: 4; stroke-linejoin: round; stroke-linecap: round; transition: opacity 0.3s; }
+.ld-dot { cursor: pointer; transition: opacity 0.3s; }
+.ld-dot-mark { fill: var(--md-default-bg-color); stroke: var(--ld); stroke-width: 2.5; }
+.ld-dot:hover .ld-dot-mark { fill: var(--ld); }
+.ld-here { fill: var(--ld); pointer-events: none; transition: transform 0.8s ease; }
+.ld-pulse { fill-opacity: 0.3; transform-box: fill-box; transform-origin: center; animation: ld-pulse 2s ease-in-out infinite; }
+@keyframes ld-pulse { 50% { transform: scale(1.45); fill-opacity: 0.1; } }
+
+.ld-stage { display: flex; flex-wrap: wrap; gap: 1.25rem; margin: 1rem 0; align-items: flex-start; }
+.ld-picture { flex: 1 1 18rem; max-width: 26rem; border-radius: 0.6rem; border: 1px solid var(--color-border); animation: ld-in 0.5s ease; }
+@keyframes ld-in { from { opacity: 0; } }
+.ld-text { flex: 1 1 20rem; min-width: 0; }
+.ld .ld-text h3 { margin: 0.1rem 0 0.6rem; font-size: 1.2rem; line-height: 1.3; }
+.ld-where, .ld-refs { font-size: 0.8rem; color: var(--color-text-muted); }
+.ld-text p { margin: 0 0 0.6rem; font-size: 0.9rem; }
+.md-typeset .ld-text blockquote { margin: 0 0 0.75rem; padding-left: 0.8rem; font-size: 1rem; color: var(--color-text); border-left: 3px solid var(--color-border-strong); }
+.ld-text cite { display: block; margin-top: 0.2rem; font-size: 0.8rem; font-style: normal; color: var(--color-text-muted); }
+.md-typeset .ld-links { margin: 0 0 0.75rem; font-size: 0.9rem; }
+
+.ld-meanwhile { border-top: 1px solid var(--color-border); padding-top: 0.75rem; margin-bottom: 1rem; }
+.ld .ld-meanwhile h4 { margin: 0 0 0.25rem; }
+.ld-meanwhile > p { margin: 0 0 0.75rem; font-size: 0.9rem; }
+.ld-meanwhile > div { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 0.6rem; }
+
+.md-typeset .ld-meanwhile a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--color-border);
+  border-top: 3px solid var(--ld);
+  border-radius: 0.4rem;
+  color: var(--color-text);
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.ld-meanwhile a:hover { background: var(--color-card-hover); }
+.ld-meanwhile a b { color: var(--ld); }
+.ld-meanwhile small { font-size: 0.75rem; color: var(--color-text-muted); }
+
+@media (max-width: 600px) {
+  .ld-follow { margin-left: 0; }
+  .ld-picture { max-width: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ld-here, .ld-now, .ld-line, .ld-dot { transition: none; }
+  .ld-pulse, .ld-picture { animation: none; }
+}

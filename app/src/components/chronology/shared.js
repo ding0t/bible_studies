@@ -59,6 +59,8 @@ export const PERIODS = [
   { id: 'resurrection', label: 'Sunday: the resurrection', dated: [195, 217] },
   { id: 'pentecost', label: 'Passover to Pentecost', dated: [132, 1404] },
   { id: 'church', label: 'The church age', greg: [25, 2050] },
+  // Stages of equal width with their lengths in words, for the order of it all (LastDays.jsx).
+  { id: 'last-days', label: 'The last days, step by step', future: true },
   { id: 'week70', label: "Daniel's 70th week (undated)", future: [-0.8, 7.6] },
   { id: 'millennium', label: 'The millennium and after (undated)', future: [-15, 1025] },
 ];
@@ -88,6 +90,14 @@ export function parseGregorian(text) {
 export function studyUrl(studyRef) {
   const [page, section] = studyRef.split('#');
   return section ? `/${page}/#${section}` : `/${page}/`;
+}
+
+// Every study an undated event opens: its own first, then the others that treat it.
+export function studyLinks(event) {
+  const main = event.study_ref
+    ? [{ ref: event.study_ref, label: event.study_label ?? 'Read the study' }]
+    : [];
+  return [...main, ...(event.also ?? [])].map((l) => ({ url: studyUrl(l.ref), label: l.label }));
 }
 
 export function niceStep(span, targetTicks = 14) {
