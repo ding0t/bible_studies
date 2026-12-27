@@ -145,3 +145,17 @@ grafted_in_2026-09-25:
   answer: "Rom 11:17-24 is the parallel (one tree, two kinds of branch, natural branches regrafted into their own tree, 11:26). Gal 4:21-31 is two covenants, law and promise (4:24), running through both peoples (4:28, 31) -- not Israel vs church; ESV SB 4:26-27 'the true Israel' named as the one-people reading."
   added: "Subsection 'Grafted in, and the Jerusalem above' in 'One city': Rom 11:17, 24, 26; Gal 4:24, 26-28, 31; Gal 4:27 quoting Isa 54:1 (bible_trace quotation-greek, strength 46), same chapter as Isa 54:5; Isa 54:7 kept as Israel's promise; links to israel-and-the-church.md olive tree and 'case for reading the Church as Israel'."
   verified: "ESV Rom 11:17, 24; Gal 3:29, 4:21-28, 31; Isa 54:1; ESV SB, NIV BTSB, NIV CBSB notes on Gal 4:24, 26."
+
+review_2026-12-27:
+  asked: "Author asked for a review of the wife, supper, bride, millennium and eighth-day studies together, and of how their siblings fit."
+  checked: "Every quotation against its translation (385 across the four studies, all pass); 694 internal links and anchors across 23 files (none broken, none to a draft); every stated word count by concordance; 1 Enoch, 2 Baruch and 2 Enoch quotations against the raw files; stored evidence replayed; cross_study_claims on Revelation 19 and 20; statement of faith."
+  not_checked: "Patristic, Mishnah and Bible Knowledge Commentary quotations were not re-read this time."
+  critical: []
+  moderate:
+    - "'Scripture begins calling the bride His wife at the point the marriage comes' rests on gyne at Rev 19:7. Gyne is already used of a betrothed woman (Matt 1:20, 24 of Mary; LXX Deut 22:23-24), and bride-of-christ makes that very point. 'The marriage of the Lamb has come' carries the claim; the noun alone does not. Needs a disclosing sentence."
+    - "Rev 19:9 is in primary_passage and the marriage supper is never treated. Rev 19:17-18's 'great supper of God' is the contrast on the same page of Scripture."
+    - "'Reigning with Him' rests on Rev 20:6 and never links the-thousand-years; new-jerusalem and new-heaven-and-new-earth are not linked either."
+  minor:
+    - "Isa 54:5 is printed with a dagesh in the bet (body and References); the MT has none, as bride-of-christ prints it."
+  timeline: "docs/data/chronology.json now opens this study from the last-days view (#last-days), at the section that treats each event."
+  status_after: "Author approved the fixes the same day. Applied: gyne disclosure, Two suppers section, Isa 54:5 pointing, links."

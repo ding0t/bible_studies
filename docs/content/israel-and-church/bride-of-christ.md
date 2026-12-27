@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Ephesians 5:22-33; Revelation 19:6-9; John 14:1-3"
 bible_references: ["Ephesians 5:22-33", "2 Corinthians 11:2", "John 3:29", "John 14:1-3", "John 14:23", "John 1:11", "Revelation 19:6-9", "Hosea 2:19-20", "Isaiah 54:5", "Matthew 9:15", "Jeremiah 3:14", "Isaiah 62:5", "Jeremiah 2:2", "Ezekiel 16:8-14", "Matthew 1:18-25", "Matthew 25:1-13", "Matthew 26:29", "Genesis 2:24", "Genesis 29:27", "Judges 14:10-12", "Ruth 2:12", "Ruth 3:9", "Ruth 4:9-10", "Ruth 4:14", "Tobit 7:13-16", "Exodus 23:20", "Deuteronomy 1:33", "Exodus 15:17", "Revelation 22:17", "Ephesians 3:1", "Ephesians 5:18", "Ephesians 6:20", "Revelation 1:4", "Revelation 21:1-9", "Isaiah 61:10", "Isaiah 25:6-8", "Jeremiah 31:32", "Tobit 8:19-20", "1 Thessalonians 4:16-18", "Ephesians 5:25-27", "Ephesians 1:13-14", "Ephesians 4:30", "Ephesians 3:3-6", "2 Corinthians 1:22", "2 Corinthians 5:5", "Genesis 38:17-20", "Genesis 38:25", "Colossians 1:22", "1 Peter 1:19", "Hebrews 9:14", "Titus 3:5", "Luke 22:20", "1 Corinthians 6:20", "Romans 6:9", "Philippians 1:6", "Matthew 25:6", "Acts 28:15", "Revelation 19:9", "Revelation 21:9", "Revelation 22:3-5", "Revelation 5:9", "Revelation 19:11", "Revelation 20:1-6", "Revelation 20:11-15", "Revelation 21:1", "Ezekiel 16:8-9", "1 Corinthians 6:11", "Revelation 21:24", "1 Peter 1:18-19", "Isaiah 25:6", "Exodus 6:7", "John 1:14", "1 Corinthians 10:16", "Hosea 2:16", "Acts 1:7", "Revelation 1:9", "Ruth 4:15-17", "Colossians 2:6", "Matthew 24:40-41"]
 date_created: 2026-09-01
-date_modified: 2026-12-26
+date_modified: 2026-12-27
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -161,8 +161,8 @@ root, trading <span dir="rtl">בַּעְלִי</span> (*baʿli*) for <span dir="
 Jeremiah 3:14 has God saying <span dir="rtl">אָנֹכִי בָּעַלְתִּי בָכֶם</span> — the same verb, the same
 speaker. The ESV and CSB render it "I am your master" and the NASB "I am a master to you"; the WEB has "I am a husband to you."
 Both are defensible, since the verb carries ownership and marriage together, and that ambiguity is
-exactly what Hosea 2:16 promises to resolve. So the Old Testament witness is four verses rather than
-three, and one of them only shows itself in the Hebrew.
+exactly what Hosea 2:16 promises to resolve. So the husband wording stands in four Old Testament
+verses, and in Jeremiah 3:14 it shows itself only in the Hebrew.
 
 #### Jesus takes the bridegroom's title
 
@@ -571,6 +571,29 @@ the Cups of Passover](../feasts/last-supper-four-cups.md) works the four-cup cas
 and marks its own limits: the Gospels number no cups, so the identification rests on the promise
 Exodus attaches to the fourth.
 
+### The marriage in heaven, and a supper with no date given
+
+**The marriage falls between the catching up and the return.** The multitude in heaven says it "has
+come" (Revelation 19:7, ESV) after Babylon has been judged (Revelation 19:2), and heaven opens for
+the rider four verses later (Revelation 19:11). The armies that follow Him wear "fine linen, white
+and pure" (Revelation 19:14, ESV), and fine linen is what the Bride was granted at Revelation 19:8.
+On the pretribulational reading this site holds, she has been with Him since 1 Thessalonians 4:17.
+
+**When the supper is served is contested.** Revelation 19:9 blesses the invited and names no time.
+
+- **In heaven, before the return.** The invitation stands beside the marriage, and γάμος (*gamos*,
+  G1062) can name a wedding and its feast together. In one of Jesus' parables the servants wait "for
+  their master to come home from the wedding feast" (Luke 12:36, ESV): the feast, then the
+  homecoming. That parable teaches readiness, so its order is a hint.
+- **On earth, as the kingdom opens.** Jesus put the cup off "until the kingdom of God comes" (Luke
+  22:18, ESV). Isaiah sets the feast "on this mountain," Zion, "for all peoples" (Isaiah 25:6, ESV).
+  Abraham, Isaac and Jacob are at the table (Matthew 8:11), and Daniel puts the resurrection of his
+  people at the end of the time of trouble (Daniel 12:1-2).
+
+On either reading this site keeps the marriage in heaven. For the meal, the kingdom texts are the more direct, since
+Jesus Himself says when He will drink again. **This shows that God will seat you at His own table:**
+the cup is waiting until He can drink it "new with you" (Matthew 26:29, ESV).
+
 ### The guests at the marriage supper, a contested identification
 
 "Blessed are those who are
@@ -582,13 +605,14 @@ they are.
 
 ### Where the thousand years falls
 
-The wedding pattern runs 7 straight into 8, and Scripture does not. Between the marriage supper and
-the verse component 8 rests on, this site's [statement of faith](../about/statement-of-faith.md)
+The wedding pattern runs 7 straight into 8, and Scripture does not. Between the catching up of component 6
+and the verse component 8 rests on, this site's [statement of faith](../about/statement-of-faith.md)
 holds four things in order: a literal seven-year tribulation, the return of Christ in power
 (Revelation 19:11), a literal thousand-year reign (Revelation 20:1-6), and the final judgment at the
 great white throne (Revelation 20:11-15). Only after those does John write, "Then I saw a new heaven
 and a new earth" (Revelation 21:1, ESV), and then the sentence about God's dwelling that component 8
-is built on.
+is built on. [The Thousand Years](../last-things/the-thousand-years.md) follows the reign, and [A New
+Heaven and a New Earth](../last-things/new-heaven-and-new-earth.md) what comes after it.
 
 [![From the supper to the house: A time line from the church age through the seven-year week (Daniel 9:27) and the thousand years (Revelation 20:1-6, a span the text counts) to the new heaven and new earth. Components 1 to 5, purchased, betrothed, pledged, set apart and preparing, fall in the church age, marked you are here. Component 6, fetched, caught up to meet the Lord in the air (1 Thessalonians 4:17), is a dashed arrow, placed by inference, up from the end of the church age to a cloud labelled in heaven, where component 7, married and feasting, the marriage of the Lamb (Revelation 19:7-9), is placed by its order. A solid arrow brings Christ back in power at the end of the week (Revelation 19:11; Matthew 24:29). The great white throne (Revelation 20:11-15) stands between the thousand years and the new creation. A red bracket marks the age between components 7 and 8: the return, the reign and the judgment. Component 8, homed, God dwells with them (Revelation 21:3), is in the new heaven and new earth. Solid is dated by the text; dashed is placed by its order, or inferred. It closes on John 14:3, that where I am you may be also.](../assets/img/israel-and-church/bride-and-the-ages.svg)](../assets/img/israel-and-church/bride-and-the-ages.svg)
 
@@ -811,6 +835,9 @@ details add colour and cost credibility.
   against the bride: Babylon, the prophets' harlot cities, and the call to come out of her.
 - [The Wife of the Lamb](wife-of-the-lamb.md) — what the marriage gives her: rest, reign,
   inheritance, family, and one city shared with Israel and the nations.
+- [The New Jerusalem](../last-things/new-jerusalem.md) — why a city is called the Bride.
+- [The last days, step by step](/timeline/#last-days&follow=church) — the Bride's story on the
+  timeline, from betrothed to home.
 - [Reading the Song of Songs](../wisdom/reading-the-song-of-songs.md) — the flame of the LORD at
   Song 8:6, and how far the Song can be read toward Christ.
 - [The Kinsman Redeemer](../jesus/kinsman-redeemer.md) — the *goel* office worked through in Ruth on

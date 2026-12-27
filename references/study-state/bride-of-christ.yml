@@ -1,6 +1,6 @@
 slug: "bride-of-christ"
 title: "The Bride of Christ"
-status: drafting
+status: published
 target_path: "docs/content/israel-and-church/bride-of-christ.md"
 # Created 2026-09-01. Grew out of the olivet-discourse review: the user asked whether "no one knows
 # the day or hour" belongs to the Jewish wedding custom (correction_2026-09-01 in
@@ -1445,3 +1445,17 @@ evidence:
   - {id: rev19-7-gyne, what: "Revelation 19:7 'his Bride' is gyne", tool: bible_interlinear, args: {book: Rev, chapter: 19, verse: 7}, expect_contains: "γυνὴ", checked: 2026-11-22}
   - {id: mt1-24-gyne, what: "Matthew 1:24 'his wife' is gyne", tool: bible_interlinear, args: {book: Matt, chapter: 1, verse: 24}, expect_contains: "γυναῖκα", checked: 2026-11-22}
   - {id: gen38-18-signet-esv, what: "Genesis 38:18 ESV 'Your signet'", tool: study_verse, args: {book: Gen, chapter: 38, verse: 18, work_id: esv-study-bible}, expect_contains: "Your signet and your cord", checked: 2026-11-22}
+
+review_2026-12-27:
+  asked: "Author asked for a review of the wife, supper, bride, millennium and eighth-day studies together, and of how their siblings fit."
+  checked: "Every quotation against its translation (385 across the four studies, all pass); 694 internal links and anchors across 23 files (none broken, none to a draft); every stated word count by concordance; 1 Enoch, 2 Baruch and 2 Enoch quotations against the raw files; stored evidence replayed; cross_study_claims on Revelation 19 and 20; statement of faith."
+  not_checked: "Patristic, Mishnah and Bible Knowledge Commentary quotations were not re-read this time."
+  critical: []
+  moderate:
+    - "Section 7 tells the supper in a few sentences and never says when or where it is held. The graphic puts 'married and feasting' in heaven, while the cup in the Father's kingdom (Matt 26:29) and Isa 25:6's 'on this mountain' point to the kingdom. The marriage (Rev 19:7, in heaven) and the supper (invitation, Rev 19:9) need telling apart, and the supper's place marked contested."
+    - "'Where the thousand years falls' links none of the-thousand-years, new-heaven-and-new-earth or new-jerusalem."
+  minor:
+    - "'the Old Testament witness is four verses rather than three' undercounts against the page's own Isa 62:5, Hos 2:19 and Ezek 16:8; scope it to the husband wording. Also an 'X rather than Y'."
+    - "This file still says status: drafting; the page is live."
+  timeline: "docs/data/chronology.json now opens this study from the last-days view (#last-days), at the section that treats each event."
+  status_after: "Author approved the fixes the same day. Applied: supper section added (marriage in heaven; supper contested, kingdom texts noted as the more direct), four-verses wording scoped, links added, component 6-8 span corrected."

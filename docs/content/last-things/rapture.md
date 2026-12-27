@@ -8,7 +8,7 @@ draft: false
 primary_passage: "1 Thessalonians 4:15-18"
 bible_references: ["John 14:1-4", "Matthew 24:36-44", "Matthew 25:1-13", "1 Corinthians 15:51-53", "2 Thessalonians 2:1-7", "2 Corinthians 12:2-4", "Acts 8:39", "Revelation 12:5", "1 Thessalonians 5:9", "Revelation 3:10", "Daniel 9:27", "Revelation 19:11-16", "2 Corinthians 5:10", "1 Corinthians 3:11-15", "Revelation 20:1-6", "Revelation 20:11-15", "Revelation 21:1-4", "Genesis 5:21-24", "Hebrews 11:5", "Genesis 19:15-16", "Genesis 19:24", "Revelation 7:9-14", "Colossians 3:4", "Revelation 19:14", "Matthew 24:29-31", "Matthew 25:6", "1 Thessalonians 1:10", "1 Thessalonians 3:13", "1 Thessalonians 4:13-14", "1 Thessalonians 5:2-4", "2 Thessalonians 1:6-10", "Titus 2:13", "Revelation 1:7", "Revelation 6:16-17", "Revelation 15:1-6", "Revelation 17:14", "Revelation 19:7-9", "Daniel 9:24", "Ephesians 3:5-6", "John 17:15", "Acts 7:5", "Acts 28:15", "1 Timothy 5:21", "1 Corinthians 4:5", "Revelation 14:7", "1 Corinthians 15:23", "1 Samuel 4:1"]
 date_created: 2024-04-23
-date_modified: 2026-12-26
+date_modified: 2026-12-27
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -343,7 +343,8 @@ A believer's salvation was settled at the cross; what the Bema evaluates is what
 
 Two verses later heaven opens and the rider on the white horse goes out (Revelation 19:11). So in Revelation's
 own order the marriage **has come** (ἦλθεν, the word that announces the hour of judgment at
-Revelation 14:7) and the bride **has made herself ready** (ἡτοίμασεν) before the visible return.
+Revelation 14:7) and the bride **has made herself ready** (ἡτοίμασεν) before the visible return. The supper's own time is [left
+open](../israel-and-church/bride-of-christ.md#the-marriage-in-heaven-and-a-supper-with-no-date-given).
 
 ### The linen, and when the Bema falls
 
@@ -410,5 +411,6 @@ This is the blessed hope: God will send Jesus for you, raise those who have died
 - [The Trumpet Call of God](trumpet.md) — the trumpet imagery shared between 1 Thessalonians 4:16 and 1 Corinthians 15:52, and this site's model for tracing Revelation's imagery to its Old Testament source.
 - [We Shall All Be Changed](we-shall-all-be-changed.md) — the body of 1 Corinthians 15:35-58, and [At Home with the Lord](at-home-with-the-lord.md) — where the believing dead are until that trumpet sounds.
 - [The Bride of Christ](../israel-and-church/bride-of-christ.md) — the bride imagery from Hosea and Isaiah through Paul to the new Jerusalem.
+- [The Wife of the Lamb](../israel-and-church/wife-of-the-lamb.md) — what the marriage gives her.
 - [The Parables of the Olivet Discourse](olivet-discourse-parables.md) — the readiness Matthew 25's parable calls for, worked out in full.
 - [The Zadok Calendar](../feasts/zadok-calendar.md) — the chronological framework behind the seven-year tribulation reckoning above.

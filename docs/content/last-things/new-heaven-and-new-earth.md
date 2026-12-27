@@ -8,7 +8,7 @@ draft: false
 primary_passage: "Revelation 20:7-21:8"
 bible_references: ["Revelation 20:7-15", "Revelation 21:1-8", "Revelation 22:1-5", "Revelation 22:13", "Revelation 22:17", "Revelation 17:11", "Revelation 7:9", "Revelation 7:15", "Revelation 13:1", "Isaiah 65:17-25", "Isaiah 66:22", "Isaiah 43:19", "Isaiah 25:8", "Isaiah 55:1", "Isaiah 60:21", "Isaiah 61:1-2", "1 Peter 3:21", "Leviticus 12:3", "Romans 8:21", "Hebrews 1:12", "Luke 4:17-19", "Ephesians 1:10", "Revelation 20:5", "Revelation 21:27", "2 Peter 3:6-7", "2 Peter 3:7-13", "2 Peter 2:9", "Genesis 8:22", "Genesis 9:11", "Luke 17:30", "2 Thessalonians 1:7-8", "2 Peter 2:5", "1 Peter 3:20", "2 Samuel 7:14", "Leviticus 9:1", "Leviticus 9:23-24", "Leviticus 14:10", "Leviticus 23:36", "Leviticus 23:39-40", "Genesis 17:12", "Exodus 22:30", "Leviticus 26:11-12", "Ezekiel 37:27", "Zechariah 14:16", "Daniel 12:2", "John 1:14", "John 7:37-38", "Matthew 28:1", "Matthew 24:3", "1 Corinthians 15:23", "Matthew 19:28", "Mark 10:30", "Luke 1:33", "Luke 20:34-36", "Ephesians 1:21", "Ephesians 2:7", "Hebrews 2:5", "Hebrews 4:9", "Hebrews 6:5", "Hebrews 12:26-28", "1 Corinthians 15:20", "1 Corinthians 15:24-28", "2 Corinthians 5:17", "Romans 8:19-23"]
 date_created: 2026-09-28
-date_modified: 2026-11-16
+date_modified: 2026-12-27
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -265,7 +265,7 @@ John, "the Word became flesh and dwelt among us" (John 1:14, ESV), and four time
 The voice is quoting a promise God made at Sinai. "I will make my dwelling among you … and will be
 your God, and you shall be my people" (Leviticus 26:11-12, ESV). Ezekiel repeats it for the restored
 nation: "My dwelling place shall be with them" (Ezekiel 37:27, ESV). The Word tented among us for
-thirty-three years. In the new creation God tents with His people and never strikes the tent.
+about thirty-four years. In the new creation God tents with His people and never strikes the tent.
 The tears and the death in verse 4 come from Isaiah: "He will swallow up death forever; and the Lord
 GOD will wipe away tears from all faces" (Isaiah 25:8, ESV).
 
@@ -319,13 +319,16 @@ The Law counts in sevens, and then several times it adds a day.
 | A firstborn ox or sheep (Exodus 22:30) | "On the eighth day you shall give it to me" |
 | The priests' ordination (Leviticus 9:1, 23-24) | Ministry begins; "the glory of the LORD appeared to all the people" |
 | A cleansed leper (Leviticus 14:10, 23) | He is brought back "before the LORD" |
-| The Feast of Booths (Leviticus 23:36, 39) | A holy convocation and "a solemn rest" |
+| The altar of Ezekiel's temple (Ezekiel 43:26-27) | "From the eighth day onward … I will accept you" |
+| The Feast of Booths (Leviticus 23:36, 39; 2 Chronicles 7:9; Nehemiah 8:18) | A holy convocation and "a solemn rest" |
 
-Each time, seven days complete something and the eighth begins what the seven were for.
+In the first five, seven days complete something and the eighth begins what the seven were for. At
+Booths the eighth day closes the feast, "the closing special assembly" (Leviticus 23:36, NIV), and
+what it adds is rest.
 
 [![Seven rows of seven small squares, each followed by a gold eighth: a son's circumcision, a firstborn animal, the priests' ordination, a cleansed leper and the Feast of Booths from the Law, then, dashed as readings of the pattern, the day Jesus rose, the first day after the Sabbath, which Barnabas calls the eighth day, and the week of history followed by the new heaven and new earth. Below, Noah's household, the eight persons brought through water whom Peter makes the pattern of baptism and the resurrection (1 Peter 3:20-21).](../assets/img/last-things/eighth-day.svg)](../assets/img/last-things/eighth-day.svg)
 
-The Feast of Booths makes the point most clearly. Its last day is <span dir="rtl">הַשְּׁמִינִי</span>
+The last day of Booths is <span dir="rtl">הַשְּׁמִינִי</span>
 (*hashemini*, H8066), "the eighth," and it is called an <span dir="rtl">עֲצֶרֶת</span> (*atzeret*,
 H6116), a "solemn assembly" (Leviticus 23:36). It is also a <span dir="rtl">שַׁבָּתוֹן</span>
 (*shabbaton*, H7677), "a solemn rest" (Leviticus 23:39), the same word the verse uses for the first day. The
@@ -365,8 +368,7 @@ year to worship the King, the LORD of hosts, and to keep the Feast of Booths" (Z
 In Revelation the great multitude carries "palm branches" (Revelation 7:9), the branches of Booths (Leviticus
 23:40), and the One on the throne will "shelter them with his presence" (Revelation 7:15, ESV), the verb
 σκηνόω again. On a dispensational reading the seven days of Booths picture the kingdom, and the
-eighth day pictures the new creation that follows it. That is typology, and it rests on the pattern
-above; no verse states it.
+eighth day pictures the new creation that follows it. That is typology; no verse states it.
 
 On "the last day of the feast, the great day," Jesus stood and cried, "If anyone thirsts, let him come
 to me and drink" (John 7:37, ESV). The *NKJV Cultural Backgrounds Study Bible* calls it "the
@@ -385,7 +387,8 @@ caution. What the pattern carries is what Revelation 21 states outright: after t
 beginning that God makes, and it does not run down.
 
 **This shows that God finishes His work and then begins something that never needs finishing.**
-Jesus rose on the first day of that week. So your resurrection is already dated on God's calendar.
+Jesus rose the day after the Sabbath, "the firstfruits of those who have fallen asleep"
+(1 Corinthians 15:20, ESV). So you can wait for your own resurrection knowing that His has happened.
 
 ## The age to come
 
@@ -516,3 +519,6 @@ cannot be shaken" (Hebrews 12:28, ESV).
   problem at 2 Peter 3:10, and renewal or replacement.
 - [The Bride of Christ](../israel-and-church/bride-of-christ.md) and [The Wife of the
   Lamb](../israel-and-church/wife-of-the-lamb.md) — the Lamb's wife, homed in the new creation.
+- [Tabernacles](../feasts/tabernacles.md) — the feast whose eighth day this study reads.
+- [The last days, step by step](/timeline/#last-days&event=eighth_day) — the eighth day on the
+  timeline.

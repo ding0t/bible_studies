@@ -5,7 +5,7 @@ description: "When the marriage of the Lamb comes, Scripture begins calling the 
 tags: ["revelation", "hosea", "isaiah", "1-corinthians", "2-corinthians", "hebrews", "ephesians", "romans", "1-peter", "2-timothy", "dispensationalism", "marriage", "covenant", "method/word-study", "lang/greek", "lang/hebrew"]
 draft: false
 primary_passage: "Revelation 19:7-9; Revelation 21:1-14"
-bible_references: ["Revelation 19:7", "Revelation 21:2", "Revelation 21:9", "Revelation 22:17", "Revelation 18:23", "Revelation 20:6", "Revelation 22:3-5", "Hosea 2:16", "Isaiah 54:5", "Hebrews 4:9-11", "2 Timothy 2:12", "1 Corinthians 4:8", "Ephesians 1:5", "Ephesians 1:11", "Ephesians 1:14", "Ephesians 1:18", "Ephesians 2:19", "Ephesians 3:15", "Ephesians 5:31", "1 Peter 1:4", "1 Peter 2:9", "Malachi 3:17", "Romans 8:15-17", "Romans 8:23", "Romans 9:4", "Galatians 4:5", "1 Corinthians 6:17", "Hosea 2:14-23", "Isaiah 54:7", "Isaiah 62:4", "Romans 9:25", "Romans 11:26", "2 Corinthians 11:2", "Revelation 19:11", "Zechariah 12:10", "John 3:29", "Matthew 11:11", "Revelation 21:3", "Revelation 21:12-14", "Revelation 21:24", "Ephesians 2:20", "1 Corinthians 10:32", "Hebrews 12:22-23", "Hebrews 11:10", "Hebrews 11:16", "John 14:2", "Revelation 5:10", "Hosea 2:17", "Genesis 2:24", "Leviticus 26:12", "Ezekiel 37:27", "Revelation 12:6", "Romans 11:17", "Romans 11:24", "Galatians 4:24", "Galatians 4:26-28", "Galatians 4:31", "Isaiah 54:1"]
+bible_references: ["Revelation 19:7", "Revelation 21:2", "Revelation 21:9", "Revelation 22:17", "Revelation 18:23", "Revelation 20:6", "Revelation 22:3-5", "Hosea 2:16", "Isaiah 54:5", "Hebrews 4:9-11", "2 Timothy 2:12", "1 Corinthians 4:8", "Ephesians 1:5", "Ephesians 1:11", "Ephesians 1:14", "Ephesians 1:18", "Ephesians 2:19", "Ephesians 3:15", "Ephesians 5:31", "1 Peter 1:4", "1 Peter 2:9", "Malachi 3:17", "Romans 8:15-17", "Romans 8:23", "Romans 9:4", "Galatians 4:5", "1 Corinthians 6:17", "Hosea 2:14-23", "Isaiah 54:7", "Isaiah 62:4", "Romans 9:25", "Romans 11:26", "2 Corinthians 11:2", "Revelation 19:11", "Zechariah 12:10", "John 3:29", "Matthew 11:11", "Revelation 21:3", "Revelation 21:12-14", "Revelation 21:24", "Ephesians 2:20", "1 Corinthians 10:32", "Hebrews 12:22-23", "Hebrews 11:10", "Hebrews 11:16", "John 14:2", "Revelation 5:10", "Hosea 2:17", "Genesis 2:24", "Leviticus 26:12", "Ezekiel 37:27", "Revelation 12:6", "Romans 11:17", "Romans 11:24", "Galatians 4:24", "Galatians 4:26-28", "Galatians 4:31", "Isaiah 54:1", "Matthew 1:20", "Revelation 19:9", "Revelation 19:17"]
 date_created: 2026-09-25
 date_modified: 2026-12-27
 ai_provider_models:
@@ -113,9 +113,28 @@ Arniou*, Revelation 21:9). The *Legacy Standard Bible* footnotes the word at Rev
 **So Scripture gives her a second title, and gives it at the point the marriage comes.**
 Revelation 19:7 announces that the γάμος (*gamos*, G1062) has come and calls her His wife in the same
 sentence. From there both names are hers — νύμφη at Revelation 21:2 and 22:17, γυνή at 19:7, and 21:9 setting
-the two side by side in one phrase. She keeps the bridal name the way a bridegroom keeps it, with a
+the two side by side in one phrase.
+
+The noun alone does not prove the change. Greek calls a betrothed woman γυνή too: the angel tells
+Joseph to take Mary, still betrothed, "as your wife" (Matthew 1:20, ESV), and the Septuagint uses the
+word of a betrothed woman at Deuteronomy 22:24. What marks the moment is the verb beside it: the
+marriage "has come," ἦλθεν (*ēlthen*). Paul called the church betrothed (2 Corinthians 11:2), and here heaven
+says the wedding has arrived. She keeps the bridal name the way a bridegroom keeps it, with a
 wife's standing under it. **This shows that God means His people to belong to Him the way a wife
 belongs to her husband: by covenant, in love, for good.**
+
+### Two suppers
+
+The angel then has John write, "Blessed are those who are invited to the marriage supper of the Lamb"
+(Revelation 19:9, ESV). The marriage is announced in heaven, before the King rides out. When the
+supper is served the verse does not say, and [The Bride of
+Christ](bride-of-christ.md#the-marriage-in-heaven-and-a-supper-with-no-date-given) weighs the two
+readings: in heaven with the marriage, or on earth as the kingdom opens.
+
+Eight verses on, another angel calls the birds to "the great supper of God" (Revelation 19:17, ESV),
+where the armies that came against Christ are the meal. The word is the same, δεῖπνον (*deipnon*,
+G1173). **This shows that God invites before He judges.** The invitation comes first, and it is open
+to you now: "let the one who is thirsty come" (Revelation 22:17, ESV).
 
 ## One city, and every people in it
 
@@ -138,7 +157,7 @@ Hosea says what changes when she comes back. "In that day, declares the LORD, yo
 <span dir="rtl">אִישִׁי</span> (*ishi*, "my man," H376) and <span dir="rtl">בַּעְלִי</span>
 (*baʿli*, H1180), and <span dir="rtl">בַּעַל</span> (*baʿal*, H1167) is the ownership word — master, possessor, and
 the name of the Canaanite storm god she had been chasing. Isaiah uses the same root affirmingly,
-calling the LORD <span dir="rtl">בֹּעֲלַיִךְ</span> (*boʿalayik*), "your husband" (Isaiah 54:5), so the root
+calling the LORD <span dir="rtl">בֹעֲלַיִךְ</span> (*boʿalayik*), "your husband" (Isaiah 54:5), so the root
 itself is not the problem. The next verse gives the reason: "I will remove the names of the Baals from her mouth"
 (Hosea 2:17, ESV). The *ESV Study Bible* reads the change as separating the LORD's name from Baal's,
 since Israel had fused the two (note on Hosea 2:16-17). The CSB footnotes "My Master" and the LSB
@@ -292,7 +311,8 @@ ESV), in the Greek text the ESV follows; the SBL Greek New Testament reads the p
 
 A wife shares her husband's house, his name and his standing; that
 is what a marriage was for in the culture the image comes from, and Revelation 22:4 puts His name on
-their foreheads. God intends His bride to share His kingdom. Second Timothy 2:12 calls believers to endure
+their foreheads. God intends His bride to share His kingdom, and [The Thousand
+Years](../last-things/the-thousand-years.md#what-the-saints-do) sets out what that reign holds. Second Timothy 2:12 calls believers to endure
 until that reign.
 
 ### The inheritance, and whose it is
@@ -396,7 +416,7 @@ That face is where the whole story ends, and you will see it.
   reads ἡ γυνὴ αὐτοῦ (*hē gynē autou*) where English versions print "Bride", that Revelation 21:9
   carries νύμφη and γυνή together, and the Hebrew of Hosea 2:16 (<span dir="rtl">אִישִׁי</span>,
   *ishi*, against <span dir="rtl">בַּעְלִי</span>, *baʿli*) and Isaiah 54:5
-  (<span dir="rtl">בֹּעֲלַיִךְ</span>, *boʿalayik*).
+  (<span dir="rtl">בֹעֲלַיִךְ</span>, *boʿalayik*).
 - Legacy Standard Bible (The Lockman Foundation / Three Sixteen Publishing) — its translators'
   footnote at Revelation 19:7, "Lit wife," quoted with attribution as independent corroboration of
   the γυνή reading above.
@@ -411,6 +431,12 @@ That face is where the whole story ends, and you will see it.
 
 - [To Live Is Christ](../christian-life/to-live-is-christ.md) — the days between the betrothal and the wedding, and what they are for.
 - [The Bride of Christ](bride-of-christ.md) — the betrothal pattern this study continues from.
+- [The Thousand Years](../last-things/the-thousand-years.md) — the reign she shares.
+- [The New Jerusalem](../last-things/new-jerusalem.md) and [A New Heaven and a New
+  Earth](../last-things/new-heaven-and-new-earth.md) — the city that carries her name, and the
+  creation it comes down into.
+- [The last days, step by step](/timeline/#last-days&event=marriage_of_lamb) — where the marriage
+  stands on the timeline.
 - [Israel and the Church](israel-and-the-church.md) — the three-group reading of 1 Corinthians
   10:32, and what Romans 11 says is still ahead for Israel.
 - [A Day Is as a Thousand Years](../last-things/day-is-a-thousand-years.md) — σαββατισμός (*sabbatismos*) at

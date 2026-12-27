@@ -198,3 +198,18 @@ fix_2026-09-28:
 
 published_2026-09-28: "draft: false after the three-study review and fixes; commentary_index.py and section_index.py re-run; mkdocs build --strict clean."
 restore_links_when_heaven_and_earth_publishes: "Four mentions of *Heaven and Earth Will Pass Away* (in preparation) were unlinked because that study is still a draft. Restore: line ~149 -> heaven-and-earth-will-pass-away.md#where-it-falls; ~160 -> #water-then-fire; ~239 -> #renewal-or-replacement; References list -> heaven-and-earth-will-pass-away.md."
+
+review_2026-12-27:
+  asked: "Author asked for a review of the wife, supper, bride, millennium and eighth-day studies together, and of how their siblings fit."
+  checked: "Every quotation against its translation (385 across the four studies, all pass); 694 internal links and anchors across 23 files (none broken, none to a draft); every stated word count by concordance; 1 Enoch, 2 Baruch and 2 Enoch quotations against the raw files; stored evidence replayed; cross_study_claims on Revelation 19 and 20; statement of faith."
+  not_checked: "Patristic, Mishnah and Bible Knowledge Commentary quotations were not re-read this time."
+  critical: []
+  moderate:
+    - "'Each time, seven days complete something and the eighth begins what the seven were for' overstates Booths, whose eighth day is a closing assembly (NIV Lev 23:36; LXX exodion). Say so and keep the type."
+    - "'Your resurrection is already dated on God's calendar' sits badly with the site's order (the church is raised before the thousand years) and with its refusal to date."
+  minor:
+    - "'tented among us for thirty-three years': the site's own dates (2 BC to AD 33) give about thirty-four."
+    - "Suggested additions to the eighth-day table: Ezek 43:27, 2 Chr 7:9, Neh 8:18."
+    - "Discussion questions have no facet labels and no Be Transformed question (already queued in the discussion-questions sweep)."
+  timeline: "docs/data/chronology.json now opens this study from the last-days view (#last-days), at the section that treats each event."
+  status_after: "Author approved the fixes the same day. Applied: Booths closing day disclosed, Ezek 43:27 row and references added, resurrection line and thirty-four years corrected, links."

@@ -8,7 +8,7 @@ draft: false
 primary_passage: "Revelation 20:1-10"
 bible_references: ["Revelation 19:11-21", "Revelation 20:11-15", "Revelation 2:8", "Revelation 2:26-27", "Revelation 3:21", "Revelation 5:10", "Revelation 1:6", "Revelation 12:9", "Revelation 13:14", "Revelation 16:14", "Revelation 21:22", "Psalm 2:6-9", "Psalm 72:1-17", "Psalm 110:1-2", "Isaiah 2:2-4", "Isaiah 11:1-10", "Isaiah 24:21-23", "Isaiah 65:17-25", "Micah 4:1-5", "Zechariah 14:9", "Zechariah 14:16-19", "Daniel 7:9", "Daniel 7:18", "Daniel 7:22", "Daniel 7:27", "Ezekiel 43:10-11", "Ezekiel 43:18-21", "Ezekiel 45:15-17", "Matthew 12:29", "Matthew 13:30", "Matthew 13:33", "Matthew 19:28", "Matthew 25:21", "Matthew 25:31-34", "Luke 18:8", "Luke 19:15-19", "Luke 22:29-30", "John 5:25-29", "1 Corinthians 6:2-3", "1 Corinthians 15:23-25", "2 Corinthians 4:4", "Ephesians 2:6", "2 Timothy 2:12", "Acts 4:25-27", "Acts 13:33", "Romans 15:12", "Acts 1:6", "Joel 1:4", "Acts 15:14", "Hebrews 9:13", "Hebrews 10:18", "1 Peter 5:8", "Revelation 16:19-20", "Isaiah 24:1", "Ezekiel 39:9-16", "Daniel 12:11-12", "Matthew 25:31-32", "Isaiah 61:1-4", "Luke 4:16-21", "Amos 9:11-15", "Acts 15:16", "Ezekiel 36:33-36", "Joel 2:25", "Zechariah 14:4-10", "Ezekiel 47:1-12", "Isaiah 35:1", "Acts 3:21", "Titus 3:5", "Ezekiel 45:20", "Acts 3:20", "Revelation 21:5", "John 5:28-29", "Matthew 25:31-46"]
 date_created: 2026-11-15
-date_modified: 2026-12-06
+date_modified: 2026-12-27
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -165,7 +165,8 @@ Verse 6 says what the risen do:
 > thousand years.
 
 Its people are risen. They serve as ἱερεῖς (*hiereis*, hee-er-ACE,
-G2409), priests. And they reign "with him," which is Christ's own reign shared.
+G2409), priests. And they reign "with him," as a [wife shares her husband's
+rule](../israel-and-church/wife-of-the-lamb.md#reigning-with-him).
 
 ### The release and the last rebellion
 
@@ -174,8 +175,8 @@ four corners of the earth, Gog and Magog, to gather them for battle; their numbe
 the sea" (Revelation 20:7-8, ESV). They surround "the camp of the saints and the beloved city," and
 "fire came down from heaven and consumed them" (Revelation 20:9, ESV). The devil is thrown "into the
 lake of fire and sulfur where the beast and the false prophet were" (Revelation 20:10, ESV). Then
-comes the great white throne (Revelation 20:11-15). What follows, and why the old earth ends there, is
-worked through in [A New Heaven and a New Earth](new-heaven-and-new-earth.md#after-the-thousand-years).
+comes the great white throne (Revelation 20:11-15). [A New Heaven and a New
+Earth](new-heaven-and-new-earth.md#after-the-thousand-years) goes on from there.
 
 After a thousand years under a righteous King, with the tempter shut away, a multitude still follows
 him the moment he is let out. **This shows that
@@ -383,9 +384,8 @@ against the 1,260 days of the tribulation's second half, and with the 1,335 coun
 day, that is thirty days past the end and then forty-five more. Daniel does not say what they hold.
 Many dispensational interpreters suggest a time of transition between the return and the settled reign: the judgment of
 the nations, when "the Son of Man comes in his glory... Before him will be gathered all the nations"
-(Matthew 25:31-32, ESV), and the setting in order of the land. That is an inference, and [the
-Tribulation study](tribulation.md#one-span-counted-three-ways) sets out how the three spans are
-counted.
+(Matthew 25:31-32, ESV), and the setting in order of the land. That is an inference; [the
+Tribulation study](tribulation.md#one-span-counted-three-ways) counts the three spans.
 
 ### Rebuilding the ruins
 
@@ -446,7 +446,7 @@ ready for you then (Luke 19:17).
 
 ## What the saints do
 
-The table marks each task: what Scripture states, what is inferred, and whom the text says it of.
+The table marks what Scripture states, what is inferred, and of whom.
 
 | Task | Text | Stated or inferred | Said of |
 |---|---|---|---|
@@ -698,6 +698,11 @@ and a reign with Christ.
 - [First Take the Log Out](../christian-life/first-take-the-log-out.md#the-saints-who-will-judge-the-world-and-angels):
   the saints who will judge the world and angels.
 - [The Judgment Seat of Christ](judgment-seat-of-christ.md): where the rewards are given.
+- [The Bride of Christ](../israel-and-church/bride-of-christ.md) and [The Wife of the
+  Lamb](../israel-and-church/wife-of-the-lamb.md): the marriage before the reign, and the reign as a
+  wife's share.
+- [The last days, step by step](/timeline/#last-days&event=millennium): the thousand years on the
+  timeline.
 - [Tabernacles](../feasts/tabernacles.md#zechariah-14): Zechariah 14 and the nations' feast.
 - [The Tribulation](tribulation.md): the week that ends at Revelation 19, and the martyrs of
   Revelation 20:4.

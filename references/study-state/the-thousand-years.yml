@@ -333,3 +333,14 @@ readability_2026-11-17:
     - "Theological landings that sit under a narrower sub-heading: 'Put together, these passages...' under 'A prison, then a reckoning' and 'This shows that God finishes what He starts' under the new restoring sub-section close their whole ## sections; a heading for two sentences was not judged a win."
     - "'After the rider on the white horse' ends on method ('this study reads the chapter for what happens in them'); minor, not in the opening."
 read_recommendations_applied_2026-11-19: "At the author's request. 'After the rider' ends by naming the chapter's three movements in place of the method sentence; 'What the saints do' gains a sentence after the table (four tasks stated, four inferred); 'Rebuilding the ruins' bullets turned into three prose paragraphs; 'Who lives in the kingdom' moved, unchanged, to follow 'Where this study stands', ahead of the sections that rely on it, and the outline's Three readings bullet says so. Left: no sub-heading for the Gog timing paragraph (section 177 words) and the two closing 'this shows' lines under narrow sub-headings."
+
+review_2026-12-27:
+  asked: "Author asked for a review of the wife, supper, bride, millennium and eighth-day studies together, and of how their siblings fit."
+  checked: "Every quotation against its translation (385 across the four studies, all pass); 694 internal links and anchors across 23 files (none broken, none to a draft); every stated word count by concordance; 1 Enoch, 2 Baruch and 2 Enoch quotations against the raw files; stored evidence replayed; cross_study_claims on Revelation 19 and 20; statement of faith."
+  not_checked: "Patristic, Mishnah and Bible Knowledge Commentary quotations were not re-read this time."
+  critical: []
+  moderate:
+    - "'What the saints do' never says the reign is shared as a wife shares it, and the page links neither wife-of-the-lamb#reigning-with-him nor bride-of-christ."
+  minor: []
+  timeline: "docs/data/chronology.json now opens this study from the last-days view (#last-days), at the section that treats each event."
+  status_after: "Author approved the fixes the same day. Applied: reign linked to the wife study; one sentence tightened."
