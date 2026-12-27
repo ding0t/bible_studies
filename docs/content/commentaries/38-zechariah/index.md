@@ -25,5 +25,5 @@ draft: false
 - [Chapter 11](chapter-011.md) — 4 study(ies)
 - [Chapter 12](chapter-012.md) — 14 study(ies)
 - [Chapter 13](chapter-013.md) — 6 study(ies)
-- [Chapter 14](chapter-014.md) — 15 study(ies)
+- [Chapter 14](chapter-014.md) — 14 study(ies)
 <!-- commentary-index:auto-end -->

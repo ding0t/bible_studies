@@ -4,7 +4,7 @@ category: "other"
 description: "End-times prophecy, read dispensationally."
 draft: false
 date_created: 2026-08-07
-date_modified: 2026-12-26
+date_modified: 2026-12-27
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -141,7 +141,7 @@ End-times prophecy, read dispensationally.
 
     ---
 
-    Clarence Larkin's classic dispensational charts -- the seven thousand years of human history, the relation of Jew, Gentile, and Church, and the underworld -- with the seven thousand years redrawn on this site's chronology and the underworld redrawn with this site's verses.
+    How to read a chart of the last days: the seventy weeks of Daniel 9 and the thousand years of Revelation 20 as the frame God gave, what Scripture counts, orders and leaves open, and Clarence Larkin's three classic charts tested by it.
 
     [:octicons-arrow-right-24: Read](prophecy-chart.md)
 

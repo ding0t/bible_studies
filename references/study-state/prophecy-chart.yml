@@ -3,8 +3,28 @@ title: "Charting End Times"
 status: published
 target_path: "docs/content/last-things/prophecy-chart.md"
 
-primary_passage: ""
-supporting_passages: ["Genesis 1:1-2:3", "Daniel 9:27", "1 Thessalonians 4:16-17", "Revelation 20:1-6"]
+primary_passage: "Daniel 9:24-27; Revelation 20:1-15"
+supporting_passages: ["Habakkuk 2:2-3", "Daniel 7:7-27", "Daniel 12:7-13", "Revelation 13:1-7", "Revelation 19:7-21", "Acts 1:6-8", "Genesis 1:1-2:3", "1 Thessalonians 4:16-17"]
+sibling_studies:
+  - {slug: prophecy-events-times, role: primary, use: link, note: "which decree, and the arithmetic of the sixty-nine weeks"}
+  - {slug: immediately-after, role: primary, use: link, note: "the gap and the contested he of Daniel 9:27; back-link added"}
+  - {slug: tribulation, role: primary, use: link, note: "the week itself; already links here"}
+  - {slug: the-image-and-the-kingdoms, role: cited, use: build-on, note: "names the little horn and Revelation 13:5; this study adds the six-row join between Daniel 7 and Revelation 13, 19-20"}
+  - {slug: the-thousand-years, role: primary, use: link, note: "the three readings with their reasons; back-link added"}
+  - {slug: rapture, role: cited, use: link, note: "the inferred placing before the week"}
+  - {slug: bride-of-christ, role: cited, use: link, note: "marriage in heaven, supper as the kingdom opens"}
+  - {slug: day-is-a-thousand-years, role: cited, use: link, note: "the week of ages and why no date has been right"}
+  - {slug: at-home-with-the-lord, role: cited, use: link, note: "the underworld plate"}
+thesis: "God drew the frame of the last days Himself, one week of years still to come (Daniel 9:24-27) and a thousand years after the King returns (Revelation 20), so you can trust a chart as far as it follows what He counted, and leave the day with the Father."
+outline:
+  - {section: "Why draw prophecy at all", says: "God wants prophecy plain (Habakkuk 2:2); Daniel met a number with prayer"}
+  - {section: "The first count: seventy weeks", says: "what is counted, what is only ordered, three questions linked out"}
+  - {section: "The second count: a thousand years", says: "six times, three with ended; the sequence is contested and linked out"}
+  - {section: "What joins the two", says: "one beast, in six correspondences"}
+  - {section: "Three kinds of line", says: "counted, ordered, inferred; the rule and its plate"}
+  - {section: "Larkin's three charts", says: "each tested by the rule, and where this site differs"}
+  - {section: "What the frame shows about God", says: "He limits evil, keeps the day, keeps your place"}
+word_budget: 4000
 genre: [topical, apocalyptic]
 
 stages:
@@ -39,7 +59,57 @@ open_questions:
   - "Larkin's own printed dates (Eden 4000 BC, Solomon 1000 BC) were deliberately NOT adopted as this site's chronology -- flagged as his own era's estimate, distinct from the Zadok/genealogy-times.md figures. Not a contradiction to resolve, just a distinction to keep visible."
 resources_consulted:
   - {type: other, title: "Clarence Larkin, Dispensational Truth (1918/1920)", note: "source of both chart images already committed to docs/content/assets/img/larkin/"}
-last_updated: "2026-08-04"
+last_updated: "2026-12-27"
+
+development_2026-12-27: >
+  Grown into a full study at the author's request (backlog 5.11), replacing the 2026-12-26 advice against
+  it. To keep clear of Tribulation, Rapture and The Thousand Years, it argues only what they do not: the
+  join between Daniel 9 and Revelation 20, and a rule for testing a chart. All Larkin plates, redrawings
+  and section anchors were kept. New plate: three-kinds-of-line.svg (utils/build_last_things_graphics.py).
+  Self-checked by the drafting session only; read-bible-study and review-bible-study belong to another.
+
+larkin_ad_2000_2026-12-27: >
+  At the author's request the page says why Larkin's plate prints AD 2000. Source: Dispensational Truth,
+  chapter 4, "The Second Coming of Christ", read at blueletterbible.org/study/larkin/dt/04.cfm. He
+  reckons about 4,000 years from Adam to Christ and two more days to AD 2000, infers the return before
+  the century closes, then says the chronology is too confused to fix a date and cites Mark 13:32.
+
+evidence:
+  - {id: hab2-2, what: "ESV Hab 2:2", tool: study_verse, args: {book: Hab, chapter: 2, verse: 2, work_id: esv-study-bible}, expect_contains: "make it plain on tablets", checked: 2026-12-27}
+  - {id: hab2-3, what: "ESV Hab 2:3", tool: study_verse, args: {book: Hab, chapter: 2, verse: 3, work_id: esv-study-bible}, expect_contains: "it will surely come; it will not delay", checked: 2026-12-27}
+  - {id: heb10-37, what: "ESV Heb 10:37", tool: study_verse, args: {book: Heb, chapter: 10, verse: 37, work_id: esv-study-bible}, expect_contains: "the coming one will come", checked: 2026-12-27}
+  - {id: dan9-2, what: "ESV Dan 9:2", tool: study_verse, args: {book: Dan, chapter: 9, verse: 2, work_id: esv-study-bible}, expect_contains: "perceived in the books the number of years", checked: 2026-12-27}
+  - {id: dan9-3, what: "ESV Dan 9:3", tool: study_verse, args: {book: Dan, chapter: 9, verse: 3, work_id: esv-study-bible}, expect_contains: "seeking him by prayer and pleas for mercy", checked: 2026-12-27}
+  - {id: dan9-24, what: "ESV Dan 9:24", tool: study_verse, args: {book: Dan, chapter: 9, verse: 24, work_id: esv-study-bible}, expect_contains: "Seventy weeks are decreed", checked: 2026-12-27}
+  - {id: dan9-25, what: "ESV Dan 9:25", tool: study_verse, args: {book: Dan, chapter: 9, verse: 25, work_id: esv-study-bible}, expect_contains: "the coming of an anointed one, a prince", checked: 2026-12-27}
+  - {id: dan9-26, what: "ESV Dan 9:26", tool: study_verse, args: {book: Dan, chapter: 9, verse: 26, work_id: esv-study-bible}, expect_contains: "after the sixty-two weeks", checked: 2026-12-27}
+  - {id: dan9-27, what: "ESV Dan 9:27", tool: study_verse, args: {book: Dan, chapter: 9, verse: 27, work_id: esv-study-bible}, expect_contains: "for half of the week", checked: 2026-12-27}
+  - {id: dan7-7, what: "ESV Dan 7:7", tool: study_verse, args: {book: Dan, chapter: 7, verse: 7, work_id: esv-study-bible}, expect_contains: "it had ten horns", checked: 2026-12-27}
+  - {id: dan7-8, what: "ESV Dan 7:8", tool: study_verse, args: {book: Dan, chapter: 7, verse: 8, work_id: esv-study-bible}, expect_contains: "a mouth speaking great things", checked: 2026-12-27}
+  - {id: dan7-11, what: "ESV Dan 7:11", tool: study_verse, args: {book: Dan, chapter: 7, verse: 11, work_id: esv-study-bible}, expect_contains: "given over to be burned with fire", checked: 2026-12-27}
+  - {id: dan7-21, what: "ESV Dan 7:21", tool: study_verse, args: {book: Dan, chapter: 7, verse: 21, work_id: esv-study-bible}, expect_contains: "made war with the saints and prevailed over them", checked: 2026-12-27}
+  - {id: dan7-22, what: "ESV Dan 7:22", tool: study_verse, args: {book: Dan, chapter: 7, verse: 22, work_id: esv-study-bible}, expect_contains: "the saints possessed the kingdom", checked: 2026-12-27}
+  - {id: dan7-25, what: "ESV Dan 7:25", tool: study_verse, args: {book: Dan, chapter: 7, verse: 25, work_id: esv-study-bible}, expect_contains: "a time, times, and half a time", checked: 2026-12-27}
+  - {id: dan12-8, what: "ESV Dan 12:8", tool: study_verse, args: {book: Dan, chapter: 12, verse: 8, work_id: esv-study-bible}, expect_contains: "I heard, but I did not understand", checked: 2026-12-27}
+  - {id: dan12-11, what: "ESV Dan 12:11", tool: study_verse, args: {book: Dan, chapter: 12, verse: 11, work_id: esv-study-bible}, expect_contains: "the abomination that makes desolate is set up", checked: 2026-12-27}
+  - {id: dan12-13, what: "ESV Dan 12:13", tool: study_verse, args: {book: Dan, chapter: 12, verse: 13, work_id: esv-study-bible}, expect_contains: "stand in your allotted place", checked: 2026-12-27}
+  - {id: rev13-1, what: "ESV Rev 13:1", tool: study_verse, args: {book: Rev, chapter: 13, verse: 1, work_id: esv-study-bible}, expect_contains: "with ten horns and seven heads", checked: 2026-12-27}
+  - {id: rev13-5, what: "ESV Rev 13:5", tool: study_verse, args: {book: Rev, chapter: 13, verse: 5, work_id: esv-study-bible}, expect_contains: "allowed to exercise authority for forty-two months", checked: 2026-12-27}
+  - {id: rev13-7, what: "ESV Rev 13:7", tool: study_verse, args: {book: Rev, chapter: 13, verse: 7, work_id: esv-study-bible}, expect_contains: "allowed to make war on the saints and to conquer them", checked: 2026-12-27}
+  - {id: rev19-20, what: "ESV Rev 19:20", tool: study_verse, args: {book: Rev, chapter: 19, verse: 20, work_id: esv-study-bible}, expect_contains: "thrown alive into the lake of fire", checked: 2026-12-27}
+  - {id: rev20-3, what: "ESV Rev 20:3", tool: study_verse, args: {book: Rev, chapter: 20, verse: 3, work_id: esv-study-bible}, expect_contains: "until the thousand years were ended", checked: 2026-12-27}
+  - {id: rev20-4, what: "ESV Rev 20:4", tool: study_verse, args: {book: Rev, chapter: 20, verse: 4, work_id: esv-study-bible}, expect_contains: "reigned with Christ for a thousand years", checked: 2026-12-27}
+  - {id: rev20-5, what: "ESV Rev 20:5", tool: study_verse, args: {book: Rev, chapter: 20, verse: 5, work_id: esv-study-bible}, expect_contains: "until the thousand years were ended", checked: 2026-12-27}
+  - {id: rev20-7, what: "ESV Rev 20:7", tool: study_verse, args: {book: Rev, chapter: 20, verse: 7, work_id: esv-study-bible}, expect_contains: "when the thousand years are ended", checked: 2026-12-27}
+  - {id: rev20-10, what: "ESV Rev 20:10", tool: study_verse, args: {book: Rev, chapter: 20, verse: 10, work_id: esv-study-bible}, expect_contains: "where the beast and the false prophet were", checked: 2026-12-27}
+  - {id: rev12-12, what: "ESV Rev 12:12", tool: study_verse, args: {book: Rev, chapter: 12, verse: 12, work_id: esv-study-bible}, expect_contains: "he knows that his time is short", checked: 2026-12-27}
+  - {id: rev22-5, what: "ESV Rev 22:5", tool: study_verse, args: {book: Rev, chapter: 22, verse: 5, work_id: esv-study-bible}, expect_contains: "they will reign forever and ever", checked: 2026-12-27}
+  - {id: acts1-7, what: "ESV Acts 1:7", tool: study_verse, args: {book: Acts, chapter: 1, verse: 7, work_id: esv-study-bible}, expect_contains: "fixed by his own authority", checked: 2026-12-27}
+  - {id: mark13-32, what: "ESV Mark 13:32", tool: study_verse, args: {book: Mark, chapter: 13, verse: 32, work_id: esv-study-bible}, expect_contains: "nor the Son, but only the Father", checked: 2026-12-27}
+  - {id: john14-3, what: "ESV John 14:3", tool: study_verse, args: {book: John, chapter: 14, verse: 3, work_id: esv-study-bible}, expect_contains: "I will come again and will take you to myself", checked: 2026-12-27}
+  - {id: ba-ar, what: "Hab 2:2 is H0874", tool: bible_interlinear, args: {book: Hab, chapter: 2, verse: 2}, expect_contains: "H0874", checked: 2026-12-27}
+  - {id: nechtakh, what: "Dan 9:24 is H2852", tool: bible_interlinear, args: {book: Dan, chapter: 9, verse: 24}, expect_contains: "H2852", checked: 2026-12-27}
+  - {id: goral, what: "Dan 12:13 is H1486", tool: bible_interlinear, args: {book: Dan, chapter: 12, verse: 13}, expect_contains: "H1486", checked: 2026-12-27}
 
 chronology_alignment_2026-10-01: >
   The paragraph on Larkin's dates now gives the site's line (creation 3959 BC, year 6000 in AD 2042). The site's single chronology line, and the reason for each date, is recorded in

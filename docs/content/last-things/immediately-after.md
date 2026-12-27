@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Matthew 24:29-31; Daniel 9:24-27"
 bible_references: ["Matthew 24:1-31", "Daniel 9:1", "Matthew 4:20", "Matthew 26:74", "Mark 13:24", "Daniel 9:2", "Daniel 9:19", "Daniel 9:24-27", "Daniel 2:44", "Luke 21:20-24", "Luke 4:16-21", "Isaiah 61:1-2", "2 Thessalonians 2:3-4", "1 Thessalonians 4:16-17", "2 Thessalonians 2:1", "1 Corinthians 15:51", "Romans 11:25-26", "Hebrews 10:1-9", "Daniel 7:13-14", "Daniel 12:1", "Revelation 7:14", "Revelation 19:11-16", "Revelation 21:1-4", "Revelation 20:1-15", "2 Peter 3:7-13", "Zechariah 14:4", "Revelation 4:1", "Revelation 6:1-12", "1 Corinthians 15:3", "Zechariah 14:1-2", "Daniel 9:25"]
 date_created: 2026-09-26
-date_modified: 2026-12-26
+date_modified: 2026-12-27
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -390,6 +390,8 @@ began at the cross. So you, who are saved by that same atonement now, may look f
 - [The Olivet Discourse](olivet-discourse.md) — the whole discourse, including AD 70 and the
   abomination of desolation at verse 15.
 - [Chronology Anchors](../chronology/chronology-anchors.md) — dating the sixty-nine weeks.
+- [Charting End Times](prophecy-chart.md#three-kinds-of-line) — what Scripture counts, orders and leaves
+  open, on one chart.
 - [The Fig Tree and This Generation](fig-tree-and-this-generation.md) — Matthew 24:32-35 and the
   generation that sees the week begin.
 - [Israel's Regathering and Refining](../israel-and-church/israels-regathering-and-refining.md) — the

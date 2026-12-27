@@ -13,7 +13,6 @@ draft: false
 ## Studies referencing this chapter
 
 - [At Home with the Lord](../../last-things/at-home-with-the-lord.md) — 23:43
-- [Charting End Times](../../last-things/prophecy-chart.md) — 23:43
 - [Forgive Us Our Debts](../../christian-life/forgiveness.md) — 23:34
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 23:54
 - [Is Christ Divided?](../../christian-life/is-christ-divided.md) — 23:11

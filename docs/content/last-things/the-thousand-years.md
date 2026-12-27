@@ -705,5 +705,7 @@ and a reign with Christ.
 - [The last days, step by step](/timeline/#last-days&event=millennium): the thousand years on the
   timeline.
 - [Tabernacles](../feasts/tabernacles.md#zechariah-14): Zechariah 14 and the nations' feast.
+- [Charting End Times](prophecy-chart.md#what-joins-the-two): how the beast ties Daniel's last week to
+  these thousand years.
 - [The Tribulation](tribulation.md): the week that ends at Revelation 19, and the martyrs of
   Revelation 20:4.

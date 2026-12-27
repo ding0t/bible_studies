@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [Faith](../../salvation/faith.md) — 2:4 (primary passage)
+- [Charting End Times](../../last-things/prophecy-chart.md) — 2:2-3
 - [Pride](../../sin/pride.md) — 2:4
 - [Run the Race: Come to Me, All Who Are Weary](../../christian-life/run-the-race.md) — 2:3
 - [Verses Quoted Well](../../scripture/verses-quoted-well.md) — 2:4

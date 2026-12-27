@@ -2863,6 +2863,101 @@ def week_bar_small(x, y, w, h=14):
     return out
 
 
+# ---------------------------------------------------------------------------------------------
+# What Scripture counts, orders and leaves open: the frame both Larkin and this site draw on
+# (prophecy-chart.md). Counted lengths sit on the spine, ordered events on solid lines, and what a
+# reader infers in dashed cards, so the plate can be used to test any other chart.
+
+
+def three_kinds_of_line():
+    h = 1310
+    sx, sw = 178, 40                              # the spine
+    ex, ix, iw = sx + sw + 26, 494, 196           # ordered events, inferred cards
+    a0, a1 = 190, 350                             # sixty-nine weeks
+    b0, b1 = 560, 750                             # the seventieth week
+    c0, c1 = 800, 960                             # the thousand years
+    end = 1130
+    out = svg_open(
+        h,
+        "Three kinds of line",
+        "A chart of the last days in three columns, read top to bottom. Counted: sixty-nine weeks "
+        "(Daniel 9:25), one week in two halves (Daniel 9:27; Revelation 11:2-3; 13:5), and a thousand "
+        "years (Revelation 20:2-7), drawn as solid bars. Ordered, with no length given: the word to "
+        "restore Jerusalem, an anointed one cut off, the city and sanctuary destroyed, the covenant, "
+        "sacrifice stopped, the King's coming, Satan bound, the first resurrection, Satan released, the "
+        "great white throne, and the new heaven and new earth. Inferred, in dashed cards, as this site "
+        "reads them: the church age between the weeks, the church caught up before the last week, the "
+        "marriage of the Lamb in heaven, and the marriage supper as the kingdom opens.",
+    )
+    out += heading("Three Kinds of Line", "What Scripture counts, what it orders, and what a reader infers")
+    for x, w, label, sub in ((28, 190, "COUNTED", "a number in the text"),
+                             (ex, 230, "ORDERED", "before and after, no length"),
+                             (ix, iw, "INFERRED", "texts fitted together")):
+        out += banner(x + w / 2, 112, w - 34, label, size=13)
+        out.append(text(x + w / 2, 156, sub, 12.5, "middle", fill=MUTED, italic=True))
+
+    def bar(y0, y1, fill):
+        out.append(f'<rect x="{sx}" y="{y0}" width="{sw}" height="{y1 - y0}" fill="{fill}" '
+                   f'stroke="{INK}" stroke-width="1.6"/>')
+
+    def open_line(y0, y1):
+        out.append(f'<path d="M{sx + sw / 2} {y0 + 6} V{y1 - 6}" stroke="{MUTED}" stroke-width="2.5" '
+                   f'stroke-dasharray="3 6"/>')
+
+    def count(y, rows):
+        svg, _ = rows_svg(sx - 12, y, rows, 142, "end")
+        out.extend(svg)
+
+    def event(y, line, ref, colour=INK):
+        out.append(f'<path d="M{sx + sw / 2} {y} H{ex - 6}" stroke="{colour}" stroke-width="1.4"/>')
+        out.append(f'<circle cx="{sx + sw / 2}" cy="{y}" r="4.5" fill="{colour}" stroke="{PAPER}"/>')
+        svg, _ = rows_svg(ex, y - 13, [(line, "title"), (ref, "ref")], ix - ex - 14)
+        out.extend(svg)
+
+    def inferred(y, line, ref):
+        svg, _ = node(ix, y, iw, [(line, "body"), (ref, "ref")], dashed=True, pad=9)
+        out.extend(svg)
+
+    bar(a0, a1, GOLD)
+    open_line(a1, b0)
+    bar(b0, b1, RED_TINT)
+    out.append(f'<path d="M{sx - 6} {(b0 + b1) / 2} H{sx + sw + 6}" stroke="{RED}" stroke-width="3"/>')
+    open_line(b1, c0)
+    bar(c0, c1, GOLD)
+    open_line(c1, end)
+
+    count(a0 + 44, [("69 weeks", "big"), ("7 and then 62", "body"), ("Daniel 9:25", "ref")])
+    count(430, [("No number", "title"), ("Daniel gives none", "muted")])
+    count(b0 + 22, [("One week", "big"), ("in two halves", "body"), ("Daniel 9:27", "ref"),
+                    ("1,260 days, 42 months", "body"), ("Revelation 11:2-3; 13:5", "ref")])
+    count(c0 + 36, [("1,000 years", "big"), ("said six times", "body"), ("Revelation 20:2-7", "ref")])
+    count(1000, [("“a little while”", "quote"), ("Revelation 20:3", "ref")])
+
+    event(a0 + 6, "The word goes out to restore Jerusalem", "Daniel 9:25")
+    event(a1 + 30, "An anointed one is cut off", "Daniel 9:26", RED)
+    event(a1 + 102, "The city and the sanctuary are destroyed", "Daniel 9:26")
+    event(b0 + 6, "A strong covenant with many", "Daniel 9:27")
+    event((b0 + b1) / 2, "Sacrifice stopped", "Daniel 9:27; Matthew 24:15", RED)
+    event(b1 + 14, "The King comes; the beast is taken", "Revelation 19:11-20")
+    event(c0 + 34, "Satan bound", "Revelation 20:1-3")
+    event(c0 + 96, "The first resurrection: they reign with Christ", "Revelation 20:4-6")
+    event(c1 + 20, "Satan released, the last revolt", "Revelation 20:7-10", RED)
+    event(c1 + 90, "The great white throne", "Revelation 20:11-15")
+    event(end, "A new heaven and a new earth", "Revelation 21:1")
+
+    inferred(a1 + 44, "The church age fills the space between", "Ephesians 3:4-6")
+    inferred(a1 + 128, "The church caught up before the week", "1 Thessalonians 4:16-17; Revelation 3:10")
+    inferred(b0 + 60, "The marriage of the Lamb, in heaven, during the week", "Revelation 19:7-8")
+    inferred(c0 - 20, "The marriage supper, as the kingdom opens", "Revelation 19:9; Isaiah 25:6")
+
+    svg, _ = closing(h - 104, "“It is not for you to know times or seasons that the Father has fixed by his "
+                     "own authority.”", "Acts 1:7 (ESV)")
+    out += svg
+    out.append(credit(h))
+    out.append("</svg>")
+    return "\n".join(out)
+
+
 FEAST_OUT = ROOT / "docs" / "content" / "assets" / "img" / "feasts"
 FEAST_CHARTS = {
     "weeks-within-weeks": weeks_within_weeks,
@@ -2888,6 +2983,7 @@ CHARTS = {
     "one-realm-two-conditions": one_realm_two_conditions,
     "jew-gentile-church": jew_gentile_church,
     "pretribulational-order": pretribulation_order,
+    "three-kinds-of-line": three_kinds_of_line,
 }
 
 

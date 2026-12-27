@@ -12,5 +12,6 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Charting End Times](../../last-things/prophecy-chart.md) — 14:2
 - [Four Hundred and Eighty Years: From the Exodus to Solomon's Temple](../../chronology/four-hundred-and-eighty-years.md) — 14:7-10
 <!-- commentary-index:auto-end -->

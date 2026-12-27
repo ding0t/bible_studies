@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [The Image and the Kingdoms: Daniel 2 and 7 Through History](../../last-things/the-image-and-the-kingdoms.md) — 7:1-28 (primary passage)
+- [Charting End Times](../../last-things/prophecy-chart.md) — 7:7-27
 - [Dreams and Visions: Godly and Otherwise](../../holy-spirit/dreams-and-visions/index.md) — 7:1
 - [First Take the Log Out](../../christian-life/first-take-the-log-out.md) — 7:22
 - [Immediately After: Daniel's Seventieth Week and the Olivet Discourse](../../last-things/immediately-after.md) — 7:13-14

@@ -12,13 +12,13 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Charting End Times](../../last-things/prophecy-chart.md) — 20:1-15 (primary passage)
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 20:11-15 (primary passage)
 - [The Thousand Years: What the Saints Do When Christ Reigns](../../last-things/the-thousand-years.md) — 20:1-10 (primary passage)
 - [A Day Is a Thousand Years](../../last-things/day-is-a-thousand-years.md) — 20:1-7
 - [A New Heaven and a New Earth](../../last-things/new-heaven-and-new-earth.md) — 20:7-15
 - [At Home with the Lord](../../last-things/at-home-with-the-lord.md) — 20:13-14
 - [Bible Prophecy Essentials](../../last-things/prophecy-essentials.md) — 20:1-6
-- [Charting End Times](../../last-things/prophecy-chart.md) — 20:1-6
 - [Ezekiel's Temple: The Glory Comes Back to Stay](../../last-things/ezekiels-temple.md) — 20:1-9
 - [First Take the Log Out](../../christian-life/first-take-the-log-out.md) — 20:4
 - [Heaven and Earth Will Pass Away](../../last-things/heaven-and-earth-will-pass-away.md) — 20:4-15

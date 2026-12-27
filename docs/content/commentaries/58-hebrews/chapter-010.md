@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [A Day Is a Thousand Years](../../last-things/day-is-a-thousand-years.md) — 10:25
+- [Charting End Times](../../last-things/prophecy-chart.md) — 10:37
 - [Ezekiel's Temple: The Glory Comes Back to Stay](../../last-things/ezekiels-temple.md) — 10:9-11
 - [Faith](../../salvation/faith.md) — 10:38-39
 - [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 10:1

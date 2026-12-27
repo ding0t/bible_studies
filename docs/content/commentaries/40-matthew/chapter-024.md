@@ -25,6 +25,7 @@ draft: false
 - [Archaeological Sites](../../scripture/archaeological-sites.md) — 24:1-2
 - [Be Prepared: A Reason for the Hope That Is in You](../../christian-life/be-prepared.md) — 24:44
 - [Bible Prophecy Essentials](../../last-things/prophecy-essentials.md) — 24:1-2
+- [Charting End Times](../../last-things/prophecy-chart.md) — 24:15
 - [Dating the Nativity: 3/2 BC](../../chronology/dating-the-nativity.md) — 24:20
 - [Feast of Trumpets: Yom Teruah](../../feasts/trumpets.md) — 24:30-31
 - [Israel's Regathering and Refining](../../israel-and-church/israels-regathering-and-refining.md) — 24:15-20

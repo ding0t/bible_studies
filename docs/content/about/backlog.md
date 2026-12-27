@@ -9,6 +9,7 @@ date_modified: 2026-12-27
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
+  - anthropic/claude-opus-5.6
   - anthropic/claude-sonnet-5
   - anthropic/claude-sonnet-5.5
 ---
@@ -48,7 +49,6 @@ Add new items here. They get a number and move into their section.
 | [5.1](#51-tribulation-perspectives) | Tribulation perspectives | Last things |
 | [5.2](#52-end-times) | End times | Last things |
 | [5.7](#57-heaven-and-earth-by-fire) | Heaven and earth by fire | Last things |
-| [5.11](#511-a-prophetic-chart-for-the-future) | A prophetic chart for the future | Last things |
 | [5.12](#512-the-creation-week-drawn-and-taught) | The creation week: drawn and taught | Last things |
 | [8.1](#81-unfoldingword-sources-mirror-update-and-use-more-of-them) | unfoldingWord sources: mirror, update, use more | Sources & tooling |
 | [8.2](#82-chronology-follow-ups) | Chronology follow-ups | Sources & tooling |
@@ -808,21 +808,6 @@ the Olivet Discourse, published 2026-09-28) places it in two paragraphs ("Where 
   the seventh day and the eighth), [The Wife of the Lamb](../israel-and-church/wife-of-the-lamb.md)
   (Revelation 21), and [The End of the Age](../last-things/end-of-the-age.md) (5.5, completed).
 
-### 5.11 A prophetic chart for the future
-
-[Charting End Times](../last-things/prophecy-chart.md) reproduces Larkin's three charts and redraws
-two; it has no `primary_passage`, no thesis and 1,280 words. The timeline already holds the future
-in order on an undated axis (`future_sequence` in `docs/data/chronology.json`).
-
-- **A printable future sheet:** done 2026-12-27. The timeline's Chart view prints
-  [the last days in order](/timeline/#last-days&view=chart) on one A4 sheet, with the lengths
-  Scripture gives and no calendar years.
-- **Bring Charting End Times up to a study:** a thesis, a primary passage (Daniel 9:24-27 with
-  Revelation 20), Key Takeaways, and links into the Tribulation, Rapture and 5.10 studies, keeping the
-  Larkin plates as its illustrations.
-- **The AD 2042 caveat:** done 2026-12-27. "Millennial reign begins" now says, as "Year 6000" does,
-  that the year is where the arithmetic lands and no date for the return (Mark 13:32).
-
 ### 5.12 The creation week: drawn and taught
 
 [Six Days of History](../last-things/six-days-of-history.md) reads the creation week as a framework
@@ -1049,5 +1034,6 @@ Kept here so that an old reference like "work on 3.1" still resolves.
 | 4.7 | Adopted | [Adopted](../salvation/adopted.md), week six of [Saved](../series/saved.md): υἱοθεσία (*huiothesia*) in its five uses, the Spirit of adoption and "Abba", Israel's sonship and Hosea's "sons of the living God", published 2026-12-22 |
 | 4.8 | Made holy | [Made Holy](../salvation/made-holy.md), week seven of [Saved](../series/saved.md): the two meanings of sanctification, what is now and what is being done, with Romans 7, Hebrews 10:29 and completion worked as the hard verses, published 2026-12-22 |
 | 5.10 | The millennium | [The Thousand Years: What the Saints Do When Christ Reigns](../last-things/the-thousand-years.md): Revelation 20 in its order, the three readings with the case for each, the prophets' pictures, clearing and rebuilding after the tribulation, what the saints do (stated or inferred), Ezekiel's temple (settled in 2.5), and Jewish and early-church expectation behind the extra-biblical warning, published 2026-11-16 |
+| 5.11 | A prophetic chart for the future | [Charting End Times](../last-things/prophecy-chart.md) is now a study: the seventy weeks and the thousand years as the frame, the beast that joins them, a rule for testing any chart (counted, ordered, inferred) with its own plate, and Larkin's three charts tested by it, 2026-12-27. The timeline prints [the last days in order](/timeline/#last-days&view=chart) on one A4 sheet |
 | 0.6 (part) | Every reference names its book | 1,106 book names added to bare references across 79 pages, each chosen from its paragraph; validator Check 26 now warns on a bare reference, 2026-11-15 |
 | 2.1 | Prophecy and Jesus | The [Prophecies of Christ](../prophecies-of-christ.md) ledger with its explorer, and the series led by [Foretold Long Ago](../jesus/foretold-long-ago.md), with [Where Jesus Stopped Reading](../jesus/where-jesus-stopped-reading.md), [Known Before, Seen After](../jesus/known-before-seen-after.md) and [Weighing the Prophecies](../jesus/weighing-the-prophecies.md), published 2026-11-26 to 2026-11-28. Open research leads (rabbinic sources, scroll dates) stay in `references/study-state/prophecy-and-jesus.yml` |

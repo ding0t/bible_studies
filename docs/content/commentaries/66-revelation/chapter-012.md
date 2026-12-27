@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [As the Snake Was Lifted Up: The Bronze Serpent and the Son of Man](../../jesus/as-the-snake-was-lifted.md) — 12:9
+- [Charting End Times](../../last-things/prophecy-chart.md) — 12:12
 - [Know the Truth](../../christian-life/know-the-truth.md) — 12:9
 - [Pride](../../sin/pride.md) — 12:9
 - [The Bright Morning Star: How Scripture Uses 'Star'](../../jesus/the-bright-morning-star.md) — 12:1-9

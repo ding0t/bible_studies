@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [A New Heaven and a New Earth](../../last-things/new-heaven-and-new-earth.md) — 12:2
+- [Charting End Times](../../last-things/prophecy-chart.md) — 12:7-13
 - [Feast of Trumpets: Yom Teruah](../../feasts/trumpets.md) — 12:1-2
 - [How to Read the Bible](../../scripture/how-to-read-the-bible.md) — 12:8-9
 - [Immediately After: Daniel's Seventieth Week and the Olivet Discourse](../../last-things/immediately-after.md) — 12:1
