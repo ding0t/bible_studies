@@ -1,10 +1,14 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { GENEALOGY_INDEX } from '../../utils/chronology';
-import { CLASSIFICATION, chip, formatGregorian, sectionLabel, theme } from './shared';
+import { ERAS, childrenByParent, peopleByEra } from '../../utils/periods';
+import { CLASSIFICATION, formatGregorian, theme } from './shared';
+
+const ERA_COLOR = Object.fromEntries(ERAS.map((e) => [e.id, e.color]));
 
 // The genealogy as a family tree: the old viewer's Tree and Lineages tabs in one place. Choosing a
-// person opens the same side panel the timeline uses, so the two layouts share one selection.
-export default function FamilyTree({ people, selectedPersonId, onSelectPerson }) {
+// person opens the same side panel the timeline uses, so the two layouts share one selection. The bar
+// beside each name is the colour of their era in the picker, and choosing an era opens the tree there.
+export default function FamilyTree({ people, era, selectedPersonId, onSelectPerson }) {
   const byId = useMemo(() => new Map(people.map((p) => [p.id, p])), [people]);
   const [lineage, setLineage] = useState('jesus_line');
   const [expanded, setExpanded] = useState(
@@ -23,6 +27,47 @@ export default function FamilyTree({ people, selectedPersonId, onSelectPerson })
   }, [byId, selectedPersonId]);
   const onPath = new Set(path.map((p) => p.id));
 
+  const childrenOf = useMemo(() => childrenByParent(people), [people]);
+  const { eraOf, opens } = useMemo(() => peopleByEra(people), [people]);
+  const scroller = useRef(null);
+  // Where the tree's own frame should turn to once the branches leading there have been drawn: a
+  // person chosen by link or name, or the first person of an era. Opening a branch by hand asks for
+  // nothing, so the tree stays where it is.
+  const turnTo = useRef(null);
+  const arrived = useRef(false);
+  useEffect(() => {
+    // On arrival a person in the link comes before the era.
+    if (arrived.current || !selectedPersonId) turnTo.current = opens[era] ?? 'adam';
+    arrived.current = true;
+    if (!opens[era]) return;
+    setExpanded((s) => {
+      const n = new Set(s);
+      for (const p of people) {
+        if (eraOf.get(p.id) !== era) continue;
+        for (let up = byId.get(p.parent_id); up; up = byId.get(up.parent_id)) n.add(up.id);
+      }
+      return n;
+    });
+    // Once for each era: the chosen person has an effect of their own.
+  }, [era, eraOf, opens, people, byId]);
+  useEffect(() => {
+    if (!selectedPersonId) return;
+    // The tree follows fathers, so a wife or mother is found beside her husband.
+    const married = byId.get(selectedPersonId)?.spouse_id;
+    turnTo.current = byId.get(selectedPersonId)?.parent_id ? selectedPersonId : (married ?? selectedPersonId);
+  }, [selectedPersonId, byId]);
+  useEffect(() => {
+    const frame = scroller.current;
+    const row = turnTo.current && frame?.querySelector(`[data-person="${turnTo.current}"]`);
+    if (!row) return;
+    const [f, r] = [frame.getBoundingClientRect(), row.getBoundingClientRect()];
+    const chosen = turnTo.current !== (opens[era] ?? 'adam');
+    // A name clicked in the tree is in sight already.
+    if (!chosen || r.top < f.top || r.bottom > f.bottom)
+      frame.scrollTop += r.top - f.top - (chosen ? f.height / 3 : 0);
+    turnTo.current = null;
+  });
+
   const toggle = (id) =>
     setExpanded((s) => {
       const n = new Set(s);
@@ -33,23 +78,19 @@ export default function FamilyTree({ people, selectedPersonId, onSelectPerson })
 
   const inLineage = (p) => lineage === 'all' || p.lineages?.includes(lineage);
 
-  const Node = ({ person, depth }) => {
-    const kids = (person.children ?? []).map((id) => byId.get(id)).filter(Boolean);
+  // A son in a single line stands under his father; the tree steps in only where a family branches, or
+  // the sixty generations to Jesus would run off the page.
+  const Node = ({ person, branch }) => {
+    const kids = childrenOf.get(person.id) ?? [];
     const open = expanded.has(person.id) || onPath.has(person.id);
     const selected = person.id === selectedPersonId;
     const cls = CLASSIFICATION[person.data_classification];
     return (
-      <div style={{ marginLeft: depth ? '1.1rem' : 0 }}>
+      <div style={{ marginLeft: branch ? '1.1rem' : 0 }}>
         <div
-          style={{
-            display: 'flex',
-            alignItems: 'center',
-            gap: '0.4rem',
-            padding: '0.2rem 0.4rem',
-            borderRadius: '0.35rem',
-            background: selected ? theme.selectedBg : 'transparent',
-            opacity: inLineage(person) ? 1 : 0.45,
-          }}
+          data-person={person.id}
+          className={`ft-row${eraOf.get(person.id) === era ? ' ft-in' : ''}${selected ? ' ft-on' : ''}`}
+          style={{ '--tp': ERA_COLOR[eraOf.get(person.id)], opacity: inLineage(person) ? 1 : 0.45 }}
         >
           <button
             onClick={() => kids.length && toggle(person.id)}
@@ -87,7 +128,7 @@ export default function FamilyTree({ people, selectedPersonId, onSelectPerson })
             {cls?.hatched ? ` · ${person.data_classification.toLowerCase()}` : ''}
           </span>
         </div>
-        {open && kids.map((k) => <Node key={k.id} person={k} depth={depth + 1} />)}
+        {open && kids.map((k) => <Node key={k.id} person={k} branch={kids.length > 1} />)}
       </div>
     );
   };
@@ -102,15 +143,15 @@ export default function FamilyTree({ people, selectedPersonId, onSelectPerson })
         padding: '1rem 1.25rem',
       }}
     >
-      <div style={sectionLabel}>LINEAGE</div>
-      <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', marginBottom: '0.75rem' }}>
-        <button style={chip(lineage === 'all', '#475569')} onClick={() => setLineage('all')}>
+      <div className="tp-periods ft-lines" role="group" aria-label="Line to follow">
+        <button type="button" aria-pressed={lineage === 'all'} onClick={() => setLineage('all')}>
           Everyone
         </button>
         {Object.entries(GENEALOGY_INDEX.lineages).map(([id, l]) => (
           <button
+            type="button"
             key={id}
-            style={chip(lineage === id, l.color)}
+            aria-pressed={lineage === id}
             onClick={() => setLineage(id)}
             title={l.description}
           >
@@ -141,8 +182,8 @@ export default function FamilyTree({ people, selectedPersonId, onSelectPerson })
           <span> · {path.length} generations</span>
         </div>
       )}
-      <div style={{ maxHeight: '70vh', overflowY: 'auto', fontSize: '0.88rem' }}>
-        {root && <Node person={root} depth={0} />}
+      <div ref={scroller} style={{ maxHeight: '70vh', overflowY: 'auto', fontSize: '0.88rem' }}>
+        {root && <Node person={root} />}
       </div>
     </div>
   );

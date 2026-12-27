@@ -1,0 +1,152 @@
+/* The timeline's period picker and "Go to" box, for app/src/components/chronology/PeriodPicker.jsx.
+ * --tp is the era's colour, set on each era and on the picker for the chosen one. Colours go through
+ * --color-* (tools.css) so they follow the palette toggle. Material sets 1rem = 20px. */
+
+.tp-bar { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.tp-views { display: flex; border: 1px solid var(--color-border-strong); border-radius: 0.4rem; overflow: hidden; }
+.tp-views button { padding: 0.4rem 0.75rem; font-size: 0.75rem; font-weight: 500; color: var(--color-text-muted); }
+.tp-views button + button { border-left: 1px solid var(--color-border-strong); }
+.tp-views [aria-pressed="true"] { background: #0f766e; color: #fff; font-weight: 700; }
+
+.tp-bar button, .tp button { cursor: pointer; }
+.tp-bar button:focus-visible, .tp button:focus-visible, .tp-now > div:focus-visible, .tp-goto input:focus-visible {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: -2px;
+}
+
+.tp-goto { position: relative; flex: 1 1 14rem; }
+.tp-goto input {
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  min-height: 2rem;
+  padding: 0.35rem 0.65rem;
+  border: 1px solid var(--color-border-strong);
+  border-radius: 0.4rem;
+  background: var(--color-bg-elevated);
+  color: var(--color-text);
+  font-size: 0.8rem;
+}
+.tp-goto input::placeholder { color: var(--color-text-muted); }
+.tp-goto ul, .tp-hint {
+  position: absolute;
+  z-index: 3;
+  top: calc(100% + 0.2rem);
+  left: 0;
+  right: 0;
+  border: 1px solid var(--color-border-strong);
+  border-radius: 0.4rem;
+  background: var(--md-default-bg-color);
+  box-shadow: var(--md-shadow-z2);
+  font-size: 0.75rem;
+}
+.md-typeset .tp-goto ul { margin: 0; padding: 0.2rem; list-style: none; }
+.md-typeset .tp-goto ul[hidden], .tp-hint[hidden] { display: none; }
+.tp-hint { padding: 0.5rem 0.65rem; color: var(--color-text-muted); }
+.md-typeset .tp-goto ul[role] > li {
+  display: flex;
+  gap: 0.6rem;
+  align-items: baseline;
+  margin: 0;
+  padding: 0.4rem 0.5rem;
+  border-radius: 0.25rem;
+  cursor: pointer;
+}
+.tp-goto li[aria-selected="true"] { background: var(--color-selected-bg); }
+.tp-kind { flex: 0 0 3.4rem; color: var(--color-text-muted); }
+.tp-name { flex: 1; min-width: 0; }
+.tp-when { color: var(--color-text-muted); text-align: right; }
+
+.tp { margin-top: 0.6rem; }
+.tp-eras { display: flex; gap: 2px; }
+.tp-eras button {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0.4rem 0.45rem 0.45rem;
+  border-top: 4px solid var(--tp);
+  border-radius: 2px;
+  background: color-mix(in srgb, var(--tp) 13%, transparent);
+  color: var(--color-text);
+  text-align: left;
+}
+.tp-eras b { font-size: 0.75rem; font-weight: 600; line-height: 1.3; }
+.tp-eras small { font-size: 0.65rem; line-height: 1.35; color: color-mix(in srgb, var(--color-text) 80%, transparent); }
+.tp-eras button:hover { background: color-mix(in srgb, var(--tp) 26%, transparent); }
+.tp-eras [aria-pressed="true"] { background: color-mix(in srgb, var(--tp) 42%, transparent); }
+.tp-eras [aria-pressed="true"] small { color: var(--color-text); }
+
+.tp-periods {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem;
+  margin-top: 2px;
+  padding: 0.35rem;
+  border-radius: 2px;
+  background: color-mix(in srgb, var(--tp) 13%, transparent);
+}
+.tp-periods button {
+  padding: 0.35rem 0.6rem;
+  border-radius: 0.35rem;
+  color: var(--color-text);
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+.tp-periods button:hover { background: color-mix(in srgb, var(--tp) 26%, transparent); }
+.tp-periods [aria-pressed="true"], .tp-periods [aria-pressed="true"]:hover { background: var(--tp); color: #14161b; font-weight: 700; }
+
+.tp-now { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; margin-top: 0.6rem; }
+.tp-now > div { flex: 2 1 0; text-align: center; border-radius: 0.3rem; }
+.tp-now b, .tp-now small { display: block; }
+.tp-now b { font-size: 0.9rem; line-height: 1.3; }
+.tp-now small { font-size: 0.7rem; color: var(--color-text-muted); }
+.tp-now button {
+  max-width: 32%;
+  min-height: 2rem;
+  padding: 0.35rem 0.6rem;
+  border: 1px solid var(--color-border-strong);
+  border-radius: 0.4rem;
+  color: var(--color-text-muted);
+  font-size: 0.75rem;
+}
+.tp-now button:hover { color: var(--color-text); border-color: var(--color-text-muted); }
+.tp-now .tp-none { visibility: hidden; }
+
+/* Explore's switches, folded away until wanted; the zoom stays out beside them. */
+.tp-show { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 0.6rem; }
+.md-typeset .tp-show details { flex: 1 1 14rem; margin: 0; padding: 0; border: 0; box-shadow: none; background: none; font-size: inherit; }
+.md-typeset .tp-show summary { margin: 0; padding: 0.3rem 1.6rem 0.3rem 0; border: 0; background: none; font-size: 0.8rem; font-weight: 700; cursor: pointer; width: fit-content; }
+.md-typeset .tp-show summary::before { content: none; }
+.md-typeset .tp-show summary::after { top: 0.35rem; }
+/* chip() sets nowrap inline, and the longest chronology label is wider than a phone. */
+.tp-show details button { white-space: normal !important; text-align: left; }
+.tp-show summary span { margin-left: 0.4rem; font-weight: 400; color: var(--color-text-muted); }
+.md-typeset .tp-show details[open] > summary { margin-bottom: 0.6rem; }
+
+/* The family tree: each name carries its era's colour, and the chosen era's people are tinted. */
+.ft-lines { --tp: #94a3b8; margin: 0 0 0.6rem; }
+.ft-row {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 1px;
+  padding: 0.2rem 0.4rem;
+  border-left: 4px solid var(--tp);
+  border-radius: 2px;
+}
+.ft-in { background: color-mix(in srgb, var(--tp) 18%, transparent); }
+.ft-on { background: color-mix(in srgb, var(--tp) 42%, transparent); }
+
+@media (max-width: 760px) {
+  .tp-show summary span { display: none; }
+  .tp-views, .tp-goto { flex: 1 1 100%; }
+  .tp-views button { flex: 1; padding: 0.5rem 0.3rem; }
+  .tp-eras, .tp-periods { overflow-x: auto; }
+  .tp-eras button { flex: 0 0 5.6rem; }
+  .tp-periods { flex-wrap: nowrap; }
+  .tp-periods button { flex: none; padding: 0.45rem 0.6rem; }
+  .tp-now button { min-width: 2.4rem; }
+  .tp-now button span { display: none; }
+}

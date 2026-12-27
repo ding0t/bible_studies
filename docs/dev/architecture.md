@@ -13,6 +13,8 @@ short. `AGENTS.md` keeps the rules that break things if forgotten.
   `<div>`, so it inherits the site's sidebar, search, breadcrumbs and palette toggle. Since
   2026-10-01 it also carries the genealogy (a row per person, a person panel, a family-tree view);
   the separate Genealogy Viewer is gone and `/genealogy/` redirects to `/timeline/#view=family`.
+  Its period picker (`PeriodPicker.jsx`) reads the eras, periods and "Go to" search from
+  `app/src/utils/periods.js`; period ids are in shared links and studies, so rename labels, never ids.
   **Astro is gone** — there is one site build. `app/` is now just the React components
   (`app/src/components/chronology/` for the timeline), their utils, the build scripts and the tests;
   esbuild bundles the four entry points in `app/src/entries/` (the timeline, the Scripture Links

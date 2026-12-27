@@ -62,7 +62,6 @@ export default function TimeChart({
   markers,
   lanes,
   showEveryone,
-  search,
   selectedPersonId,
   onSelectPerson,
   onSelectMarker,
@@ -96,7 +95,6 @@ export default function TimeChart({
   }, [span, amStart, amEnd, primaryEpoch]);
 
   const [primary, ...others] = lanes;
-  const q = search.trim().toLowerCase();
   const ganttPeople = useMemo(() => {
     if (!primary) return [];
     return primary.people
@@ -104,21 +102,13 @@ export default function TimeChart({
       .filter((p) => inView(p.zadok_year_born, p.zadok_year_died))
       .filter(
         (p) =>
-          !q ||
-          p.name.toLowerCase().includes(q) ||
-          p.name_transliteration?.toLowerCase().includes(q) ||
-          p.name_hebrew?.includes(search.trim())
-      )
-      .filter(
-        (p) =>
-          q ||
           showEveryone ||
           span <= KEY_PEOPLE_SPAN ||
           p.significance_level === 1 ||
           p.id === selectedPersonId
       )
       .sort((a, b) => a.zadok_year_born - b.zadok_year_born);
-  }, [primary, amStart, amEnd, q, showEveryone, selectedPersonId]);
+  }, [primary, amStart, amEnd, showEveryone, selectedPersonId]);
   const otherById = others.map((l) => ({
     variantId: l.variantId,
     byId: new Map(l.people.map((p) => [p.id, p])),

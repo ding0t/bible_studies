@@ -14,16 +14,16 @@ import {
   EPOCH_META,
   LAYER_META,
   LIFE_EVENTS_SPAN,
-  PERIODS,
   VARIANT_META,
   chip,
   formatGregorian,
   markerDateFor,
-  parseGregorian,
   sectionLabel,
   theme,
 } from './shared';
 import { presentAm } from '../../utils/historyChart';
+import { PERIODS, periodById, periodForHour } from '../../utils/periods';
+import PeriodPicker, { GoTo } from './PeriodPicker';
 import TimeChart from './TimeChart';
 import PersonPanel from './PersonPanel';
 import DetailPanel from './DetailPanel';
@@ -36,13 +36,14 @@ import WeekChart from './WeekChart';
 import FamilyTree from './FamilyTree';
 import HistoryChart from './HistoryChart';
 
-// Three views of one set of data: the printable Chart, the zoomable Timeline and the Family tree.
+// Three views of one set of data: the printable Chart, the zoomable Timeline (labelled Explore) and
+// the Family tree.
 // The view lives in the address bar so any view can be shared: #christ&view=chart,
 // #kingdom-exile&person=hezekiah, #view=family&person=abraham. The Chart adds its print options
 // (sheets, scale, ink, off), which HistoryChart reads and reports back.
 const VIEWS = [
-  { id: 'chart', label: 'Chart' },
-  { id: 'timeline', label: 'Timeline' },
+  { id: 'chart', label: 'Print chart' },
+  { id: 'timeline', label: 'Explore' },
   { id: 'family', label: 'Family tree' },
 ];
 
@@ -83,6 +84,10 @@ function writeHash({ period, person, view, fallbackView, chartOptions, journey }
 // week's own axis holds the scenes inside the seven years.
 const JOURNEY_IDS = new Set(CHRONOLOGY.future_sequence.scenes.flatMap((s) => s.events));
 
+const DATED_EVENTS = loadEvents();
+// Years shown either side of an event opened by name or by link.
+const EVENT_MARGIN = 40;
+
 // The end of a range as a reader should see it. The eighth day counts no years, and a year past
 // today is not dated (Mark 13:32), so neither gets a calendar year.
 function rangeEndLabel(amEnd, epochId) {
@@ -119,15 +124,11 @@ function Explorer({
   );
   const [chartOptions, setChartOptions] = useState([]);
   const [journey, setJourney] = useState([]);
-  const [place, setPlace] = useState(() => ({ event: fromHash.event, follow: fromHash.follow }));
+  const [place, setPlace] = useState(() => ({ event: fromHash.event, follow: fromHash.follow, visit: 0 }));
   const [personId, setPersonId] = useState(() => initialPerson ?? fromHash.person ?? null);
   const [custom, setCustom] = useState(null);
-  const [fromText, setFromText] = useState('');
-  const [toText, setToText] = useState('');
-  const [rangeError, setRangeError] = useState('');
   const [zoom, setZoom] = useState(1);
   const [selected, setSelected] = useState(null);
-  const [search, setSearch] = useState('');
   const [showEveryone, setShowEveryone] = useState(false);
 
   useEffect(
@@ -145,7 +146,7 @@ function Explorer({
 
   const genealogyPeople = useMemo(() => loadGenealogyPeople(), []);
   const primaryEpoch = activeEpochs[0] ?? 'genealogy';
-  const period = PERIODS.find((p) => p.id === periodId) ?? PERIODS[0];
+  const period = periodById(periodId) ?? PERIODS[0];
   const isFuture = !custom && Boolean(period.future);
   const isDated = !custom && Boolean(period.dated);
 
@@ -163,26 +164,17 @@ function Explorer({
   const toggleLayer = (id) => setLayers((l) => ({ ...l, [id]: !l[id] }));
   const choosePeriod = (id) => {
     setCustom(null);
-    setRangeError('');
     setPeriodId(id);
     setSelected(null);
-    setView((v) => (v === 'family' ? 'timeline' : v));
   };
   const showRange = (a, b) => {
     setCustom([a, b]);
     setSelected(null);
     setView((v) => (v === 'family' ? 'timeline' : v));
   };
-  const applyCustom = () => {
-    const a = parseGregorian(fromText);
-    const b = parseGregorian(toText);
-    if (a == null || b == null || a >= b) {
-      setRangeError('Enter two years, earliest first, e.g. "1000 BC" and "AD 100".');
-      return;
-    }
-    setRangeError('');
-    showRange(gregorianToAm(a, primaryEpoch), gregorianToAm(b, primaryEpoch));
-  };
+  const rangeTitle = custom
+    ? `${formatGregorian(amToGregorian(Math.round(amStart), primaryEpoch))} to ${rangeEndLabel(amEnd, primaryEpoch)}`
+    : null;
 
   const lanes = useMemo(
     () =>
@@ -263,7 +255,7 @@ function Explorer({
   };
   const selectEvent = (e) => {
     if (e.source === 'passion') {
-      setPeriodId(e.detail ? 'crucifixion' : 'passion-week');
+      setPeriodId(periodForHour(e.hour ?? e.at, e.detail));
       setCustom(null);
       setView('timeline');
       setSelected({ kind: 'dated', ...e });
@@ -281,6 +273,32 @@ function Explorer({
     });
   };
 
+  const openUndated = (e) => {
+    const id = JOURNEY_IDS.has(e.id) ? 'last-days' : 'week70';
+    setCustom(null);
+    setPeriodId(id);
+    setPlace((p) => ({ event: e.id, visit: p.visit + 1 }));
+    setView('timeline');
+    setSelected({ kind: 'future', ...e });
+  };
+  const goTo = ({ kind, id, item }) => {
+    if (kind === 'period') {
+      choosePeriod(id);
+      setView((v) => (v === 'family' ? 'timeline' : v));
+    } else if (kind === 'years')
+      showRange(gregorianToAm(item.from, primaryEpoch), gregorianToAm(item.to, primaryEpoch));
+    else if (kind === 'undated') openUndated(item);
+    else if (kind === 'event') {
+      if (item.source !== 'passion') showRange(item.am - EVENT_MARGIN, item.am + EVENT_MARGIN);
+      selectEvent(item);
+    } else {
+      // The tree finds the person where they stand; the other views turn to their years.
+      if (view !== 'family' && item.zadok_year_born != null && item.zadok_year_died != null)
+        focusLife(item);
+      selectPerson(id);
+    }
+  };
+
   // #event=<id> opens one event's panel, so a study can link a row of its table to the timeline.
   // Without a period in the link, the view centres on the event.
   useEffect(() => {
@@ -292,20 +310,11 @@ function Explorer({
     }
     const e = fromHash.event && loadEvents().find((x) => x.id === fromHash.event);
     if (!e || e.am == null) return;
-    if (!fromHash.period) showRange(e.am - 40, e.am + 40);
+    if (!fromHash.period) showRange(e.am - EVENT_MARGIN, e.am + EVENT_MARGIN);
     selectEvent(e);
     // Once, on arrival: the hash is read a single time, like the period and person.
   }, []);
 
-  const input = {
-    width: '7rem',
-    padding: '0.35rem 0.5rem',
-    borderRadius: '0.4rem',
-    border: `1px solid ${theme.border}`,
-    background: theme.bgElevated,
-    color: theme.text,
-    fontSize: '0.8rem',
-  };
   const card = {
     padding: '1rem 1.25rem',
     background: theme.cardBg,
@@ -322,58 +331,33 @@ function Explorer({
       }}
     >
       <div className="hc-controls" style={card}>
-        <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', marginBottom: '0.75rem' }}>
-          {VIEWS.map((v) => (
-            <button key={v.id} style={chip(view === v.id, '#0f766e')} onClick={() => setView(v.id)}>
-              {v.label}
-            </button>
-          ))}
-        </div>
-        {view !== 'family' && (
-          <>
-            <div style={sectionLabel}>PERIOD</div>
-            <div
-              style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', marginBottom: '0.75rem' }}
-            >
-              {PERIODS.map((p) => (
-                <button
-                  key={p.id}
-                  style={chip(
-                    !custom && periodId === p.id,
-                    p.future ? '#b45309' : p.dated ? '#be185d' : '#2563eb'
-                  )}
-                  onClick={() => choosePeriod(p.id)}
-                >
-                  {p.label}
-                </button>
-              ))}
-            </div>
-            <div style={{ display: 'flex', gap: '0.5rem', alignItems: 'center', flexWrap: 'wrap' }}>
-              <span style={{ fontSize: '0.8rem', color: theme.textMuted }}>Or any range:</span>
-              <input
-                style={input}
-                placeholder="1000 BC"
-                value={fromText}
-                onChange={(e) => setFromText(e.target.value)}
-                aria-label="From year"
-              />
-              <span style={{ fontSize: '0.8rem', color: theme.textMuted }}>to</span>
-              <input
-                style={input}
-                placeholder="AD 100"
-                value={toText}
-                onChange={(e) => setToText(e.target.value)}
-                aria-label="To year"
-              />
-              <button style={chip(Boolean(custom), '#2563eb')} onClick={applyCustom}>
-                Show
+        <div className="tp-bar">
+          <div className="tp-views" role="group" aria-label="View">
+            {VIEWS.map((v) => (
+              <button
+                type="button"
+                key={v.id}
+                aria-pressed={view === v.id}
+                onClick={() => setView(v.id)}
+              >
+                {v.label}
               </button>
-              {rangeError && (
-                <span style={{ fontSize: '0.8rem', color: '#b91c1c' }}>{rangeError}</span>
-              )}
-            </div>
-          </>
-        )}
+            ))}
+          </div>
+          <GoTo
+            people={allPeople}
+            events={DATED_EVENTS}
+            undated={CHRONOLOGY.future_sequence.events}
+            onGo={goTo}
+          />
+        </div>
+        <PeriodPicker
+          key={view === 'family' ? 'tree' : 'time'}
+          tree={view === 'family'}
+          periodId={period.id}
+          range={view === 'family' ? null : rangeTitle}
+          onChoose={choosePeriod}
+        />
       </div>
 
       <div style={{ display: 'flex', gap: '1rem', alignItems: 'flex-start', flexWrap: 'wrap' }}>
@@ -383,35 +367,22 @@ function Explorer({
               <PassionChart period={period} />
             ) : isFuture && periodId === 'week70' ? (
               <WeekChart period={period} />
-            ) : isFuture && periodId === 'last-days' ? (
+            ) : isFuture ? (
               <LastDaysSheet
                 initialFollow={place.follow}
                 onHashParts={setJourney}
                 onOpenStep={(event, follow) => {
-                  setPlace({ event, follow });
+                  setPlace({ event, follow, visit: place.visit + 1 });
+                  setPeriodId('last-days');
                   setView('timeline');
                 }}
               />
-            ) : isFuture ? (
-              <div className="hc-controls" style={card}>
-                <p style={{ margin: '0 0 0.6rem' }}>
-                  This period has no date: Scripture gives its length and keeps its start hidden. The
-                  Chart prints periods with a year; open this one on the Timeline.
-                </p>
-                <button style={chip(true, '#0f766e')} onClick={() => setView('timeline')}>
-                  Open in Timeline
-                </button>
-              </div>
             ) : (
               <>
                 <HistoryChart
                   amStart={amStart}
                   amEnd={amEnd}
-                  title={
-                    custom
-                      ? `${formatGregorian(amToGregorian(Math.round(amStart), primaryEpoch))} to ${formatGregorian(amToGregorian(Math.round(amEnd), primaryEpoch))}`
-                      : period.label
-                  }
+                  title={rangeTitle ?? period.label}
                   slug={custom ? 'range' : periodId}
                   daniel={!custom && periodId === 'daniel'}
                   onSelectEvent={selectEvent}
@@ -431,6 +402,7 @@ function Explorer({
           ) : view === 'family' ? (
             <FamilyTree
               people={allPeople}
+              era={period.era}
               selectedPersonId={personId}
               onSelectPerson={selectPerson}
             />
@@ -444,12 +416,13 @@ function Explorer({
             />
           ) : isFuture && periodId === 'last-days' ? (
             <LastDays
+              key={place.visit}
               initialEvent={place.event}
               initialFollow={place.follow}
               onHashParts={setJourney}
               onOpenPeriod={choosePeriod}
               onOpenSheet={(event, follow) => {
-                setPlace({ event, follow });
+                setPlace({ event, follow, visit: place.visit + 1 });
                 setView('chart');
               }}
             />
@@ -463,7 +436,12 @@ function Explorer({
             />
           ) : (
             <>
-              <div style={{ ...card, display: 'flex', flexWrap: 'wrap', gap: '1.25rem' }}>
+              <div className="tp-show" style={card}>
+                <details>
+                  <summary>
+                    What to show <span>lifespans, markers, other chronologies</span>
+                  </summary>
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1.25rem' }}>
                 <div>
                   <div style={sectionLabel}>PEOPLE</div>
                   <div
@@ -474,13 +452,6 @@ function Explorer({
                       alignItems: 'center',
                     }}
                   >
-                    <input
-                      style={{ ...input, width: '10rem' }}
-                      placeholder="Find a person"
-                      value={search}
-                      onChange={(e) => setSearch(e.target.value)}
-                      aria-label="Find a person"
-                    />
                     <button
                       style={chip(layers.genealogy, '#2563eb')}
                       onClick={() => toggleLayer('genealogy')}
@@ -536,9 +507,10 @@ function Explorer({
                     ))}
                   </div>
                 </div>
+                  </div>
+                </details>
                 <div
                   style={{
-                    marginLeft: 'auto',
                     display: 'flex',
                     alignItems: 'center',
                     gap: '0.5rem',
@@ -584,7 +556,6 @@ function Explorer({
                 markers={visibleMarkers}
                 lanes={lanes}
                 showEveryone={showEveryone}
-                search={search}
                 selectedPersonId={personId}
                 onSelectPerson={selectPerson}
                 onSelectMarker={(m) => setSelected({ kind: 'marker', ...m })}
@@ -669,8 +640,8 @@ function Explorer({
       {!isFuture && (
         <p className="hc-controls" style={{ fontSize: '0.8rem', color: theme.textMuted, marginTop: '1rem' }}>
           Anno Mundi (years since creation) on this site's chronology: the Masoretic numbers, creation
-          3959 BC — the "a day is a thousand years" frame (2 Peter 3:8). Pick a period or type a range
-          to zoom, or a person to follow their life; filled anchor markers are Fixed, hollow ones
+          3959 BC — the "a day is a thousand years" frame (2 Peter 3:8). Choose an era to zoom, or
+          use Go to for a person, an event or a range of years; filled anchor markers are Fixed, hollow ones
           Anchored or Bracketed, and whiskers show the error bar. Turn on the Septuagint, the
           Samaritan Pentateuch or the dsscalendar.org epoch to compare.
         </p>

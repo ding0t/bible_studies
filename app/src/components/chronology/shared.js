@@ -35,36 +35,6 @@ export const LAYER_META = {
   event: { label: 'Studies', color: '#65a30d' },
 };
 
-// Each period is a range on the Anno Mundi axis, given either directly or as Gregorian years
-// converted through the primary epoch. The two future periods have no date at all: Scripture gives
-// their lengths and withholds their start, so they are drawn on their own undated axis.
-export const PERIODS = [
-  // Runs a little past AM 7000 so the open eighth day shows at the end of the week.
-  { id: 'week', label: 'The whole week', am: [0, 7400] },
-  { id: 'creation-flood', label: 'Creation to the Flood', am: [0, 1700] },
-  { id: 'flood-abraham', label: 'Flood to Abraham', am: [1600, 2150] },
-  { id: 'patriarchs', label: 'Patriarchs to the conquest', am: [2000, 2600] },
-  { id: 'conquest-solomon', label: 'Conquest to Solomon', am: [2530, 3060] },
-  { id: 'kingdom-exile', label: 'Kingdom, exile and return', greg: [-1000, -500] },
-  { id: 'between', label: 'Between the Testaments', greg: [-540, 5] },
-  // Daniel's kingdoms: on the Chart view a plate of its own (Nebuchadnezzar's image across time), on
-  // the Timeline the years it covers, from the dream to the first century.
-  { id: 'daniel', label: "Daniel's kingdoms", greg: [-620, 100] },
-  { id: 'christ', label: 'When Jesus was on earth', greg: [-8, 36] },
-  // AD 33, hour by hour: hours from midnight at the start of Saturday 28 March (Julian).
-  { id: 'passion-week', label: 'Passion week (AD 33)', dated: [42, 222] },
-  { id: 'betrayal', label: 'Thursday night: betrayal and trials', dated: [137, 153] },
-  { id: 'crucifixion', label: 'Friday: the crucifixion', dated: [150, 163] },
-  { id: 'death-resurrection', label: 'Three days and three nights', dated: [132, 214] },
-  { id: 'resurrection', label: 'Sunday: the resurrection', dated: [195, 217] },
-  { id: 'pentecost', label: 'Passover to Pentecost', dated: [132, 1404] },
-  { id: 'church', label: 'The church age', greg: [25, 2050] },
-  // Stages of equal width with their lengths in words, for the order of it all (LastDays.jsx).
-  { id: 'last-days', label: 'The last days, step by step', future: true },
-  { id: 'week70', label: "Daniel's 70th week (undated)", future: [-0.8, 7.6] },
-  { id: 'millennium', label: 'The millennium and after (undated)', future: [-15, 1025] },
-];
-
 export const CERTAINTY_META = {
   stated: { label: 'Stated in the text', opacity: 0.85, dashed: false },
   'site-reading': { label: "This site's reading", opacity: 0.5, dashed: false },
@@ -74,16 +44,6 @@ export const CERTAINTY_META = {
 export function formatGregorian(year) {
   if (year === null || year === undefined) return 'unknown';
   return year < 0 ? `${Math.abs(year)} BC` : `AD ${year}`;
-}
-
-// "1000 BC", "AD 33", "33", "-1000" -> signed Gregorian year (no year zero), or null.
-export function parseGregorian(text) {
-  const t = String(text).trim().toUpperCase();
-  const m = t.match(/^(AD\s*)?(-?\d+)\s*(BC|BCE|AD|CE)?$/);
-  if (!m) return null;
-  let n = parseInt(m[2], 10);
-  if (m[3] === 'BC' || m[3] === 'BCE') n = -Math.abs(n);
-  return n === 0 ? null : n;
 }
 
 // A study_ref may name a section of the study ("chronology/chronology-anchors#the-bur-sagale-eclipse").

@@ -20,8 +20,8 @@ A day is as a thousand years ([2 Peter 3:8](last-things/day-is-a-thousand-years.
 to the millennial reign, laid out across seven thousand-year "days", with the genealogy,
 archaeology and prophecy that fill them.
 
-One set of dates drives three views, **Chart**, **Timeline** and **Family tree**, and the period
-you choose carries from one to the next. How each works, and where the dates come from, is
+One set of dates drives three views, **Print chart**, **Explore** and **Family tree**. Choose an era,
+then a period inside it, and it carries from one view to the next. How each works, and where the dates come from, is
 [below the chart](#how-to-read-it). The year 6000 is where the arithmetic lands, not a date for Christ's return:
 He kept the day and hour hidden (Mark 13:32).
 
@@ -31,9 +31,18 @@ He kept the day and hour hidden (Mark 13:32).
 
 ## How to read it
 
-### Chart
+### Finding your way
 
-**Chart** lays history out on A4 sheets, to print, pin up and teach from. Each of the seven days of
+The row of eras is history from left to right. Choose one and its own periods open underneath:
+**Jesus** holds Passion week, Thursday night, Friday and the days to Pentecost. **Earlier** and **Later**
+step through every period in order, and so do the left and right arrow keys once you have chosen one.
+
+**Go to** finds a person (*David*), an event (*Exodus*), a year (*586 BC*) or a range (*1000 BC to AD
+100*).
+
+### Print chart
+
+**Print chart** lays history out on A4 sheets, to print, pin up and teach from. Each of the seven days of
 the creation week stands over its thousand years. The ages run across the top in the names
 Christians have long used for them: before the Flood, after the Flood, the patriarchs, Israel under
 the Law, the church age, the millennial kingdom and the new creation. Under them are the periods,
@@ -52,10 +61,10 @@ sheet of its own: Nebuchadnezzar's image down the side, each part ruled across t
 kingdom held. [The Image and the Kingdoms](last-things/the-image-and-the-kingdoms.md) works it
 through. Print landscape at 100% with no margins, or download a sheet as SVG for a print shop.
 
-### Timeline
+### Explore
 
-**Timeline** is the one to explore with. Pick a period to zoom in (from Creation to the Flood down to
-the years Jesus was on earth) or type any range of years, and the list under the chart shows every event in view. AD 33 can be followed
+**Explore** is the zoomable timeline. The list under the chart shows every event in view, and **What to
+show** switches the lifespans and each kind of marker on or off. AD 33 can be followed
 day by day and hour by hour: Passion Week, Thursday night's betrayal and trials, the crucifixion
 from the third hour to the ninth, the three days and nights, the resurrection morning, and the
 fifty days to Pentecost, each set against the Hebrew day and the appointed feast it fell on. The address bar keeps
@@ -88,7 +97,8 @@ The genealogy runs through the chart as a row for each person, Adam to Jesus, wi
 took part in marked on their row. Hatched bars are lives the text leaves estimated or calculated.
 Choose anyone for their Hebrew name and its meaning, their dates in both calendars, their family,
 their events and everyone alive in their lifetime; hover the chart for the year, and click it to list
-who was alive then. **Family tree** shows the same people by descent.
+who was alive then. **Family tree** shows the same people by descent, each
+name marked in the colour of its era. Choose an era to open the tree there, from Adam to Jesus.
 
 ### The dates
 
@@ -104,6 +114,6 @@ forty-five years after Ussher's. Every study behind these dates is in
 [Chronology](chronology/index.md).
 
 The Septuagint, the Samaritan Pentateuch and dsscalendar.org's epoch reckon differently, and can be
-switched on in the chart for comparison. [Genealogy and Times](chronology/genealogy-times.md) and [The
+switched on for comparison, under **What to show** in Explore. [Genealogy and Times](chronology/genealogy-times.md) and [The
 Flood and the King Lists](chronology/flood-and-the-king-lists.md) give the reasons the site follows the
 Masoretic numbers.

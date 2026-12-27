@@ -541,6 +541,7 @@ extra_css:
   - assets/stylesheets/songbook.css
   - assets/stylesheets/history-chart.css
   - assets/stylesheets/last-days.css
+  - assets/stylesheets/timeline-picker.css
   - assets/stylesheets/spot-the-mistake.css
   - assets/stylesheets/hebrew.css
   - assets/stylesheets/greek.css
