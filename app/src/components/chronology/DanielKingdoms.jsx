@@ -22,7 +22,7 @@ const METAL = {
   stone: { fill: '#e7e1d4', pattern: null },
 };
 
-// Where each part sits in the statue's own units (utils/build_chart_sprites.py draws it 120 x 320).
+// Where each part sits in the statue's own units (utils/build_statue.py makes it 120 x 320).
 const PART_Y = { head: 30, chest: 85, belly: 148, legs: 223, feet: 284, stone: 318 };
 
 export default function DanielKingdoms({ events, mono, onSelect, svgRef }) {

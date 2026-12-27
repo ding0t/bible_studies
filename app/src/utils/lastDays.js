@@ -77,10 +77,20 @@ export function wrapText(text, widthMm, size) {
 
 /** The printed sheet's places, in mm on A4 landscape: bands down the page, one column a stage. */
 export const PRINT = {
-  left: 30, col: 37, lengths: 33.5, pictures: 40.5, pictureH: 26.25, map: 69, mapH: 34,
-  list: 104.5, listEnd: 151.5, threads: 152.5, threadsEnd: 199, type: 2.1, small: 1.8, lead: 2.4,
+  left: 30, col: 37, lengths: 33.5, pictures: 40.5, pictureH: 26.25, map: 69, mapH: 31.8,
+  list: 102.3, listEnd: 151.5, threads: 152.5, threadsEnd: 199, type: 2.1, small: 1.8, lead: 2.4,
   text: 2.05, textLead: 2.35,
 };
+/** The studies behind one stage, one for each event and each once. A step lists the others that treat it. */
+export function stageStudies(scene, stops) {
+  const byRef = new Map();
+  for (const { event, scene: at } of stops) {
+    if (at === scene && !byRef.has(event.study_ref))
+      byRef.set(event.study_ref, { ref: event.study_ref, label: event.study_label });
+  }
+  return [...byRef.values()];
+}
+
 // Bold runs wider than the half-em a letter that wrapText allows.
 const BOLD = 1.14;
 

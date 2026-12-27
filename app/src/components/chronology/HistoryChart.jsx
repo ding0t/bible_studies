@@ -945,7 +945,9 @@ export function downloadSvg(node, sprite, name) {
   clone.setAttribute('width', '297mm');
   clone.setAttribute('height', '210mm');
   const defs = sprite.replace(/^<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '');
-  const body = clone.outerHTML.replace(/^<svg([^>]*)>/, `<svg$1><defs>${defs}</defs>`);
+  const body = clone.outerHTML
+    .replace(/^<svg([^>]*)>/, `<svg$1><defs>${defs}</defs>`)
+    .replaceAll('href="/', `href="${window.location.origin}/`);
   const url = URL.createObjectURL(new window.Blob([body], { type: 'image/svg+xml' }));
   const link = document.createElement('a');
   link.href = url;

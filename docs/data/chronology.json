@@ -1845,6 +1845,7 @@
         "summary": "Heaven opens, and He comes with the armies of heaven. Israel looks on Him, and the nations stand before Him.",
         "events": [
           "second_coming",
+          "bride_returns",
           "look_pierced",
           "israel_restored",
           "nations_judged",
@@ -1854,9 +1855,9 @@
         "threads": {
           "church": {
             "title": "Coming with Him",
-            "text": "She appears with Him in glory.",
-            "refs": "Colossians 3:4",
-            "study_ref": "last-things/immediately-after"
+            "text": "She follows Him on white horses, in fine linen, and appears in glory.",
+            "refs": "Revelation 19:14; Colossians 3:4",
+            "study_ref": "last-things/rapture#does-the-church-ride-out-with-him"
           },
           "israel": {
             "title": "My Husband",
@@ -2503,6 +2504,30 @@
         "study_ref": "last-things/tribulation",
         "note": "The prophets' name for the week; this site reads its worst part as the second half (Matthew 24:21).",
         "detail": true
+      },
+      {
+        "id": "bride_returns",
+        "track": "church",
+        "label": "The Bride rides with Him",
+        "refs": "Revelation 19:14; Colossians 3:4; Revelation 17:14; Revelation 19:8",
+        "certainty": "site-reading",
+        "study_ref": "last-things/rapture#does-the-church-ride-out-with-him",
+        "study_label": "The Rapture of the Church: does the Church ride out with Him?",
+        "note": "The Bride comes back with her Bridegroom. She was granted 'fine linen, bright and pure' (Revelation 19:8), and the armies of heaven follow Him on white horses in 'fine linen, white and pure' (Revelation 19:14). Those with the Lamb are 'called and chosen and faithful' (Revelation 17:14), and when Christ appears, 'you also will appear with him in glory' (Colossians 3:4). John does not name the Bride among the riders. This site reads her there from the linen and from Paul's promise, with the angels also at His side (Matthew 25:31).",
+        "also": [
+          {
+            "ref": "israel-and-church/bride-of-christ#the-marriage-and-the-supper-that-follows-it",
+            "label": "The Bride of Christ: the marriage, and the supper"
+          },
+          {
+            "ref": "last-things/they-were-given-white-robes#every-white-garment-in-revelation",
+            "label": "They Were Given White Robes: every white garment in Revelation"
+          }
+        ],
+        "verse": {
+          "ref": "Revelation 19:14",
+          "text": "And the armies of heaven, arrayed in fine linen, white and pure, were following him on white horses."
+        }
       },
       {
         "id": "look_pierced",

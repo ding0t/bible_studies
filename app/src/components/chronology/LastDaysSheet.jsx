@@ -1,13 +1,15 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { CHRONOLOGY } from '../../utils/chronology';
 import { SHEET } from '../../utils/historyChart';
-import { PRINT, THREADS, journeyPaths, journeyStops, printLists, wrapText } from '../../utils/lastDays';
+import { PRINT, THREADS, journeyPaths, journeyStops, printLists, stageStudies, wrapText } from '../../utils/lastDays';
 import { downloadSvg } from './HistoryChart';
-import { CERTAINTY_META, chip, theme } from './shared';
+import { CERTAINTY_META, chip, studyUrl, theme } from './shared';
 
 // The last days on one A4 sheet (#last-days&view=chart): the step-by-step view's seven stages and four
 // lines, with every event numbered on the map and named beneath it. Stages are equal in width because
 // their lengths run from 75 days to a thousand years; the lengths Scripture counts are written in.
+// A title opens its study and a number opens its step; the same studies are listed under the sheet, where
+// a phone can reach them.
 const SPRITES_URL = '/assets/chart/sprites.svg';
 const SERIF = "Georgia, 'Times New Roman', serif";
 const INK = '#3b2f1e';
@@ -55,6 +57,19 @@ function Lengths() {
       {bar(back + COL / 2, back + COL - 1, '+45 days', true)}
       {bar(thousand + 1, thousand + COL - 1, '1,000 years')}
     </g>
+  );
+}
+
+// Inside an event's own click target, so it keeps its click to itself.
+// `box` is the area that answers to a click or a finger: [x, y, width, height]. SVG text alone only answers
+// on its letters.
+function StudyLink({ to, label, box, children }) {
+  return (
+    <a href={studyUrl(to)} className="ls-study" onClick={(e) => e.stopPropagation()}>
+      <title>{`Read the study: ${label}`}</title>
+      <rect x={box[0]} y={box[1]} width={box[2]} height={box[3]} fill="transparent" />
+      {children}
+    </a>
   );
 }
 
@@ -138,9 +153,11 @@ function Sheet({ mono, follow, sprite, svgRef, onOpenStep }) {
             <title>{`${item.event.label} (${item.event.refs}) · ${CERTAINTY_META[item.event.certainty].label}`}</title>
             {mark(mapX(p.x), mapY(p.y))}
             {mark(x + 1.4, item.y - 0.6)}
-            {item.lines.map((line, k) => (
-              <text key={line} x={x + 3.8} y={item.y + k * PRINT.lead} fontSize={PRINT.type} fontWeight="bold" fill={INK}>{line}</text>
-            ))}
+            <StudyLink to={item.event.study_ref} label={item.event.study_label} box={[x + 3.6, item.y - 2, COL - 5.2, item.lines.length * PRINT.lead]}>
+              {item.lines.map((line, k) => (
+                <text key={line} x={x + 3.8} y={item.y + k * PRINT.lead} fontSize={PRINT.type} fontWeight="bold" fill={INK}>{line}</text>
+              ))}
+            </StudyLink>
             <text x={x + 3.8} y={item.y + item.lines.length * PRINT.lead} fontSize={PRINT.small} fontStyle="italic" fill={MUTED}>{item.refs}</text>
           </g>
         );
@@ -156,7 +173,9 @@ function Sheet({ mono, follow, sprite, svgRef, onOpenStep }) {
               const cell = s.threads[t.id];
               return (
                 <g key={s.id}>
-                  <text x={colX(i) + 1.2} y={y + 2.9} fontSize="2.2" fontWeight="bold" fill={ink(t.id)}>{cell.title}</text>
+                  <StudyLink to={cell.study_ref} label={`${t.label}: ${cell.title}`} box={[colX(i) + 1, y + 0.7, COL - 2, 2.9]}>
+                    <text x={colX(i) + 1.2} y={y + 2.9} fontSize="2.2" fontWeight="bold" fill={ink(t.id)}>{cell.title}</text>
+                  </StudyLink>
                   {wrapText(cell.text, COL - 1.5, PRINT.text).map((line, k) => (
                     <text key={line} x={colX(i) + 1.2} y={y + 5.2 + k * PRINT.textLead} fontSize={PRINT.text} fill={INK}>{line}</text>
                   ))}
@@ -206,8 +225,26 @@ export default function LastDaysSheet({ initialFollow, onHashParts, onOpenStep }
         <button style={chip(true, '#be185d')} onClick={() => window.print()}>Print</button>
       </div>
       <div className="hc-sheet-wrap" style={{ marginBottom: '1rem' }}>
+        <p className="ld-note hc-controls">
+          Choose a title on the chart to read its study, or a number to step through it with its verse.
+        </p>
         <Sheet mono={mono} follow={follow} sprite={sprite} svgRef={svgRef} onOpenStep={onOpenStep} />
       </div>
+      <section className="ls-studies hc-controls" aria-label="The studies behind this chart">
+        <h4>The studies behind this chart</h4>
+        <div>
+          {scenes.map((s, i) => (
+            <div key={s.id}>
+              <b>{s.label}</b>
+              <ul>
+                {stageStudies(i, stops).map((l) => (
+                  <li key={l.ref}><a href={studyUrl(l.ref)}>{l.label}</a></li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </section>
     </div>
   );
 }

@@ -5,7 +5,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { CHRONOLOGY } from './chronology.js';
-import { PRINT, THREADS, heightAt, journeyPaths, journeyStops, printLists, wrapText } from './lastDays.js';
+import { PRINT, THREADS, heightAt, journeyPaths, journeyStops, printLists, stageStudies, wrapText } from './lastDays.js';
 
 const future = CHRONOLOGY.future_sequence;
 const stops = journeyStops(future);
@@ -21,7 +21,7 @@ test('every undated event is reachable: in one stage, or on the measured week', 
 
 test('the order is the one Scripture gives', () => {
   const order = ['betrothed', 'rapture', 'covenant', 'abomination', 'marriage_of_lamb', 'second_coming',
-    'satan_bound', 'millennium', 'satan_released', 'great_white_throne', 'new_creation', 'eighth_day'];
+    'bride_returns', 'satan_bound', 'millennium', 'satan_released', 'great_white_throne', 'new_creation', 'eighth_day'];
   const places = order.map(at);
   assert.ok(places.every((p) => p >= 0));
   assert.deepEqual(places, [...places].sort((a, b) => a - b));
@@ -38,10 +38,21 @@ test('each line stands where Scripture puts its people', () => {
   const line = Object.fromEntries(THREADS.map((t) => [t.id, t.points]));
   const { points } = journeyPaths(stops);
   assert.ok(points[at('marriage_of_lamb')].y < 100, 'the marriage is announced in heaven (Revelation 19:6-7)');
+  assert.ok(points[at('bride_returns')].y > points[at('marriage_of_lamb')].y, 'the Bride comes down with Him (Revelation 19:14)');
   assert.ok(points[at('second_coming')].y > 100, 'the Lord comes to the earth');
   assert.ok(points[at('satan_bound')].y > 228, 'the dragon is in the pit (Revelation 20:3)');
   assert.ok(heightAt(line.dragon, 330) < 100 && heightAt(line.dragon, 430) > 100, 'he falls from heaven in the week (Revelation 12:9)');
   assert.ok(line.dragon.at(-1)[0] < 900, 'he has no line in the new creation');
+});
+
+test('every study a stage links to is a published page', () => {
+  for (const [i, s] of future.scenes.entries()) {
+    const links = [...stageStudies(i, stops).map((l) => l.ref), ...THREADS.map((t) => s.threads[t.id].study_ref)];
+    for (const ref of links) {
+      const page = new URL(`../../../docs/content/${ref.split('#')[0]}.md`, import.meta.url);
+      assert.ok(!/^draft: true/m.test(fs.readFileSync(page, 'utf8')), ref);
+    }
+  }
 });
 
 test('every step that names a picture has one drawn', () => {

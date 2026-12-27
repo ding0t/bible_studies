@@ -51,7 +51,7 @@ const VIEWS = [
 // Timeline. A link that names a period or a person was shared from the Timeline before the Chart
 // existed, and still opens there.
 function defaultView(fromHash) {
-  if (fromHash.period || fromHash.person || fromHash.event) return 'timeline';
+  if (fromHash.period || fromHash.years || fromHash.person || fromHash.event) return 'timeline';
   if (typeof window === 'undefined' || !window.matchMedia) return 'timeline';
   return window.matchMedia('(min-width: 900px)').matches ? 'chart' : 'timeline';
 }
@@ -65,19 +65,20 @@ function readHash() {
     else out[k] = decodeURIComponent(v);
   }
   if (out.period && !PERIODS.some((p) => p.id === out.period)) delete out.period;
+  const am = out.am?.match(/^(\d+)-(\d+)$/)?.slice(1).map(Number);
+  if (am && am[0] < am[1]) out.years = am;
   return out;
 }
 
-function writeHash({ period, person, view, fallbackView, chartOptions, journey }) {
-  if (typeof window === 'undefined') return;
+function hashFor({ period, years, person, view, fallbackView, chartOptions, journey }) {
   const parts = [];
-  if (period && period !== 'week') parts.push(period);
+  if (years) parts.push(`am=${years.map((y) => Math.max(0, Math.round(y))).join('-')}`);
+  else if (period && period !== 'week') parts.push(period);
   if (view && view !== fallbackView) parts.push(`view=${view}`);
   if (person) parts.push(`person=${person}`);
   if (view === 'chart' && chartOptions) parts.push(...chartOptions);
   if (view !== 'family' && period === 'last-days') parts.push(...journey);
-  const hash = parts.length ? `#${parts.join('&')}` : ' ';
-  window.history.replaceState(null, '', hash === ' ' ? window.location.pathname : hash);
+  return parts.length ? `#${parts.join('&')}` : '';
 }
 
 // The undated events have two homes: the step-by-step view holds the ones its stages name, and the
@@ -126,23 +127,38 @@ function Explorer({
   const [journey, setJourney] = useState([]);
   const [place, setPlace] = useState(() => ({ event: fromHash.event, follow: fromHash.follow, visit: 0 }));
   const [personId, setPersonId] = useState(() => initialPerson ?? fromHash.person ?? null);
-  const [custom, setCustom] = useState(null);
+  const [custom, setCustom] = useState(() => (fromHash.period ? null : (fromHash.years ?? null)));
   const [zoom, setZoom] = useState(1);
   const [selected, setSelected] = useState(null);
   const [showEveryone, setShowEveryone] = useState(false);
 
-  useEffect(
-    () =>
-      writeHash({
-        period: custom ? null : periodId,
-        person: personId,
-        view,
-        fallbackView,
-        chartOptions,
-        journey,
-      }),
-    [periodId, personId, view, custom, fallbackView, chartOptions, journey]
-  );
+  const hash = hashFor({
+    period: periodId,
+    years: custom,
+    person: personId,
+    view,
+    fallbackView,
+    chartOptions,
+    journey,
+  });
+  useEffect(() => {
+    window.history.replaceState(null, '', hash || window.location.pathname);
+    if (!hash) return undefined;
+    // The theme's navigation.tracking puts the nearest heading in the address a quarter of a second
+    // after a scroll, which would drop the view a reader is about to copy. Put it back.
+    let timer;
+    const onScroll = () => {
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        if (window.location.hash !== hash) window.history.replaceState(null, '', hash);
+      }, 400);
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => {
+      clearTimeout(timer);
+      window.removeEventListener('scroll', onScroll);
+    };
+  }, [hash]);
 
   const genealogyPeople = useMemo(() => loadGenealogyPeople(), []);
   const primaryEpoch = activeEpochs[0] ?? 'genealogy';
@@ -310,7 +326,7 @@ function Explorer({
     }
     const e = fromHash.event && loadEvents().find((x) => x.id === fromHash.event);
     if (!e || e.am == null) return;
-    if (!fromHash.period) showRange(e.am - EVENT_MARGIN, e.am + EVENT_MARGIN);
+    if (!fromHash.period && !fromHash.years) showRange(e.am - EVENT_MARGIN, e.am + EVENT_MARGIN);
     selectEvent(e);
     // Once, on arrival: the hash is read a single time, like the period and person.
   }, []);
@@ -656,8 +672,8 @@ export default function ChronologyExplorer(props) {
   const [visit, setVisit] = useState(0);
   useEffect(() => {
     const onHashChange = () => {
-      const { period, event, view } = readHash();
-      if (!period && !event && !view) return;
+      const { period, years, event, view } = readHash();
+      if (!period && !years && !event && !view) return;
       setVisit((v) => v + 1);
       document.getElementById('timeline-root')?.scrollIntoView();
     };

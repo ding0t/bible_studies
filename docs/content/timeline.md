@@ -68,7 +68,7 @@ show** switches the lifespans and each kind of marker on or off. AD 33 can be fo
 day by day and hour by hour: Passion Week, Thursday night's betrayal and trials, the crucifixion
 from the third hour to the ninth, the three days and nights, the resurrection morning, and the
 fifty days to Pentecost, each set against the Hebrew day and the appointed feast it fell on. The address bar keeps
-the period (for example `/timeline/#christ`), so a view can be shared.
+the period or the years you chose (for example `/timeline/#christ`), so a view can be shared.
 
 ### The last days, step by step
 
@@ -85,7 +85,8 @@ on, so a group can open the same one.
 
 **Print sheet** puts the whole order on [one A4 page](/timeline/#last-days&view=chart): the seven
 stages, every event numbered on the map with its verse, and what is happening to each of the four.
-Highlight one story to print it by itself against the rest, or select an event to open its step.
+Highlight one story to print it by itself against the rest. Select a title to read its study, or a
+number to open its step. The same studies are listed under the sheet.
 
 Two further periods, [Daniel's seventieth week](/timeline/#week70) and [the
 millennium](/timeline/#millennium), draw the same events to scale on an undated axis. Scripture

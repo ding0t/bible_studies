@@ -19,6 +19,7 @@ from lib.larkin import INK, esc
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "docs" / "data" / "chart-vignettes.toml"
+STATUE = ROOT / "docs" / "data" / "chart-statue.svg"  # from build_statue.py
 OUT = ROOT / "docs" / "content" / "assets" / "chart" / "sprites.svg"
 
 VW, VH = 240, 180
@@ -94,7 +95,7 @@ def main():
             for n, (t, body) in DAYS.items()]
     out += [f'<symbol id="kind-{k}" viewBox="0 0 24 24"><title>{esc(t)}</title>{body}</symbol>'
             for k, (t, body) in KINDS.items()]
-    out.append(f'<symbol id="statue" viewBox="0 0 120 320"><title>Nebuchadnezzar\'s image: head of gold, chest and arms of silver, middle and thighs of bronze, legs of iron, feet of iron and clay (Daniel 2:32-33)</title>{comic.statue_body()}</symbol>')
+    out.append(f'<symbol id="statue" viewBox="0 0 120 320"><title>Nebuchadnezzar\'s image: head of gold, chest and arms of silver, middle and thighs of bronze, legs of iron, feet of iron and clay (Daniel 2:32-33)</title>{STATUE.read_text(encoding="utf-8").strip()}</symbol>')
     out.append(f'<symbol id="stone" viewBox="0 0 40 40"><title>A stone cut out by no human hand (Daniel 2:34)</title>{comic.stone_body()}</symbol>')
     out.append("</svg>")
     OUT.parent.mkdir(parents=True, exist_ok=True)

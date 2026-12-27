@@ -39,6 +39,46 @@ def _walled_city(x, y, s, stone="#d9c49a", edge="#7d6a45", lit="#fff3c4"):
     return "".join(out)
 
 
+def bride_returns():
+    """Revelation 19:14: the armies of heaven, in fine linen, white and pure, following Him on white horses out of the opened heaven.
+    He leads, in the robe dipped in blood (19:13), so the picture follows Him from among the riders."""
+    import build_tribulation_graphics as plate
+
+    out = _sky("ld-ride-sky", "#24407f", "#b9d2ef")
+    out.append(_glow("ld-ride-open", 0.12, 0.1, 0.62, "#fff3c4", 1))
+    for k in range(13):
+        a = math.radians(-14 + k * 9)
+        out.append(f'<path d="M20 14 L{20 + 260 * math.cos(a):.1f} {14 + 260 * math.sin(a):.1f}" stroke="#fff" stroke-width="3" opacity="0.16"/>')
+    out.append('<path d="M0 172 Q60 160 124 167 T240 158 V180 H0 Z" fill="#6f7a54"/>')
+    # The host behind, small and pale as it comes out of the light.
+    for x, y, sc in ((2, 14, 0.13), (30, 10, 0.12), (56, 20, 0.14), (8, 32, 0.17), (42, 36, 0.18), (78, 34, 0.17), (104, 26, 0.14)):
+        body, _ = plate.rider(x + plate.SEAT[0] * sc, y + plate.SEAT[1] * sc, "#fffaf0", s=sc * 1.1, arm=(30,))
+        out.append(f'<g opacity="0.8">{plate.horse(x, y, "#f7f2e4", "#a89f8c", sc)}{body}</g>')
+
+    def ride(x, y, sc, linen):
+        horse = plate.horse(x, y, "#fbf8ee", "#8a8070", sc)
+        rx, ry, s = x + plate.SEAT[0] * sc, y + plate.SEAT[1] * sc, sc * 1.12
+        # The same rider a little larger in a darker linen first, so white stands clear of white.
+        edge, _ = plate.rider(rx, ry, "#8d8068", s=s * 1.07, arm=(24,))
+        body, _ = plate.rider(rx, ry, linen, s=s, arm=(24,))
+        head = f'<circle cx="{rx + 8 * s:.1f}" cy="{ry - 50 * s:.1f}" r="{8.5 * s:.1f}" fill="#b98a62" stroke="#6d4a30" stroke-width="0.7"/>'
+        hood = f'<path d="M{rx + 13 * s:.1f} {ry - 59 * s:.1f} C{rx - 2 * s:.1f} {ry - 66 * s:.1f} {rx - 8 * s:.1f} {ry - 50 * s:.1f} {rx - 4 * s:.1f} {ry - 36 * s:.1f} L{rx + 5 * s:.1f} {ry - 40 * s:.1f} C{rx + 2 * s:.1f} {ry - 50 * s:.1f} {rx + 6 * s:.1f} {ry - 57 * s:.1f} {rx + 13 * s:.1f} {ry - 59 * s:.1f} Z" fill="{linen}" stroke="#8d8068" stroke-width="0.6"/>'
+        return horse + edge + body + head + hood
+
+    # He goes before them: His robe is the one garment that is not white.
+    sc = 0.4
+    x, y = 164, 62
+    rx, ry = x + plate.SEAT[0] * sc, y + plate.SEAT[1] * sc
+    lord, _ = plate.rider(rx, ry, "#7a1a1a", s=sc * 1.15, arm=(40,))
+    out.append(f'<circle cx="{rx + 4:.1f}" cy="{ry - 14:.1f}" r="34" fill="#fff6d6" opacity="0.55"/>')
+    out.append(plate.horse(x, y, "#ffffff", "#8a8070", sc) + lord)
+    for k in range(4):
+        out.append(f'<ellipse cx="{rx + 3.7:.1f}" cy="{ry - 27.6 - k * 1.7:.1f}" rx="{4 - k * 0.2:.1f}" ry="1.1" fill="none" stroke="{GOLD}" stroke-width="1"/>')
+    for x, y, sc, linen in ((88, 62, 0.36, "#fffdf6"), (20, 62, 0.4, "#fffaf0"), (98, 104, 0.5, "#fffdf6"), (6, 106, 0.56, "#fffdf6")):
+        out.append(ride(x, y, sc, linen))
+    return "".join(out)
+
+
 def satan_bound():
     """Revelation 20:1-3: an angel from heaven with the key of the bottomless pit and a great chain; the dragon bound in the pit."""
     out = _sky("ld-bound-sky", "#8fa3c0", "#f2dcb0")
@@ -194,6 +234,7 @@ def eighth_day():
 
 
 ART = {
+    "bride_returns": ("riders in white linen on white horses coming down out of the opened heaven, following the Lord, who rides ahead in a robe dipped in blood (Revelation 19:13-14)", bride_returns),
     "satan_bound": ("an angel holding a key and a great chain, and the seven-headed dragon chained in a dark pit (Revelation 20:1-3)", satan_bound),
     "satan_released": ("a multitude like sand surrounding tents and a walled city on a hill, with fire falling from heaven on them (Revelation 20:8-9)", satan_released),
     "kingdom_temple": ("a temple on a high mountain with light coming from the east toward its gate and a river flowing out from its threshold, trees on the banks (Ezekiel 40:2; 43:1-5; 47:1-7)", kingdom_temple),

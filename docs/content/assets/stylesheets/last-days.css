@@ -145,3 +145,26 @@
   .ld-here, .ld-now, .ld-line, .ld-dot { transition: none; }
   .ld-pulse, .ld-picture { animation: none; }
 }
+
+/* The printed sheet's titles are links: underlined on screen, plain on paper. */
+.ls-study { cursor: pointer; }
+
+@media screen {
+  .ls-study text { text-decoration: underline; text-decoration-color: rgb(59 47 30 / 0.3); text-decoration-thickness: 0.12px; text-underline-offset: 0.55px; }
+  .ls-study:is(:hover, :focus-visible) text { text-decoration-color: currentColor; text-decoration-thickness: 0.3px; }
+}
+
+/* The same studies under the sheet, one column a stage where there is room. */
+.ls-studies {
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+  background: var(--color-bg-elevated);
+  font-size: 0.72rem;
+  line-height: 1.4;
+}
+
+.md-typeset .ls-studies h4 { margin: 0 0 0.6rem; }
+.ls-studies > div { display: grid; grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); gap: 0.9rem 1.2rem; }
+.md-typeset .ls-studies ul { margin: 0.25rem 0 0; padding: 0; list-style: none; }
+.md-typeset .ls-studies ul li { margin: 0 0 0.35rem; }
