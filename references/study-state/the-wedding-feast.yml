@@ -1,0 +1,20 @@
+# State file for a proposed study, scoped 2026-12-27 (series: The Kingdom of Heaven Is Like, after The Labourers in the Vineyard). Nothing is drafted.
+slug: the-wedding-feast
+status: scoping   # thesis and outline shown to the author 2026-12-27; waiting for approval
+target_path: docs/content/salvation/the-wedding-feast.md
+genre: parable
+primary_passage: "Matthew 22:1-14"
+word_budget: 4000
+thesis: "The King has prepared everything for His Son's wedding and keeps sending His servants to call; come when He calls, and come in the clothes He gives."
+outline:
+  - {section: "The third of three parables", says: "Matthew 21:23-22:14, in the temple, to the chief priests and elders: two sons, the tenants, the feast. 'He was speaking about them' (21:45)."}
+  - {section: "A wedding for his son", says: "homoiothe (22:2). Isaiah 25:6-9; Revelation 19:7-9."}
+  - {section: "'They would not come'", says: "Two sendings; farm and business; the servants killed (23:34-37). 'I would ... you would not' (23:37)."}
+  - {section: "The city burned", says: "22:7 beside 23:38 and AD 70. What it says and does not say of Israel: these leaders and that generation; Romans 11:25-29, the calling irrevocable. The site rejects replacement."}
+  - {section: "As many as you find", says: "'Both bad and good' (22:10). Acts 13:46-47."}
+  - {section: "The man without a garment", says: "What the text says and leaves unsaid; that the host supplied garments is not proven from the text. Zephaniah 1:7-8 (guests, and foreign attire); Isaiah 61:10; Zechariah 3:4; 'Friend' (hetairos). He had no answer."}
+  - {section: "Many called, few chosen", says: "kletoi, eklektoi (22:14); called in Matthew is invited; Paul's use differs. Comfort for the fearful: John 6:37."}
+  - {section: "Luke's banquet", says: "Luke 14:15-24 in its own setting, then compared."}
+evidence_read: "hetairos 3 (20:13; 22:12; 26:50). kletos in Matthew only 22:14; kaleo 5 times in 22:3-9. endyma 22:11-12. ESV read from study-notes.db."
+siblings: [last-things/they-were-given-white-robes.md, israel-and-church/israel-and-the-church.md, israel-and-church/bride-of-christ.md, israel-and-church/wife-of-the-lamb.md, salvation/the-treasure-and-the-pearl.md, last-things/end-of-the-age.md, last-things/olivet-discourse-parables.md, feasts/last-supper-four-cups.md, salvation/justified.md]
+note: "Another session was reviewing the wife, supper, bride and millennium studies on 2026-12-27; read their current text before drafting."

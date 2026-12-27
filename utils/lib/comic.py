@@ -3010,7 +3010,10 @@ def render_phone(comic):
     wide = W
     W = larkin.W = PHONE_W
     try:
-        return render(dict(comic, layout=stacked, panel=[phone_panel(p) for p in comic["panel"]]))
+        # Column headers name columns, and stacked panels have none: a comic with headers gives each
+        # panel its own caption in [panel.phone] instead.
+        return render(dict(comic, headers=[], subheaders=[], header_row=0, layout=stacked,
+                           panel=[phone_panel(p) for p in comic["panel"]]))
     finally:
         W = larkin.W = wide
 

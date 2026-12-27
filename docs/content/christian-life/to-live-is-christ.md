@@ -5,7 +5,7 @@ description: "What this short life is for, from Titus 2:11-15: grace has appeare
 tags: ["titus", "philippians", "romans", "ephesians", "micah", "discipleship", "suffering", "hope", "family", "eternity", "judgment", "bride-of-christ", "method/word-study", "lang/greek", "lang/hebrew"]
 draft: false
 primary_passage: "Titus 2:11-15; Philippians 1:19-26; Romans 8:17-39"
-bible_references: ["Philippians 1:21", "Philippians 1:13", "Philippians 1:23-25", "Galatians 3:13", "Ephesians 5:15-16", "Deuteronomy 6:7", "Hebrews 3:13", "Matthew 10:42", "Revelation 19:7-8", "Philippians 1:25", "1 Corinthians 15:58", "Romans 8:21", "Revelation 19:7", "Revelation 19:8", "Titus 2:14", "Romans 8:34", "Romans 8:18", "Ephesians 5:16", "Psalm 56:3", "Titus 2:11", "Titus 2:12", "Titus 2:13", "Titus 2:15", "Philippians 1:21-26", "Philippians 3:7-8", "Philippians 1:20", "Titus 2:11-15", "Galatians 4:5", "Colossians 4:5", "2 Corinthians 5:15", "Galatians 6:10", "Daniel 2:8", "Hebrews 12:6", "Micah 6:8", "Micah 6:4", "Galatians 2:20", "Philippians 2:13", "Titus 2:1-10", "Titus 2:3-4", "Titus 2:10", "Deuteronomy 6:6-7", "2 Timothy 1:5", "1 Timothy 5:4", "2 Corinthians 1:8", "Romans 8:22-23", "Romans 8:20", "Genesis 3:17", "John 16:22", "Matthew 26:38", "Romans 8:26", "Exodus 2:24-25", "Romans 8:28-29", "Romans 5:3-4", "Romans 8:30", "Romans 8:23", "Romans 8:19", "Romans 8:15", "Romans 8:32", "Romans 8:35", "Romans 8:39", "1 Peter 4:19", "1 Peter 5:10", "Psalm 10:18", "Proverbs 27:12", "2 Corinthians 11:32-33", "Romans 13:4", "James 4:14", "Psalm 90:12", "1 Thessalonians 4:17", "Romans 13:12", "Romans 13:14", "John 9:4", "John 17:4", "2 Corinthians 5:7", "1 Corinthians 13:12", "Isaiah 2:3", "Revelation 20:6", "Revelation 22:4", "Ephesians 2:7", "Revelation 21:4", "John 20:29", "Hebrews 5:8", "2 Corinthians 1:4", "1 John 3:2", "1 Peter 1:7", "Luke 19:17", "Exodus 19:5", "2 Corinthians 4:17", "2 Corinthians 5:10", "1 Corinthians 3:15", "Ephesians 5:25-26", "Ephesians 2:8-10", "Isaiah 61:10", "2 Corinthians 11:2", "Hebrews 10:25", "Matthew 25:21", "Psalm 127:2", "Luke 10:42", "Psalm 71:18", "Philippians 1:19", "Luke 23:43", "Philippians 3:6", "Romans 8:1", "Titus 2:11-14", "Philippians 1:22", "Romans 8:28", "Romans 8:29", "Romans 8:22-26", "Titus 2:1-6"]
+bible_references: ["Philippians 1:21", "Philippians 1:13", "Philippians 1:23-25", "Galatians 3:13", "Ephesians 5:15-16", "Deuteronomy 6:7", "Hebrews 3:13", "Matthew 10:42", "Revelation 19:7-8", "Philippians 1:25", "1 Corinthians 15:58", "Romans 8:21", "Revelation 19:7", "Revelation 19:8", "Titus 2:14", "Romans 8:34", "Romans 8:18", "Ephesians 5:16", "Psalm 56:3", "Titus 2:11", "Titus 2:12", "Titus 2:13", "Titus 2:15", "Philippians 1:21-26", "Philippians 3:7-8", "Philippians 1:20", "Titus 2:11-15", "Galatians 4:5", "Colossians 4:5", "2 Corinthians 5:15", "Galatians 6:10", "Daniel 2:8", "Hebrews 12:6", "Micah 6:8", "Micah 6:4", "Galatians 2:20", "Philippians 2:13", "Titus 2:1-10", "Titus 2:3-4", "Titus 2:10", "Deuteronomy 6:6-7", "2 Timothy 1:5", "1 Timothy 5:4", "2 Corinthians 1:8", "Romans 8:22-23", "Romans 8:20", "Genesis 3:17", "John 16:22", "Matthew 26:38", "Romans 8:26", "Exodus 2:24-25", "Romans 8:28-29", "Romans 5:3-4", "Romans 8:30", "Romans 8:23", "Romans 8:19", "Romans 8:15", "Romans 8:32", "Romans 8:35", "Romans 8:39", "1 Peter 5:10", "Psalm 10:18", "Proverbs 27:12", "2 Corinthians 11:32-33", "Romans 13:4", "James 4:14", "Psalm 90:12", "1 Thessalonians 4:17", "Romans 13:12", "Romans 13:14", "John 9:4", "John 17:4", "2 Corinthians 5:7", "1 Corinthians 13:12", "Isaiah 2:3", "Revelation 20:6", "Revelation 22:4", "Ephesians 2:7", "Revelation 21:4", "John 20:29", "Hebrews 5:8", "2 Corinthians 1:4", "1 John 3:2", "1 Peter 1:7", "Luke 19:17", "Exodus 19:5", "2 Corinthians 4:17", "2 Corinthians 5:10", "1 Corinthians 3:15", "Ephesians 5:25-26", "Ephesians 2:8-10", "Isaiah 61:10", "2 Corinthians 11:2", "Hebrews 10:25", "Matthew 25:21", "Psalm 127:2", "Luke 10:42", "Psalm 71:18", "Philippians 1:19", "Luke 23:43", "Philippians 3:6", "Romans 8:1", "Titus 2:11-14", "Philippians 1:22", "Romans 8:28", "Romans 8:29", "Romans 8:22-26", "Titus 2:1-6", "Psalm 44:17-24", "1 Kings 19:4-8", "1 Peter 5:7", "Psalm 11:5", "Matthew 11:28", "2 Corinthians 3:18", "Psalm 34:18", "Romans 11:28-29", "John 16:21"]
 date_created: 2026-12-27
 date_modified: 2026-12-27
 ai_provider_models:
@@ -63,7 +63,7 @@ Your grace. Make us faithful in what is small, kind in our own house, and glad t
 - [To live is Christ](#to-live-is-christ). Paul in chains: why he would rather go, and why he stays.
 - [Grace has appeared](#grace-has-appeared) (Titus 2:11). Bought, so buy the time.
 - [Grace trains us now](#grace-trains-us-now) (Titus 2:12). Toward yourself, others and God, beginning at home.
-- [If you are suffering now](#if-you-are-suffering-now) (Romans 8). Three groans, and God's plan for you today and for glory.
+- [If you are suffering now](#if-you-are-suffering-now) (Romans 8). Three groans, God's plan for you today and for glory, and what to do if you are in danger.
 - [Waiting for our blessed hope](#waiting-for-our-blessed-hope) (Titus 2:13). A short time, and what you can learn only now.
 - [A people for His own possession](#a-people-for-his-own-possession) (Titus 2:14). What lasts, and the bride made ready.
 - [Declare these things](#declare-these-things) (Titus 2:15). Encourage one another, and what to do when you cannot do much.
@@ -110,7 +110,7 @@ He says the same thing plainly elsewhere: Christ "died for all, that those who l
 
 **The time** is καιρός (*kairos*, G2540), a season, or an opening within it: "as we have opportunity (*kairos*), let us do good to everyone" (Galatians 6:10, ESV). You buy an opening when it is in front of you. In the Greek of Daniel 2:8 the king accuses his wise men of "buying time", because they were stalling. Paul's believers buy the time to serve their King.
 
-Keep that word in mind. Paul uses it again of "the sufferings of this present time" (Romans 8:18, ESV). A hard season is part of the time that Christ has bought.
+Paul buys the time "because the days are evil" (Ephesians 5:16, ESV). He uses the same word for time of "the sufferings of this present time" (Romans 8:18, ESV). There it means this whole age, until the glory comes. Your hard days fall inside it, and you belong to Christ in them.
 
 ## Grace trains us now
 
@@ -118,23 +118,23 @@ Keep that word in mind. Paul uses it again of "the sufferings of this present ti
 
 "Training" is παιδεύω (*paideuō*, G3811), what a father does in raising a child. Hebrews uses it of God: "the Lord disciplines the one he loves" (Hebrews 12:6, ESV). Grace is the teacher, and "the present age" is where the lessons happen.
 
-Paul names three marks of the life it trains. One is for how you handle yourself, one for how you treat others, and one for how you live before God. Micah had said much the same:
+Paul names three marks of the life it trains. They are often read as toward yourself, toward others and toward God. Micah joins the last two:
 
 > ✝️ Micah 6:8 (ESV)
 >
 > 8 He has told you, O man, what is good; and what does the LORD require of you but to do justice, and to love kindness, and to walk humbly with your God?
 
-- **Self-controlled.** Grace teaches you to say no: "to renounce ungodliness and worldly passions".
+- **Self-controlled.** Grace teaches you to say no to "worldly passions".
 - **Upright.** The Greek is δικαίως (*dikaiōs*, G1346), justly. Do justice, and love kindness: pay fairly, tell the truth, stand up for the one who has no voice.
-- **Godly.** Walk with your God ([Humility](humility.md#walk-humbly-with-your-god) looks at Micah's phrase).
+- **Godly.** Grace teaches you to leave "ungodliness" and walk with your God ([Humility](humility.md#walk-humbly-with-your-god) looks at Micah's phrase).
 
-Micah's order is the order of Titus. God says first, "I brought you up from the land of Egypt and redeemed you" (Micah 6:4, ESV), and then what He requires.
+Micah, like Titus, puts grace first. God says, "I brought you up from the land of Egypt and redeemed you" (Micah 6:4, ESV), and then He says what He requires.
 
 You live it by faith. "The life I now live in the flesh I live by faith in the Son of God, who loved me and gave himself for me" (Galatians 2:20, ESV; see [Faith](../salvation/faith.md#the-righteous-shall-live-by-faith)). And the strength is His: "it is God who works in you, both to will and to work for his good pleasure" (Philippians 2:13, ESV).
 
 ### It begins at home
 
-Just before he speaks of grace, Paul has been talking about households: older men, older women, young wives, young men and bondservants (Titus 2:1-10). Older women are "to teach what is good, and so train the young women to love their husbands and children" (Titus 2:3-4, ESV). Grace appeared for the kitchen as well as the pulpit. People who live this way "adorn the doctrine of God
+Just before he speaks of grace, Paul has been talking about households: older men, older women, young wives, young men and bondservants (Titus 2:1-10). Older women are "to teach what is good, and so train the young women to love their husbands and children" (Titus 2:3-4, ESV). Grace appeared for the kitchen as well as the pulpit. Even bondservants, who had the least say over their days, could "adorn the doctrine of God
 our Savior" (Titus 2:10, ESV).
 
 **Teach your children.** "These words that I command you today shall be on your heart. You shall teach them diligently to your children, and shall talk of them when you sit in your house, and when you walk by the way, and when you lie down, and when you rise" (Deuteronomy 6:6-7, ESV). God asks for the hours you already have. Timothy's faith "dwelt first in your
@@ -152,7 +152,7 @@ You may be reading this in pain. Then hear Paul, who wrote that he had been "so 
 >
 > 18 For I consider that the sufferings of this present time are not worth comparing with the glory that is to be revealed to us.
 
-He does not call the sufferings small. He has weighed them, and the glory is heavier. And in the verses that follow, everyone is groaning.
+Paul knew how heavy suffering is. He has weighed it, and the glory is heavier. And in the verses that follow, everyone is groaning.
 
 ### Three groans
 
@@ -160,13 +160,15 @@ He does not call the sufferings small. He has weighed them, and the glory is hea
 >
 > 22 For we know that the whole creation has been groaning together in the pains of childbirth until now. 23 And not only the creation, but we ourselves, who have the firstfruits of the Spirit, groan inwardly as we wait eagerly for adoption as sons, the redemption of our bodies.
 
-**Creation groans.** It "was subjected to futility" (Romans 8:20, ESV), and Paul's readers knew the story: "cursed is the ground because of you" (Genesis 3:17, ESV). Sickness, drought and death are the sound of a world that is not yet what God will make it. Paul says what kind of groaning it is. These are "the pains of childbirth". Labour hurts, and it ends with someone in your arms. Jesus used the same picture
-on the night before He died: "you have sorrow now, but I will see you again, and your hearts will rejoice, and no one will take your joy from you" (John 16:22, ESV). [Heaven and Earth Will Pass Away](../last-things/heaven-and-earth-will-pass-away.md#renewal-or-replacement) follows what becomes of creation.
+**Creation groans.** It "was subjected to futility" (Romans 8:20, ESV), and Paul's readers knew the story. God told Adam, "cursed is the ground because of you" (Genesis 3:17, ESV). But He subjected it "in hope" (Romans 8:20, ESV). Sickness, drought and death are the sound of a world that is not yet what God will make it. Paul says what kind of groaning it is. These are "the pains of childbirth". Labour hurts, and it is on its way to a birth. Jesus used the same picture
+the night before He died, of the days when His disciples would mourn Him (John 16:21): "you have sorrow now, but I will see you again, and your hearts will rejoice, and no one will take your joy from you" (John 16:22, ESV). He rose, and that joy is yours. [Heaven and Earth Will Pass Away](../last-things/heaven-and-earth-will-pass-away.md#renewal-or-replacement) follows what becomes of creation.
 
 **We groan.** Paul says this of people who *have* the Spirit. So groaning is no sign that your faith has failed. Jesus Himself said, "My soul is very sorrowful, even to death" (Matthew 26:38, ESV), and asked His Father for another way ([The Cups Jesus Drank](../jesus/the-cups-jesus-drank.md#gethsemane-the-cup-the-father-gave)). You may tell God exactly how it is.
 
+Is He punishing you? Paul quotes a psalm of people who had not forgotten God and suffered anyway (Romans 8:36; Psalm 44:17-22). They asked Him, "Why do you hide your face?" (Psalm 44:24, ESV). Your pain is no proof that God is against you. "There is therefore now no condemnation for those who are in Christ Jesus" (Romans 8:1, ESV). You "suffer with him", and you will "also be glorified with him" (Romans 8:17, ESV).
+
 **The Spirit groans.** "The Spirit helps us in our weakness. For we do not know what to pray for as we ought, but the Spirit himself intercedes for us with groanings too deep for words" (Romans 8:26, ESV). When you have no words left, you are still being prayed for, by the Spirit within you and by Jesus at the right hand of God (Romans 8:34). God hears: He "heard their groaning" in Egypt, "and
-God knew" (Exodus 2:24-25, ESV). See [Those Who Sigh and Groan](those-who-sigh-and-groan.md) and [How God Answers Prayer](how-god-answers-prayer.md).
+God knew" (Exodus 2:24-25, ESV). "The LORD is near to the brokenhearted" (Psalm 34:18, ESV). See [How God Answers Prayer](how-god-answers-prayer.md) and [The Bruised Reed](hurt-by-the-church.md#the-bruised-reed).
 
 ### God has a plan for you now
 
@@ -174,24 +176,30 @@ God knew" (Exodus 2:24-25, ESV). See [Those Who Sigh and Groan](those-who-sigh-a
 >
 > 28 And we know that for those who love God all things work together for good, for those who are called according to his purpose. 29 For those whom he foreknew he also predestined to be conformed to the image of his Son, in order that he might be the firstborn among many brothers.
 
-Paul does not say that all things *are* good. He says that God works in all of them, and he tells you what the good is: you are being made like Jesus. That is happening today, on this day, in this bed or this grief. "Suffering produces endurance, and endurance produces character, and character produces hope" (Romans 5:3-4, ESV). Nothing you go through is wasted in His hands.
+Paul does not say that all things *are* good. God is the one at work in them, for the purpose is His, and Paul tells you what the good is: you are being made like Jesus. We "are being transformed into the same image from one degree of glory to another" (2 Corinthians 3:18, ESV), and that is true in this bed and in this grief. "Suffering produces endurance, and endurance produces character, and character produces
+hope" (Romans 5:3-4, ESV).
+
+Paul says this of "those who love God". If you do not know Him yet, the invitation is open. Jesus says, "Come to me, all who labor and are heavy laden, and I will give you rest" (Matthew 11:28, ESV).
 
 ### God has a plan for your glory
 
 The sentence runs on without a break: "those whom he justified he also glorified" (Romans 8:30, ESV). It is written as already done ([Justified, Sanctified, Glorified](../salvation/justified-sanctified-glorified.md#one-chain-romans-828-30) works through the chain). Your body will be redeemed (Romans 8:23) and raised like His ([We Shall All Be Changed](../last-things/we-shall-all-be-changed.md)). Creation itself is waiting for that day "with eager longing" (Romans 8:19, ESV).
-The word is ἀποκαραδοκία (*apokaradokia*, G603), eager watching. It comes twice in the New Testament. The other is Paul's own "eager expectation" in his chains (Philippians 1:20). He and creation are looking the same way.
+The word is ἀποκαραδοκία (*apokaradokia*, G603), eager watching. It comes twice in the New Testament. The other is Paul's own "eager expectation" in his chains (Philippians 1:20). Creation watches for the glory, and Paul for Christ to be honoured.
 
 ### Do not be afraid
 
 "You did not receive the spirit of slavery to fall back into fear, but you have received the Spirit of adoption as sons, by whom we cry, 'Abba! Father!'" (Romans 8:15, ESV). You belong to a Father, and He gave up His own Son for you. "How will he not also with him graciously give us all things?" (Romans 8:32, ESV).
 
-Then Paul names the worst he can think of: tribulation, distress, persecution, famine, nakedness, danger, sword (Romans 8:35). He had met most of them. None of them "will be able to separate us from the love of God in Christ Jesus our Lord" (Romans 8:39, ESV; [Assurance of Salvation](../salvation/assurance-of-salvation.md)). So trust Him with today. "Let those who suffer according to God's will entrust their souls to a faithful Creator while
-doing good" (1 Peter 4:19, ESV). And "after you have suffered a little while, the God of all grace ... will himself restore, confirm, strengthen, and establish you" (1 Peter 5:10, ESV).
+Then Paul names the worst he can think of: tribulation, distress, persecution, famine, nakedness, danger, sword (Romans 8:35). He had met most of them. Then he goes further: "neither death nor life" (Romans 8:38, ESV). Nothing "will be able to separate us from the love of God in Christ Jesus our Lord" (Romans 8:39, ESV; [Assurance of Salvation](../salvation/assurance-of-salvation.md)). So trust Him with today, "casting all your anxieties on him, because he cares for you" (1 Peter 5:7, ESV). And "after you have suffered a little while, the God of all grace ... will himself restore, confirm, strengthen, and establish you" (1 Peter 5:10, ESV).
+
+### If you wish you could die
+
+Tell someone near you, today. Elijah asked God to take his life, and God let him sleep, sent him food and gave him strength for the journey (1 Kings 19:4-8). Paul counted death gain, and he stayed. You are not a burden to God, and He has not finished with you.
 
 ### If someone is hurting you
 
-God hates what is being done to you. He hears the afflicted, "to do justice to the fatherless and the oppressed" (Psalm 10:18, ESV). Trusting Him does not mean staying where you are in danger: "The prudent sees danger and hides himself" (Proverbs 27:12, ESV), and Paul himself escaped over a city wall (2 Corinthians 11:32-33). Get to safety, and tell someone who can help. The authorities are God's servant against the one who does wrong
-(Romans 13:4). [Forgiveness](forgiveness.md#guard) and [Hurt by the Church](hurt-by-the-church.md#shepherds-who-harm) go further.
+God hates what is being done to you: "his soul hates the wicked and the one who loves violence" (Psalm 11:5, ESV). He hears the afflicted, "to do justice to the fatherless and the oppressed" (Psalm 10:18, ESV). Trusting Him does not mean staying where you are in danger: "The prudent sees danger and hides himself" (Proverbs 27:12, ESV), and Paul himself was let down through a window in a city wall and escaped (2 Corinthians 11:32-33). Get to safety, and tell someone who can help. The authorities are God's servant against the one who does wrong
+(Romans 13:4). [To a wife who is afraid](submission-in-context.md#to-a-wife-who-is-afraid), [Forgiveness](forgiveness.md#guard) and [Hurt by the Church](hurt-by-the-church.md#shepherds-who-harm) go further.
 
 ## Waiting for our blessed hope
 
@@ -228,11 +236,11 @@ These lessons go with you. Faith tested now will "result in praise and glory and
 
 ## A people for His own possession
 
-Jesus gave Himself "to purify for himself a people for his own possession who are zealous for good works" (Titus 2:14, ESV). "For his own possession" is περιούσιος (*periousios*, G4041), used only here in the New Testament. In the Greek Old Testament it is what God called Israel at Sinai, His "treasured possession" (Exodus 19:5, ESV). That is what you are to Him.
+Jesus gave Himself "to purify for himself a people for his own possession who are zealous for good works" (Titus 2:14, ESV). "For his own possession" is περιούσιος (*periousios*, G4041), used only here in the New Testament. In the Greek Old Testament it is what God called Israel at Sinai, His "treasured possession" (Exodus 19:5, ESV). That is what you are to Him, and Israel's own calling still stands (Romans 11:28-29).
 
 ### What lasts
 
-**Trouble is doing something.** "This light momentary affliction is preparing for us an eternal weight of glory beyond all comparison" (2 Corinthians 4:17, ESV).
+**Trouble is doing something.** Paul, who had despaired of life itself, calls it light only when he sets it beside the glory: "This light momentary affliction is preparing for us an eternal weight of glory beyond all comparison" (2 Corinthians 4:17, ESV).
 
 **What you do in the body will be seen by Christ.** "We must all appear before the judgment seat of Christ, so that each one may receive what is due for what he has done in the body, whether good or evil" (2 Corinthians 5:10, ESV). Your salvation is not on trial there. What is tested is the work. If it is burned up, a believer "will suffer loss, though he himself will be saved" (1 Corinthians 3:15, ESV).
 [The Judgment Seat of Christ](../last-things/judgment-seat-of-christ.md) and [Saved as Through Fire](../salvation/saved-as-through-fire.md#who-is-building) work through this.
@@ -241,7 +249,7 @@ Jesus gave Himself "to purify for himself a people for his own possession who ar
 
 ### His wife made ready
 
-Paul says it again to the Ephesians, with the same verbs and a wedding. Christ "gave himself up for her, that he might sanctify her, having cleansed her" (Ephesians 5:25-26, ESV). "Purify" in Titus and "cleansed" in Ephesians are one word, καθαρίζω (*katharizō*, G2511). The people He purifies for Himself are His bride.
+Paul says much the same to the Ephesians, with a wedding. Christ "gave himself up for her, that he might sanctify her, having cleansed her" (Ephesians 5:25-26, ESV). "Purify" in Titus and "cleansed" in Ephesians are one word, καθαρίζω (*katharizō*, G2511). The people He purifies for Himself are His bride.
 
 > ✝️ Revelation 19:7-8 (ESV)
 >
@@ -278,7 +286,7 @@ So live today as His. If He gives you tomorrow, spend it on someone's progress a
 
 ## Discussion questions
 
-1. **The language.** Paul uses *kairos* for "the time" we are to buy up (Ephesians 5:16) and for "the sufferings of this present time" (Romans 8:18). How does that change the way you think about a hard season?
+1. **The language.** Paul uses *kairos* for "the time" we are to buy up (Ephesians 5:16) and for "the sufferings of this present time" (Romans 8:18). What does each verse say about the time you are living in?
 2. **The text in its context.** Find what is past, what is present and what is future in Titus 2:11-14. Which of the three do you think about least?
 3. **Christ.** What does "to live is Christ" say that "to live is to work for Christ" would leave out? Read Philippians 1:22 too.
 4. **The hard part.** Romans 8:28 says that all things work together for good. How does Romans 8:29 say what the "good" is? What would you say, and not say, to a friend whose child has just died?
@@ -294,7 +302,7 @@ So live today as His. If He gives you tomorrow, spend it on someone's progress a
 
 ### Where to go deeper
 
-- **On suffering and prayer:** [Those Who Sigh and Groan](those-who-sigh-and-groan.md), [How God Answers Prayer](how-god-answers-prayer.md), [Prayer: Communion with God](prayer-as-communion.md), [The Cups Jesus Drank](../jesus/the-cups-jesus-drank.md), [Hurt by the Church](hurt-by-the-church.md), [Forgiveness](forgiveness.md).
+- **On suffering and prayer:** [How God Answers Prayer](how-god-answers-prayer.md), [Prayer: Communion with God](prayer-as-communion.md), [The Cups Jesus Drank](../jesus/the-cups-jesus-drank.md), [Hurt by the Church](hurt-by-the-church.md), [Submission in Context](submission-in-context.md), [Forgiveness](forgiveness.md); and [Those Who Sigh and Groan](those-who-sigh-and-groan.md), on grieving over sin.
 - **On what God has done:** [Grace](../salvation/grace.md), [Adopted](../salvation/adopted.md), [Faith](../salvation/faith.md), [Justified, Sanctified, Glorified](../salvation/justified-sanctified-glorified.md), [Assurance of Salvation](../salvation/assurance-of-salvation.md).
 - **On living now:** [Walking in His Will](walking-in-his-will.md), [Run the Race](run-the-race.md), [Humility](humility.md), [When Love Grows Cold](when-love-grows-cold.md), [Teaching the Lord's Prayer at Home](teaching-the-lords-prayer-at-home.md).
 - **On what is coming:** [At Home with the Lord](../last-things/at-home-with-the-lord.md), [We Shall All Be Changed](../last-things/we-shall-all-be-changed.md), [The Judgment Seat of Christ](../last-things/judgment-seat-of-christ.md), [The Thousand Years](../last-things/the-thousand-years.md), [New Heaven and New Earth](../last-things/new-heaven-and-new-earth.md).

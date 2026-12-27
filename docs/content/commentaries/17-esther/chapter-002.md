@@ -13,4 +13,5 @@ draft: false
 ## Studies referencing this chapter
 
 - [Adopted](../../salvation/adopted.md) — 2:7
+- [The Bride of Christ](../../israel-and-church/bride-of-christ.md) — 2:17-18
 <!-- commentary-index:auto-end -->

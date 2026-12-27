@@ -1,0 +1,19 @@
+# State file for a proposed study, scoped 2026-12-27 (series: The Kingdom of Heaven Is Like, week after The Unforgiving Servant). Nothing is drafted.
+slug: the-labourers-in-the-vineyard
+status: scoping   # thesis and outline shown to the author 2026-12-27; waiting for approval
+target_path: docs/content/salvation/the-labourers-in-the-vineyard.md
+genre: parable
+primary_passage: "Matthew 20:1-16"
+word_budget: 4000
+thesis: "God wrongs no one and gives to the last what no one could earn, because He is good; so receive His grace gladly, and be glad when He gives it to someone else."
+outline:
+  - {section: "Peter's question", says: "Matthew 19:16-20:19. 'What good deed must I do?' 'There is only one who is good.' 'What then will we have?' The parable is the answer; 19:30 and 20:16 frame it."}
+  - {section: "A day in the vineyard", says: "Five hirings; a denarius, the agreed wage; 'whatever is right'; paid at evening as the Law says (Leviticus 19:13; Deuteronomy 24:14-15). Isaiah 5:7 the vineyard."}
+  - {section: "The master goes out", says: "He goes out five times. No one had hired them (20:7)."}
+  - {section: "'You have made them equal to us'", says: "Grumbling (gongyzo); the elder brother (Luke 15:28-32); Jonah 4:1-2."}
+  - {section: "'Because I am good'", says: "20:15 is literally 'is your eye evil because I am good?' agathos answers 19:17. The evil eye: Matthew 6:23; Deuteronomy 15:9."}
+  - {section: "What the denarius is", says: "Contested: eternal life, or reward. Eternal life is equal and a gift; 19:28-29 and 1 Corinthians 3 speak of reward that differs. Set beside the judgment seat."}
+  - {section: "The last first", says: "The thief (Luke 23:42-43), Paul (1 Corinthians 15:9-10), Gentiles beside Israel. Then 20:17-19 and 20:28: what the wage cost the Master."}
+  - {section: "Living it", says: "Begin late; stop comparing; rejoice over others."}
+evidence_read: "misthoomai 2 (20:1, 7). hetairos 3, all Matthew: 20:13; 22:12; 26:50. agathos at 19:16-17 and 20:15. ESV read from study-notes.db."
+siblings: [salvation/grace.md, salvation/the-treasure-and-the-pearl.md, last-things/judgment-seat-of-christ.md, christian-life/to-live-is-christ.md, salvation/repentance.md, salvation/the-unforgiving-servant.md, christian-life/first-take-the-log-out.md]

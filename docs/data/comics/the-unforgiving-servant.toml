@@ -19,6 +19,9 @@
 title = "The Unforgiving Servant"
 subtitle = "How often must I forgive my brother?"
 layout = [[290, 1], [300, 1, 1], [300, 1, 1], [46, 1], [300, 1, 1], [320, 1], [300, 1]]
+phone = true
+share = { panel = 2 }
+phone_layout = [[390, 1], [320, 1], [320, 1], [320, 1], [320, 1], [46, 1], [320, 1], [320, 1], [430, 1], [300, 1]]
 headers = ["Before the king", "Before the servant"]
 header_row = 1
 note = "The king is a figure in Jesus' story; Jesus applies him to \"my heavenly Father\" (Matthew 18:35). The servants are unnamed; their dress is a fixed choice."
@@ -38,6 +41,16 @@ say = [
   { by = "peter", text = "Lord, how often will my brother sin against me, and I forgive him? As many as *seven times*?", source = "esv", at = [0.30, 0.10], w = 230 },
   { by = "jesus", text = "I do not say to you seven times, but *seventy-seven times*.", source = "esv", at = [0.72, 0.30], w = 190 },
 ]
+[panel.phone]
+cast = [
+  { x = 0.30, s = 0.72 },
+  { x = 0.07, x2 = 0.15, s = 0.62 },
+  { x = 0.78, s = 0.72 },
+]
+say = [
+  { at = [0.44, 0.04], w = 290 },
+  { at = [0.60, 0.29], w = 220 },
+]
 
 [[panel]]
 ref = "Matthew 18:24"
@@ -54,6 +67,12 @@ cast = [
 say = [
   { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "one was brought to him who owed him *ten thousand talents*.", source = "esv", at = [0.42, 0.12], w = 230 },
 ]
+[panel.phone]
+caption = "Before the king"
+caption_w = 160
+say = [
+  { at = [0.44, 0.16], w = 270 },
+]
 
 [[panel]]
 ref = "Matthew 18:28"
@@ -67,6 +86,13 @@ cast = [
 say = [
   { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "one of his fellow servants who owed him *a hundred denarii*", source = "esv", at = [0.33, 0.05], w = 200 },
   { by = "servant", text = "*Pay what you owe.*", source = "esv", at = [0.80, 0.28], w = 115 },
+]
+[panel.phone]
+caption = "Before the servant"
+caption_w = 180
+say = [
+  { at = [0.42, 0.16], w = 270 },
+  { at = [0.80, 0.36], w = 115 },
 ]
 
 [[panel]]
@@ -84,6 +110,12 @@ cast = [
 say = [
   { by = "servant", text = "Have patience with me, and I will pay you *everything*.", source = "esv", at = [0.36, 0.14], w = 190 },
 ]
+[panel.phone]
+caption = "Before the king"
+caption_w = 160
+say = [
+  { at = [0.44, 0.18], w = 230 },
+]
 
 [[panel]]
 ref = "Matthew 18:29"
@@ -97,11 +129,19 @@ cast = [
 say = [
   { by = "fellow", text = "Have patience with me, and I will pay you.", source = "esv", at = [0.36, 0.14], w = 170 },
 ]
+[panel.phone]
+caption = "Before the servant"
+caption_w = 180
+say = [
+  { at = [0.44, 0.20], w = 230 },
+]
 
 [[panel]]
 kind = "thread"
 text = "Μακροθύμησον ἐπʼ ἐμοί both times; only the first adds πάντα, “everything”"
 at = [0.25, 0.75]
+[panel.phone]
+text = "The same plea; one adds “everything”"
 
 [[panel]]
 ref = "Matthew 18:27"
@@ -114,6 +154,16 @@ cast = [
 ]
 say = [
   { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "out of pity for him, the master of that servant *released him and forgave him the debt*.", source = "esv", at = [0.5, 0.10], w = 250 },
+]
+[panel.phone]
+caption = "Before the king"
+caption_w = 160
+cast = [
+  { s = 0.9 },
+  { s = 0.9 },
+]
+say = [
+  { at = [0.5, 0.16], w = 290 },
 ]
 
 [[panel]]
@@ -131,6 +181,12 @@ cast = [
 say = [
   { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "He refused and went and put him in prison *until he should pay the debt*.", source = "esv", at = [0.5, 0.10], w = 250 },
 ]
+[panel.phone]
+caption = "Before the servant"
+caption_w = 180
+say = [
+  { at = [0.5, 0.15], w = 290 },
+]
 
 [[panel]]
 ref = "Matthew 18:31-34"
@@ -146,6 +202,18 @@ say = [
   { by = "king", text = "You wicked servant! I forgave you *all that debt*", source = "esv", at = [0.16, 0.12], w = 150 },
   { by = "king", text = "should not you have had mercy on your fellow servant, *as I had mercy on you*?", source = "esv", at = [0.42, 0.34], w = 200 },
 ]
+[panel.phone]
+caption = "Before the king"
+caption_w = 160
+cast = [
+  { x = 0.18, s = 0.72 },
+  { x = 0.58, s = 0.72 },
+  { x = 0.80, x2 = 0.92, s = 0.6 },
+]
+say = [
+  { at = [0.40, 0.11], w = 250 },
+  { at = [0.60, 0.28], w = 250 },
+]
 
 [[panel]]
 ref = "Matthew 26:28"
@@ -159,4 +227,8 @@ props = [
 ]
 say = [
   { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "this is my blood of the covenant, which is poured out for many for the *forgiveness of sins*.", source = "esv", at = [0.78, 0.20], w = 230 },
+]
+[panel.phone]
+say = [
+  { at = [0.50, 0.16], w = 290 },
 ]

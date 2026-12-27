@@ -21,5 +21,6 @@ draft: false
 - [The Mustard Seed and the Leaven: A Small Kingdom That Fills the Whole](../../last-things/the-mustard-seed-and-the-leaven.md) — 11:11
 - [The Unforgiving Servant: A Debt No Servant Could Pay](../../salvation/the-unforgiving-servant.md) — 11:27
 - [The Wife of the Lamb](../../israel-and-church/wife-of-the-lamb.md) — 11:11
+- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 11:28
 - [Where Jesus Stopped Reading: Isaiah 61 in the Synagogue at Nazareth](../../jesus/where-jesus-stopped-reading.md) — 11:2-6
 <!-- commentary-index:auto-end -->
