@@ -13,4 +13,5 @@ draft: false
 ## Studies referencing this chapter
 
 - [Through a Glass, Darkly](../../christian-life/through-a-glass-darkly.md) — 13:8-13 (primary passage)
+- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 13:12
 <!-- commentary-index:auto-end -->

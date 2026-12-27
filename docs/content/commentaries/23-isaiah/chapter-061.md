@@ -24,5 +24,6 @@ draft: false
 - [The Names of the Holy Spirit](../../holy-spirit/names-of-the-holy-spirit.md) — 61:1
 - [The Thousand Years: What the Saints Do When Christ Reigns](../../last-things/the-thousand-years.md) — 61:1-4
 - [They Were Given White Robes](../../last-things/they-were-given-white-robes.md) — 61:10
+- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 61:10
 - [When Love Grows Cold: The Falling Away and the Remnant](../../christian-life/when-love-grows-cold.md) — 61:3
 <!-- commentary-index:auto-end -->

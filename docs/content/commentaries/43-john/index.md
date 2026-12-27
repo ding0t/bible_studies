@@ -20,7 +20,7 @@ draft: false
 - [Chapter 6](chapter-006.md) — 18 study(ies)
 - [Chapter 7](chapter-007.md) — 19 study(ies)
 - [Chapter 8](chapter-008.md) — 13 study(ies)
-- [Chapter 9](chapter-009.md) — 8 study(ies)
+- [Chapter 9](chapter-009.md) — 9 study(ies)
 - [Chapter 10](chapter-010.md) — 21 study(ies)
 - [Chapter 11](chapter-011.md) — 9 study(ies)
 - [Chapter 12](chapter-012.md) — 19 study(ies)
@@ -31,6 +31,6 @@ draft: false
 - [Chapter 17](chapter-017.md) — 12 study(ies)
 - [Chapter 18](chapter-018.md) — 7 study(ies)
 - [Chapter 19](chapter-019.md) — 22 study(ies)
-- [Chapter 20](chapter-020.md) — 14 study(ies)
+- [Chapter 20](chapter-020.md) — 15 study(ies)
 - [Chapter 21](chapter-021.md) — 9 study(ies)
 <!-- commentary-index:auto-end -->

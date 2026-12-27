@@ -18,4 +18,5 @@ draft: false
 - [Know the Truth](../../christian-life/know-the-truth.md) — 6:18
 - [Melchizedek in Second Temple Judaism](../../scripture/melchizedek-in-second-temple-judaism.md) — 6:19-20
 - [Repentance](../../salvation/repentance.md) — 6:1-6
+- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 6:10
 <!-- commentary-index:auto-end -->

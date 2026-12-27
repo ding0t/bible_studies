@@ -23,6 +23,7 @@ draft: false
 - [Taken Before Judgment: Enoch, Noah, Lot and Elijah](../../last-things/taken-before-judgment.md) — 5:14
 - [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 5:8
 - [They Were Given White Robes](../../last-things/they-were-given-white-robes.md) — 5:18
+- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 5:3-4
 - [Verses Quoted Well](../../scripture/verses-quoted-well.md) — 5:8
 - [We Shall All Be Changed](../../last-things/we-shall-all-be-changed.md) — 5:14
 - [Weighing the Prophecies: The Ledger of the Prophecies of Christ in Depth](../../jesus/weighing-the-prophecies.md) — 5:14

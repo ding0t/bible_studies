@@ -21,5 +21,6 @@ draft: false
 - [The Lord's Prayer: What Jesus Taught Us About How to Pray](../../christian-life/lords-prayer.md) — 2:44
 - [The Mustard Seed and the Leaven: A Small Kingdom That Fills the Whole](../../last-things/the-mustard-seed-and-the-leaven.md) — 2:34-35
 - [The Scribe Trained for the Kingdom](../../scripture/scribe-trained-for-the-kingdom.md) — 2:27-28
+- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 2:8
 - [Your Kingdom Come: The Kingdom Already Here and Not Yet Complete](../../last-things/your-kingdom-come.md) — 2:44
 <!-- commentary-index:auto-end -->

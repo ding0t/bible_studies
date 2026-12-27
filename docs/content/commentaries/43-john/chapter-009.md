@@ -19,5 +19,6 @@ draft: false
 - [Salt, Light and the Aroma of Christ](../../christian-life/salt-light-and-aroma.md) — 9:5
 - [The Way](../../jesus/the-way.md) — 9:5
 - [The Woman at the Well](../../jesus/woman-at-well.md) — 9:9
+- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 9:4
 - [True Worship](../../christian-life/true-worship.md) — 9:38
 <!-- commentary-index:auto-end -->

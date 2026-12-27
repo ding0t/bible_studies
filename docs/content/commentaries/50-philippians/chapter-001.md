@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 1:19-26 (primary passage)
 - [Assurance of Salvation](../../salvation/assurance-of-salvation.md) — 1:6
 - [At Home with the Lord](../../last-things/at-home-with-the-lord.md) — 1:21-24
 - [Charting End Times](../../last-things/prophecy-chart.md) — 1:23

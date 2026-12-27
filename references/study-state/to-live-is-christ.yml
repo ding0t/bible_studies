@@ -1,0 +1,51 @@
+# State file for a proposed study, scoped 2026-12-26 at the author's request. Nothing is drafted yet.
+slug: to-live-is-christ
+status: published   # 2026-12-27, on the author's word, with its comic and six back-links
+target_path: docs/content/christian-life/to-live-is-christ.md
+genre: topical
+primary_passage: "Philippians 1:19-26"
+word_budget: 4500
+word_budget_reason: "2026-12-27: the author asked for learning now, in the thousand years and in eternity."
+author_brief: >
+  "Valuing the present": to live is Christ, to die is gain. We are here before death or rapture for a very short time,
+  yet that time matters for our eternity. Explain why and how we value the time now. What God desires: to live justly
+  (Micah 6:8). Care for family, teach our children, encourage one another. Living by faith now sets us up for eternal
+  life as part of the wife of the Lamb.
+thesis: >
+  Your life now is short and it is Christ's: He bought you, so buy back the time He gives you, living by faith, doing what is good
+  and building up those near you, because what He works in you now He will keep and wear as glory on the day He comes for His bride.
+outline:
+  - {section: "To live is Christ", says: "Philippians 1:19-26 in context: a prisoner who would rather go, and stays for others' progress and joy in the faith (1:24-25)."}
+  - {section: "A short time", says: "Psalm 90:10-12; James 4:13-17; 1 Corinthians 7:29-31; Romans 13:11-14. Short because of death or His coming."}
+  - {section: "Bought, so buy the time", says: "exagorazo, 4 uses: Christ redeeming us (Galatians 3:13; 4:5), believers the time (Ephesians 5:16; Colossians 4:5)."}
+  - {section: "What the LORD requires", says: "Micah 6:6-8; Titus 2:11-14 'in the present age'; Galatians 2:20 and Habakkuk 2:4, living by faith."}
+  - {section: "Those nearest you", says: "Deuteronomy 6:4-9; Psalm 78:4-7; Ephesians 6:4; 1 Timothy 5:8; Hebrews 3:13; 10:24-25; Galatians 6:9-10."}
+  - {section: "What lasts", says: "2 Corinthians 4:16-5:10; 1 Corinthians 3:12-15; 15:58; 1 Timothy 4:8; Matthew 25:21. Saved by grace, rewarded by grace."}
+  - {section: "His wife made ready", says: "Ephesians 5:25-27; Revelation 19:7-8: the fine linen is the righteous deeds of the saints, and 'it was granted her'."}
+guard_rails:
+  - "Works never earn salvation or a place in the bride (Ephesians 2:8-10). Reward and loss are the judgment seat's (1 Corinthians 3:15)."
+  - "Comfort for those who feel time was wasted (Joel 2:25 needs its context read first), the sick and the very old: value is faithfulness, not output."
+sibling_studies:
+  - {path: last-things/a-thousand-years-in-your-sight.md, use: link, note: "Psalm 90:12 worked there"}
+  - {path: last-things/at-home-with-the-lord.md, use: link, note: "'to die is gain' worked there"}
+  - {path: last-things/judgment-seat-of-christ.md, use: link}
+  - {path: christian-life/run-the-race.md, use: link, note: "rest; so this study does not become a call to busyness"}
+  - {path: christian-life/walking-in-his-will.md, use: link}
+  - {path: christian-life/humility.md, use: link, note: "Micah 6:8's 'walk humbly' (tsana) worked there"}
+  - {path: israel-and-church/wife-of-the-lamb.md, use: build-on}
+  - {path: last-things/they-were-given-white-robes.md, use: link, note: "fine linen"}
+evidence_read_2026-12-26: "All passages above read in the ESV from study-notes.db; exagorazo counted in macula-greek-sblgnt (4 uses)."
+drafting: >
+  2026-12-26: all 61 quotations checked by script against study-notes.db. exagorazo 4 uses (Galatians 3:13; 4:5; Ephesians 5:16; Colossians 4:5); in the Greek Old Testament only Daniel 2:8 (both versions). kerdos 3, dikaioma 10
+  (Revelation 15:4; 19:8). Joel 2:25 left out: spoken to Israel after the locusts; Philippians 3:13 and Luke 23:43 carry the comfort instead.
+on_publish: ["Back-links from at-home-with-the-lord, a-thousand-years-in-your-sight, judgment-seat-of-christ and wife-of-the-lamb", "A one-minute comic could tell Philippians 1:19-26"]
+review_2026-12-27:
+  skill: review-bible-study and read-bible-study (one subagent), applied by the main session.
+  settled:
+    - "Joining Christ's buying (Galatians) to ours (Ephesians, Colossians) is this study's reading, and marked so; Titus 2:14 and 2 Corinthians 5:15 give the order in Paul's words. Active voice in Galatians, middle in the others."
+    - "kairos is a season or an opening within it. 1 Corinthians 3 speaks first of those who build up the church; each believer from 2 Corinthians 5:10."
+    - "Two garments: the robe is standing (Isaiah 61:10), the linen is deeds, granted (Revelation 19:8)."
+  corrected: ["the Greek of 1:21 leaves out 'is'", "Matthew 10:42 quoted in full so the disciple is the receiver", "Paul stays for one aim more, 1:26", "Micah's setting, 6:2 and 6:11-12"]
+  leaned_on: [adopted, grace, faith, saved-as-through-fire, judgment-seat-of-christ, bride-of-christ, they-were-given-white-robes, we-shall-all-be-changed, when-love-grows-cold, a-thousand-years-in-your-sight, walking-in-his-will]
+  comic: docs/data/comics/to-live-is-christ.toml
+  learning_section: "Added 2026-12-27 at the author's request. Marked as inferred: that some lessons belong only to now (from 1 John 3:2; Revelation 21:4; 1 Corinthians 13:12), and that we go on learning in eternity (Ephesians 2:7). Isaiah 2:3 is the nations being taught."

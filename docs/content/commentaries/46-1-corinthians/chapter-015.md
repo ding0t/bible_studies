@@ -43,6 +43,7 @@ draft: false
 - [Those Called Gods: Judges, Angels and the Powers Over the Nations](../../spiritual-beings/those-called-gods.md) — 15:24-25
 - [Three Days and Three Nights](../../jesus/three-days-and-three-nights.md) — 15:20-23
 - [Through a Glass, Darkly](../../christian-life/through-a-glass-darkly.md) — 15:23
+- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 15:58
 - [What the Scripture Links Reveal](../../scripture/what-the-links-reveal.md) — 15:54
 - [Why We Need Saving](../../sin/why-we-need-saving.md) — 15:22
 <!-- commentary-index:auto-end -->

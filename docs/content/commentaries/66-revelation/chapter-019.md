@@ -35,6 +35,7 @@ draft: false
 - [The Rapture of the Church](../../last-things/rapture.md) — 19:11-16
 - [The Thousand Years: What the Saints Do When Christ Reigns](../../last-things/the-thousand-years.md) — 19:11-21
 - [The Tribulation: Daniel's Seventieth Week, Year by Year](../../last-things/tribulation.md) — 19:7-16
+- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 19:7-8
 - [True Worship](../../christian-life/true-worship.md) — 19:10
 - [Your Kingdom Come: The Kingdom Already Here and Not Yet Complete](../../last-things/your-kingdom-come.md) — 19:11-16
 <!-- commentary-index:auto-end -->

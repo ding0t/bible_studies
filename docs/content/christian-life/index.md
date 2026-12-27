@@ -4,7 +4,7 @@ category: "other"
 description: "Prayer, fasting, and the disciplines of walking with Christ."
 draft: false
 date_created: 2026-08-07
-date_modified: 2026-12-17
+date_modified: 2026-12-27
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -184,6 +184,14 @@ Prayer, fasting, and the disciplines of walking with Christ.
     Now we see in a mirror and in riddles; then face to face. God has known you fully from the start, shows Himself to you now in His Son Jesus, and at Christ's appearing will let you see the face of Jesus and know Him as He knows you. Why the glass seems dark, what Scripture says dims it, and the promise ahead. A study of 1 Corinthians 13:8-13.
 
     [:octicons-arrow-right-24: Read](through-a-glass-darkly.md)
+
+-   __To Live Is Christ: Valuing the Time You Have Now__
+
+    ---
+
+    Why this short life matters for eternity, and how to live it: Paul's reason for staying in Philippians 1, buying up the time in Ephesians 5, what the LORD requires in Micah 6, the people nearest you, and the fine linen of the Lamb's wife.
+
+    [:octicons-arrow-right-24: Read](to-live-is-christ.md)
 
 -   __True Worship__
 

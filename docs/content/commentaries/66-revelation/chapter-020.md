@@ -33,6 +33,7 @@ draft: false
 - [The Wife of the Lamb](../../israel-and-church/wife-of-the-lamb.md) — 20:6
 - [They Were Given White Robes](../../last-things/they-were-given-white-robes.md) — 20:11
 - [Three Days and Three Nights](../../jesus/three-days-and-three-nights.md) — 20:13-14
+- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 20:6
 - [True Worship](../../christian-life/true-worship.md) — 20:4
 - [What Literary Criticism Declares: Many Writers, One Story](../../scripture/what-literary-criticism-declares.md) — 20:2
 - [Your Kingdom Come: The Kingdom Already Here and Not Yet Complete](../../last-things/your-kingdom-come.md) — 20:1-6

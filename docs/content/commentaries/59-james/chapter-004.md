@@ -23,6 +23,7 @@ draft: false
 - [Pride](../../sin/pride.md) — 4:6
 - [Sin and Sexual Immorality](../../sin/sexual-immorality.md) — 4:4
 - [The Harlot and the Bride](../../last-things/the-harlot-and-the-bride.md) — 4:4
+- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 4:13-17
 - [Verses Often Misquoted](../../scripture/verses-often-misquoted.md) — 4:7
 - [Walking in His Will](../../christian-life/walking-in-his-will.md) — 4:13-15
 <!-- commentary-index:auto-end -->

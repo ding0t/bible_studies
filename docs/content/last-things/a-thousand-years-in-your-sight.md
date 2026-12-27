@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Psalm 90:1-17"
 bible_references: ["Psalm 90:1-17", "Psalm 89:46-52", "Psalm 92:1-14", "Psalm 106:45", "Psalm 102:27", "Exodus 32:12-14", "Exodus 34:6", "Numbers 14:29", "Numbers 14:34", "Deuteronomy 33:1", "Genesis 3:19", "Ecclesiastes 6:6", "Judges 7:19", "Hebrews 1:8-12", "Hebrews 13:8", "John 1:14", "2 Timothy 1:10", "1 Corinthians 15:58", "2 Peter 3:4", "2 Peter 3:8-9"]
 date_created: 2026-09-26
-date_modified: 2026-11-30
+date_modified: 2026-12-27
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -247,7 +247,8 @@ evening; Moses asks the everlasting God to make something of a seventy-year life
 that God is merciful as well as holy: the same Lord whose wrath ends our days is asked, on the
 strength of His own covenant love, to return, to relent and to make our work last.** That is grace,
 and the gospel gives it to you in Jesus. His steadfast love meets you in the morning, and "in the
-Lord your labor is not in vain" (1 Corinthians 15:58, ESV).
+Lord your labor is not in vain" (1 Corinthians 15:58, ESV). [To Live Is Christ](../christian-life/to-live-is-christ.md)
+takes up how to spend those numbered days.
 
 ## Where the psalm stands in the Psalter
 

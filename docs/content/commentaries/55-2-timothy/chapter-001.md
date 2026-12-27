@@ -14,4 +14,5 @@ draft: false
 
 - [A Thousand Years in Your Sight](../../last-things/a-thousand-years-in-your-sight.md) — 1:10
 - [Assurance of Salvation](../../salvation/assurance-of-salvation.md) — 1:12
+- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 1:5
 <!-- commentary-index:auto-end -->

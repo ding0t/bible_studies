@@ -16,4 +16,5 @@ draft: false
 - [Jesus and Women](../../jesus/jesus-and-women.md) — 10:38-42
 - [Pride](../../sin/pride.md) — 10:15-18
 - [Repentance](../../salvation/repentance.md) — 10:33
+- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 10:38-42
 <!-- commentary-index:auto-end -->

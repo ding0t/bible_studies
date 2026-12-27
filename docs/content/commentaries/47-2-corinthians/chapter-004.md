@@ -23,4 +23,5 @@ draft: false
 - [The Thousand Years: What the Saints Do When Christ Reigns](../../last-things/the-thousand-years.md) — 4:4
 - [Those Called Gods: Judges, Angels and the Powers Over the Nations](../../spiritual-beings/those-called-gods.md) — 4:4
 - [Through a Glass, Darkly](../../christian-life/through-a-glass-darkly.md) — 4:4-6
+- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 4:16-18
 <!-- commentary-index:auto-end -->

@@ -31,6 +31,7 @@ draft: false
 - [The Tribulation: Daniel's Seventieth Week, Year by Year](../../last-things/tribulation.md) — 4:16-17
 - [The Trumpet Call of God](../../last-things/trumpet.md) — 4:16-17
 - [Through a Glass, Darkly](../../christian-life/through-a-glass-darkly.md) — 4:17
+- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 4:16-18
 - [Walking in His Will](../../christian-life/walking-in-his-will.md) — 4:3
 - [We Shall All Be Changed](../../last-things/we-shall-all-be-changed.md) — 4:16-17
 <!-- commentary-index:auto-end -->

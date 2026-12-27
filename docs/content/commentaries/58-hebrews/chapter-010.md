@@ -32,6 +32,7 @@ draft: false
 - [The Thousand Years: What the Saints Do When Christ Reigns](../../last-things/the-thousand-years.md) — 10:18
 - [The Way](../../jesus/the-way.md) — 10:19-20
 - [Those Who Sigh and Groan: A Heart After God's Own](../../christian-life/those-who-sigh-and-groan.md) — 10:16
+- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 10:24-25
 - [True Worship](../../christian-life/true-worship.md) — 10:19-22
 - [Verses Quoted Well](../../scripture/verses-quoted-well.md) — 10:35-39
 - [Walking in His Will](../../christian-life/walking-in-his-will.md) — 10:5-10

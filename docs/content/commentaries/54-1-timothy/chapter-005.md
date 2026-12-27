@@ -14,5 +14,6 @@ draft: false
 
 - [Submission in Context](../../christian-life/submission-in-context.md) — 5:13-15
 - [The Rapture of the Church](../../last-things/rapture.md) — 5:21
+- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 5:4
 - [Where Two or Three Are Gathered](../../israel-and-church/where-two-or-three-are-gathered.md) — 5:19-20
 <!-- commentary-index:auto-end -->

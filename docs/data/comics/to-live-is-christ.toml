@@ -1,0 +1,121 @@
+# One-minute comic for docs/content/christian-life/to-live-is-christ.md.
+# Drawn by: python3 utils/build_comics.py to-live-is-christ
+# ESV wording verified against study-notes.db (esv-study-bible), 2026-12-27.
+#
+# The study in six beats: Paul a prisoner (Philippians 1:13) who counts death gain (1:21); he would rather go, and stays
+# for others (1:23-25); Christ bought us (Galatians 3:13); so we buy up the time (Ephesians 5:16), at home (Deuteronomy 6:7)
+# and with each other (Hebrews 3:13; Matthew 10:42); and the wedding (Revelation 19:7-8).
+# The soldier stands for "the whole imperial guard" (Philippians 1:13). Paul does not name the city, so the caption doesn't.
+# The crosses stand empty. The thread under row two is the verb exagorazo (G1805), used in Galatians 3:13 and Ephesians 5:16.
+
+title = "To Live Is Christ"
+subtitle = "Why Paul stayed, and what today is for"
+layout = [[330, 1, 1], [330, 1, 1], [46, 1], [330, 1, 1]]
+phone = true
+share = { panel = 2 }
+note = "The Bride is John's picture of God's people. Her linen \"is the righteous deeds of the saints\" (Revelation 19:8), and it is given to her."
+point = "Christ bought you, so your days are His. Spend today on someone's progress and joy in the faith; nothing done in Him is lost (Philippians 1:25; 1 Corinthians 15:58)."
+
+[[panel]]
+ref = "Philippians 1:13, 20-21"
+scene = "room"
+sky = "day"
+caption = "Paul is a prisoner. He may be put to death."
+caption_w = 280
+shows = "Paul seated under guard with a scroll on his knee, a soldier standing behind him"
+cast = [
+  { who = "soldier", id = "guard", name = "a soldier of the guard", x = 0.16, face = "right", pose = "stand", holds = "spear", s = 0.85, dy = -0.02 },
+  { who = "paul", x = 0.46, face = "right", stance = "sit", pose = "hold", holds = "scroll", tag = "Paul", s = 0.95, dy = -0.04 },
+]
+say = [
+  { by = "paul", text = "For to me *to live is Christ*, and to die is gain.", source = "esv", at = [0.56, 0.21], w = 230 },
+]
+
+[[panel]]
+ref = "Philippians 1:23-25"
+scene = "room"
+sky = "day"
+caption = "He would rather go. He stays for others."
+caption_w = 280
+shows = "Paul, seated, looks up from his letter"
+cast = [
+  { who = "paul", x = 0.50, face = "right", stance = "sit", pose = "look_up", s = 0.95 },
+]
+say = [
+  { by = "paul", text = "My desire is to depart and be with Christ", source = "esv", at = [0.25, 0.22], w = 150 },
+  { by = "paul", text = "But to remain in the flesh is more necessary *on your account*.", source = "esv", at = [0.73, 0.22], w = 170 },
+]
+
+[[panel]]
+ref = "Galatians 3:13"
+scene = "hills"
+sky = "dusk"
+caption = "Christ bought us."
+caption_w = 170
+shows = "three empty crosses on a rise at dusk"
+props = [
+  { what = "crosses", x = 0.50, s = 1.0 },
+]
+say = [
+  { by = "paul", name = "Paul", from = [0.1, -0.1], style = "text", text = "Christ *redeemed* us from the curse of the law by becoming a curse for us", source = "esv", at = [0.50, 0.17], w = 290 },
+]
+
+[[panel]]
+ref = "Ephesians 5:15-16; Deuteronomy 6:7"
+scene = "room"
+sky = "night"
+caption = "So buy up the time: at home,"
+caption_w = 230
+shows = "a mother and father seated at home with their two children, a loaf between them, teaching them"
+props = [
+  { what = "loaf", x = 0.50, s = 0.8 },
+]
+cast = [
+  { who = "woman", id = "mother", name = "a mother", x = 0.17, face = "right", stance = "sit", pose = "open", s = 0.95 },
+  { who = "child", id = "c1", name = "a child", x = 0.38, face = "left", stance = "sit", pose = "fold" },
+  { who = "child", id = "c2", name = "a child", x = 0.62, face = "right", stance = "sit", pose = "fold", tone = 1 },
+  { who = "man", id = "father", name = "a father", x = 0.83, face = "left", stance = "sit", pose = "open", tone = 2, s = 0.95 },
+]
+say = [
+  { by = "paul", name = "Paul", from = [0.1, -0.1], style = "text", text = "making the best use of the *time*", source = "esv", at = [0.40, 0.20], w = 190 },
+]
+
+[[panel]]
+kind = "thread"
+text = "ἐξαγοράζω, “buy up”: one word for what Christ did, and for what we do"
+at = [0.25, 0.75]
+[panel.phone]
+text = "ἐξαγοράζω, “buy up”: the same word"
+
+[[panel]]
+ref = "Hebrews 3:13; Matthew 10:42"
+scene = "street"
+sky = "day"
+caption = "with each other, in small kindnesses,"
+caption_w = 270
+shows = "a young man holds out a cup to an old woman seated in the street"
+cast = [
+  { who = "disciple", id = "young", name = "a young believer", x = 0.32, face = "right", pose = "offer", holds = "supper_cup", s = 0.82 },
+  { who = "woman", id = "old", name = "an old woman", x = 0.66, face = "left", stance = "sit", pose = "open", tone = 1, s = 0.95 },
+]
+say = [
+  { by = "hebrews", name = "Hebrews", from = [0.1, -0.1], style = "text", text = "exhort one another *every day*, as long as it is called “today,”", source = "esv", at = [0.50, 0.19], w = 270 },
+]
+
+[[panel]]
+ref = "Revelation 19:7-8"
+scene = "vista"
+horizon = 0.66
+sky = "dawn"
+grade = "warm"
+caption = "until the wedding."
+caption_w = 170
+burst = { on = "jesus", color = "gold" }
+shows = "the risen Jesus in light beside the Bride in bright white linen"
+cast = [
+  { who = "jesus", x = 0.34, face = "right", pose = "open", look = "radiant", s = 0.85 },
+  { who = "bride", x = 0.66, face = "left", pose = "praise", s = 0.85 },
+]
+say = [
+  { by = "john", name = "Revelation", from = [0.1, -0.1], style = "text", text = "it was *granted her* to clothe herself with fine linen, bright and pure", source = "esv", at = [0.50, 0.18], w = 280 },
+]

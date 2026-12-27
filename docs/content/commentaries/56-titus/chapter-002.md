@@ -19,4 +19,5 @@ draft: false
 - [Submission in Context](../../christian-life/submission-in-context.md) — 2:3-5
 - [The End of the Age](../../last-things/end-of-the-age.md) — 2:12-13
 - [The Rapture of the Church](../../last-things/rapture.md) — 2:13
+- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 2:11-14
 <!-- commentary-index:auto-end -->
