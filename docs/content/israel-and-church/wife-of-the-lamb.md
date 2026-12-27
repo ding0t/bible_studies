@@ -10,6 +10,7 @@ date_created: 2026-09-25
 date_modified: 2026-12-27
 ai_provider_models:
   - anthropic/claude-opus-5.5
+  - anthropic/claude-opus-5.6
 ---
 
 # The Wife of the Lamb
@@ -126,10 +127,11 @@ belongs to her husband: by covenant, in love, for good.**
 ### Two suppers
 
 The angel then has John write, "Blessed are those who are invited to the marriage supper of the Lamb"
-(Revelation 19:9, ESV). The marriage is announced in heaven, before the King rides out. When the
-supper is served the verse does not say, and [The Bride of
-Christ](bride-of-christ.md#the-marriage-in-heaven-and-a-supper-with-no-date-given) weighs the two
-readings: in heaven with the marriage, or on earth as the kingdom opens.
+(Revelation 19:9, ESV). The marriage is announced in heaven, before the King rides out. The
+marriage joins the Bride to the Lamb, and the supper gathers the guests. The verse does not say when
+it is served. From Scripture's other weddings and Jesus' own words about His table, [The Bride of
+Christ](bride-of-christ.md#the-marriage-and-the-supper-that-follows-it) places it on earth, as the
+kingdom opens, and gives the case for heaven beside it.
 
 Eight verses on, another angel calls the birds to "the great supper of God" (Revelation 19:17, ESV),
 where the armies that came against Christ are the meal. The word is the same, δεῖπνον (*deipnon*,

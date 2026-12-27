@@ -12,6 +12,7 @@ date_modified: 2026-12-27
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
+  - anthropic/claude-opus-5.6
   - anthropic/claude-sonnet-5
 ---
 
@@ -343,8 +344,8 @@ A believer's salvation was settled at the cross; what the Bema evaluates is what
 
 Two verses later heaven opens and the rider on the white horse goes out (Revelation 19:11). So in Revelation's
 own order the marriage **has come** (ἦλθεν, the word that announces the hour of judgment at
-Revelation 14:7) and the bride **has made herself ready** (ἡτοίμασεν) before the visible return. The supper's own time is [left
-open](../israel-and-church/bride-of-christ.md#the-marriage-in-heaven-and-a-supper-with-no-date-given).
+Revelation 14:7) and the bride **has made herself ready** (ἡτοίμασεν) before the visible return. The supper [most likely
+follows](../israel-and-church/bride-of-christ.md#the-marriage-and-the-supper-that-follows-it), as the kingdom opens.
 
 ### The linen, and when the Bema falls
 

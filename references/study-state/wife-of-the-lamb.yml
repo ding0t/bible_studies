@@ -159,3 +159,8 @@ review_2026-12-27:
     - "Isa 54:5 is printed with a dagesh in the bet (body and References); the MT has none, as bride-of-christ prints it."
   timeline: "docs/data/chronology.json now opens this study from the last-days view (#last-days), at the section that treats each event."
   status_after: "Author approved the fixes the same day. Applied: gyne disclosure, Two suppers section, Isa 54:5 pointing, links."
+
+supper_2026-12-27:
+  asked: "Author asked what the supper is beside the wedding, from Scripture's weddings and typology."
+  result: >-
+    "Two suppers" now gives the reading reached in bride-of-christ.

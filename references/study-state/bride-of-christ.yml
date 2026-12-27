@@ -1459,3 +1459,8 @@ review_2026-12-27:
     - "This file still says status: drafting; the page is live."
   timeline: "docs/data/chronology.json now opens this study from the last-days view (#last-days), at the section that treats each event."
   status_after: "Author approved the fixes the same day. Applied: supper section added (marriage in heaven; supper contested, kingdom texts noted as the more direct), four-verses wording scoped, links added, component 6-8 span corrected."
+
+supper_2026-12-27:
+  asked: "Author asked what the supper is beside the wedding, from Scripture's weddings and typology."
+  result: >-
+    Section rewritten as "The marriage, and the supper that follows it": marriage joins, supper gathers guests; Genesis 24:67; 29:22-28; Esther 2:17-18; Matthew 25:10; Luke 12:36-37 compared; vow and thrones, parables, Isaiah 24:21-25:6, the guests, Exodus 24:8-11 place the supper as the kingdom opens (inference); case for heaven kept (Revelation 19:9 position, shavua in Genesis 29:27 and Daniel 9:27, Revelation 11:15). Graphic bride-and-the-ages redrawn to match.

@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Leviticus 23:1-44"
 bible_references: ["Leviticus 23:1-4", "Leviticus 23:22", "Leviticus 23:27-28", "Leviticus 23:42-44", "Leviticus 1:1", "Genesis 1:14", "Exodus 12:2", "Exodus 12:14", "Deuteronomy 16:16", "Colossians 2:16-17", "Hebrews 10:1", "Romans 14:5-6", "Galatians 4:9-11", "1 Corinthians 5:7-8", "John 19:36", "1 Corinthians 15:20-23", "Acts 2:1", "Acts 2:41", "Matthew 28:1", "Exodus 12:46", "Leviticus 23:11", "Hebrews 9:7-12", "Zechariah 12:10", "Zechariah 13:1", "Romans 11:25-27", "Zechariah 14:16", "John 1:14", "John 7:2", "John 7:37-39", "Revelation 21:3", "Luke 2:41", "John 2:13", "John 7:10", "John 10:22-23", "Daniel 9:27", "Revelation 19:7-11", "1 Corinthians 15:52", "Exodus 29:43", "Ezekiel 45:21-25", "Colossians 2:14", "Matthew 24:36"]
 date_created: 2025-08-10
-date_modified: 2026-12-26
+date_modified: 2026-12-27
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -246,7 +246,9 @@ his Bride has made herself ready" (Revelation 19:7, ESV) before heaven opens on 
 Faithful and True (Revelation 19:11). That order comes from Daniel and Revelation, and the calendar
 does not carry it. Some reach seven days by counting Trumpets as two days and leaving out the Day of
 Atonement, but Leviticus commands one day of Trumpets (Leviticus 23:24) and gives the days
-between the feasts no content, and no text sets the marriage supper at a feast. **What the seventh
+between the feasts no content, and no text sets the marriage supper at a feast. [The Bride of
+Christ](../israel-and-church/bride-of-christ.md#the-marriage-and-the-supper-that-follows-it) weighs where the
+supper falls. **What the seventh
 month does show is the shape God has promised:** a summons, then Israel's cleansing, then God
 dwelling with His people in the kingdom.
 

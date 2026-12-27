@@ -435,7 +435,7 @@ def wedding_pattern():
 
 def bride_and_the_ages():
     h = 880
-    out = heading("From the Supper to the House", "The wedding runs 7 into 8; Scripture puts an age between")
+    out = heading("From the Wedding to the House", "The wedding runs 7 into 8; Scripture puts an age between")
     base = 470
     # Segments along the line of time: (label, x, w, fill, stroke, note beneath)
     segs = [
@@ -458,8 +458,8 @@ def bride_and_the_ages():
     # Heaven, over the week: the marriage of the Lamb, placed by Revelation 19's order.
     out.append(text(300, 120, "IN HEAVEN", 14, "middle", "bold", fill=GOLD_EDGE, spacing="2"))
     out += cloud(300, 236, 330)
-    c, _ = card(194, 140, 212, ["7 · Married, and feasting", "the marriage of the Lamb"],
-                "Revelation 19:7-9", dashed=True)
+    c, _ = card(194, 140, 212, ["7 · Married", "the marriage of the Lamb"],
+                "Revelation 19:7-8", dashed=True)
     out += c
 
     # 6: fetched, up from the end of the church age (placed by inference: dashed).
@@ -492,8 +492,8 @@ def bride_and_the_ages():
 
     out.append(f'<path d="M372 {y} V{y + 10} H528 V{y}" fill="none" stroke="{RED}" stroke-width="1.6"/>')
     out.append(text(450, y + 30, "Between 7 and 8: an age", 13, "middle", "bold", fill=RED))
-    out.append(text(450, y + 48, "the return, the reign,", 13, "middle"))
-    out.append(text(450, y + 66, "the judgment", 13, "middle"))
+    out.append(text(450, y + 48, "the return, the supper", 13, "middle"))
+    out.append(text(450, y + 66, "(inferred), reign, judgment", 13, "middle"))
 
     c, _ = card(548, y + 4, 136, ["8 · Homed", "God dwells", "with them"], "Revelation 21:3",
                 dashed=True, size=13)
@@ -512,16 +512,16 @@ def bride_and_the_ages():
         "earth. Components 1 to 5, purchased, betrothed, pledged, set apart and preparing, fall in "
         "the church age, marked you are here. Component 6, fetched, caught up to meet the Lord in "
         "the air (1 Thessalonians 4:17), is a dashed arrow, placed by inference, up from the end of the church age to a "
-        "cloud labelled in heaven, where component 7, married and feasting, the marriage of the "
-        "Lamb (Revelation 19:7-9), is placed by its order. A solid arrow brings Christ back in "
+        "cloud labelled in heaven, where component 7, married, the marriage of the "
+        "Lamb (Revelation 19:7-8), is placed by its order. A solid arrow brings Christ back in "
         "power at the end of the week (Revelation 19:11; Matthew 24:29). The great white throne (Revelation "
         "20:11-15) stands between the thousand years and the new creation. A red bracket marks "
-        "the age between components 7 and 8: the return, the reign and the judgment. Component 8, "
+        "the age between components 7 and 8: the return, the marriage supper (inferred), the reign and the judgment. Component 8, "
         "homed, God dwells with them (Revelation 21:3), is in the new heaven and new earth. Solid "
         "is dated by the text; dashed is placed by its order, or inferred. It closes on John 14:3, that where I "
         "am you may be also."
     )
-    return "\n".join(svg_open(h, "From the supper to the house", desc) + out + ["</svg>"]) + "\n"
+    return "\n".join(svg_open(h, "From the wedding to the house", desc) + out + ["</svg>"]) + "\n"
 
 
 SCRIPTURE_TIER = ["Ephesians 5:31-32 · 2 Corinthians 11:2 · John 3:29",

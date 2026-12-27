@@ -5,12 +5,13 @@ description: "Scripture calls the church a betrothed bride and says so in its ow
 tags: ["ephesians", "revelation", "john", "hosea", "isaiah", "matthew", "1-thessalonians", "2-corinthians", "ruth", "ezekiel", "dispensationalism", "marriage", "covenant", "sanctification", "rapture", "method/word-study", "lang/greek", "lang/hebrew"]
 draft: false
 primary_passage: "Ephesians 5:22-33; Revelation 19:6-9; John 14:1-3"
-bible_references: ["Ephesians 5:22-33", "2 Corinthians 11:2", "John 3:29", "John 14:1-3", "John 14:23", "John 1:11", "Revelation 19:6-9", "Hosea 2:19-20", "Isaiah 54:5", "Matthew 9:15", "Jeremiah 3:14", "Isaiah 62:5", "Jeremiah 2:2", "Ezekiel 16:8-14", "Matthew 1:18-25", "Matthew 25:1-13", "Matthew 26:29", "Genesis 2:24", "Genesis 29:27", "Judges 14:10-12", "Ruth 2:12", "Ruth 3:9", "Ruth 4:9-10", "Ruth 4:14", "Tobit 7:13-16", "Exodus 23:20", "Deuteronomy 1:33", "Exodus 15:17", "Revelation 22:17", "Ephesians 3:1", "Ephesians 5:18", "Ephesians 6:20", "Revelation 1:4", "Revelation 21:1-9", "Isaiah 61:10", "Isaiah 25:6-8", "Jeremiah 31:32", "Tobit 8:19-20", "1 Thessalonians 4:16-18", "Ephesians 5:25-27", "Ephesians 1:13-14", "Ephesians 4:30", "Ephesians 3:3-6", "2 Corinthians 1:22", "2 Corinthians 5:5", "Genesis 38:17-20", "Genesis 38:25", "Colossians 1:22", "1 Peter 1:19", "Hebrews 9:14", "Titus 3:5", "Luke 22:20", "1 Corinthians 6:20", "Romans 6:9", "Philippians 1:6", "Matthew 25:6", "Acts 28:15", "Revelation 19:9", "Revelation 21:9", "Revelation 22:3-5", "Revelation 5:9", "Revelation 19:11", "Revelation 20:1-6", "Revelation 20:11-15", "Revelation 21:1", "Ezekiel 16:8-9", "1 Corinthians 6:11", "Revelation 21:24", "1 Peter 1:18-19", "Isaiah 25:6", "Exodus 6:7", "John 1:14", "1 Corinthians 10:16", "Hosea 2:16", "Acts 1:7", "Revelation 1:9", "Ruth 4:15-17", "Colossians 2:6", "Matthew 24:40-41"]
+bible_references: ["Ephesians 5:22-33", "2 Corinthians 11:2", "John 3:29", "John 14:1-3", "John 14:23", "John 1:11", "Revelation 19:6-9", "Hosea 2:19-20", "Isaiah 54:5", "Matthew 9:15", "Jeremiah 3:14", "Isaiah 62:5", "Jeremiah 2:2", "Ezekiel 16:8-14", "Matthew 1:18-25", "Matthew 25:1-13", "Matthew 26:29", "Genesis 2:24", "Genesis 29:27", "Judges 14:10-12", "Ruth 2:12", "Ruth 3:9", "Ruth 4:9-10", "Ruth 4:14", "Tobit 7:13-16", "Exodus 23:20", "Deuteronomy 1:33", "Exodus 15:17", "Revelation 22:17", "Ephesians 3:1", "Ephesians 5:18", "Ephesians 6:20", "Revelation 1:4", "Revelation 21:1-9", "Isaiah 61:10", "Isaiah 25:6-8", "Jeremiah 31:32", "Tobit 8:19-20", "1 Thessalonians 4:16-18", "Ephesians 5:25-27", "Ephesians 1:13-14", "Ephesians 4:30", "Ephesians 3:3-6", "2 Corinthians 1:22", "2 Corinthians 5:5", "Genesis 38:17-20", "Genesis 38:25", "Colossians 1:22", "1 Peter 1:19", "Hebrews 9:14", "Titus 3:5", "Luke 22:20", "1 Corinthians 6:20", "Romans 6:9", "Philippians 1:6", "Matthew 25:6", "Acts 28:15", "Revelation 19:9", "Revelation 21:9", "Revelation 22:3-5", "Revelation 5:9", "Revelation 19:11", "Revelation 20:1-6", "Revelation 20:11-15", "Revelation 21:1", "Ezekiel 16:8-9", "1 Corinthians 6:11", "Revelation 21:24", "1 Peter 1:18-19", "Isaiah 25:6", "Exodus 6:7", "John 1:14", "1 Corinthians 10:16", "Hosea 2:16", "Acts 1:7", "Revelation 1:9", "Ruth 4:15-17", "Colossians 2:6", "Matthew 24:40-41", "Genesis 24:67", "Exodus 24:8-11", "Esther 2:17-18", "Isaiah 24:21-23", "Daniel 12:1-2", "Matthew 8:11", "Luke 12:36-37", "Luke 22:18", "Luke 22:29-30"]
 date_created: 2026-09-01
 date_modified: 2026-12-27
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
+  - anthropic/claude-opus-5.6
   - anthropic/claude-sonnet-5
   - openai/codex
 ---
@@ -571,28 +572,64 @@ the Cups of Passover](../feasts/last-supper-four-cups.md) works the four-cup cas
 and marks its own limits: the Gospels number no cups, so the identification rests on the promise
 Exodus attaches to the fourth.
 
-### The marriage in heaven, and a supper with no date given
+### The marriage, and the supper that follows it
 
-**The marriage falls between the catching up and the return.** The multitude in heaven says it "has
-come" (Revelation 19:7, ESV) after Babylon has been judged (Revelation 19:2), and heaven opens for
-the rider four verses later (Revelation 19:11). The armies that follow Him wear "fine linen, white
-and pure" (Revelation 19:14, ESV), and fine linen is what the Bride was granted at Revelation 19:8.
-On the pretribulational reading this site holds, she has been with Him since 1 Thessalonians 4:17.
+**The marriage comes first, in heaven.** The multitude there says it "has come" (Revelation 19:7,
+ESV) after Babylon has been judged (Revelation 19:2), and heaven opens for the rider four verses
+later (Revelation 19:11). The armies that follow Him wear "fine linen, white and pure" (Revelation
+19:14, ESV), and fine linen is what the Bride was granted at Revelation 19:8. On the pretribulational
+reading this site holds, she has been with Him since 1 Thessalonians 4:17.
 
-**When the supper is served is contested.** Revelation 19:9 blesses the invited and names no time.
+**A marriage joins the bride to her husband. A wedding feast gathers other people to share the joy.**
+The weddings of Scripture let you see the two apart, even where they fall on one day:
 
-- **In heaven, before the return.** The invitation stands beside the marriage, and γάμος (*gamos*,
-  G1062) can name a wedding and its feast together. In one of Jesus' parables the servants wait "for
-  their master to come home from the wedding feast" (Luke 12:36, ESV): the feast, then the
-  homecoming. That parable teaches readiness, so its order is a hint.
-- **On earth, as the kingdom opens.** Jesus put the cup off "until the kingdom of God comes" (Luke
-  22:18, ESV). Isaiah sets the feast "on this mountain," Zion, "for all peoples" (Isaiah 25:6, ESV).
-  Abraham, Isaac and Jacob are at the table (Matthew 8:11), and Daniel puts the resurrection of his
-  people at the end of the time of trouble (Daniel 12:1-2).
+| Wedding | The union | The table |
+|---|---|---|
+| Isaac (Genesis 24:67) | Rebekah is brought into the tent, "and she became his wife" | None is mentioned |
+| Jacob (Genesis 29:22-28) | The bride is brought to him in the evening | Laban gathers "all the people of the place," and the bridal week runs on |
+| Esther (Esther 2:17-18) | The king crowns her "and made her queen" | "Then the king gave a great feast for all his officials and servants; it was Esther's feast" |
+| The ten virgins (Matthew 25:10) | The bridegroom comes | Those who were ready "went in with him to the marriage feast" |
+| The master away at a wedding (Luke 12:36-37) | He is absent while his servants wait | He comes home, seats them at table, "and he will come and serve them" |
 
-On either reading this site keeps the marriage in heaven. For the meal, the kingdom texts are the more direct, since
-Jesus Himself says when He will drink again. **This shows that God will seat you at His own table:**
-the cup is waiting until He can drink it "new with you" (Matthew 26:29, ESV).
+Esther's is the closest in shape: crowned in the palace, then honoured before the realm at a table.
+No New Testament writer calls her a type of the church, so hers is a pattern to weigh. Tobit has the
+same shape as custom. The couple feast at the bride's home, and when Tobias brings her to his
+father's city the wedding is kept again for seven days (Tobit 8:19-20; 11:17-19).
+
+**Four lines place the supper on earth, as the kingdom opens.**
+
+- **The vow and the thrones.** Jesus put the cup off "until the kingdom of God comes" (Luke 22:18,
+  ESV). At the same table He promised the apostles they would "eat and drink at my table in my kingdom
+  and sit on thrones judging the twelve tribes of Israel" (Luke 22:30, ESV). Those thrones are set when
+  He sits on His own (Matthew 19:28), and He sits on it "when the Son of Man comes in his glory"
+  (Matthew 25:31, ESV).
+- **The parables.** The virgins go in to the feast once the bridegroom has arrived, in a discourse
+  about His coming "after the tribulation of those days" (Matthew 24:29, ESV). The servants in Luke
+  are seated once the master is home.
+- **Isaiah's order.** The LORD punishes the kings of the earth and shuts them in a prison (Isaiah
+  24:21-22), He reigns on Mount Zion (Isaiah 24:23), and He spreads the feast "on this mountain"
+  (Isaiah 25:6, ESV). Revelation 19:19-20:4 runs the same way: the kings fall, Satan is shut away, the
+  thrones are set.
+- **The guests.** Abraham, Isaac and Jacob recline at the table (Matthew 8:11). Daniel puts the
+  resurrection of his people at the end of the time of trouble (Daniel 12:1-2), and those the beast
+  killed come to life after Christ returns (Revelation 20:4). A table that seats them all waits for
+  them to be raised.
+
+Sinai had this order too. Moses threw the blood of the covenant on the people, and then the elders
+"beheld God, and ate and drank" (Exodus 24:8-11, ESV). Jesus took up Moses' words over the cup, "my
+blood of the covenant," and in the next sentence named the day He would drink it again (Matthew
+26:28-29, ESV).
+
+**The case for a supper in heaven is a real one.** Revelation 19:9 stands beside the marriage and
+before the return, and no verse dates the meal. Jacob's bridal "week" (Genesis 29:27) is the same
+Hebrew word as Daniel's seven years (Daniel 9:27), <span dir="rtl">שָׁבוּעַ</span> (*shavua*,
+sha-VOO-ah, H7620), and many teachers see a wedding week in heaven there, though no passage joins the
+two. Heaven also announces the kingdom before the King rides out (Revelation 11:15), so a table there
+could still keep the vow. This study takes the kingdom table as the better fit, by inference from the
+whole pattern.
+
+**This shows that God takes His Son's Bride to Himself, and then sets a table where the world can see
+her honoured.** Jesus is keeping the cup until He can drink it "new with you" (Matthew 26:29, ESV).
 
 ### The guests at the marriage supper, a contested identification
 
@@ -614,7 +651,7 @@ and a new earth" (Revelation 21:1, ESV), and then the sentence about God's dwell
 is built on. [The Thousand Years](../last-things/the-thousand-years.md) follows the reign, and [A New
 Heaven and a New Earth](../last-things/new-heaven-and-new-earth.md) what comes after it.
 
-[![From the supper to the house: A time line from the church age through the seven-year week (Daniel 9:27) and the thousand years (Revelation 20:1-6, a span the text counts) to the new heaven and new earth. Components 1 to 5, purchased, betrothed, pledged, set apart and preparing, fall in the church age, marked you are here. Component 6, fetched, caught up to meet the Lord in the air (1 Thessalonians 4:17), is a dashed arrow, placed by inference, up from the end of the church age to a cloud labelled in heaven, where component 7, married and feasting, the marriage of the Lamb (Revelation 19:7-9), is placed by its order. A solid arrow brings Christ back in power at the end of the week (Revelation 19:11; Matthew 24:29). The great white throne (Revelation 20:11-15) stands between the thousand years and the new creation. A red bracket marks the age between components 7 and 8: the return, the reign and the judgment. Component 8, homed, God dwells with them (Revelation 21:3), is in the new heaven and new earth. Solid is dated by the text; dashed is placed by its order, or inferred. It closes on John 14:3, that where I am you may be also.](../assets/img/israel-and-church/bride-and-the-ages.svg)](../assets/img/israel-and-church/bride-and-the-ages.svg)
+[![From the wedding to the house: A time line from the church age through the seven-year week (Daniel 9:27) and the thousand years (Revelation 20:1-6, a span the text counts) to the new heaven and new earth. Components 1 to 5, purchased, betrothed, pledged, set apart and preparing, fall in the church age, marked you are here. Component 6, fetched, caught up to meet the Lord in the air (1 Thessalonians 4:17), is a dashed arrow, placed by inference, up from the end of the church age to a cloud labelled in heaven, where component 7, married, the marriage of the Lamb (Revelation 19:7-8), is placed by its order. A solid arrow brings Christ back in power at the end of the week (Revelation 19:11; Matthew 24:29). The great white throne (Revelation 20:11-15) stands between the thousand years and the new creation. A red bracket marks the age between components 7 and 8: the return, the marriage supper (inferred), the reign and the judgment. Component 8, homed, God dwells with them (Revelation 21:3), is in the new heaven and new earth. Solid is dated by the text; dashed is placed by its order, or inferred. It closes on John 14:3, that where I am you may be also.](../assets/img/israel-and-church/bride-and-the-ages.svg)](../assets/img/israel-and-church/bride-and-the-ages.svg)
 
 ## 8 · Homed — still ahead
 
@@ -794,8 +831,8 @@ details add colour and cost credibility.
   `references/build/sefaria.py` from the Sefaria-Export dataset. The CC0 Sefaria Community
   Translation was preferred but does not cover these passages, and Sefaria's default English for the
   Mishnah is the CC-BY-NC William Davidson Edition, which this site avoids quoting.
-- Tobit 7:13-16 and 8:19-20 (the sealed marriage covenant, the bride led to the groom's father, the
-  prepared chamber, the fourteen-day feast) — KJV Apocrypha wording, public domain, from this repo's
+- Tobit 7:13-16, 8:19-20 and 11:17-19 (the sealed marriage covenant, the bride led to the groom's
+  father, the prepared chamber, the fourteen-day feast, the second feast at the groom's home) — KJV Apocrypha wording, public domain, from this repo's
   `references/open-data/scrollmapper-bible-databases-deuterocanonical` source set. Cited as an
   extra-biblical historical witness to Jewish wedding practice, not as Scripture. The scrollmapper
   dataset supplies no per-book translation label; the wording is the KJV Apocrypha, which is public
