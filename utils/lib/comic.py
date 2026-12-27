@@ -2777,6 +2777,8 @@ def draw_thread(box, p):
         out.append(f'<path d="M{min(xs):.1f} {cy - 6:.1f} H{max(xs):.1f}" stroke="{GOLD_EDGE}" stroke-width="2.2"/>')
     label = p["text"]
     bw = len(label) * 7.6 + 30
+    if bw > w:
+        problem(f"thread \"{label[:40]}…\" is wider than the page; shorten it to {int((w - 30) / 7.6)} characters")
     out.append(f'<rect x="{x + w / 2 - bw / 2:.1f}" y="{cy - 17:.1f}" width="{bw:.1f}" height="26" rx="13" fill="{GOLD}" stroke="{GOLD_EDGE}" stroke-width="1.4"/>')
     out.append(text(x + w / 2, cy + 1, label, 13, "middle", "bold"))
     return out
