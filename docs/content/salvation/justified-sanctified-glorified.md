@@ -6,9 +6,9 @@ tags: ["justification", "sanctification", "glorification", "holy-spirit", "trini
 questions: ["What is the difference between justification and sanctification?", "If I am already justified, why do I need to become holy?", "When is a Christian glorified?"]
 draft: false
 primary_passage: "Romans 8:28-30"
-bible_references: ["1 Corinthians 6:9-11", "Romans 8:28-34", "Romans 5:1-2", "Romans 5:6-9", "Romans 3:23-26", "Romans 4:3-8", "Romans 4:25", "Romans 6:1-2", "Romans 6:19-22", "Romans 8:1-17", "Romans 8:18-27", "Luke 7:29", "Luke 7:35", "Deuteronomy 25:1", "Exodus 23:7", "Proverbs 17:15", "Isaiah 5:23", "Isaiah 53:11-12", "Genesis 15:6", "2 Corinthians 5:21", "Philippians 3:9", "Galatians 2:16-17", "Titus 3:4-7", "James 2:18-24", "Matthew 12:37", "Romans 8:39", "Philippians 3:5", "1 Corinthians 15:49", "Matthew 6:9", "Leviticus 20:7-8", "1 Corinthians 1:2", "1 Corinthians 1:30", "1 Corinthians 5:7", "Acts 26:18", "Hebrews 10:10-14", "Hebrews 2:11", "Hebrews 12:9-14", "1 Thessalonians 4:3-8", "2 Thessalonians 2:13-14", "1 Peter 1:2", "2 Corinthians 3:18", "Philippians 2:12-13", "1 Thessalonians 5:23-24", "1 Thessalonians 3:13", "Philippians 1:6", "Philippians 3:12", "2 Corinthians 4:16-18", "Psalm 73:24", "Colossians 3:3-4", "1 John 3:2-3", "Philippians 3:20-21", "1 Corinthians 15:51-53", "1 Thessalonians 4:16-17", "Ephesians 1:3-14", "Leviticus 23:10-11", "1 Corinthians 8:6", "Romans 9:5", "Titus 2:13", "John 17:11-24", "John 15:1-2", "1 Peter 1:15-17", "1 Peter 5:10", "1 Peter 1:3", "Romans 6:4", "Matthew 13:43", "Philippians 2:11", "Galatians 4:4-7", "2 Corinthians 5:18", "Romans 9:4"]
+bible_references: ["1 Corinthians 6:9-11", "Romans 8:28-34", "Romans 5:1-2", "Romans 5:6-9", "Romans 3:23-26", "Romans 4:3-8", "Romans 4:25", "Romans 6:1-2", "Romans 6:19-22", "Romans 8:1-17", "Romans 8:18-27", "Luke 7:29", "Luke 7:35", "Deuteronomy 25:1", "Exodus 23:7", "Proverbs 17:15", "Isaiah 5:23", "Isaiah 53:11-12", "Genesis 15:6", "2 Corinthians 5:21", "Philippians 3:9", "Galatians 2:16-17", "Titus 3:4-7", "James 2:18-24", "Matthew 12:37", "Romans 8:39", "Philippians 3:5", "1 Corinthians 15:49", "Matthew 6:9", "Leviticus 20:7-8", "1 Corinthians 1:2", "1 Corinthians 1:30", "1 Corinthians 5:7", "Acts 26:18", "Hebrews 10:10-14", "Hebrews 2:11", "Hebrews 12:9-14", "1 Thessalonians 4:3-8", "2 Thessalonians 2:13-14", "1 Peter 1:2", "2 Corinthians 3:18", "Philippians 2:12-13", "1 Thessalonians 5:23-24", "1 Thessalonians 3:13", "Philippians 1:6", "Philippians 3:12", "2 Corinthians 4:16-18", "Psalm 73:24", "Colossians 3:3-4", "1 John 3:2-3", "Philippians 3:20-21", "1 Corinthians 15:51-53", "1 Thessalonians 4:16-17", "Ephesians 1:3-14", "Leviticus 23:10-11", "1 Corinthians 8:6", "Romans 9:5", "Titus 2:13", "John 17:11-24", "John 15:1-2", "1 Peter 1:15-17", "1 Peter 5:10", "1 Peter 1:3", "Romans 6:4", "Matthew 13:43", "Philippians 2:11", "Galatians 4:4-7", "2 Corinthians 5:18", "Romans 9:4", "Hebrews 13:12", "Ephesians 5:25-26", "John 10:36", "1 Thessalonians 5:23", "Colossians 2:9", "Philippians 3:21"]
 date_created: 2026-12-21
-date_modified: 2026-12-26
+date_modified: 2026-12-27
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -36,9 +36,9 @@ over you? Whose are you, and what are you becoming? Where is it all going?
 sets you apart as His in that same moment and then makes you holy by His Spirit for the rest of
 your life (sanctification), and finishes the work, body and all, when Christ appears
 (glorification); He speaks of all three as done because He is the one doing all three
-(Romans 8:30).
+(1 Corinthians 6:11; Romans 8:30).
 
-[![A one-minute comic in 5 panels. Panel 1 (1 Corinthians 6:6): a magistrate seated on a raised stone tribunal, with two men of the church pointing at each other below it. Caption: "Corinth. Believers take each other to court." Paul says: "brother goes to law against brother, and that before unbelievers?" Panel 2 (1 Corinthians 6:11): Paul seated with a scroll on his knee, writing. Caption: "From Ephesus, Paul writes to them." Paul says: "And such were some of you." Paul says: "But you were washed, you were sanctified, you were justified". Panel 3 (Romans 8:33-34): a believer standing before a throne on which the one seated is drawn as light. Caption: "Justified: once, when you believe." Paul says: "It is God who justifies. Who is to condemn?" Panel 4 (Hebrews 12:9-10): a father with his hand out, teaching his young son in a courtyard. Caption: "Sanctified: made holy all your life." Hebrews says: "he disciplines us for our good, that we may share his holiness." Panel 5 (Colossians 3:4): two believers lifted up in clouds, with lines of gold light converging on them. Caption: "Glorified: when Christ appears." Paul says: "When Christ who is your life appears, then you also will appear with him in glory." The point: God the Father declared you righteous in Christ when you believed, is making you holy by His Spirit now, and will finish it, body and all, when Christ appears. He has already written it as done (Romans 8:30).](../assets/img/comics/justified-sanctified-glorified.svg)](../assets/img/comics/justified-sanctified-glorified.svg)
+[![A one-minute comic in 5 panels. Panel 1 (1 Corinthians 6:6): a magistrate seated on a raised stone tribunal, with two men of the church pointing at each other below it. Caption: "Corinth. Believers take each other to court." Paul says: "brother goes to law against brother, and that before unbelievers?" Panel 2 (1 Corinthians 6:11): Paul seated with a scroll on his knee, writing. Caption: "From Ephesus, Paul writes to them." Paul says: "And such were some of you." Paul says: "But you were washed, you were sanctified, you were justified". Panel 3 (Romans 8:33-34): a believer standing before a throne on which the one seated is drawn as light. Caption: "Justified: once, when you believe." Paul says: "It is God who justifies. Who is to condemn?" Panel 4 (Hebrews 12:9-10): a father with his hand out, teaching his young son in a courtyard. Caption: "Sanctified: set apart once, made holy all your life." Hebrews says: "he disciplines us for our good, that we may share his holiness." Panel 5 (Colossians 3:4): two believers lifted up in clouds, with lines of gold light converging on them. Caption: "Glorified: when Christ appears." Paul says: "When Christ who is your life appears, then you also will appear with him in glory." The point: God the Father declared you righteous in Christ and set you apart as His when you believed, is making you holy by His Spirit now, and will finish it, body and all, when Christ appears. He has already written it as done (Romans 8:30).](../assets/img/comics/justified-sanctified-glorified.svg)](../assets/img/comics/justified-sanctified-glorified.svg)
 
 ## Key Takeaways
 
@@ -56,9 +56,10 @@ your life (sanctification), and finishes the work, body and all, when Christ app
 
 - **Jesus is the ground of your verdict.** He "was delivered up for our trespasses and raised for
   our justification" (Romans 4:25, ESV). The Judge acquits you because His Son bore the sentence.
-- **Jesus is your holiness before He makes you holy.** Christ Jesus "became to us wisdom from God,
+- **Jesus is your holiness, and He makes you holy.** Christ Jesus "became to us wisdom from God,
   righteousness and sanctification and redemption" (1 Corinthians 1:30, ESV). The Corinthians were
-  "sanctified in Christ Jesus" (1 Corinthians 1:2, ESV) while they were still quarrelling.
+  "sanctified in Christ Jesus" (1 Corinthians 1:2, ESV) while they were still quarrelling. Hebrews calls Him "he
+  who sanctifies" (Hebrews 2:11, ESV).
 - **Jesus is the pattern of your glory.** God predestined you "to be conformed to the image of his
   Son" (Romans 8:29, ESV), and Jesus "will transform our lowly body to be like his glorious body"
   (Philippians 3:21, ESV).
@@ -120,7 +121,7 @@ began in me, for You are faithful, and let me see Him and be like Him. In Jesus'
 
 ## Three words, one salvation
 
-Each word names a different act of God, done at a different time, and Scripture ties each one to
+Each word names its own act of God, with its own time, and Scripture ties each one to
 the Father, to Christ and to the Spirit. Two of the three, and the adoption that runs through them,
 have studies of their own: [Justified](justified.md), [Adopted](adopted.md) and [Made
 Holy](made-holy.md).
@@ -130,7 +131,7 @@ Holy](made-holy.md).
 | **What it is** | God's verdict: you are declared righteous | You are set apart as God's, and made holy | You are made like Christ, body included |
 | **The word** | δικαιόω (*dikaioō*) | ἁγιάζω (*hagiazō*), ἁγιασμός (*hagiasmos*) | δοξάζω (*doxazō*) |
 | **When** | Once, the moment you believe (Romans 5:1) | Once at faith (1 Corinthians 6:11), and through your life (Romans 6:22) | When Christ appears (Colossians 3:4) |
-| **From the Father** | "It is God who justifies" (Romans 8:33) | "Sanctify them in the truth" (John 17:17) | "called you to his eternal glory in Christ" (1 Peter 5:10) |
+| **From the Father** | "It is God who justifies" (Romans 8:33) | "may the God of peace himself sanctify you completely" (1 Thessalonians 5:23) | "called you to his eternal glory in Christ" (1 Peter 5:10) |
 | **In Christ** | "justified in Christ" (Galatians 2:17) | "sanctified in Christ Jesus" (1 Corinthians 1:2) | "glorified with him" (Romans 8:17) |
 | **By the Spirit** | "by the Spirit of our God" (1 Corinthians 6:11) | "sanctification by the Spirit" (2 Thessalonians 2:13) | life "to your mortal bodies through his Spirit" (Romans 8:11) |
 | **Does it grow?** | No: a verdict is given whole | The life grows; the setting apart is whole from the start | No: it is the end of growing |
@@ -139,7 +140,7 @@ The table quotes the ESV.
 
 The same salvation drawn along time, with what the Father, the Son and the Spirit do at each station:
 
-[![A chart of one salvation in three tenses. Time runs down through five stations: before time, at the cross, when you believe, through your life, and when Christ appears. The left column marks the three words: justified, once, when you believe (Romans 5:1); sanctified, once, set apart when you believe (1 Corinthians 6:11), and then growing through your life (Romans 6:22); glorified, once, body and all, when Christ appears (Colossians 3:4). A dashed arrow joins justified to glorified: Romans 8:30 writes the future glory in the same past tense. Three columns give what the Father, the Son and the Spirit do at each station. Before time: the Father chose you to be holy (Ephesians 1:4), in the Son (Ephesians 1:4), to be saved through sanctification by the Spirit (2 Thessalonians 2:13). At the cross: the Father did not spare His Son (Romans 8:32); the Son was delivered up and raised for our justification (Romans 4:25). When you believe: it is God who justifies (Romans 8:33); justified in Christ and sanctified in Christ Jesus (Galatians 2:17; 1 Corinthians 1:2); by the Spirit of our God, the Spirit of adoption (1 Corinthians 6:11; Romans 8:15). Through your life: the Father disciplines you to share His holiness (Hebrews 12:10); you are transformed into the Son's image (2 Corinthians 3:18); by the Spirit you put to death the deeds of the body (Romans 8:13). When Christ appears: the Father gives life to your mortal bodies (Romans 8:11); glorified with Christ, like His glorious body (Romans 8:17; Philippians 3:21); through His Spirit, the firstfruits now (Romans 8:11, 23). Below, adoption as the Father's thread: declared His child (Romans 8:15), raised as His child (Hebrews 12:10), revealed as His child (Romans 8:19, 23). Closing verse: Romans 8:30.](../assets/img/salvation/three-tenses.svg)](../assets/img/salvation/three-tenses.svg)
+[![A chart of one salvation in three tenses. Time runs down through five stations: before time, at the cross, when you believe, through your life, and when Christ appears. The left column marks the three words: justified, once, when you believe (Romans 5:1); sanctified, once, set apart when you believe (1 Corinthians 6:11), and then growing through your life (Romans 6:22); glorified, once, body and all, when Christ appears (Colossians 3:4). A dashed arrow joins justified to glorified: Romans 8:30 writes the future glory in the same past tense. Three columns give what the Father, the Son and the Spirit do at each station. Before time: the Father chose you to be holy (Ephesians 1:4), in the Son (Ephesians 1:4), foreknown, in the sanctification of the Spirit (1 Peter 1:2). At the cross: the Father did not spare His Son (Romans 8:32); the Son was delivered up and raised for our justification (Romans 4:25). When you believe: it is God who justifies (Romans 8:33); justified in Christ and sanctified in Christ Jesus (Galatians 2:17; 1 Corinthians 1:2); by the Spirit of our God, the Spirit of adoption (1 Corinthians 6:11; Romans 8:15). Through your life: the Father disciplines you to share His holiness (Hebrews 12:10); the Son is he who sanctifies (Hebrews 2:11); by the Spirit you put to death the deeds of the body (Romans 8:13). When Christ appears: the Father gives life to your mortal bodies (Romans 8:11); the Son will transform our lowly body to be like His glorious body (Philippians 3:21); through His Spirit, the firstfruits now (Romans 8:11, 23). Below, adoption as the Father's thread: declared His child (Romans 8:15), raised as His child (Hebrews 12:10), revealed as His child (Romans 8:19, 23). Closing verse: Romans 8:30.](../assets/img/salvation/three-tenses.svg)](../assets/img/salvation/three-tenses.svg)
 
 ## Where Paul puts them
 
@@ -185,7 +186,7 @@ bribes", turning the Hebrew's "I will not" into a command to the judge. Isaiah 5
 δικαιοῦντες τὸν ἀσεβῆ ἕνεκεν δώρων, "those who justify the ungodly for bribes".
 
 Paul uses those words of God. Faith is counted as righteousness for "the one who... believes in
-him who justifies the ungodly" (Romans 4:5, ESV), τὸν δικαιοῦντα τὸν ἀσεβῆ, and he does it "by his grace as a gift" (Romans 3:24, ESV), the opposite of
+him who justifies the ungodly" (Romans 4:5, ESV), τὸν δικαιοῦντα τὸν ἀσεβῆ, and He does it "by his grace as a gift" (Romans 3:24, ESV), the opposite of
 a bribe. The shared phrase is a
 fact of the Greek. That Paul chose it on purpose is likely, since his quotations in Romans
 commonly follow the Greek Old Testament.
@@ -193,7 +194,7 @@ commonly follow the Greek Old Testament.
 How can the Judge do what His own Law calls an abomination? God
 "put forward" Jesus "as a propitiation by his blood... so that he might be just and the justifier
 of the one who has faith in Jesus" (Romans 3:25-26, ESV). The ἱλαστήριον (*hilastērion*, G2435) of
-Romans 3:25 is the mercy seat of the ark, worked in
+Romans 3:25 is most likely the mercy seat of the ark, as in its only other New Testament use (Hebrews 9:5), worked in
 [The Ark of the Covenant](../jesus/the-heavenly-pattern/ark.md). Romans uses ἀσεβής (*asebēs*,
 G765, "ungodly") twice. The second time is the answer: "Christ died for the ungodly" (Romans 5:6,
 ESV). The ungodly God justifies are the ungodly Christ died for.
@@ -210,7 +211,7 @@ It is a ledger word, and Paul keeps two ledgers open. In one, righteousness is c
 "counts righteousness apart from works" (Romans 4:6, ESV). In the other, sin is not entered:
 "blessed is the man against whom the Lord will not count his sin" (Romans 4:8, ESV, quoting
 Psalm 32:2). 2 Corinthians 5:21 states the exchange that fills both: "he made him to be sin who
-knew no sin, so that in him we might become the righteousness of God" (ESV). Paul wanted to "be
+knew no sin, so that in him we might become the righteousness of God" (ESV; [Justified](justified.md) weighs the readings). Paul wanted to "be
 found in him, not having a righteousness of my own... but... the righteousness from God that
 depends on faith" (Philippians 3:9, ESV).
 
@@ -224,7 +225,7 @@ delivered up for our trespasses and raised for our justification" (Romans 4:25, 
 Isaiah saw it seven centuries before the cross. "By his knowledge shall the righteous one, my servant, make
 many to be accounted righteous, and he shall bear their iniquities" (Isaiah 53:11, ESV). The verb
 is <span dir="rtl">יַצְדִּיק</span> (*yatsdiq*, H6663), the same causative of <span dir="rtl">צָדַק</span>
-that the judges use in Deuteronomy 25:1. The Servant gives the verdict, and he carries the guilt it
+that the judges use in Deuteronomy 25:1. The Servant brings many into the verdict, because he carries the guilt it
 cancels. Romans 4:25's παρεδόθη διὰ ("delivered up because of") repeats the wording of the Greek of
 Isaiah 53:12, καὶ διὰ τὰς ἀνομίας αὐτῶν παρεδόθη, "and because of their iniquities he was
 delivered up". The apostles read Isaiah 53 of Jesus (Acts 8:32-35; 1 Peter 2:22-25), and Romans
@@ -237,21 +238,17 @@ before names Him: "He who did not spare his own Son but gave him up for us all" 
 ESV). The Judge who acquits you is the Father who gave His Son to make the acquittal just.
 
 The verdict is **in Christ**: Paul speaks of seeking "to be justified in Christ" (Galatians 2:17,
-ESV). It is **by the Spirit**: "justified... by the Spirit of our God" (1 Corinthians 6:11, ESV). Titus 3:5-7 gives the order: God saved us "by the
-washing of regeneration and renewal of the Holy Spirit... so that being justified by his grace we
+ESV). It is **by the Spirit**: "justified... by the Spirit of our God" (1 Corinthians 6:11, ESV). Titus 3:4-7 names all three: God our Savior
+saved us "by the washing of regeneration and renewal of the Holy Spirit, whom he poured out on us richly through Jesus Christ our Savior, so that being justified by his grace we
 might become heirs" (ESV). The Spirit joins you to Christ, and "anyone who does not have the Spirit
 of Christ does not belong to him" (Romans 8:9, ESV). The Father gives the verdict, the Son
-earned it, and the Spirit brings you under it.
+earned it, and the Spirit brings you under it. Isaiah can say that the Servant justifies many, because the Father's verdict comes to you through Him.
 
 ### James 2: "justified by works"
 
-James writes, "a person is justified by works and not by faith alone" (James 2:24, ESV). The
-reading is contested. One reading takes δικαιόω as "shown to be right", as in Luke 7:35. James says
-Genesis 15:6 "was fulfilled" when Abraham offered Isaac (James 2:21-23), an event of Genesis 22,
-years after the verdict of Genesis 15, and he asks, "show me your faith... and I will show you my
-faith by my works" (James 2:18, ESV). The other reading takes it as the verdict of the last judgment
-(Matthew 12:37). On either reading, James and Paul both teach that the faith God credits is a faith
-that works.
+James writes, "a person is justified by works and not by faith alone" (James 2:24, ESV). He is asking how faith is shown: "I will show you my
+faith by my works" (James 2:18, ESV). James and Paul both teach that the faith God credits is a faith that works.
+[Justified](justified.md#james-beside-paul) sets the two side by side.
 
 ## Sanctified: set apart once, made holy over a life
 
@@ -312,11 +309,18 @@ Sanctification starts with the Father before it reaches you. He "chose us in him
 foundation of the world, that we should be holy and blameless before him" (Ephesians 1:4, ESV).
 The night before the cross, Jesus prayed to Him as "Holy Father" and asked, "Sanctify them in the
 truth; your word is truth" (John 17:11, 17, ESV). The verb is ἁγίασον (*hagiason*, G37), the same
-ἁγιάζω, and the Father's own word is how He does it.
+ἁγιάζω, and the Father's own word is how He does it. John used the verb earlier of the Son, "whom the Father consecrated and sent into the
+world" (John 10:36, ESV), so the prayer asks the Father to set His people apart for Himself and to send them (John 17:18). Paul prays for the whole work: "may the God of peace himself sanctify you
+completely" (1 Thessalonians 5:23, ESV).
 
 He keeps at it through your life. Jesus called Him the vinedresser: "every branch that does bear
 fruit he prunes, that it may bear more fruit" (John 15:2, ESV). Hebrews calls Him "the Father of
 spirits", who "disciplines us for our good, that we may share his holiness" (Hebrews 12:9-10, ESV). The holiness you grow into is the family likeness of the Father who is raising you.
+
+### The Son who makes holy
+
+The Son makes you holy too. Hebrews calls Jesus "he who sanctifies", and says that "he is not ashamed to call them brothers" (Hebrews 2:11, ESV). It cost Him His life: He "suffered outside the
+gate in order to sanctify the people through his own blood" (Hebrews 13:12, ESV). Paul says the same of His bride. Christ "gave himself up for her, that he might sanctify her" (Ephesians 5:25-26, ESV).
 
 ### By the Spirit, with you working
 
@@ -411,7 +415,7 @@ Glory starts with the Father and returns to Him. Christ "was raised from the dea
 the Father" (Romans 6:4, ESV). The Son prays, "The glory that you have given me I have given to
 them", and, "Father, I desire that they also... may be with me where I am, to see my glory"
 (John 17:22, 24, ESV). "The God of all grace... has called you to his eternal glory in Christ"
-(1 Peter 5:10, ESV). The whole work ends "to the glory of God the Father" (Philippians 2:11,
+(1 Peter 5:10, ESV). Every tongue will confess Jesus as Lord "to the glory of God the Father" (Philippians 2:11,
 ESV).
 
 ### By the Spirit: the first sheaf and the deposit
@@ -461,18 +465,17 @@ of his Son" (Romans 8:29, ESV).
 
 ### The Father, the Son and the Spirit in the work
 
-Paul gives the Father and the Son each their own preposition. "For us there is one God, the
+In 1 Corinthians 8:6 Paul gives the Father and the Son each a preposition. "For us there is one God, the
 Father, from whom are all things and for whom we exist, and one Lord, Jesus Christ, through whom
 are all things and through whom we exist" (1 Corinthians 8:6, ESV). The Father is ἐξ οὗ, "from
 whom", and the Son is δι᾽ οὗ, "through whom". Where Paul sets "God" beside "the Lord Jesus
 Christ", "God" names the Father. So the God of Romans 8:30 who justifies and glorifies is the
-Father, whose "Son" the verse before names. Paul probably calls the Son God as well (Romans 9:5;
-Titus 2:13), though both verses turn on the Greek's punctuation or word order. The
-[Statement of Faith](../about/statement-of-faith.md#one-god-in-three) holds the three persons
-co-equal.
+Father, whose "Son" the verse before names. Paul calls the Son "our great God and Savior" (Titus 2:13, ESV) and most
+likely "God over all" (Romans 9:5, ESV), and says that "in him the whole fullness of deity dwells bodily" (Colossians 2:9, ESV). The three persons are co-equal
+([Statement of Faith](../about/statement-of-faith.md#one-god-in-three)).
 
-In 1 Corinthians 1:30 you are in Christ Jesus "because of him" (ESV), ἐξ αὐτοῦ, the Father's
-preposition again.
+In 1 Corinthians 1:30 you are in Christ Jesus "because of him" (ESV), ἐξ αὐτοῦ, "from Him", as in
+1 Corinthians 8:6.
 
 Ephesians 1:3-14 walks through the three persons in turn. The Father chose us (Ephesians 1:4) and "predestined us for adoption" (Ephesians 1:5, ESV). In the Son "we
 have redemption through his blood" (Ephesians 1:7, ESV). In Him you "were sealed with the promised
@@ -481,8 +484,8 @@ glorious grace" (Ephesians 1:6, ESV) and "to the praise of his glory" (Ephesians
 2 Thessalonians 2:13-14 and 1 Peter 1:2 name the same three: the Father chooses, the Spirit
 sanctifies, and all of it is for Jesus Christ.
 
-The Father purposes and gives the verdict, the Son is its ground and its pattern, and the Spirit
-applies the work to you and finishes it. The Father acts at every stage. He chose you before time
+The Father purposes the work and gives the verdict. The Son is its ground and its pattern. He makes you holy by His blood, and He will transform your body to be like His (Philippians 3:21). The Spirit
+applies it to you. One God does the whole work, and He will finish it (Philippians 1:6). The Father acts at every stage. He chose you before time
 (Ephesians 1:4), gave His Son at the cross (Romans 8:32), justified you when you believed (Romans
 8:33), disciplines you through your life (Hebrews 12:10), and will raise you when Christ appears
 (Romans 8:11).
@@ -494,11 +497,11 @@ hwee-oh-theh-SEE-ah, G5206, "adoption as sons") occurs five times, all in Paul. 
 adoption as sons, by whom we cry, 'Abba! Father!'" (Romans 8:15, ESV). At the end you still "wait eagerly for adoption as sons" (Romans 8:23, ESV).
 
 The verdict that declares you righteous comes with a Father who declares you His child (Galatians 4:5-7). Through your life He raises you as His child (Hebrews 12:10), and when Christ appears He reveals you as His child: creation waits "for the revealing of the sons of God" (Romans 8:19, ESV).
-The [Saved](../series/saved.md) series gives adoption a week of its own.
+[Adopted](adopted.md) works the word in full.
 
 ### The other words of salvation
 
-Scripture has more words for the same salvation. The Father called you (Romans 8:30), gave you new birth (Titus 3:5; 1 Peter 1:3), redeemed and forgave you
+Scripture has more words for the same salvation. The Father called you (Romans 8:30), gave you new birth (Titus 3:5; 1 Peter 1:3), redeemed and forgave you in His Son
 (Ephesians 1:7), "reconciled us to himself" (2 Corinthians 5:18, ESV), adopted you (Galatians 4:5)
 and sealed you with His Spirit (Ephesians 1:13). Justification is the courtroom's word,
 sanctification the temple's, redemption the ransom's, reconciliation the mended friendship's, and
@@ -515,8 +518,8 @@ given whole, once. The [Statement of Faith](../about/statement-of-faith.md#justi
 as "a verdict, not a process".
 
 **Keeping the verdict and leaving the growth.** Paul wrote 1 Corinthians 6:11 straight after
-"Do not be deceived" (1 Corinthians 6:9, ESV). The people "perfected for all time" are the same
-people who "are being sanctified" (Hebrews 10:14, ESV). Everyone God justifies, He also sets apart
+"Do not be deceived" (1 Corinthians 6:9, ESV). The people He set apart are the people whose fruit
+"leads to sanctification" (Romans 6:22, ESV). Everyone God justifies, He also sets apart
 and begins to change. The Spirit who brings you under the verdict lives in you to make you holy.
 
 Glorification also works on holiness from the far end. "Everyone who thus hopes in
@@ -526,7 +529,7 @@ certain.
 So the three words describe one salvation, given by one God, Father, Son and Spirit, in three
 tenses. You **have been**
 justified (Romans 5:1). You **were** set apart, and you **are being** made holy (1 Corinthians
-6:11; Hebrews 10:14). You **will be** glorified, and the Father has already written it as done
+6:11; Romans 6:22). You **will be** glorified, and the Father has already written it as done
 (Romans 8:30).
 
 ## Discussion questions
@@ -574,6 +577,7 @@ justified (Romans 5:1). You **were** set apart, and you **are being** made holy 
 
 - [Saved: Salvation Foundations](../series/saved.md) — the series on what God does when He saves
   you.
+- [Justified](justified.md), [Adopted](adopted.md) and [Made Holy](made-holy.md) — a study on each.
 - [Grace](grace.md) and [Faith](faith.md) — the gift, and how you receive it.
 - [Assurance of Salvation](assurance-of-salvation.md) — Romans 8:1 and 8:31-39.
 - [The Ark of the Covenant](../jesus/the-heavenly-pattern/ark.md) — the mercy seat and Romans 3:25.

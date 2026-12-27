@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1178" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t d">
 <title id="t">Justified, sanctified, glorified: one salvation in three tenses</title>
-<desc id="d">A chart of one salvation in three tenses. Time runs down through five stations: before time, at the cross, when you believe, through your life, and when Christ appears. The left column marks the three words: justified, once, when you believe (Romans 5:1); sanctified, once, set apart when you believe (1 Corinthians 6:11), and then growing through your life (Romans 6:22); glorified, once, body and all, when Christ appears (Colossians 3:4). A dashed arrow joins justified to glorified: Romans 8:30 writes the future glory in the same past tense. Three columns give what the Father, the Son and the Spirit do at each station. Before time: the Father chose you to be holy (Ephesians 1:4), in the Son (Ephesians 1:4), to be saved through sanctification by the Spirit (2 Thessalonians 2:13). At the cross: the Father did not spare His Son (Romans 8:32); the Son was delivered up and raised for our justification (Romans 4:25). When you believe: it is God who justifies (Romans 8:33); justified in Christ and sanctified in Christ Jesus (Galatians 2:17; 1 Corinthians 1:2); by the Spirit of our God, the Spirit of adoption (1 Corinthians 6:11; Romans 8:15). Through your life: the Father disciplines you to share His holiness (Hebrews 12:10); you are transformed into the Son's image (2 Corinthians 3:18); by the Spirit you put to death the deeds of the body (Romans 8:13). When Christ appears: the Father gives life to your mortal bodies (Romans 8:11); glorified with Christ, like His glorious body (Romans 8:17; Philippians 3:21); through His Spirit, the firstfruits now (Romans 8:11, 23). Below, adoption as the Father's thread: declared His child (Romans 8:15), raised as His child (Hebrews 12:10), revealed as His child (Romans 8:19, 23). Closing verse: Romans 8:30.</desc>
+<desc id="d">A chart of one salvation in three tenses. Time runs down through five stations: before time, at the cross, when you believe, through your life, and when Christ appears. The left column marks the three words: justified, once, when you believe (Romans 5:1); sanctified, once, set apart when you believe (1 Corinthians 6:11), and then growing through your life (Romans 6:22); glorified, once, body and all, when Christ appears (Colossians 3:4). A dashed arrow joins justified to glorified: Romans 8:30 writes the future glory in the same past tense. Three columns give what the Father, the Son and the Spirit do at each station. Before time: the Father chose you to be holy (Ephesians 1:4), in the Son (Ephesians 1:4), foreknown, in the sanctification of the Spirit (1 Peter 1:2). At the cross: the Father did not spare His Son (Romans 8:32); the Son was delivered up and raised for our justification (Romans 4:25). When you believe: it is God who justifies (Romans 8:33); justified in Christ and sanctified in Christ Jesus (Galatians 2:17; 1 Corinthians 1:2); by the Spirit of our God, the Spirit of adoption (1 Corinthians 6:11; Romans 8:15). Through your life: the Father disciplines you to share His holiness (Hebrews 12:10); the Son is he who sanctifies (Hebrews 2:11); by the Spirit you put to death the deeds of the body (Romans 8:13). When Christ appears: the Father gives life to your mortal bodies (Romans 8:11); the Son will transform our lowly body to be like His glorious body (Philippians 3:21); through His Spirit, the firstfruits now (Romans 8:11, 23). Below, adoption as the Father's thread: declared His child (Romans 8:15), raised as His child (Hebrews 12:10), revealed as His child (Romans 8:19, 23). Closing verse: Romans 8:30.</desc>
 <rect width="720" height="1178" fill="#faf6ec"/>
 <rect x="8" y="8" width="704" height="1162" fill="none" stroke="#3b2f1e" stroke-width="2.5"/>
 <rect x="14" y="14" width="692" height="1150" fill="none" stroke="#3b2f1e" stroke-width="0.8"/>
@@ -25,11 +25,11 @@
 <text x="381.0" y="225.3" font-size="13.5" fill="#3b2f1e" font-style="italic">“He chose us in him”</text>
 <text x="381.0" y="241.5" font-size="12.5" fill="#6b5a3e" font-style="italic">Ephesians 1:4</text>
 <rect x="536.0" y="204.0" width="156.0" height="100.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
-<text x="544.0" y="225.3" font-size="13.5" fill="#3b2f1e">Chose you “to be</text>
-<text x="544.0" y="242.3" font-size="13.5" fill="#3b2f1e">saved, through</text>
-<text x="544.0" y="259.3" font-size="13.5" fill="#3b2f1e">sanctification by</text>
+<text x="544.0" y="225.3" font-size="13.5" fill="#3b2f1e">Foreknown by the</text>
+<text x="544.0" y="242.3" font-size="13.5" fill="#3b2f1e">Father, “in the</text>
+<text x="544.0" y="259.3" font-size="13.5" fill="#3b2f1e">sanctification of</text>
 <text x="544.0" y="276.3" font-size="13.5" fill="#3b2f1e">the Spirit”</text>
-<text x="544.0" y="292.5" font-size="12.5" fill="#6b5a3e" font-style="italic">2 Thessalonians 2:13</text>
+<text x="544.0" y="292.5" font-size="12.5" fill="#6b5a3e" font-style="italic">1 Peter 1:2</text>
 <circle cx="44" cy="214" r="6" fill="#3b2f1e"/>
 <text x="58.0" y="219.0" font-size="14" fill="#3b2f1e" font-weight="bold">Before time</text>
 <rect x="210.0" y="320.0" width="156.0" height="83.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
@@ -77,11 +77,10 @@
 <text x="218.0" y="630.3" font-size="13.5" fill="#3b2f1e">“that we may share</text>
 <text x="218.0" y="647.3" font-size="13.5" fill="#3b2f1e">his holiness”</text>
 <text x="218.0" y="663.5" font-size="12.5" fill="#6b5a3e" font-style="italic">Hebrews 12:10</text>
-<rect x="373.0" y="592.0" width="156.0" height="83.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
-<text x="381.0" y="613.3" font-size="13.5" fill="#3b2f1e">You are “being</text>
-<text x="381.0" y="630.3" font-size="13.5" fill="#3b2f1e">transformed into the</text>
-<text x="381.0" y="647.3" font-size="13.5" fill="#3b2f1e">same image”</text>
-<text x="381.0" y="663.5" font-size="12.5" fill="#6b5a3e" font-style="italic">2 Corinthians 3:18</text>
+<rect x="373.0" y="592.0" width="156.0" height="66.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="381.0" y="613.3" font-size="13.5" fill="#3b2f1e">He is “he who</text>
+<text x="381.0" y="630.3" font-size="13.5" fill="#3b2f1e">sanctifies”</text>
+<text x="381.0" y="646.5" font-size="12.5" fill="#6b5a3e" font-style="italic">Hebrews 2:11</text>
 <rect x="536.0" y="592.0" width="156.0" height="83.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
 <text x="544.0" y="613.3" font-size="13.5" fill="#3b2f1e" font-style="italic">“By the Spirit you</text>
 <text x="544.0" y="630.3" font-size="13.5" fill="#3b2f1e" font-style="italic">put to death the</text>
@@ -100,12 +99,12 @@
 <text x="218.0" y="746.3" font-size="13.5" fill="#3b2f1e" font-style="italic">also give life to</text>
 <text x="218.0" y="763.3" font-size="13.5" fill="#3b2f1e" font-style="italic">your mortal bodies”</text>
 <text x="218.0" y="779.5" font-size="12.5" fill="#6b5a3e" font-style="italic">Romans 8:11</text>
-<rect x="373.0" y="691.0" width="156.0" height="99.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
-<text x="381.0" y="712.3" font-size="13.5" fill="#3b2f1e" font-style="italic">“Glorified with</text>
-<text x="381.0" y="729.3" font-size="13.5" fill="#3b2f1e" font-style="italic">him”, “like his</text>
-<text x="381.0" y="746.3" font-size="13.5" fill="#3b2f1e" font-style="italic">glorious body”</text>
-<text x="381.0" y="762.5" font-size="12.5" fill="#6b5a3e" font-style="italic">Romans 8:17;</text>
-<text x="381.0" y="778.5" font-size="12.5" fill="#6b5a3e" font-style="italic">Philippians 3:21</text>
+<rect x="373.0" y="691.0" width="156.0" height="100.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
+<text x="381.0" y="712.3" font-size="13.5" fill="#3b2f1e" font-style="italic">“Will transform our</text>
+<text x="381.0" y="729.3" font-size="13.5" fill="#3b2f1e" font-style="italic">lowly body to be</text>
+<text x="381.0" y="746.3" font-size="13.5" fill="#3b2f1e" font-style="italic">like his glorious</text>
+<text x="381.0" y="763.3" font-size="13.5" fill="#3b2f1e" font-style="italic">body”</text>
+<text x="381.0" y="779.5" font-size="12.5" fill="#6b5a3e" font-style="italic">Philippians 3:21</text>
 <rect x="536.0" y="691.0" width="156.0" height="83.0" rx="5" fill="#fffdf7" stroke="#3b2f1e" stroke-width="1.4"/>
 <text x="544.0" y="712.3" font-size="13.5" fill="#3b2f1e">“Through his Spirit</text>
 <text x="544.0" y="729.3" font-size="13.5" fill="#3b2f1e">who dwells in you”:</text>

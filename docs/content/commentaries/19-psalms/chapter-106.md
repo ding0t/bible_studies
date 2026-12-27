@@ -14,4 +14,5 @@ draft: false
 
 - [A Thousand Years in Your Sight](../../last-things/a-thousand-years-in-your-sight.md) — 106:45
 - [Idolatry](../../sin/idolatry.md) — 106:19-20
+- [What Creation Declares: General Revelation in Romans 1:19-23](../../god/creation-reveals-the-creator.md) — 106:20
 <!-- commentary-index:auto-end -->

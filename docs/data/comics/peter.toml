@@ -6,7 +6,7 @@
 
 title = "Named a Rock"
 subtitle = "Simon Peter in one minute"
-layout = "call-pairs-mission"
+layout = [[280, 1], [330, 1, 1], [330, 1, 1], [360, 1]]
 phone = true
 share = { panel = 5 }
 phone_layout = [[370, 1], [320, 1], [330, 1], [320, 1], [320, 1], [420, 1]]
@@ -46,11 +46,11 @@ caption = "At Caesarea Philippi Jesus asks, “But who do you say that I am?”"
 caption_w = 290
 shows = "Jesus, arms open, asks the question; Peter answers, hand on his heart"
 cast = [
-  { who = "peter", x = 0.26, face = "right", pose = "heart", tag = "Peter" },
-  { who = "jesus", x = 0.74, face = "left", pose = "open" },
+  { who = "peter", x = 0.26, face = "right", pose = "heart", tag = "Peter", s = 0.85 },
+  { who = "jesus", x = 0.74, face = "left", pose = "open", s = 0.85 },
 ]
 say = [
-  { by = "peter", text = "You are the Christ, the Son of the living God.", source = "esv", at = [0.40, 0.30], w = 190 },
+  { by = "peter", text = "You are the Christ, the Son of the living God.", source = "esv", at = [0.42, 0.20], w = 240 },
 ]
 [panel.phone]
 cast = [
@@ -103,7 +103,7 @@ cast = [
 ]
 say = [
   { by = "girl", text = "You also were with Jesus the Galilean.", source = "esv", at = [0.30, 0.15], w = 140 },
-  { by = "peter", text = "I do not know the man.", source = "esv", style = "shout", at = [0.76, 0.15], w = 130 },
+  { by = "peter", text = "I do not know what you mean.", source = "esv", at = [0.76, 0.15], w = 140 },
 ]
 
 [[panel]]
@@ -133,13 +133,13 @@ caption = "At Pentecost Peter stands up with the eleven and preaches. About thre
 caption_w = 420
 shows = "Peter, two of the apostles behind him, preaches to a crowd in a city street"
 cast = [
-  { who = "disciple", id = "eleven", name = "two of the eleven", n = 2, x = 0.06, x2 = 0.13, face = "right", dy = -0.03, s = 0.9 },
-  { who = "peter", x = 0.24, face = "right", pose = "open", tag = "Peter" },
-  { who = "man", id = "crowd", n = 3, x = 0.58, x2 = 0.92, face = "left", pose = ["heart", "stand", "fold"] },
-  { who = "woman", id = "crowd_w", n = 2, x = 0.66, x2 = 0.84, face = "left", dy = -0.035, s = 0.92 },
+  { who = "disciple", id = "eleven", name = "two of the eleven", n = 2, x = 0.06, x2 = 0.13, face = "right", dy = -0.03, s = 0.72 },
+  { who = "peter", x = 0.24, face = "right", pose = "open", tag = "Peter", s = 0.8 },
+  { who = "man", id = "crowd", n = 3, x = 0.58, x2 = 0.92, face = "left", pose = ["heart", "stand", "fold"], s = 0.8 },
+  { who = "woman", id = "crowd_w", n = 2, x = 0.66, x2 = 0.84, face = "left", dy = -0.035, s = 0.74 },
 ]
 say = [
-  { by = "peter", text = "Repent and be baptized every one of you in the name of Jesus Christ for the forgiveness of your sins.", source = "esv", at = [0.47, 0.22], w = 320 },
+  { by = "peter", text = "Repent and be baptized every one of you in the name of Jesus Christ for the forgiveness of your sins.", source = "esv", at = [0.40, 0.21], w = 470 },
 ]
 [panel.phone]
 caption_w = 290

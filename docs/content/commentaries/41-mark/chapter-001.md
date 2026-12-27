@@ -21,6 +21,7 @@ draft: false
 - [Prayer: Communion with God](../../christian-life/prayer-as-communion.md) — 1:35-37
 - [Repentance](../../salvation/repentance.md) — 1:15
 - [Scribes and Pharisees: a Trade and a School](../../scripture/scribes-and-pharisees.md) — 1:22
+- [Simon Peter](../../biblical-figures/peter.md) — 1:29-31
 - [The Angel of the LORD: God the Son Before Bethlehem](../../jesus/the-angel-of-the-lord.md) — 1:2
 - [The Way](../../jesus/the-way.md) — 1:2-3
 - [The Woman Who Touched the Fringe: Uncleanness Running Backwards](../../jesus/woman-with-the-issue-of-blood.md) — 1:40-42

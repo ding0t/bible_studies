@@ -21,6 +21,7 @@ draft: false
 - [Ezekiel's Temple: The Glory Comes Back to Stay](../../last-things/ezekiels-temple.md) — 21:1-4
 - [Heaven and Earth Will Pass Away](../../last-things/heaven-and-earth-will-pass-away.md) — 21:1
 - [Immediately After: Daniel's Seventieth Week and the Olivet Discourse](../../last-things/immediately-after.md) — 21:1-4
+- [Simon Peter](../../biblical-figures/peter.md) — 21:14
 - [Sin and Sorcery](../../sin/sorcery.md) — 21:8
 - [Tabernacles: God Dwelling with His People](../../feasts/tabernacles.md) — 21:3
 - [The Appointed Times](../../feasts/feasts.md) — 21:3

@@ -18,6 +18,7 @@ draft: false
 - [Repentance](../../salvation/repentance.md) — 15:7-9
 - [Run the Race: Come to Me, All Who Are Weary](../../christian-life/run-the-race.md) — 15:10-11
 - [Scribes and Pharisees: a Trade and a School](../../scripture/scribes-and-pharisees.md) — 15:5
+- [Simon Peter](../../biblical-figures/peter.md) — 15:7-11
 - [Sin and Sexual Immorality](../../sin/sexual-immorality.md) — 15:20
 - [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 15:14-17
 - [The Thousand Years: What the Saints Do When Christ Reigns](../../last-things/the-thousand-years.md) — 15:14

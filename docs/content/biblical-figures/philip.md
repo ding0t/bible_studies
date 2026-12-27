@@ -7,7 +7,7 @@ draft: false
 primary_passage: "John 6:5-7; John 14:8-11"
 bible_references: ["John 1:43-46", "John 12:20-22", "Matthew 10:3", "Mark 3:18", "Luke 6:14", "Acts 1:13", "Acts 21:8", "Acts 8:1-14", "John 14:8-9"]
 date_created: 2026-08-08
-date_modified: 2026-12-26
+date_modified: 2026-12-27
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -50,7 +50,9 @@ Lord, we calculate when you ask us to trust, and we ask to see when you are alre
 front of us. Open our eyes to what is actually in the room. You have shown us the Father; help us to
 recognise him.
 
---- In Jesus' name. Amen.
+In Jesus' name. Amen.
+
+---
 
 ## The name
 

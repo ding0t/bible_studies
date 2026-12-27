@@ -46,7 +46,7 @@ outline:
   - {section: "Glorified: the weight of glory", says: "doxa / kavod (heavy; 2 Corinthians 4:17); synodoxazo once (Romans 8:17); when = Christ's appearing (Colossians 3:4; Philippians 3:21; 1 Corinthians 15:51-53; 1 Thessalonians 4:16-17; 1 John 3:2); the Father's glory shared (Romans 6:4; John 17:22, 24; 1 Peter 5:10; Philippians 2:11); by the Spirit (Romans 8:11, 23; Ephesians 1:13-14)"}
   - {section: "One chain: Romans 8:28-30", says: "the five aorists; glorified written as done (figs-pastforfuture); how the three hold together; Father, Son and Spirit (1 Corinthians 8:6 ek/dia; 1 Corinthians 1:30; Ephesians 1:3-14; 2 Thessalonians 2:13-14; 1 Peter 1:2); adoption as the Father's thread (huiothesia 5x: Romans 8:15, 23, 19); the other words of salvation (called, new birth, redeemed, reconciled, adopted, sealed); two errors guarded"}
   - {section: "Discussion questions / References", says: ""}
-word_budget: 5350
+word_budget: 5500
 word_budget_reason: "three doctrines, each with its own Greek and Hebrew word study (4,500, approved 2026-12-20); raised 2026-12-21 when the author asked for the Father's part in each, adoption as its thread, and the other words of salvation"
 
 stages:
@@ -86,7 +86,7 @@ stages:
 
 prophecy_ledger: []
 open_questions:
-  - "2026-12-22: sanctification section re-read against Scripture at the author's request; Philippians 3:12 added, 2 Thessalonians 2:13 and 1 Peter 1:2 softened to 'most naturally'. A full review of the Father material is still owed."
+  - "2026-12-22: sanctification section re-read against Scripture at the author's request; Philippians 3:12 added, 2 Thessalonians 2:13 and 1 Peter 1:2 softened to 'most naturally'. A full review of the Father material was owed until 2026-12-26 (below)."
   - "2026-12-21: the Father added at the author's request; simplify pass (subagent, report only) applied except the Father's stage-by-stage list, kept because it answers the author's 'when'. It flagged 'Justification declares you His child' (sonship is adoption's, Galatians 4:5-7), rewritten. Comic docs/data/comics/justified-sanctified-glorified.toml and plate three-tenses built and embedded. Re-run review-bible-study on the new Father material before publishing."
   - "2026-12-21: published at the author's word before that review pass; the review of the Father material is still owed. Back-links added from salvation/grace (justified week), salvation/faith (declares righteous), jesus/the-heavenly-pattern/ark (justifier), feasts/unleavened-bread (set apart once), last-things/we-shall-all-be-changed (glorification) and christian-life/through-a-glass-darkly (2 Corinthians 3:18)."
   - "Scope against the Saved series: backlog 4.6 (Justified) and 4.8 (Made holy) are planned weeks. Is this study an overview the weeks deepen, or does it replace them?"
@@ -131,3 +131,13 @@ evidence:
   - {id: 1pe5-10-esv, what: "called you to his eternal glory", tool: study_verse, args: {book: 1Pet, chapter: 5, verse: 10, work_id: esv-study-bible}, expect_contains: "who has called you to his eternal glory in Christ", checked: 2026-12-21}
   - {id: jude1-variant, what: "Jude 1 reads egapemenois (beloved) in SBLGNT; KJV's 'sanctified' follows later manuscripts -- why the study does not use it", tool: bible_verse, args: {book: Jude, chapter: 1, verse: 1, translation: sblgnt}, expect_contains: "ἠγαπημένοις", checked: 2026-12-21}
   - {id: twot-kavod, what: "kaved root 943 be heavy", tool: twot_root, args: {root: "943"}, expect_contains: "be heavy", checked: 2026-12-20}
+
+review_2026-12-26:
+  skill: review-bible-study (subagent), applied by the main session; author to read before publishing. The review of the Father material owed since 2026-12-21.
+  verdict: "The Father material is sound: He is the subject where the page leans on it. The Son was given too little."
+  applied:
+    - "The Son sanctifies: Hebrews 2:11; 13:12; Ephesians 5:25-26 (new section). The Spirit is no longer said to finish the work alone (Philippians 1:6; 3:21)."
+    - "Isaiah 53:11: the Servant justifies many because the Father's verdict comes through Him."
+    - "John 17:17 read with John 10:36 (set apart and sent); 1 Thessalonians 5:23 now stands in the table."
+    - "Deity of the Son rests on Titus 2:13, Romans 9:5 and Colossians 2:9. hilasterion 'most likely' the mercy seat, as in the siblings. James 2 cut to a link to justified.md."
+    - "Chart: 1 Peter 1:2, Hebrews 2:11 and Philippians 3:21 replace three cells. Comic panel 4 and point name the setting apart; covered heads cleared."

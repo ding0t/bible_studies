@@ -19,6 +19,7 @@ draft: false
 - [Pride](../../sin/pride.md) — 3:14-18
 - [Repentance](../../salvation/repentance.md) — 3:19-20
 - [Salt, Light and the Aroma of Christ](../../christian-life/salt-light-and-aroma.md) — 3:1
+- [Simon Peter](../../biblical-figures/peter.md) — 3:7
 - [Taken Before Judgment: Enoch, Noah, Lot and Elijah](../../last-things/taken-before-judgment.md) — 3:10
 - [The End of the Age](../../last-things/end-of-the-age.md) — 3:10
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 3:5

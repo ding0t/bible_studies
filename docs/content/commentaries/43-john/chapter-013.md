@@ -19,4 +19,5 @@ draft: false
 - [John son of Zebedee](../../biblical-figures/john.md) — 13:23
 - [Judas Iscariot](../../biblical-figures/judas-iscariot.md) — 13:21-30
 - [Repentance](../../salvation/repentance.md) — 13:10
+- [Simon Peter](../../biblical-figures/peter.md) — 13:36-38
 <!-- commentary-index:auto-end -->

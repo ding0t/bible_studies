@@ -18,6 +18,7 @@ draft: false
 - [Hurt by the Church: Wolves, Weeds and the Good Shepherd](../../christian-life/hurt-by-the-church.md) — 7:15-16
 - [Partakers of the Divine Nature](../../christian-life/partakers-of-the-divine-nature.md) — 7:17-18
 - [Salt, Light and the Aroma of Christ](../../christian-life/salt-light-and-aroma.md) — 7:24-27
+- [Simon Peter](../../biblical-figures/peter.md) — 7:24-25
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 7:2
 - [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 7:7-8
 - [The Way](../../jesus/the-way.md) — 7:13-14

@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Mark 3:18; Acts 1:13"
 bible_references: ["Matthew 10:3", "Luke 6:15", "Mark 2:14", "Mark 15:40", "John 19:25", "Galatians 1:19", "Acts 1:13-14", "1 Corinthians 9:5-6"]
 date_created: 2026-08-08
-date_modified: 2026-12-26
+date_modified: 2026-12-27
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -49,7 +49,9 @@ is a standard the New Testament plainly does not apply to a quarter of the apost
 Lord, you know the names of those whose work no one recorded. Where we are serving without notice,
 keep us from needing it. It is enough to be chosen and to be with you.
 
---- In Jesus' name. Amen.
+In Jesus' name. Amen.
+
+---
 
 ## The name
 

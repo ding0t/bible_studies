@@ -16,6 +16,7 @@ draft: false
 - [Archaeological Sites](../../scripture/archaeological-sites.md) — 13:12-13
 - [Faith](../../salvation/faith.md) — 13:7
 - [Is Christ Divided?](../../christian-life/is-christ-divided.md) — 13:21
+- [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 13:12
 - [Prayer: Communion with God](../../christian-life/prayer-as-communion.md) — 13:20
 - [Sin and Sexual Immorality](../../sin/sexual-immorality.md) — 13:4
 - [Test the Spirits: Recognising False Teachers and Wolves](../../christian-life/test-the-spirits.md) — 13:7-9

@@ -256,3 +256,14 @@ evidence:
     path: "0.text"
     expect_contains: "Who has first given to me, that I should repay him?"
     checked: 2026-10-09
+
+review_2026-12-26:
+  skill: review-bible-study (subagent), applied by the main session; author to read before publishing. First full review of everything outside Behemoth and Leviathan.
+  applied:
+    - "Job 41:33 is Leviathan's greatness; it does not say he is gone (agrees with behemoth-and-leviathan.md)."
+    - "Father and Son kept distinct: God made all things through His Son (Hebrews 1:2); aoratos joins Romans 1:20 and Colossians 1:15."
+    - "Romans 1:23 echoes Psalm 106:20 and Deuteronomy 4:16-18; it is no mere first-century detail."
+    - "Psalm 19's two halves, Acts 14's kindness and Exodus 20:11, Acts 17:30-31 and Romans 10:18 added."
+    - "Science corrected: syn3.0's 473 genes; Type III system descended from the flagellum (Abby and Rocha 2012); upright trees buried quickly on the mainstream view too; Schweitzer once held a young earth; JWST masses revised (Chworowsky 2024); Paluxy withdrawn 1986."
+    - "The young earth stated as the site's own view, with a link to the FAQ."
+  read_in_summary_only: ["Abby and Rocha 2012", "Chworowsky 2024", "Carriveau and Han 1976", "Morris 1986"]

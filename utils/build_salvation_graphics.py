@@ -189,8 +189,8 @@ PERSONS = [("The Father", "radiance"), ("The Son", "cross"), ("The Spirit", "dov
 CELLS = [
     [[("Chose you, “that we should be holy”", "body"), ("Ephesians 1:4", "ref")],
      [("“He chose us in him”", "quote"), ("Ephesians 1:4", "ref")],
-     [("Chose you “to be saved, through sanctification by the Spirit”", "body"),
-      ("2 Thessalonians 2:13", "ref")]],
+     [("Foreknown by the Father, “in the sanctification of the Spirit”", "body"),
+      ("1 Peter 1:2", "ref")]],
     [[("“Did not spare his own Son but gave him up for us all”", "quote"), ("Romans 8:32", "ref")],
      [("“Delivered up for our trespasses and raised for our justification”", "quote"),
       ("Romans 4:25", "ref")],
@@ -201,12 +201,12 @@ CELLS = [
      [("“By the Spirit of our God”; “the Spirit of adoption”", "quote"),
       ("1 Corinthians 6:11; Romans 8:15", "ref")]],
     [[("Disciplines you, “that we may share his holiness”", "body"), ("Hebrews 12:10", "ref")],
-     [("You are “being transformed into the same image”", "body"), ("2 Corinthians 3:18", "ref")],
+     [("He is “he who sanctifies”", "body"), ("Hebrews 2:11", "ref")],
      [("“By the Spirit you put to death the deeds of the body”", "quote"), ("Romans 8:13", "ref")]],
     [[("“He who raised Christ Jesus… will also give life to your mortal bodies”", "quote"),
       ("Romans 8:11", "ref")],
-     [("“Glorified with him”, “like his glorious body”", "quote"),
-      ("Romans 8:17; Philippians 3:21", "ref")],
+     [("“Will transform our lowly body to be like his glorious body”", "quote"),
+      ("Philippians 3:21", "ref")],
      [("“Through his Spirit who dwells in you”: the firstfruits now", "body"),
       ("Romans 8:11, 23", "ref")]],
 ]
@@ -332,15 +332,15 @@ def three_tenses():
             "once, body and all, when Christ appears (Colossians 3:4). A dashed arrow joins justified to "
             "glorified: Romans 8:30 writes the future glory in the same past tense. Three columns give what "
             "the Father, the Son and the Spirit do at each station. Before time: the Father chose you to be "
-            "holy (Ephesians 1:4), in the Son (Ephesians 1:4), to be saved through sanctification by the Spirit "
-            "(2 Thessalonians 2:13). At the cross: the Father did not spare His Son (Romans 8:32); the Son was "
+            "holy (Ephesians 1:4), in the Son (Ephesians 1:4), foreknown, in the sanctification of the Spirit "
+            "(1 Peter 1:2). At the cross: the Father did not spare His Son (Romans 8:32); the Son was "
             "delivered up and raised for our justification (Romans 4:25). When you believe: it is God who "
             "justifies (Romans 8:33); justified in Christ and sanctified in Christ Jesus (Galatians 2:17; "
             "1 Corinthians 1:2); by the Spirit of our God, the Spirit of adoption (1 Corinthians 6:11; Romans "
-            "8:15). Through your life: the Father disciplines you to share His holiness (Hebrews 12:10); you are "
-            "transformed into the Son's image (2 Corinthians 3:18); by the Spirit you put to death the deeds of "
+            "8:15). Through your life: the Father disciplines you to share His holiness (Hebrews 12:10); the "
+            "Son is he who sanctifies (Hebrews 2:11); by the Spirit you put to death the deeds of "
             "the body (Romans 8:13). When Christ appears: the Father gives life to your mortal bodies (Romans "
-            "8:11); glorified with Christ, like His glorious body (Romans 8:17; Philippians 3:21); through His "
+            "8:11); the Son will transform our lowly body to be like His glorious body (Philippians 3:21); through His "
             "Spirit, the firstfruits now (Romans 8:11, 23). Below, adoption as the Father's thread: declared His "
             "child (Romans 8:15), raised as His child (Hebrews 12:10), revealed as His child (Romans 8:19, 23). "
             "Closing verse: Romans 8:30.")

@@ -1,0 +1,22 @@
+# State file for biblical-figures/peter.md. Created at its first review of its own, 2026-12-26. The group's file is twelve-apostles.yml.
+slug: peter
+status: published
+target_path: docs/content/biblical-figures/peter.md
+genre: topical
+thesis: "Jesus named Simon a rock before he had done anything, prayed for him before he fell, and gave him His sheep to feed after he returned."
+word_budget: 4000
+review_2026-12-26:
+  skill: review-bible-study (subagent), applied by the main session; author to read before publishing.
+  false_statements_fixed:
+    - "Peter swore beforehand not to deny (he 'said emphatically', Mark 14:31; the oath came with the denial, 14:71)."
+    - "'His mother-in-law's house' (it was Simon and Andrew's, Mark 1:29). 'Denied him to his face'. 'Younger brother'."
+    - "Rome and crucifixion first in Origen (Dionysius and Gaius in Eusebius 2.25; Irenaeus 3.1.1; Tertullian, Scorpiace 15, are earlier; read in the local ANF and NPNF texts)."
+    - "aparneomai in Matthew: 16:24; 26:34, 35, 75. The act itself is arneomai (26:70, 72; 10:33)."
+  settled_from_context: "agapao and phileo are used of the same love in John (3:35 with 5:20; 11:3 with 11:5; 13:23 with 20:2; 14:23 with 16:27)."
+  this_rock: >
+    Investigated further at the author's request ("context and original language more"). Leans: Peter himself in his confession. Words: ταύτῃ follows Πέτρος with only καί between; σύ and σοι singular
+    16:17-19; petros is petra's masculine; the naming pattern of Genesis 17:5 and Matthew 1:21. Setting: Isaiah 51:1-2 LXX calls the rock (petra) Abraham; Isaiah 22:22's key; Acts 2, 8, 10 and 15:7. Against: every other
+    figurative petra of a person is Christ (Romans 9:33; 1 Corinthians 10:4; 1 Peter 2:8), and 1 Corinthians 3:11. No successor, no rule over the Twelve (Matthew 18:18; Acts 8:14; 15:13-19; Galatians 2:11; 1 Peter 5:1).
+    Tertullian, On Modesty 21, and Origen, Commentary on Matthew 12.11, read in ANF 4 and 9. The author approved the lean, 2026-12-27.
+  comic: "Panel 2: a bubble covered Jesus' face. Panel 4: Peter now answers the first servant girl with his first denial (Matthew 26:70). Panel 6: crowd cleared."
+sibling_studies: [christian-life/take-up-your-cross.md, israel-and-church/where-two-or-three-are-gathered.md, salvation/repentance.md, biblical-figures/twelve-apostles.md]

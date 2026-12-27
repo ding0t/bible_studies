@@ -7,7 +7,7 @@ draft: false
 primary_passage: "John 1:35-42"
 bible_references: ["Matthew 4:18-20", "Mark 1:16-18", "Mark 13:3", "John 6:8-9", "John 12:20-22", "Acts 1:13", "John 12:23-24", "Mark 1:29"]
 date_created: 2026-08-08
-date_modified: 2026-12-26
+date_modified: 2026-12-27
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -49,7 +49,9 @@ Jesus rather than standing in front of them yourself, you are in well-attested c
 Lord, make us quick to bring people to you and slow to decide in advance whether you will want them.
 Give us Andrew's reflex — that the right response to finding you is to go and fetch somebody.
 
---- In Jesus' name. Amen.
+In Jesus' name. Amen.
+
+---
 
 ## The name
 

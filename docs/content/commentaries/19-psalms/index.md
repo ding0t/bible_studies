@@ -109,7 +109,7 @@ What types are seen as shadows of a truth.
 - [Chapter 103](chapter-103.md) — 1 study(ies)
 - [Chapter 104](chapter-104.md) — 4 study(ies)
 - [Chapter 105](chapter-105.md) — 2 study(ies)
-- [Chapter 106](chapter-106.md) — 2 study(ies)
+- [Chapter 106](chapter-106.md) — 3 study(ies)
 - [Chapter 109](chapter-109.md) — 1 study(ies)
 - [Chapter 110](chapter-110.md) — 10 study(ies)
 - [Chapter 112](chapter-112.md) — 1 study(ies)

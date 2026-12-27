@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Mark 10:35-45; Acts 12:1-2"
 bible_references: ["Mark 1:19-20", "Mark 3:17", "Mark 5:37", "Mark 9:2-8", "Mark 13:3", "Mark 14:33", "Luke 9:51-56", "Matthew 20:20-23", "Mark 10:41-45", "Matthew 27:56"]
 date_created: 2026-08-08
-date_modified: 2026-12-26
+date_modified: 2026-12-27
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -48,7 +48,9 @@ Lord, we ask for thrones more readily than we ask for cups. Teach us to want wha
 promise, and give us the courage of a man who asked for the wrong thing and then drank the right
 one anyway.
 
---- In Jesus' name. Amen.
+In Jesus' name. Amen.
+
+---
 
 ## The name
 

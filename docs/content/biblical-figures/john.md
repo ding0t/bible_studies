@@ -7,7 +7,7 @@ draft: false
 primary_passage: "John 19:25-27; John 21:20-24"
 bible_references: ["Mark 1:19-20", "Mark 3:17", "Mark 5:37", "Mark 9:2-8", "Mark 14:33", "Luke 9:54", "John 13:23", "Acts 3:1-11", "Acts 4:13", "Acts 8:14", "Galatians 2:9", "Revelation 1:9", "Acts 4:19-20", "Mark 9:38-39", "John 21:20-24", "1 John 4:8"]
 date_created: 2026-08-08
-date_modified: 2026-12-26
+date_modified: 2026-12-27
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -50,7 +50,9 @@ Father, you took a man who wanted to burn a village and made him the one who wro
 does not love does not know God. Do that patient work in us. Let us be known not by what we are
 willing to destroy for you, but by whom we are willing to love.
 
---- In Jesus' name. Amen.
+In Jesus' name. Amen.
+
+---
 
 ## The name
 

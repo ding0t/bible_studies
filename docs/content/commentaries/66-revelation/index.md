@@ -14,7 +14,7 @@ draft: false
 
 - [Chapter 1](chapter-001.md) — 24 study(ies)
 - [Chapter 2](chapter-002.md) — 14 study(ies)
-- [Chapter 3](chapter-003.md) — 19 study(ies)
+- [Chapter 3](chapter-003.md) — 20 study(ies)
 - [Chapter 4](chapter-004.md) — 14 study(ies)
 - [Chapter 5](chapter-005.md) — 19 study(ies)
 - [Chapter 6](chapter-006.md) — 11 study(ies)
@@ -32,6 +32,6 @@ draft: false
 - [Chapter 18](chapter-018.md) — 7 study(ies)
 - [Chapter 19](chapter-019.md) — 25 study(ies)
 - [Chapter 20](chapter-020.md) — 24 study(ies)
-- [Chapter 21](chapter-021.md) — 30 study(ies)
+- [Chapter 21](chapter-021.md) — 31 study(ies)
 - [Chapter 22](chapter-022.md) — 24 study(ies)
 <!-- commentary-index:auto-end -->

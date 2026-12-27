@@ -17,18 +17,18 @@
 
 title = "Justified, Sanctified, Glorified"
 subtitle = "What God has done, is doing and will do in you, in one minute"
-layout = [[300, 1, 1], [320, 1, 1, 1]]
+layout = [[300, 1, 1], [350, 1, 1, 1]]
 phone = true
 phone_layout = [[300, 1], [300, 1], [300, 1], [300, 1], [320, 1]]
 note = "The Judge is drawn as light: God gives no form. Panel 4 is Hebrews 12:9's earthly father, the picture the verse uses for the Father."
-point = "God the Father declared you righteous in Christ when you believed, is making you holy by His Spirit now, and will finish it, body and all, when Christ appears. He has already written it as done (Romans 8:30)."
+point = "God the Father declared you righteous in Christ and set you apart as His when you believed, is making you holy by His Spirit now, and will finish it, body and all, when Christ appears. He has already written it as done (Romans 8:30)."
 
 [[panel]]
 ref = "1 Corinthians 6:6"
 scene = "colonnade"
 sky = "day"
 caption = "Corinth. Believers take each other to court."
-caption_w = 160
+caption_w = 260
 shows = "a magistrate seated on a raised stone tribunal, with two men of the church pointing at each other below it"
 props = [
   { what = "bema", x = 0.50, s = 0.9 },
@@ -39,7 +39,7 @@ cast = [
   { who = "man", id = "b", name = "another believer", x = 0.86, face = "left", pose = "point", tone = 2, s = 0.8 },
 ]
 say = [
-  { by = "paul", name = "Paul", from = [1.05, 1.0], style = "text", text = "brother goes to law against brother, and that *before unbelievers*?", source = "esv", at = [0.75, 0.17], w = 150 },
+  { by = "paul", name = "Paul", from = [1.05, 1.0], style = "text", text = "brother goes to law against brother, and that *before unbelievers*?", source = "esv", at = [0.50, 0.20], w = 290 },
 ]
 [panel.phone]
 caption_w = 290
@@ -88,7 +88,7 @@ say = [
 ref = "Hebrews 12:9-10"
 scene = "courtyard"
 sky = "day"
-caption = "Sanctified: made holy all your life."
+caption = "Sanctified: set apart once, made holy all your life."
 caption_w = 200
 shows = "a father with his hand out, teaching his young son in a courtyard"
 cast = [
@@ -96,7 +96,7 @@ cast = [
   { who = "child", id = "son", name = "his son", x = 0.32, face = "right", pose = "look_up", s = 0.5 },
 ]
 say = [
-  { by = "hebrews", name = "Hebrews", from = [1.05, 1.0], style = "text", text = "he disciplines us for our good, that we may share *his holiness*.", source = "esv", at = [0.50, 0.30], w = 170 },
+  { by = "hebrews", name = "Hebrews", from = [1.05, 1.0], style = "text", text = "he disciplines us for our good, that we may share *his holiness*.", source = "esv", at = [0.50, 0.25], w = 175 },
 ]
 [panel.phone]
 say = [

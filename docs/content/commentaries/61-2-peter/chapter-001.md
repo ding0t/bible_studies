@@ -18,6 +18,7 @@ draft: false
 - [Heaven and Earth Will Pass Away](../../last-things/heaven-and-earth-will-pass-away.md) — 1:16
 - [How to Read the Bible](../../scripture/how-to-read-the-bible.md) — 1:16-21
 - [Pride](../../sin/pride.md) — 1:4
+- [Simon Peter](../../biblical-figures/peter.md) — 1:14
 - [Take Up Your Cross](../../christian-life/take-up-your-cross.md) — 1:16-18
 - [The Bright Morning Star: How Scripture Uses 'Star'](../../jesus/the-bright-morning-star.md) — 1:16-19
 - [The Day Is Near](../../last-things/day-is-near.md) — 1:16
