@@ -30,9 +30,10 @@ draft: false
 - [The Lord's Supper: Do This in Remembrance of Me](../../feasts/lords-supper.md) — 10:3
 - [The Names of the Holy Spirit](../../holy-spirit/names-of-the-holy-spirit.md) — 10:29
 - [The Thousand Years: What the Saints Do When Christ Reigns](../../last-things/the-thousand-years.md) — 10:18
+- [The Unforgiving Servant: A Debt No Servant Could Pay](../../salvation/the-unforgiving-servant.md) — 10:17-18
 - [The Way](../../jesus/the-way.md) — 10:19-20
 - [Those Who Sigh and Groan: A Heart After God's Own](../../christian-life/those-who-sigh-and-groan.md) — 10:16
-- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 10:24-25
+- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 10:25
 - [True Worship](../../christian-life/true-worship.md) — 10:19-22
 - [Verses Quoted Well](../../scripture/verses-quoted-well.md) — 10:35-39
 - [Walking in His Will](../../christian-life/walking-in-his-will.md) — 10:5-10

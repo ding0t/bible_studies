@@ -1,6 +1,6 @@
 slug: "the-unforgiving-servant"
 title: "The Unforgiving Servant: A Debt No Servant Could Pay"
-status: review # thesis and outline approved by the author 2026-12-07; drafted (draft: true); next: read-bible-study in a fresh session, then review-bible-study
+status: published # 2026-12-27, on the author's word, with its comic, the series line and five back-links
 target_path: "docs/content/salvation/the-unforgiving-servant.md" # salvation/: the parable's weight is the King's cancelling of an unpayable debt and the Father's judgment on one who refuses mercy (redemption, grace, the security question). forgiveness.md in christian-life/ keeps the practice of forgiving; the two divide the ground. Series weeks also sit in salvation/ (treasure and pearl) and last-things/.
 
 primary_passage: "Matthew 18:21-35"
@@ -35,7 +35,7 @@ outline:
   - {section: "Delivered to the jailers: can forgiveness be revoked?", says: "What the words say (βασανισταί, 'until he should pay all', never, Matthew 5:25-26). Settled: a real, final judgment that Jesus applies with οὕτως. The case that forgiveness was revoked, at full strength (v32 'I forgave you all that debt'; Chrysostom; the schoolmen via Trench). The case that the refusal exposed a heart the mercy never reached (the parable's genre; 'from your heart'; his prayer of repayment; Matthew's mixed field and the other σύνδουλοι servant, 24:48-51; 'I never knew you', 7:23; the tree and its fruit). The verdict: weight on the second, held as contested; Exodus 34:6-7, the God who forgives and will by no means clear the guilty. Link Verses Often Misquoted for the 'tormentors' misuse."}
   - {section: "'My heavenly Father … from your heart'", says: "The application (Matthew 18:35): 'my' Father, 'every one of you', 'your brother', 'from your heart'. The church-age restatement keeps the parable's order (Ephesians 4:32; Colossians 3:13). Link Forgive Us Our Debts for how to forgive and Where Two or Three Are Gathered for the church's process."}
   - {section: "Discussion questions; References & Recommended Reading", says: "Facets mirroring Key Takeaways; the language question on μακροθυμέω."}
-word_budget: 4500
+word_budget: 4600
 word_budget_reason: "Same as the series weeks (The Mustard Seed and the Leaven 4,500; The Treasure and the Pearl 4,200): the revocation question needs both cases at full strength, and the brief asks for the arithmetic, the discourse context, the borrowed prayer and the aorist each to be treated."
 
 stages:
@@ -121,3 +121,14 @@ evidence:
   - {id: josephus-tribute, what: "Antipas 200, Philip 100, Archelaus 600 talents", tool: web, args: {url: "https://www.gutenberg.org/cache/epub/2848/pg2848.txt"}, expect_contains: "amounted annually to two hundred talents", checked: 2026-12-07}
   - {id: mt18-26-gk, what: "πάντα in 18:26 only", tool: bible_passage, args: {book: Matt, chapter: 18, verse_start: 26, verse_end: 26, translation: SBLGNT}, expect_contains: "πάντα", checked: 2026-12-07}
 last_updated: "2026-12-07"
+
+review_2026-12-27:
+  skill: review-bible-study and read-bible-study (one subagent), applied by the main session; the author to read before publishing. First full review.
+  applied:
+    - "Safety: new section 'What the parable leaves in place' (Matthew 18:15-17, 29, 31; Luke 17:3; Romans 13:4); 'go to your brother' now 'if it is safe'."
+    - "The verdict no longer says the parable cannot picture a release undone: it does, and John 5:24 and 1 John 3:14 say what is true of a believer. 2 Peter 1:9 removed (it speaks of one who was cleansed). John 6:37 for the fearful."
+    - "Finality rests on Matthew 18:8-9. Matthew 6:15 now 'a like warning', linked to forgiveness.md's two readings."
+    - "Chrysostom removed from the second case: his 'it was not he that revoked it' speaks of a gift received and then revoked."
+    - "opheile (G3782) is the king's word; daneion is the narrator's. 'Out of pity', the ESV. 'My Father' at 18:14 in the ESV. Genesis 4:24's Hebrew favours seventy-seven."
+  settled: "'Three times' in rabbinic teaching stays out: b. Yoma 86b is about God forgiving, 87a about how often an offender must ask, and both are later than Matthew (read on Sefaria by the reviewer)."
+  before_publishing: ["draft: false; the series page's planned line", "back-links from forgiveness, where-two-or-three-are-gathered, first-take-the-log-out, verses-often-misquoted, lords-prayer", "backlog 2.6 is the author's file"]

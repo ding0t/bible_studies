@@ -4,11 +4,11 @@ category: "theology"
 description: "Matthew 18:21-35 — Peter offers to forgive seven times, and Jesus answers with a king who cancels a debt of sixty million days' wages. The arithmetic from primary sources, the prayer the servant borrows from the LORD's own name, and whether forgiveness can be taken back: God has released you from a debt you could never pay, so forgive your brother from the heart."
 tags: ["matthew", "parable", "kingdom-of-god", "forgiveness", "grace", "mercy", "judgment", "assurance", "septuagint", "church-fathers", "method/word-study", "lang/greek", "lang/hebrew"]
 questions: ["How much was ten thousand talents in the parable of the unforgiving servant?", "Can God take back His forgiveness?", "What does seventy-seven times mean in Matthew 18:22?", "Who are the jailers or tormentors in Matthew 18:34?", "Why does the parable of the unforgiving servant say 'may be compared to'?"]
-draft: true
+draft: false
 primary_passage: "Matthew 18:21-35"
-bible_references: ["Matthew 18:1-35", "Matthew 17:24-27", "Matthew 19:1", "Genesis 4:23-24", "Deuteronomy 15:1-3", "Exodus 34:6-7", "Psalm 103:8", "Exodus 38:25-26", "Matthew 20:2", "Matthew 9:6", "Matthew 9:36", "Matthew 14:14", "Matthew 20:34", "Matthew 13:24", "Matthew 13:30", "Matthew 13:31", "Matthew 22:2", "Matthew 22:11-14", "Matthew 25:1", "Matthew 11:16", "Matthew 5:25-26", "Matthew 6:12-15", "Matthew 7:2", "Matthew 7:21-23", "Matthew 11:27", "Matthew 12:33", "Matthew 15:19", "Matthew 24:45-51", "Matthew 26:28", "Luke 7:41-47", "Luke 17:3-4", "2 Kings 4:1", "Nehemiah 5:5", "Colossians 2:13-14", "Colossians 3:13", "Ephesians 4:32", "James 2:13", "Romans 8:1", "Romans 8:33-34", "Romans 11:29", "John 5:24", "John 15:6", "Hebrews 10:17-18", "2 Peter 1:9", "1 John 1:7"]
+bible_references: ["Matthew 18:1-35", "Matthew 17:24-27", "Matthew 19:1", "Genesis 4:23-24", "Deuteronomy 15:1-3", "Exodus 34:6-7", "Psalm 103:8", "Exodus 38:25-26", "Matthew 20:2", "Matthew 9:6", "Matthew 9:36", "Matthew 14:14", "Matthew 20:34", "Matthew 13:24", "Matthew 13:30", "Matthew 13:31", "Matthew 22:2", "Matthew 22:11-14", "Matthew 25:1", "Matthew 5:25-26", "Matthew 6:12-15", "Matthew 7:2", "Matthew 7:21-23", "Matthew 11:27", "Matthew 12:33", "Matthew 15:19", "Matthew 24:45-51", "Matthew 26:28", "Luke 7:41-47", "Luke 17:3-4", "2 Kings 4:1", "Nehemiah 5:5", "Colossians 2:13-14", "Colossians 3:13", "Ephesians 4:32", "James 2:13", "Romans 8:1", "Romans 8:33-34", "Romans 11:29", "John 5:24", "John 15:6", "Hebrews 10:17-18", "John 6:37", "1 John 3:14", "Romans 13:4", "Matthew 18:8-9", "John 6:64"]
 date_created: 2026-12-10
-date_modified: 2026-12-10
+date_modified: 2026-12-27
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -55,7 +55,7 @@ man who passed it.
 ### Lessons about Jesus
 
 - **Jesus brings the King's mercy.** "The Son of Man has authority on earth to forgive sins" (Matthew
-  9:6, ESV). The king in the parable is "moved with pity", σπλαγχνισθείς (*splanchnistheis*, G4697),
+  9:6, ESV). The king in the parable acts "out of pity", σπλαγχνισθείς (*splanchnistheis*, G4697),
   and everywhere else in Matthew that verb belongs to Jesus: "Jesus in pity touched their eyes"
   (Matthew 20:34, ESV).
 - **Jesus paid the debt the king released.** "This is my blood of the covenant, which is poured out
@@ -83,7 +83,7 @@ man who passed it.
   inside out: "seventy-seven times" (Matthew 18:22, ESV). Treat the count of a brother's sins as
   something you have given up keeping.
 - **Do.** Forgive "from your heart" (Matthew 18:35, ESV). Name the person whose debt you are still
-  holding. Release it before God today, in words, and if they have sinned against you, go to them as
+  holding. Release it before God today, in words. If it is safe to speak to him, go to your brother as
   Matthew 18:15 says.
 
 ### Prayer
@@ -143,8 +143,8 @@ you seven times in the day, and turns to you seven times, saying, 'I repent,' yo
 (Luke 17:4, ESV).
 
 Jesus' answer is ἑβδομηκοντάκις ἑπτά (*hebdomēkontakis hepta*, G1441, G2033). The ESV gives
-"seventy-seven times"; the BSB's margin gives "seventy times seven". On either reading the phrase
-has a source. In the Greek Old Testament it occurs once, in the mouth of Lamech, the first man in
+"seventy-seven times"; the BSB's margin gives "seventy times seven". The phrase
+has a source, and it favours seventy-seven, which is what the Hebrew of that verse says. In the Greek Old Testament it occurs once, in the mouth of Lamech, the first man in
 Scripture to boast of revenge:
 
 > ✝️ Genesis 4:23-24 (ESV)
@@ -190,21 +190,8 @@ about a king or a sower:
 | ὁμοία ἐστίν, present ("is like") | Matthew 13:31, 33, 44, 45, 47; 20:1 | "is like" |
 | ὁμοιωθήσεται, future ("will be likened") | Matthew 25:1 (also 7:24, 26) | "will be like" |
 
-The aorist can be timeless, the way Greek often states a general truth in a past tense. Read that
-way, all three openings say the same thing, and the ESV's rendering reflects that.
-
-The MACULA Greek annotation glosses each aorist "has become like", and there is a reason in Matthew to
-hear it that way. In each of the three, the story is already under way when Jesus speaks. The Son of
-Man is sowing (Matthew 13:37). The king's invitation to his son's wedding is going out (Matthew 22:3).
-Here, the One who has "authority on earth to forgive sins" (Matthew 9:6, ESV) is standing in front of
-Peter. The future form is kept for the ten virgins, when "the bridegroom" comes (Matthew 25:1, 6).
-The parable ends on the same line: the king's release is past, and the closing verb is future, "my
-heavenly Father will do" (Matthew 18:35, ESV).
-
-Read that way, the opening says the kingdom has taken this likeness because the King who forgives is
-here. The reading is contested: the grammar allows the timeless sense, and nothing in the parable
-depends on the difference. What it adds is timing. The release has happened, and the account with
-the Father is still to come.
+The aorist can state a general truth, and then all three openings say the same thing. It can also mean that the kingdom *has* taken this likeness, because the King who forgives is here: the One with "authority on earth to forgive sins" (Matthew 9:6, ESV) is standing in front of
+Peter. The reading is contested, and nothing in the parable depends on it. The parable's own timing is plain. The release is past, and the closing verb is future: "my heavenly Father will do" (Matthew 18:35, ESV).
 
 ## Ten thousand talents and a hundred denarii
 
@@ -217,10 +204,10 @@ The servant owed μυρίων ταλάντων (*myriōn talantōn*, G3463, G500
 A denarius is a day's wage. The vineyard owner hired his labourers "for a denarius a day" (Matthew
 20:2, ESV).
 
-The talent was a weight of silver, reckoned in denarii. Sextus Pompeius Festus, a Latin scholar
+The talent was ordinarily a weight of silver, reckoned in denarii. Sextus Pompeius Festus, a Latin scholar
 abridging the Augustan writer Verrius Flaccus, gave the figures: *Talentorum non unum genus. Atticum
 est sex milium denarium*, "There is more than one kind of talent. The Attic is six thousand denarii"
-(*De verborum significatu*, s.v. *Talentorum*). The Attic talent was the standard of the Greek world.
+(*De verborum significatu*, s.v. *Talentorum*). This study reckons by the Attic talent.
 
 | | Ten thousand talents | A hundred denarii |
 |---|---|---|
@@ -241,7 +228,7 @@ talents" (*Antiquities* 17.11.4).
 - Ten thousand talents is fifty years of all the tax Galilee and Perea paid Antipas, who ruled
   Galilee when Jesus told this story.
 - It is more than eleven years of every tax paid to all three of Herod's heirs together.
-- It is the sum Rome took from the Jewish nation when Pompey conquered it: "the Romans exacted of
+- Rome took a little more than this from the Jewish nation when Pompey conquered it: "the Romans exacted of
   us, in a little time, above ten thousand talents" (*Antiquities* 14.4.5).
 
 By the Hebrew reckoning the figure doubles. The silver of the tabernacle was 603,550 half-shekels,
@@ -315,7 +302,7 @@ lender: "be patient with a man in humble circumstances" (Sirach 29:8). Sirach al
 a neighbour to praying for your own sins: "Forgive your neighbour the wrong he has done, and then,
 when you pray, your sins will be loosed… He has no mercy on a man like himself, and does he pray
 about his own sins?" (Sirach 28:2, 4). Sirach stands outside the Hebrew canon (translations here
-are from its Greek), and it shows that Jesus' hearers knew a creditor's patience as a likeness of
+are from its Greek), and it shows that a creditor's patience was already at home in Jewish teaching as a likeness of
 God's.
 
 ### He asked for time and received release
@@ -331,10 +318,10 @@ Three words carry it:
 - σπλαγχνισθείς (*splanchnistheis*, G4697), "out of pity". Matthew uses the verb otherwise only of
   Jesus, when He saw the crowds "harassed and helpless" (Matthew 9:36, ESV), the sick (Matthew 14:14)
   and the blind (Matthew 20:34).
-- ἀπέλυσεν (*apelysen*, G630), "released him", from the sale and the prison.
-- τὸ δάνειον ἀφῆκεν (*to daneion aphēken*, G1156, G863), "forgave him the loan". The king calls
-  the debt a δάνειον, a loan, a word found only here in the New Testament. He speaks of it as
-  something he had once given.
+- ἀπέλυσεν (*apelysen*, G630), "released him", from the sale.
+- τὸ δάνειον ἀφῆκεν (*to daneion aphēken*, G1156, G863), "forgave him the loan". Jesus calls
+  the debt a δάνειον, a loan, a word found only here in the New Testament. The king's own word is ὀφειλή (*opheilē*, G3782), "what is owed" (Matthew 18:32), from the family of "debts" in the Lord's
+  Prayer (Matthew 6:12; [The Lord's Prayer](../christian-life/lords-prayer.md)).
 
 Chrysostom saw the gap: "The servant asked only for delay and putting off the time, but He gave more
 than he asked, remission and forgiveness" (*Homily 61 on Matthew*, 3). This shows that God answers a
@@ -360,7 +347,7 @@ The servant had applied a measure of his own. He put his fellow servant "in pris
 pay the debt" (Matthew 18:30, ESV), ἕως οὗ ἀποδῷ. The king handed him over "until he should pay all
 his debt" (Matthew 18:34, ESV), with the same three Greek words. He received his own sentence.
 Jesus had said it in the Sermon on the Mount: "with the measure you use it will be measured to you"
-(Matthew 7:2, ESV). James says it again: "judgment is without mercy to one who has shown no mercy.
+(Matthew 7:2, ESV; [First Take the Log Out](../christian-life/first-take-the-log-out.md)). James says it again: "judgment is without mercy to one who has shown no mercy.
 Mercy triumphs over judgment" (James 2:13, ESV).
 
 The fellow servants "were greatly distressed" (Matthew 18:31, ESV) and told the king. In Matthew 18
@@ -372,7 +359,7 @@ before the One who judges.
 In the story the king simply absorbs the loss. The rest of Matthew says who bore it. On the night He
 was betrayed, Jesus took the cup: "this is my blood of the covenant, which is poured out for many
 for the forgiveness of sins" (Matthew 26:28, ESV). Forgiveness is εἰς ἄφεσιν ἁμαρτιῶν, "for the
-release of sins". The same word family runs through the parable (ἀφῆκεν, Matthew 18:27, 32) and
+release of sins". The same word family runs through the parable (ἀφῆκεν, Matthew 18:27; ἀφῆκά, 18:32) and
 through Peter's question (ἀφήσω, Matthew 18:21).
 
 Paul describes the same cancelled debt:
@@ -391,7 +378,7 @@ the King.
 
 At a Pharisee's table, Luke records a different story of two debtors whose debts were both
 cancelled, and its conclusion: "he who is forgiven little, loves little" (Luke 7:42, 47, ESV). In
-Luke, knowing the size of the debt makes love. In Matthew, forgetting it makes cruelty.
+Luke, knowing the size of the debt makes love. In Matthew, a man released from the greater debt shows no love at all.
 
 ## Delivered to the jailers: can forgiveness be revoked?
 
@@ -414,19 +401,18 @@ the modern use of this verse as a rule about demons given access to unforgiving 
 "Until he should pay all his debt" means never. He could not pay ten thousand talents free, and
 could pay nothing in prison. Jesus used the same picture in the Sermon on the Mount: "you will never
 get out until you have paid the last penny" (Matthew 5:26, ESV). Chrysostom: "that is, for ever; for
-he will never repay" (*Homily 61 on Matthew*, 4). Remigius of Auxerre, quoted by Trench: *semper
+he will never repay" (*Homily 61 on Matthew*, 4). Remigius, quoted by Trench: *semper
 solvet, sed nunquam persolvet*, "he will always be paying, and never paid off".
 
-### What is settled
-
-Both readings below agree on three things.
+### Three things both readings hold
 
 1. **The judgment is real.** "So also my heavenly Father will do" (Matthew 18:35, ESV). Οὕτως, "so",
    applies the scene to God.
-2. **It is final.** The sentence ends only when an unpayable debt is paid.
+2. **It is final.** The sentence ends only when an unpayable debt is paid. Earlier in the same discourse Jesus names "the eternal fire" and "the hell of fire" (Matthew 18:8-9, ESV). Some take this as a father's temporary
+   discipline; those words are against it.
 3. **It falls on the one who will not forgive.** The condition is plain: "if you do not forgive your
-   brother from your heart". Jesus said the same after the Lord's Prayer: "if you do not forgive
-   others their trespasses, neither will your Father forgive your trespasses" (Matthew 6:15, ESV).
+   brother from your heart". Jesus gave a like warning after the Lord's Prayer (Matthew 6:15), and [Forgive Us Our
+   Debts](../christian-life/forgiveness.md#what-matthew-615-warns-a-believer-about) weighs the two readings of it.
 
 What is argued is what the reversal pictures. The king had forgiven the debt. Then the same debt was
 demanded again. Does that show a believer's forgiveness being taken back?
@@ -438,6 +424,7 @@ on.
 
 - **The king says he forgave it.** "I forgave you all that debt" (Matthew 18:32, ESV). Verse 27 says
   he "released him and forgave him the debt". The story gives no hint that the release was a pretence.
+- **Jesus says it to disciples.** "Every one of you" (Matthew 18:35, ESV) answers Peter.
 - **The same debt comes back.** The servant is jailed "until he should pay all his debt" (Matthew
   18:34, ESV): the ten thousand talents. Trench rejected attempts to soften this, insisting that "in
   the distinct words of the earlier part of the parable he forgave him the debt".
@@ -445,13 +432,7 @@ on.
   sentence and the gift?" He added, alluding to Paul's line that "the gifts and the calling of God are
   irrevocable" (Romans 11:29, ESV): "The graces and the gifts are without repentance, but wickedness
   has had such power as to set aside even this law" (*Homily 61 on Matthew*, 4).
-- **The medieval theologians asked it as a formal question**, *utrum peccata semel dimissa redeant*,
-  "whether sins once forgiven return" (Peter Lombard, *Sentences* 4.22; Thomas Aquinas, *Summa
-  Theologiae* III q.88). Cardinal Cajetan answered that debts once forgiven are demanded again "as
-  they have now become the matter of ingratitude" (all via Trench).
-- **Trench held forgiveness conditional** on "the forgiven man abid[ing] in faith and obedience",
-  citing "If anyone does not abide in me he is thrown away like a branch and withers" (John 15:6,
-  ESV).
+- **It was asked in the Middle Ages**, *utrum peccata semel dimissa redeant*, "whether sins once forgiven return" (Lombard, Aquinas and Cajetan, all via Trench). Trench held forgiveness conditional on "the forgiven man abid[ing] in faith and obedience", citing John 15:6.
 
 ### The case that the mercy never reached his heart
 
@@ -465,16 +446,13 @@ has reasons in the text.
 - **"From your heart" is Jesus' test.** Matthew's Jesus says a person is known from the heart: "out
   of the heart come evil thoughts, murder…" (Matthew 15:19, ESV), and "the tree is known by its
   fruit" (Matthew 12:33, ESV). The servant's fruit showed what his tree was.
-- **His prayer was a promise to repay.** He asked for time and promised "everything". Trench himself
-  concluded that "he had never come to a true recognition of the immensity of his debt". He took the
-  release as a reprieve and went out to collect.
-- **Chrysostom put the revoking on the servant.** In the same homily he says, "it was not he
-  [the king] that revoked it, but the one who had received it".
+- **His prayer was a promise to repay.** He asked for time and promised "everything". He may have taken the release as a reprieve, and he went out to collect.
+- **"Every one of you" included one who did not believe.** Judas was among the Twelve, and Jesus knew it "from the beginning" (John 6:64, ESV; [Judas Iscariot](../biblical-figures/judas-iscariot.md#was-he-ever-a-believer)).
 - **Matthew's kingdom holds a mixed company until the end.** The weeds grow with the wheat "until the
   harvest" (Matthew 13:30, ESV), and the net gathers "fish of every kind" (Matthew 13:47, ESV). The
   wedding hall holds a guest without a wedding garment, who is cast out (Matthew 22:11-13). [The End
   of the Age](../last-things/end-of-the-age.md) traces that mixed field.
-- **The only other σύνδουλοι in Matthew make the same point.** The "wicked servant" who "begins to
+- **The only other σύνδουλοι in Matthew make the same point.** A "wicked servant" (a different Greek word for "wicked") who "begins to
   beat his fellow servants" is put "with the hypocrites" (Matthew 24:48-51, ESV). He was never what he
   appeared to be.
 - **Jesus names the end of a false profession.** To some who called Him "Lord, Lord" He will say, "I
@@ -490,10 +468,8 @@ to life" (John 5:24, ESV). "There is therefore now no condemnation for those who
 
 This is a contested reading, and the weight falls on the second case. The parable warns that a
 person can take the King's mercy into his hands and never let it into his heart, and that the Father
-will judge such a person by the full debt. It gives no picture of a true child of God losing a
-justification that the rest of Scripture says cannot be undone. Peter later describes a person who
-has "forgotten that he was cleansed from his former sins" (2 Peter 1:9, ESV). That is the servant:
-he forgot the ten thousand talents before he had left the room.
+will judge such a person by the full debt. In the story the release was real, and it was undone. The story does not say whether the man himself was ever changed.
+The rest of Scripture says what happens to one who is: whoever believes "does not come into judgment" (John 5:24, ESV). John says it plainly: "We know that we have passed out of death into life, because we love the brothers. Whoever does not love abides in death" (1 John 3:14, ESV).
 
 The warning holds on either reading. Both cases agree that someone who goes on refusing mercy will
 meet the Father as the servant met the king. This site's [statement of
@@ -502,8 +478,7 @@ performance", and this reading keeps that. It also keeps Exodus 34:7, the God wh
 iniquity and transgression and sin, but who will by no means clear the guilty" (ESV). This shows
 that God's mercy and His justice are both real, and both are aimed at the heart.
 
-If you are afraid you are that servant, the fear itself is a good sign. The servant never felt it.
-He walked out of the king's presence and took a brother by the throat. Go to the King with the debt
+If you are afraid you are that servant, come to Jesus. "Whoever comes to me I will never cast out" (John 6:37, ESV). [Assurance of Salvation](assurance-of-salvation.md) shows where that confidence rests. Then go to the King with the debt
 you still hold against someone, and let it go.
 
 ## "My heavenly Father … from your heart"
@@ -513,13 +488,9 @@ you still hold against someone, and let it go.
 Matthew 18:35 applies the parable in five phrases:
 
 - **"So also"**, Οὕτως καί: the scene is a likeness of God.
-- **"My heavenly Father"**, ὁ πατήρ μου ὁ οὐράνιος. Jesus says "my Father" three times in the
-  discourse (Matthew 18:10, 19, 35). Chrysostom read the "my" as a distancing: "He says not your
-  Father, but my Father. For it is not meet for God to be called the Father of such a one"
-  (*Homily 61 on Matthew*, 4). Trench objected that in Matthew 18:19 "my Father in heaven" answers the
-  disciples' own prayers, so the "my" there includes them. The weight is with Trench. The Son speaks
-  of the Father He alone knows (Matthew 11:27), and tells the disciples what the Father will do.
-- **"To every one of you"**: the warning is for all twelve, Peter included.
+- **"My heavenly Father"**, ὁ πατήρ μου ὁ οὐράνιος. Jesus says "my Father" in Matthew 18:10, 19 and 35 (the ESV has it at 18:14 too, where the SBLGNT reads "your Father"). Chrysostom heard distance in the "my"; Trench answered that in Matthew 18:19 it includes the disciples, and the weight is with Trench. The Son speaks
+  of the Father whom He makes known (Matthew 11:27), and tells the disciples what the Father will do.
+- **"To every one of you"**: the warning is for all the disciples, Peter included.
 - **"Your brother"**: Peter's word in Matthew 18:21. The parable began with a brother who sins against
   you, and ends there.
 - **"From your heart"**, ἀπὸ τῶν καρδιῶν ὑμῶν (*apo tōn kardiōn hymōn*, G2588). The servant said all
@@ -538,12 +509,20 @@ the cross, where the debt was paid. [Forgive Us Our
 Debts](../christian-life/forgiveness.md) works out what forgiving looks like in practice: releasing a
 debt before God, restoring a brother who repents, and what to do when the offender keeps on.
 
+### What the parable leaves in place
+
+The man the servant refused was on his knees, asking for mercy (Matthew 18:29). In the same chapter Jesus tells you to name a brother's sin, to bring witnesses, and to treat him as an outsider if he refuses even the church (Matthew 18:15-17). So you can release the debt from your heart while fellowship waits for his repentance: "if he repents, forgive
+him" (Luke 17:3, ESV).
+
+**If someone is harming you or your children, get safe and tell someone.** The fellow servants told the king (Matthew 18:31), and the governing authority is "God's servant for your good" (Romans 13:4, ESV). Forgiving a person does not mean going back into danger, keeping silent, or trusting them again. [Forgive Us Our
+Debts](../christian-life/forgiveness.md#when-matthew-615-is-used-as-a-weapon) answers those who use this warning to silence the wronged, and [Hurt by the Church](../christian-life/hurt-by-the-church.md) covers harm that is a crime.
+
 ### What it looks like
 
 1. **Go back to the king's room.** Remember the ten thousand talents before you think of the hundred
    denarii.
 2. **Release the debt.** "Pay what you owe" (Matthew 18:28, ESV) is the sentence to stop saying. You
-   may still go to your brother about his sin (Matthew 18:15), to gain him.
+   may still go to your brother about his sin (Matthew 18:15), to gain him, when it is safe to.
 3. **Stop counting.** Seventy-seven has no last time.
 4. **Let it go from the heart.** Ask the Father to move you with pity for the one who owes you.
 
@@ -556,7 +535,7 @@ The King has already forgiven you more than anyone will ever owe you. Go and for
    name "slow to anger" (Exodus 34:6). What did he ask for, and what did he receive?
 2. **The text in its context.** Peter's question follows the steps for winning back a brother who sins
    (Matthew 18:15-20). How does the parable change the way you would carry out those steps?
-3. **Christ.** The king was "moved with pity" (Matthew 18:27), a verb Matthew otherwise uses only of
+3. **Christ.** The king acted "out of pity" (Matthew 18:27), a verb Matthew otherwise uses only of
    Jesus, and the release was paid for by "my blood of the covenant" (Matthew 26:28). What does the
    king's pity show you about Jesus?
 4. **The hard part.** The king forgave the debt, and then the servant was jailed until he paid it
@@ -578,6 +557,7 @@ The King has already forgiven you more than anyone will ever owe you. Go and for
   (Budapest, 1889), p. 542 (p. 359 in Müller's edition).
 - **Flavius Josephus**, *Antiquities of the Jews* 3.8.2, 14.4.5 and 17.11.4, trans. William Whiston.
 - **John Chrysostom**, *Homily 61 on Matthew*, in *Nicene and Post-Nicene Fathers*, Series 1, vol. 10.
+- **Livy**, *History of Rome* 2.23, for the torture of debtors.
 - **R. C. Trench**, *Notes on the Parables of Our Lord* (1855), "The Unmerciful Servant", including
   his citations of Peter Lombard, Thomas Aquinas, Cajetan, Augustine (*On the Sermon on the Mount*
   1.11) and Remigius.

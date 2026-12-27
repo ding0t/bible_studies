@@ -28,6 +28,7 @@ draft: false
 - [The New Jerusalem](../../last-things/new-jerusalem.md) — 12:22-24
 - [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 12:2
 - [The Wife of the Lamb](../../israel-and-church/wife-of-the-lamb.md) — 12:22-23
+- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 12:6
 - [True Worship](../../christian-life/true-worship.md) — 12:28-29
 - [Verses Quoted Well](../../scripture/verses-quoted-well.md) — 12:2
 <!-- commentary-index:auto-end -->

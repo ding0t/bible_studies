@@ -1,11 +1,11 @@
 ---
 title: "To Live Is Christ: Valuing the Time You Have Now"
 category: "discipleship"
-description: "Why this short life matters for eternity, and how to live it: Paul's reason for staying in Philippians 1, buying up the time in Ephesians 5, what the LORD requires in Micah 6, the people nearest you, and the fine linen of the Lamb's wife."
-tags: ["philippians", "ephesians", "micah", "discipleship", "family", "eternity", "judgment", "bride-of-christ", "method/word-study", "lang/greek", "lang/hebrew"]
+description: "What this short life is for, from Titus 2:11-15: grace has appeared, grace trains us now, and we wait for our blessed hope. With Romans 8 for those who are suffering: creation groans, we groan, the Spirit groans, and God is at work for your good."
+tags: ["titus", "philippians", "romans", "ephesians", "micah", "discipleship", "suffering", "hope", "family", "eternity", "judgment", "bride-of-christ", "method/word-study", "lang/greek", "lang/hebrew"]
 draft: false
-primary_passage: "Philippians 1:19-26; Ephesians 5:15-17"
-bible_references: ["Philippians 1:12-14", "Philippians 2:13", "Philippians 3:4-14", "Psalm 90:10-12", "James 4:13-17", "1 Corinthians 7:29-31", "Romans 13:11-14", "1 Thessalonians 4:16-18", "Galatians 3:13", "Galatians 4:4-5", "Colossians 4:5-6", "Daniel 2:8", "Micah 6:1-8", "Titus 2:11-14", "Galatians 2:20", "Habakkuk 2:4", "Deuteronomy 6:4-9", "Psalm 78:4-7", "Ephesians 6:4", "2 Timothy 1:5", "2 Timothy 3:15", "1 Timothy 5:4", "1 Timothy 5:8", "Hebrews 3:13", "Hebrews 10:24-25", "Galatians 6:9-10", "2 Corinthians 4:16-18", "2 Corinthians 5:6-10", "1 Corinthians 3:11-15", "1 Corinthians 15:58", "1 Timothy 4:8", "Matthew 10:42", "Hebrews 6:10", "Matthew 25:21", "2 Corinthians 11:2", "Ephesians 2:8-10", "Ephesians 5:25-27", "Revelation 19:7-8", "Psalm 127:1-2", "Mark 6:31", "Luke 10:38-42", "Luke 23:42-43", "Titus 2:14", "2 Corinthians 5:14-15", "John 9:4", "Isaiah 61:10", "1 Peter 1:8", "Psalm 78:5", "Isaiah 2:3", "Isaiah 11:9", "Revelation 20:6", "Revelation 22:4", "Ephesians 2:7", "John 20:29", "Romans 5:3-4", "1 Corinthians 13:12", "2 Corinthians 1:3-4", "Hebrews 5:8", "1 John 3:2", "1 Peter 1:6-7", "Luke 19:17"]
+primary_passage: "Titus 2:11-15; Philippians 1:19-26; Romans 8:17-39"
+bible_references: ["Philippians 1:21", "Philippians 1:13", "Philippians 1:23-25", "Galatians 3:13", "Ephesians 5:15-16", "Deuteronomy 6:7", "Hebrews 3:13", "Matthew 10:42", "Revelation 19:7-8", "Philippians 1:25", "1 Corinthians 15:58", "Romans 8:21", "Revelation 19:7", "Revelation 19:8", "Titus 2:14", "Romans 8:34", "Romans 8:18", "Ephesians 5:16", "Psalm 56:3", "Titus 2:11", "Titus 2:12", "Titus 2:13", "Titus 2:15", "Philippians 1:21-26", "Philippians 3:7-8", "Philippians 1:20", "Titus 2:11-15", "Galatians 4:5", "Colossians 4:5", "2 Corinthians 5:15", "Galatians 6:10", "Daniel 2:8", "Hebrews 12:6", "Micah 6:8", "Micah 6:4", "Galatians 2:20", "Philippians 2:13", "Titus 2:1-10", "Titus 2:3-4", "Titus 2:10", "Deuteronomy 6:6-7", "2 Timothy 1:5", "1 Timothy 5:4", "2 Corinthians 1:8", "Romans 8:22-23", "Romans 8:20", "Genesis 3:17", "John 16:22", "Matthew 26:38", "Romans 8:26", "Exodus 2:24-25", "Romans 8:28-29", "Romans 5:3-4", "Romans 8:30", "Romans 8:23", "Romans 8:19", "Romans 8:15", "Romans 8:32", "Romans 8:35", "Romans 8:39", "1 Peter 4:19", "1 Peter 5:10", "Psalm 10:18", "Proverbs 27:12", "2 Corinthians 11:32-33", "Romans 13:4", "James 4:14", "Psalm 90:12", "1 Thessalonians 4:17", "Romans 13:12", "Romans 13:14", "John 9:4", "John 17:4", "2 Corinthians 5:7", "1 Corinthians 13:12", "Isaiah 2:3", "Revelation 20:6", "Revelation 22:4", "Ephesians 2:7", "Revelation 21:4", "John 20:29", "Hebrews 5:8", "2 Corinthians 1:4", "1 John 3:2", "1 Peter 1:7", "Luke 19:17", "Exodus 19:5", "2 Corinthians 4:17", "2 Corinthians 5:10", "1 Corinthians 3:15", "Ephesians 5:25-26", "Ephesians 2:8-10", "Isaiah 61:10", "2 Corinthians 11:2", "Hebrews 10:25", "Matthew 25:21", "Psalm 127:2", "Luke 10:42", "Psalm 71:18", "Philippians 1:19", "Luke 23:43", "Philippians 3:6", "Romans 8:1", "Titus 2:11-14", "Philippians 1:22", "Romans 8:28", "Romans 8:29", "Romans 8:22-26", "Titus 2:1-6"]
 date_created: 2026-12-27
 date_modified: 2026-12-27
 ai_provider_models:
@@ -14,15 +14,13 @@ ai_provider_models:
 
 # To Live Is Christ: Valuing the Time You Have Now
 
-You are here for a very short time. Death or the Lord's coming will end it, and you do not know which, or when. What is that time for?
+You are here for a very short time. Death or the Lord's coming will end it, and you do not know which, or when. What is that time for? And what if today is full of pain?
 
-Paul asked the question in chains. He was a prisoner, his trial was ahead, and he might be killed. He wrote, "For to me to live is Christ, and to die is gain" (Philippians 1:21, ESV). He
-wanted to go. He had a reason to stay.
+Paul faced both questions in chains. He was a prisoner, and he might be killed. He wrote, "For to me to live is Christ, and to die is gain" (Philippians 1:21, ESV).
 
-**In one sentence:** Your life now is short and it belongs to Christ; He bought you, so buy up the time He gives you: live by faith, do what is good, and build up those near you, because nothing done in
-Him is lost.
+**In one sentence:** God's grace has appeared in Jesus, who bought you, and His grace is training you now, in good days and in suffering, to live for Him and for others while you wait for the glory He has promised.
 
-[![A one-minute comic in 6 panels. Panel 1 (Philippians 1:13, 20-21): Paul seated under guard with a scroll on his knee, a soldier standing behind him. Caption: "Paul is a prisoner. He may be put to death." Paul says: "For to me to live is Christ, and to die is gain." Panel 2 (Philippians 1:23-25): Paul, seated, looks up from his letter. Caption: "He would rather go. He stays for others." Paul says: "My desire is to depart and be with Christ". Paul says: "But to remain in the flesh is more necessary on your account." Panel 3 (Galatians 3:13): three empty crosses on a rise at dusk. Caption: "Christ bought us." Paul says: "Christ redeemed us from the curse of the law by becoming a curse for us". Panel 4 (Ephesians 5:15-16; Deuteronomy 6:7): a mother and father seated at home with their two children, a loaf between them, teaching them. Caption: "So buy up the time: at home,". Paul says: "making the best use of the time". A strip joins the panels above: ἐξαγοράζω, “buy up”: one word for what Christ did, and for what we do. Panel 5 (Hebrews 3:13; Matthew 10:42): a young man holds out a cup to an old woman seated in the street. Caption: "with each other, in small kindnesses,". Hebrews says: "exhort one another every day, as long as it is called “today,”". Panel 6 (Revelation 19:7-8): the risen Jesus in light beside the Bride in bright white linen. Caption: "until the wedding." Revelation says: "it was granted her to clothe herself with fine linen, bright and pure". The point: Christ bought you, so your days are His. Spend today on someone's progress and joy in the faith; nothing done in Him is lost (Philippians 1:25; 1 Corinthians 15:58).](../assets/img/comics/to-live-is-christ.svg)](../assets/img/comics/to-live-is-christ.svg)
+[![A one-minute comic in 6 panels. Panel 1 (Philippians 1:13, 20-21): Paul seated under guard with a scroll on his knee, a soldier standing behind him. Caption: "Paul is a prisoner. He may be put to death." Paul says: "For to me to live is Christ, and to die is gain." Panel 2 (Philippians 1:23-25): Paul, seated, looks up from his letter. Caption: "He would rather go. He stays for others." Paul says: "My desire is to depart and be with Christ". Paul says: "But to remain in the flesh is more necessary on your account." Panel 3 (Galatians 3:13): three empty crosses on a rise at dusk. Caption: "Christ bought us." Paul says: "Christ redeemed us from the curse of the law by becoming a curse for us". Panel 4 (Ephesians 5:15-16; Deuteronomy 6:7): a mother and father seated at home with their two children, a loaf between them, teaching them. Caption: "So buy up the time: at home,". Paul says: "making the best use of the time". A strip joins the panels above: ἐξαγοράζω, “buy up”: one word for what Christ did, and for what we do. Panel 5 (Romans 8:18, 22-23): a woman sits weeping; a friend kneels beside her, holding out a cup of water. Caption: "and beside those who suffer." Paul says: "the sufferings of this present time are not worth comparing with the glory that is to be revealed to us". Panel 6 (Revelation 19:7-8): the risen Jesus in light beside the Bride in bright white linen. Caption: "Then the glory: the wedding." Revelation says: "it was granted her to clothe herself with fine linen, bright and pure". The point: Christ bought you, so your days are His. Spend today on someone's progress and joy in the faith. If today hurts, glory is coming (Philippians 1:25; Romans 8:18).](../assets/img/comics/to-live-is-christ.svg)](../assets/img/comics/to-live-is-christ.svg)
 
 ## Key Takeaways
 
@@ -30,14 +28,14 @@ Him is lost.
 
 ### Types & Prophecy
 
-- **Prophecy: the wedding still to come.** John saw the day when "the marriage of the Lamb has come, and his Bride has made herself ready" (Revelation 19:7, ESV). Her fine linen "is the righteous deeds of the saints" (Revelation
-  19:8, ESV). Those deeds are being done now.
+- **Prophecy: creation set free.** "The creation itself will be set free from its bondage to corruption" (Romans 8:21, ESV). The groaning you hear now is labour, and the birth is coming.
+- **Prophecy: the wedding still to come.** "The marriage of the Lamb has come, and his Bride has made herself ready" (Revelation 19:7, ESV). Her fine linen "is the righteous deeds of the saints" (Revelation 19:8, ESV). Those deeds are being done now.
 
 ### Lessons about Jesus
 
-- **Jesus bought you.** He redeemed you "by becoming a curse for us" (Galatians 3:13, ESV). Your time is His because you are.
-- **Jesus is what life is.** "To me to live is Christ" (Philippians 1:21, ESV). The "fruitful labor" of the next verse grows out of that.
-- **Jesus will finish making His bride ready.** He gave Himself up for the church "so that he might present the church to himself in splendor" (Ephesians 5:27, ESV).
+- **Jesus is the grace of God that appeared.** He "gave himself for us to redeem us" (Titus 2:14, ESV). Your time is His because you are.
+- **Jesus is what life is.** "To me to live is Christ" (Philippians 1:21, ESV).
+- **Jesus is praying for you in your suffering.** He "is at the right hand of God", and "is interceding for us" (Romans 8:34, ESV).
 
 ### Memory verses
 
@@ -45,32 +43,30 @@ Him is lost.
 >
 > 21 For to me to live is Christ, and to die is gain.
 
-> ✝️ 1 Corinthians 15:58 (ESV)
+> ✝️ Romans 8:18 (ESV)
 >
-> 58 Therefore, my beloved brothers, be steadfast, immovable, always abounding in the work of the Lord, knowing that in the Lord your labor is not in vain.
+> 18 For I consider that the sufferings of this present time are not worth comparing with the glory that is to be revealed to us.
 
 ### Be Transformed
 
-- **Think.** "Look carefully then how you walk ... making the best use of the time" (Ephesians 5:15-16, ESV). Today is a thing God has given you to spend.
-- **Attitude.** Hold your plans with open hands: "If the Lord wills, we will live and do this or that" (James 4:15, ESV).
+- **Think.** Today is a thing God has given you to spend, "making the best use of the time" (Ephesians 5:16, ESV).
+- **Attitude.** If you are suffering, tell God, and trust Him. "When I am afraid, I put my trust in you" (Psalm 56:3, ESV).
 - **Do.** Choose one person near you. Today, "as long as it is called 'today'" (Hebrews 3:13, ESV), say or do one thing that builds up their faith.
 
 ### Prayer
 
-Father, our times are in Your hand. You sent Your Son Jesus to buy us at the cost of His life, and You have given us this day. Teach us to number our days. Forgive us for the hours we spent on ourselves. Make us faithful in
-what is small, kind to those in our own house, and glad to speak of You to our children. Work in us by Your Holy Spirit what will last, and make us ready for the day Your Son comes for His bride. In Jesus' name. Amen.
+Father, our times are in Your hand. You sent Your Son Jesus to buy us at the cost of His life, and You have given us this day. You hear those who are groaning. Hold them, and let them know that You have not let go. Where we have no words, thank You that Your Spirit prays. Train us by
+Your grace. Make us faithful in what is small, kind in our own house, and glad to speak of You to our children. Take away our fear, and keep our eyes on the day Your Son appears. In Jesus' name. Amen.
 
 ## Study outline
 
-- [To live is Christ](#to-live-is-christ). Why Paul would rather go, and why he stays.
-- [A short time](#a-short-time). A mist, and a night nearly over.
-- [Bought, so buy the time](#bought-so-buy-the-time). One verb Paul uses of Christ and of us.
-- [What the LORD requires](#what-the-lord-requires). Justice, kindness, walking with God, by faith.
-- [Those nearest you](#those-nearest-you). Children, parents, the church, and whoever is at the door.
-- [What lasts](#what-lasts). Present troubles, the judgment seat and the cup of cold water.
-- [What you can learn only now](#what-you-can-learn-only-now). Now, the thousand years and eternity.
-- [His wife made ready](#his-wife-made-ready). The fine linen, worked now and granted by Him.
-- [When you cannot do much](#when-you-cannot-do-much). For the tired, the sick, the old, and those who grieve lost years.
+- [To live is Christ](#to-live-is-christ). Paul in chains: why he would rather go, and why he stays.
+- [Grace has appeared](#grace-has-appeared) (Titus 2:11). Bought, so buy the time.
+- [Grace trains us now](#grace-trains-us-now) (Titus 2:12). Toward yourself, others and God, beginning at home.
+- [If you are suffering now](#if-you-are-suffering-now) (Romans 8). Three groans, and God's plan for you today and for glory.
+- [Waiting for our blessed hope](#waiting-for-our-blessed-hope) (Titus 2:13). A short time, and what you can learn only now.
+- [A people for His own possession](#a-people-for-his-own-possession) (Titus 2:14). What lasts, and the bride made ready.
+- [Declare these things](#declare-these-things) (Titus 2:15). Encourage one another, and what to do when you cannot do much.
 
 ## To live is Christ
 
@@ -80,45 +76,27 @@ what is small, kind to those in our own house, and glad to speak of You to our c
 > depart and be with Christ, for that is far better. 24 But to remain in the flesh is more necessary on your account. 25 Convinced of this, I know that I will remain and continue with you all, for your progress and joy in the
 > faith, 26 so that in me you may have ample cause to glory in Christ Jesus, because of my coming to you again.
 
-### Why dying is gain
+**Dying is gain** because it brings Paul to the One he already lives for. The word is κέρδος (*kerdos*, G2771), profit, and he has written off everything else he used to call profit, "that I may gain Christ" (Philippians 3:7-8, ESV). [At Home with the Lord](../last-things/at-home-with-the-lord.md) works through what happens then.
 
-Paul's word is κέρδος (*kerdos*, G2771), a merchant's word for profit. He uses it once more in this letter: "whatever gain I had, I counted as loss for the sake of Christ" (Philippians 3:7, ESV). Everything he used to call profit he
-wrote off, "that I may gain Christ" (Philippians 3:8, ESV). So death is profit for one reason. It brings him to the One he already lives for. [At Home with the Lord](../last-things/at-home-with-the-lord.md) works through what
-happens then.
+**Living is Christ.** Paul's "eager expectation" is that "Christ will be honored in my body, whether by life or by death" (Philippians 1:20, ESV). It was already true in prison. The whole imperial guard had learned why he was there (Philippians 1:13). To go on living "means fruitful labor for me": Christ first, and then the work.
 
-### Why living is Christ
+**He stays for others.** Paul would rather be with Christ. He stays for the Philippians' "progress and joy in the faith", so that they "may have ample cause to glory in Christ Jesus". This shows that God spends His servants' days on people. His reason can be yours. While you are still here, there is someone whose progress and joy you can serve.
 
-The Greek leaves out "is": "to me, to live, Christ". The verse before explains it. Paul's hope is that "Christ will be honored in my body, whether by life or by death" (Philippians 1:20, ESV). His body is where people will see what Christ
-is worth. That was true in prison. The whole imperial guard had learned why he was there (Philippians 1:13). To go on living "means fruitful labor for me" (Philippians 1:22, ESV), and the labor flows from the life: Christ first, and then the work.
+## Grace has appeared
 
-### Why he stays
+Paul gives Titus the whole of the Christian's time in five verses: what has happened, what is happening now, and what is coming.
 
-He stays for their sake. "To remain in the flesh is more necessary on your account." He will stay for the Philippians' "progress and joy in the faith" (Philippians 1:24-25, ESV). And their joy has an aim: that they "may have ample cause to glory in Christ Jesus" (Philippians 1:26, ESV).
-
-Paul would rather be with Christ. He stays because other people need to grow, and to be glad in God. This shows that God spends His servants' days on people. His reason can be yours. While you are still here, there is someone
-whose progress and joy you can serve.
-
-## A short time
-
-Scripture never flatters us about how long we have.
-
-- **It is a mist.** "What is your life? For you are a mist that appears for a little time and then vanishes" (James 4:14, ESV). James is speaking to people with a business plan for next year.
-- **It flies.** Moses gives us seventy years, or eighty: "they are soon gone, and we fly away" (Psalm 90:10, ESV). So he prays, "teach us to number our days that we may get a heart of wisdom" (Psalm 90:12, ESV).
-  He ends by asking God to make the short work last: "establish the work of our hands" (Psalm 90:17, ESV; [A Thousand Years in Your Sight](../last-things/a-thousand-years-in-your-sight.md#steadfast-love-and-the-work-of-our-hands)).
-- **It may end with His coming.** "The dead in Christ will rise first. Then we who are alive, who are left, will be caught up together with them in the clouds to meet the Lord in the air" (1 Thessalonians 4:16-17, ESV). Paul wrote "we".
-  He lived ready. "The appointed time has grown very short" (1 Corinthians 7:29, ESV).
-
-Paul puts it as the last hour before dawn: "The night is far gone; the day is at hand" (Romans 13:12, ESV). What do people do when morning is near? They get up and dress. "Put on the Lord Jesus Christ" (Romans 13:14, ESV).
-
-A short time can still be a precious one. Jesus said, "We must work the works of him who sent me while it is day; night is coming, when no one can work" (John 9:4, ESV). His own day was a few years, and He finished the work (John 17:4).
-
-## Bought, so buy the time
-
-> ✝️ Ephesians 5:15-17 (ESV)
+> ✝️ Titus 2:11-15 (ESV)
 >
-> 15 Look carefully then how you walk, not as unwise but as wise, 16 making the best use of the time, because the days are evil. 17 Therefore do not be foolish, but understand what the will of the Lord is.
+> 11 For the grace of God has appeared, bringing salvation for all people, 12 training us to renounce ungodliness and worldly passions, and to live self-controlled, upright, and godly lives in the present age, 13 waiting for our blessed hope, the appearing of
+> the glory of our great God and Savior Jesus Christ, 14 who gave himself for us to redeem us from all lawlessness and to purify for himself a people for his own possession who are zealous for good works. 15 Declare these things; exhort and rebuke with all authority. Let no
+> one disregard you.
 
-"Making the best use of" is one Greek word, ἐξαγοράζω (*exagorazō*, ex-ah-go-RAD-zoh, G1805): to buy out of the market, to buy up. The BSB keeps it: "redeeming the time". The New Testament uses it four times, all in Paul.
+You live between two appearings. Grace appeared when Jesus came. Glory will appear when He comes again. The rest of this study walks through these verses, and [Grace](../salvation/grace.md#the-grace-that-trains) works on them word by word.
+
+### Bought, so buy the time
+
+It begins with what God has done. Jesus "gave himself for us to redeem us" (Titus 2:14, ESV). Paul has another word for redeeming, ἐξαγοράζω (*exagorazō*, ex-ah-go-RAD-zoh, G1805), to buy up. He uses it four times.
 
 | Verse | Who buys | What is bought |
 |---|---|---|
@@ -127,90 +105,107 @@ A short time can still be a precious one. Jesus said, "We must work the works of
 | Ephesians 5:16 | you | "making the best use of the time" |
 | Colossians 4:5 | you | "making the best use of the time", toward outsiders |
 
-**The order is the gospel.** Christ bought you out from under the curse, and the price was Himself ([Adopted](../salvation/adopted.md#when-the-fullness-of-time-had-come) works through that purchase). Then you, who have been bought, go into the market of your days and buy them up for Him. You are not paying Him back. You are spending
-what is already His.
+**The order is the gospel.** Christ bought you, and the price was Himself ([Adopted](../salvation/adopted.md#when-the-fullness-of-time-had-come) works through that purchase). Then you go into the market of your days and buy them up for Him. You are spending what is already His. Paul never sets the two uses side by side, and doing so is this study's reading.
+He says the same thing plainly elsewhere: Christ "died for all, that those who live might no longer live for themselves but for him who for their sake died and was raised" (2 Corinthians 5:15, ESV).
 
-Paul never sets the two uses side by side. Doing so is this study's reading. The order is his, in plain words: Christ "gave himself for us to redeem us ... and to purify for himself a people for his own possession who are zealous for good works" (Titus 2:14, ESV). "He died for all, that those who live might no longer live for
-themselves but for him who for their sake died and was raised" (2 Corinthians 5:15, ESV).
+**The time** is καιρός (*kairos*, G2540), a season, or an opening within it: "as we have opportunity (*kairos*), let us do good to everyone" (Galatians 6:10, ESV). You buy an opening when it is in front of you. In the Greek of Daniel 2:8 the king accuses his wise men of "buying time", because they were stalling. Paul's believers buy the time to serve their King.
 
-**The word for time** is καιρός (*kairos*, G2540). It can be a season, as in "at the present time" (Romans 11:5, ESV), or an opening within it: "as we have opportunity (*kairos*), let us do good to everyone" (Galatians 6:10, ESV). Both fit here. The season is short, and the openings come and go. You buy one when it is in front of you.
+Keep that word in mind. Paul uses it again of "the sufferings of this present time" (Romans 8:18, ESV). A hard season is part of the time that Christ has bought.
 
-**The phrase has one earlier use in the Greek Bible.** In Daniel 2:8 Nebuchadnezzar accuses his wise men of "buying time". They were stalling, putting off the king. Paul's believers buy the time to serve theirs.
+## Grace trains us now
 
-"Because the days are evil" is Paul's reason. Left alone, the hours go to something else.
+### Self-controlled, upright and godly
 
-## What the LORD requires
+"Training" is παιδεύω (*paideuō*, G3811), what a father does in raising a child. Hebrews uses it of God: "the Lord disciplines the one he loves" (Hebrews 12:6, ESV). Grace is the teacher, and "the present age" is where the lessons happen.
 
-### He has told you what is good
+Paul names three marks of the life it trains. One is for how you handle yourself, one for how you treat others, and one for how you live before God. Micah had said much the same:
 
 > ✝️ Micah 6:8 (ESV)
 >
 > 8 He has told you, O man, what is good; and what does the LORD require of you but to do justice, and to love kindness, and to walk humbly with your God?
 
-The LORD is bringing a case against Israel (Micah 6:2), a people with "wicked scales" and lying tongues (Micah 6:11-12). Micah's hearers offer God everything except themselves: calves, thousands of rams, rivers of oil, even a firstborn child (Micah 6:6-7). God asks for something they could begin that day.
+- **Self-controlled.** Grace teaches you to say no: "to renounce ungodliness and worldly passions".
+- **Upright.** The Greek is δικαίως (*dikaiōs*, G1346), justly. Do justice, and love kindness: pay fairly, tell the truth, stand up for the one who has no voice.
+- **Godly.** Walk with your God ([Humility](humility.md#walk-humbly-with-your-god) looks at Micah's phrase).
 
-- **Do justice.** <span dir="rtl">מִשְׁפָּט</span> (*mishpat*, H4941) is what is right between people, done. Pay fairly. Tell the truth. Stand up for the one who has no voice.
-- **Love kindness.** <span dir="rtl">חֶסֶד</span> (*chesed*, H2617) is the steady, loyal love God shows His people. He asks you to love it, and to do it gladly.
-- **Walk humbly with your God.** The first two are done in company with Him. [Humility](humility.md) looks at this phrase.
+Micah's order is the order of Titus. God says first, "I brought you up from the land of Egypt and redeemed you" (Micah 6:4, ESV), and then what He requires.
 
-God begins with what He has done. "I brought you up from the land of Egypt and redeemed you from the house of slavery" (Micah 6:4, ESV). He asks this of a people He has already bought. The order is the same as Paul's.
+You live it by faith. "The life I now live in the flesh I live by faith in the Son of God, who loved me and gave himself for me" (Galatians 2:20, ESV; see [Faith](../salvation/faith.md#the-righteous-shall-live-by-faith)). And the strength is His: "it is God who works in you, both to will and to work for his good pleasure" (Philippians 2:13, ESV).
 
-### By faith, in the present age
+### It begins at home
 
-Paul gathers the whole of it in one sentence. The grace of God trains us "to live self-controlled, upright, and godly lives in the present age, waiting for our blessed hope, the appearing of the glory of our great God and Savior Jesus Christ"
-(Titus 2:12-13, ESV). Grace is the teacher. The present age is the classroom. The hope is a Person who is coming. [Grace](../salvation/grace.md#the-grace-that-trains) follows this sentence through.
+Just before he speaks of grace, Paul has been talking about households: older men, older women, young wives, young men and bondservants (Titus 2:1-10). Older women are "to teach what is good, and so train the young women to love their husbands and children" (Titus 2:3-4, ESV). Grace appeared for the kitchen as well as the pulpit. People who live this way "adorn the doctrine of God
+our Savior" (Titus 2:10, ESV).
 
-You live it the way you began it. "The righteous shall live by his faith" (Habakkuk 2:4, ESV; [Faith](../salvation/faith.md#the-righteous-shall-live-by-faith) works through that verse). "The life I now live in the flesh I live by faith in the Son of God, who loved me and gave himself for me" (Galatians 2:20, ESV). And the
-strength is His: "it is God who works in you, both to will and to work for his good pleasure" (Philippians 2:13, ESV).
+**Teach your children.** "These words that I command you today shall be on your heart. You shall teach them diligently to your children, and shall talk of them when you sit in your house, and when you walk by the way, and when you lie down, and when you rise" (Deuteronomy 6:6-7, ESV). God asks for the hours you already have. Timothy's faith "dwelt first in your
+grandmother Lois and your mother Eunice" (2 Timothy 1:5, ESV). Two women taught a boy at home, and we still read letters written to him. [Teaching the Lord's Prayer at Home](teaching-the-lords-prayer-at-home.md) is a place to begin.
 
-## Those nearest you
+**Care for your family.** Children and grandchildren who look after a widow "show godliness to their own household", and "this is pleasing in the sight of God" (1 Timothy 5:4, ESV). The meal you cook for your mother is in that sentence.
 
-Paul stayed for other people. Scripture tells you which ones to start with.
+**Look up from your own table.** "Let us do good to everyone, and especially to those who are of the household of faith" (Galatians 6:10, ESV). Some of the time you buy belongs to people who have never heard ([Salt, Light and Aroma](salt-light-and-aroma.md)).
 
-### Your children
+## If you are suffering now
 
-> ✝️ Deuteronomy 6:6-7 (ESV)
+You may be reading this in pain. Then hear Paul, who wrote that he had been "so utterly burdened beyond our strength that we despaired of life itself" (2 Corinthians 1:8, ESV).
+
+> ✝️ Romans 8:18 (ESV)
 >
-> 6 And these words that I command you today shall be on your heart. 7 You shall teach them diligently to your children, and shall talk of them when you sit in your house, and when you walk by the way, and when you lie down, and when you rise.
+> 18 For I consider that the sufferings of this present time are not worth comparing with the glory that is to be revealed to us.
 
-First on *your* heart, then to your children. And the times God names are ordinary ones: sitting, walking, going to bed, getting up. He asks for the hours you already have.
+He does not call the sufferings small. He has weighed them, and the glory is heavier. And in the verses that follow, everyone is groaning.
 
-The reach is long. God "commanded our fathers to teach" their children (Psalm 78:5, ESV), so that "the children yet unborn" will "arise and tell them to their children, so that they should set their hope in God" (Psalm 78:6-7, ESV). Timothy's faith "dwelt first in
-your grandmother Lois and your mother Eunice" (2 Timothy 1:5, ESV). He had known the Scriptures "from childhood" (2 Timothy 3:15, ESV). Two women taught a boy at home, and we still read letters written to him. Fathers are told to bring children up
-"in the discipline and instruction of the Lord" without provoking them to anger (Ephesians 6:4, ESV). [Teaching the Lord's Prayer at Home](teaching-the-lords-prayer-at-home.md) is a place to begin.
+### Three groans
 
-### Your family
+> ✝️ Romans 8:22-23 (ESV)
+>
+> 22 For we know that the whole creation has been groaning together in the pains of childbirth until now. 23 And not only the creation, but we ourselves, who have the firstfruits of the Spirit, groan inwardly as we wait eagerly for adoption as sons, the redemption of our bodies.
 
-"If anyone does not provide for his relatives, and especially for members of his household, he has denied the faith" (1 Timothy 5:8, ESV). Paul is writing about widows. Children and grandchildren who care for them "show godliness to their own
-household", and "this is pleasing in the sight of God" (1 Timothy 5:4, ESV). The meal you cook for your mother is in that sentence.
+**Creation groans.** It "was subjected to futility" (Romans 8:20, ESV), and Paul's readers knew the story: "cursed is the ground because of you" (Genesis 3:17, ESV). Sickness, drought and death are the sound of a world that is not yet what God will make it. Paul says what kind of groaning it is. These are "the pains of childbirth". Labour hurts, and it ends with someone in your arms. Jesus used the same picture
+on the night before He died: "you have sorrow now, but I will see you again, and your hearts will rejoice, and no one will take your joy from you" (John 16:22, ESV). [Heaven and Earth Will Pass Away](../last-things/heaven-and-earth-will-pass-away.md#renewal-or-replacement) follows what becomes of creation.
 
-### One another
+**We groan.** Paul says this of people who *have* the Spirit. So groaning is no sign that your faith has failed. Jesus Himself said, "My soul is very sorrowful, even to death" (Matthew 26:38, ESV), and asked His Father for another way ([The Cups Jesus Drank](../jesus/the-cups-jesus-drank.md#gethsemane-the-cup-the-father-gave)). You may tell God exactly how it is.
 
-"Exhort one another every day, as long as it is called 'today,' that none of you may be hardened by the deceitfulness of sin" (Hebrews 3:13, ESV). Sin hardens people slowly, and a word from a brother or sister keeps the heart soft ([When Love Grows Cold](when-love-grows-cold.md#encourage-one-another-daily)). So we meet, "encouraging one
-another, and all the more as you see the Day drawing near" (Hebrews 10:25, ESV). The nearer He is, the more we need each other.
+**The Spirit groans.** "The Spirit helps us in our weakness. For we do not know what to pray for as we ought, but the Spirit himself intercedes for us with groanings too deep for words" (Romans 8:26, ESV). When you have no words left, you are still being prayed for, by the Spirit within you and by Jesus at the right hand of God (Romans 8:34). God hears: He "heard their groaning" in Egypt, "and
+God knew" (Exodus 2:24-25, ESV). See [Those Who Sigh and Groan](those-who-sigh-and-groan.md) and [How God Answers Prayer](how-god-answers-prayer.md).
 
-### Whoever is in front of you
+### God has a plan for you now
 
-"Let us not grow weary of doing good, for in due season we will reap, if we do not give up. So then, as we have opportunity, let us do good to everyone, and especially to those who are of the household of faith" (Galatians 6:9-10, ESV). Toward those outside, Paul says to walk "in wisdom", with speech "always be
-gracious, seasoned with salt" (Colossians 4:5-6, ESV). Some of the time you buy is theirs, so that they may hear of Christ while it is still today.
+> ✝️ Romans 8:28-29 (ESV)
+>
+> 28 And we know that for those who love God all things work together for good, for those who are called according to his purpose. 29 For those whom he foreknew he also predestined to be conformed to the image of his Son, in order that he might be the firstborn among many brothers.
 
-## What lasts
+Paul does not say that all things *are* good. He says that God works in all of them, and he tells you what the good is: you are being made like Jesus. That is happening today, on this day, in this bed or this grief. "Suffering produces endurance, and endurance produces character, and character produces hope" (Romans 5:3-4, ESV). Nothing you go through is wasted in His hands.
 
-**Trouble is doing something.** "This light momentary affliction is preparing for us an eternal weight of glory beyond all comparison" (2 Corinthians 4:17, ESV). Paul can call it light because he is looking at "the things that are unseen", which "are
-eternal" (2 Corinthians 4:18, ESV).
+### God has a plan for your glory
 
-**What you do in the body will be seen by Christ.** "We make it our aim to please him. For we must all appear before the judgment seat of Christ, so that each one may receive what is due for what he has done in the body, whether good or evil" (2 Corinthians 5:9-10, ESV). This is where the
-short time touches the long one.
+The sentence runs on without a break: "those whom he justified he also glorified" (Romans 8:30, ESV). It is written as already done ([Justified, Sanctified, Glorified](../salvation/justified-sanctified-glorified.md#one-chain-romans-828-30) works through the chain). Your body will be redeemed (Romans 8:23) and raised like His ([We Shall All Be Changed](../last-things/we-shall-all-be-changed.md)). Creation itself is waiting for that day "with eager longing" (Romans 8:19, ESV).
+The word is ἀποκαραδοκία (*apokaradokia*, G603), eager watching. It comes twice in the New Testament. The other is Paul's own "eager expectation" in his chains (Philippians 1:20). He and creation are looking the same way.
 
-Your salvation is not on trial there. The foundation is Jesus Christ (1 Corinthians 3:11). Paul speaks first of those who build up the church, and "each one" of us will appear. What is tested is the work. "If the work that anyone has built on the foundation survives, he will receive a reward. If anyone's work is burned up, he will suffer loss, though he himself will be saved, but only as
-through fire" (1 Corinthians 3:14-15, ESV). [Saved as Through Fire](../salvation/saved-as-through-fire.md#who-is-building) and [The Judgment Seat of Christ](../last-things/judgment-seat-of-christ.md) work through both.
+### Do not be afraid
 
-**Small things remain.** Jesus says that whoever gives "one of these little ones even a cup of cold water because he is a disciple ... will by no means lose his reward" (Matthew 10:42, ESV). God "is not unjust so as to overlook your work and the love that you have shown for his name in serving
-the saints" (Hebrews 6:10, ESV). Godliness "holds promise for the present life and also for the life to come" (1 Timothy 4:8, ESV).
+"You did not receive the spirit of slavery to fall back into fear, but you have received the Spirit of adoption as sons, by whom we cry, 'Abba! Father!'" (Romans 8:15, ESV). You belong to a Father, and He gave up His own Son for you. "How will he not also with him graciously give us all things?" (Romans 8:32, ESV).
 
-Paul spends fifty-seven verses on the resurrection, and then draws his conclusion. Because Jesus rose, and you will rise, "your labor is not in vain" (1 Corinthians 15:58, ESV). [We Shall All Be Changed](../last-things/we-shall-all-be-changed.md#therefore) ends on the same word.
+Then Paul names the worst he can think of: tribulation, distress, persecution, famine, nakedness, danger, sword (Romans 8:35). He had met most of them. None of them "will be able to separate us from the love of God in Christ Jesus our Lord" (Romans 8:39, ESV; [Assurance of Salvation](../salvation/assurance-of-salvation.md)). So trust Him with today. "Let those who suffer according to God's will entrust their souls to a faithful Creator while
+doing good" (1 Peter 4:19, ESV). And "after you have suffered a little while, the God of all grace ... will himself restore, confirm, strengthen, and establish you" (1 Peter 5:10, ESV).
 
-## What you can learn only now
+### If someone is hurting you
+
+God hates what is being done to you. He hears the afflicted, "to do justice to the fatherless and the oppressed" (Psalm 10:18, ESV). Trusting Him does not mean staying where you are in danger: "The prudent sees danger and hides himself" (Proverbs 27:12, ESV), and Paul himself escaped over a city wall (2 Corinthians 11:32-33). Get to safety, and tell someone who can help. The authorities are God's servant against the one who does wrong
+(Romans 13:4). [Forgiveness](forgiveness.md#guard) and [Hurt by the Church](hurt-by-the-church.md#shepherds-who-harm) go further.
+
+## Waiting for our blessed hope
+
+Titus 2:13 gives the direction in which we face: "waiting for our blessed hope, the appearing of the glory of our great God and Savior Jesus Christ" (ESV). The hope is a Person, and He is coming.
+
+### A short time
+
+- **Life is a mist.** You are "a mist that appears for a little time and then vanishes" (James 4:14, ESV). So Moses prays, "teach us to number our days" (Psalm 90:12, ESV), and asks God to make the short work last ([A Thousand Years in Your Sight](../last-things/a-thousand-years-in-your-sight.md#steadfast-love-and-the-work-of-our-hands)).
+- **It may end with His coming.** "We who are alive, who are left, will be caught up together with them in the clouds to meet the Lord in the air" (1 Thessalonians 4:17, ESV). Paul wrote "we". He lived ready ([The Rapture](../last-things/rapture.md)).
+- **It is nearly morning.** "The night is far gone; the day is at hand" (Romans 13:12, ESV). What do people do when morning is near? They get up and dress. "Put on the Lord Jesus Christ" (Romans 13:14, ESV).
+
+Jesus said, "We must work the works of him who sent me while it is day; night is coming, when no one can work" (John 9:4, ESV). His own day was a few years, and He finished the work (John 17:4).
+
+### What you can learn only now
 
 | When | How God's people learn | Where |
 |---|---|---|
@@ -218,84 +213,89 @@ Paul spends fifty-seven verses on the resurrection, and then draws his conclusio
 | **The thousand years** | The King Himself teaches the nations, and His people reign with Him | Isaiah 2:3; 11:9; Revelation 20:6 |
 | **Eternity** | Face to face, while God goes on showing His grace | Revelation 22:4; Ephesians 2:7 |
 
-You will know more of God in the ages to come than you do today. In the kingdom the King Himself will teach the nations ([The Thousand Years](../last-things/the-thousand-years.md#the-nations-come-to-be-taught)). In the new creation His servants "will see his face" (Revelation 22:4, ESV). "In the coming ages" God will
-"show the immeasurable riches of his grace in kindness toward us in Christ Jesus" (Ephesians 2:7, ESV), and riches that cannot be measured suggest that we will never come to the end of them.
+You will know more of God in the ages to come than you do today. In the kingdom the King will teach the nations ([The Thousand Years](../last-things/the-thousand-years.md#the-nations-come-to-be-taught)). "In the coming ages" God will "show the immeasurable riches of his grace in kindness toward us" (Ephesians 2:7, ESV), and riches that cannot be measured suggest that we will never come to the end of them.
 
-Some lessons belong to this short life. No single verse says so. It follows from what Scripture says will be over: sight will take the place of faith, and there will be no more pain.
+Some lessons belong to this short life. No single verse says so. It follows from what Scripture says will be over: sight will take the place of faith, and there will be no more pain (Revelation 21:4).
 
-- **Trusting Jesus without seeing Him.** "Blessed are those who have not seen and yet have believed" (John 20:29, ESV). We see now "in a mirror dimly, but then face to face" (1 Corinthians 13:12, ESV; [Through a Glass, Darkly](through-a-glass-darkly.md)).
-- **Endurance.** "Suffering produces endurance, and endurance produces character" (Romans 5:3-4, ESV). Even Jesus "learned obedience through what he suffered" (Hebrews 5:8, ESV).
-- **Comfort.** God comforts us in our affliction, so that we can comfort others "with the comfort with which we ourselves are comforted by God" (2 Corinthians 1:4, ESV). You can give it because you have needed it.
-- **Saying no to sin.** Today you can choose Him when something in you wants otherwise. When He appears "we shall be like him" (1 John 3:2, ESV), and that fight will be over.
+- **Trusting Jesus without seeing Him.** "Blessed are those who have not seen and yet have believed" (John 20:29, ESV; [Through a Glass, Darkly](through-a-glass-darkly.md)).
+- **Endurance.** Even Jesus "learned obedience through what he suffered" (Hebrews 5:8, ESV).
+- **Comfort.** You can comfort others "with the comfort with which we ourselves are comforted by God" (2 Corinthians 1:4, ESV), because you have needed it.
+- **Saying no to sin.** When He appears "we shall be like him" (1 John 3:2, ESV), and that fight will be over.
 
 When you see Him, you will never again have to trust Him in the dark. Today you can.
 
-**These lessons go with you.** Faith tested now will "result in praise and glory and honor at the revelation of Jesus Christ" (1 Peter 1:7, ESV). And the servant faithful "in a very little" is given more to do for his King: "you shall have authority over ten cities" (Luke 19:17, ESV).
+These lessons go with you. Faith tested now will "result in praise and glory and honor at the revelation of Jesus Christ" (1 Peter 1:7, ESV). And the servant faithful "in a very little" is given more to do for his King (Luke 19:17, ESV).
 
-## His wife made ready
+## A people for His own possession
 
-The Bible's last word on what we do now is a wedding dress.
+Jesus gave Himself "to purify for himself a people for his own possession who are zealous for good works" (Titus 2:14, ESV). "For his own possession" is περιούσιος (*periousios*, G4041), used only here in the New Testament. In the Greek Old Testament it is what God called Israel at Sinai, His "treasured possession" (Exodus 19:5, ESV). That is what you are to Him.
+
+### What lasts
+
+**Trouble is doing something.** "This light momentary affliction is preparing for us an eternal weight of glory beyond all comparison" (2 Corinthians 4:17, ESV).
+
+**What you do in the body will be seen by Christ.** "We must all appear before the judgment seat of Christ, so that each one may receive what is due for what he has done in the body, whether good or evil" (2 Corinthians 5:10, ESV). Your salvation is not on trial there. What is tested is the work. If it is burned up, a believer "will suffer loss, though he himself will be saved" (1 Corinthians 3:15, ESV).
+[The Judgment Seat of Christ](../last-things/judgment-seat-of-christ.md) and [Saved as Through Fire](../salvation/saved-as-through-fire.md#who-is-building) work through this.
+
+**Small things remain.** Whoever gives "one of these little ones even a cup of cold water because he is a disciple ... will by no means lose his reward" (Matthew 10:42, ESV). Because Jesus rose, and you will rise, "in the Lord your labor is not in vain" (1 Corinthians 15:58, ESV).
+
+### His wife made ready
+
+Paul says it again to the Ephesians, with the same verbs and a wedding. Christ "gave himself up for her, that he might sanctify her, having cleansed her" (Ephesians 5:25-26, ESV). "Purify" in Titus and "cleansed" in Ephesians are one word, καθαρίζω (*katharizō*, G2511). The people He purifies for Himself are His bride.
 
 > ✝️ Revelation 19:7-8 (ESV)
 >
 > 7 Let us rejoice and exult and give him the glory, for the marriage of the Lamb has come, and his Bride has made herself ready; 8 it was granted her to clothe herself with fine linen, bright and pure"— for the fine linen is the righteous deeds of the saints.
 
-Two things stand side by side, and you need both.
+**She made herself ready.** The linen is righteous deeds, done here, in ordinary days: the child taught, the parent fed, the friend encouraged, the pain borne in trust. She wears them there.
 
-**She made herself ready.** The linen is δικαιώματα (*dikaiōmata*, G1345), righteous acts. They were done here, by saints, in ordinary days: the child taught, the parent fed, the friend encouraged, the wrong put right. She wears them there. [They Were Given White Robes](../last-things/they-were-given-white-robes.md#the-fine-linen-of-righteous-deeds) looks closely at this linen.
+**It was granted her.** The dress is a gift. Our good works are ones "which God prepared beforehand, that we should walk in them", and they come after "by grace you have been saved through faith" (Ephesians 2:8-10, ESV). Your standing before God is another garment, and you are already wearing it: "he has covered me with the robe of righteousness" (Isaiah 61:10, ESV). [They Were Given White
+Robes](../last-things/they-were-given-white-robes.md#the-fine-linen-of-righteous-deeds) looks at both.
 
-**It was granted her.** The dress is a gift. Christ is the One who makes her holy. He "loved the church and gave himself up for her, that he might sanctify her ... so that he might present the church to himself in splendor, without spot or wrinkle"
-(Ephesians 5:25-27, ESV; see [The Bride of Christ](../israel-and-church/bride-of-christ.md#he-presents-her-holy-and-he-is-the-one-who-makes-her-so)). Our good works are ones "which God prepared beforehand, that we should walk in them", and they come after "by grace you have been saved through faith" (Ephesians 2:8-10, ESV).
+So nothing you do now earns you a place in the bride. You are betrothed already (2 Corinthians 11:2; [The Bride of Christ](../israel-and-church/bride-of-christ.md)). A betrothed woman does not sew her dress so that he will choose her. She sews it because he has, and the cloth is his gift.
 
-Your standing before God is another garment, and you are already wearing it: "he has covered me with the robe of righteousness" (Isaiah 61:10, ESV). [The Judgment Seat of Christ](../last-things/judgment-seat-of-christ.md#two-garments) sets the two garments side by side.
+This is why the time matters. These are the days between the betrothal and the wedding, and they are the only ones you will have. After it she is His wife, and shares His rest, His reign and His home ([The Wife of the Lamb](../israel-and-church/wife-of-the-lamb.md)).
 
-So nothing you do now earns you a place in the bride. You are betrothed already: "I betrothed you to one husband, to present you as a pure virgin to Christ" (2 Corinthians 11:2, ESV). A betrothed woman does not sew her dress so that he will choose her. She sews it because he has, and the cloth is his gift.
+## Declare these things
 
-This is why the time matters. These are the days between the betrothal and the wedding, and they are the only ones you will have. After it she is His wife, and shares His rest, His reign and His home ([The Wife of the
-Lamb](../israel-and-church/wife-of-the-lamb.md)). There you will see Him. Here you can still trust Him without seeing Him (1 Peter 1:8), comfort someone who weeps, forgive someone who hurt you, and tell someone who has never heard.
+"Declare these things; exhort and rebuke" (Titus 2:15, ESV). Titus was a leader, and this was his charge. The word for "exhort" is παρακαλέω (*parakaleō*, G3870), and Hebrews gives it to all of us: "exhort one another every day, as long as it is called 'today'" (Hebrews 3:13, ESV), "encouraging one another, and all the more as you see the Day drawing near" (Hebrews 10:25, ESV). A word from a brother or sister keeps the heart
+soft ([When Love Grows Cold](when-love-grows-cold.md#encourage-one-another-daily)). Someone near you is groaning. Go and sit with them.
 
-## When you cannot do much
+### When you cannot do much
 
 You may have read this far and feel only tired. God measures by faithfulness.
 
-**He praises "a little".** "Well done, good and faithful servant. You have been faithful over a little; I will set you over much. Enter into the joy of your master" (Matthew 25:21, ESV). The servant with two talents hears the same words as the servant with five (Matthew 25:23).
+**He praises "a little".** "Well done, good and faithful servant. You have been faithful over a little; I will set you over much. Enter into the joy of your master" (Matthew 25:21, ESV).
 
-**He gives rest.** "It is in vain that you rise up early and go late to rest, eating the bread of anxious toil; for he gives to his beloved sleep" (Psalm 127:2, ESV). Jesus told busy disciples, "Come away by yourselves to a desolate place and rest a while" (Mark 6:31,
-ESV). When Martha was "distracted with much serving", Mary, who sat and listened, had "chosen the good portion, which will not be taken away from her" (Luke 10:40-42, ESV). Time with Him is the best-bought time of all. See [Run the Race](run-the-race.md).
+**He gives rest.** "It is in vain that you rise up early and go late to rest, eating the bread of anxious toil; for he gives to his beloved sleep" (Psalm 127:2, ESV). Mary, who sat and listened, had "chosen the good portion, which will not be taken away from her" (Luke 10:42, ESV). Time with Him is the best-bought time of all. See [Run the Race](run-the-race.md).
 
-**He uses the sick and the old.** Paul wrote Philippians from prison. Whatever work you can still do, do it for Him "from the heart" ([Walking in His Will](walking-in-his-will.md#your-work-done-from-the-heart)). The psalmist prays, "even to old age and gray hairs, O God, do not forsake me, until I proclaim your might to another generation" (Psalm 71:18, ESV). If all you can do is pray, you are doing what
-helped keep Paul: "through your prayers and the help of the Spirit of Jesus Christ this will turn out for my deliverance" (Philippians 1:19, ESV).
+**He uses the sick and the old.** Paul wrote Philippians from prison. The psalmist prays, "even to old age and gray hairs, O God, do not forsake me, until I proclaim your might to another generation" (Psalm 71:18, ESV). If all you can do is pray, you are doing what helped keep Paul: "through your prayers and the help of the Spirit of Jesus Christ this will turn out for my deliverance" (Philippians 1:19, ESV).
 
-**He receives late comers.** Do you grieve years you wasted? The thief on the cross had a few hours left, and no way to use his hands. He spoke up for Jesus and asked to be remembered, and heard, "today you will be with me in paradise" (Luke 23:43, ESV). Paul, who had been "a persecutor of the church" (Philippians 3:6, ESV), wrote, "forgetting what
-lies behind and straining forward to what lies ahead, I press on" (Philippians 3:13-14, ESV). There is no condemnation for you in Christ Jesus (Romans 8:1). You have today.
+**He receives late comers.** Do you grieve years you wasted? The thief on the cross had a few hours left, and no way to use his hands. He asked to be remembered, and heard, "today you will be with me in paradise" (Luke 23:43, ESV). Paul, who had been "a persecutor of the church" (Philippians 3:6, ESV), wrote, "forgetting what lies behind and straining forward to what lies ahead, I press on" (Philippians
+3:13-14, ESV). There is no condemnation for you in Christ Jesus (Romans 8:1). You have today.
 
-So live today as His. If He gives you tomorrow, spend it on someone's progress and joy. If He takes you home, it is gain.
+So live today as His. If He gives you tomorrow, spend it on someone's progress and joy. If today hurts, He has not let go of you, and glory is coming. If He takes you home, it is gain.
 
 ## Discussion questions
 
-1. **The language.** Paul uses *exagorazō*, "to buy up", of Christ redeeming us (Galatians 3:13; 4:5) and of our use of time (Ephesians 5:16; Colossians 4:5). What does the first pair do to the way you hear the second?
-2. **The text in its context.** Read Philippians 1:19-26. What does Paul want, and what makes him content to wait for it? Whose "progress and joy in the faith" might be the reason you are still here?
+1. **The language.** Paul uses *kairos* for "the time" we are to buy up (Ephesians 5:16) and for "the sufferings of this present time" (Romans 8:18). How does that change the way you think about a hard season?
+2. **The text in its context.** Find what is past, what is present and what is future in Titus 2:11-14. Which of the three do you think about least?
 3. **Christ.** What does "to live is Christ" say that "to live is to work for Christ" would leave out? Read Philippians 1:22 too.
-4. **The hard part.** The bride "made herself ready", and "it was granted her" (Revelation 19:7-8, ESV). How would you explain to a friend that what we do now matters for ever, and that none of it earns our place?
-5. **Learning now.** What has God taught you through a hard time that you could not have learned in an easy one? Who near you needs the comfort He gave you (2 Corinthians 1:4)?
-6. **At home.** Deuteronomy 6:7 names four ordinary times to speak of God's words. Which one could your household begin with this week?
+4. **The hard part.** Romans 8:28 says that all things work together for good. How does Romans 8:29 say what the "good" is? What would you say, and not say, to a friend whose child has just died?
+5. **Groaning.** Creation groans, we groan, and the Spirit groans (Romans 8:22-26). What would you like to tell God today that you have not told Him?
+6. **At home.** Who in your household, or your church, is older or younger than you, and could learn from you or teach you (Titus 2:1-6)?
 7. **Be transformed.** If you knew the Lord were coming this month, what would you stop doing, what would you start, and whom would you go and see?
 
 ## References & Recommended Reading
 
-- **ESV Bible** (Crossway) — verse text throughout. **Berean Standard Bible** — "redeeming the time", Ephesians 5:16.
-- **MACULA Greek (SBLGNT)** — occurrences of ἐξαγοράζω, κέρδος and δικαίωμα.
-- **Brenton's Septuagint** — Daniel 2:8, καιρὸν ὑμεῖς ἐξαγοράζετε, "you are buying time".
+- **ESV Bible** (Crossway) — verse text throughout.
+- **MACULA Greek (SBLGNT)** — occurrences of ἐξαγοράζω, καιρός, ἀποκαραδοκία, περιούσιος, καθαρίζω and παιδεύω.
+- **Brenton's Septuagint** — Daniel 2:8, καιρὸν ὑμεῖς ἐξαγοράζετε, "you are buying time"; Exodus 19:5, λαὸς περιούσιος.
 
-### On this site
+### Where to go deeper
 
-- [At Home with the Lord](../last-things/at-home-with-the-lord.md) — "to die is gain".
-- [A Thousand Years in Your Sight](../last-things/a-thousand-years-in-your-sight.md) — Moses' prayer to number our days.
-- [The Judgment Seat of Christ](../last-things/judgment-seat-of-christ.md) — reward and loss, and the robe that never burns.
-- [They Were Given White Robes](../last-things/they-were-given-white-robes.md) — the fine linen of righteous deeds.
-- [The Wife of the Lamb](../israel-and-church/wife-of-the-lamb.md) — what a wife shares with her husband.
-- [The Thousand Years](../last-things/the-thousand-years.md) — what God's people will do when Christ reigns.
-- [The Bride of Christ](../israel-and-church/bride-of-christ.md) — betrothed now, with the wedding ahead.
-- [Adopted](../salvation/adopted.md) — the purchase that made you God's child.
-- [Grace](../salvation/grace.md) — the grace that trains you for the present age.
-- [Walking in His Will](walking-in-his-will.md) — doing God's will from the heart in whatever work He gives.
+- **On suffering and prayer:** [Those Who Sigh and Groan](those-who-sigh-and-groan.md), [How God Answers Prayer](how-god-answers-prayer.md), [Prayer: Communion with God](prayer-as-communion.md), [The Cups Jesus Drank](../jesus/the-cups-jesus-drank.md), [Hurt by the Church](hurt-by-the-church.md), [Forgiveness](forgiveness.md).
+- **On what God has done:** [Grace](../salvation/grace.md), [Adopted](../salvation/adopted.md), [Faith](../salvation/faith.md), [Justified, Sanctified, Glorified](../salvation/justified-sanctified-glorified.md), [Assurance of Salvation](../salvation/assurance-of-salvation.md).
+- **On living now:** [Walking in His Will](walking-in-his-will.md), [Run the Race](run-the-race.md), [Humility](humility.md), [When Love Grows Cold](when-love-grows-cold.md), [Teaching the Lord's Prayer at Home](teaching-the-lords-prayer-at-home.md).
+- **On what is coming:** [At Home with the Lord](../last-things/at-home-with-the-lord.md), [We Shall All Be Changed](../last-things/we-shall-all-be-changed.md), [The Judgment Seat of Christ](../last-things/judgment-seat-of-christ.md), [The Thousand Years](../last-things/the-thousand-years.md), [New Heaven and New Earth](../last-things/new-heaven-and-new-earth.md).
+- **On the bride:** [The Bride of Christ](../israel-and-church/bride-of-christ.md), [They Were Given White Robes](../last-things/they-were-given-white-robes.md), [The Wife of the Lamb](../israel-and-church/wife-of-the-lamb.md).

@@ -20,6 +20,5 @@ draft: false
 - [The Names of Jesus](../../jesus/names-of-jesus.md) — 11:1
 - [The Names of the Holy Spirit](../../holy-spirit/names-of-the-holy-spirit.md) — 11:1-3
 - [The Thousand Years: What the Saints Do When Christ Reigns](../../last-things/the-thousand-years.md) — 11:1-10
-- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 11:9
 - [Where Jesus Stopped Reading: Isaiah 61 in the Synagogue at Nazareth](../../jesus/where-jesus-stopped-reading.md) — 11:2
 <!-- commentary-index:auto-end -->

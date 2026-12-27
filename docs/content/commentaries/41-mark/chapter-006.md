@@ -16,6 +16,5 @@ draft: false
 - [First Take the Log Out](../../christian-life/first-take-the-log-out.md) — 6:3
 - [The Twelve: Disciples and Apostles](../../biblical-figures/twelve-apostles.md) — 6:7-13
 - [The Woman Who Touched the Fringe: Uncleanness Running Backwards](../../jesus/woman-with-the-issue-of-blood.md) — 6:56
-- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 6:31
 - [Where Jesus Stopped Reading: Isaiah 61 in the Synagogue at Nazareth](../../jesus/where-jesus-stopped-reading.md) — 6:1-6
 <!-- commentary-index:auto-end -->

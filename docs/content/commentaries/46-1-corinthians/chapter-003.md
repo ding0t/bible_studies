@@ -24,5 +24,5 @@ draft: false
 - [The Rapture of the Church](../../last-things/rapture.md) — 3:11-15
 - [The Restrainer](../../last-things/the-restrainer.md) — 3:16
 - [Through a Glass, Darkly](../../christian-life/through-a-glass-darkly.md) — 3:1
-- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 3:11-15
+- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 3:15
 <!-- commentary-index:auto-end -->

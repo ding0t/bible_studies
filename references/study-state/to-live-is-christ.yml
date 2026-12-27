@@ -3,9 +3,9 @@ slug: to-live-is-christ
 status: published   # 2026-12-27, on the author's word, with its comic and six back-links
 target_path: docs/content/christian-life/to-live-is-christ.md
 genre: topical
-primary_passage: "Philippians 1:19-26"
-word_budget: 4500
-word_budget_reason: "2026-12-27: the author asked for learning now, in the thousand years and in eternity."
+primary_passage: "Titus 2:11-15; Philippians 1:19-26; Romans 8:17-39"
+word_budget: 4800
+word_budget_reason: "2026-12-27: the author asked for learning now, in the thousand years and in eternity, then for Romans 8 and the Titus 2 frame."
 author_brief: >
   "Valuing the present": to live is Christ, to die is gain. We are here before death or rapture for a very short time,
   yet that time matters for our eternity. Explain why and how we value the time now. What God desires: to live justly
@@ -49,3 +49,26 @@ review_2026-12-27:
   leaned_on: [adopted, grace, faith, saved-as-through-fire, judgment-seat-of-christ, bride-of-christ, they-were-given-white-robes, we-shall-all-be-changed, when-love-grows-cold, a-thousand-years-in-your-sight, walking-in-his-will]
   comic: docs/data/comics/to-live-is-christ.toml
   learning_section: "Added 2026-12-27 at the author's request. Marked as inferred: that some lessons belong only to now (from 1 John 3:2; Revelation 21:4; 1 Corinthians 13:12), and that we go on learning in eternity (Ephesians 2:7). Isaiah 2:3 is the nations being taught."
+
+restructure_proposed_2026-12-27:
+  author_intent: >
+    "For those suffering in this present time, God has a plan for you now. He has a plan for your spiritual and future glory. Do not fear, trust Him." Also look at how creation groans (Romans 8:22), and perhaps
+    base the whole structure on Titus 2:11-15.
+  status: "approved by the author and rewritten 2026-12-27; read by the author and published the same day"
+  frame: "Titus 2:11-15, clause by clause; Philippians 1:21-26 stays as the opening picture"
+  outline:
+    - "Opening: Paul in chains (Philippians 1:19-26)."
+    - "Grace has appeared (Titus 2:11): bought, so buy the time (exagorazo)."
+    - "Grace trains us now (2:12): self-controlled, upright, godly; toward self, others and God, beside Micah 6:8. Homes and ages from 2:1-10: teaching children, family, one another."
+    - "If you are suffering now (Romans 8:17-39): creation groans (8:22), we groan (8:23), the Spirit groans (8:26). God's purpose now is likeness to His Son (8:28-29); glory to come (8:18, 30)."
+    - "Waiting for our blessed hope (2:13): a short time; what you can learn only now."
+    - "A people for His own possession (2:14): what lasts; the wife made ready."
+    - "Declare these things (2:15): exhort one another; pass it on. Then the comfort section."
+  evidence: >
+    kairos: 'the sufferings of this present time', tou nyn kairou (Romans 8:18), is the word for the time we buy up (Ephesians 5:16). apokaradokia occurs twice in the New Testament: creation's eager longing (Romans 8:19) and Paul's eager
+    expectation (Philippians 1:20). synodino, labour pains together, only Romans 8:22. periousios only Titus 2:14; in the Greek Exodus 19:5 it is Israel, God's treasured possession. paideuo is the training of Hebrews 12:6-10.
+  care:
+    - "Lean on Romans 8:28-29 for 'God has a plan'. Jeremiah 29:11 is a promise to the exiles in Babylon, after seventy years."
+    - "Never say that God is pleased by the harm done to someone, or that a sufferer lacks faith. Romans 8 lets us groan; Jesus was 'very sorrowful, even to death' (Matthew 26:38). Do not tell anyone in danger to stay in it."
+  comic: "Panel 5 is now a friend beside a woman in sorrow (Romans 8:18, 22-23)."
+  links: "katharizo joins Titus 2:14 and Ephesians 5:26; paideuo Titus 2:12 and Hebrews 12:6; parakaleo Titus 2:15 and Hebrews 3:13; 10:25. John 16:21-22 is Jesus' own use of the birth picture."

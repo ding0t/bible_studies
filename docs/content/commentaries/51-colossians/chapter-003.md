@@ -26,6 +26,7 @@ draft: false
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 3:23-25
 - [The Lord's Supper: Do This in Remembrance of Me](../../feasts/lords-supper.md) — 3:1-2
 - [The Rapture of the Church](../../last-things/rapture.md) — 3:4
+- [The Unforgiving Servant: A Debt No Servant Could Pay](../../salvation/the-unforgiving-servant.md) — 3:13
 - [They Were Given White Robes](../../last-things/they-were-given-white-robes.md) — 3:12
 - [Through a Glass, Darkly](../../christian-life/through-a-glass-darkly.md) — 3:1-2
 - [True Worship](../../christian-life/true-worship.md) — 3:16

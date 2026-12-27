@@ -16,7 +16,7 @@ series:
       why: "Matthew 13:44-46: the one who finds Christ gives up everything gladly, and the Father did not spare His Son to make the pearl costly."
     - study: scripture/scribe-trained-for-the-kingdom.md
       why: "Matthew 13:52: the parable that closes the chapter, a disciple made a scribe and stocked with treasure new and old."
-    - planned: "The Unforgiving Servant"
+    - study: salvation/the-unforgiving-servant.md
       why: "Matthew 18:23-35: a debt no servant could pay, cancelled, and the forgiveness it demands."
     - planned: "The Labourers in the Vineyard"
       why: "Matthew 20:1-16: the master's generosity, and the last who are first."
@@ -25,7 +25,7 @@ series:
     - study: last-things/olivet-discourse-parables.md
       why: "Matthew 25:1-13: the ten virgins, read with the other parables of watchfulness."
 date_created: 2026-12-03
-date_modified: 2026-12-06
+date_modified: 2026-12-27
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---

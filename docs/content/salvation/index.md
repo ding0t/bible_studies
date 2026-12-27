@@ -4,7 +4,7 @@ category: "other"
 description: "Grace, redemption, assurance, and what happens at death."
 draft: false
 date_created: 2026-08-24
-date_modified: 2026-12-26
+date_modified: 2026-12-27
 ai_provider_models:
   - anthropic/claude-opus-5.5
   - anthropic/claude-sonnet-5
@@ -96,6 +96,14 @@ Grace, redemption, assurance, and what happens at death.
     Matthew 13:44-46 — a man finds treasure in a field and a merchant finds one pearl, and each sells everything to have it. The one who finds Christ gives up everything gladly; the God who came looking first made that pearl costly with His Son's blood.
 
     [:octicons-arrow-right-24: Read](the-treasure-and-the-pearl.md)
+
+-   __The Unforgiving Servant: A Debt No Servant Could Pay__
+
+    ---
+
+    Matthew 18:21-35 — Peter offers to forgive seven times, and Jesus answers with a king who cancels a debt of sixty million days' wages. The arithmetic from primary sources, the prayer the servant borrows from the LORD's own name, and whether forgiveness can be taken back: God has released you from a debt you could never pay, so forgive your brother from the heart.
+
+    [:octicons-arrow-right-24: Read](the-unforgiving-servant.md)
 
 </div>
 <!-- section-index:auto-end -->

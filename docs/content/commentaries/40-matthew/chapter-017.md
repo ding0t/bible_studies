@@ -20,6 +20,7 @@ draft: false
 - [The Mustard Seed and the Leaven: A Small Kingdom That Fills the Whole](../../last-things/the-mustard-seed-and-the-leaven.md) — 17:20
 - [The Names of Jesus](../../jesus/names-of-jesus.md) — 17:5
 - [The Two Witnesses](../../last-things/two-witnesses.md) — 17:10-13
+- [The Unforgiving Servant: A Debt No Servant Could Pay](../../salvation/the-unforgiving-servant.md) — 17:24-27
 - [They Were Given White Robes](../../last-things/they-were-given-white-robes.md) — 17:2
 - [Through a Glass, Darkly](../../christian-life/through-a-glass-darkly.md) — 17:1-8
 - [Verses Often Misquoted](../../scripture/verses-often-misquoted.md) — 17:20

@@ -36,7 +36,7 @@ draft: false
 - [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 1:18-19
 - [The Wife of the Lamb](../../israel-and-church/wife-of-the-lamb.md) — 1:4
 - [Through a Glass, Darkly](../../christian-life/through-a-glass-darkly.md) — 1:8
-- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 1:8
+- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 1:7
 - [Verses Often Misquoted](../../scripture/verses-often-misquoted.md) — 1:3
 - [Walking in His Will](../../christian-life/walking-in-his-will.md) — 1:14
 - [Weighing the Prophecies: The Ledger of the Prophecies of Christ in Depth](../../jesus/weighing-the-prophecies.md) — 1:10-12

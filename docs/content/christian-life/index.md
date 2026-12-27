@@ -189,7 +189,7 @@ Prayer, fasting, and the disciplines of walking with Christ.
 
     ---
 
-    Why this short life matters for eternity, and how to live it: Paul's reason for staying in Philippians 1, buying up the time in Ephesians 5, what the LORD requires in Micah 6, the people nearest you, and the fine linen of the Lamb's wife.
+    What this short life is for, from Titus 2:11-15: grace has appeared, grace trains us now, and we wait for our blessed hope. With Romans 8 for those who are suffering: creation groans, we groan, the Spirit groans, and God is at work for your good.
 
     [:octicons-arrow-right-24: Read](to-live-is-christ.md)
 

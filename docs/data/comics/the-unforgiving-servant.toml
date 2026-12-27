@@ -61,12 +61,12 @@ scene = "street"
 sky = "day"
 shows = "the servant seizes a fellow servant by the throat"
 cast = [
-  { who = "man", id = "fellow", name = "the fellow servant", x = 0.36, face = "right", pose = "open", tone = 3, tag = "Fellow servant" },
-  { who = "man", id = "servant", name = "the servant", x = 0.62, face = "left", pose = "offer", tone = 0 },
+  { who = "man", id = "fellow", name = "the fellow servant", x = 0.36, face = "right", pose = "open", tone = 3, tag = "Fellow servant", s = 0.88 },
+  { who = "man", id = "servant", name = "the servant", x = 0.62, face = "left", pose = "offer", tone = 0, s = 0.88 },
 ]
 say = [
-  { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "one of his fellow servants who owed him *a hundred denarii*", source = "esv", at = [0.24, 0.08], w = 140 },
-  { by = "servant", text = "*Pay what you owe.*", source = "esv", at = [0.76, 0.24], w = 140 },
+  { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "one of his fellow servants who owed him *a hundred denarii*", source = "esv", at = [0.33, 0.05], w = 200 },
+  { by = "servant", text = "*Pay what you owe.*", source = "esv", at = [0.80, 0.28], w = 115 },
 ]
 
 [[panel]]
@@ -158,5 +158,5 @@ props = [
   { what = "crosses", x = 0.5, s = 0.75 },
 ]
 say = [
-  { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "this is my blood of the covenant, which is poured out for many for the *forgiveness of sins*.", source = "esv", at = [0.68, 0.24], w = 230 },
+  { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "this is my blood of the covenant, which is poured out for many for the *forgiveness of sins*.", source = "esv", at = [0.78, 0.20], w = 230 },
 ]

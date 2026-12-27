@@ -33,6 +33,7 @@ draft: false
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 6:4
 - [The Mustard Seed and the Leaven: A Small Kingdom That Fills the Whole](../../last-things/the-mustard-seed-and-the-leaven.md) — 6:26
 - [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 6:19-21
+- [The Unforgiving Servant: A Debt No Servant Could Pay](../../salvation/the-unforgiving-servant.md) — 6:12-15
 - [Verses Often Misquoted](../../scripture/verses-often-misquoted.md) — 6:16-18
 - [Walking in His Will](../../christian-life/walking-in-his-will.md) — 6:10
 - [Where Two or Three Are Gathered](../../israel-and-church/where-two-or-three-are-gathered.md) — 6:6

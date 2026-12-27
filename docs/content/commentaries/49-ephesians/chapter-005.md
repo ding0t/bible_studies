@@ -15,7 +15,6 @@ draft: false
 - [Psalms, Hymns and Spiritual Songs](../../christian-life/psalms-hymns-and-spiritual-songs.md) — 5:18-21 (primary passage)
 - [Submission in Context](../../christian-life/submission-in-context.md) — 5:21-33 (primary passage)
 - [The Bride of Christ](../../israel-and-church/bride-of-christ.md) — 5:22-33 (primary passage)
-- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 5:15-17 (primary passage)
 - [Idolatry](../../sin/idolatry.md) — 5:5
 - [Jesus and Women](../../jesus/jesus-and-women.md) — 5:25-29
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 5:25-26
@@ -27,5 +26,6 @@ draft: false
 - [The New Jerusalem](../../last-things/new-jerusalem.md) — 5:25-27
 - [The Wife of the Lamb](../../israel-and-church/wife-of-the-lamb.md) — 5:31
 - [Through a Glass, Darkly](../../christian-life/through-a-glass-darkly.md) — 5:14
+- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 5:15-16
 - [Walking in His Will](../../christian-life/walking-in-his-will.md) — 5:2
 <!-- commentary-index:auto-end -->

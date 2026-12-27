@@ -18,5 +18,6 @@ draft: false
 - [Justified](../../salvation/justified.md) — 2:14-26
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 2:18-24
 - [Partakers of the Divine Nature](../../christian-life/partakers-of-the-divine-nature.md) — 2:17-20
+- [The Unforgiving Servant: A Debt No Servant Could Pay](../../salvation/the-unforgiving-servant.md) — 2:13
 - [Verses Often Misquoted](../../scripture/verses-often-misquoted.md) — 2:7
 <!-- commentary-index:auto-end -->

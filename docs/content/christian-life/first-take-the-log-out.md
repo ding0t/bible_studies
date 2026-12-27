@@ -8,7 +8,7 @@ draft: false
 primary_passage: "Matthew 7:1-5; Luke 6:37-42"
 bible_references: ["Matthew 5:1-4", "Matthew 5:23-24", "Matthew 6:2-16", "Matthew 6:22-23", "Matthew 7:6", "Matthew 7:15-23", "Matthew 13:55", "Matthew 18:15-18", "Matthew 18:33-35", "Matthew 19:28", "Matthew 23:24-26", "Mark 6:3", "Mark 8:22-26", "Luke 4:20", "Luke 6:20-49", "Luke 12:24", "John 5:22-30", "John 7:24", "Genesis 8:11", "Genesis 38:24-26", "Deuteronomy 1:16-17", "2 Samuel 11:1-27", "2 Samuel 12:1-13", "1 Kings 3:7-9", "1 Kings 3:28", "2 Kings 6:1-7", "2 Chronicles 19:6-7", "Psalm 19:12", "Psalm 51:1-13", "Psalm 139:23-24", "Song of Songs 1:17", "Isaiah 11:2-4", "Daniel 7:22", "Romans 2:1-4", "Romans 2:21", "Romans 8:1", "Romans 14:4", "Romans 14:10-13", "1 Corinthians 4:3-5", "1 Corinthians 5:1-13", "1 Corinthians 6:1-7", "1 Corinthians 11:31-32", "2 Corinthians 5:10", "2 Corinthians 5:21", "Galatians 6:1-4", "1 Thessalonians 5:21", "2 Timothy 2:24-26", "James 1:5", "James 1:22-25", "James 2:13", "James 3:1", "James 3:13-18", "James 4:11-12", "1 John 1:9", "1 John 4:1", "2 Peter 2:4", "Jude 1:6", "Revelation 20:4"]
 date_created: 2026-11-15
-date_modified: 2026-12-20
+date_modified: 2026-12-27
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -185,7 +185,7 @@ This is where readers disagree, and the texts give reasons on both sides.
   the standard he holds others to, as discipline now and at the judgment seat for reward. This study
   holds that reading; [The Judgment Seat of Christ](../last-things/judgment-seat-of-christ.md) works
   through what is assessed there.
-- **For a merciless heart: something worse.** Jesus' parable of the unforgiving servant ends, "So
+- **For a merciless heart: something worse.** Jesus' parable of [the unforgiving servant](../salvation/the-unforgiving-servant.md) ends, "So
   also my heavenly Father will do to every one of you, if you do not forgive your brother from your
   heart" (Matthew 18:35, ESV), and James says "judgment is without mercy to one who has shown no
   mercy" (James 2:13, ESV). A life of merciless verdicts can show a heart that never received mercy

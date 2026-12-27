@@ -18,5 +18,6 @@ draft: false
 - [The Day No One Knows](../../jesus/the-day-no-one-knows.md) — 16:30
 - [The Names of the Holy Spirit](../../holy-spirit/names-of-the-holy-spirit.md) — 16:7-8
 - [The Restrainer](../../last-things/the-restrainer.md) — 16:7-8
+- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 16:22
 - [Weeks: Fifty Days to Pentecost](../../feasts/weeks.md) — 16:7
 <!-- commentary-index:auto-end -->

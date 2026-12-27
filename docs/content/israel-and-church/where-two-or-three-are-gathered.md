@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Matthew 18:15-20"
 bible_references: ["Matthew 18:1-14", "Matthew 18:21-35", "Leviticus 19:17", "Deuteronomy 19:15", "Deuteronomy 17:7", "Matthew 16:18-19", "John 20:23", "Matthew 1:23", "Matthew 28:19-20", "Matthew 9:9-11", "Matthew 10:3", "Matthew 22:34", "Matthew 26:57", "1 Corinthians 5:4-5", "1 Corinthians 5:11", "1 Corinthians 6:1", "1 Corinthians 6:19", "2 Corinthians 2:5-8", "2 Corinthians 1:11", "Matthew 9:10-13", "Matthew 21:31", "Zephaniah 3:17", "Joel 2:27", "Exodus 20:24", "John 14:23", "Romans 8:34", "Luke 12:52", "Galatians 6:1", "2 Thessalonians 3:14-15", "1 Timothy 5:19-20", "Matthew 6:6", "Matthew 14:23", "Mark 1:35", "James 5:16-18", "John 14:13-14", "Romans 8:26-27", "Hebrews 7:25", "Hebrews 10:24-25", "Acts 4:24-31", "Acts 12:5", "Romans 13:4", "Matthew 20:2", "Matthew 7:5"]
 date_created: 2026-10-01
-date_modified: 2026-12-26
+date_modified: 2026-12-27
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -132,8 +132,8 @@ on a sinning brother is the fourth:
 3. **The lost sheep.** "So it is not the will of my Father who is in heaven that one of these little
    ones should perish" (Matthew 18:14, ESV).
 4. **A brother who sins** (Matthew 18:15-20).
-5. **How often to forgive.** "Seventy-seven times" (Matthew 18:22, ESV), and the parable of the
-   unforgiving servant (Matthew 18:23-35).
+5. **How often to forgive.** "Seventy-seven times" (Matthew 18:22, ESV), and the parable of
+   [the unforgiving servant](../salvation/the-unforgiving-servant.md) (Matthew 18:23-35).
 
 So the paragraph sits between a shepherd who goes after a straying sheep and a king who forgives a
 debt no servant could pay. Both show God's own heart. The church's dealing with a sinning brother is

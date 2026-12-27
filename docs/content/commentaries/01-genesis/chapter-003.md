@@ -24,6 +24,7 @@ draft: false
 - [The Nephilim: Sons of God and the Giants of Genesis](../../spiritual-beings/nephilim.md) — 3:15
 - [The New Jerusalem](../../last-things/new-jerusalem.md) — 3:17
 - [They Were Given White Robes](../../last-things/they-were-given-white-robes.md) — 3:7-10
+- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 3:17
 - [Verses Often Misquoted](../../scripture/verses-often-misquoted.md) — 3:1-5
 - [What Literary Criticism Declares: Many Writers, One Story](../../scripture/what-literary-criticism-declares.md) — 3:17
 - [Why We Need Saving](../../sin/why-we-need-saving.md) — 3:1-24

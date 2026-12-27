@@ -21,6 +21,7 @@ draft: false
 - [Simon Peter](../../biblical-figures/peter.md) — 7:24-25
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 7:2
 - [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 7:7-8
+- [The Unforgiving Servant: A Debt No Servant Could Pay](../../salvation/the-unforgiving-servant.md) — 7:2
 - [The Way](../../jesus/the-way.md) — 7:13-14
 - [When Love Grows Cold: The Falling Away and the Remnant](../../christian-life/when-love-grows-cold.md) — 7:23
 - [Where Two or Three Are Gathered](../../israel-and-church/where-two-or-three-are-gathered.md) — 7:5

@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Exodus 20:7; 1 Peter 3:15; Matthew 18:20; John 8:32; 1 Corinthians 15:44; Mark 8:34; Mark 9:29; Mark 5:15; Exodus 20:5; Matthew 18:34"
 bible_references: ["1 Peter 3:13-17", "Isaiah 8:13", "1 Peter 1:3", "1 Peter 4:4", "Matthew 18:15-20", "Deuteronomy 19:15", "1 Corinthians 5:4", "1 Corinthians 6:1", "Matthew 28:20", "Matthew 18:21-35", "John 8:31-36", "1 Corinthians 15:42-45", "Luke 24:39", "Romans 8:11", "Philippians 3:21", "Mark 9:14-29", "Matthew 17:20", "Isaiah 58:3-7", "Mark 5:1-20", "John 10:21", "2 Corinthians 12:7", "Matthew 26:67", "Colossians 1:13", "1 Corinthians 6:19", "1 John 4:4", "Matthew 23:4", "Matthew 6:16-18", "Daniel 10:12", "James 4:7", "1 Peter 5:9", "1 Corinthians 2:14-15", "Galatians 4:7", "Matthew 14:23", "Isaiah 8:12", "1 Peter 3:14", "Genesis 2:16-17", "Genesis 3:1-5", "Matthew 3:17", "Matthew 4:1-11", "Deuteronomy 8:3", "Deuteronomy 6:13", "Deuteronomy 6:16", "Psalm 91:1", "Psalm 91:11-12", "2 Peter 3:16", "Mark 8:31-35", "Luke 9:23-24", "Luke 14:27", "John 19:17", "Galatians 2:20", "Exodus 20:7", "Leviticus 19:12", "Numbers 6:27", "Deuteronomy 5:20", "Psalm 24:4", "Jeremiah 14:14", "Matthew 5:33-37", "James 2:7", "Romans 2:24", "Isaiah 52:5", "Ephesians 4:29", "Exodus 20:4-6", "Exodus 34:7", "Deuteronomy 7:9", "Deuteronomy 24:16", "2 Kings 14:6", "Ezekiel 18:2", "Ezekiel 18:14-20", "Numbers 14:31-33", "Galatians 3:13", "2 Corinthians 5:17", "Matthew 18:24-35", "Matthew 20:2", "Romans 8:1", "Colossians 2:14", "Ephesians 4:32"]
 date_created: 2026-10-01
-date_modified: 2026-12-26
+date_modified: 2026-12-27
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -546,7 +546,8 @@ against us" (Colossians 2:14, ESV). So forgive, "as God in Christ forgave you" (
 **Keywords.** As used: tormentors, unforgiveness, legal right, demonic access. In context: parable,
 the king's mercy, the unpayable debt, forgiving from the heart.
 
-**Full study:** [Forgive Us Our Debts](../christian-life/forgiveness.md#reading-two-an-unforgiving-heart-shows-an-unforgiven-one).
+**Full study:** [The Unforgiving Servant](../salvation/the-unforgiving-servant.md#delivered-to-the-jailers-can-forgiveness-be-revoked), and
+[Forgive Us Our Debts](../christian-life/forgiveness.md#reading-two-an-unforgiving-heart-shows-an-unforgiven-one).
 
 ## Discussion questions
 

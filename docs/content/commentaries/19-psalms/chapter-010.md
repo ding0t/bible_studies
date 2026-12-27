@@ -13,4 +13,5 @@ draft: false
 ## Studies referencing this chapter
 
 - [Submission in Context](../../christian-life/submission-in-context.md) — 10:17-18
+- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 10:18
 <!-- commentary-index:auto-end -->

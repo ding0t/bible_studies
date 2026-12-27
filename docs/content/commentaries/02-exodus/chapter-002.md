@@ -18,4 +18,5 @@ draft: false
 - [The Ark of the Covenant](../../jesus/the-heavenly-pattern/ark.md) — 2:3
 - [The Woman at the Well](../../jesus/woman-at-well.md) — 2:15-21
 - [Those Who Sigh and Groan: A Heart After God's Own](../../christian-life/those-who-sigh-and-groan.md) — 2:23-25
+- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 2:24-25
 <!-- commentary-index:auto-end -->

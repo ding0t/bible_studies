@@ -26,7 +26,7 @@ draft: false
 - [The New Jerusalem](../../last-things/new-jerusalem.md) — 3:20
 - [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 3:7-8
 - [Through a Glass, Darkly](../../christian-life/through-a-glass-darkly.md) — 3:8-14
-- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 3:4-14
+- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 3:7-8
 - [True Worship](../../christian-life/true-worship.md) — 3:3
 - [Verses Often Misquoted](../../scripture/verses-often-misquoted.md) — 3:21
 - [We Shall All Be Changed](../../last-things/we-shall-all-be-changed.md) — 3:20-21

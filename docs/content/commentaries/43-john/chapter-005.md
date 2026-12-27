@@ -20,6 +20,7 @@ draft: false
 - [Precious Stones in Scripture](../../god/precious-stones.md) — 5:35
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 5:22-29
 - [The Thousand Years: What the Saints Do When Christ Reigns](../../last-things/the-thousand-years.md) — 5:25-29
+- [The Unforgiving Servant: A Debt No Servant Could Pay](../../salvation/the-unforgiving-servant.md) — 5:24
 - [Walking in His Will](../../christian-life/walking-in-his-will.md) — 5:30
 - [Weighing the Prophecies: The Ledger of the Prophecies of Christ in Depth](../../jesus/weighing-the-prophecies.md) — 5:39-40
 <!-- commentary-index:auto-end -->

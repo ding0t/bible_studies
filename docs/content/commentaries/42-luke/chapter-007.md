@@ -18,5 +18,6 @@ draft: false
 - [Justified](../../salvation/justified.md) — 7:35
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 7:29
 - [Repentance](../../salvation/repentance.md) — 7:13
+- [The Unforgiving Servant: A Debt No Servant Could Pay](../../salvation/the-unforgiving-servant.md) — 7:41-47
 - [Where Jesus Stopped Reading: Isaiah 61 in the Synagogue at Nazareth](../../jesus/where-jesus-stopped-reading.md) — 7:18-23
 <!-- commentary-index:auto-end -->

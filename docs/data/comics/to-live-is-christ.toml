@@ -4,7 +4,7 @@
 #
 # The study in six beats: Paul a prisoner (Philippians 1:13) who counts death gain (1:21); he would rather go, and stays
 # for others (1:23-25); Christ bought us (Galatians 3:13); so we buy up the time (Ephesians 5:16), at home (Deuteronomy 6:7)
-# and with each other (Hebrews 3:13; Matthew 10:42); and the wedding (Revelation 19:7-8).
+# and beside those who suffer (Romans 8:18-23; the cup is Matthew 10:42's); and the wedding (Revelation 19:7-8).
 # The soldier stands for "the whole imperial guard" (Philippians 1:13). Paul does not name the city, so the caption doesn't.
 # The crosses stand empty. The thread under row two is the verb exagorazo (G1805), used in Galatians 3:13 and Ephesians 5:16.
 
@@ -14,7 +14,7 @@ layout = [[330, 1, 1], [330, 1, 1], [46, 1], [330, 1, 1]]
 phone = true
 share = { panel = 2 }
 note = "The Bride is John's picture of God's people. Her linen \"is the righteous deeds of the saints\" (Revelation 19:8), and it is given to her."
-point = "Christ bought you, so your days are His. Spend today on someone's progress and joy in the faith; nothing done in Him is lost (Philippians 1:25; 1 Corinthians 15:58)."
+point = "Christ bought you, so your days are His. Spend today on someone's progress and joy in the faith. If today hurts, glory is coming (Philippians 1:25; Romans 8:18)."
 
 [[panel]]
 ref = "Philippians 1:13, 20-21"
@@ -88,18 +88,18 @@ at = [0.25, 0.75]
 text = "ἐξαγοράζω, “buy up”: the same word"
 
 [[panel]]
-ref = "Hebrews 3:13; Matthew 10:42"
-scene = "street"
+ref = "Romans 8:18, 22-23"
+scene = "room"
 sky = "day"
-caption = "with each other, in small kindnesses,"
-caption_w = 270
-shows = "a young man holds out a cup to an old woman seated in the street"
+caption = "and beside those who suffer."
+caption_w = 230
+shows = "a woman sits weeping; a friend kneels beside her, holding out a cup of water"
 cast = [
-  { who = "disciple", id = "young", name = "a young believer", x = 0.32, face = "right", pose = "offer", holds = "supper_cup", s = 0.82 },
-  { who = "woman", id = "old", name = "an old woman", x = 0.66, face = "left", stance = "sit", pose = "open", tone = 1, s = 0.95 },
+  { who = "woman", id = "sufferer", name = "a woman in sorrow", x = 0.64, face = "left", stance = "sit", pose = "fold", tone = 1, marks = ["tears"] },
+  { who = "disciple", id = "friend", name = "a friend", x = 0.32, face = "right", stance = "kneel", pose = "offer", holds = "supper_cup" },
 ]
 say = [
-  { by = "hebrews", name = "Hebrews", from = [0.1, -0.1], style = "text", text = "exhort one another *every day*, as long as it is called “today,”", source = "esv", at = [0.50, 0.19], w = 270 },
+  { by = "paul", name = "Paul", from = [0.1, -0.1], style = "text", text = "the sufferings of this *present time* are not worth comparing with the glory that is to be revealed to us", source = "esv", at = [0.50, 0.17], w = 290 },
 ]
 
 [[panel]]
@@ -108,8 +108,8 @@ scene = "vista"
 horizon = 0.66
 sky = "dawn"
 grade = "warm"
-caption = "until the wedding."
-caption_w = 170
+caption = "Then the glory: the wedding."
+caption_w = 250
 burst = { on = "jesus", color = "gold" }
 shows = "the risen Jesus in light beside the Bride in bright white linen"
 cast = [

@@ -33,6 +33,7 @@ draft: false
 - [The Bride of Christ](../../israel-and-church/bride-of-christ.md) — 2:6
 - [The Lord's Prayer: What Jesus Taught Us About How to Pray](../../christian-life/lords-prayer.md) — 2:13-14
 - [The Restrainer](../../last-things/the-restrainer.md) — 2:14
+- [The Unforgiving Servant: A Debt No Servant Could Pay](../../salvation/the-unforgiving-servant.md) — 2:13-14
 - [The Zadok Calendar](../../feasts/zadok-calendar.md) — 2:16-17
 - [Those Called Gods: Judges, Angels and the Powers Over the Nations](../../spiritual-beings/those-called-gods.md) — 2:15
 - [True Worship](../../christian-life/true-worship.md) — 2:18

@@ -24,4 +24,5 @@ draft: false
 - [The Rapture of the Church](../../last-things/rapture.md) — 17:15
 - [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 17:24
 - [Through a Glass, Darkly](../../christian-life/through-a-glass-darkly.md) — 17:24
+- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 17:4
 <!-- commentary-index:auto-end -->

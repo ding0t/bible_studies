@@ -24,6 +24,6 @@ draft: false
 - [The New Jerusalem](../../last-things/new-jerusalem.md) — 11:2
 - [The Wife of the Lamb](../../israel-and-church/wife-of-the-lamb.md) — 11:2
 - [Through a Glass, Darkly](../../christian-life/through-a-glass-darkly.md) — 11:3
-- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 11:2
+- [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 11:32-33
 - [Why We Need Saving](../../sin/why-we-need-saving.md) — 11:3
 <!-- commentary-index:auto-end -->

@@ -26,6 +26,7 @@ draft: false
 - [The Lampstand](../../jesus/the-heavenly-pattern/lampstand.md) — 5:14-16
 - [The Restrainer](../../last-things/the-restrainer.md) — 5:13-14
 - [The Scribe Trained for the Kingdom](../../scripture/scribe-trained-for-the-kingdom.md) — 5:17-20
+- [The Unforgiving Servant: A Debt No Servant Could Pay](../../salvation/the-unforgiving-servant.md) — 5:25-26
 - [The Woman at the Well](../../jesus/woman-at-well.md) — 5:35
 - [Those Who Sigh and Groan: A Heart After God's Own](../../christian-life/those-who-sigh-and-groan.md) — 5:4
 - [Through a Glass, Darkly](../../christian-life/through-a-glass-darkly.md) — 5:8
