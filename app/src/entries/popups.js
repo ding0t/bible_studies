@@ -26,6 +26,7 @@ import {
   resolveRelative,
 } from '../utils/scriptureRefs.js';
 import { canSpeak, speak } from '../utils/speech.js';
+import { sendVisit } from '../utils/visits.js';
 
 const SITE = new URL('../../', import.meta.url);
 const DATA = new URL('assets/popups/', SITE);
@@ -1092,3 +1093,6 @@ function init() {
 
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
 else init();
+
+// Here because this is the one script every page loads.
+sendVisit();

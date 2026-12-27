@@ -1,21 +1,26 @@
 {
   "name": "the-way",
   "compatibility_date": "2026-09-05",
-  // The Worker runs only for /mcp, the public connector (app/src/entries/worker.js, bundled by
-  // `npm run build:tools`); every other request is served from the static assets directly,
-  // without invoking it.
+  // The Worker runs only for /mcp, the public connector, and /visit, the page-view counter
+  // (app/src/entries/worker.js, bundled by `npm run build:tools`); every other request is served from
+  // the static assets directly, without invoking it.
   "main": "app/dist/worker.js",
   // Workers Logs: the connector's one line per tool call (server.js). Static assets never invoke
-  // the Worker, so this records /mcp traffic only. Traces need their own flag; at this traffic
-  // every request is cheap to keep, and a trace shows which ASSETS fetches a slow call waited on.
+  // the Worker, so this records /mcp and /visit traffic only. Invocation logs are off because they
+  // would keep the IP address of a youth-page reader, which visits.js leaves out. Traces need their
+  // own flag; at this traffic every request is cheap to keep, and a trace shows which ASSETS fetches
+  // a slow call waited on.
   "observability": {
     "enabled": true,
+    "logs": { "enabled": true, "invocation_logs": false },
     "traces": { "enabled": true, "head_sampling_rate": 1 }
   },
+  // One row per page view (app/src/utils/visits.js).
+  "analytics_engine_datasets": [{ "binding": "VISITS", "dataset": "the_way_visits" }],
   "assets": {
     "directory": "./site",
     "binding": "ASSETS",
-    "run_worker_first": ["/mcp", "/mcp/"],
+    "run_worker_first": ["/mcp", "/mcp/", "/visit"],
     "not_found_handling": "404-page",
     "html_handling": "auto-trailing-slash"
   }

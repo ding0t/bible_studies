@@ -11,6 +11,26 @@ uvx --with mkdocs-material --with mkdocs-awesome-pages-plugin --with mkdocs-git-
 
 Hot-reload dev server at http://localhost:8000/. `docs_dir` is `docs/content` (see `mkdocs.yml`).
 
+**Who is reading** (`app/src/utils/visits.js` -> `/visit` on the Worker -> Analytics Engine dataset
+`the_way_visits`, kept three months). Cloudflare's own dashboard counts crawlers as visitors and
+samples the rest, so ask this instead. Open `https://the-way.lewy.au/?me=1` once in each of your own
+browsers to mark it as yours; Safari forgets the mark after seven days of use without a visit.
+
+```sql
+-- POST to /accounts/<account>/analytics_engine/sql (the Cloudflare MCP server's `execute` does it).
+-- blob1 path, blob3 country, blob4 device, blob5 referrer, blob7 daily code, blob8 owner/new/returning,
+-- blob9 IP address.
+-- The code changes daily, so count readers per day; adding days together counts people twice.
+SELECT toStartOfInterval(timestamp, INTERVAL '1' DAY) AS day, blob8 AS reader,
+       count(DISTINCT blob7) AS readers, sum(_sample_interval) AS views
+FROM the_way_visits
+WHERE timestamp > NOW() - INTERVAL '30' DAY
+GROUP BY day, reader ORDER BY day DESC
+```
+
+blob9 joins days together: one IP address is a household, or many strangers on a mobile network, and
+it changes. A blank code (and IP) is a youth page, a browser sending Global Privacy Control, or one that blocks storage.
+
 **Interactive tools** (`app/` — React components bundled into the mkdocs site, separate npm project):
 
 ```bash
