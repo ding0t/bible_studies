@@ -5,7 +5,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { CHRONOLOGY } from './chronology.js';
-import { THREADS, heightAt, journeyPaths, journeyStops } from './lastDays.js';
+import { PRINT, THREADS, heightAt, journeyPaths, journeyStops, printLists, wrapText } from './lastDays.js';
 
 const future = CHRONOLOGY.future_sequence;
 const stops = journeyStops(future);
@@ -50,4 +50,17 @@ test('every step that names a picture has one drawn', () => {
     if (event.picture) assert.ok(sprites.includes(`id="v-${event.picture}"`), event.picture);
   const bare = stops.filter(({ event }) => !sprites.includes(`id="v-${event.picture ?? event.id}"`)).map((s) => s.event.id);
   assert.deepEqual(bare, ['days_1290', 'days_1335'], 'Daniel does not say what the extra days hold, so nothing is drawn');
+});
+
+test('the printed sheet names every step inside its own band', () => {
+  const lists = printLists(stops, future.scenes);
+  assert.deepEqual(lists.flat().map((i) => i.number), stops.map((_, i) => i + 1));
+  for (const item of lists.flat())
+    assert.ok(item.bottom <= PRINT.listEnd, `${item.event.id} ends at ${item.bottom.toFixed(1)} mm`);
+  const rowH = (PRINT.threadsEnd - PRINT.threads) / THREADS.length;
+  for (const s of future.scenes)
+    for (const t of THREADS) {
+      const lines = wrapText(s.threads[t.id].text, PRINT.col - 1.5, PRINT.text).length;
+      assert.ok(5.2 + (lines - 1) * PRINT.textLead < rowH, `${s.id} ${t.id}: ${lines} lines`);
+    }
 });

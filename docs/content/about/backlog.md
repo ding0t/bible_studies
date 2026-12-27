@@ -5,7 +5,7 @@ description: "A public working list of study topics and research items still to 
 tags: ["backlog", "planning", "research", "development"]
 draft: false
 date_created: 2026-08-25
-date_modified: 2026-12-26
+date_modified: 2026-12-27
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -814,17 +814,14 @@ the Olivet Discourse, published 2026-09-28) places it in two paragraphs ("Where 
 two; it has no `primary_passage`, no thesis and 1,280 words. The timeline already holds the future
 in order on an undated axis (`future_sequence` in `docs/data/chronology.json`).
 
-- **A printable future sheet:** let the timeline's Chart view print the undated sequence as its own
-  A4 sheet: the rapture, Daniel's seventieth week by halves, the return, Daniel 12's 1,290 and 1,335
-  days, the thousand years, the release and the great white throne, the new creation. Lengths from
-  Scripture, no calendar years.
+- **A printable future sheet:** done 2026-12-27. The timeline's Chart view prints
+  [the last days in order](/timeline/#last-days&view=chart) on one A4 sheet, with the lengths
+  Scripture gives and no calendar years.
 - **Bring Charting End Times up to a study:** a thesis, a primary passage (Daniel 9:24-27 with
   Revelation 20), Key Takeaways, and links into the Tribulation, Rapture and 5.10 studies, keeping the
   Larkin plates as its illustrations.
-- **Check:** the timeline lists "Millennial reign begins" at AD 2042 / AM 6000, and its note gives no
-  caveat; the "Year 6000" event beside it says this is a consequence of the chronology and no date
-  for the return (Mark 13:32). The author decides whether the reign's start carries the same caveat
-  or is shown only on the undated axis.
+- **The AD 2042 caveat:** done 2026-12-27. "Millennial reign begins" now says, as "Year 6000" does,
+  that the year is where the arithmetic lands and no date for the return (Mark 13:32).
 
 ### 5.12 The creation week: drawn and taught
 

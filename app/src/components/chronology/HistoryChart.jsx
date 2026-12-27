@@ -938,7 +938,7 @@ function Arrow({ x, y, out, mono }) {
 }
 
 // A sheet as a standalone SVG file, with the pictures it uses carried inside it.
-function downloadSvg(node, sprite, name) {
+export function downloadSvg(node, sprite, name) {
   if (!node) return;
   const clone = node.cloneNode(true);
   clone.setAttribute('xmlns', 'http://www.w3.org/2000/svg');

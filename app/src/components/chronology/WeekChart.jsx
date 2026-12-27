@@ -294,7 +294,7 @@ export default function WeekChart({ period }) {
   const cert = selected && (CERTAINTY_META[selected.certainty]?.label ?? '');
 
   return (
-    <div>
+    <div className="hc-root">
       <div dangerouslySetInnerHTML={{ __html: sprite }} />
       <div className="hc-controls" style={{ ...card, display: 'flex', gap: '0.5rem', flexWrap: 'wrap', alignItems: 'center' }}>
         <button style={chip(!mono, '#b45309')} onClick={() => setMono(false)}>Colour</button>

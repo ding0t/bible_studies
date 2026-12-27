@@ -23,7 +23,7 @@ const stops = journeyStops(CHRONOLOGY.future_sequence);
 const paths = journeyPaths(stops);
 const W = COL * scenes.length;
 
-export default function LastDays({ initialEvent, initialFollow, onHashParts, onOpenPeriod }) {
+export default function LastDays({ initialEvent, initialFollow, onHashParts, onOpenPeriod, onOpenSheet }) {
   const [step, setStep] = useState(() =>
     Math.max(0, stops.findIndex((s) => s.event.id === initialEvent))
   );
@@ -130,6 +130,9 @@ export default function LastDays({ initialEvent, initialFollow, onHashParts, onO
         </button>
         <button type="button" style={chip(false, '#64748b')} onClick={copyLink}>
           {copied ? 'Link copied' : 'Copy link'}
+        </button>
+        <button type="button" style={chip(false, '#64748b')} onClick={() => onOpenSheet(event.id, follow)}>
+          Print sheet
         </button>
         <span className="ld-count">
           {step + 1} of {stops.length}

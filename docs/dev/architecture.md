@@ -37,7 +37,10 @@ short. `AGENTS.md` keeps the rules that break things if forgotten.
   `LastDays.jsx`). An event with an `at` sits on the measured axis; one without has only a place in
   the order. `scenes` lists the seven stages and the events each holds, and `chronology.test.js`
   checks that every `study_ref`, `also` link and thread link opens a published page at a real
-  heading, so renaming a heading a stage points to fails the tests. Pictures come from
+  heading, so renaming a heading a stage points to fails the tests. `LastDaysSheet.jsx`
+  (`#last-days&view=chart`) prints the same stages on one A4 sheet; its bands are `PRINT` in
+  `lastDays.js`, and `lastDays.test.js` fails when a label or a thread's text outgrows its band. A
+  printable view needs `hc-root` on its outer element, or the site's menus print with it. Pictures come from
   `utils/lib/last_days_art.py` and `docs/data/chart-vignettes.toml`.
 - **The site is served from `the-way.lewy.au` at its root** — a Cloudflare Workers Custom Domain,
   not `github.io/bible_studies` (stale and orphaned since the September 2026 migration; no longer

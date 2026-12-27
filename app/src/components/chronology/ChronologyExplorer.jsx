@@ -29,6 +29,7 @@ import PersonPanel from './PersonPanel';
 import DetailPanel from './DetailPanel';
 import FutureSequence from './FutureSequence';
 import LastDays from './LastDays';
+import LastDaysSheet from './LastDaysSheet';
 import DatedSequence from './DatedSequence';
 import PassionChart from './PassionChart';
 import WeekChart from './WeekChart';
@@ -73,7 +74,7 @@ function writeHash({ period, person, view, fallbackView, chartOptions, journey }
   if (view && view !== fallbackView) parts.push(`view=${view}`);
   if (person) parts.push(`person=${person}`);
   if (view === 'chart' && chartOptions) parts.push(...chartOptions);
-  if (view === 'timeline' && period === 'last-days') parts.push(...journey);
+  if (view !== 'family' && period === 'last-days') parts.push(...journey);
   const hash = parts.length ? `#${parts.join('&')}` : ' ';
   window.history.replaceState(null, '', hash === ' ' ? window.location.pathname : hash);
 }
@@ -118,6 +119,7 @@ function Explorer({
   );
   const [chartOptions, setChartOptions] = useState([]);
   const [journey, setJourney] = useState([]);
+  const [place, setPlace] = useState(() => ({ event: fromHash.event, follow: fromHash.follow }));
   const [personId, setPersonId] = useState(() => initialPerson ?? fromHash.person ?? null);
   const [custom, setCustom] = useState(null);
   const [fromText, setFromText] = useState('');
@@ -381,6 +383,15 @@ function Explorer({
               <PassionChart period={period} />
             ) : isFuture && periodId === 'week70' ? (
               <WeekChart period={period} />
+            ) : isFuture && periodId === 'last-days' ? (
+              <LastDaysSheet
+                initialFollow={place.follow}
+                onHashParts={setJourney}
+                onOpenStep={(event, follow) => {
+                  setPlace({ event, follow });
+                  setView('timeline');
+                }}
+              />
             ) : isFuture ? (
               <div className="hc-controls" style={card}>
                 <p style={{ margin: '0 0 0.6rem' }}>
@@ -433,10 +444,14 @@ function Explorer({
             />
           ) : isFuture && periodId === 'last-days' ? (
             <LastDays
-              initialEvent={fromHash.event}
-              initialFollow={fromHash.follow}
+              initialEvent={place.event}
+              initialFollow={place.follow}
               onHashParts={setJourney}
               onOpenPeriod={choosePeriod}
+              onOpenSheet={(event, follow) => {
+                setPlace({ event, follow });
+                setView('chart');
+              }}
             />
           ) : isFuture ? (
             <FutureSequence

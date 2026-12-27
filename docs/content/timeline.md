@@ -74,6 +74,10 @@ Israel, the nations and the dragon. Follow one to read its whole story in a row.
 [from betrothed to home](/timeline/#last-days&follow=church). **Copy link** shares the step you are
 on, so a group can open the same one.
 
+**Print sheet** puts the whole order on [one A4 page](/timeline/#last-days&view=chart): the seven
+stages, every event numbered on the map with its verse, and what is happening to each of the four.
+Highlight one story to print it by itself against the rest, or select an event to open its step.
+
 Two further periods, [Daniel's seventieth week](/timeline/#week70) and [the
 millennium](/timeline/#millennium), draw the same events to scale on an undated axis. Scripture
 gives their lengths and their order, and keeps their start hidden (Mark 13:32).
