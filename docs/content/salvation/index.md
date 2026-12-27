@@ -89,6 +89,14 @@ Grace, redemption, assurance, and what happens at death.
 
     [:octicons-arrow-right-24: Read](saved-as-through-fire.md)
 
+-   __The Labourers in the Vineyard: Is Your Eye Evil Because I Am Good?__
+
+    ---
+
+    Matthew 20:1-16: a master pays the last workers as much as the first, and the first complain. Read as Jesus' answer to Peter's 'What then will we have?', with the law of wages, the evil eye of Deuteronomy 15, what the denarius is, and the cross that follows: God wrongs no one and gives to the last what no one could earn, because He is good.
+
+    [:octicons-arrow-right-24: Read](the-labourers-in-the-vineyard.md)
+
 -   __The Treasure and the Pearl: Who Pays the Price?__
 
     ---

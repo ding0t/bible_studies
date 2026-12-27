@@ -17,6 +17,7 @@ draft: false
 - [Simon the Zealot](../../biblical-figures/simon-the-zealot.md) — 22:15-22
 - [The Bright Morning Star: How Scripture Uses 'Star'](../../jesus/the-bright-morning-star.md) — 22:41-45
 - [The Donkey and Her Prophet: How God Turned a Hired Curse into a Star](../../biblical-figures/the-donkey-and-her-prophet.md) — 22:42-45
+- [The Labourers in the Vineyard: Is Your Eye Evil Because I Am Good?](../../salvation/the-labourers-in-the-vineyard.md) — 22:12
 - [The Names of Jesus](../../jesus/names-of-jesus.md) — 22:41-46
 - [The Nephilim: Sons of God and the Giants of Genesis](../../spiritual-beings/nephilim.md) — 22:30
 - [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 22:1-10

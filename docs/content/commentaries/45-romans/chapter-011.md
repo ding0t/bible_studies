@@ -30,6 +30,7 @@ draft: false
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 11:6
 - [The Kinsman Redeemer: Boaz, Ruth, and the Right to Buy Back](../../jesus/kinsman-redeemer.md) — 11:26
 - [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 11:29
+- [The Labourers in the Vineyard: Is Your Eye Evil Because I Am Good?](../../salvation/the-labourers-in-the-vineyard.md) — 11:29
 - [The Tribulation: Daniel's Seventieth Week, Year by Year](../../last-things/tribulation.md) — 11:25-26
 - [The Unforgiving Servant: A Debt No Servant Could Pay](../../salvation/the-unforgiving-servant.md) — 11:29
 - [The Way](../../jesus/the-way.md) — 11:33

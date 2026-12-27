@@ -1,0 +1,131 @@
+# One-minute comic for docs/content/salvation/the-labourers-in-the-vineyard.md.
+# Drawn by: python3 utils/build_comics.py the-labourers-in-the-vineyard
+# ESV wording verified against study-notes.db (esv-study-bible), 2026-12-27.
+#
+# Peter's question and Jesus' saying (Matthew 19:27, 30) open it, because the parable is the answer
+# (20:1, "For"). Then the parable in four beats: the marketplace at the eleventh hour (20:6-7), the
+# last worker paid (20:8-9), the grumble (20:11-12) and the master's reply (20:13, 15). The coin is
+# the denarius of 20:2, drawn larger than life so it can be seen. The early workers sweat for "the
+# scorching heat" (20:12). The vines stand for "his vineyard" (20:1); 20:8 names no place of payment.
+# The last panel crosses to 20:28, in the scene after the passion prediction of 20:17-19, over empty crosses.
+# The master is a figure in Jesus' story, generic and faceless. Matthew counts neither the first
+# workers nor the last, so the numbers drawn are a choice.
+
+title = "The Labourers in the Vineyard"
+subtitle = "“What then will we have?”"
+layout = [[290, 1], [310, 1, 1], [310, 1, 1], [300, 1]]
+phone = true
+share = { panel = 5 }
+phone_layout = [[400, 1], [340, 1], [320, 1], [350, 1], [350, 1], [300, 1]]
+note = "The master is a figure in Jesus' story. Matthew does not say how many workers there were; the numbers drawn, and their dress, are a choice."
+point = "God wrongs no one, and gives to the last what no one could earn, because He is good. Receive His grace gladly, and be glad when He gives it to someone else (Matthew 20:13-15)."
+
+[[panel]]
+ref = "Matthew 19:27-30"
+scene = "hills"
+sky = "day"
+shows = "Peter, with two disciples behind him, asks Jesus a question, and Jesus answers"
+cast = [
+  { who = "peter", x = 0.22, face = "right", pose = "open", tag = "Peter" },
+  { who = "disciple", id = "twelve", name = "the disciples", n = 2, x = 0.05, x2 = 0.11, face = "right", s = 0.85 },
+  { who = "jesus", x = 0.78, face = "left", pose = "open" },
+]
+say = [
+  { by = "peter", text = "See, we have left everything and followed you. *What then will we have?*", source = "esv", at = [0.32, 0.10], w = 220 },
+  { by = "jesus", text = "many who are first will be last, and *the last first*.", source = "esv", at = [0.70, 0.30], w = 180 },
+]
+[panel.phone]
+cast = [
+  { x = 0.30, s = 0.72 },
+  { x = 0.07, x2 = 0.15, s = 0.62 },
+  { x = 0.78, s = 0.72 },
+]
+say = [
+  { at = [0.44, 0.04], w = 290 },
+  { at = [0.60, 0.29], w = 220 },
+]
+
+[[panel]]
+ref = "Matthew 20:6-7"
+scene = "street"
+sky = "day"
+caption = "Jesus' story: one hour before evening."
+caption_w = 240
+shows = "the master of the vineyard speaks to two men still standing in the marketplace"
+cast = [
+  { who = "master", id = "master", x = 0.24, face = "right", pose = "open", s = 0.82, tag = "Master" },
+  { who = "man", id = "last", name = "the last workers", n = 2, x = 0.68, x2 = 0.84, face = "left", pose = "stand", tone = 1, s = 0.82 },
+]
+say = [
+  { by = "master", text = "Why do you stand here idle all day?", source = "esv", at = [0.27, 0.20], w = 160 },
+  { by = "last", text = "Because *no one has hired us*.", source = "esv", at = [0.75, 0.24], w = 140 },
+]
+
+[[panel]]
+ref = "Matthew 20:8-9"
+scene = "hills"
+sky = "dusk"
+caption = "Evening. The last are paid first."
+caption_w = 240
+shows = "a worker hired at the eleventh hour is given a silver denarius beside the vines"
+props = [
+  { what = "vine", x = 0.88, s = 0.85 },
+]
+cast = [
+  { who = "master", id = "master", x = 0.30, face = "right", pose = "offer", holds = "coin", s = 0.82 },
+  { who = "man", id = "last", name = "the last worker", x = 0.60, face = "left", pose = "open", tone = 1, s = 0.82 },
+]
+say = [
+  { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "each of them received *a denarius*.", source = "esv", at = [0.5, 0.20], w = 200 },
+]
+
+[[panel]]
+ref = "Matthew 20:10-12"
+scene = "hills"
+sky = "dusk"
+caption = "The first expected more."
+caption_w = 190
+shows = "two workers who have sweated all day complain to the master, one holding up his denarius"
+props = [
+  { what = "vine", x = 0.93, s = 0.75 },
+]
+cast = [
+  { who = "man", id = "first", name = "the first workers", n = 2, x = 0.14, x2 = 0.32, face = "right", pose = "offer", holds = "coin", tone = 3, s = 0.82, marks = ["sweat"] },
+  { who = "master", id = "master", x = 0.62, face = "left", pose = "stand", s = 0.82 },
+]
+say = [
+  { by = "first", text = "you have made them *equal to us* who have borne the burden of the day and the scorching heat.", source = "esv", at = [0.50, 0.18], w = 250 },
+]
+
+[[panel]]
+ref = "Matthew 20:13-15"
+scene = "hills"
+sky = "dusk"
+aside = "In the Greek: “is your eye evil because I am good?”"
+shows = "the master answers one of the first workers, his hand open"
+cast = [
+  { who = "master", id = "master", x = 0.70, face = "left", pose = "open", s = 0.82 },
+  { who = "man", id = "first", name = "the first worker", x = 0.24, face = "right", pose = "fold", tone = 3, s = 0.82 },
+]
+say = [
+  { by = "master", text = "Friend, I am doing you *no wrong*.", source = "esv", at = [0.25, 0.24], w = 140 },
+  { by = "master", text = "do you begrudge *my generosity*?", source = "esv", at = [0.76, 0.24], w = 140 },
+]
+
+[[panel]]
+ref = "Matthew 20:28"
+scene = "hills"
+sky = "storm"
+caption = "He was first, and He took the last place."
+caption_w = 260
+shows = "three empty crosses on a hill under a dark sky"
+props = [
+  { what = "crosses", x = 0.5, s = 0.75 },
+]
+say = [
+  { by = "jesus", name = "Jesus", from = [0.5, -0.1], style = "text", text = "the Son of Man came not to be served but to serve, and to *give his life as a ransom for many*.", source = "esv", at = [0.78, 0.20], w = 230 },
+]
+[panel.phone]
+say = [
+  { at = [0.50, 0.18], w = 290 },
+]

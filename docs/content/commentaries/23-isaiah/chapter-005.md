@@ -13,5 +13,6 @@ draft: false
 ## Studies referencing this chapter
 
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 5:23
+- [The Labourers in the Vineyard: Is Your Eye Evil Because I Am Good?](../../salvation/the-labourers-in-the-vineyard.md) — 5:1-7
 - [Why We Need Saving](../../sin/why-we-need-saving.md) — 5:20
 <!-- commentary-index:auto-end -->

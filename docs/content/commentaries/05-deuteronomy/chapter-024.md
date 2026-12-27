@@ -12,5 +12,6 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [The Labourers in the Vineyard: Is Your Eye Evil Because I Am Good?](../../salvation/the-labourers-in-the-vineyard.md) — 24:14-15
 - [Verses Often Misquoted](../../scripture/verses-often-misquoted.md) — 24:16
 <!-- commentary-index:auto-end -->

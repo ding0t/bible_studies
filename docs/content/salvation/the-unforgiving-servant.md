@@ -201,7 +201,7 @@ The servant owed μυρίων ταλάντων (*myriōn talantōn*, G3463, G500
 μύριοι is the largest number word in Greek, the word behind "myriad". The fellow servant owed ἑκατὸν
 δηνάρια (*hekaton dēnaria*, G1220), "a hundred denarii".
 
-A denarius is a day's wage. The vineyard owner hired his labourers "for a denarius a day" (Matthew
+A denarius is a day's wage ([The Labourers in the Vineyard](the-labourers-in-the-vineyard.md)). The vineyard owner hired his labourers "for a denarius a day" (Matthew
 20:2, ESV).
 
 The talent was ordinarily a weight of silver, reckoned in denarii. Sextus Pompeius Festus, a Latin scholar

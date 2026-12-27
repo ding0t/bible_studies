@@ -204,7 +204,7 @@ have?" (Matthew 5:46, ESV); Luke records the question with *charis*. Love that r
 exchange. "The ungrateful" is ἀχαρίστους (*acharistous*, G884), the people with no *charis* to give
 back. God is kind to them.
 
-That is the shape of grace: favour given to people who have not earned it and cannot repay it.
+That is the shape of grace: favour given to people who have not earned it and cannot repay it. Jesus told a whole parable about people who resented it ([The Labourers in the Vineyard](the-labourers-in-the-vineyard.md)).
 
 ### Grace and mercy
 

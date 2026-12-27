@@ -18,7 +18,7 @@ series:
       why: "Matthew 13:52: the parable that closes the chapter, a disciple made a scribe and stocked with treasure new and old."
     - study: salvation/the-unforgiving-servant.md
       why: "Matthew 18:23-35: a debt no servant could pay, cancelled, and the forgiveness it demands."
-    - planned: "The Labourers in the Vineyard"
+    - study: salvation/the-labourers-in-the-vineyard.md
       why: "Matthew 20:1-16: the master's generosity, and the last who are first."
     - planned: "The Wedding Feast for the King's Son"
       why: "Matthew 22:1-14: servants sent twice, the invitation thrown wide, and the wedding garment."

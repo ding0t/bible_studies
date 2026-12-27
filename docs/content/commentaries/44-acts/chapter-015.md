@@ -21,6 +21,7 @@ draft: false
 - [Simon Peter](../../biblical-figures/peter.md) — 15:7-11
 - [Sin and Sexual Immorality](../../sin/sexual-immorality.md) — 15:20
 - [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 15:14-17
+- [The Labourers in the Vineyard: Is Your Eye Evil Because I Am Good?](../../salvation/the-labourers-in-the-vineyard.md) — 15:7-11
 - [The Thousand Years: What the Saints Do When Christ Reigns](../../last-things/the-thousand-years.md) — 15:14
 - [Walking in His Will](../../christian-life/walking-in-his-will.md) — 15:28
 - [When Love Grows Cold: The Falling Away and the Remnant](../../christian-life/when-love-grows-cold.md) — 15:37-39

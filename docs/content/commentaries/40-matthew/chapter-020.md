@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [The Labourers in the Vineyard: Is Your Eye Evil Because I Am Good?](../../salvation/the-labourers-in-the-vineyard.md) — 20:1-16 (primary passage)
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 20:19
 - [Hurt by the Church: Wolves, Weeds and the Good Shepherd](../../christian-life/hurt-by-the-church.md) — 20:25-28
 - [James son of Zebedee](../../biblical-figures/james-son-of-zebedee.md) — 20:20-23

@@ -35,6 +35,7 @@ draft: false
 - [The Appointed Times](../../feasts/feasts.md) — 15:20-23
 - [The Bright Morning Star: How Scripture Uses 'Star'](../../jesus/the-bright-morning-star.md) — 15:41-42
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 15:10
+- [The Labourers in the Vineyard: Is Your Eye Evil Because I Am Good?](../../salvation/the-labourers-in-the-vineyard.md) — 15:8-10
 - [The Names of Jesus](../../jesus/names-of-jesus.md) — 15:45
 - [The Rapture of the Church](../../last-things/rapture.md) — 15:51-53
 - [The Thousand Years: What the Saints Do When Christ Reigns](../../last-things/the-thousand-years.md) — 15:23-25

@@ -20,5 +20,6 @@ draft: false
 - [Repentance](../../salvation/repentance.md) — 4:5
 - [The Bright Morning Star: How Scripture Uses 'Star'](../../jesus/the-bright-morning-star.md) — 4:16-18
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 4:4-5
+- [The Labourers in the Vineyard: Is Your Eye Evil Because I Am Good?](../../salvation/the-labourers-in-the-vineyard.md) — 4:4-5
 - [Why We Need Saving](../../sin/why-we-need-saving.md) — 4:6-8
 <!-- commentary-index:auto-end -->

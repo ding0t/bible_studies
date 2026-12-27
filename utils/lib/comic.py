@@ -112,6 +112,11 @@ CAST = {
                  beard="full", circlet=True, belt=GOLD),
     "robed": dict(name="a believer in a white robe", robes=["#fdfbf5", "#f9f6ee"], edge="#a99f88",
                   mantle="stole", mantle_fill="#f4ecd6", hair="short", beard=True),
+    # The master of a house in Jesus' parable of the vineyard (Matthew 20:1), generic. Matthew gives no
+    # detail of his dress: a brick tunic, a cream stole and a dark beard are a fixed choice, kept apart
+    # from the workers' head cloths, the king's circlet and every reserved tunic colour.
+    "master": dict(name="the master", robes=["#a4583a"], mantle="stole", mantle_fill="#efe3c4", hair="short",
+                   beard="full", belt="#4a3a28"),
     # The father and the younger son of Luke 15:11-32, people in a story Jesus told, so generic. Luke
     # gives no detail of the father's dress: a wheat-gold tunic, a dark stole, grey hair and a full beard
     # are a fixed choice. The son is ragged and barefoot in the far country, because his father calls for
@@ -348,6 +353,10 @@ def _prop(kind, hand):
         # A ram's-horn trumpet raised to the lips (Ezekiel 33:3).
         return (f'<path d="M{hx - 2} {hy} Q{hx - 6} {hy - 16} {hx - 14} {hy - 22} Q{hx + 4} {hy - 30} {hx + 14} {hy - 12} '
                 f'Q{hx + 8} {hy - 12} {hx + 4} {hy - 2} Z" fill="#d9c08a" stroke="#7a6326" stroke-width="1"/>')
+    if kind == "coin":
+        # One denarius (Matthew 20:2, 9), a small silver coin, drawn far larger than life so it reads.
+        return (f'<circle cx="{hx + 4}" cy="{hy - 6}" r="6" fill="#d9dbe0" stroke="#6d7078" stroke-width="1.2"/>'
+                f'<circle cx="{hx + 4}" cy="{hy - 6}" r="3.8" fill="none" stroke="#8d9199" stroke-width="0.8"/>')
     if kind == "pearl":
         # The "one pearl of great value" (Matthew 13:46), held up between finger and thumb: one white
         # pearl with a sheen and a soft glow, drawn large enough to read at panel size.

@@ -16,6 +16,7 @@ draft: false
 - [Saved as Through Fire](../../salvation/saved-as-through-fire.md) — 5:19-20
 - [The Day Is Near](../../last-things/day-is-near.md) — 5:7-11
 - [The Fig Tree and This Generation](../../last-things/fig-tree-and-this-generation.md) — 5:8-9
+- [The Labourers in the Vineyard: Is Your Eye Evil Because I Am Good?](../../salvation/the-labourers-in-the-vineyard.md) — 5:4
 - [The Two Witnesses](../../last-things/two-witnesses.md) — 5:17
 - [The Way](../../jesus/the-way.md) — 5:20
 - [When Love Grows Cold: The Falling Away and the Remnant](../../christian-life/when-love-grows-cold.md) — 5:19-20

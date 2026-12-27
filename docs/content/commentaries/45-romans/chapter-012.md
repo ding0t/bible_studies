@@ -21,5 +21,6 @@ draft: false
 - [Take Up Your Cross](../../christian-life/take-up-your-cross.md) — 12:3
 - [The End of the Age](../../last-things/end-of-the-age.md) — 12:2
 - [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 12:14
+- [The Labourers in the Vineyard: Is Your Eye Evil Because I Am Good?](../../salvation/the-labourers-in-the-vineyard.md) — 12:15
 - [True Worship](../../christian-life/true-worship.md) — 12:1
 <!-- commentary-index:auto-end -->

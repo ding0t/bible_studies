@@ -8,7 +8,7 @@ draft: false
 primary_passage: "Matthew 13:44-46"
 bible_references: ["Matthew 13:1-52", "Matthew 19:16-30", "Matthew 18:12-14", "Matthew 21:33-41", "Mark 12:6", "Matthew 22:1-10", "Matthew 23:37", "Matthew 20:28", "Matthew 6:19-21", "Matthew 6:33", "Matthew 7:7-8", "Matthew 4:18-22", "Matthew 9:9", "Proverbs 2:4-5", "Proverbs 4:7", "Jeremiah 41:8", "Exodus 15:16", "Psalm 74:2", "Exodus 19:5", "Romans 8:32", "1 Peter 1:18-19", "Acts 20:28", "1 Corinthians 6:19-20", "Revelation 5:9", "2 Corinthians 8:9", "Hebrews 12:2", "Isaiah 55:1", "Philippians 3:7-8", "John 17:24", "Romans 5:8", "Mark 10:21", "Luke 18:22", "John 17:5", "Philippians 2:5-11", "Psalm 135:4", "Romans 6:23", "Ephesians 2:8-9"]
 date_created: 2026-12-03
-date_modified: 2026-12-06
+date_modified: 2026-12-27
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -218,7 +218,7 @@ ESV).
 This shows that God offers Himself as the treasure, in plain words, face to face. Jesus named the
 cost and the reward in one sentence: everything you possess, and "treasure in heaven", and "come,
 follow me". The treasure and the following are one offer, because the treasure is Christ. He puts the
-same offer to you, and He tells you what it costs before you answer.
+same offer to you, and He tells you what it costs before you answer. The disciples were listening, and Peter's question about it brought the parable of [The Labourers in the Vineyard](the-labourers-in-the-vineyard.md).
 
 ### Seek and find are the disciple's verbs
 

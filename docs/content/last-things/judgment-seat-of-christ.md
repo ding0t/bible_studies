@@ -251,7 +251,7 @@ That leaves no ground for boasting at the judgment seat. Two verses after the co
 (1 Corinthians 4:7, ESV). Jesus taught His disciples to say, after doing all they were commanded,
 "We are unworthy servants; we have only done what was our duty" (Luke 17:10, ESV). And when
 Revelation shows crowns in heaven, the elders "cast their crowns before the throne, saying, 'Worthy
-are you, our Lord and God'" (Revelation 4:10-11, ESV).
+are you, our Lord and God'" (Revelation 4:10-11, ESV). Peter once asked what he would have for leaving everything, and Jesus answered with a promise and a story: [The Labourers in the Vineyard](../salvation/the-labourers-in-the-vineyard.md).
 
 This shows that God rewards what His grace produced. He crowns His own work in you and lets you hold
 the crown long enough to give it back to Him.

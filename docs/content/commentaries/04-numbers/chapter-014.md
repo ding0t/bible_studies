@@ -17,6 +17,7 @@ draft: false
 - [Biblical Numerology](../../scripture/numerology.md) — 14:33-34
 - [Pride](../../sin/pride.md) — 14:1-4
 - [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 14:27
+- [The Labourers in the Vineyard: Is Your Eye Evil Because I Am Good?](../../salvation/the-labourers-in-the-vineyard.md) — 14:26-30
 - [The Names of God](../../god/names-of-god.md) — 14:17-19
 - [The Nephilim: Sons of God and the Giants of Genesis](../../spiritual-beings/nephilim.md) — 14:36-37
 - [Verses Often Misquoted](../../scripture/verses-often-misquoted.md) — 14:31-33

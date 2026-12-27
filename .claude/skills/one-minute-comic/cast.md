@@ -57,6 +57,7 @@ The roles anyone may fill, varied by `tone` so a crowd is not clones:
 | `egyptian` | An Egyptian woman of rank: pleated white linen, a black shoulder-length wig, a gold broad collar, bare-headed. Drawn for Potiphar's wife, whom Scripture leaves unnamed; the dress is period background, so the comic's `note` says so. `holds = "garment"` for Joseph's garment (Genesis 39:12) |
 | `king` | A king in one of Jesus' parables (Matthew 18:23; 22:2): a gold circlet over short hair and a full beard, a slate-indigo robe and a purple stole (kings' purple, Judges 8:26). Generic and unnamed; the parables give no dress, so it is a fixed choice. Seat him with the `seat` prop, `stance = "sit"`, `dy = -0.14 * s` |
 | `father` | The father of Luke 15:11-32, a man in a story Jesus told: wheat-gold tunic, dark stole, grey hair and full beard, all a fixed choice since Luke gives no detail. Blank-faced like everyone |
+| `master` | The master of a house in Jesus' vineyard parable (Matthew 20:1): a brick tunic, a cream stole, a full dark beard and no head cloth, so he reads apart from the workers. A fixed choice; Matthew gives no dress |
 | `lost_son`, `found_son` | The younger son, one young man in two states: ragged and barefoot in the far country, then in the best robe with a ring and shoes (Luke 15:22). Give `found_son` `tone = 4` so his skin matches |
 | `robed` | A white robe and pale stole, no head cloth: one clothed in the robe "made white in the blood of the Lamb" (Revelation 7:14). Brighter than the priest's linen, so it reads as a gift and not an office |
 
@@ -71,7 +72,7 @@ The roles anyone may fill, varied by `tone` so a crowd is not clones:
   `loaf`, `lamp`, `yoke`, `robe` (a white robe held out, folded over the hand), `crown` (a gold
   victor's wreath, the στέφανος), `palm` (a palm branch, Revelation 7:9), `shofar` (a ram's-horn
   trumpet, Ezekiel 33:3), `cup` (the golden cup, Revelation 17:4), `supper_cup` (plain clay, the
-  Last Supper's cup, Luke 22:20), `pearl` (one white pearl held up, Matthew 13:46), `garment` (a cloth hanging from the fist, Genesis 39:12), and
+  Last Supper's cup, Luke 22:20), `pearl` (one white pearl held up, Matthew 13:46), `coin` (one silver denarius, drawn larger than life, Matthew 20:2), `garment` (a cloth hanging from the fist, Genesis 39:12), and
   `load`, which goes on the back with the hand on its strap, for the heavy-laden (Matthew 11:28).
 - **`eye = "beam"`** puts the δοκός of Matthew 7:3-5 in the figure's eye, a roof timber jutting
   forward past the frame (`beam = 1.25` lengthens it, `0.8` shortens it); **`eye = "speck"`** draws

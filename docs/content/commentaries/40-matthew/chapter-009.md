@@ -18,6 +18,7 @@ draft: false
 - [Is Christ Divided?](../../christian-life/is-christ-divided.md) — 9:16
 - [Simon the Zealot](../../biblical-figures/simon-the-zealot.md) — 9:9
 - [The Bride of Christ](../../israel-and-church/bride-of-christ.md) — 9:15
+- [The Labourers in the Vineyard: Is Your Eye Evil Because I Am Good?](../../salvation/the-labourers-in-the-vineyard.md) — 9:36-38
 - [The Parables of the Olivet Discourse](../../last-things/olivet-discourse-parables.md) — 9:15
 - [The Scribe Trained for the Kingdom](../../scripture/scribe-trained-for-the-kingdom.md) — 9:16-17
 - [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 9:9
