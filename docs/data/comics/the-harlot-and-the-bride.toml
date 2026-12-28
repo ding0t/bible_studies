@@ -20,7 +20,10 @@
 
 title = "The Harlot and the Bride"
 subtitle = "Two women, two invitations, two ends"
-layout = [[280, 1, 1], [46, 1], [300, 1, 1], [300, 1, 1], [300, 1, 1]]
+layout = [[280, 1, 1], [46, 1], [300, 1, 1], [355, 1, 1], [300, 1, 1]]
+phone = true
+share = { panel = 9 }
+phone_layout = [[300, 1], [300, 1], [46, 1], [310, 1], [310, 1], [310, 1], [370, 1], [310, 1], [310, 1]]
 headers = ["The harlot", "The Bride"]
 note = "Both women are John’s pictures: the harlot a city (Revelation 17:18), the Bride God’s people. The beast she sits on is not drawn."
 point = "Two women call, and Scripture has already written how each one ends. Come out of Babylon, and answer the Bride’s “Come” (Revelation 18:4; 22:17)."
@@ -58,6 +61,9 @@ say = [
 kind = "thread"
 text = "Δεῦρο, δείξω σοι, “Come, I will show you”: the same words for both women"
 at = [0.25, 0.75]
+[panel.phone]
+text = "“Come, I will show you”: both times"
+at = [0.5]
 
 [[panel]]
 ref = "Revelation 17:3-4"
@@ -114,12 +120,12 @@ caption = "Her end: a wedding."
 caption_w = 160
 shows = "the risen Jesus in light beside the Bride in white, with three guests in white robes"
 cast = [
-  { who = "jesus", x = 0.14, face = "right", pose = "open", look = "radiant" },
-  { who = "bride", x = 0.34, face = "left", pose = "praise" },
-  { who = "robed", id = "guests", name = "the invited guests", n = 3, x = 0.62, x2 = 0.88, face = "left", pose = ["praise", "fold", "raise"], s = 0.85 },
+  { who = "jesus", x = 0.14, face = "right", pose = "open", look = "radiant", s = 0.85 },
+  { who = "bride", x = 0.36, face = "left", pose = "praise", s = 0.85 },
+  { who = "robed", id = "guests", name = "the invited guests", n = 3, x = 0.62, x2 = 0.88, face = "left", pose = ["praise", "fold", "raise"], s = 0.68 },
 ]
 say = [
-  { by = "angel", name = "the angel", from = [0.72, -0.2], style = "voice", text = "Blessed are those who are invited to the *marriage supper* of the Lamb.", source = "esv", at = [0.74, 0.12], w = 140 },
+  { by = "angel", name = "the angel", from = [0.72, -0.2], style = "voice", text = "Blessed are those who are invited to the *marriage supper* of the Lamb.", source = "esv", at = [0.70, 0.12], w = 180 },
 ]
 
 [[panel]]

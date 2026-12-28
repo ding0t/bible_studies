@@ -10,7 +10,10 @@
 
 title = "The bread before His face"
 subtitle = "Matthew 12 and 1 Samuel 21 in one minute"
-layout = "setting-exchange-evidence-verdict"
+layout = [[340, 1], [300, 1, 1], [270, 1], [290, 1]]
+phone = true
+share = { panel = 4 }
+phone_layout = [[410, 1], [300, 1], [300, 1], [420, 1], [350, 1]]
 point = "The bread set out before God's face fed a hungry man, and the One greater than the temple says God desires mercy, so you can come to Him in your need (Matthew 12:6-7)."
 
 [[panel]]
@@ -20,12 +23,22 @@ sky = "day"
 caption = "On a Sabbath Jesus went through the grainfields. His disciples were hungry and began to pluck heads of grain and eat."
 shows = "Jesus walks through a field with two disciples, who pluck grain; two authorities point at them"
 cast = [
-  { who = "jesus", x = 0.22, stance = "walk", pose = "stand" },
-  { who = "disciple", id = "dis", n = 2, x = 0.38, x2 = 0.50, pose = ["hold", "heart"] },
-  { who = "authority", id = "auth", n = 2, x = 0.74, x2 = 0.88, face = "left", pose = ["point", "fold"] },
+  { who = "jesus", x = 0.22, stance = "walk", pose = "stand", s = 0.9 },
+  { who = "disciple", id = "dis", n = 2, x = 0.38, x2 = 0.50, pose = ["hold", "heart"], s = 0.88 },
+  { who = "authority", id = "auth", n = 2, x = 0.74, x2 = 0.88, face = "left", pose = ["point", "fold"], s = 0.88 },
 ]
 say = [
-  { by = "auth", text = "Look, your disciples are doing what is not lawful to do on the Sabbath.", source = "esv", at = [0.78, 0.30], w = 230 },
+  { by = "auth", text = "Look, your disciples are doing what is not lawful to do on the Sabbath.", source = "esv", at = [0.80, 0.12], w = 230 },
+]
+[panel.phone]
+caption_w = 300
+cast = [
+  { x = 0.13, s = 0.68 },
+  { x = 0.32, x2 = 0.46, s = 0.62 },
+  { x = 0.74, x2 = 0.90, s = 0.64 },
+]
+say = [
+  { at = [0.56, 0.27], w = 270 },
 ]
 
 [[panel]]
@@ -67,6 +80,15 @@ cast = [
 say = [
   { by = "priest", text = "I have no common bread on hand, but there is *holy bread*.", source = "esv", at = [0.87, 0.44], w = 180 },
 ]
+[panel.phone]
+caption_w = 300
+cast = [
+  { x = 0.24, s = 0.74 },
+  { x = 0.66, s = 0.74 },
+]
+say = [
+  { at = [0.62, 0.28], w = 250 },
+]
 
 [[panel]]
 ref = "Matthew 12:6-8"
@@ -80,4 +102,13 @@ cast = [
 ]
 say = [
   { by = "jesus", text = "Something *greater than the temple* is here. I desire mercy, and not sacrifice.", source = "condensed", at = [0.50, 0.06], w = 300 },
+]
+[panel.phone]
+cast = [
+  { x = 0.36, s = 0.72 },
+  { x = 0.08, x2 = 0.20, s = 0.62 },
+  { x = 0.74, x2 = 0.90, s = 0.64 },
+]
+say = [
+  { at = [0.5, 0.05], w = 300 },
 ]

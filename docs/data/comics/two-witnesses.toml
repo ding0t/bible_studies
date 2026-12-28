@@ -12,7 +12,10 @@
 
 title = "Their Lord's Story"
 subtitle = "The two witnesses of Revelation 11 in one minute"
-layout = "echo"
+layout = [[305, 1, 2], [305, 1, 2], [290, 1, 2], [320, 1, 2]]
+phone = true
+share = { panel = 6 }
+phone_layout = [[310, 1], [330, 1], [270, 1], [320, 1], [290, 1], [310, 1], [310, 1], [350, 1]]
 headers = ["Their Lord", "His two witnesses"]
 first_column_past = true
 note = "Revelation records no words from the two witnesses or the crowd: fire and gifts stand where speech would."
@@ -25,11 +28,17 @@ sky = "day"
 flashback = true
 shows = "Jesus before Pilate"
 cast = [
-  { who = "pilate", x = 0.30, face = "right", pose = "fold", s = 0.85, tag = "Pilate" },
-  { who = "jesus", x = 0.72, face = "left", pose = "heart", s = 0.85 },
+  { who = "pilate", x = 0.30, face = "right", pose = "fold", s = 0.78, tag = "Pilate" },
+  { who = "jesus", x = 0.72, face = "left", pose = "heart", s = 0.78 },
 ]
 say = [
   { by = "jesus", text = "For this purpose I have come into the world— to bear witness to the truth.", source = "esv", at = [0.5, 0.05], w = 190 },
+]
+[panel.phone]
+caption = "Their Lord, before Pilate."
+caption_w = 220
+say = [
+  { at = [0.5, 0.16], w = 290 },
 ]
 
 [[panel]]
@@ -40,17 +49,20 @@ caption = "Jerusalem, trampled by the nations. Two prophets in sackcloth prophes
 caption_w = 330
 aside = "Revelation names neither of them."
 aside_w = 230
-shows = "in a Jerusalem street under a dark sky, two men in sackcloth face a soldier with a spear and a man raising a stone; fire pours from the prophets' mouths toward them"
+shows = "in a Jerusalem street under a dark sky, two men in sackcloth stand back to back between a soldier with a spear and a man raising a stone; fire pours from the prophets' mouths toward them"
 cast = [
-  { who = "witness", id = "w1", name = "the first witness", x = 0.14, face = "right", pose = "open" },
-  { who = "witness", id = "w2", name = "the second witness", x = 0.28, face = "right", pose = "point", tone = 1 },
-  { who = "soldier", id = "foe1", name = "a soldier", x = 0.74, face = "left", pose = "hold", holds = "spear" },
-  { who = "man", id = "foe2", name = "a man with a stone", x = 0.90, face = "left", pose = "raise", holds = "stone" },
+  { who = "witness", id = "w1", name = "the first witness", x = 0.42, face = "left", pose = "open", s = 0.8 },
+  { who = "witness", id = "w2", name = "the second witness", x = 0.55, face = "right", pose = "open", tone = 1, s = 0.8 },
+  { who = "soldier", id = "foe1", name = "a soldier", x = 0.10, face = "right", pose = "hold", holds = "spear", s = 0.8 },
+  { who = "man", id = "foe2", name = "a man with a stone", x = 0.89, face = "left", pose = "raise", holds = "stone", s = 0.8 },
 ]
 say = [
   { by = "w1", style = "fire", to = "foe1", text = "" },
   { by = "w2", style = "fire", to = "foe2", text = "" },
 ]
+[panel.phone]
+caption_w = 300
+props = []
 
 [[panel]]
 ref = "Revelation 11:8; Luke 23:33"
@@ -63,6 +75,9 @@ shows = "three crosses on a rise outside the city"
 props = [
   { what = "crosses", x = 0.5, s = 0.9 },
 ]
+[panel.phone]
+caption = "Their Lord, crucified at Jerusalem."
+caption_w = 290
 
 [[panel]]
 ref = "Revelation 11:7-10"
@@ -72,14 +87,16 @@ caption = "Their testimony finished, the beast kills them. The world leaves them
 caption_w = 340
 shows = "the two lie dead in the street; people from the nations stand over them holding presents"
 cast = [
-  { who = "witness", id = "w1", name = "the first witness", x = 0.16, face = "right", stance = "lie" },
-  { who = "witness", id = "w2", name = "the second witness", x = 0.36, face = "right", stance = "lie", tone = 1 },
-  { who = "man", id = "crowd", name = "the crowd", n = 3, x = 0.66, x2 = 0.94, face = "left", pose = ["hold", "praise", "hold"], holds = "gift" },
-  { who = "woman", id = "crowd_w", name = "the crowd", x = 0.56, face = "left", pose = "hold", holds = "gift", dy = -0.03, s = 0.95 },
+  { who = "witness", id = "w1", name = "the first witness", x = 0.16, face = "right", stance = "lie", s = 0.85 },
+  { who = "witness", id = "w2", name = "the second witness", x = 0.36, face = "right", stance = "lie", tone = 1, s = 0.85 },
+  { who = "man", id = "crowd", name = "the crowd", n = 3, x = 0.66, x2 = 0.94, face = "left", pose = ["hold", "praise", "hold"], holds = "gift", s = 0.72 },
+  { who = "woman", id = "crowd_w", name = "the crowd", x = 0.56, face = "left", pose = "hold", holds = "gift", dy = -0.03, s = 0.7 },
 ]
 say = [
-  { by = "crowd", text = "", picture = { what = "gift", n = 3, label = "presents" }, at = [0.80, 0.30], w = 100 },
+  { by = "crowd", text = "", picture = { what = "gift", n = 3, label = "presents" }, at = [0.80, 0.27], w = 100 },
 ]
+[panel.phone]
+caption_w = 300
 
 [[panel]]
 ref = "Matthew 28:6"
@@ -92,6 +109,12 @@ props = [
 ]
 say = [
   { by = "angel", name = "the angel", from = [0.45, 0.62], text = "He is not here, for he has risen.", source = "esv", at = [0.5, 0.06], w = 170 },
+]
+[panel.phone]
+caption = "Their Lord, risen."
+caption_w = 170
+say = [
+  { at = [0.5, 0.17], w = 270 },
 ]
 
 [[panel]]
@@ -106,12 +129,17 @@ props = [
   { what = "breath", x = 0.28, front = true },
 ]
 cast = [
-  { who = "witness", id = "w1", name = "the first witness", x = 0.14, face = "right", pose = "stand" },
-  { who = "witness", id = "w2", name = "the second witness", x = 0.28, face = "right", pose = "stand", tone = 1 },
-  { who = "man", id = "crowd", name = "the crowd", n = 4, x = 0.62, x2 = 0.94, face = "left", pose = ["turn", "fold", "turn", "fold"] },
+  { who = "witness", id = "w1", name = "the first witness", x = 0.14, face = "right", pose = "stand", s = 0.85 },
+  { who = "witness", id = "w2", name = "the second witness", x = 0.28, face = "right", pose = "stand", tone = 1, s = 0.85 },
+  { who = "man", id = "crowd", name = "the crowd", n = 4, x = 0.62, x2 = 0.94, face = "left", pose = ["turn", "fold", "turn", "fold"], s = 0.78 },
 ]
 say = [
-  { by = "heaven", name = "a loud voice from heaven", from = [0.92, -0.2], text = "Come up here!", source = "esv", style = "voice", at = [0.62, 0.36], w = 160 },
+  { by = "heaven", name = "a loud voice from heaven", from = [0.92, -0.2], text = "Come up here!", source = "esv", style = "voice", at = [0.62, 0.24], w = 160 },
+]
+[panel.phone]
+caption_w = 290
+say = [
+  { at = [0.64, 0.25], w = 160 },
 ]
 
 [[panel]]
@@ -124,6 +152,9 @@ cast = [
   { who = "jesus", x = 0.5, face = "right", pose = "open", s = 0.55, dy = -0.38, in_cloud = true },
   { who = "disciple", id = "eleven", name = "the disciples", n = 3, x = 0.2, x2 = 0.8, face = "right", pose = "look_up", s = 0.6 },
 ]
+[panel.phone]
+caption = "Their Lord, taken up."
+caption_w = 190
 
 [[panel]]
 ref = "Revelation 11:12-13"
@@ -133,10 +164,12 @@ caption = "They go up to heaven in a cloud while their enemies watch. A tenth of
 caption_w = 330
 shows = "the two rise in a cloud above the street; their enemies look up; a building cracks and falls"
 props = [
-  { what = "ruin", x = 0.86, s = 0.9 },
+  { what = "ruin", x = 0.87, s = 0.75 },
 ]
 cast = [
-  { who = "witness", id = "w1", name = "the first witness", x = 0.37, face = "right", pose = "open", s = 0.6, dy = -0.36, in_cloud = true },
-  { who = "witness", id = "w2", name = "the second witness", x = 0.47, face = "right", pose = "open", s = 0.6, dy = -0.36, tone = 1, in_cloud = true },
-  { who = "man", id = "enemies", name = "their enemies", n = 4, x = 0.08, x2 = 0.62, face = "right", pose = ["look_up", "turn", "look_up", "fold"] },
+  { who = "witness", id = "w1", name = "the first witness", x = 0.58, face = "right", pose = "open", s = 0.6, dy = -0.36, in_cloud = true },
+  { who = "witness", id = "w2", name = "the second witness", x = 0.68, face = "right", pose = "open", s = 0.6, dy = -0.36, tone = 1, in_cloud = true },
+  { who = "man", id = "enemies", name = "their enemies", n = 4, x = 0.07, x2 = 0.50, face = "right", pose = ["look_up", "turn", "look_up", "fold"], s = 0.68 },
 ]
+[panel.phone]
+caption_w = 300
