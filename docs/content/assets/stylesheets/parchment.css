@@ -1,0 +1,36 @@
+/* Light mode as parchment: warm paper and brown ink, the family of colours hebrew.lewy.au uses, a shade
+ * lighter. To change the paper, change --paper; the drawn plates' own paper is #faf6ec, so stay near it.
+ *
+ * Every text colour here keeps at least 4.5 to 1 against the paper (WCAG AA). Material's own link blue is
+ * 3.2 to 1 on white, which is why the links and the header are deeper. Screen only: print stays on white. */
+@media screen {
+  [data-md-color-scheme="default"][data-md-color-primary] {
+    --paper: #f8f1e0;
+    --paper-wash: #efe5cd;
+    --ink: #2b2118;
+    --ink-muted: #6b563f;
+    --ink-link: #1a5a96;
+
+    --md-default-bg-color: var(--paper);
+    --md-default-bg-color--light: color-mix(in srgb, var(--paper) 70%, transparent);
+    --md-default-bg-color--lighter: color-mix(in srgb, var(--paper) 30%, transparent);
+    --md-default-bg-color--lightest: color-mix(in srgb, var(--paper) 12%, transparent);
+    --md-default-fg-color: var(--ink);
+    --md-default-fg-color--light: var(--ink-muted);
+    --md-default-fg-color--lighter: #2b211866;
+    --md-default-fg-color--lightest: #2b21181f;
+    --md-code-bg-color: var(--paper-wash);
+    --md-code-fg-color: #3f3226;
+    --md-primary-fg-color: #1f4e79;
+    --md-primary-fg-color--light: #3a6a96;
+    --md-primary-fg-color--dark: #173c5e;
+    --md-typeset-a-color: var(--ink-link);
+    --md-accent-fg-color: #8a4b14;
+    --md-accent-fg-color--transparent: #8a4b141a;
+    --md-footer-bg-color: #3a2c1e;
+    --md-footer-bg-color--dark: #2b2118;
+  }
+
+  /* Scripture is what the reader came for, so it takes the full ink where Material greys a quotation. */
+  [data-md-color-scheme="default"] .md-typeset blockquote { color: var(--ink); border-left-color: #b79b6a; }
+}

@@ -549,6 +549,8 @@ extra_css:
   - assets/stylesheets/study-sheet.css
   - assets/stylesheets/series.css
   - assets/stylesheets/prophecies.css
+  # Light mode's paper, ink and link colours. Last, so it sets Material's variables for the rest.
+  - assets/stylesheets/parchment.css
 
 # Verse and word pop-ups on every page. The bundle is built by `npm run build:tools` (app/) and
 # its data lives in assets/popups/ -- see app/src/entries/popups.js.
