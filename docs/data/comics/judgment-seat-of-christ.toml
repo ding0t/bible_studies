@@ -18,7 +18,10 @@
 
 title = "The Judgment Seat of Christ"
 subtitle = "The robe first, then the fire"
-layout = [[300, 1, 1], [300, 1, 1], [290, 1], [46, 1], [300, 1]]
+layout = [[365, 1, 1], [365, 1, 1], [330, 1], [46, 1], [445, 1]]
+phone = true
+share = { panel = 1 }
+phone_layout = [[365, 1], [365, 1], [365, 1], [365, 1], [390, 1], [64, 1], [560, 1]]
 note = "The One on each throne is drawn as light; the reward as a wreath (1 Corinthians 9:25)."
 point = "You stand before Christ’s judgment seat in a robe washed in His blood; there your work is tested for reward or loss, and every crown goes back to Him. Both the robe and the reward are His gift (2 Corinthians 5:10; Revelation 4:10)."
 
@@ -29,14 +32,14 @@ sky = "dawn"
 caption = "Before any work is weighed, the robe is given."
 caption_w = 230
 aside = "Isaiah’s picture. Washed white in the Lamb’s blood (Revelation 7:14)."
-aside_w = 230
+aside_w = 290
 shows = "Jesus holding out a white robe to a kneeling man in soiled clothes"
 cast = [
-  { who = "man", id = "believer", name = "a man in soiled clothes", x = 0.14, face = "right", stance = "kneel", pose = "raise", look = "soiled", tone = 3 },
-  { who = "jesus", x = 0.36, face = "left", pose = "offer", holds = "robe" },
+  { who = "man", id = "believer", name = "a man in soiled clothes", x = 0.32, face = "right", stance = "kneel", pose = "raise", look = "soiled", tone = 3, s = 0.78 },
+  { who = "jesus", x = 0.58, face = "left", pose = "offer", holds = "robe", s = 0.78 },
 ]
 say = [
-  { by = "isaiah", name = "Isaiah", from = [1.05, 0.2], style = "text", text = "He has clothed me with the garments of salvation; he has covered me with the *robe of righteousness*.", source = "esv", at = [0.72, 0.40], w = 170 },
+  { by = "isaiah", name = "Isaiah", from = [1.05, 0.2], style = "text", text = "He has clothed me with the garments of salvation; he has covered me with the *robe of righteousness*.", source = "esv", at = [0.5, 0.29], w = 290 },
 ]
 
 [[panel]]
@@ -57,7 +60,7 @@ cast = [
   { who = "jesus", x = 0.72, face = "left", pose = "open", dy = -0.172 },
 ]
 say = [
-  { by = "paul", name = "Paul", from = [0.3, -0.1], style = "text", text = "For we must all appear before the *judgment seat of Christ*.", source = "esv", at = [0.30, 0.27], w = 180 },
+  { by = "paul", name = "Paul", from = [0.3, -0.1], style = "text", text = "For we must all appear before the *judgment seat of Christ*.", source = "esv", at = [0.29, 0.18], w = 170 },
 ]
 
 [[panel]]
@@ -68,13 +71,13 @@ caption = "The fire tests each one’s work."
 caption_w = 200
 shows = "a building of gold, silver and precious stones standing whole in the fire on its stone foundation, its builder in a white robe holding up a gold wreath"
 props = [
-  { what = "refined", x = 0.28, s = 0.8 },
+  { what = "refined", x = 0.28, s = 0.74 },
 ]
 cast = [
-  { who = "robed", id = "builder1", name = "the builder", x = 0.82, face = "left", pose = "raise", holds = "crown", tone = 0, s = 0.85 },
+  { who = "robed", id = "builder1", name = "the builder", x = 0.82, face = "left", pose = "raise", holds = "crown", tone = 0, s = 0.78 },
 ]
 say = [
-  { by = "paul", name = "Paul", from = [1.05, 0.3], style = "text", text = "If the work that anyone has built on the foundation survives, he will receive a *reward*.", source = "esv", at = [0.70, 0.10], w = 170 },
+  { by = "paul", name = "Paul", from = [1.05, 0.3], style = "text", text = "If the work that anyone has built on the foundation survives, he will receive a *reward*.", source = "esv", at = [0.5, 0.17], w = 290 },
 ]
 
 [[panel]]
@@ -82,18 +85,18 @@ ref = "1 Corinthians 3:15"
 scene = "plain"
 sky = "dusk"
 caption = "Another builder’s work burns."
-caption_w = 170
+caption_w = 260
 aside = "The work burns. The robe does not (Romans 8:1)."
-aside_w = 170
+aside_w = 290
 shows = "a building of wood and straw burning on its stone foundation, its builder still in a white robe walking out of it with empty hands"
 props = [
-  { what = "burning", x = 0.28, s = 0.8 },
+  { what = "burning", x = 0.28, s = 0.7 },
 ]
 cast = [
   { who = "robed", id = "builder2", name = "the builder", x = 0.84, face = "right", stance = "walk", pose = "run", tone = 1, s = 0.85 },
 ]
 say = [
-  { by = "paul", name = "Paul", from = [1.05, 0.3], style = "text", text = "He will suffer loss, though he himself will be *saved*, but only as through fire.", source = "esv", at = [0.76, 0.03], w = 130 },
+  { by = "paul", name = "Paul", from = [1.05, 0.3], style = "text", text = "He will suffer loss, though he himself will be *saved*, but only as through fire.", source = "esv", at = [0.5, 0.21], w = 290 },
 ]
 
 [[panel]]
@@ -115,7 +118,20 @@ cast = [
   { who = "robed", id = "elders", name = "every elder", n = 4, x = 0.18, x2 = 0.54, face = "right", stance = "kneel", pose = "offer", holds = "crown" },
 ]
 say = [
-  { by = "elders", text = "Worthy are you, our Lord and God, to receive *glory and honor and power*.", source = "esv", at = [0.36, 0.40], w = 220 },
+  { by = "elders", text = "Worthy are you, our Lord and God, to receive *glory and honor and power*.", source = "esv", at = [0.36, 0.31], w = 300 },
+]
+[panel.phone]
+caption_w = 300
+aside_w = 300
+props = [
+  { x = 0.84, s = 0.7 },
+  { x = 0.62, x2 = 0.70, s = 0.8 },
+]
+cast = [
+  { x = 0.10, x2 = 0.52, s = 0.64 },
+]
+say = [
+  { at = [0.42, 0.24], w = 280 },
 ]
 
 [[panel]]
@@ -134,14 +150,29 @@ aside = "Here the question is whose name is in the book of life."
 aside_w = 300
 shows = "the dead, great and small, standing before a great white throne of light, with books lying open before it"
 props = [
-  { what = "throne", x = 0.82, s = 1.2 },
+  { what = "throne", x = 0.86, s = 1.05 },
   { what = "books", x = 0.60, x2 = 0.70, n = 3, s = 1.3 },
 ]
 cast = [
   { who = "man", id = "far", name = "the dead", n = 7, x = 0.06, x2 = 0.50, depth = 0.45, face = "right", pose = "fold" },
-  { who = "woman", id = "dead", name = "the dead", n = 4, x = 0.10, x2 = 0.46, face = "right", pose = "stand" },
+  { who = "woman", id = "dead", name = "the dead", n = 4, x = 0.10, x2 = 0.46, face = "right", pose = "stand", s = 0.86 },
 ]
 say = [
-  { by = "john", name = "John", from = [0.5, -0.1], style = "text", text = "I saw the dead, great and small, standing before the throne, and *books were opened*.", source = "esv", at = [0.30, 0.34], w = 230 },
-  { by = "john", name = "John", from = [0.5, -0.1], style = "text", text = "If anyone’s name was not found written in the book of life, he was thrown into the lake of fire.", source = "esv", at = [0.62, 0.34], w = 200 },
+  { by = "john", name = "John", from = [0.5, -0.1], style = "text", text = "I saw the dead, great and small, standing before the throne, and *books were opened*.", source = "esv", at = [0.21, 0.27], w = 240 },
+  { by = "john", name = "John", from = [0.5, -0.1], style = "text", text = "If anyone’s name was not found written in the book of life, he was thrown into the lake of fire.", source = "esv", at = [0.59, 0.27], w = 220 },
+]
+[panel.phone]
+caption_w = 300
+aside_w = 300
+props = [
+  { x = 0.84, s = 0.72 },
+  { x = 0.60, x2 = 0.72, s = 0.8 },
+]
+cast = [
+  { x = 0.05, x2 = 0.54 },
+  { x = 0.10, x2 = 0.46, s = 0.72 },
+]
+say = [
+  { at = [0.5, 0.20], w = 310 },
+  { at = [0.5, 0.345], w = 310 },
 ]

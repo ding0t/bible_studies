@@ -16,7 +16,10 @@
 
 title = "Ezekiel’s Commission"
 subtitle = "The work, the words and the Spirit, all given"
-layout = [[290, 1, 1], [300, 1, 1], [290, 1]]
+layout = [[330, 1, 1], [330, 1, 1], [320, 1]]
+phone = true
+share = { panel = 2 }
+phone_layout = [[330, 1], [330, 1], [330, 1], [330, 1], [430, 1]]
 note = "The glory is not drawn: Ezekiel saw only “the appearance of the likeness” (Ezekiel 1:28)."
 point = "God gives the work, the words and the Spirit to do it, and asks that you be found faithful with what He gave (Ezekiel 2:2, 7; 1 Corinthians 4:2)."
 
@@ -34,7 +37,7 @@ cast = [
   { who = "ezekiel", x = 0.58, face = "left", stance = "lie", tag = "Ezekiel" },
 ]
 say = [
-  { by = "lord", name = "the LORD", from = [0.72, 0.22], style = "voice", text = "Son of man, *stand on your feet*, and I will speak with you.", source = "esv", at = [0.68, 0.50], w = 170 },
+  { by = "lord", name = "the LORD", from = [0.72, 0.22], style = "voice", text = "Son of man, *stand on your feet*, and I will speak with you.", source = "esv", at = [0.66, 0.40], w = 190 },
 ]
 
 [[panel]]
@@ -55,7 +58,7 @@ cast = [
   { who = "ezekiel", x = 0.30, face = "right", pose = "open" },
 ]
 say = [
-  { by = "ezekiel", name = "Ezekiel", from = [1.05, 0.3], style = "text", text = "And as he spoke to me, the Spirit entered into me and *set me on my feet*.", source = "esv", at = [0.74, 0.56], w = 150 },
+  { by = "ezekiel", name = "Ezekiel", from = [1.05, 0.3], style = "text", text = "And as he spoke to me, the Spirit entered into me and *set me on my feet*.", source = "esv", at = [0.74, 0.42], w = 150 },
 ]
 
 [[panel]]
@@ -73,7 +76,7 @@ cast = [
 ]
 say = [
   { by = "lord", name = "the LORD", from = [0.75, -0.05], style = "voice", text = "Eat this scroll, and go, speak to the house of Israel.", source = "esv", at = [0.76, 0.16], w = 140 },
-  { by = "ezekiel", name = "Ezekiel", from = [1.05, 0.8], style = "text", text = "It was in my mouth *as sweet as honey*.", source = "esv", at = [0.78, 0.60], w = 120 },
+  { by = "ezekiel", name = "Ezekiel", from = [1.05, 0.8], style = "text", text = "It was in my mouth *as sweet as honey*.", source = "esv", at = [0.78, 0.57], w = 120 },
 ]
 
 [[panel]]
@@ -93,7 +96,7 @@ cast = [
   { who = "man", id = "turn2", name = "one who turns away", x = 0.92, face = "right", stance = "walk", pose = "turn", tone = 4, s = 0.85 },
 ]
 say = [
-  { by = "lord", name = "the LORD", from = [0.6, -0.1], style = "voice", text = "I have made you a *watchman* for the house of Israel.", source = "esv", at = [0.70, 0.17], w = 160 },
+  { by = "lord", name = "the LORD", from = [0.6, -0.1], style = "voice", text = "I have made you a *watchman* for the house of Israel.", source = "esv", at = [0.70, 0.16], w = 160 },
 ]
 
 [[panel]]
@@ -106,9 +109,19 @@ aside = "Ezekiel’s terms, for Paul’s own ministry."
 aside_w = 230
 shows = "Paul on the shore speaking to the elders of Ephesus, who are weeping"
 cast = [
-  { who = "paul", x = 0.22, face = "right", pose = "open", tag = "Paul" },
-  { who = "man", id = "elders", name = "the elders of Ephesus", n = 4, x = 0.56, x2 = 0.86, face = "left", pose = "fold", marks = ["tears"] },
+  { who = "paul", x = 0.36, face = "right", pose = "open", tag = "Paul" },
+  { who = "man", id = "elders", name = "the elders of Ephesus", n = 4, x = 0.60, x2 = 0.88, face = "left", pose = "fold", marks = ["tears"] },
 ]
 say = [
-  { by = "paul", text = "I am innocent of the blood of all, for I did not shrink from declaring to you the *whole counsel of God*.", source = "esv", at = [0.70, 0.06], w = 250 },
+  { by = "paul", text = "I am innocent of the blood of all, for I did not shrink from declaring to you the *whole counsel of God*.", source = "esv", at = [0.68, 0.06], w = 280 },
+]
+[panel.phone]
+caption_w = 300
+aside_w = 300
+cast = [
+  { x = 0.16, s = 0.76 },
+  { x = 0.44, x2 = 0.90, s = 0.66 },
+]
+say = [
+  { at = [0.5, 0.25], w = 300 },
 ]

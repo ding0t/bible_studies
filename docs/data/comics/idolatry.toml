@@ -15,7 +15,10 @@
 
 title = "Idolatry"
 subtitle = "What you trust and serve in God’s place"
-layout = [[300, 1, 1], [300, 1, 1], [250, 1]]
+layout = [[350, 1, 1], [345, 1, 1], [260, 1]]
+phone = true
+share = { panel = 1 }
+phone_layout = [[330, 1], [350, 1], [320, 1], [345, 1], [320, 1]]
 point = "Whatever you trust and serve in God’s place is an idol. Turn from it to the living God and His Son Jesus Christ, the true God (1 Thessalonians 1:9; 1 John 5:20-21)."
 
 [[panel]]
@@ -33,7 +36,7 @@ cast = [
   { who = "man", id = "carpenter", name = "the carpenter", x = 0.46, face = "right", stance = "kneel", pose = "raise", tone = 1 },
 ]
 say = [
-  { by = "carpenter", text = "*Deliver me*, for you are my god!", source = "esv", at = [0.30, 0.36], w = 150 },
+  { by = "carpenter", text = "*Deliver me*, for you are my god!", source = "esv", at = [0.30, 0.30], w = 150 },
 ]
 
 [[panel]]
@@ -46,14 +49,14 @@ aside = "Scripture names demons where a god is worshipped (Deuteronomy 32:17)."
 aside_w = 260
 shows = "Paul standing at the left, pointing toward a man offering at a stone idol"
 props = [
-  { what = "idol", x = 0.86, s = 0.9 },
+  { what = "idol", x = 0.86, s = 0.8 },
 ]
 cast = [
-  { who = "paul", x = 0.16, face = "right", pose = "point", tag = "Paul" },
+  { who = "paul", x = 0.16, face = "right", pose = "point", tag = "Paul", s = 0.9 },
   { who = "man", id = "worshipper", name = "a worshipper", x = 0.64, face = "right", stance = "kneel", pose = "offer", holds = "gift", tone = 3 },
 ]
 say = [
-  { by = "paul", text = "What pagans sacrifice they offer to *demons* and not to God.", source = "esv", at = [0.42, 0.30], w = 190 },
+  { by = "paul", text = "What pagans sacrifice they offer to *demons* and not to God.", source = "esv", at = [0.52, 0.25], w = 240 },
 ]
 
 [[panel]]
@@ -79,11 +82,11 @@ caption = "Pride opens the door to other gods."
 caption_w = 260
 shows = "Moses with his staff, speaking to a small crowd of Israelites"
 cast = [
-  { who = "moses", x = 0.20, face = "right", pose = "point", holds = "staff", tag = "Moses" },
-  { who = "man", id = "israel", name = "Israel", n = 3, x = 0.64, x2 = 0.90, face = "left", stance = "sit", pose = ["stand", "fold", "stand"], tone = 2 },
+  { who = "moses", x = 0.20, face = "right", pose = "point", holds = "staff", tag = "Moses", s = 0.8 },
+  { who = "man", id = "israel", name = "Israel", n = 3, x = 0.64, x2 = 0.90, face = "left", stance = "sit", pose = ["stand", "fold", "stand"], tone = 2, s = 0.85 },
 ]
 say = [
-  { by = "moses", text = "Beware lest you say in your heart, ‘My power and the might of my hand have *gotten me this wealth*.’", source = "esv", at = [0.52, 0.22], w = 200 },
+  { by = "moses", text = "Beware lest you say in your heart, ‘My power and the might of my hand have *gotten me this wealth*.’", source = "esv", at = [0.54, 0.17], w = 270 },
 ]
 
 [[panel]]
@@ -95,8 +98,17 @@ caption_w = 380
 shows = "John, an old man, speaking to a gathered church"
 cast = [
   { who = "john", x = 0.30, face = "right", pose = "open", tag = "John" },
-  { who = "man", id = "church", name = "the church", n = 4, x = 0.60, x2 = 0.90, face = "left", stance = "sit", pose = ["fold", "stand", "heart", "fold"], tone = 1 },
+  { who = "man", id = "church", name = "the church", n = 4, x = 0.54, x2 = 0.80, face = "left", stance = "sit", pose = ["fold", "stand", "heart", "fold"], tone = 1 },
 ]
 say = [
   { by = "john", text = "Little children, *keep yourselves from idols*.", source = "esv", at = [0.50, 0.32], w = 200 },
+]
+[panel.phone]
+caption_w = 300
+cast = [
+  { x = 0.18, s = 0.85 },
+  { x = 0.46, x2 = 0.90, s = 0.72 },
+]
+say = [
+  { at = [0.58, 0.20], w = 210 },
 ]

@@ -2753,9 +2753,14 @@ def draw_gap(box, p):
     cy = y + h / 2
     label = p["text"].upper()
     bw = len(label) * 8.6 + 34
+    # On a phone the reference has no room beside the ribbon, so it goes beneath it.
+    below = bool(p.get("ref")) and w / 2 + bw / 2 + 18 + len(p["ref"]) * 6.3 + 12 > w
+    cy -= 10 if below else 0
     out = [f'<path d="M{x:.1f} {cy:.1f} H{x + w:.1f}" stroke="{INK}" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round"/>']
     out += banner(x + w / 2, cy - 13, bw, label, fill=p.get("fill", INK), size=12.5)
-    if p.get("ref"):
+    if below:
+        out.append(text(x + w / 2, cy + 29, p["ref"], 12, "middle", fill=MUTED, italic=True))
+    elif p.get("ref"):
         rw = len(p["ref"]) * 6.3 + 12
         rx = x + w / 2 + bw / 2 + 18
         out.append(f'<rect x="{rx:.1f}" y="{cy - 10:.1f}" width="{rw:.1f}" height="20" fill="{PAPER}"/>')

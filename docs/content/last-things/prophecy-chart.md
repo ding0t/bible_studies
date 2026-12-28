@@ -8,10 +8,11 @@ draft: false
 primary_passage: "Daniel 9:24-27; Revelation 20:1-15"
 bible_references: ["Daniel 9:1-27", "Revelation 20:1-15", "Habakkuk 2:2-3", "Hebrews 10:37", "Joshua 14:2", "Daniel 7:7-27", "Daniel 12:7-13", "Revelation 13:1-7", "Revelation 19:7-9", "Revelation 19:11-21", "Revelation 11:2-3", "Revelation 12:12", "Revelation 1:3", "Matthew 24:15", "Matthew 24:29", "Matthew 25:31-46", "Mark 13:32", "Acts 1:6-8", "Ephesians 3:4-6", "Ephesians 4:8-10", "1 Thessalonians 4:16-17", "1 Corinthians 12:13", "Isaiah 25:6", "Genesis 1:1-2:3", "Exodus 20:11", "Hebrews 4:9", "Colossians 2:16-17", "Luke 16:19-31", "2 Corinthians 5:8", "Philippians 1:23", "Revelation 7:9-14", "Revelation 17:14"]
 date_created: 2024-05-29
-date_modified: 2026-12-27
+date_modified: 2026-12-28
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
+  - anthropic/claude-opus-5.6
   - anthropic/claude-sonnet-5
 ---
 

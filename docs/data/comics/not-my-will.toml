@@ -11,6 +11,9 @@
 title = "Not My Will"
 subtitle = "Gethsemane, the cross and the empty tomb in one minute"
 layout = "setting-exchange-evidence-verdict"
+phone = true
+share = { panel = 1 }
+phone_layout = [[370, 1], [300, 1], [300, 1], [320, 1], [340, 1]]
 note = "Luke 22 and Matthew 26 both record the Gethsemane prayer; each panel names its source."
 point = "The Father did not take the cup from His Son Jesus. He heard Him, and He raised Him from the dead. So you can pray “your will be done” and leave the outcome with Him (Hebrews 5:7)."
 
@@ -27,6 +30,15 @@ cast = [
 ]
 say = [
   { by = "jesus", text = "Father, if you are willing, remove this cup from me. Nevertheless, not my will, but yours, be done.", source = "esv", at = [0.42, 0.08], w = 300 },
+]
+[panel.phone]
+caption_w = 300
+cast = [
+  { x = 0.76, s = 0.9 },
+  { x = 0.12, x2 = 0.36, s = 0.62 },
+]
+say = [
+  { at = [0.5, 0.19], w = 300 },
 ]
 
 [[panel]]
@@ -69,6 +81,13 @@ props = [
 say = [
   { by = "jesus_cross", name = "Jesus", from = [0.5, 0.42], text = "Father, into your hands I commit my spirit!", source = "esv", at = [0.72, 0.10], w = 220 },
 ]
+[panel.phone]
+props = [
+  { s = 0.78 },
+]
+say = [
+  { at = [0.62, 0.20], w = 230, from = [0.5, 0.52] },
+]
 
 [[panel]]
 ref = "Hebrews 5:7; Luke 24:5-6"
@@ -84,4 +103,13 @@ props = [
 ]
 say = [
   { by = "angels", name = "the two men at the tomb", from = [0.40, 0.62], text = "He is not here, but has risen.", source = "esv", at = [0.74, 0.10], w = 180 },
+]
+[panel.phone]
+caption_w = 300
+aside_w = 300
+props = [
+  { x = 0.36, s = 0.72 },
+]
+say = [
+  { at = [0.74, 0.34], w = 150, from = [0.40, 0.62] },
 ]
