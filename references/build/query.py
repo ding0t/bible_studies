@@ -236,6 +236,23 @@ def _require_same_language(conn: sqlite3.Connection, strongs: str, work_id: str)
 GREEK = "macula-greek-sblgnt"
 
 
+def greek_numbers(conn: sqlite3.Connection) -> list[sqlite3.Row]:
+    """Each New Testament word with the number whose dictionary card it should open: its form's own, where
+    Strong gave the form one (ἦν, G2258), and otherwise its dictionary word's. MACULA's number alone
+    sends δεῖ, "must", to "bind".
+
+    Strong's 848 is the Textus Receptus' αὑτοῦ, "of himself"; MACULA has it on αὐτούς and αὐτήν, "them" and "her".
+    """
+    return conn.execute(
+        "WITH words AS (SELECT DISTINCT word_id FROM word_ids WHERE work_id=:work) "
+        "SELECT book, chapter, verse, surface_form, lemma, morph_code, CASE "
+        "  WHEN strongs_id GLOB '[0-9]*' AND strongs_id NOT GLOB '*[^0-9]*' AND CAST(strongs_id AS INTEGER) "
+        "    NOT IN (0, 848) AND 'G' || CAST(strongs_id AS INTEGER) NOT IN words THEN 'G' || CAST(strongs_id AS INTEGER) "
+        "  ELSE word_id END AS number "
+        "FROM morphology JOIN word_ids USING (work_id, book, chapter, verse, word_position) "
+        "WHERE work_id=:work ORDER BY morphology.rowid", {"work": GREEK}).fetchall()
+
+
 def _strongs_rows(conn: sqlite3.Connection, strongs: str, columns: str, where: list[str],
                   params: list) -> list[dict]:
     """Morphology rows carrying one Strong's number, however each source stores it.

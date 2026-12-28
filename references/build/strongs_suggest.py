@@ -37,6 +37,7 @@ from collections import defaultdict
 from functools import cache
 from pathlib import Path
 
+import query
 from export_popups import OUT as POPUPS, bare_key, form_key, shard_of
 
 DB_PATH = Path(__file__).resolve().parent / "out" / "bible-text.db"
@@ -94,13 +95,11 @@ def load_index(conn: sqlite3.Connection) -> tuple[dict[str, set[str]], dict[str,
     lemmas: dict[str, str] = {}
     rows = conn.execute(
         "SELECT work_id, surface_form, lemma, strongs_id FROM morphology "
-        "WHERE work_id LIKE 'macula-%' AND strongs_id IS NOT NULL AND strongs_id NOT LIKE '%+%'"
+        "WHERE work_id='macula-hebrew-wlc' AND strongs_id IS NOT NULL AND strongs_id NOT LIKE '%+%'"
     )
-    for work, surface, lemma, number in rows:
-        # MACULA writes 0 for a word it gives no Strong's number (ἄμωμον, Ἀρνί).
-        if not number.lstrip("0"):
-            continue
-        sid = ("G" if "greek" in work else "H") + number.lstrip("0")
+    hebrew = [(surface, lemma, "H" + number.lstrip("0")) for _, surface, lemma, number in rows if number.lstrip("0")]
+    greek = [(surface, lemma, number) for *_, surface, lemma, _, number in query.greek_numbers(conn) if number]
+    for surface, lemma, sid in hebrew + greek:
         lemmas.setdefault(sid, lemma or "")
         for form in (surface, lemma):
             if form:

@@ -384,10 +384,8 @@ def export_forms(conn, grammar: dict, used: dict) -> int:
     for row in conn.execute(
             "SELECT surface_form, strongs_id, morph_code FROM morphology WHERE work_id='morphhb-wlc'"):
         add(attested, "H", row["surface_form"], row["strongs_id"], row["morph_code"])
-    for row in conn.execute(
-            "SELECT surface_form, strongs_id, morph_code FROM morphology "
-            "WHERE work_id='macula-greek-sblgnt'"):
-        add(attested, "G", row["surface_form"], row["strongs_id"], row["morph_code"])
+    for row in query.greek_numbers(conn):
+        add(attested, "G", row["surface_form"], (row["number"] or "").lstrip("G"), row["morph_code"])
     for row in conn.execute(
             "SELECT lemma, strongs_id FROM morphology WHERE work_id='lxx-lemmas'"):
         add(septuagint, "G", row["lemma"], row["strongs_id"])

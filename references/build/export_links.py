@@ -52,8 +52,10 @@ def main() -> int:
         return key
 
     # `strong` is set by the build: a pair one of quotations.py's rules admits on its own measure.
+    # A verse travels with one original text, the first link's, and only the Greek can show the phrase a
+    # quotation shares: so the links made against the Hebrew come after the ones made against the Septuagint.
     rows = conn.execute(
-        "SELECT * FROM scripture_links WHERE strong ORDER BY link_type, from_book, "
+        "SELECT * FROM scripture_links WHERE strong ORDER BY link_type='quotation-crosslang', link_type, from_book, "
         "from_chapter, from_verse, to_book, to_chapter, to_verse").fetchall()
 
     links = []

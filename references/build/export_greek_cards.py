@@ -27,6 +27,7 @@ from pathlib import Path
 
 import export_hebrew_cards as hc
 import export_memory_verses as mv
+import query
 import study_notes_query
 
 REPO = Path(__file__).resolve().parents[2]
@@ -143,12 +144,10 @@ def verse_words(db, ref: dict) -> list[str]:
 
 
 def strongs(db, ref: dict, word: str) -> str | None:
-    rows = db.execute("SELECT surface_form, strongs_id FROM morphology WHERE work_id='macula-greek-sblgnt' "
-                      "AND book=? AND chapter=? AND verse BETWEEN ? AND ?",
-                      (ref["osis"], ref["chapter"], ref["start"], ref["end"])).fetchall()
-    for surface, sid in rows:
-        if surface and comparable(_PUNCT.sub("", surface)) == word and sid:
-            return f"G{int(sid.split('+')[0])}"
+    for book, chapter, verse, surface, _, _, number in query.greek_numbers(db):
+        if ((book, chapter) == (ref["osis"], ref["chapter"]) and ref["start"] <= verse <= ref["end"] and number
+                and comparable(_PUNCT.sub("", surface or "")) == word):
+            return number
     return None
 
 

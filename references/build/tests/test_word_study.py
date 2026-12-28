@@ -69,6 +69,28 @@ def test_a_concordance_counts_the_word_and_not_its_form_or_its_neighbour(conn):
     assert 400 < counts["G2258"] < 450  # one form of "to be" asked for by its own number
 
 
+def test_a_form_opens_the_card_of_its_own_word(conn):
+    """The pop-up's index and the number suggester both read this. By MACULA's number δεῖ opened "bind"."""
+    opens: dict = {}
+    for row in query.greek_numbers(conn):
+        opens.setdefault(query.phrase_lib.letters(row["surface_form"]), set()).add(row["number"])
+    expected = {"δει": "G1163", "ιερω": "G2411", "αυτουσ": "G846", "ην": "G2258", "μειζων": "G3187", "εδεηθη": "G1189"}
+    assert {form: number for form, number in expected.items() if number not in opens[form]} == {}
+    assert opens["δει"] == {"G1163"} and "G848" not in opens["αυτουσ"]
+    # the SBLGNT's own readings, where the Berean's text and number are another word's
+    here = {(r["book"], r["chapter"], query.phrase_lib.letters(r["surface_form"])): r["number"]
+            for r in query.greek_numbers(conn)}
+    assert (here["1Thess", 2, "ηπιοι"], here["Acts", 18, "στηριζων"]) == ("G2261", "G4741")
+    count = query.lookup_concordance(conn, "G3187", count_only=True)
+    assert next(r["count"] for r in count if r["work_id"] == query.GREEK) == 46
+
+
+def test_the_testaments_are_linked_by_the_same_numbers(conn):
+    """Found once the forms of a word met under one number."""
+    assert conn.execute("SELECT 1 FROM scripture_links WHERE link_type='quotation-crosslang' AND from_book='Rom' "
+                        "AND from_chapter=9 AND from_verse=17 AND to_book='Exod' AND to_chapter=9 AND to_verse=16").fetchone()
+
+
 def test_words_filed_together_are_named(conn):
     apart = one("John 3:7", "must")["counted_apart_from"]
     assert {name.split("(")[1]: uses for name, uses in apart.items()} == {"G1210)": 43, "G1189)": 10}

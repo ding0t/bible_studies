@@ -2679,8 +2679,10 @@ def derive_scripture_links(conn: sqlite3.Connection) -> None:
         m = re.match(r"(\d+)", (raw or "").split("/")[-1].strip())
         return m.group(1) if m else None
     lxx_seq: dict[tuple, list] = collections.defaultdict(list)
-    for b, c, v, s in conn.execute("SELECT book, chapter, verse, strongs_id FROM morphology "
-                                   "WHERE work_id='lxx-lemmas' ORDER BY book, chapter, verse, word_position"):
+    # by word_ids, so a form such as ἦν or a misfiled δεῖ meets the same word in the other Testament
+    greek_words = ("SELECT book, chapter, verse, ltrim(word_id, 'G') FROM word_ids WHERE work_id=? "
+                   "ORDER BY book, chapter, verse, word_position")
+    for b, c, v, s in conn.execute(greek_words, ("lxx-lemmas",)):
         k = strongs_key(s)
         if k and b not in DEUTEROCANON_OSIS:
             lxx_seq[(b, c, v)].append("3588" if k == "3801" else k)
@@ -2705,8 +2707,7 @@ def derive_scripture_links(conn: sqlite3.Connection) -> None:
         for k in set(seq) - heb_stop:
             heb_postings[k].add(ref)
     nt_seq: dict[tuple, list] = collections.defaultdict(list)
-    for b, c, v, s in conn.execute("SELECT book, chapter, verse, strongs_id FROM morphology "
-                                   "WHERE work_id='macula-greek-sblgnt' ORDER BY book, chapter, verse, word_position"):
+    for b, c, v, s in conn.execute(greek_words, ("macula-greek-sblgnt",)):
         k = strongs_key(s)
         if k:
             nt_seq[(b, c, v)].append(k)
@@ -2933,8 +2934,8 @@ def _other_greek_numberings() -> list[dict[tuple, list[tuple[str, int]]]]:
 def derive_word_ids(conn: sqlite3.Connection) -> None:
     """Which dictionary word each MACULA and Septuagint word is (schema.sql, word_ids).
 
-    Greek: the number that two of the Berean, STEPBible and unfoldingWord give the word, or else the
-    Berean's, since MACULA's follow the form (δεῖ under "bind"). Hebrew: OSHB's number, whose letters part
+    Greek: the number most of the Berean, STEPBible, unfoldingWord and MACULA give the word, or else the
+    Berean's. MACULA's alone follow the form, and file δεῖ under "bind". Hebrew: OSHB's number, whose letters part
     homographs. Either falls back to MACULA's own number where the texts differ.
     """
     entries: dict[int, set[str]] = {}
@@ -2972,25 +2973,43 @@ def derive_word_ids(conn: sqlite3.Connection) -> None:
         "SELECT book, chapter, verse, surface_form, strongs_id FROM interlinear_words "
         "WHERE work_id='berean-greek' AND strongs_id IS NOT NULL ORDER BY book, chapter, verse, word_position"))
     others = _other_greek_numberings()
-    out = []
+    out, tagged = [], []
     by_form: dict[str, collections.Counter] = {}
     for place, words in _by_place(conn.execute(
-            "SELECT book, chapter, verse, word_position, surface_form, strongs_id, lemma FROM morphology "
+            "SELECT book, chapter, verse, word_position, surface_form, strongs_id, lemma, morph_code FROM morphology "
             "WHERE work_id='macula-greek-sblgnt' ORDER BY book, chapter, verse, word_position")).items():
         texts = [[(phrase.letters(form), number) for form, number in berean.get(place, [])],
                  *(list(text.get(place, [])) for text in others)]
-        for position, form, number, lemma in words:
-            votes = collections.Counter(v for text in texts if (v := taken(text, phrase.letters(form))))
-            word_id = votes.most_common(1)[0][0] if votes else greek_id(number)  # a tie goes to the Berean
+        for position, form, number, lemma, parsing in words:
+            votes = [v for text in texts if (v := taken(text, phrase.letters(form)))]
+            # MACULA votes last, so a tie goes to the Berean, and not at all on δέω, where it files δεῖ and
+            # δέομαι. Where one other text at most has the word, the rest print another there, and that one may
+            # be numbering theirs: MACULA is the only one of the four made on this text. A few of its numbers are
+            # misprints ("Silas" on ποιήσας), so its number must be an entry for its lemma, ἔξεστι(ν) or the like.
+            plain = phrase.letters(re.sub(r"\(.*?\)", "", lemma or ""))
+            if (number or "").isdigit() and plain in entries.get(int(number), ()) and lemma != "δέω":
+                votes = [*(votes if len(votes) > 1 else []), greek_id(number)]
+            word_id = collections.Counter(votes).most_common(1)[0][0] if votes else greek_id(number)
             if lemma == "εὐθύς":  # all three count it as εὐθέως, but the lexicons have an entry for each
                 word_id = "G2117"
+            elif number == "3187":  # μείζων, which they all file under μέγας but for one misaccented use
+                word_id = "G3173"
             # Strong passed over some words, which STEP numbers after his last (5624) and others file under a
             # neighbour: ὀλιγοπιστία under ὀλιγόπιστος, the spice ἄμωμον under ἄμωμος
             own = by_headword.get(phrase.letters(lemma), 0)
-            if number == "0" or own > 5624 and greek_id(own) in votes:
+            if number == "0" or own > 5624 and (greek_id(own) in votes or "+" in number):
                 word_id = greek_id(own)
-            by_form.setdefault(bare(form), collections.Counter())[word_id] += 1
-            out.append(("macula-greek-sblgnt", *place, position, word_id, None, None))
+            tagged.append((*place, position, word_id, bare(form), (bare(form), number, lemma, parsing)))
+    # The taggers are not always consistent: ἔλεγεν is λέγω in 55 verses and εἶπον in 15. One form with one
+    # lemma and parsing is one word, by its commonest number.
+    alike: dict[tuple, collections.Counter] = {}
+    for *_, word_id, _, same in tagged:
+        alike.setdefault(same, collections.Counter())[word_id] += 1
+    for book, chapter, verse, position, word_id, form, same in tagged:
+        commonest, uses = alike[same].most_common(1)[0]
+        word_id = commonest if uses > 2 else word_id
+        by_form.setdefault(form, collections.Counter())[word_id] += 1
+        out.append(("macula-greek-sblgnt", book, chapter, verse, position, word_id, None, None))
     for book, chapter, verse, position, number in conn.execute(
             "SELECT book, chapter, verse, word_position, strongs_id FROM morphology WHERE work_id='lxx-lemmas'"):
         out.append(("lxx-lemmas", book, chapter, verse, position, greek_id(number), None, None))
@@ -3069,11 +3088,11 @@ def main() -> None:
     ingest_targums(conn)
     ingest_lxx_lemmas(conn)
     set_versification(conn)
-    derive_scripture_links(conn)
+    derive_word_ids(conn)        # after the Berean, MACULA, OSHB and Septuagint words
+    derive_scripture_links(conn)  # after derive_word_ids: reads its Greek numbers
     derive_dss_variants(conn)
     ingest_dictionaries(conn)
     ingest_ubs_dictionaries(conn)
-    derive_word_ids(conn)        # after the Berean, MACULA, OSHB and Septuagint words
     conn.close()
     print(f"\nBuild complete: {DB_PATH}")
 
