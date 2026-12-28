@@ -142,21 +142,20 @@ function Explorer({
     journey,
   });
   useEffect(() => {
-    window.history.replaceState(null, '', hash || window.location.pathname);
+    const { history, location } = window;
+    history.replaceState(null, '', hash || location.pathname);
     if (!hash) return undefined;
-    // The theme's navigation.tracking puts the nearest heading in the address a quarter of a second
-    // after a scroll, which would drop the view a reader is about to copy. Put it back.
-    let timer;
-    const onScroll = () => {
-      clearTimeout(timer);
-      timer = setTimeout(() => {
-        if (window.location.hash !== hash) window.history.replaceState(null, '', hash);
-      }, 400);
+    // The theme's navigation.tracking puts the nearest heading in the address after a scroll, which would
+    // drop the view a reader is about to copy, or to come Back to. Putting it back afterwards loses to a
+    // quick click on a link, so its writes to this page's hash are refused while a view is open.
+    const write = history.replaceState;
+    history.replaceState = (state, title, url) => {
+      const to = url && new URL(url, location.href);
+      if (to && to.pathname === location.pathname && to.hash !== hash) return;
+      write.call(history, state, title, url);
     };
-    window.addEventListener('scroll', onScroll, { passive: true });
     return () => {
-      clearTimeout(timer);
-      window.removeEventListener('scroll', onScroll);
+      history.replaceState = write;
     };
   }, [hash]);
 
