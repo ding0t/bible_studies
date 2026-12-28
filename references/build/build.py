@@ -27,6 +27,7 @@ from book_map import (
     BOS_CODE_TO_USFM, DEUTEROCANON_BOS_TO_OSIS, DEUTEROCANON_OSIS, MACULA_USFM_TO_OSIS, NUM_TO_OSIS,
     SCROLLMAPPER_NAME_TO_OSIS, STEP_ABBREV_TO_OSIS,
 )
+import phrase
 import quotations
 import source_catalog
 import versification
@@ -2749,6 +2750,287 @@ def derive_scripture_links(conn: sqlite3.Connection) -> None:
             print(f"      {basis:34} {n:5}  {100 * (c or 0) / n:3.0f}% corroborated")
 
 
+def _plain(markup: str) -> str:
+    """A dictionary article without its markup, a sense to a line."""
+    text = re.sub(r"\s+", " ", markup)
+    text = re.sub(r"<BR ?/?>|<br ?/?>|<sense\b", lambda m: "\n" + (m.group() if m.group() == "<sense" else ""), text)
+    text = re.sub(r'<sense n="([^"]+)">', r"\1. ", text)
+    text = re.sub(r"<status.*?</status>|<page [^>]*>", "", text)
+    text = html.unescape(re.sub(r"<[^>]+>", "", text)).replace("__", "")
+    lines = (re.sub(r"\s+", " ", line).strip() for line in text.split("\n"))
+    return "\n".join(line for line in lines if line)
+
+
+def _dictionary_work(conn: sqlite3.Connection, work_id: str, title: str, language: str, submodule: str,
+                     repo: str, license_str: str, attribution: str, notes: str, rows: list[tuple]) -> None:
+    conn.execute(
+        "INSERT INTO works (work_id, title, language, source_id, source_repo_url, source_commit, ingested_at, "
+        "license, license_tier, attribution, notes) VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+        (work_id, title, language, submodule, f"https://github.com/ding0t/{repo}", submodule_commit(submodule),
+         TODAY, license_str, "open", attribution, notes))
+    conn.executemany("INSERT INTO dictionary VALUES (?,?,?,?,?,?,?)", [(work_id, *row) for row in rows])
+    print(f"{work_id}: {len(rows)} dictionary entries")
+
+
+def step_greek_rows() -> list[list[str]]:
+    """TBESG's records: number, its relation to another number, that number, word, transliteration, class,
+    gloss, article."""
+    path = next((OPEN_DATA / "stepbible-data" / "Lexicons").glob("TBESG*"))
+    return [line.split("\t") for line in path.read_text(encoding="utf-8-sig").split("\n")
+            if re.match(r"G\d{4,5}\t", line)]
+
+
+def ingest_dictionaries(conn: sqlite3.Connection) -> None:
+    """Two dictionaries for each language, so no meaning rests on one. STEP's Hebrew one (TBESH) is left
+    out: its header asks for the Online Bible's permission before the definitions are used."""
+    senses: dict[str, list[list[str]]] = {}
+    for row in step_greek_rows():
+        senses.setdefault(f"G{int(row[0][1:])}", []).append(row)
+    greek = []
+    for word_id, rows in senses.items():
+        # a word STEP divides by meaning repeats its article for each
+        articles = list(dict.fromkeys(_plain(r[7]) for r in rows))
+        greek.append((word_id, rows[0][3], rows[0][4], rows[0][5].removeprefix("G:"),
+                      "; ".join(dict.fromkeys(r[6] for r in rows)), "\n".join(articles)))
+    _dictionary_work(conn, "abbott-smith", "Abbott-Smith's Greek lexicon, abridged by STEPBible (TBESG)", "grc",
+                     "stepbible-data", "STEPBible-Data", "CC BY 4.0", "STEPBible.org, Tyndale House Cambridge",
+                     "Covers the New Testament and the Septuagint. Articles name the Hebrew a word chiefly renders.",
+                     greek)
+
+    lexicon = OPEN_DATA / "hebrew-lexicon"
+    articles = {m[1]: _plain(m[0]) for m in re.finditer(
+        r'<entry id="([^"]+)".*?</entry>', (lexicon / "BrownDriverBriggs.xml").read_text(encoding="utf-8"), re.S)}
+    ns = {"o": "http://openscriptures.github.com/morphhb/namespace"}
+    hebrew = []
+    for entry in ElementTree.parse(lexicon / "LexicalIndex.xml").getroot().iterfind(".//o:entry", ns):
+        word, xref = entry.find("o:w", ns), entry.find("o:xref", ns)
+        if xref is None or not xref.get("strong"):
+            continue
+        hebrew.append((f"H{xref.get('strong')}{xref.get('aug') or ''}", word.text, word.get("xlit"),
+                       entry.findtext("o:pos", None, ns), entry.findtext("o:def", None, ns),
+                       articles.get(xref.get("bdb"))))
+    _dictionary_work(conn, "bdb", "Brown-Driver-Briggs Hebrew lexicon", "heb", "hebrew-lexicon", "HebrewLexicon",
+                     "CC BY 4.0 (text public domain)", "Open Scriptures Hebrew Bible Project",
+                     "The transcription is unfinished upstream: most articles have their senses, and many lack "
+                     "the verse lists the printed book gives.", hebrew)
+
+    strong = []
+    for entry in ElementTree.parse(lexicon / "HebrewStrong.xml").getroot().iterfind(".//o:entry", ns):
+        word = entry.find("o:w", ns)
+        parts = ["".join(part.itertext()).strip() for tag in ("source", "meaning", "usage")
+                 if (part := entry.find(f"o:{tag}", ns)) is not None]
+        strong.append((entry.get("id"), word.text, word.get("xlit"), word.get("pos"), None, "\n".join(parts)))
+    _dictionary_work(conn, "strongs-hebrew", "Strong's Hebrew dictionary", "heb", "hebrew-lexicon", "HebrewLexicon",
+                     "CC BY 4.0 (text public domain)", "Open Scriptures Hebrew Bible Project",
+                     "1890. The last line of an entry lists the KJV's renderings, which are not meanings.", strong)
+
+    raw = (OPEN_DATA / "strongs" / "greek" / "strongs-greek-dictionary.js").read_text(encoding="utf-8")
+    entries = json.loads(raw[raw.index("{", raw.index("strongsGreekDictionary =")):raw.rindex("}") + 1])
+    _dictionary_work(conn, "strongs-greek", "Strong's Greek dictionary", "grc", "strongs", "strongs",
+                     "CC BY-SA 3.0 (text public domain)", "Open Scriptures",
+                     "1890. The last line of an entry lists the KJV's renderings, which are not meanings.",
+                     [(word_id, e.get("lemma", ""), e.get("translit"), None, None,
+                       "\n".join(e[k].strip() for k in ("derivation", "strongs_def", "kjv_def") if e.get(k)))
+                      for word_id, e in entries.items()])
+    conn.commit()
+
+
+UBS_COMMIT = "cead258c2b143966d9890bbe8e38d375b5fff6a7"
+
+
+def _ubs_text(text: str | None) -> str | None:
+    """A UBS comment with its codes spelled out: {S:04300303100004} is John 3:31, {L:word<...>} a link."""
+    def spelled(match: re.Match) -> str:
+        kind, value = match[1], match[2]
+        if kind == "S" and value[:9].isdigit() and int(value[:3]) in NUM_TO_OSIS:
+            return f"{NUM_TO_OSIS[int(value[:3])]} {int(value[3:6])}:{int(value[6:9])}"
+        return "" if kind == "N" else re.sub(r"<.*", "", value)
+    return re.sub(r"\s+", " ", re.sub(r"\{(\w):([^}]*)\}", spelled, text or "").replace("|", " ")).strip() or None
+
+
+def ingest_ubs_dictionaries(conn: sqlite3.Connection) -> None:
+    """The United Bible Societies' dictionaries: every sense of a word, with the verses it is used in.
+
+    They are the open release of Louw-Nida's successor and of SDBH. MACULA carries codes from both "with
+    permission" given to it alone, so this is the source anyone else can rely on.
+    """
+    for language, initial, name, title in (
+            ("grc", "G", "greek/JSON/UBSGreekNTDic-v1.1-en.JSON", "UBS Dictionary of the Greek New Testament"),
+            ("heb", "H", "hebrew/JSON/UBSHebrewDic-v0.9.4-en.JSON", "UBS Dictionary of Biblical Hebrew")):
+        work_id = "ubs-greek" if initial == "G" else "ubs-hebrew"
+        path = CACHE_DIR / "ubs" / Path(name).name
+        if not path.exists():
+            path.parent.mkdir(parents=True, exist_ok=True)
+            url = f"https://raw.githubusercontent.com/ubsicap/ubs-open-license/{UBS_COMMIT}/dictionaries/{name}"
+            with urllib.request.urlopen(url) as response:
+                path.write_bytes(response.read())
+        conn.execute(
+            "INSERT INTO works (work_id, title, language, source_id, source_repo_url, source_commit, ingested_at, "
+            "license, license_tier, attribution, notes) VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+            (work_id, title, language, "ubs-open-license", "https://github.com/ubsicap/ubs-open-license", UBS_COMMIT,
+             TODAY, "CC BY-SA 4.0", "open", f"{title} © United Bible Societies",
+             "Which sense a verse has is its editors' judgment. Very common words (to be, not, all) have no verse list."))
+        senses, uses = [], set()
+        for entry in json.loads(path.read_text(encoding="utf-8-sig")):
+            # 'A4430' is Aramaic, which Strong numbers with the Hebrew
+            numbers = "".join(f"{initial}{int(digits)}|" for code in entry.get("StrongCodes") or []
+                              if (digits := re.sub(r"\D", "", code)))
+            for base in entry["BaseForms"]:
+                for meaning in base.get("LEXMeanings") or []:
+                    english = next(s for s in meaning["LEXSenses"] if s["LanguageCode"] == "en")
+                    field = (meaning.get("LEXSubDomains") or meaning.get("LEXDomains") or [{}])[0]
+                    sense_id = initial + meaning["LEXID"]
+                    senses.append((work_id, sense_id, entry["Lemma"], phrase.letters(entry["Lemma"]), f"|{numbers}",
+                                   ", ".join(english["Glosses"] or []),
+                                   _ubs_text((english.get("DefinitionShort") or "").lstrip("= ")),
+                                   field.get("Domain"), field.get("DomainCode"),
+                                   ", ".join(meaning.get("LEXSynonyms") or []) or None,
+                                   ", ".join(meaning.get("LEXAntonyms") or []) or None,
+                                   _ubs_text(english.get("Comments"))))
+                    uses |= {(NUM_TO_OSIS[int(ref[:3])], int(ref[3:6]), int(ref[6:9]), sense_id)
+                             for ref in meaning.get("LEXReferences") or []}
+        conn.executemany("INSERT INTO word_senses VALUES (?,?,?,?,?,?,?,?,?,?,?,?)", senses)
+        conn.executemany("INSERT INTO sense_uses VALUES (?,?,?,?)", sorted(uses))
+        print(f"{work_id}: {len(senses)} senses, {len(uses)} verses under them")
+    conn.commit()
+
+
+def _by_place(rows) -> dict[tuple, list]:
+    places: dict[tuple, list] = {}
+    for book, chapter, verse, *rest in rows:
+        places.setdefault((book, chapter, verse), []).append(rest)
+    return places
+
+
+def _other_greek_numberings() -> list[dict[tuple, list[tuple[str, int]]]]:
+    """Each New Testament verse's words as (letters, number), from STEPBible and from unfoldingWord. Neither
+    project's numbers come from the Berean's or from MACULA's, so two that agree are worth more than one."""
+    codes = [NUM_TO_OSIS[n] for n in range(40, 67)]
+    step: dict[tuple, list] = {}
+    abbreviations = dict(zip("Mat Mrk Luk Jhn Act Rom 1Co 2Co Gal Eph Php Col 1Th 2Th 1Ti 2Ti Tit Phm Heb Jas 1Pe 2Pe "
+                             "1Jn 2Jn 3Jn Jud Rev".split(), codes))
+    for path in (OPEN_DATA / "stepbible-data").glob("Translators*/TAGNT*"):
+        for line in path.read_text(encoding="utf-8-sig").split("\n"):
+            place = re.match(r"(\w{3})\.(\d+)\.(\d+)[^#\t]*#\d+", line)
+            cells = line.split("\t")
+            if place and (number := re.match(r"G(\d+)", cells[3])):
+                step.setdefault((abbreviations[place[1]], int(place[2]), int(place[3])), []).append(
+                    (phrase.letters(cells[1].split(" (")[0]), int(number[1])))
+    unfolding: dict[tuple, list] = {}
+    for file_number, book in enumerate(codes, start=41):
+        chapter = verse = 0
+        text = next((OPEN_DATA / "uw-ugnt").glob(f"{file_number}-*.usfm")).read_text(encoding="utf-8")
+        for m in re.finditer(r'\\c (\d+)|\\v (\d+)|\\w ([^|]+)\|[^\\]*?strong="G(\d+)\d"', text):
+            if m[1]:
+                chapter = int(m[1])
+            elif m[2]:
+                verse = int(m[2])
+            else:
+                unfolding.setdefault((book, chapter, verse), []).append((phrase.letters(m[3]), int(m[4])))
+    return [step, unfolding]
+
+
+def derive_word_ids(conn: sqlite3.Connection) -> None:
+    """Which dictionary word each MACULA and Septuagint word is (schema.sql, word_ids).
+
+    Greek: the number that two of the Berean, STEPBible and unfoldingWord give the word, or else the
+    Berean's, since MACULA's follow the form (δεῖ under "bind"). Hebrew: OSHB's number, whose letters part
+    homographs. Either falls back to MACULA's own number where the texts differ.
+    """
+    entries: dict[int, set[str]] = {}
+    for row in step_greek_rows():
+        entries.setdefault(int(row[0][1:]), set()).update(phrase.letters(w) for w in re.split(r"[,/ ]+", row[3]) if w)
+    lemmas: dict[int, collections.Counter] = {}
+    for number, lemma in conn.execute("SELECT strongs_id, lemma FROM morphology WHERE work_id='macula-greek-sblgnt'"):
+        if (number or "").isdigit():
+            lemmas.setdefault(int(number), collections.Counter())[phrase.letters(lemma)] += 1
+    head = {}
+    for row in step_greek_rows():
+        if re.search(r"= a (Form|Spelling) of", row[1]) and row[2].startswith("G"):  # a name's can be Hebrew
+            number, target = int(row[0][1:]), int(re.sub(r"\D", "", row[2]))
+            # STEP calls ἦν a form of εἰμί, and also Σαῦλος of Παῦλος and Ναζωραῖος of Ναζαρέθ. A number
+            # MACULA files under its own headword, and not its target's, is a word in its own right.
+            lemma = lemmas[number].most_common(1)[0][0] if number in lemmas else None
+            if lemma not in entries[number] or lemma in entries.get(target, ()):
+                head[number] = target
+    by_headword = {word: n for n in sorted(entries, reverse=True) for word in entries[n]}
+
+    def greek_id(number: str | int | None) -> str | None:
+        digits = re.sub(r"\D", "", str(number or ""))
+        return f"G{head.get(int(digits), int(digits))}" if digits and int(digits) else None
+
+    def bare(text: str | None) -> str:
+        return re.sub(r"[^\w]", "", unicodedata.normalize("NFC", text or "")).casefold()
+
+    def taken(words: list[tuple], form: str) -> str | None:
+        same = next((pair for pair in words if pair[0] == form), None)
+        if same:
+            words.remove(same)
+        return greek_id(same[1]) if same else None
+
+    berean = _by_place(conn.execute(
+        "SELECT book, chapter, verse, surface_form, strongs_id FROM interlinear_words "
+        "WHERE work_id='berean-greek' AND strongs_id IS NOT NULL ORDER BY book, chapter, verse, word_position"))
+    others = _other_greek_numberings()
+    out = []
+    by_form: dict[str, collections.Counter] = {}
+    for place, words in _by_place(conn.execute(
+            "SELECT book, chapter, verse, word_position, surface_form, strongs_id, lemma FROM morphology "
+            "WHERE work_id='macula-greek-sblgnt' ORDER BY book, chapter, verse, word_position")).items():
+        texts = [[(phrase.letters(form), number) for form, number in berean.get(place, [])],
+                 *(list(text.get(place, [])) for text in others)]
+        for position, form, number, lemma in words:
+            votes = collections.Counter(v for text in texts if (v := taken(text, phrase.letters(form))))
+            word_id = votes.most_common(1)[0][0] if votes else greek_id(number)  # a tie goes to the Berean
+            if lemma == "εὐθύς":  # all three count it as εὐθέως, but the lexicons have an entry for each
+                word_id = "G2117"
+            # Strong passed over some words, which STEP numbers after his last (5624) and others file under a
+            # neighbour: ὀλιγοπιστία under ὀλιγόπιστος, the spice ἄμωμον under ἄμωμος
+            own = by_headword.get(phrase.letters(lemma), 0)
+            if number == "0" or own > 5624 and greek_id(own) in votes:
+                word_id = greek_id(own)
+            by_form.setdefault(bare(form), collections.Counter())[word_id] += 1
+            out.append(("macula-greek-sblgnt", *place, position, word_id, None, None))
+    for book, chapter, verse, position, number in conn.execute(
+            "SELECT book, chapter, verse, word_position, strongs_id FROM morphology WHERE work_id='lxx-lemmas'"):
+        out.append(("lxx-lemmas", book, chapter, verse, position, greek_id(number), None, None))
+
+    oshb = _by_place(conn.execute(
+        "SELECT book, chapter, verse, surface_form, strongs_id FROM morphology WHERE work_id='morphhb-wlc' "
+        "ORDER BY book, chapter, verse, word_position"))
+    greek = {}
+    # MACULA prints χ and ξ in each other's place throughout this column: δόχα for δόξα, ἀρξῇ for ἀρχῇ
+    swapped = str.maketrans("χξΧΞ", "ξχΞΧ")
+    with open(OPEN_DATA / "macula-hebrew" / "WLC" / "tsv" / "macula-hebrew.tsv", newline="", encoding="utf-8") as f:
+        for row in csv.DictReader(f, delimiter="\t"):
+            form = row["greek"].translate(swapped)
+            if bare(form):  # a few thousand hold only a mark
+                # a form the New Testament has takes its number there, or εἶδον is "know" in one
+                # testament and "see" in the other
+                known = by_form.get(bare(form))
+                greek[macula_node_id(row["xml:id"])] = (
+                    form, known.most_common(1)[0][0] if known else greek_id(row["greekstrong"]))
+    for place, words in _by_place(conn.execute(
+            "SELECT book, chapter, verse, word_position, surface_form, strongs_id, node_id, word_class "
+            "FROM morphology WHERE work_id='macula-hebrew-wlc' ORDER BY book, chapter, verse, word_position")).items():
+        # OSHB writes prefixes as letters before the number: 'c/2617 a' over וָ/חֶסֶד
+        left = [(_hebrew_letters(part), number.replace(" ", ""))
+                for form, numbers in oshb.get(place, []) if numbers
+                for part, number in zip(form.split("/"), numbers.split("/")) if number[:1].isdigit()]
+        for position, form, number, node, _ in words:
+            letters = _hebrew_letters(form or "")
+            same = next((pair for pair in left if pair[0] == letters), None)
+            if same:
+                left.remove(same)
+            # MACULA's lettered numbers are its own, for prefixes and suffixes
+            own = f"H{int(number)}" if number and number.isdigit() else None
+            word_id = own if not same else None if same[1].endswith("+") else f"H{same[1]}"
+            out.append(("macula-hebrew-wlc", *place, position, word_id, *greek.get(node, (None, None))))
+    conn.executemany("INSERT INTO word_ids VALUES (?,?,?,?,?,?,?,?)", out)
+    conn.commit()
+    print(f"word_ids: {len(out)} words, {sum(1 for r in out if r[6])} with the Septuagint's word for them")
+
+
 def main() -> None:
     conn = init_db()
     ingest_scrollmapper(conn)
@@ -2789,6 +3071,9 @@ def main() -> None:
     set_versification(conn)
     derive_scripture_links(conn)
     derive_dss_variants(conn)
+    ingest_dictionaries(conn)
+    ingest_ubs_dictionaries(conn)
+    derive_word_ids(conn)        # after the Berean, MACULA, OSHB and Septuagint words
     conn.close()
     print(f"\nBuild complete: {DB_PATH}")
 

@@ -43,6 +43,7 @@ import study_gaps
 import study_notes_query
 import study_structure
 import twot_lookup
+import word_study
 
 # How often SQLite runs the progress handler, in VM instructions. Low enough that a long scan is
 # interrupted promptly, high enough that the callback is not a measurable cost on fast queries.
@@ -63,6 +64,7 @@ REGISTRY: dict[str, Spec] = {
     # bible-text.db
     "bible_word": Spec(query.lookup_word_annotated, "bible-text"),
     "bible_concordance": Spec(query.lookup_concordance, "bible-text"),
+    "bible_word_study": Spec(word_study.lookup_word_study, "bible-text"),
     "bible_search": Spec(query.lookup_search, "bible-text"),
     "bible_domain": Spec(query.lookup_domain, "bible-text"),
     "bible_verse": Spec(query.lookup_verse, "bible-text"),

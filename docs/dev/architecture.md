@@ -105,8 +105,8 @@ short. `AGENTS.md` keeps the rules that break things if forgotten.
   text, cross-references and lexicon from `bible-text.db` into `docs/content/assets/popups/`
   (committed, since CI cannot rebuild the database; open-tier sources only, because it ships to the
   browser), and `hooks/popups.py` writes the study index from frontmatter and page text on every
-  build, after `draft_pages.py`, so a draft never appears in a pop-up. Word counts match on the
-  exact Strong's id, as `bible_concordance` does, so a pop-up agrees with the count a study was
+  build, after `draft_pages.py`, so a draft never appears in a pop-up. Word counts follow
+  `bible_concordance`, by dictionary word in Greek (`word_ids`) and by exact Strong's id in Hebrew, so a pop-up agrees with the count a study was
   checked against. A word opened from a form on the page also gets that form's grammar in plain
   English (`parse/` + `grammar.json`, STEP's TEGMC/TEHMC), and a name gets who it is (TIPNR's
   individuals, family, and a link into the family tree where `genealogy_check.py` matches one) and

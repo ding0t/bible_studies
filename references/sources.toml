@@ -130,9 +130,7 @@ fallback_note = "not in the critical Greek text; printed here from the Majority 
 # expected set so drift is visible.
 [ingest]
 raw_only = [
-  "references/open-data/hebrew-lexicon",
   "references/open-data/scrollmapper-bible-databases-deuterocanonical",
-  "references/open-data/strongs",
   "references/restricted-data/bhsa",
   "references/restricted-data/mounce-dictionary",
 ]
@@ -547,13 +545,40 @@ limits = [
 kind = ["index"]
 era = "early-modern"
 language = "he"
-applies_to = ["strongs"]
+applies_to = ["strongs-hebrew", "strongs-greek"]
 purpose = "A numbering system linking every KJV English word to an original-language lexeme."
 strengths = ["A universal join key. Nearly every tool here speaks Strong's numbers, which is what makes cross-tool lookup possible at all."]
 limits = [
   "1890, and an INDEX rather than a lexicon: the glosses are brief and tuned to the KJV's choices, not to the range of a word.",
   "Notorious for flattening distinct senses into one entry. Never build a word study on a Strong's gloss alone -- go to Louw-Nida, TWOT or BDB for meaning.",
 ]
+
+[profiles.bdb]
+kind = ["lexicon"]
+era = "modern"
+language = "he"
+applies_to = ["bdb"]
+purpose = "Brown, Driver and Briggs' Hebrew lexicon (1906), in openscriptures' outline."
+strengths = ["Parts homographs by letter (H2617a) and prints how often a word occurs, which is an independent check on a count."]
+limits = ["The outline abridges the printed articles, and the lexicon predates Ugaritic and the Dead Sea Scrolls. Check a contested sense against the UBS dictionary or TWOT."]
+
+[profiles.abbott-smith]
+kind = ["lexicon"]
+era = "modern"
+language = "grc"
+applies_to = ["abbott-smith"]
+purpose = "Abbott-Smith's Manual Greek Lexicon of the New Testament (1922), abridged by STEPBible."
+strengths = ["Names the Hebrew a Greek word chiefly renders in the Septuagint, with the verses under each sense."]
+limits = ["Abridged, and older than most work on the papyri. STEPBible repeats an article where it divides a word by meaning."]
+
+[profiles.ubs-dictionaries]
+kind = ["lexicon"]
+era = "modern"
+language = "multi"
+applies_to = ["ubs-greek", "ubs-hebrew"]
+purpose = "The United Bible Societies' dictionaries of the Greek New Testament and of Biblical Hebrew: every sense of a word, defined, with the verses it is used in and its field of meaning."
+strengths = ["Says which sense its editors give a verse, and lists a verse under two senses where they judge both live (ἄνωθεν at John 3:3).", "Openly licensed, unlike the domain codes in MACULA."]
+limits = ["The sense given to a verse is an editorial judgment to weigh against the context.", "Very common words have no verse list, so no sense at a verse means 'not listed'. The Hebrew dictionary is version 0.9.4, about 99% complete."]
 
 [profiles.louw-nida]
 kind = ["lexicon"]

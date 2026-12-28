@@ -171,6 +171,26 @@ def bible_concordance(strongs: str, book: str | None = None, work_id: str | None
 
 
 @mcp.tool()
+def bible_word_study(book: str, chapter: int, verse: int, verse_end: int | None = None,
+                     word: str | None = None, limit: int = 60) -> dict:
+    """The word study behind a verse or short passage. Start here for what a word means.
+
+    Without `word`: every noun, verb, adjective and adverb there, with its dictionary word, what the BSB
+    and ULT have for it, the sense the UBS dictionary lists the verse under, how often each writer uses
+    it, and its link through the Septuagint (the Greek chosen for a Hebrew word and that word's New
+    Testament uses, or the Hebrew behind a Greek one).
+
+    With `word` (Greek, Hebrew, a Strong's number, or the English word printed there): also every sense,
+    two dictionary articles, everything the BSB has for it, the other words in the same field of meaning,
+    and every use with its sense marked [a], [b].
+
+    Every source here is openly licensed. The sense is the dictionary editors' judgment, to weigh against
+    the context; a verse under two senses is one they found open. `counted_apart_from` names words a
+    count by lemma would have mixed in."""
+    return _lookup("bible_word_study", locals())
+
+
+@mcp.tool()
 def bible_search(phrase: str, translation: str | None = None, book: str | None = None,
                  limit: int = 50) -> dict:
     """Every verse of one open translation containing an exact wording, with totals by book.

@@ -68,7 +68,8 @@ completes.
 ## Phase 4 — Exegesis: content, words, and genre lens
 
 - **Word studies**: the Hebrew, Aramaic or Greek, gloss and pronunciation, for each key or ambiguous
-  term. For a load-bearing or contested one, work [word-study-method.md](word-study-method.md).
+  term. Run `bible_word_study` on the passage first, then with `word` for each term that matters. For a
+  load-bearing or contested one, work [word-study-method.md](word-study-method.md).
 - **Check what an English word translates before arguing from it.** `bible_interlinear` gives the
   ULT's alignment and `interlinear="bsb"` the Berean's; `bible_alignment_diff` lists where they
   differ, a lead to weigh. If the key word is ranked in

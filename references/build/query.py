@@ -233,6 +233,9 @@ def _require_same_language(conn: sqlite3.Connection, strongs: str, work_id: str)
                          f"{work_id} is not a text in that language.")
 
 
+GREEK = "macula-greek-sblgnt"
+
+
 def _strongs_rows(conn: sqlite3.Connection, strongs: str, columns: str, where: list[str],
                   params: list) -> list[dict]:
     """Morphology rows carrying one Strong's number, however each source stores it.
@@ -241,11 +244,19 @@ def _strongs_rows(conn: sqlite3.Connection, strongs: str, columns: str, where: l
     that work has no plain ones -- the rule export_popups.py applies, because MACULA's letters are
     not always senses of the plain word (0539a is "foster-father", a sense of H539; 0001b is the
     Aramaic emphatic ending, nothing to do with H1). A lettered query ("H539a") matches that letter.
+
+    MACULA's Greek is read by word_ids instead. Its numbers follow the form, so G1510 found 138 of the
+    2,458 uses of "to be", and they file δεῖ under G1210, so "must" was counted as "bind". The number
+    of one form (G2258, ἦν) still finds that form.
     """
     wanted = parse_strongs_id(strongs.lstrip("GHgh"))
     if wanted is None:
         raise ValueError(f"not a Strong's number: {strongs!r}")
     number, letter = wanted
+    by_word = [] if letter or strongs[:1] in "Hh" else [dict(r) for r in conn.execute(
+        f"SELECT {columns} FROM word_ids CROSS JOIN morphology USING (work_id, book, chapter, verse, word_position) "
+        f"WHERE {' AND '.join(['word_id = ?', 'work_id = ?', *where])} ORDER BY work_id, book, chapter, verse",
+        [f"G{number}", GREEK, *params])]
     # a cheap substring prefilter; the parse below makes it exact
     where = ["strongs_id LIKE ?", *where]
     params = [f"%{number}%", *params]
@@ -266,6 +277,8 @@ def _strongs_rows(conn: sqlite3.Connection, strongs: str, columns: str, where: l
                    if not sense or r["work_id"] not in with_plain]
     for _, r in matched:
         del r["_stored"]
+    if by_word:
+        return [r for _, r in matched if r["work_id"] != GREEK] + by_word
     return [r for _, r in matched]
 
 

@@ -67,8 +67,8 @@ words still missing a number.
 
 The card already shows the gloss, the counts and every place a rare word occurs, so don't restate
 those as lists. State the count or the "only here" the argument needs, verified with
-`bible_concordance` and recorded as `evidence:`. The card counts on the exact Strong's id, as
-`bible_concordance` does, so a stated count that disagrees is contradicted on the same page.
+`bible_concordance` and recorded as `evidence:`. The card counts as
+`bible_concordance` does, by dictionary word in Greek and by exact Strong's id in Hebrew, so a stated count that disagrees is contradicted on the same page.
 
 Never wrap Hebrew or Aramaic in markdown bold (style-guide.md, "Hebrew/RTL text"; Check 9).
 

@@ -110,8 +110,8 @@ uv run python build.py              # rebuild bible-text.db
 uv run python lookup.py bible_passage "Rom 8:28-30"   # any MCP lookup from the command line
 ```
 
-Beginning work on a passage: call the `passage_brief` MCP tool first; for several other lookups use
-`research_batch_run`; to count or find a wording, use `bible_search` or `study_search` (ESV) and write no
+Beginning work on a passage: call the `passage_brief` MCP tool first; for what a word means there,
+`bible_word_study`; for several other lookups, `research_batch_run`; to count or find a wording, use `bible_search` or `study_search` (ESV) and write no
 SQL. Every lookup takes any book name or code, or `reference="Rom 8:28-30"`.
 
 ## Where the rest lives

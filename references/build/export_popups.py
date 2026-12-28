@@ -179,8 +179,9 @@ def clean_gloss(gloss: str) -> str:
 
 
 def usage(conn, work_id: str) -> tuple[Counter, dict[int, Counter], dict[int, list]]:
-    """Occurrences and contextual glosses per Strong's number, parsed by query.parse_strongs_id as
-    bible_concordance parses it, so a pop-up agrees with the count a study was checked against.
+    """Occurrences and contextual glosses per Strong's number, counted as bible_concordance counts them,
+    so a pop-up agrees with the count a study was checked against: a Greek word by its dictionary word
+    (word_ids), and one form of it (G2258, "was") by that form's own number.
     MACULA's lettered ids are not always senses of the plain word (0539a is "foster-father", a
     sense of H539; 0001b is the Aramaic emphatic ending, glossed "king", nothing to do with H1), so
     they count only for a number that has no plain rows at all.
@@ -190,10 +191,19 @@ def usage(conn, work_id: str) -> tuple[Counter, dict[int, Counter], dict[int, li
     lettered: Counter = Counter()
     glosses = {True: defaultdict(Counter), False: defaultdict(Counter)}
     places = {True: defaultdict(dict), False: defaultdict(dict)}
-    for row in conn.execute(
-            "SELECT strongs_id, gloss, book, chapter, verse FROM morphology "
-            "WHERE work_id=? AND strongs_id != '' ORDER BY rowid", (work_id,)):
-        parsed = query.parse_strongs_id(row["strongs_id"])
+    rows = conn.execute(
+        "SELECT m.strongs_id, w.word_id, m.gloss, book, chapter, verse FROM morphology m "
+        "LEFT JOIN word_ids w USING (work_id, book, chapter, verse, word_position) "
+        "WHERE work_id=? AND m.strongs_id != '' ORDER BY m.rowid", (work_id,)).fetchall()
+    words = {row["word_id"] for row in rows} if work_id == query.GREEK else set()
+    counted = []
+    for row in rows:
+        numbers = {row["strongs_id"]}
+        if words:
+            numbers = {row["word_id"], *(f"G{int(n)}" for n in numbers if n.isdigit() and f"G{int(n)}" not in words)}
+        counted += [(number.lstrip("G"), row) for number in numbers if number]
+    for number, row in counted:
+        parsed = query.parse_strongs_id(number)
         if not parsed:
             continue
         number, is_plain = parsed[0], not parsed[1]

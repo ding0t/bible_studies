@@ -121,6 +121,7 @@ CREATE TABLE interlinear_words (     -- the text the BSB translates, word by wor
 );
 CREATE INDEX idx_interlinear_ref ON interlinear_words(book, chapter, verse);
 CREATE INDEX idx_morph_strongs ON morphology(strongs_id);
+CREATE INDEX idx_morph_lemma ON morphology(lemma);
 CREATE INDEX idx_morph_domain ON morphology(domain_code);
 CREATE INDEX idx_morph_node ON morphology(work_id, node_id);   -- pointer resolution for subject_ref/referent
 CREATE INDEX idx_morph_role ON morphology(syntactic_role);
@@ -435,3 +436,54 @@ CREATE TABLE place_locations (      -- where a biblical place is thought to be, 
 );
 CREATE INDEX idx_places_name ON place_locations(name COLLATE NOCASE);
 CREATE INDEX idx_places_nameid ON place_locations(name_id);
+
+CREATE TABLE dictionary (           -- open dictionaries, keyed the way word_ids names a word
+    work_id TEXT NOT NULL REFERENCES works(work_id),
+    word_id TEXT NOT NULL,          -- 'G1163', 'H430', 'H2617a' (OSHB's letter for a homograph)
+    headword TEXT NOT NULL,
+    transliteration TEXT,
+    part_of_speech TEXT,
+    gloss TEXT,
+    entry TEXT                      -- the article as plain text, a sense to a line
+);
+CREATE INDEX idx_dictionary_word ON dictionary(word_id);
+
+CREATE TABLE word_ids (             -- which dictionary word each tagged word is, settled between two
+                                    -- independent taggings. morphology.strongs_id cannot be counted
+                                    -- for this: MACULA files 'it is necessary' under 'bind', and
+                                    -- spreads 'to be' over a number for each of its forms.
+    work_id TEXT NOT NULL REFERENCES works(work_id),
+    book TEXT NOT NULL, chapter INTEGER NOT NULL, verse INTEGER NOT NULL,
+    word_position INTEGER NOT NULL, -- joins morphology
+    word_id TEXT,                   -- null on Hebrew prefixes and suffixes, and on the first half
+                                    -- of a two-word name, so Bethel is counted once
+    lxx_form TEXT,                  -- Hebrew only: the Septuagint's word for it, as printed there
+    lxx_word_id TEXT,               -- null where the source gives a form without a number
+    PRIMARY KEY (work_id, book, chapter, verse, word_position)
+);
+CREATE INDEX idx_word_ids_word ON word_ids(word_id, work_id, book, lxx_word_id);
+CREATE INDEX idx_word_ids_lxx ON word_ids(lxx_word_id, word_id);
+
+CREATE TABLE word_senses (          -- each sense of a word, from the UBS dictionaries of Hebrew and Greek
+    work_id TEXT NOT NULL REFERENCES works(work_id),
+    sense_id TEXT PRIMARY KEY,      -- 'G000508001001000': sorts an entry's senses in its own order
+    headword TEXT NOT NULL,
+    letters TEXT NOT NULL,          -- the headword without accents or points, as phrase.letters has it
+    numbers TEXT NOT NULL,          -- '|H4428|H4430|': an entry may cover Hebrew and Aramaic
+    glosses TEXT,
+    definition TEXT,
+    field TEXT,                     -- the field of meaning, in words
+    field_code TEXT,
+    synonyms TEXT, antonyms TEXT,   -- Hebrew only
+    comment TEXT
+);
+CREATE INDEX idx_senses_field ON word_senses(field_code);
+
+CREATE TABLE sense_uses (           -- the verses the dictionary lists under each sense, Hebrew ones in
+                                    -- Hebrew numbering. A verse under two senses is an editor's doubt,
+                                    -- or a play on words, and both rows stand.
+    book TEXT NOT NULL, chapter INTEGER NOT NULL, verse INTEGER NOT NULL,
+    sense_id TEXT NOT NULL REFERENCES word_senses(sense_id),
+    PRIMARY KEY (book, chapter, verse, sense_id)
+) WITHOUT ROWID;
+CREATE INDEX idx_sense_uses_sense ON sense_uses(sense_id);

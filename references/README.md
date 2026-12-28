@@ -57,10 +57,10 @@ python3 references/check_sources.py --quiet  # only problems
 It reports two things. **Undocumented** (exit 1) is a directory under `open-data/` or
 `restricted-data/` that this file never mentions — add a row. **raw-only** is a source that *is*
 documented but that `build.py` does not ingest, so `query.py` and the MCP tools cannot see it and it
-must be read as raw files; that list is currently `greek-resources`, `hebrew-lexicon`,
-`scrollmapper-bible-databases-deuterocanonical`, `strongs`, `bhsa` and `mounce-dictionary`.
-`stepbible-data` counts as ingested because its TIPNR proper-names file is; its lexicons and tagged
-Bibles are still read as raw files. Which ingests exist is read out of `build.py` itself, so adding one updates the
+must be read as raw files; that list is currently
+`scrollmapper-bible-databases-deuterocanonical`, `bhsa` and `mounce-dictionary`.
+`stepbible-data` counts as ingested because parts of it are: the TIPNR proper names, the Greek
+lexicon and the tagged Greek New Testament's numbers. Its Hebrew lexicon is read as a raw file. Which ingests exist is read out of `build.py` itself, so adding one updates the
 check for free.
 
 ### The source catalog (`references/sources.toml`)
@@ -815,6 +815,7 @@ restart it after a change here.
 | `research_batch_tools` | The lookups a batch can run, and their arguments |
 | `bible_verse` | One verse: text, word-by-word morphology, translators' notes |
 | `bible_passage` | A range or a whole chapter, text only |
+| `bible_word_study` | The word study behind a verse: senses, counts by writer, the Septuagint link, every use |
 | `bible_search` | Where, and how often, a wording occurs in an open translation |
 | `bible_word` | Every occurrence of a Strong's number or lemma, with form, gloss and domain |
 | `bible_concordance` | References for a Strong's number, or its count in each source |
@@ -1127,6 +1128,23 @@ worked until you read the file — check for `<!DOCTYPE` before trusting it. `cc
 primary text.
 
 ## Word study & original-language tools
+
+**Start with `bible_word_study`** (`references/build/word_study.py`). It needs no private file: with
+`$BIBLE_MEDIA_ROOT` absent it answers in full. What it rests on:
+
+| Part of the answer | Source | Licence |
+|---|---|---|
+| Text, word class, glosses | MACULA Greek (SBLGNT) and Hebrew (WLC) | CC BY 4.0 |
+| Which dictionary word it is | Greek: the number two of the Berean, STEPBible and unfoldingWord agree on. Hebrew: OSHB | public domain, CC BY, CC BY-SA |
+| Senses, fields of meaning, the verses under each | UBS Dictionaries of the Greek New Testament and of Biblical Hebrew | CC BY-SA 4.0 |
+| Dictionary articles | Abbott-Smith (STEPBible's TBESG), Brown-Driver-Briggs, Strong | CC BY, public domain |
+| The Septuagint's word for a Hebrew word | MACULA Hebrew | CC BY 4.0 |
+
+Know its limits. A Greek count follows the dictionary word, so it can differ from a count by MACULA's
+lemma, which files δεῖ under δέω. The Septuagint links cover about three words in four, and in Daniel
+they follow a different Greek text from Brenton's. The UBS dictionaries give no verse list for very
+common words (εἰμί, כֹּל). MACULA's own domain codes, which `bible_domain` reads, are used by its makers
+"with permission", so quote the UBS field instead.
 
 For the Hebrew/Aramaic/Greek word studies AGENTS.md requires (original text + gloss + pronunciation), prefer the forked data in `open-data/` (`hebrew-lexicon`, `strongs`, `morphhb`, `stepbible-data`, `greek-resources`) for agent/offline use — queried via `bible-text.db` above. For quick manual lookups:
 

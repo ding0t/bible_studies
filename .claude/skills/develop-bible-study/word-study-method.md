@@ -4,6 +4,11 @@ An operationalized version of the diachronic → synchronic → conclusion metho
 
 Phase 4 of [SKILL.md](SKILL.md) links here. Use the full method below for words that are load-bearing or ambiguous in context (Paul's "righteousness" in Rom. 1:17, "flesh" in Rom. 8, etc.) — not for every noun that happens to have a Strong's number. For a routine term, the lighter treatment already in Phase 4 (Strong's number, gloss, pronunciation) is sufficient; reaching for the full apparatus below on a word whose meaning isn't actually in question is padding, not rigor.
 
+**Start from `bible_word_study`**, with `word` set to the term. One call gives Step 1 its Septuagint link
+and Step 2 its uses by writer, each marked with the sense the UBS dictionary gives it, so the same
+question gets the same evidence every time. The judgment is still yours: test the sense listed for the
+passage against the context, and where two are listed, say why you took one or kept both.
+
 ## Step 1 — Diachronic: how the word arrived here
 
 Trace the word's usage *through time*, in order: Classical Greek, then the Septuagint (LXX — the Greek OT Paul and the early church actually read), then other Hellenistic Jewish literature (apocrypha, pseudepigrapha, rabbinic sources, Qumran/Dead Sea Scrolls), then — for Greek terms specifically — the documentary papyri (private letters, receipts, contracts; Moulton & Milligan's *Vocabulary of the Greek Testament*, see [references/README.md](../../../references/README.md#word-study--original-language-tools)). The papyri matter because they're *not* literary or theological writing — they show how a word was used in ordinary first-century speech, which is a check against reading a NT term as more technical or "special" than it actually was outside a theological text. The goal throughout is a *range* of attested meanings, not a single "root meaning."
@@ -19,6 +24,7 @@ the answer is a number: if it is large, the word is carrying no weight and the s
 
 **And a surprisingly *small* count is more often the query than the corpus.** `concordance δεῖ
 --book John` returns one row for the whole gospel, because MACULA files most occurrences under δέω.
+Count by number (G1163) or with `bible_word_study`, which both follow the dictionary word.
 `query.py` now warns when the bare string appears in far more verses than the lemma returns rows,
 but the warning has a threshold and silence is not a clearance. Read the number against the passage
 you just read: an implausible count is a bug report about the query. See **Query traps** in
