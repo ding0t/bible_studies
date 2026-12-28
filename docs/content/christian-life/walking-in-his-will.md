@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Romans 12:1-2"
 bible_references: ["Romans 1:28", "Romans 2:17-23", "Romans 6:13-19", "Proverbs 3:5-6", "Proverbs 16:9", "Psalm 32:8", "Acts 15:28", "1 Corinthians 16:7", "Titus 3:5", "1 John 4:1", "Romans 12:3-8", "Romans 14:22", "Colossians 1:9-10", "Colossians 4:12", "Ephesians 2:1-2", "Ephesians 2:10", "Ephesians 5:2", "Ephesians 5:8-17", "Ephesians 6:5-8", "Colossians 3:22-24", "1 Corinthians 7:17-24", "1 Corinthians 7:37-39", "Romans 8:29", "Psalm 32:8-9", "Acts 13:2", "Acts 22:14-15", "Philippians 1:9-10", "Philippians 2:13", "Deuteronomy 29:29", "Micah 6:8", "1 Thessalonians 4:3", "1 Thessalonians 5:18", "1 Timothy 2:4", "2 Peter 3:9", "Matthew 18:14", "John 6:40", "1 Corinthians 1:1", "1 Corinthians 12:11", "Jeremiah 1:5", "Psalm 139:16", "Galatians 1:15-16", "2 Timothy 2:20-21", "Matthew 6:10", "Matthew 26:39-42", "Luke 22:42", "John 4:34", "John 5:30", "John 6:38", "John 7:17", "James 1:5", "James 4:13-15", "Psalm 143:10", "Psalm 40:8", "Hebrews 10:5-10", "Hebrews 13:20-21", "Acts 16:6-10", "1 John 2:17", "1 Peter 1:14", "2 Corinthians 3:18"]
 date_created: 2026-11-04
-date_modified: 2026-12-26
+date_modified: 2026-12-28
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -116,7 +116,7 @@ two verses above stand at the turn, and the rest of the letter fills them in: hu
 strong (Romans 14:1-15:13). That is "the will of God" in Paul's own sentences.
 
 The verb at the end of verse 2 is δοκιμάζω (*dokimazō*, dok-ee-MAD-zo, G1381). It means to test
-something and, having tested it, to approve it, as a metal is tried and passed. It occurs 23 times
+something and, having tested it, to approve it, as a metal is tried and passed. It occurs 22 times
 in the New Testament, and four of them are in Romans. Three of those four tell a story:
 
 | | The mind | What it does with God |
@@ -465,7 +465,7 @@ be standing in the next. So present yourself to Him today, and walk.
 
 - *English Standard Version* (Crossway), the study's default translation; *New International
   Version* (Biblica) and *Berean Standard Bible* (public domain) compared at Romans 12:2.
-- SBLGNT and MACULA Greek for the Greek text and word counts (δοκιμάζω 23 times, συσχηματίζω twice,
+- SBLGNT and MACULA Greek for the Greek text and word counts (δοκιμάζω 22 times, συσχηματίζω twice,
   μεταμορφόω four times, θέλημα 62 times); Westminster Leningrad Codex for Psalm 143:10, Micah 6:8
   and Deuteronomy 29:28; the Septuagint's θέλημα at Psalm 143:10 and Psalm 40:8 (LXX 142:10;
   39:9), from the repo's LXX lemma data.

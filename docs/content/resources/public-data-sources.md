@@ -5,7 +5,7 @@ description: "A survey of the open Bible data that exists in this space — text
 tags: ["github", "lang/hebrew", "lang/greek", "lexicon", "strongs", "manuscripts", "licensing"]
 draft: false
 date_created: 2026-09-05
-date_modified: 2026-10-09
+date_modified: 2026-12-28
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -71,6 +71,7 @@ is why every one is checked separately.
 | [jcuenod/dictionary](https://github.com/jcuenod/dictionary) (Mounce's Concise Greek-English Dictionary) | William D. Mounce's concise NT Greek dictionary | **All-rights-reserved.** README states: "Copyright 1993 All Rights Reserved www.teknia.com/greek-dictionary" — free for non-commercial, non-revenue use provided the notice stays visible. Not a CC/PD license. | 🟡 Used, restricted | The copyright notice must be kept visible wherever this data is used/displayed — that's a condition of the grant, not just a courtesy. |
 | [Clear-Bible/macula-greek](https://github.com/Clear-Bible/macula-greek) | Per-word Greek NT (SBLGNT) morphology, lemma, gloss, and **Louw-Nida semantic domain codes** | CC BY 4.0 (Biblica, confirmed in `LICENSE.md`). Underlying sources (Nestle1904, SBLGNT, Berean Interlinear, Cherith glosses) are all PD or CC BY 4.0. **Caveat:** the Louw-Nida domain field (`@ln`, `@domain`) is drawn from UBS's MARBLE project "used with permission" **to Clear-Bible specifically** per their own license notes — not itself a blanket CC grant. Cite carefully, same spirit as the TWOT caveat on the `strongs` fork above. | ✅ Used | Turns the print-only Louw & Nida citation in the this site's word-study method into a queryable local source. |
 | [Clear-Bible/macula-hebrew](https://github.com/Clear-Bible/macula-hebrew) | Per-word Hebrew OT (WLC) morphology, lemma, gloss, and **SDBH semantic domain codes** — the Hebrew-side equivalent of Louw-Nida, which is Greek-only | CC BY 4.0 (Biblica, confirmed in `LICENSE.md`) | ✅ Used | |
+| [ubsicap/ubs-open-license](https://github.com/ubsicap/ubs-open-license) | The United Bible Societies' dictionaries of the Greek New Testament and of Biblical Hebrew: each sense of a word defined, with its field of meaning and the verses it is used in | CC BY-SA 4.0 (© United Bible Societies) | ✅ Used | Says which sense its editors give a word in a verse, from a source anyone may reuse. The domain codes inside the two MACULA datasets above are used there "with permission", so this is the one to build on |
 | [fhardison/hebrew-vocab-tools](https://github.com/fhardison/hebrew-vocab-tools) | Python query layer over `morphhb` + `HebrewLexicon` (both already forked above): lemma/Strong's/gloss lookups, plus paragraph/pericope chunking keyed to actual Masoretic markers (sof pasuq, samekh/pe) rather than modern chapter breaks | CC BY 4.0 (confirmed in README) | ✅ Used | Small (~9.5MB). Stagnant since 2022 but a finished, single-purpose tool — fine for this use. |
 
 ## Cross-references

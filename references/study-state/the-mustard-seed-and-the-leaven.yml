@@ -149,7 +149,7 @@ evidence:
   - {id: g2220-count, what: "zumoo 4x", tool: bible_concordance, args: {strongs: G2220, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "\"count\": 4", checked: 2026-12-05}
   - {id: g1470-count, what: "enkrupto only Matthew 13:33", tool: bible_concordance, args: {strongs: G1470, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "\"count\": 1", checked: 2026-12-05}
   - {id: g4568-count, what: "saton 2x", tool: bible_concordance, args: {strongs: G4568, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "\"count\": 2", checked: 2026-12-05}
-  - {id: g3398-matt, what: "mikros 6x in Matthew", tool: bible_concordance, args: {strongs: G3398, work_id: macula-greek-sblgnt, book: Matt, count_only: true}, expect_contains: "\"count\": 6", checked: 2026-12-05}
+  - {id: g3398-matt, what: "mikros 8x in Matthew, two of them the adverb mikron (26:39, 73)", tool: bible_concordance, args: {strongs: G3398, work_id: macula-greek-sblgnt, book: Matt, count_only: true}, expect_contains: "\"count\": 8", checked: 2026-12-28}
   - {id: h7603-count, what: "se'or 5x (Exod 12:15, 19; 13:7; Lev 2:11; Deut 16:4), not 10", tool: bible_concordance, args: {strongs: H7603, work_id: macula-hebrew-wlc, count_only: true}, expect_contains: "\"count\": 5", checked: 2026-12-05}
   - {id: esvsb-mt13-33, what: "ESVSB 39 litres, a hundred people", tool: study_note, args: {book: Matt, chapter: 13, verse: 33, work_id: esv-study-bible}, expect_contains: "39 liters", checked: 2026-12-05}
 

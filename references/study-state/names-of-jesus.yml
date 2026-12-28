@@ -142,7 +142,7 @@ evidence:
   - {id: mt16-15-esv, what: "ESV Matt 16:15", tool: study_verse, args: {book: Matt, chapter: 16, verse: 15, work_id: esv-study-bible}, expect_contains: "But who do you say that I am?", checked: 2026-10-18}
   - {id: mt16-16-esv, what: "ESV Matt 16:16", tool: study_verse, args: {book: Matt, chapter: 16, verse: 16, work_id: esv-study-bible}, expect_contains: "You are the Christ, the Son of the living God", checked: 2026-10-18}
   - {id: christos-count, what: "Christos G5547 528 in SBLGNT", tool: bible_concordance, args: {strongs: G5547, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "528", checked: 2026-10-18}
-  - {id: iesous-count, what: "Iesous G2424 910 in SBLGNT", tool: bible_concordance, args: {strongs: G2424, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "910", checked: 2026-10-18}
+  - {id: iesous-count, what: "Iesous G2424 911 in SBLGNT", tool: bible_concordance, args: {strongs: G2424, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "911", checked: 2026-12-28}
   - {id: mashiach-count, what: "mashiach H4899 38 in WLC", tool: bible_concordance, args: {strongs: H4899, work_id: macula-hebrew-wlc, count_only: true}, expect_contains: "38", checked: 2026-10-18}
   - {id: mk14-62-esv, what: "ESV Mark 14:62", tool: study_verse, args: {book: Mark, chapter: 14, verse: 62, work_id: esv-study-bible}, expect_contains: "I am, and you will see the Son of Man seated at the right hand of Power", checked: 2026-10-18}
   - {id: rev1-17-esv, what: "ESV Rev 1:17", tool: study_verse, args: {book: Rev, chapter: 1, verse: 17, work_id: esv-study-bible}, expect_contains: "Fear not, I am the first and the last", checked: 2026-10-18}

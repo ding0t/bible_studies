@@ -110,7 +110,7 @@ resources_consulted:
 last_updated: "2026-12-14"
 
 evidence:
-  - {id: dokimazo-count, what: "δοκιμάζω 23x in the NT", tool: bible_concordance, args: {strongs: G1381, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "23", checked: 2026-11-03}
+  - {id: dokimazo-count, what: "δοκιμάζω 22x in the NT", tool: bible_concordance, args: {strongs: G1381, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "22", checked: 2026-12-28}
   - {id: dokimazo-romans, what: "δοκιμάζω in Romans: 1:28, 2:18, 12:2, 14:22", tool: bible_concordance, args: {strongs: G1381, work_id: macula-greek-sblgnt, book: Rom}, expect_contains: "approve", checked: 2026-11-03}
   - {id: syschematizo-count, what: "συσχηματίζω twice (Rom 12:2; 1 Pet 1:14)", tool: bible_concordance, args: {strongs: G4964, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "2", checked: 2026-11-03}
   - {id: metamorphoo-count, what: "μεταμορφόω 4x (Matt 17:2; Mark 9:2; Rom 12:2; 2 Cor 3:18)", tool: bible_concordance, args: {strongs: G3339, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "4", checked: 2026-11-03}

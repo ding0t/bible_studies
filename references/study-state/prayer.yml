@@ -131,9 +131,9 @@ claims:
     sql: "SELECT COUNT(*) FROM morphology WHERE work_id='macula-greek-sblgnt' AND lemma='δέησις'"
     expect: 18
   - id: deomai-count
-    what: δέομαι, the verb behind it -- mostly people begging people
-    sql: "SELECT COUNT(*) FROM morphology WHERE work_id='macula-greek-sblgnt' AND lemma='δέομαι'"
-    expect: 12
+    what: δέομαι, the verb behind it -- 10 prayers to God, 12 of one person begging another (by lemma MACULA has only 12 of the 22; it files the rest under δέω)
+    sql: "SELECT COUNT(*) FROM word_ids WHERE work_id='macula-greek-sblgnt' AND word_id='G1189'"
+    expect: 22
   - id: deesis-beside-proseuche
     what: verses carrying both δέησις and προσευχή, which is why they are not synonyms
     sql: |
