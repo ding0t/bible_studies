@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-05",
+ "generated": "2026-12-28",
  "baseline": 0.0008513173914589782,
  "curve": [
   {
@@ -95,12 +95,12 @@
  ],
  "threshold": 18,
  "rules": {
-  "greek-unique-phrases": {
-   "links": 180,
-   "confirmed": 164,
-   "alone": 54,
-   "key": 126,
-   "keyAlone": 35
+  "greek-alignment": {
+   "links": 141,
+   "confirmed": 118,
+   "alone": 31,
+   "key": 84,
+   "keyAlone": 5
   },
   "greek-formula": {
    "links": 80,
@@ -109,12 +109,12 @@
    "key": 59,
    "keyAlone": 12
   },
-  "greek-alignment": {
-   "links": 141,
-   "confirmed": 118,
-   "alone": 31,
-   "key": 84,
-   "keyAlone": 5
+  "greek-unique-phrases": {
+   "links": 180,
+   "confirmed": 164,
+   "alone": 54,
+   "key": 126,
+   "keyAlone": 35
   },
   "hebrew-lemma-run": {
    "links": 505,
@@ -123,17 +123,17 @@
    "keyAlone": 93,
    "key": 95
   },
+  "hebrew-alignment": {
+   "links": 740,
+   "confirmed": 357,
+   "key": 67
+  },
   "hebrew-lemma": {
    "links": 1549,
    "confirmed": 742,
    "alone": 830,
    "keyAlone": 51,
    "key": 116
-  },
-  "hebrew-alignment": {
-   "links": 740,
-   "confirmed": 357,
-   "key": 67
   },
   "quotation-hebrew": {
    "links": 49,
@@ -150,10 +150,10 @@
    "keyAlone": 3
   },
   "quotation-crosslang": {
-   "links": 59,
-   "confirmed": 52,
+   "links": 60,
+   "confirmed": 53,
    "alone": 19,
-   "key": 45,
+   "key": 46,
    "keyAlone": 12
   }
  },
@@ -254,6 +254,17 @@
   },
   {
    "rules": [
+    "greek-alignment",
+    "greek-formula",
+    "greek-unique-phrases",
+    "quotation-crosslang",
+    "quotation-hebrew"
+   ],
+   "links": 5,
+   "confirmed": 5
+  },
+  {
+   "rules": [
     "greek-formula",
     "quotation-crosslang"
    ],
@@ -267,17 +278,6 @@
     "greek-formula",
     "greek-unique-phrases",
     "quotation-crosslang"
-   ],
-   "links": 4,
-   "confirmed": 4
-  },
-  {
-   "rules": [
-    "greek-alignment",
-    "greek-formula",
-    "greek-unique-phrases",
-    "quotation-crosslang",
-    "quotation-hebrew"
    ],
    "links": 4,
    "confirmed": 4
@@ -340,16 +340,6 @@
   },
   {
    "rules": [
-    "greek-alignment",
-    "greek-formula",
-    "greek-unique-phrases",
-    "quotation-hebrew"
-   ],
-   "links": 2,
-   "confirmed": 2
-  },
-  {
-   "rules": [
     "greek-formula",
     "greek-unique-phrases",
     "quotation-hebrew"
@@ -373,6 +363,16 @@
    ],
    "links": 1,
    "confirmed": 0
+  },
+  {
+   "rules": [
+    "greek-alignment",
+    "greek-formula",
+    "greek-unique-phrases",
+    "quotation-hebrew"
+   ],
+   "links": 1,
+   "confirmed": 1
   }
  ],
  "otOverlap": [
@@ -486,6 +486,16 @@
    {
     "rules": [
      "greek-alignment",
+     "greek-formula",
+     "greek-unique-phrases",
+     "quotation-crosslang",
+     "quotation-hebrew"
+    ],
+    "n": 4
+   },
+   {
+    "rules": [
+     "greek-alignment",
      "quotation-hebrew"
     ],
     "n": 4
@@ -496,16 +506,6 @@
      "quotation-crosslang"
     ],
     "n": 4
-   },
-   {
-    "rules": [
-     "greek-alignment",
-     "greek-formula",
-     "greek-unique-phrases",
-     "quotation-crosslang",
-     "quotation-hebrew"
-    ],
-    "n": 3
    },
    {
     "rules": [
@@ -552,15 +552,6 @@
     "rules": [
      "greek-alignment",
      "greek-formula",
-     "greek-unique-phrases",
-     "quotation-hebrew"
-    ],
-    "n": 2
-   },
-   {
-    "rules": [
-     "greek-alignment",
-     "greek-formula",
      "quotation-crosslang"
     ],
     "n": 2
@@ -594,6 +585,15 @@
     "rules": [
      "allusion-lemma",
      "greek-alignment"
+    ],
+    "n": 1
+   },
+   {
+    "rules": [
+     "greek-alignment",
+     "greek-formula",
+     "greek-unique-phrases",
+     "quotation-hebrew"
     ],
     "n": 1
    }

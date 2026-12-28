@@ -4622,10 +4622,10 @@
     "over_1000_years": 0.029
    },
    "quotation-crosslang": {
-    "links": 59,
-    "median_years": 770,
+    "links": 60,
+    "median_years": 772,
     "over_500_years": 0.983,
-    "over_1000_years": 0.153
+    "over_1000_years": 0.167
    },
    "quotation-greek": {
     "links": 246,
@@ -9446,10 +9446,10 @@
     "over_1000_years": 0.0
    },
    "quotation-crosslang": {
-    "links": 59,
+    "links": 60,
     "median_years": 660,
-    "over_500_years": 0.949,
-    "over_1000_years": 0.051
+    "over_500_years": 0.95,
+    "over_1000_years": 0.05
    },
    "quotation-greek": {
     "links": 246,

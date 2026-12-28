@@ -10,6 +10,7 @@ date_created: 2026-10-18
 date_modified: 2026-12-28
 ai_provider_models:
   - anthropic/claude-opus-5.5
+  - anthropic/claude-opus-5.6
 ---
 
 # The Names of Jesus

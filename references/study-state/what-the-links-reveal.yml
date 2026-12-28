@@ -15,7 +15,7 @@ claims:
   - id: strong-total
     what: strong links of every kind
     sql: "SELECT COUNT(*) FROM scripture_links WHERE strong"
-    expect: 2511
+    expect: 2512
   - id: strong-greek-quotations
     what: strong Greek quotations, NT to Septuagint
     sql: "SELECT COUNT(*) FROM scripture_links WHERE link_type='quotation-greek' AND strong"
@@ -27,7 +27,7 @@ claims:
   - id: crosslang
     what: quotations read against the Hebrew
     sql: "SELECT COUNT(*) FROM scripture_links WHERE link_type='quotation-crosslang' AND strong"
-    expect: 59
+    expect: 60
   - id: weak-greek
     what: Greek matches no rule admits
     sql: "SELECT COUNT(*) FROM scripture_links WHERE link_type='quotation-greek' AND NOT strong"
