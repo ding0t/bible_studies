@@ -20,6 +20,7 @@ import {
   markerDateFor,
   niceStep,
   sectionLabel,
+  labelInk,
   theme,
 } from './shared';
 
@@ -44,7 +45,7 @@ const MOVEMENTS = resolveMovements(EVENTS);
 // Daniel's kingdoms with a year: the four the image's metals stand for. The feet and the stone are
 // undated, so they belong to the History Chart's Daniel plate and not to a dated axis.
 const KINGDOMS = resolveKingdoms(EVENTS).filter((k) => k.am != null && k.amEnd != null);
-const METAL_BG = { gold: '#e4bd45', silver: '#cfd4d9', bronze: '#c4864e', iron: '#7b8188' };
+const METAL_BG = { gold: '#e4bd45', silver: '#cfd4d9', bronze: '#c4864e', iron: '#666c73' };
 const AGE_TINT = ['rgba(37,99,235,0.14)', 'rgba(5,150,105,0.14)', 'rgba(217,119,6,0.16)', 'rgba(190,24,93,0.12)', 'rgba(124,58,237,0.13)', 'rgba(217,119,6,0.22)', 'rgba(5,150,105,0.08)'];
 
 const hatch = (color) => `repeating-linear-gradient(135deg, ${color} 0 4px, ${color}55 4px 8px)`;
@@ -195,7 +196,7 @@ export default function TimeChart({
                   justifyContent: 'center',
                   fontSize: '0.7rem',
                   fontWeight: 700,
-                  color: d.is_millennial_reign ? '#b45309' : theme.textMuted,
+                  color: d.is_millennial_reign ? labelInk('#b45309') : theme.textMuted,
                 }}
               >
                 Day {d.day}
@@ -295,7 +296,7 @@ export default function TimeChart({
                 textAlign: 'center',
                 fontSize: '0.75rem',
                 lineHeight: 1,
-                color: m.direction === 'out' ? '#b91c1c' : '#15803d',
+                color: labelInk(m.direction === 'out' ? '#b91c1c' : '#15803d'),
                 zIndex: 1,
               }}
             >
@@ -386,7 +387,7 @@ export default function TimeChart({
           <Row
             key={layer}
             label={LAYER_META[layer].label}
-            labelColor={LAYER_META[layer].color}
+            labelColor={labelInk(LAYER_META[layer].color)}
             height={`${MARKER_ROW}px`}
           >
             {markers

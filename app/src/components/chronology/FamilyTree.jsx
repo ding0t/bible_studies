@@ -113,7 +113,7 @@ export default function FamilyTree({ people, era, selectedPersonId, onSelectPers
               border: 'none',
               padding: 0,
               cursor: 'pointer',
-              color: selected ? theme.primary : theme.text,
+              color: theme.text,
               fontWeight: selected || onPath.has(person.id) ? 700 : 500,
               font: 'inherit',
               textAlign: 'left',

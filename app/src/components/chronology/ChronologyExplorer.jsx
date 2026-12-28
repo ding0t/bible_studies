@@ -17,6 +17,7 @@ import {
   VARIANT_META,
   chip,
   formatGregorian,
+  labelInk,
   markerDateFor,
   sectionLabel,
   theme,
@@ -619,7 +620,7 @@ function Explorer({
                             AM {Math.round(m.am)}
                           </td>
                           <td style={{ padding: '0.3rem 0.5rem' }}>
-                            <span style={{ color: LAYER_META[m.layer].color, fontWeight: 700 }}>
+                            <span style={{ color: labelInk(LAYER_META[m.layer].color, 70), fontWeight: 700 }}>
                               ●
                             </span>{' '}
                             {m.label}

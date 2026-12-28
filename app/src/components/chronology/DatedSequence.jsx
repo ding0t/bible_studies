@@ -1,6 +1,6 @@
 import React from 'react';
 import { CHRONOLOGY } from '../../utils/chronology';
-import { CERTAINTY_META, stackRows, studyUrl } from './shared';
+import { CERTAINTY_META, labelInk, stackRows, studyUrl } from './shared';
 import DetailPanel from './DetailPanel';
 
 // AD 33, hour by hour: the Hebrew days (sunset to sunset), the appointed times of Leviticus 23 they
@@ -222,7 +222,7 @@ export default function DatedSequence({ period, theme, width, selected, setSelec
                 style={{
                   fontSize: '0.72rem',
                   fontWeight: 700,
-                  color: '#0f766e',
+                  color: labelInk('#0f766e'),
                   marginBottom: '2px',
                 }}
               >
@@ -256,7 +256,7 @@ export default function DatedSequence({ period, theme, width, selected, setSelec
                         border: '1.5px solid #0f766e',
                         background:
                           b.kind === 'night'
-                            ? 'rgba(15, 118, 110, 0.75)'
+                            ? 'rgba(15, 118, 110, 0.95)'
                             : 'rgba(15, 118, 110, 0.18)',
                         color: b.kind === 'night' ? 'white' : theme.text,
                         fontSize: '0.68rem',
@@ -286,7 +286,7 @@ export default function DatedSequence({ period, theme, width, selected, setSelec
                   style={{
                     fontSize: '0.72rem',
                     fontWeight: 700,
-                    color: t.color,
+                    color: labelInk(t.color),
                     marginBottom: '2px',
                   }}
                 >

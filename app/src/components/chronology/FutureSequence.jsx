@@ -1,6 +1,6 @@
 import React from 'react';
 import { CHRONOLOGY } from '../../utils/chronology';
-import { CERTAINTY_META, stackRows } from './shared';
+import { CERTAINTY_META, labelInk, stackRows } from './shared';
 import DetailPanel from './DetailPanel';
 
 // The future on its own axis: years of 360 days from the covenant of Daniel 9:27. No Gregorian or
@@ -101,7 +101,7 @@ export default function FutureSequence({ period, theme, width, selected, setSele
                   style={{
                     fontSize: '0.72rem',
                     fontWeight: 700,
-                    color: t.color,
+                    color: labelInk(t.color),
                     marginBottom: '2px',
                   }}
                 >

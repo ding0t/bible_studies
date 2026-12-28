@@ -77,6 +77,12 @@
 .tp-eras button:hover { background: color-mix(in srgb, var(--tp) 26%, transparent); }
 .tp-eras [aria-pressed="true"] { background: color-mix(in srgb, var(--tp) 42%, transparent); }
 .tp-eras [aria-pressed="true"] small { color: var(--color-text); }
+/* The chosen row's tint is a mid tone, and Material's dark-palette text is part transparent. */
+[data-md-color-scheme="slate"] :is(.tp-eras [aria-pressed="true"], .ft-on) {
+  --color-text: #fff;
+  --color-text-muted: #fff;
+  color: #fff;
+}
 
 .tp-periods {
   display: flex;

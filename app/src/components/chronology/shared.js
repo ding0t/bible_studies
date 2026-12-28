@@ -32,7 +32,7 @@ export const LAYER_META = {
   artifact: { label: 'Texts and finds', color: '#8a5a2b' },
   milestone: { label: 'Prophecy', color: '#be185d' },
   life: { label: "People's events", color: '#64748b' },
-  event: { label: 'Studies', color: '#65a30d' },
+  event: { label: 'Studies', color: '#4d7c0f' },
 };
 
 export const CERTAINTY_META = {
@@ -94,12 +94,17 @@ export const theme = {
   calloutBg: 'var(--color-callout-bg, #f0f9ff)',
 };
 
+// A layer's colour as text. On its own most of them are too faint to read on parchment or on the dark
+// palette; mixing in the page's own ink darkens the one and lightens the other.
+export const labelInk = (color, share = 38) =>
+  `color-mix(in srgb, ${color} ${share}%, ${theme.text})`;
+
 export const chip = (active, color) => ({
   padding: '0.4rem 0.75rem',
   borderRadius: '999px',
   border: `1.5px solid ${active ? color : theme.border}`,
   background: active ? `${color}1a` : theme.cardBg,
-  color: active ? color : theme.textMuted,
+  color: active ? labelInk(color) : theme.textMuted,
   fontWeight: active ? 700 : 500,
   fontSize: '0.8rem',
   cursor: 'pointer',

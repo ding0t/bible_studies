@@ -6,6 +6,7 @@ import {
   formatGregorian,
   sectionLabel,
   studyLinkFor,
+  labelInk,
   theme,
 } from './shared';
 
@@ -118,7 +119,7 @@ export default function PersonPanel({
           <span dir="rtl" lang="he" style={{ fontFamily: 'serif', fontSize: '1.4em' }}>
             {person.name_hebrew}
           </span>
-          <div style={{ color: '#4f46e5', fontWeight: 600 }}>{person.name_transliteration}</div>
+          <div style={{ color: labelInk('#4f46e5'), fontWeight: 600 }}>{person.name_transliteration}</div>
           {person.name_meaning && (
             <div style={{ color: theme.textMuted, fontStyle: 'italic' }}>{person.name_meaning}</div>
           )}
@@ -150,7 +151,7 @@ export default function PersonPanel({
             <tbody>
               {traditions.map(([id, rec]) => (
                 <tr key={id}>
-                  <td style={{ paddingRight: '0.6rem', color: VARIANT_META[id]?.color }}>
+                  <td style={{ paddingRight: '0.6rem', color: VARIANT_META[id] && labelInk(VARIANT_META[id].color) }}>
                     {VARIANT_META[id]?.label.replace(/ \(.*\)/, '')}
                   </td>
                   <td style={{ paddingRight: '0.6rem' }}>
