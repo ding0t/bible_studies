@@ -1,0 +1,29 @@
+/* Reading size for study text, in both palettes: 18px on a computer and 17px on a phone, where Material
+ * sets 16px. In the same column that takes a line from about 88 characters to 78, nearer the 60 to 75
+ * that reads most easily. To change it, change the two settings below. Screen only: print has its own. */
+@media screen {
+  .md-content__inner.md-typeset {
+    --reading-size: 0.9rem;
+    --reading-leading: 1.7;
+
+    font-size: var(--reading-size);
+    line-height: var(--reading-leading);
+  }
+
+  .md-content__inner.md-typeset table:not([class]) { font-size: 0.72rem; line-height: 1.55; }
+  .md-content__inner.md-typeset :is(.admonition, details) { font-size: 0.8rem; }
+
+  /* The interactive tools and the printable sheets are laid out to Material's own size. */
+  .md-content__inner.md-typeset :is(#timeline-root, #references-root, .ss, .mv-deck) {
+    font-size: 0.8rem;
+    line-height: 1.6;
+  }
+}
+
+@media screen and (max-width: 44.984375em) {
+  .md-content__inner.md-typeset { --reading-size: 0.85rem; }
+
+  /* Material's cell padding takes a third of a phone's width from a three-column table. */
+  .md-content__inner.md-typeset table:not([class]) { font-size: 0.7rem; }
+  .md-content__inner.md-typeset table:not([class]) :is(th, td) { padding: 0.6em 0.65em; }
+}
