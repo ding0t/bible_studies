@@ -27,6 +27,7 @@ from book_map import (
     BOS_CODE_TO_USFM, DEUTEROCANON_BOS_TO_OSIS, DEUTEROCANON_OSIS, MACULA_USFM_TO_OSIS, NUM_TO_OSIS,
     SCROLLMAPPER_NAME_TO_OSIS, STEP_ABBREV_TO_OSIS,
 )
+import brown_driver_briggs
 import phrase
 import quotations
 import source_catalog
@@ -2054,8 +2055,10 @@ def _targum_files(work_id: str) -> list[tuple[str, str, str, str, str | None]]:
     book. A file the export lacks for a book is skipped when fetched, not invented.
     """
     if work_id == "targum-onkelos":
+        # The export's other full edition, Torat Emet, was relabelled non-commercial in 2026.
+        taj = "Targum Onkelos, vocalized according to the Yemenite Taj"
         return [(b, f"{_TG}/Onkelos/Torah", f"Onkelos {_SEFARIA_BOOKS[b]}", "Hebrew",
-                 f"Onkelos {_SEFARIA_BOOKS[b]}") for b in _TORAH]
+                 taj + (" " if b == "Gen" else "")) for b in _TORAH]  # Genesis is filed with a trailing space
     if work_id == "targum-pseudo-jonathan":
         return [(b, f"{_TG}/Targum Jonathan/Torah", f"Targum Jonathan on {_SEFARIA_BOOKS[b]}", "Hebrew",
                  f"Targum Jonathan on {_SEFARIA_BOOKS[b]}") for b in _TORAH]
@@ -2091,7 +2094,8 @@ def _targum_files(work_id: str) -> list[tuple[str, str, str, str, str | None]]:
 # (versification.scheme_for_work): Sefaria aligns each Targum, and each translation of one, to the
 # Hebrew verse it renders -- Targum Psalm 22 has the Hebrew's 32 verses, Micah's Bethlehem verse is 5:1.
 TARGUM_WORKS = {
-    "targum-onkelos": ("Tg-Onkelos", "Targum Onkelos (Aramaic)", "arc", "Sefaria, from the printed editions"),
+    "targum-onkelos": ("Tg-Onkelos", "Targum Onkelos (Aramaic), vocalized by the Yemenite Taj", "arc",
+                       "Hebrew Wikisource, by way of Sefaria"),
     "targum-pseudo-jonathan": ("Tg-PsJ", "Targum Pseudo-Jonathan on the Torah (Aramaic)", "arc",
                                "Sefaria ('Targum Jonathan on Genesis' and so on)"),
     "targum-pseudo-jonathan-en": ("Tg-PsJ-Etheridge", "Targum Pseudo-Jonathan, trans. J. W. Etheridge (1862)",
@@ -2112,7 +2116,7 @@ TARGUM_WORKS = {
     "targum-writings-en": ("Tg-Writ-en", "Targum of the Writings in English (Sefaria Community Translation, CC0)",
                            "en", "Sefaria Community Translation"),
 }
-_OPEN_SEFARIA_LICENCES = {"Public Domain": "open", "CC0": "open"}
+_OPEN_SEFARIA_LICENCES = {"Public Domain": "open", "CC0": "open", "CC-BY-SA": "open"}
 _FOOTNOTE = re.compile(r'<sup class="footnote-marker">.*?</sup>\s*<i class="footnote">.*?</i>', re.S)
 _TAG = re.compile(r"<[^>]+>")
 
@@ -2130,8 +2134,8 @@ def ingest_targums(conn: sqlite3.Connection) -> None:
     the New Testament in its written form, so it dates a reading's reception, never its origin
     before Christ; the dates and the case for older roots are in sources.toml [profiles.targums].
 
-    Fail-closed on licence: a file is taken only when its own `license` field is Public Domain or
-    CC0. That leaves out Cook's Psalms Targum and the Brill Targum of Samuel (unknown, CC BY-NC)
+    Fail-closed on licence: a file is taken only when its own `license` field is Public Domain, CC0
+    or CC BY-SA. That leaves out Cook's Psalms Targum and the Brill Targum of Samuel (unknown, CC BY-NC)
     and Neofiti (unknown) -- read those on sefaria.org. Each work's source_commit hashes the files
     it was built from, as _berean_file does, because the export bucket is not pinned.
     """
@@ -2763,11 +2767,14 @@ def _plain(markup: str) -> str:
 
 
 def _dictionary_work(conn: sqlite3.Connection, work_id: str, title: str, language: str, submodule: str,
-                     repo: str, license_str: str, attribution: str, notes: str, rows: list[tuple]) -> None:
+                     repo: str, license_str: str, attribution: str, notes: str, rows: list[tuple],
+                     downloaded: tuple[str, str] | None = None) -> None:
+    """`downloaded` is the address and commit of a source fetched at build time, which has no submodule."""
+    url, commit = downloaded or (f"https://github.com/ding0t/{repo}", submodule_commit(submodule))
     conn.execute(
         "INSERT INTO works (work_id, title, language, source_id, source_repo_url, source_commit, ingested_at, "
         "license, license_tier, attribution, notes) VALUES (?,?,?,?,?,?,?,?,?,?,?)",
-        (work_id, title, language, submodule, f"https://github.com/ding0t/{repo}", submodule_commit(submodule),
+        (work_id, title, language, submodule, url, commit,
          TODAY, license_str, "open", attribution, notes))
     conn.executemany("INSERT INTO dictionary VALUES (?,?,?,?,?,?,?)", [(work_id, *row) for row in rows])
     print(f"{work_id}: {len(rows)} dictionary entries")
@@ -2807,6 +2814,32 @@ def _liddell_scott() -> list[tuple]:
              "\n".join(dict.fromkeys(r[7] for r in rows))) for word_id, rows in articles.items()]
 
 
+def _brown_driver_briggs(conn: sqlite3.Connection, indexed: list[tuple], outlines: dict[str, str],
+                         printed_order: dict[str, int]) -> list[tuple]:
+    files, corrections = brown_driver_briggs.download(CACHE_DIR / "brown-driver-briggs")
+    entries = brown_driver_briggs.entries_of(files)
+    from_print = brown_driver_briggs.published(entries, corrections)
+    brown_driver_briggs.name_the_books(entries)
+    verses = {(book, chapter, verse): {brown_driver_briggs.letters(w) for w in re.split(r"[\s\u05be]+", text)} - {""}
+              for book, chapter, verse, text in conn.execute(
+                  "SELECT book, chapter, verse, text FROM verses WHERE work_id='morphhb-wlc'")}
+    from_verses = brown_driver_briggs.by_verse(entries, verses)
+
+    indexed = sorted(indexed, key=lambda item: printed_order.get(item[0], -1))
+    outline = []
+    for outline_id, (word_id, headword, *_) in indexed:
+        markup = outlines.get(outline_id, "")
+        roman, word = re.search(r'^<entry[^>]* mod="([IVX]+)"', markup), re.search(r"<w>(.*?)</w>", markup)
+        outline.append((int(re.sub(r"\D", "", word_id) or 0), word[1] if word else headword, roman and roman[1],
+                        re.findall(r"<def>(.*?)</def>", markup)))
+    full = brown_driver_briggs.matched(outline, entries)
+    print(f"bdb: {from_print} corrections from the printed page, {len(from_verses)} from the verses cited; "
+          f"{len(full)} of {len(indexed)} words have the full article")
+    return [(*row, brown_driver_briggs.article(entries[full[at]]) if at in full
+             else _plain(outlines[outline_id]) if outline_id in outlines else None)
+            for at, (outline_id, row) in enumerate(indexed)]
+
+
 def ingest_dictionaries(conn: sqlite3.Connection) -> None:
     """Two dictionaries for each language, so no meaning rests on one. STEP's Hebrew one (TBESH) is left
     out: its header asks for the Online Bible's permission before the definitions are used."""
@@ -2831,21 +2864,27 @@ def ingest_dictionaries(conn: sqlite3.Connection) -> None:
                      _liddell_scott())
 
     lexicon = OPEN_DATA / "hebrew-lexicon"
-    articles = {m[1]: _plain(m[0]) for m in re.finditer(
+    outlines = {m[1]: m[0] for m in re.finditer(
         r'<entry id="([^"]+)".*?</entry>', (lexicon / "BrownDriverBriggs.xml").read_text(encoding="utf-8"), re.S)}
+    printed_order = {outline_id: at for at, outline_id in enumerate(outlines)}
     ns = {"o": "http://openscriptures.github.com/morphhb/namespace"}
-    hebrew = []
+    indexed = []
     for entry in ElementTree.parse(lexicon / "LexicalIndex.xml").getroot().iterfind(".//o:entry", ns):
         word, xref = entry.find("o:w", ns), entry.find("o:xref", ns)
         if xref is None or not xref.get("strong"):
             continue
-        hebrew.append((f"H{xref.get('strong')}{xref.get('aug') or ''}", word.text, word.get("xlit"),
-                       entry.findtext("o:pos", None, ns), entry.findtext("o:def", None, ns),
-                       articles.get(xref.get("bdb"))))
-    _dictionary_work(conn, "bdb", "Brown-Driver-Briggs Hebrew lexicon", "heb", "hebrew-lexicon", "HebrewLexicon",
-                     "CC BY 4.0 (text public domain)", "Open Scriptures Hebrew Bible Project",
-                     "The transcription is unfinished upstream: most articles have their senses, and many lack "
-                     "the verse lists the printed book gives.", hebrew)
+        indexed.append((xref.get("bdb"), (f"H{xref.get('strong')}{xref.get('aug') or ''}", word.text,
+                                          word.get("xlit"), entry.findtext("o:pos", None, ns),
+                                          entry.findtext("o:def", None, ns))))
+    _dictionary_work(conn, "bdb", "Brown-Driver-Briggs Hebrew lexicon", "heb", "bdb-aquifer", "", "Creative Commons CC0",
+                     "BibleAquifer; corrections by the Lamp Bible project; word numbers by the Open Scriptures "
+                     "Hebrew Bible Project (CC BY 4.0)",
+                     "The full articles of 1906, corrected by script (brown_driver_briggs.py). Some misread Hebrew "
+                     "letters remain, so take a Hebrew spelling from the Bible text. An article that has no match "
+                     "is Open Scriptures' outline of it.",
+                     _brown_driver_briggs(conn, indexed, outlines, printed_order),
+                     downloaded=("https://github.com/BibleAquifer/BDBHebrewLexicon",
+                                 brown_driver_briggs.AQUIFER["BDBHebrewLexicon"]))
 
     strong = []
     for entry in ElementTree.parse(lexicon / "HebrewStrong.xml").getroot().iterfind(".//o:entry", ns):

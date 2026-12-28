@@ -43,7 +43,7 @@ def test_only_open_files_were_admitted(conn):
     assert len(works) >= 8
     assert {w["license_tier"] for w in works} == {"open"}
     for w in works:
-        assert set(w["license"].split(" + ")) <= {"Public Domain", "CC0"}, w["work_id"]
+        assert set(w["license"].split(" + ")) <= {"Public Domain", "CC0", "CC-BY-SA"}, w["work_id"]
 
 
 def test_targums_follow_the_hebrew_numbering(conn):

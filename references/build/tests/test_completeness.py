@@ -78,7 +78,7 @@ PARTIAL_COVERAGE = {
                           "targum-fragment", "targum-fragment-en")},
     "targum-jonathan": {"Josh", "Judg", "1Sam", "2Sam", "1Kgs", "2Kgs", "Isa", "Jer", "Ezek", "Hos",
                         "Joel", "Amos", "Obad", "Jonah", "Mic", "Nah", "Hab", "Zeph", "Hag", "Zech", "Mal"},
-    "targum-jonathan-en": {"Isa", "Jer", "Ezek", "Jonah", "Obad", "Zech", "Mal"},
+    "targum-jonathan-en": {"1Sam", "Isa", "Jer", "Ezek", "Jonah", "Obad", "Zech", "Mal"},
     "targum-writings": {"Ps", "Job", "Prov", "Song", "Ruth", "Lam", "Eccl", "Esth", "1Chr", "2Chr"},
     "targum-writings-en": {"Ps", "Job", "Prov", "Eccl", "Esth", "1Chr"},
 }
@@ -95,7 +95,8 @@ def conn():
 
 def test_full_bible_sources_have_all_66_books(conn):
     rows = conn.execute("SELECT work_id, GROUP_CONCAT(DISTINCT book) FROM verses GROUP BY work_id").fetchall()
-    failures = []
+    # a download that moved is skipped by the build, so its work would be gone without a word
+    failures = [f"{work_id}: not in the database" for work_id in PARTIAL_COVERAGE.keys() - {row[0] for row in rows}]
     for work_id, books_csv in rows:
         if work_id.startswith("dss-"):
             continue  # a scroll covers whatever survived; see test_dss.py for what IS asserted

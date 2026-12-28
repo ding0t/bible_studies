@@ -214,27 +214,32 @@ def _same_field(conn: sqlite3.Connection, senses_here: list[sqlite3.Row]) -> dic
     return fields
 
 
+def _article(entry: str, limit: int) -> dict[str, str]:
+    """A dictionary article, cut at the end of a line where it is long; one on a preposition fills pages."""
+    lines = entry.split("\n")
+    room = limit * 100
+    shown = [line for line, end in zip(lines, itertools.accumulate(map(len, lines))) if end <= room]
+    if len(shown) == len(lines):
+        return {"entry": entry}
+    text = "\n".join(shown) if shown else lines[0][:room]
+    return {"entry": text, "truncated": f"showing {len(text):,} of {len(entry):,} letters; raise limit for the rest"}
+
+
 def _classical(conn: sqlite3.Connection, word_id: str, limit: int) -> dict[str, str] | None:
     row = conn.execute("SELECT w.title, d.entry FROM dictionary d JOIN works w USING (work_id) "
                        "WHERE d.work_id=? AND d.word_id=?", (CLASSICAL, word_id)).fetchone()
     if row is None:
         return None
-    lines = row["entry"].split("\n")
-    room = limit * 100
-    shown = [line for line, end in zip(lines, itertools.accumulate(map(len, lines))) if end <= room] or lines[:1]
-    found = {"dictionary": row["title"], "entry": "\n".join(shown),
-             "note": "How Greek writers used the word, from Homer on. This is its history; "
-                     "the passage settles its sense there."}
-    if len(shown) < len(lines):
-        found["truncated"] = f"showing {len(shown)} of {len(lines)} lines; raise limit for the rest"
-    return found
+    return {"dictionary": row["title"],
+            "note": "How Greek writers used the word, from Homer on. This is its history; "
+                    "the passage settles its sense there."} | _article(row["entry"], limit)
 
 
 def _in_full(conn: sqlite3.Connection, word: sqlite3.Row, senses: dict[str, sqlite3.Row],
              senses_here: list[sqlite3.Row], limit: int) -> dict[str, object]:
     word_id, testament = word["word_id"], word["work_id"]
     plain = _plain_number(word_id)
-    dictionaries = [dict(r) for r in conn.execute(
+    dictionaries = [dict(r) | _article(r["entry"], limit) for r in conn.execute(
         "SELECT w.title AS dictionary, d.headword, d.part_of_speech, d.entry FROM dictionary d "
         "JOIN works w USING (work_id) WHERE d.word_id IN (?, ?) AND d.work_id<>? AND d.entry IS NOT NULL "
         "ORDER BY d.work_id", (word_id, plain, CLASSICAL))]

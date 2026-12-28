@@ -558,9 +558,13 @@ kind = ["lexicon"]
 era = "modern"
 language = "he"
 applies_to = ["bdb"]
-purpose = "Brown, Driver and Briggs' Hebrew lexicon (1906), in openscriptures' outline."
+purpose = "Brown, Driver and Briggs' Hebrew lexicon (1906): the full articles, from BibleAquifer's public-domain text, corrected by references/build/brown_driver_briggs.py."
 strengths = ["Parts homographs by letter (H2617a) and prints how often a word occurs, which is an independent check on a count."]
-limits = ["The outline abridges the printed articles, and the lexicon predates Ugaritic and the Dead Sea Scrolls. Check a contested sense against the UBS dictionary or TWOT."]
+limits = [
+  "It predates Ugaritic and the Dead Sea Scrolls. Check a contested sense against the UBS dictionary or TWOT.",
+  "Some Hebrew letters misread by the scan remain. Take a Hebrew spelling from the Bible text, never from here.",
+  "References are in Hebrew numbering, as printed.",
+]
 
 [profiles.abbott-smith]
 kind = ["lexicon"]
