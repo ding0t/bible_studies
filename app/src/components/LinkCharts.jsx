@@ -223,7 +223,7 @@ export function MatrixTable({ links, active, setActive }) {
                 const here = cells.get(`${r}>${c}`);
                 const on = active?.from === r && active?.to === c;
                 return (
-                  <td key={c} style={{ ...cell, background: here ? `color-mix(in srgb, ${accent} ${Math.round(15 + 80 * Math.sqrt(here.length / max))}%, transparent)` : 'transparent', outline: on ? `2px solid ${ink}` : 'none' }}>
+                  <td key={c} style={{ ...cell, background: here ? `color-mix(in srgb, ${accent} ${Math.round(10 + 35 * Math.sqrt(here.length / max))}%, transparent)` : 'transparent', outline: on ? `2px solid ${ink}` : 'none' }}>
                     {here && (
                       <button
                         type="button"
@@ -368,7 +368,7 @@ export function EgoGraph({ label, entries, onOpen }) {
         {column(incoming, 'left')}
         {column(outgoing, 'right')}
         <rect x={cx0} y={midY - 15} width="150" height="30" rx="6" fill={accent} />
-        <text x={cx0 + 75} y={midY + 0.5} textAnchor="middle" dominantBaseline="middle" fontSize="13" fontWeight="700" fill="var(--md-primary-bg-color, #fff)">{label}</text>
+        <text x={cx0 + 75} y={midY + 0.5} textAnchor="middle" dominantBaseline="middle" fontSize="13" fontWeight="700" fill="var(--color-bg, #fff)">{label}</text>
         {incoming.length > MAX_NODES && <text x="4" y={H - 6} fontSize="11" fill={muted}>{`+${incoming.length - MAX_NODES} more below`}</text>}
         {outgoing.length > MAX_NODES && <text x={W - 4} y={H - 6} fontSize="11" fill={muted} textAnchor="end">{`+${outgoing.length - MAX_NODES} more below`}</text>}
       </svg>

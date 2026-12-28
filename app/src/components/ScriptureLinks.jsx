@@ -44,7 +44,7 @@ const VIEWS = [
 const chip = (on) => ({
   border: `1px solid ${on ? theme.accent : theme.line}`,
   background: on ? theme.accent : theme.panel,
-  color: on ? 'var(--md-primary-bg-color, #fff)' : theme.fg,
+  color: on ? 'var(--color-bg, #fff)' : theme.fg,
   borderRadius: '999px',
   padding: '0.3rem 0.8rem',
   cursor: 'pointer',

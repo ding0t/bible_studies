@@ -10,7 +10,7 @@
   margin: 0;
   padding: 1.1rem 1.4rem;
   border: none;
-  border-left: 4px solid var(--md-primary-fg-color);
+  border-left: 4px solid var(--color-primary);
   background: var(--md-code-bg-color);
   border-radius: 0.25rem;
 }
@@ -21,7 +21,7 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: var(--md-primary-fg-color);
+  color: var(--color-primary);
   font-style: normal;
 }
 
