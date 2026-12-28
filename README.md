@@ -46,9 +46,11 @@ Dev server at http://localhost:4321/.
 ### Bible-text database (word studies, cross-references)
 
 ```bash
+git submodule update --init --depth 1   # the source texts: several GB, once
 cd references/build
 uv sync
-uv run python build.py       # builds references/build/out/bible-text.db
+uv run python build.py       # downloads the rest, then builds references/build/out/bible-text.db
+uv run pytest                # checks the database you built
 uv run python query.py --help
 ```
 

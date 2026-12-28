@@ -5,7 +5,7 @@ description: "Set up the same open-data Bible workbench and AI agent this site i
 tags: ["getting-started", "study-method", "ai", "data"]
 draft: false
 date_created: 2026-10-19
-date_modified: 2026-12-10
+date_modified: 2026-12-28
 ai_provider_models:
   - anthropic/claude-opus-5.5
   - anthropic/claude-sonnet-5.5
@@ -55,14 +55,14 @@ argues you can leave it out.**
 
 | Need | Why | Install |
 |---|---|---|
-| **git** | The data comes as 19 submodules | Preinstalled on macOS; `brew install git` otherwise |
+| **git** | The data comes as 21 submodules | Preinstalled on macOS; `brew install git` otherwise |
 | **uv** | Runs every Python script and fetches Python 3.14, which the build needs | `brew install uv`, or the installer at docs.astral.sh/uv |
 | **An AI coding agent** | Reads the skills, calls the database tools, drafts files | [Claude Code](https://docs.claude.com/en/docs/claude-code) is the one this repo is configured for |
 | **Node 20+** | Only for the interactive timeline and pop-ups | `brew install node`; skip it if you only want to study |
 | **~25 GB free disk** | See below | n/a |
 
 Disk is the surprise. On the author's machine the open submodules occupy about 16 GB and the restricted ones
-about 3.4 GB, mostly git history. The database built from them is 0.76 GB. A shallow clone (Step 1) cuts the
+about 3.4 GB, mostly git history. The database built from them is 1.2 GB. A shallow clone (Step 1) cuts the
 history, though I have not measured the saving, so check `du -sh references/` after your own clone.
 
 Two habits to adopt before you start:
@@ -98,15 +98,15 @@ cross-references, and unfoldingWord's word alignment.
 dictionary, which are held but not yet read by the build. The tier is free for a personal study desk. If you ever
 sell what you make, remove this folder and rebuild first.
 
-Some English text is fetched from eBible.org during the build, so Step 2 needs a network connection the first
-time.
+Some texts and dictionaries are downloaded during the build, so Step 2 needs a network connection the first
+time. The downloads are kept in `references/build/cache/` for the next one.
 
 ## Step 2: build the database
 
 ```bash
 cd references/build
 uv sync
-uv run python build.py        # writes out/bible-text.db (gitignored, about 0.76 GB)
+uv run python build.py        # writes out/bible-text.db (gitignored, about 1.2 GB)
 uv run pytest                 # completeness, query and syntax checks against the new database
 ```
 
@@ -148,7 +148,7 @@ before application). `CLAUDE.md` is a symlink to it, so Claude Code loads it aut
 `AGENTS.md` pick it up by that name. If the symlink ever becomes an empty file, restore it with
 `ln -s AGENTS.md CLAUDE.md`.
 
-**2. Skills.** Five live in `.claude/skills/`, and Claude Code finds them in a cloned repository without any setup:
+**2. Skills.** Seven live in `.claude/skills/`, and Claude Code finds them in a cloned repository without any setup:
 
 | Skill | Question it answers |
 |---|---|
@@ -157,6 +157,8 @@ before application). `CLAUDE.md` is a symlink to it, so Claude Code loads it aut
 | `read-bible-study` | Can this be read? Restructures headings and grouping, changes no sentence |
 | `simplify-bible-study` | Is it the right size? Names the one-sentence point and recommends cuts |
 | `one-minute-comic` | Can the point be told in three to six panels? |
+| `comic-video` | Can the comic be voiced, for a group to watch? |
+| `youth-bible-study` | How would I teach this to readers aged 8 to 16? |
 
 **3. Tools.** `.mcp.json` registers a local server, `bible-references`, that gives the agent about thirty lookup
 tools (`passage_brief`, `bible_word`, `bible_concordance`, `bible_verse`, `bible_syntax`, `bible_crossref`,
@@ -204,10 +206,9 @@ context, before we talk about application.
 **One word study.**
 
 ```text
-In <passage>, study the word translated "<English word>". Use bible_word for the lemma and Strong's number,
-bible_concordance with count_only first to see how common it is, then the occurrences. Give me the Hebrew or
-Greek with a pronunciation guide, the range of meaning shown by actual usage, and say where the translations
-differ.
+In <passage>, study the word translated "<English word>". Start with bible_word_study for the passage, then call
+it again with that word for its senses, its dictionary articles and every use. Give me the Hebrew or Greek with
+a pronunciation guide, the range of meaning shown by actual usage, and say where the translations differ.
 ```
 
 **Test an idea you already hold.**

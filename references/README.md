@@ -25,7 +25,7 @@ A fifth, `references/build/section_index.py`, fixes a real site bug rather than 
 | Which ESV word renders which Hebrew/Greek word | `open-data/stepbible-data` TTESV (CC BY-NC), joined to the ESV in `study-notes.db` — `study_esv_tags` | tags restricted-nc, ESV words **quotation-only** | Check what the ESV translates; never quote the words beyond the ESV's allowance |
 | Dead Sea Scrolls (biblical) | `restricted-data/dss` | restricted-nc | Cite with attribution; never reproduce wholesale |
 | Dead Sea Scrolls (sectarian: 4Q174, 4Q175, 4Q252, 1QS, CD, 11Q13…) | `restricted-data/dss`, every line in `dss_lines` — `dss_text` (scroll, column or fragment, line; or a Hebrew search) | restricted-nc | Cite by siglum, column, line (4Q174 1-2 i 11); quote briefly; weigh `extant_words` |
-| The Targums (Onkelos, Pseudo-Jonathan, the Fragment Targum, Jonathan on the Prophets, the Writings) | Sefaria-Export, fetched by `build.py` `ingest_targums` into `targum-*` works, Masoretic numbering — `bible_verse(translation='targum-jonathan')` | open (Aramaic public domain; English only where Public Domain or CC0) | Quote freely; date each Targum by sources.toml [profiles.targums] — every one is later than the New Testament |
+| The Targums (Onkelos, Pseudo-Jonathan, the Fragment Targum, Jonathan on the Prophets, the Writings) | Sefaria-Export, fetched by `build.py` `ingest_targums` into `targum-*` works, Masoretic numbering — `bible_verse(translation='targum-jonathan')` | open (Aramaic public domain, Onkelos CC BY-SA; English only where Public Domain or CC0) | Quote freely; date each Targum by sources.toml [profiles.targums] — every one is later than the New Testament |
 | Edersheim, *Life and Times of Jesus the Messiah* (1883), Appendix IX: OT passages read of the Messiah in rabbinic writings | `$BIBLE_MEDIA_ROOT/reference/edersheim/` (CCEL text) — `edersheim.py` / `edersheim_messianic` | open | A finding list: follow each pointer to the Targum or midrash, and date that |
 | Clause syntax, coreference, Hebrew construct state / verb conjugation | `bible-text.db` `morphology` table (MACULA columns) — `query.py syntax` / `bible_syntax` | open | Cite freely; see the syntax section below for what the annotation does and doesn't cover |
 | Hebrew paragraph/pericope divisions (samekh/pe markers) for concordance chunking | `open-data/hebrew-vocab-tools` — ingested as work `hebrew-vocab-tools-pericopes` | open (CC BY 4.0) | Cite freely with attribution; used by [word-study-method.md](../.claude/skills/develop-bible-study/word-study-method.md) for Hebrew concordance grouping |
@@ -107,6 +107,7 @@ configuration.
 ## bible-text.db — text, morphology, cross-references
 
 ```bash
+git submodule update --init --depth 1   # the source texts, if you cloned without them
 cd references/build
 uv sync
 uv run python build.py
@@ -1138,8 +1139,13 @@ primary text.
 | Which dictionary word it is | Greek: the number most of the Berean, STEPBible, unfoldingWord and MACULA agree on. Hebrew: OSHB | public domain, CC BY, CC BY-SA |
 | Senses, fields of meaning, the verses under each | UBS Dictionaries of the Greek New Testament and of Biblical Hebrew | CC BY-SA 4.0 |
 | Classical background (Greek) | Liddell-Scott-Jones, edited by Tyndale House (STEPBible's TFLSJ) | CC BY 4.0 |
-| Dictionary articles | Abbott-Smith (STEPBible's TBESG), Brown-Driver-Briggs, Strong | CC BY, public domain |
+| Dictionary articles | Abbott-Smith (STEPBible's TBESG), Brown-Driver-Briggs in full (BibleAquifer), Strong | CC BY, CC0, public domain |
 | The Septuagint's word for a Hebrew word | MACULA Hebrew | CC BY 4.0 |
+
+Brown-Driver-Briggs is corrected by script on every build (`brown_driver_briggs.py`): the slips the Lamp
+Bible project found against the 1906 print, then Hebrew letters the scan misread, changed only where the
+verse the lexicon cites has the right spelling. The downloads are fixed to a commit and checked, so a
+rebuild gives the same text.
 
 Know its limits. A Greek count follows the dictionary word, so it can differ from a count by MACULA's
 lemma, which files δεῖ under δέω. The Septuagint links cover about three words in four, and in Daniel
