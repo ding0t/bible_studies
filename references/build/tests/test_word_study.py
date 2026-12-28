@@ -62,6 +62,19 @@ def test_the_count_agrees_with_the_one_brown_driver_briggs_prints(conn):
     assert sum(len(uses) for uses in found["every_use"].values()) == found["uses"]
 
 
+def test_classical_background_is_dated_and_kept_apart_from_the_bible_dictionaries():
+    pledge = one("Eph 1:14", "G728")
+    background = pledge["classical_background"]
+    assert "forfeited if the purchase is not completed" in background["entry"]
+    assert "[4th c.BC, Isaeus Orator 8.20]" in background["entry"]
+    assert not any("Liddell" in d["dictionary"] for d in pledge["dictionaries"])
+    long = one("John 1:1", "G3056")["classical_background"]
+    assert long["truncated"] and len(long["entry"]) <= 6000 + long["entry"].count("\n")
+    assert "classical_background" not in one("Isa 7:14", "virgin")
+    # Liddell and Scott have no Aaron; STEPBible's copy of Abbott-Smith's article is not their evidence
+    assert "classical_background" not in one("Luke 1:5", "G2")
+
+
 def test_a_concordance_counts_the_word_and_not_its_form_or_its_neighbour(conn):
     counts = {number: next(r["count"] for r in query.lookup_concordance(conn, number, count_only=True)
                            if r["work_id"] == query.GREEK) for number in ("G1510", "G1163", "G1210", "G2258")}

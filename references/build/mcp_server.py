@@ -182,7 +182,8 @@ def bible_word_study(book: str, chapter: int, verse: int, verse_end: int | None 
 
     With `word` (Greek, Hebrew, a Strong's number, or the English word printed there): also every sense,
     two dictionary articles, everything the BSB has for it, the other words in the same field of meaning,
-    and every use with its sense marked [a], [b].
+    every use with its sense marked [a], [b], and for a Greek word `classical_background`, how Greek
+    writers used it from Homer on (Liddell-Scott-Jones).
 
     Every source here is openly licensed. The sense is the dictionary editors' judgment, to weigh against
     the context; a verse under two senses is one they found open. `counted_apart_from` names words a

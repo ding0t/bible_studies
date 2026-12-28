@@ -18,6 +18,7 @@ import query
 from bible_refs import takes_book
 
 HEBREW, GREEK, SEPTUAGINT = "macula-hebrew-wlc", "macula-greek-sblgnt", "lxx-lemmas"
+CLASSICAL = "lsj"
 _SUBSTANCE = ("noun", "verb", "adj", "adv")
 _SENSE_FIELDS = ("glosses", "definition", "field", "synonyms", "antonyms", "comment")
 _RARE = 5
@@ -213,14 +214,30 @@ def _same_field(conn: sqlite3.Connection, senses_here: list[sqlite3.Row]) -> dic
     return fields
 
 
+def _classical(conn: sqlite3.Connection, word_id: str, limit: int) -> dict[str, str] | None:
+    row = conn.execute("SELECT w.title, d.entry FROM dictionary d JOIN works w USING (work_id) "
+                       "WHERE d.work_id=? AND d.word_id=?", (CLASSICAL, word_id)).fetchone()
+    if row is None:
+        return None
+    lines = row["entry"].split("\n")
+    room = limit * 100
+    shown = [line for line, end in zip(lines, itertools.accumulate(map(len, lines))) if end <= room] or lines[:1]
+    found = {"dictionary": row["title"], "entry": "\n".join(shown),
+             "note": "How Greek writers used the word, from Homer on. This is its history; "
+                     "the passage settles its sense there."}
+    if len(shown) < len(lines):
+        found["truncated"] = f"showing {len(shown)} of {len(lines)} lines; raise limit for the rest"
+    return found
+
+
 def _in_full(conn: sqlite3.Connection, word: sqlite3.Row, senses: dict[str, sqlite3.Row],
              senses_here: list[sqlite3.Row], limit: int) -> dict[str, object]:
     word_id, testament = word["word_id"], word["work_id"]
     plain = _plain_number(word_id)
     dictionaries = [dict(r) for r in conn.execute(
         "SELECT w.title AS dictionary, d.headword, d.part_of_speech, d.entry FROM dictionary d "
-        "JOIN works w USING (work_id) WHERE d.word_id IN (?, ?) AND d.entry IS NOT NULL ORDER BY d.work_id",
-        (word_id, plain))]
+        "JOIN works w USING (work_id) WHERE d.word_id IN (?, ?) AND d.work_id<>? AND d.entry IS NOT NULL "
+        "ORDER BY d.work_id", (word_id, plain, CLASSICAL))]
     uses = _uses(conn, testament, word_id)
     listed: dict[str, list[str]] = {}
     for r in uses[:limit]:
@@ -237,6 +254,8 @@ def _in_full(conn: sqlite3.Connection, word: sqlite3.Row, senses: dict[str, sqli
                    for letter, sense in senses.items()},
         "same_field_of_meaning": _same_field(conn, senses_here),
         "dictionaries": dictionaries, "bsb_has": _renderings(conn, word_id), "every_use": listed}
+    if classical := _classical(conn, word_id, limit):
+        full["classical_background"] = classical
     if plain != word_id:
         full["bsb_has_note"] = f"counted for {plain}, so it takes in any other word that shares the number"
     if len(uses) > limit:
@@ -261,8 +280,8 @@ def lookup_word_study(conn: sqlite3.Connection, book: str, chapter: int, verse: 
     """Each noun, verb, adjective and adverb of a passage: its dictionary word, the sense the UBS
     dictionary lists the verse under, how often and by whom it is used, and its link through the
     Septuagint. Name one `word` for all its senses, its dictionary articles, every use marked with its
-    sense, and the other words in the same field of meaning. A word used more than a thousand times has
-    its total only, until it is asked for.
+    sense, the other words in the same field of meaning and, for Greek, its classical background. A word
+    used more than a thousand times has its total only, until it is asked for.
 
     `word` may be Greek or Hebrew, a Strong's number, or an English word from the BSB or ULT there.
     The reference is an English one; a Hebrew verse numbered otherwise is found and named.

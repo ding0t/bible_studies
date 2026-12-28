@@ -11,6 +11,9 @@ passage against the context, and where two are listed, say why you took one or k
 
 ## Step 1 — Diachronic: how the word arrived here
 
+`bible_word_study` with a `word` gives the classical stage as `classical_background` (Liddell-Scott-Jones,
+with dated citations). It is a range to test against the passage, never the sense to read into it.
+
 Trace the word's usage *through time*, in order: Classical Greek, then the Septuagint (LXX — the Greek OT Paul and the early church actually read), then other Hellenistic Jewish literature (apocrypha, pseudepigrapha, rabbinic sources, Qumran/Dead Sea Scrolls), then — for Greek terms specifically — the documentary papyri (private letters, receipts, contracts; Moulton & Milligan's *Vocabulary of the Greek Testament*, see [references/README.md](../../../references/README.md#word-study--original-language-tools)). The papyri matter because they're *not* literary or theological writing — they show how a word was used in ordinary first-century speech, which is a check against reading a NT term as more technical or "special" than it actually was outside a theological text. The goal throughout is a *range* of attested meanings, not a single "root meaning."
 
 **Root fallacy guardrail:** a word's ancient or etymological root is not its present-tense meaning. If a conclusion leans on "the root word literally means X" as though that settles usage in the passage at hand, that's the error this step exists to catch — flag it and go back to usage evidence instead.

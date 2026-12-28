@@ -1137,6 +1137,7 @@ primary text.
 | Text, word class, glosses | MACULA Greek (SBLGNT) and Hebrew (WLC) | CC BY 4.0 |
 | Which dictionary word it is | Greek: the number most of the Berean, STEPBible, unfoldingWord and MACULA agree on. Hebrew: OSHB | public domain, CC BY, CC BY-SA |
 | Senses, fields of meaning, the verses under each | UBS Dictionaries of the Greek New Testament and of Biblical Hebrew | CC BY-SA 4.0 |
+| Classical background (Greek) | Liddell-Scott-Jones, edited by Tyndale House (STEPBible's TFLSJ) | CC BY 4.0 |
 | Dictionary articles | Abbott-Smith (STEPBible's TBESG), Brown-Driver-Briggs, Strong | CC BY, public domain |
 | The Septuagint's word for a Hebrew word | MACULA Hebrew | CC BY 4.0 |
 

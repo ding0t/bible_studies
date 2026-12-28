@@ -571,6 +571,18 @@ purpose = "Abbott-Smith's Manual Greek Lexicon of the New Testament (1922), abri
 strengths = ["Names the Hebrew a Greek word chiefly renders in the Septuagint, with the verses under each sense."]
 limits = ["Abridged, and older than most work on the papyri. STEPBible repeats an article where it divides a word by meaning."]
 
+[profiles.lsj]
+kind = ["lexicon"]
+era = "modern"
+language = "grc"
+applies_to = ["lsj"]
+purpose = "Liddell, Scott and Jones' Greek-English Lexicon, in Tyndale House's edition for STEPBible: Greek from Homer to late antiquity."
+strengths = ["Shows what a word meant to Greek writers before and around the New Testament, with a dated citation, which is where a word study begins."]
+limits = [
+  "It covers all of Greek, so most senses never occur in the Bible. An older or commoner sense does not carry into a verse; the passage settles that.",
+  "Our copy keeps the earliest-dated citation of each group. Check the printed lexicon before saying who used a word first.",
+]
+
 [profiles.ubs-dictionaries]
 kind = ["lexicon"]
 era = "modern"

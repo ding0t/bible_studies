@@ -2781,6 +2781,32 @@ def step_greek_rows() -> list[list[str]]:
             if re.match(r"G\d{4,5}\t", line)]
 
 
+def _liddell_scott() -> list[tuple]:
+    """STEP's edition of Liddell-Scott-Jones, which hides each group of citations behind a label with its
+    earliest date ("Refs 4th c.BC+"). The citation of that date is put back, so a use can be looked up."""
+    def cited(match: re.Match) -> str:
+        works, label = html.unescape(match[1]), match[2]
+        kept = [name for name in ("LXX", "NT") if name in label]
+        if date := re.search(r"(\d+\w\w)\S* (c\.(?:BC|AD))", label):
+            when = rf"{date[1]}(?:-\d+\w\w)? {re.escape(date[2])}(?:\(\?\))?"
+            # a writer's date stands before the citation, a papyrus's or inscription's after it
+            first = (re.search(rf"(?<![\w-]){when}: ([^;]*?)(?=, (?:compare|etc|cf|\+|\d+\w\w)|;|$)", works)
+                     or re.search(rf"(“[^”]+”[^;“”()]*) \({when}\)", works))
+            kept.append(f"{date[1]} {date[2]}" + (f", {first[1].strip(' .:')}" if first else ""))
+        return f"[{'; '.join(kept)}]" if kept else ""
+
+    articles: dict[str, list[list[str]]] = {}
+    for path in sorted((OPEN_DATA / "stepbible-data" / "Lexicons").glob("TFLSJ*")):
+        for line in path.read_text(encoding="utf-8-sig").split("\n"):
+            cells = line.split("\t")
+            # words Liddell and Scott lack are filled in from Abbott-Smith, which is loaded already
+            if re.match(r"G\d{4,5}\t", line) and not re.search(r"<ref=|not in LSJ|LSJ has no entry", cells[7], re.I):
+                cells[7] = _plain(re.sub(r'\[<a [^>]*?title="([^"]*)"[^>]*>([^<]*)</a>\]', cited, cells[7]))
+                articles.setdefault(f"G{int(cells[0][1:])}", []).append(cells)
+    return [(word_id, rows[0][3], rows[0][4], rows[0][5].removeprefix("G:"), None,
+             "\n".join(dict.fromkeys(r[7] for r in rows))) for word_id, rows in articles.items()]
+
+
 def ingest_dictionaries(conn: sqlite3.Connection) -> None:
     """Two dictionaries for each language, so no meaning rests on one. STEP's Hebrew one (TBESH) is left
     out: its header asks for the Online Bible's permission before the definitions are used."""
@@ -2797,6 +2823,12 @@ def ingest_dictionaries(conn: sqlite3.Connection) -> None:
                      "stepbible-data", "STEPBible-Data", "CC BY 4.0", "STEPBible.org, Tyndale House Cambridge",
                      "Covers the New Testament and the Septuagint. Articles name the Hebrew a word chiefly renders.",
                      greek)
+
+    _dictionary_work(conn, "lsj", "Liddell-Scott-Jones Greek-English Lexicon, edited by STEPBible (TFLSJ)", "grc",
+                     "stepbible-data", "STEPBible-Data", "CC BY 4.0", "STEPBible.org, Tyndale House Cambridge",
+                     "Greek from Homer on: a word's history, not its sense in a verse. One dated citation is kept for each "
+                     "group STEPBible lists, and its entries copied from Abbott-Smith are left out.",
+                     _liddell_scott())
 
     lexicon = OPEN_DATA / "hebrew-lexicon"
     articles = {m[1]: _plain(m[0]) for m in re.finditer(
