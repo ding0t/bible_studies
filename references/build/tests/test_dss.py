@@ -167,7 +167,6 @@ def test_sectarian_scrolls_are_addressable_as_cited(conn):
     result = query.lookup_dss_text(conn, "4QFlor", "1-2 i", 11)
     assert result["scroll"] == "4Q174" and result["fragment"] == "f1_2i"
     assert "צמח דויד" in result["lines"][0]["text"]
-    assert result["license_tier"] == "restricted-nc"
 
 
 def test_a_column_range_reads_in_order(conn):

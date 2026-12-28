@@ -21,6 +21,8 @@ import json
 from functools import lru_cache
 from pathlib import Path
 
+import phrase
+
 MAP_PATH = Path(__file__).resolve().parent / "twot" / "twot_strongs_map.json"
 
 
@@ -106,9 +108,14 @@ def lookup_strongs(strongs_id: str) -> list[dict]:
 
 
 def lookup_lemma(lemma: str) -> list[dict]:
-    """TWOT root(s) for an exact Hebrew lemma match, e.g. אָב."""
+    """TWOT root(s) for a Hebrew word, e.g. אָב. Its accents and the order of its points do not matter;
+    typed without vowels, or with vowels TWOT does not have, it finds every root of those letters."""
     _, by_lemma = _indexes()
-    return by_lemma.get(lemma, [])
+    for form in (phrase.spelling, phrase.letters):
+        found = [e for on_file, entries in by_lemma.items() if form(on_file) == form(lemma) for e in entries]
+        if found:
+            return found
+    return []
 
 
 # ---------------------------------------------------------------------------

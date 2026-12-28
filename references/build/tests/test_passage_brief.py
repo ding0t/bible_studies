@@ -73,7 +73,6 @@ def test_brief_carries_both_open_and_commercial_text():
     esv = brief["text"]["ESV"]["verses"][0]["text"]
     assert "Lord" in web
     assert "Sir" in esv
-    assert brief["text"]["ESV"]["tier"] == "quotation-only"
 
 
 # --- Strong's normalisation ------------------------------------------------
@@ -183,14 +182,6 @@ def test_deut_32_8_variant_carries_extant_words():
 
 
 # --- book names and failed lookups -----------------------------------------
-
-@pytest.mark.parametrize("given,expected", [
-    ("Rev", "Rev"), ("rev", "Rev"), ("Revelation", "Rev"), ("1 Corinthians", "1Cor"),
-    ("1Cor", "1Cor"), ("Psalms", "Ps"), ("Song of Songs", "Song"), ("Nonsense", None),
-])
-def test_resolve_book(given, expected):
-    assert pb.resolve_book(given) == expected
-
 
 def test_full_book_name_is_resolved_not_silently_emptied():
     """Passing "Revelation" once returned empty text sections with only an error count."""

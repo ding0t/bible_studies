@@ -4,7 +4,7 @@ Supporting material for developing studies in this repo — see the [develop-bib
 
 **Two separate databases, two separate safety postures — don't confuse them:**
 
-- **`references/build/bible-text.db`** — Bible text, morphology, cross-references. Sources are open or restricted-nc. Gitignored build artifact, lives *inside* this repo's directory tree at `references/build/out/`.
+- **`references/build/out/bible-text.db`** — Bible text, morphology, cross-references. Sources are open or restricted-nc. Gitignored build artifact, lives *inside* this repo's directory tree at `references/build/out/`.
 - **`references/build/study_notes/` → `study-notes.db`** — commercial study-Bible commentary (ESV Study Bible, Cultural Backgrounds Study Bible, etc.). Every source here is `quotation-only`. Built and stored **entirely outside this repo's directory tree**, on the external reference volume (`$BIBLE_MEDIA_ROOT/local-only-build/study-notes.db`, see **External material and `BIBLE_MEDIA_ROOT`** below) — not just gitignored, actually not present anywhere under `bible_studies/`. This is deliberate: `quotation-only` data gets the stronger isolation, not just a `.gitignore` line. If you're ever tempted to add a new commercial-study-Bible extraction, **use this system, not a new one** — see the section below before writing new extraction code.
 
 A third script, `references/build/commentary_index.py`, is different in kind from the two databases above — it doesn't ingest any external source. It scans the `primary_passage` and `bible_references` frontmatter of this repo's own subject sections under `docs/content/` (the allow-list in the script's `SUBJECT_DIRS`) and maintains an auto-generated cross-reference section inside `docs/content/commentaries/<NN>-<book>/` (a chapter file and a book `index.md` per referenced book/chapter), so a reader looking at a commentary page can see which studies actually treat that passage. It writes directly into committed content — run it after adding or editing a study's reference frontmatter (`uv run python commentary_index.py`). It's idempotent and only ever touches the content between `<!-- commentary-index:auto-start -->` / `...auto-end -->` markers, so hand-written commentary prose around that section is never overwritten. See the develop-bible-study skill's Phase 7 for why every study should populate `primary_passage`/`bible_references` — a study missing both is simply invisible to this index, not an error.
@@ -767,15 +767,107 @@ role, construct state, conjugation and coreference for both testaments at zero n
 freer licence, it is the right first stop. Reach for BHSA when an argument genuinely needs clause
 *hierarchy* — subordination, embedding, clause typing — and record it as `restricted-nc` when you do.
 
+### One library for every lookup
+
+`references/build/lookup.py` is the only way in. The MCP server, `research_batch_run`, a study's
+recorded `evidence:` and the command line all pass a request to it, so the same request means the same
+thing and fails the same way in each. It holds the registry of lookups and does three jobs:
+
+1. **Reads the request.** A book is any name or code (Matthew, Matt, MAT, 1 Corinthians, 1Cor), read
+   by `bible_refs.py`, the only place a book name is interpreted. `reference="Rom 8:28-30"` replaces book, chapter and
+   verse. `translation` and `work_id` mean the same, and so do `strongs` and `strongs_id`; ESV, NIV
+   or NASB name their works. Anything it cannot read is refused with what the lookup takes.
+2. **Runs it and says how it went.** A verse no Bible has is an error; a good request with nothing
+   recorded is an empty answer with a `note`; a source out of reach is `available: false` with a
+   remedy, never a licence to answer from memory.
+3. **Writes the answer.** JSON is compact, and an MCP answer over 45,000 characters is cut at its longest
+   list and says so in `shortened`. The library and the evidence replay always get the whole.
+
+The queries themselves are `lookup_*` functions in the module that owns the data: `query.py`
+(bible-text.db), `study_notes_query.py` (study-notes.db, which refuses a query that would scan it),
+`twot_lookup.py`, `edersheim.py`, `source_catalog.py`, `study_gaps.py`, `study_structure.py`.
+
+**To add a lookup:** write its function there, add a line to `lookup.REGISTRY`, and add a wrapper with
+the same parameters to `mcp_server.py` and a row to the table below. Tests compare all of them.
+
+```bash
+uv run python lookup.py                                   # every lookup and its arguments
+uv run python lookup.py bible_passage "Rom 8:28-30" --translation WEB
+uv run python lookup.py --batch requests.json             # a batch, as research_batch_run takes it
+uv run python query.py search "on that day" --book Zech   # laid out for reading at a terminal
+```
+
+All three scripts (`lookup.py`, `query.py`, `study_notes_query.py`) exit 0 found, 1 nothing found,
+2 bad request, 3 source unavailable (`query.py` has no 3: its database is in the repo).
+
 ### MCP server (for agent sessions)
 
-`references/build/mcp_server.py` exposes the same lookups as MCP tools (`bible_word`, `bible_concordance`, `bible_domain`, `bible_verse`, `bible_syntax`, `bible_passage`, `bible_crossref`, `bible_align`, `bible_parallel`, `bible_quotations`, `review_gaps`, `bible_works`, `twot_root`, `twot_strongs`, `twot_lemma`, plus the `study_*` family over study-notes.db — `study_status`, `study_verse`, `study_note`, `study_intro`, `study_article`, `study_works` — `research_batch_run`/`research_batch_tools`, `passage_brief`, `evidence_draft`/`evidence_check`, `source_profile`, and `read_structure`), registered project-wide via `.mcp.json` at the repo root. It reports its own version in `serverInfo` (from `references/build/pyproject.toml`); leaving that unset made it report the `mcp` SDK's version instead, which moves on an SDK upgrade and never moves when a tool changes. **Other hosts keep their own config, and there are two, with different schemas.** LM Studio reads `~/.lmstudio/mcp.json` (an `mcpServers` object, same shape as this repo's `.mcp.json`). Bionic reads `~/.lmstudio/apps/bionic/.internal/ng-mcp.json` — a `servers` **array**, each entry `{id (uuid4), name, enabled, connection: {type, command, args, env}}`. Registering in the first does **not** register in the second. In both, the command must be an absolute `uv` path and an absolute `--directory`: a GUI app inherits neither shell `PATH` nor a working directory. Neither host rereads its config while running, so restart after editing. It is a thin wrapper, not a second implementation: every tool calls a `lookup_*` function imported straight from `query.py` or `twot_lookup.py`, so the CLI and the MCP server can never return different answers to the same question, and both scripts keep working from the terminal (or from an agent's Bash tool as a fallback) whether or not the MCP server is configured. Adding a new lookup means adding one function to `query.py`/`twot_lookup.py` plus one `@mcp.tool()` wrapper — no query logic belongs in `mcp_server.py` itself. `study-notes.db` is wired in through `study_notes_query.py` (added 2026-09-18), which follows the same library-plus-thin-wrapper rule but adds three things the other tiers don't need: it **refuses queries that would scan** (a full scan of it took 60–100s and read to an agent as a hung volume back when it was NAS-mounted over SMB, before the 2026-09-19 move to local disk — still a needless full scan now it's fast), it stamps every returned record with its tier and attribution rather than relying on a separate `works` call, and it answers `{available: false, reason, remedy}` instead of raising when the external volume is absent. Snippet caps bound what one call returns; they are not a limit on lookup, since the `quotation-only` tier governs reproduction in a committed file, not consultation.
+`references/build/mcp_server.py` offers these tools, registered project-wide by `.mcp.json` at the repo
+root. Use it in an agent session, where one running server saves a start-up on every call; use the
+command line in scripts, pipes and checks. A running session keeps the server it started with, so
+restart it after a change here.
 
-**`research_batch_run` is the preferred entry point once a task needs more than two or three lookups.** It dispatches to the same `lookup_*` functions — a test asserts every registry entry resolves to `query`, `study_notes_query` or `twot_lookup`, so a batch answer and a single-tool answer cannot diverge — but shares one connection per database instead of reopening for each call. Measured across twelve `study_note` lookups: 1.27s individually, 0.14s batched. It also enforces a wall-clock budget through a SQLite progress handler, so a query that would scan is abandoned and returned as `timed_out` rather than hanging the call; and every request carries its own status, so one unreachable source degrades to `unavailable` for that request alone rather than failing the batch.
+<!-- mcp-tools:start -->
+| Tool | What it answers |
+|---|---|
+| `passage_brief` | Where to start on a passage: everything below for it, in exegesis order |
+| `research_batch_run` | Several lookups in one call, one connection per database |
+| `research_batch_tools` | The lookups a batch can run, and their arguments |
+| `bible_verse` | One verse: text, word-by-word morphology, translators' notes |
+| `bible_passage` | A range or a whole chapter, text only |
+| `bible_search` | Where, and how often, a wording occurs in an open translation |
+| `bible_word` | Every occurrence of a Strong's number or lemma, with form, gloss and domain |
+| `bible_concordance` | References for a Strong's number, or its count in each source |
+| `bible_domain` | Words sharing a semantic domain |
+| `bible_syntax` | Clause roles, implicit subjects, what a pronoun points to |
+| `bible_grammar` | unfoldingWord's Hebrew and Greek grammars |
+| `bible_interlinear` | English aligned to the original (ULT or BSB) |
+| `bible_alignment_diff` | Where the ULT and BSB render a word differently |
+| `bible_translation_notes` | Translation notes on figures and hard phrases |
+| `bible_crossref` | Cross-references, by votes |
+| `bible_links` | Quotations and echoes derived from the texts |
+| `bible_trace` | Every connection of one verse, with its evidence |
+| `bible_variants` | Dead Sea Scrolls readings that differ, and how much survives |
+| `dss_text` | A scroll by column or fragment and line |
+| `bible_align` | One reference in English, Hebrew and Greek numbering |
+| `bible_parallel` | The same verse in another work, numbering allowed for |
+| `bible_section` | The BSB section a passage is in, and its parallel accounts |
+| `bible_names` | Which individuals or places a name means |
+| `bible_lists` | STEP's lists: gospel harmony, quotations, miracles, a letter's parts |
+| `bible_works` | The works in bible-text.db, with licence and attribution |
+| `study_verse` | A verse in the ESV, NIV, NKJV, CSB, NASB, LSB, NLT or NA28 |
+| `study_search` | Where, and how often, a wording occurs in one of those, or in its notes |
+| `study_esv_tags` | Which original word each ESV word renders |
+| `study_note` | Study-Bible notes and translators' footnotes |
+| `study_intro` | Book introductions |
+| `study_article` | Topical articles |
+| `study_works` | The works in study-notes.db, with licence and quotation allowance |
+| `study_status` | Whether study-notes.db can be reached |
+| `twot_root` | A TWOT root and its words |
+| `twot_strongs` | The TWOT root for a Strong's number |
+| `twot_lemma` | The TWOT root for a Hebrew word |
+| `edersheim_messianic` | Edersheim's list of passages the rabbis applied to the Messiah |
+| `source_profile` | What a source is good for, and its limits |
+| `review_gaps` | What links to a study's passages that the study never mentions |
+| `read_structure` | A study's outline and its unbroken runs of prose |
+| `evidence_draft` | Lookups turned into `evidence:` entries |
+| `evidence_check` | A study's evidence replayed |
+<!-- mcp-tools:end -->
+
+**Answers do not repeat the licence** (the author's decision, 2026-12-28). It is the same for every
+record of a work, so `bible_works`, `study_works` and `source_profile` state it once, and the server's
+instructions carry the rule: everything from `study_*` and TWOT is `quotation-only`, and the Dead Sea
+Scrolls are CC BY-NC.
+
+The server reports its own version in `serverInfo` (from `references/build/pyproject.toml`); left unset it
+reports the `mcp` SDK's. **Other hosts keep their own config, and there are two, with different
+schemas.** LM Studio reads `~/.lmstudio/mcp.json` (an `mcpServers` object, same shape as this repo's `.mcp.json`). Bionic reads `~/.lmstudio/apps/bionic/.internal/ng-mcp.json` — a `servers` **array**, each entry `{id (uuid4), name, enabled, connection: {type, command, args, env}}`. Registering in the first does **not** register in the second. In both, the command must be an absolute `uv` path and an absolute `--directory`: a GUI app inherits neither shell `PATH` nor a working directory. Neither host rereads its config while running, so restart after editing.
+
+**`research_batch_run` is the preferred entry point once a task needs more than two or three lookups.** It runs each request through `lookup.py`, as a single tool call does, but shares one connection per database instead of reopening for each call. Measured across twelve `study_note` lookups: 1.27s individually, 0.14s batched. It also enforces a wall-clock budget through a SQLite progress handler, so a query that would scan is abandoned and returned as `timed_out` rather than hanging the call; and every request carries its own status, so one unreachable source degrades to `unavailable` for that request alone rather than failing the batch.
 
 **`passage_brief` is the entry point for starting on a passage.** It composes registered batch lookups — a test asserts every request it builds is a tool in `research_batch.REGISTRY`, so it cannot become a second implementation — and returns them in the develop skill's exegesis order. Two things it does that a hand-assembled set of calls reliably does not: it computes **versification unconditionally and puts it first**, flagging a reference whose numbering differs across traditions (the Joel 2:28 / Joel 3:1 class, which raises no error and so goes unnoticed); and it routes a translation name to whichever database actually holds it, so asking for the ESV returns the ESV rather than an empty result from the open database. Per-verse detail is capped at 12 verses and says when it truncated.
 
-**There is currently no `export.py`** in this pipeline (referenced in `build.py`'s own docstring but not yet built) — tier-filtering to keep `restricted-nc` rows out of anything meant to go fully public (vs. "public but non-commercial," which is fine) is a manual discipline right now, not an enforced guarantee. Check `license_tier` yourself before copying a query result into a committed file.
+**There is currently no `export.py`** in this pipeline (referenced in `build.py`'s own docstring but not yet built) — tier-filtering to keep `restricted-nc` rows out of anything meant to go fully public (vs. "public but non-commercial," which is fine) is a manual discipline right now, not an enforced guarantee. Check the work's tier with `bible_works` before copying a query result into a committed file.
 
 ## study-notes.db — commercial study-Bible commentary (external, not in this repo at all)
 

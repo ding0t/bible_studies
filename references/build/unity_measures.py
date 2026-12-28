@@ -36,7 +36,7 @@ from pathlib import Path
 
 import numpy as np
 
-from book_map import NUM_TO_OSIS, REFERENCE_NAME_TO_NUM
+from bible_refs import resolve_book
 from versification import align
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -567,8 +567,7 @@ def parse_refs(text: str) -> list[tuple[str, int, int]]:
         m = REF.search(part)
         if m:
             if m.group(1):
-                name = "Psalms" if m.group(1) == "Psalm" else m.group(1)
-                book = NUM_TO_OSIS[REFERENCE_NAME_TO_NUM[name]]
+                book = resolve_book(m.group(1))
             chapter = int(m.group(2))
             out.append((book, chapter, int(m.group(3))))
         elif re.fullmatch(r"\d+(-\d+)?", part) and chapter:

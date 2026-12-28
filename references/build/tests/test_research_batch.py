@@ -30,14 +30,14 @@ needs_study_notes = pytest.mark.skipif(
 def test_every_registry_entry_is_a_library_function():
     """Nothing in the registry may be defined in research_batch itself.
 
-    The registry is a dispatch table over query.py / study_notes_query.py / twot_lookup.py /
-    edersheim.py (a text file on the media volume, indexed by reference, like the TWOT map). A
+    The registry (lookup.REGISTRY) is a dispatch table over the modules that own the data. A
     callable defined here would be a second implementation of a lookup, which is precisely what
     the CLI/MCP split is built to prevent.
     """
     for name, spec in rb.REGISTRY.items():
         module = getattr(spec.fn, "__module__", "")
-        assert module in {"query", "study_notes_query", "twot_lookup", "edersheim"}, \
+        assert module in {"query", "study_notes_query", "twot_lookup", "edersheim", "study_gaps",
+                          "source_catalog", "study_structure"}, \
             f"{name} dispatches to {module}, not a library module"
 
 
@@ -92,6 +92,20 @@ def test_a_bad_request_is_isolated():
     assert out["results"]["bad"]["status"] == "error"
 
 
+def test_the_ways_a_request_was_misshapen_in_the_logs_are_all_read():
+    """409 of 4,092 lookups failed in December 2026, nearly all on a book's name or an argument's."""
+    out = rb.run_batch([
+        {"id": "canonical", "tool": "bible_verse", "args": {"book": "Rom", "chapter": 8, "verse": 28, "translation": "WEB"}},
+        {"id": "reference", "tool": "bible_verse", "args": {"reference": "Romans 8:28", "work_id": "WEB"}},
+        {"id": "inline", "tool": "bible_verse", "book": "ROM", "chapter": "8", "verse": "28", "translation": "WEB"},
+        {"id": "prefixed", "name": "mcp__bible-references__bible_verse",
+         "arguments": {"book": "Rom 8:28", "translation": "WEB"}},
+    ])["results"]
+    first = out.pop("canonical")
+    assert first["result"]["text"]
+    assert all(r["result"] == first["result"] and r["deduped_from"] == "canonical" for r in out.values())
+
+
 def test_unknown_tool_reports_the_known_ones():
     out = rb.run_batch([{"id": "x", "tool": "no_such_tool", "args": {}}])["results"]["x"]
     assert out["status"] == "error"
@@ -117,7 +131,7 @@ def test_unindexed_request_is_refused_per_request():
     ])
     assert out["results"]["ok"]["status"] == "ok"
     assert out["results"]["scan"]["status"] == "error"
-    assert "chapter is required" in out["results"]["scan"]["error"]
+    assert "study_note needs chapter" in out["results"]["scan"]["error"]
 
 
 # --- the deadline ----------------------------------------------------------
@@ -201,5 +215,4 @@ def test_non_list_requests_is_refused():
 
 
 def test_known_tools_covers_the_registry():
-    assert set(rb.known_tools()) == set(rb.REGISTRY)
-    assert set(rb.known_tools().values()) <= {"bible-text", "study-notes", "none"}
+    assert set(rb.described_tools()) == set(rb.REGISTRY)

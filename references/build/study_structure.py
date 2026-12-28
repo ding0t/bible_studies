@@ -254,6 +254,21 @@ def survey(limit: int = 20, include_drafts: bool = False) -> dict:
             "note": "A live page a reader is meeting now outranks a draft."}
 
 
+def lookup_structure(study_path: str | None = None, verify_against: str | None = None,
+                     limit: int = 20) -> dict[str, object]:
+    """One study's outline, with the prose-identity check when given a git ref; without a path, the
+    published studies ranked by their longest unbroken run."""
+    if study_path is None:
+        return survey(limit=limit)
+    try:
+        result: dict[str, object] = {"outline": outline(study_path)}
+    except FileNotFoundError as e:
+        raise ValueError(str(e)) from None
+    if verify_against:
+        result["prose_identity"] = prose_identity(study_path, verify_against)
+    return result
+
+
 if __name__ == "__main__":
     import argparse
     import json

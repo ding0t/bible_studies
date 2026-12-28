@@ -16,9 +16,9 @@ import re
 import tomllib
 from pathlib import Path
 
-import book_map
 import query
 import source_catalog
+from bible_refs import resolve_book
 
 REPO = Path(__file__).resolve().parents[2]
 SOURCE = REPO / "docs" / "data" / "songbook.toml"
@@ -33,10 +33,7 @@ def chapters(conn, ref: str) -> list[dict]:
     m = _REF.match(ref.strip())
     if not m:
         raise ValueError(f"cannot read reference {ref!r}")
-    num = book_map.REFERENCE_NAME_TO_NUM.get(m["book"].title())
-    if num is None:
-        raise ValueError(f"unknown book in {ref!r}")
-    osis = book_map.NUM_TO_OSIS[num]
+    osis = resolve_book(m["book"])
     c1, v1 = int(m["c1"]), int(m["v1"])
     c2, v2 = int(m["c2"] or c1), int(m["v2"] or v1)
     out = []

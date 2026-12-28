@@ -52,7 +52,7 @@ from __future__ import annotations
 
 import re
 
-import book_map
+import bible_refs
 import cross_study_claims
 import research_batch
 import source_catalog
@@ -66,28 +66,6 @@ MAX_DETAIL_VERSES = 12
 MAX_TWOT_LOOKUPS = 25
 SECTIONS = ("addressing", "historical", "structure", "text", "words", "crossrefs", "variants",
             "names", "notes", "translation_notes", "studies")
-
-
-_OSIS_CODES = {code.lower(): code
-               for code in (*book_map.BOOK_NUM_TO_OSIS.values(), *book_map.DEUTEROCANON_OSIS)}
-_DEUTEROCANON_NAMES = {name.lower(): code for name, code in book_map.DEUTEROCANON_NAME_TO_OSIS.items()}
-
-
-def resolve_book(book: str) -> str | None:
-    """The OSIS code for a book given as a code or a full name, or None if it is neither.
-
-    Every database here keys on OSIS codes, and a full name does not error: bible_passage returns
-    no verses with a warning and study_verse raises, so an unresolved name reaches the brief as
-    empty sections.
-    """
-    key = " ".join(book.split())
-    if key.lower() in _OSIS_CODES:
-        return _OSIS_CODES[key.lower()]
-    if key.lower() in _DEUTEROCANON_NAMES:
-        return _DEUTEROCANON_NAMES[key.lower()]
-    num = (book_map.REFERENCE_NAME_TO_NUM.get(key)
-           or book_map.REFERENCE_NAME_TO_NUM.get(key.title()))
-    return book_map.BOOK_NUM_TO_OSIS[f"{num:02d}"] if num else None
 
 
 def _study_work_ids() -> set[str]:
@@ -106,13 +84,6 @@ def _study_work_ids() -> set[str]:
         conn.close()
 
 
-_ALIASES = {
-    "ESV": "esv-study-bible", "NIV": "niv-biblical-theology-study-bible",
-    "NKJV": "nkjv-cultural-backgrounds-study-bible", "CSB": "csb-ancient-faith-study-bible",
-    "NASB": "nasb-2020", "LSB": "lsb-2021", "NA28": "na28-greek-nt",
-}
-
-
 def route_translation(name: str, study_ids: set[str]) -> tuple[str, str]:
     """(source, work_id) for a translation name.
 
@@ -122,9 +93,9 @@ def route_translation(name: str, study_ids: set[str]) -> tuple[str, str]:
     """
     if name in study_ids:
         return "study-notes", name
-    upper = name.upper()
-    if upper in _ALIASES and _ALIASES[upper] in study_ids:
-        return "study-notes", _ALIASES[upper]
+    alias = study_notes_query.WORK_ALIASES.get(name.upper())
+    if alias in study_ids:
+        return "study-notes", alias
     return "bible-text", name
 
 
@@ -301,12 +272,10 @@ def passage_brief(book: str, chapter: int, verse_start: int, verse_end: int | No
     if unknown:
         return {"error": f"unknown section(s) {unknown}; known: {list(SECTIONS)}"}
 
-    osis = resolve_book(book)
-    if osis is None:
-        return {"error": f"{book!r} is not a book name or OSIS code this corpus knows "
-                         f"(expected e.g. Gen, 1Kgs, Matt, 1Cor, Rev, or a full name like "
-                         f"'Revelation' or '1 Corinthians')."}
-    book = osis
+    try:
+        book = bible_refs.resolve_book(book)
+    except bible_refs.UnknownBook as e:
+        return {"error": str(e)}
 
     all_verses = _verse_span(chapter, verse_start, verse_end)
     verses = all_verses[:MAX_DETAIL_VERSES]
@@ -357,7 +326,7 @@ def passage_brief(book: str, chapter: int, verse_start: int, verse_end: int | No
             if source == "bible-text":
                 text[name] = _ok(results, f"text:{name}")
             else:
-                text[name] = {"work_id": work_id, "tier": "quotation-only",
+                text[name] = {"work_id": work_id,
                               "verses": _ok(results, f"text:{name}") or []}
         brief["text"] = text
     if "words" in include:

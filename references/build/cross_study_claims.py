@@ -28,20 +28,11 @@ import pathlib
 import re
 
 import book_map
+from bible_refs import book_number
 
 CONTENT = pathlib.Path(__file__).resolve().parent.parent.parent / "docs" / "content"
 REF_HEAD = re.compile(r'^((?:[1-3]\s)?[A-Za-z][A-Za-z ]*?)\s(\d+)')
 ROLE_ORDER = {"primary": 0, "cited": 1, "prose": 2}
-
-_NAME_TO_NUM = {name.lower(): num for name, num in book_map.REFERENCE_NAME_TO_NUM.items()}
-_NAME_TO_NUM.update({slug.replace("-", " "): num for num, slug in book_map.NUM_TO_SLUG.items()})
-_OSIS_TO_NUM = {osis: num for num, osis in book_map.NUM_TO_OSIS.items()}
-
-
-def book_number(name: str) -> int | None:
-    """A book given as a frontmatter-style name ("Song of Solomon", "Psalm") or an OSIS code."""
-    return _NAME_TO_NUM.get(name.strip().lower()) or _OSIS_TO_NUM.get(name.strip())
-
 
 def display(num: int, chapter: int) -> str:
     name = book_map.NUM_TO_SLUG[num].replace("-", " ").title().replace(" Of ", " of ")

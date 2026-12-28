@@ -1,12 +1,13 @@
 """Query library + CLI for bible-text.db.
 
 Every lookup lives in a plain `lookup_*`/`list_works` function that takes a connection
-and returns JSON-friendly data (dicts/lists) -- no printing, no argparse. `main()` below
-is a thin CLI wrapper around those functions for interactive/terminal use. `mcp_server.py`
-imports the same functions directly and exposes them as MCP tools, so the CLI and the MCP
-server are two front ends over one source of truth; neither duplicates query logic, and the
-CLI keeps working standalone whether or not the MCP server is configured. Read-only;
-build.py owns writes.
+and returns JSON-friendly data (dicts/lists) -- no printing, no argparse. lookup.py is the
+front door the MCP server, batches and recorded evidence use to reach them. `main()` below
+prints the same answers laid out for reading at a terminal; for JSON, or for a lookup it has no
+command for, use lookup.py. Read-only; build.py owns writes.
+
+A book is any name or code, and a passage may be one quoted word. Exits 0 found, 1 nothing
+found, 2 bad request.
 
 CLI examples:
     uv run python query.py word --strongs G680
@@ -14,6 +15,8 @@ CLI examples:
     uv run python query.py concordance G4982 --book Mark
     uv run python query.py domain 23.136
     uv run python query.py verse Mark 5 27
+    uv run python query.py passage "Romans 8:28-30"
+    uv run python query.py search "on that day" --book Zechariah
     uv run python query.py verse Mark 5 27 --translation KJV
     uv run python query.py passage Mark 5 21 43
     uv run python query.py passage Mark 4 35 20 --end-chapter 5
@@ -21,20 +24,27 @@ CLI examples:
     uv run python query.py works
 """
 import argparse
+import difflib
+import functools
 import re
 import sqlite3
+import sys
 import unicodedata
+from collections import Counter
 from pathlib import Path
 
+import bible_refs
+import phrase as phrase_lib
 import quotations
 import source_catalog
 import versification
-from book_map import DEUTEROCANON_NAME_TO_OSIS, DEUTEROCANON_OSIS, NUM_TO_OSIS, REFERENCE_NAME_TO_NUM
+from bible_refs import takes_book
+from book_map import NUM_TO_OSIS
 
 DB_PATH = Path(__file__).resolve().parent / "out" / "bible-text.db"
 # The site's reading translation (sources.toml [reading_translation]): public domain, full Bible.
 DEFAULT_TRANSLATION_WORK_ID = source_catalog.reading_translation()["work_id"]
-_ALL_OSIS_BOOKS = set(NUM_TO_OSIS.values()) | DEUTEROCANON_OSIS
+_BOOK_ORDER = {code: num for num, code in NUM_TO_OSIS.items()}
 
 
 def connect() -> sqlite3.Connection:
@@ -69,17 +79,37 @@ def _resolve_work_id(conn: sqlite3.Connection, translation: str | None) -> str:
     ).fetchall()
     if rows:
         return rows[0]["work_id"]
-    return f"scrollmapper-{translation}"  # unknown: let _empty_result_reason explain it
+    known = [r[0] for r in conn.execute("SELECT work_id FROM works")]
+    close = [w for w in known if w.endswith(translation.lower())] or difflib.get_close_matches(
+        translation.lower(), known, n=3)
+    raise ValueError(
+        f"{translation!r} is not a translation in bible-text.db (bible_works lists them)."
+        + (f" Did you mean {' or '.join(close[:3])}?" if close else "")
+        + " The ESV, NIV, NKJV, CSB, NASB, LSB and NLT are in study-notes.db only: use study_verse.")
+
+
+# Works that tag words but hold no verse text, and the work whose text they tag. Asked for as a
+# translation, the tagged work means "this text, with these tags".
+TEXT_OF_TAGGED = {"macula-greek-sblgnt": "sblgnt", "macula-hebrew-wlc": "morphhb-wlc",
+                  "lxx-lemmas": "ebible-grcbrent"}
+_TAGGED_OF_TEXT = {"sblgnt": "macula-greek-sblgnt", "ebible-grcbrent": "lxx-lemmas"}
+
+
+def _tagged_work(conn: sqlite3.Connection, work_id: str) -> str:
+    """The morphology work a caller means, or ValueError. An id with no tagged words used to filter
+    every row out and read as "this word never occurs"."""
+    work_id = _TAGGED_OF_TEXT.get(work_id, work_id)
+    if not conn.execute("SELECT 1 FROM morphology WHERE work_id=? LIMIT 1", (work_id,)).fetchone():
+        raise ValueError(
+            f"{work_id!r} has no word tagging. The tagged works are macula-greek-sblgnt (Greek New "
+            f"Testament), macula-hebrew-wlc and morphhb-wlc (Hebrew), lxx-lemmas (Septuagint) and "
+            f"the dss-* scrolls.")
+    return work_id
 
 
 # ---------------------------------------------------------------------------
 # Lookup functions -- shared by the CLI below and mcp_server.py.
 # ---------------------------------------------------------------------------
-
-_BOOK_NAME_TO_OSIS = {name.lower(): NUM_TO_OSIS[num] for name, num in REFERENCE_NAME_TO_NUM.items()}
-_BOOK_NAME_TO_OSIS |= {name.lower(): code for name, code in DEUTEROCANON_NAME_TO_OSIS.items()}
-_BOOK_NAME_TO_OSIS |= {code.lower(): code for code in _ALL_OSIS_BOOKS}
-
 
 def _works_carrying(conn: sqlite3.Connection, book: str, limit: int = 6) -> str:
     """Which works hold a book, for a warning: the answer to a miss is usually another work."""
@@ -95,23 +125,9 @@ def _works_carrying(conn: sqlite3.Connection, book: str, limit: int = 6) -> str:
 def _empty_result_reason(conn: sqlite3.Connection, work_id: str, book: str,
                           chapter: int | None = None, verse: int | None = None,
                           from_scheme: str = "english") -> str:
-    """A found-nothing verse/passage lookup looks identical whether the caller typo'd the book
-    code or the translation genuinely doesn't cover that book (e.g. an NT-only Greek text, or --
-    what this was written for -- ingest_ebible silently dropping 22 books from WEB/Delitzsch/
-    Tischendorf/Brenton before the BOS_CODE_TO_USFM fix). Give the caller enough to tell those
-    apart instead of a bare empty list that reads the same either way."""
-    # A translation this database does not hold resolves to a work_id that does not exist. The
-    # usual one is a commercial text, and saying "may not cover that book" sent callers hunting
-    # for a coverage gap when the text is in the other database entirely.
-    if not conn.execute("SELECT 1 FROM works WHERE work_id=?", (work_id,)).fetchone():
-        asked = work_id.removeprefix("scrollmapper-")
-        return (f"'{asked}' is not a translation in bible-text.db (bible_works lists them). "
-                f"The ESV, NIV, NKJV, CSB, NASB and LSB are in study-notes.db only: use "
-                f"study_verse.")
-    if book not in _ALL_OSIS_BOOKS:
-        code = _BOOK_NAME_TO_OSIS.get(" ".join(book.split()).lower())
-        hint = f" Use '{code}'." if code else " Expected e.g. Gen, 1Kgs, Matt, 1Cor, Rev, Sir."
-        return f"'{book}' isn't a recognized OSIS book code.{hint}"
+    """Why a verse or passage lookup found nothing, for a book and translation that both exist:
+    the work does not carry the book (an NT-only Greek text), numbers the verse differently, or has
+    no such verse. A bare empty list reads the same for all three."""
     has_any = conn.execute(
         "SELECT 1 FROM verses WHERE work_id=? AND book=? LIMIT 1", (work_id, book),
     ).fetchone()
@@ -145,7 +161,30 @@ def _empty_result_reason(conn: sqlite3.Connection, work_id: str, book: str,
                             f"{book} {chapter}:{verse} ({from_scheme}) is "
                             f"{a_book} {a_chapter}:{a_verse}. Ask for that reference, or use "
                             f"`query.py parallel` to resolve it work to work.")
-    return f"{book} exists in {work_id}, but not at the chapter/verse given -- check the reference."
+    missing = missing_reference(conn, book, chapter, verse, from_scheme) if chapter else None
+    return missing or f"{book} exists in {work_id}, but not at the chapter/verse given -- check the reference."
+
+
+def missing_reference(conn: sqlite3.Connection, book: str, chapter: int, verse: int | None = None,
+                      scheme: str = "english") -> str | None:
+    """Why a reference exists in no work numbered this way, or None if one has it.
+
+    Asked only after a lookup finds nothing: "no cross-references" for Romans 17:1 is a mistyped
+    reference, and used to look the same as a verse that has none.
+    """
+    works = "work_id IN (SELECT work_id FROM works WHERE versification=?)"
+    last = conn.execute(f"SELECT MAX(chapter) FROM verses WHERE book=? AND {works}",
+                        (book, scheme)).fetchone()[0]
+    if last is None:
+        return None  # no work in this scheme carries the book, so nothing can be said
+    if not 1 <= chapter <= last:
+        return f"{book} has {last} chapter{'s' if last > 1 else ''}; there is no chapter {chapter}."
+    if verse is not None:
+        final = conn.execute(f"SELECT MAX(verse) FROM verses WHERE book=? AND chapter=? AND {works}",
+                             (book, chapter, scheme)).fetchone()[0]
+        if final and not 1 <= verse <= final:
+            return f"{book} {chapter} has {final} verses; there is no verse {verse}."
+    return None
 
 # Strong's numbers are stored bare (schema.sql explains why), so G1242 and H1242 are the same
 # string in the table -- diatheke and boqer, "covenant" and "morning". A prefixed query therefore
@@ -184,6 +223,14 @@ def parse_strongs_id(raw: str | None) -> tuple[int, str] | None:
     as export_popups.py leaves it out of the pop-up's."""
     m = _STORED_STRONGS.fullmatch(raw or "")
     return (int(m[1]), m[2] or "") if m else None
+
+
+def _require_same_language(conn: sqlite3.Connection, strongs: str, work_id: str) -> None:
+    languages = _STRONGS_LANGUAGES.get(strongs[:1].upper())
+    language = conn.execute("SELECT language FROM works WHERE work_id=?", (work_id,)).fetchone()[0]
+    if languages and language not in languages:
+        raise ValueError(f"{strongs} is a {'Greek' if 'grc' in languages else 'Hebrew'} number and "
+                         f"{work_id} is not a text in that language.")
 
 
 def _strongs_rows(conn: sqlite3.Connection, strongs: str, columns: str, where: list[str],
@@ -274,8 +321,9 @@ def lemma_sanity_warning(conn: sqlite3.Connection, lemma: str, book: str | None,
     return None
 
 
+@takes_book
 def lookup_word(conn: sqlite3.Connection, strongs: str | None = None, lemma: str | None = None,
-                 book: str | None = None) -> list[dict]:
+                 book: str | None = None, work_id: str | None = None) -> list[dict]:
     """Every occurrence of a Strong's number or lemma, across the Greek/Hebrew morphology sources."""
     if not strongs and not lemma:
         raise ValueError("word lookup needs strongs or lemma")
@@ -287,18 +335,54 @@ def lookup_word(conn: sqlite3.Connection, strongs: str | None = None, lemma: str
     if book:
         where.append("book = ?")
         params.append(book)
+    if work_id:
+        where.append("work_id = ?")
+        params.append(_tagged_work(conn, work_id))
     if strongs:
         return _strongs_rows(conn, strongs, columns, where, params)
+    spellings = _lemmas_like(conn, lemma)
+    where[0] = f"lemma IN ({','.join('?' * len(spellings))})"
     rows = conn.execute(
         f"SELECT {columns} FROM morphology WHERE {' AND '.join(where)} "
         f"ORDER BY work_id, book, chapter, verse",
-        params,
+        spellings + params[1:],
     ).fetchall()
     return [dict(r) for r in rows]
 
 
+_HOMOGRAPH = re.compile(r"_\d+$")  # the scrolls file בֵּן as בֵּן_1
+
+
+@functools.lru_cache(maxsize=2)
+def _lemmas_on_file(database: str) -> list[tuple[str, str, str, bool]]:
+    """(lemma, its spelling, its letters, whether it has points or accents) for every lemma. Kept,
+    because finding them reads the whole table (0.5s) and the database does not change."""
+    conn = sqlite3.connect(f"file:{database}?mode=ro", uri=True)
+    try:
+        lemmas = [r[0] for r in conn.execute("SELECT DISTINCT lemma FROM morphology WHERE lemma IS NOT NULL")]
+    finally:
+        conn.close()
+    forms = [(lemma, _HOMOGRAPH.sub("", lemma)) for lemma in lemmas]
+    return [(lemma, phrase_lib.spelling(word), phrase_lib.letters(word),
+             phrase_lib.spelling(word) != phrase_lib.letters(word)) for lemma, word in forms]
+
+
+def _lemmas_like(conn: sqlite3.Connection, lemma: str) -> list[str]:
+    """Every way the sources file this word. MACULA writes ἀγάπη and the Septuagint tagging αγαπη, so
+    an exact match found one testament and dropped the other without a word. Accents typed are held
+    to where the source has them; typed without, the letters decide."""
+    on_file = _lemmas_on_file(conn.execute("PRAGMA database_list").fetchone()["file"])
+    spelling, letters = phrase_lib.spelling(lemma), phrase_lib.letters(lemma)
+    found = [word for word, its_spelling, its_letters, marked in on_file
+             if its_spelling == spelling
+             or (its_letters == letters and (spelling == letters or not marked))]
+    return found or [word for word, _, its_letters, _ in on_file if its_letters == letters] or [lemma]
+
+
+@takes_book
 def lookup_word_annotated(conn: sqlite3.Connection, strongs: str | None = None,
-                          lemma: str | None = None, book: str | None = None) -> list[dict]:
+                          lemma: str | None = None, book: str | None = None,
+                          work_id: str | None = None) -> list[dict]:
     """lookup_word, with a lemma-count sanity warning prepended when one applies.
 
     This composition used to live in mcp_server.py, which meant the MCP tool and any other caller
@@ -307,35 +391,67 @@ def lookup_word_annotated(conn: sqlite3.Connection, strongs: str | None = None,
     drift. The warning arrives as a row rather than an exception because the caller still wants the
     data -- a count that is an artefact of lemma normalisation looks exactly like a real one.
     """
-    rows = lookup_word(conn, strongs=strongs, lemma=lemma, book=book)
+    rows = lookup_word(conn, strongs=strongs, lemma=lemma, book=book, work_id=work_id)
     if lemma:
-        warning = lemma_sanity_warning(conn, lemma, book, len(rows))
+        found = len(rows)
+        spellings = Counter(_HOMOGRAPH.sub("", unicodedata.normalize("NFC", r["lemma"])) for r in rows)
+        # the Septuagint's unaccented form is the same word again, and not another one
+        spellings = Counter({w: n for w, n in spellings.items() if phrase_lib.spelling(w) != phrase_lib.letters(w)})
+        if len({phrase_lib.spelling(w) for w in spellings}) > 1:
+            rows = [{"warning": f"{lemma!r} fits several words: "
+                     + ", ".join(f"{word} ({n})" for word, n in spellings.most_common())
+                     + ". Type its vowels or accents, or use a Strong's number, for one of them."}] + rows
+        warning = lemma_sanity_warning(conn, lemma, book, found)
         if warning:
             return [{"warning": warning}] + rows
     return rows
 
 
+@takes_book
 def lookup_concordance(conn: sqlite3.Connection, strongs: str, book: str | None = None,
                         work_id: str | None = None, count_only: bool = False) -> list[dict]:
     """Every occurrence of one Strong's number -- the word-study-method.md 'concord across
     the corpus' step, without hand-writing the GROUP BY each time.
 
-    count_only=True skips fetching every row and returns a single summary dict instead. Use it
-    for a bare frequency claim ("basileia occurs N times") where the occurrence list itself was
-    never going to be read -- a high-frequency word's full list can run past a caller's own
-    output limit (G932 unrestricted is 581 rows; even NT-only it's 162), while the count is
-    always one row."""
+    count_only=True returns one count per source, for a bare frequency claim ("basileia occurs N
+    times in the New Testament"). The sources are never added together: two of them tag the same
+    Hebrew text, so a single total gave H2617 as 492 when each counts about 245, and G932's 581
+    was 419 in the Septuagint plus 162 in the New Testament."""
     where, params = [], []
     if book:
         where.append("book = ?")
         params.append(book)
     if work_id:
+        work_id = _tagged_work(conn, work_id)
+        _require_same_language(conn, strongs, work_id)
         where.append("work_id = ?")
         params.append(work_id)
     rows = _strongs_rows(conn, strongs, "work_id, book, chapter, verse, gloss", where, params)
     if count_only:
-        return [{"strongs_id": strongs, "book": book, "work_id": work_id, "count": len(rows)}]
+        counts = Counter(r["work_id"] for r in rows) or {work_id: 0}
+        return [{"strongs_id": strongs, "book": book, "work_id": work, "count": count}
+                for work, count in counts.items()]
     return rows
+
+
+@takes_book
+def lookup_search(conn: sqlite3.Connection, phrase: str, translation: str | None = None,
+                  book: str | None = None, limit: int = 50) -> dict[str, object]:
+    """Every verse of one translation containing an exact wording, with totals by book.
+
+    For a claim about English (or Greek or Hebrew) wording: "'on that day' occurs N times in
+    Zechariah". Counts belong to the translation searched; for a claim about the original, use
+    lookup_concordance. A phrase running across a verse break is not found.
+    """
+    wanted = phrase_lib.Phrase(phrase)
+    work_id = _resolve_work_id(conn, translation)
+    work_id = TEXT_OF_TAGGED.get(work_id, work_id)
+    sql, params = "SELECT book, chapter, verse, text FROM verses WHERE work_id=? AND text LIKE ?", [work_id, wanted.like]
+    if book:
+        sql += " AND book=?"
+        params.append(book)
+    matches = [{**dict(r), "count": n} for r in conn.execute(sql, params) if (n := wanted.count(r["text"]))]
+    return phrase_lib.summarise(phrase, work_id, matches, limit, lambda b: _BOOK_ORDER.get(b, 99))
 
 
 def lookup_domain(conn: sqlite3.Connection, code: str) -> list[dict]:
@@ -350,6 +466,7 @@ def lookup_domain(conn: sqlite3.Connection, code: str) -> list[dict]:
     return [dict(r) for r in rows]
 
 
+@takes_book
 def lookup_syntax(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
                    work_id: str | None = None) -> dict[str, object]:
     """Clause-level syntax and coreference for one verse, from the MACULA annotation.
@@ -363,6 +480,8 @@ def lookup_syntax(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
     earlier verse. An unresolved pointer means the target is outside this corpus's annotation, not
     that the reference is broken.
     """
+    if work_id:
+        work_id = _tagged_work(conn, work_id)
     rows = conn.execute(
         "SELECT work_id, word_position, surface_form, lemma, gloss, node_id, word_class, "
         "syntactic_role, sub_type, state, frame, subject_ref, referent FROM morphology "
@@ -431,6 +550,8 @@ def _move(conn: sqlite3.Connection, book: str, chapter: int, verse: int, from_sc
     It sits between english and masoretic only: the lxx numbers a psalm's verses as the Hebrew
     does, so an lxx move goes through masoretic and changes the chapter alone.
     """
+    if from_scheme not in versification.SCHEMES:
+        raise ValueError(f"unknown numbering {from_scheme!r}; it is one of {', '.join(versification.SCHEMES)}")
     if from_scheme == to_scheme:
         return (book, chapter, verse)
     if book != "Ps":
@@ -510,11 +631,31 @@ def _stated_english_ref(conn: sqlite3.Connection, book: str, chapter: int, verse
     return dict(row) if row else None
 
 
+_LAST_VERSE = 999  # past the longest chapter: "to the end"
+
+
+def _english_span(conn: sqlite3.Connection, work_id: str, rows: list, book: str) -> dict[str, str]:
+    """Which English verses a Hebrew or Greek passage is, where the numbers differ. Psalm 23 of the
+    Septuagint is English Psalm 24, and nothing in the text says so."""
+    scheme = _work_scheme(conn, work_id)
+    if scheme == "english" or not rows:
+        return {}
+    asked = [(book, r["chapter"], r["verse"]) for r in (rows[0], rows[-1])]
+    english = [_move(conn, *ref, scheme, "english", work_id) for ref in asked]
+    if english == asked:
+        return {}
+    first, last = ("no verse of its own" if ref is None else "{} {}:{}".format(*ref) for ref in english)
+    return {"numbering": scheme, "english_reference": first if first == last else f"{first} to {last}"}
+
+
+@takes_book
 def lookup_verse(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
                   translation: str | None = None) -> dict[str, object]:
     """Translation text plus every morphology row and note for one verse -- the single most
     common per-verse lookup when drafting a study."""
     work_id = _resolve_work_id(conn, translation)
+    tagged_by = work_id if work_id in TEXT_OF_TAGGED else None
+    work_id = TEXT_OF_TAGGED.get(work_id, work_id)
     scheme = _work_scheme(conn, work_id)
     verse_row = conn.execute(
         "SELECT text FROM verses WHERE work_id=? AND book=? AND chapter=? AND verse=?",
@@ -533,8 +674,8 @@ def lookup_verse(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
             "SELECT m.work_id, m.word_position, m.surface_form, m.lemma, m.strongs_id, m.gloss, "
             "m.domain_code FROM morphology m JOIN works w ON w.work_id = m.work_id "
             "WHERE w.versification=? AND m.book=? AND m.chapter=? AND m.verse=? "
-            "ORDER BY m.work_id, m.word_position",
-            (other_scheme, a_book, a_chapter, a_verse),
+            + ("AND m.work_id=? " if tagged_by else "") + "ORDER BY m.work_id, m.word_position",
+            (other_scheme, a_book, a_chapter, a_verse, *([tagged_by] if tagged_by else [])),
         ).fetchall()
         notes += conn.execute(
             "SELECT n.work_id, n.text FROM notes n JOIN works w ON w.work_id = n.work_id "
@@ -563,17 +704,23 @@ def lookup_verse(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
             f"{book} {stated['alt_chapter']}:{stated['alt_verse']}")
         result["stated_hebrew_source"] = stated["source"]
     if verse_row is None:
-        result["warning"] = _empty_result_reason(conn, work_id, book, chapter, verse)
+        result["warning"] = _empty_result_reason(conn, work_id, book, chapter, verse, scheme)
     return result
 
 
-def lookup_passage(conn: sqlite3.Connection, book: str, chapter: int, verse_start: int, verse_end: int,
-                    end_chapter: int | None = None, translation: str | None = None,
+@takes_book
+def lookup_passage(conn: sqlite3.Connection, book: str, chapter: int, verse_start: int | None = None,
+                    verse_end: int | None = None, end_chapter: int | None = None, translation: str | None = None,
                     include_notes: bool = False) -> dict[str, object]:
     """Translation text for a verse range -- for studying a pericope without N separate
-    verse lookups. Text only unless include_notes is set, to keep the common case cheap."""
+    verse lookups. Text only unless include_notes is set, to keep the common case cheap. Without
+    verse_start it reads the whole chapter; with verse_start alone, that one verse."""
     end_chapter = end_chapter or chapter
+    if verse_end is None:
+        verse_end = verse_start if verse_start and end_chapter == chapter else _LAST_VERSE
+    verse_start = verse_start or 1
     work_id = _resolve_work_id(conn, translation)
+    work_id = TEXT_OF_TAGGED.get(work_id, work_id)
     rows = conn.execute(
         "SELECT chapter, verse, text FROM verses WHERE work_id=? AND book=? AND "
         "(chapter > ? OR (chapter = ? AND verse >= ?)) AND "
@@ -582,12 +729,15 @@ def lookup_passage(conn: sqlite3.Connection, book: str, chapter: int, verse_star
         (work_id, book, chapter, chapter, verse_start, end_chapter, end_chapter, verse_end),
     ).fetchall()
     result = {
-        "book": book, "start_chapter": chapter, "start_verse": verse_start,
-        "end_chapter": end_chapter, "end_verse": verse_end, "work_id": work_id,
+        "book": book, "start_chapter": chapter, "start_verse": verse_start, "end_chapter": end_chapter,
+        "end_verse": rows[-1]["verse"] if rows and verse_end == _LAST_VERSE else verse_end,
+        "work_id": work_id,
+        **_english_span(conn, work_id, rows, book),
         "verses": [dict(r) for r in rows],
     }
     if not rows:
-        result["warning"] = _empty_result_reason(conn, work_id, book)
+        result["warning"] = _empty_result_reason(conn, work_id, book, chapter, verse_start,
+                                                 _work_scheme(conn, work_id))
     if include_notes:
         notes = conn.execute(
             "SELECT work_id, chapter, verse, text FROM notes WHERE book=? AND "
@@ -600,6 +750,7 @@ def lookup_passage(conn: sqlite3.Connection, book: str, chapter: int, verse_star
     return result
 
 
+@takes_book
 def lookup_crossref(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
                      min_votes: int = 0, limit: int = 20, from_scheme: str = "english") -> list[dict]:
     """Cross-references for one verse (OpenBible.info / TSK-style data), highest-voted
@@ -629,8 +780,9 @@ def _chapter_verse_count(conn: sqlite3.Connection, work_id: str, book: str, chap
     return row["n"] or None
 
 
+@takes_book
 def lookup_parallel(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
-                     source: str | None = None, target: str | None = None) -> dict[str, object]:
+                    target: str, source: str | None = None) -> dict[str, object]:
     """The same verse in another work, aligned in both directions a reference can move.
 
     versification.align() handles the chapter, which is a property of the scheme. The verse needs
@@ -686,6 +838,7 @@ LINK_TARGET_SCHEME = {
 }
 
 
+@takes_book
 def lookup_links(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
                   link_type: str | None = None, min_run: int = 0,
                   from_scheme: str = "english") -> dict[str, object]:
@@ -714,6 +867,8 @@ def lookup_links(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
     footnotes -- independently names the same passage, and a
     strong run WITHOUT it is a link the tradition missed rather than a weak result.
     """
+    if link_type and link_type not in LINK_TARGET_SCHEME:
+        raise ValueError(f"unknown link_type {link_type!r}; it is one of {', '.join(LINK_TARGET_SCHEME)}")
     wanted = [link_type] if link_type else list(LINK_TARGET_SCHEME)
     out: dict[str, list] = {}
     into: dict[str, list] = {}
@@ -760,6 +915,7 @@ INTERLINEARS = {
 }
 
 
+@takes_book
 def lookup_interlinear(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
                         from_scheme: str = "english", interlinear: str = "ult") -> dict[str, object]:
     """Which original-language word each English word renders: unfoldingWord's ULT alignment, or
@@ -801,6 +957,7 @@ def lookup_interlinear(conn: sqlite3.Connection, book: str, chapter: int, verse:
             "rows": rows}
 
 
+@takes_book
 def lookup_alignment_diff(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
                           verse_end: int | None = None, from_scheme: str = "english",
                           tally: list | None = None) -> dict[str, object]:
@@ -861,6 +1018,7 @@ def _overlap_sql(prefix: str = "") -> str:
     return (f"({c} < ? OR ({c} = ? AND {v} <= ?)) AND ({ec} > ? OR ({ec} = ? AND {ev} >= ?))")
 
 
+@takes_book
 def lookup_section(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
                    verse_end: int | None = None, from_scheme: str = "english") -> dict[str, object]:
     """Where a passage sits in its book's structure, and what else tells the same story.
@@ -910,6 +1068,7 @@ REFERENCE_LISTS = ("gospel-harmony", "ot-parallels", "divine-names", "ot-quotati
                    "prophets", "letter-structure")
 
 
+@takes_book
 def lookup_lists(conn: sqlite3.Connection, list_id: str | None = None, book: str | None = None,
                  chapter: int | None = None, verse: int | None = None,
                  verse_end: int | None = None, label: str | None = None) -> dict[str, object]:
@@ -923,7 +1082,7 @@ def lookup_lists(conn: sqlite3.Connection, list_id: str | None = None, book: str
     other accounts come back with the one asked about.
     """
     if list_id is not None and list_id not in REFERENCE_LISTS:
-        return {"entries": [], "warning": f"unknown list {list_id!r}; lists are {list(REFERENCE_LISTS)}"}
+        raise ValueError(f"unknown list {list_id!r}; it is one of {', '.join(REFERENCE_LISTS)}")
     where, params = [], []
     if book:
         if chapter is None:
@@ -940,7 +1099,7 @@ def lookup_lists(conn: sqlite3.Connection, list_id: str | None = None, book: str
         where.append("label LIKE ?")
         params.append(f"%{label}%")
     if not where:
-        return {"entries": [], "warning": "pass a passage, a list_id, or both"}
+        raise ValueError("pass a passage, a list_id, or both")
     keys = conn.execute(
         f"SELECT DISTINCT list_id, entry FROM reference_lists WHERE {' AND '.join(where)} "
         "ORDER BY list_id, entry", params).fetchall()
@@ -991,6 +1150,7 @@ def _names_detail(conn: sqlite3.Connection, rows: list) -> list[dict[str, object
     return detail
 
 
+@takes_book
 def lookup_names(conn: sqlite3.Connection, name: str | None = None, book: str | None = None,
                  chapter: int | None = None, verse: int | None = None,
                  verse_end: int | None = None) -> dict[str, object]:
@@ -1026,7 +1186,7 @@ def lookup_names(conn: sqlite3.Connection, name: str | None = None, book: str | 
                                  "ESV uses (TIPNR follows the ESV)")
         return result
     if not (book and chapter and verse):
-        return {"error": "pass a name, or book, chapter and verse"}
+        raise ValueError("pass a name, or book, chapter and verse")
     end = verse_end if verse_end and verse_end >= verse else verse
     rows = conn.execute(
         "SELECT DISTINCT p.* FROM name_references r JOIN proper_names p ON p.name_id = r.name_id "
@@ -1052,6 +1212,8 @@ def lookup_grammar(conn: sqlite3.Connection, term: str, full: bool = False,
     Matched loosely on purpose: a morphology code like `Ncfsa` is not what anyone types, so slug and
     title are searched first and the body only if that finds nothing.
     """
+    if language and language.lower() not in GRAMMAR_WORKS:
+        raise ValueError(f"unknown language {language!r}; it is one of {', '.join(GRAMMAR_WORKS)}")
     works = [GRAMMAR_WORKS[language.lower()]] if language else list(GRAMMAR_WORKS.values())
     marks = ",".join("?" * len(works))
     needle = f"%{term.lower().replace(' ', '_')}%"
@@ -1070,6 +1232,7 @@ def lookup_grammar(conn: sqlite3.Connection, term: str, full: bool = False,
     return rows
 
 
+@takes_book
 def lookup_translation_notes(conn: sqlite3.Connection, book: str, chapter: int, verse: int | None = None,
                              verse_end: int | None = None, support: str | None = None,
                              include_intro: bool = False, limit: int = 60) -> dict[str, object]:
@@ -1098,7 +1261,6 @@ def lookup_translation_notes(conn: sqlite3.Connection, book: str, chapter: int, 
         "reference": f"{book} {chapter}" + (f":{verse}" + (f"-{verse_end}" if verse_end and verse_end != verse else "")
                                            if verse is not None else ""),
         "numbering": "english (the ULT's)",
-        "license": "CC BY-SA 4.0, unfoldingWord -- a check on exegesis, not a source for it",
         "total": len(rows),
         "notes": rows[:limit],
     }
@@ -1114,6 +1276,7 @@ def lookup_translation_notes(conn: sqlite3.Connection, book: str, chapter: int, 
     return result
 
 
+@takes_book
 def lookup_variants(conn: sqlite3.Connection, book: str, chapter: int, verse: int | None = None,
                      from_scheme: str = "english") -> dict[str, object]:
     """Where the Dead Sea Scrolls read something the Masoretic text does not.
@@ -1207,9 +1370,7 @@ def lookup_dss_text(conn: sqlite3.Connection, scroll: str | None = None, fragmen
                     "warning": f"no scroll {scroll!r} in dss_lines; sigla are Abegg's (4Q174, 1QS, CD, "
                                f"1Qisaa); 1QH is 1QHa"}
         resolved = known["scroll"]
-    base = {"license_tier": "restricted-nc", "license": "Creative Commons: BY-NC 4.0",
-            "attribution": "Martin G. Abegg Jr., James E. Bowley and Edward M. Cook (ETCBC Text-Fabric)",
-            "marks": DSS_MARKS}
+    base = {"marks": DSS_MARKS}
     if search:
         needle = _dss_consonants(search)
         sql = ("SELECT scroll, fragment, line, text, words, extant_words, biblical FROM dss_lines "
@@ -1297,6 +1458,7 @@ def _shared_span(left: str | None, right: str | None, greek: bool) -> str | None
     return " ".join(left_words[best_start:best_start + best_length])
 
 
+@takes_book
 def lookup_trace(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
                   translation: str | None = None) -> dict[str, object]:
     """Everything the corpus knows about one verse, with the evidence for each connection shown.
@@ -1386,6 +1548,7 @@ def lookup_trace(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
     return result
 
 
+@takes_book
 def lookup_alignment(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
                       from_scheme: str = "english") -> dict[str, object]:
     """One reference expressed in every versification scheme in the database, with the works that
@@ -1418,32 +1581,30 @@ def list_works(conn: sqlite3.Connection) -> list[dict]:
 # CLI -- formats the same data the functions above return.
 # ---------------------------------------------------------------------------
 
-def cmd_word(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
-    try:
-        rows = lookup_word(conn, strongs=args.strongs, lemma=args.lemma, book=args.book)
-    except ValueError as e:
-        raise SystemExit(f"word: {e} (give --strongs or --lemma)")
+def cmd_word(conn: sqlite3.Connection, args: argparse.Namespace) -> int | None:
+    rows = lookup_word(conn, strongs=args.strongs, lemma=args.lemma, book=args.book, work_id=args.work_id)
     if args.lemma:
         warning = lemma_sanity_warning(conn, args.lemma, args.book, len(rows))
         if warning:
             print(f"  WARNING: {warning}\n")
     if not rows:
         print("No matches.")
-        return
+        return EXIT_NOTHING
     for r in rows:
         print(f"{r['work_id']:22} {r['book']} {r['chapter']}:{r['verse']:<4} {r['surface_form'] or '-':12} "
               f"lemma={r['lemma'] or '-':14} strongs={r['strongs_id'] or '-':8} domain={r['domain_code'] or '-':10} {r['gloss'] or ''}")
 
 
-def cmd_concordance(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
+def cmd_concordance(conn: sqlite3.Connection, args: argparse.Namespace) -> int | None:
     rows = lookup_concordance(conn, args.strongs, book=args.book, work_id=args.work_id,
                                count_only=args.count_only)
     if not rows:
         print("No matches.")
-        return
+        return EXIT_NOTHING
     if args.count_only:
-        print(f"{rows[0]['count']} occurrence(s).")
-        return
+        for row in rows:
+            print(f"{row['count']} occurrence(s) in {row['work_id'] or 'any source'}.")
+        return EXIT_FOUND if any(row["count"] for row in rows) else EXIT_NOTHING
     last_book = None
     for r in rows:
         if r["book"] != last_book:
@@ -1453,16 +1614,16 @@ def cmd_concordance(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
     print(f"\n{len(rows)} occurrence(s).")
 
 
-def cmd_domain(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
+def cmd_domain(conn: sqlite3.Connection, args: argparse.Namespace) -> int | None:
     rows = lookup_domain(conn, args.code)
     if not rows:
         print("No matches.")
-        return
+        return EXIT_NOTHING
     for r in rows:
         print(f"{r['work_id']:22} {r['lemma'] or '-':16} strongs={r['strongs_id'] or '-':8} {r['gloss'] or ''}")
 
 
-def cmd_verse(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
+def cmd_verse(conn: sqlite3.Connection, args: argparse.Namespace) -> int | None:
     result = lookup_verse(conn, args.book, args.chapter, args.verse, translation=args.translation)
     print(f"{result['book']} {result['chapter']}:{result['verse']} ({result['work_id']})")
     print(f"  {result['text'] or '(not found for this work_id)'}")
@@ -1498,6 +1659,8 @@ def cmd_verse(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
     for n in result["notes"]:
         print(f"\n  -- note ({n['work_id']}) --\n  {n['text']}")
 
+    if result["text"] is None and not result["morphology"]:
+        return EXIT_NOTHING
     print(
         "\n  (For commercial study-Bible commentary -- ESV Study Bible, Cultural Backgrounds "
         "Study Bible, etc. -- query study-notes.db separately; see references/README.md. "
@@ -1511,7 +1674,7 @@ ROLE_LABELS = {
 }
 
 
-def cmd_syntax(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
+def cmd_syntax(conn: sqlite3.Connection, args: argparse.Namespace) -> int | None:
     result = lookup_syntax(conn, args.book, args.chapter, args.verse, work_id=args.work_id)
     print(f"{result['book']} {result['chapter']}:{result['verse']} -- syntax")
     if result.get("warning"):
@@ -1539,17 +1702,18 @@ def cmd_syntax(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
                       "the annotated corpus")
 
 
-def cmd_passage(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
+def cmd_passage(conn: sqlite3.Connection, args: argparse.Namespace) -> int | None:
     result = lookup_passage(
         conn, args.book, args.chapter, args.verse_start, args.verse_end,
         end_chapter=args.end_chapter, translation=args.translation, include_notes=args.notes,
     )
-    end_chapter = result["end_chapter"]
+    span = (f"{result['book']} {result['start_chapter']}:{result['start_verse']}-"
+            f"{result['end_chapter']}:{result['end_verse']}")
     if not result["verses"]:
-        print(f"No verses found for {args.book} {args.chapter}:{args.verse_start}-{end_chapter}:{args.verse_end} ({result['work_id']}).")
+        print(f"No verses found for {span} ({result['work_id']}).")
         print(f"  WARNING: {result['warning']}")
-        return
-    print(f"{args.book} {args.chapter}:{args.verse_start}-{end_chapter}:{args.verse_end} ({result['work_id']})")
+        return EXIT_NOTHING
+    print(f"{span} ({result['work_id']})")
     last_chapter = None
     for r in result["verses"]:
         if r["chapter"] != last_chapter:
@@ -1574,7 +1738,7 @@ def _wrap(text: str, width: int = 92, indent: str = "        ") -> str:
     return "\n".join(textwrap.wrap(text, width, initial_indent=indent, subsequent_indent=indent))
 
 
-def cmd_trace(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
+def cmd_trace(conn: sqlite3.Connection, args: argparse.Namespace) -> int | None:
     r = lookup_trace(conn, args.book, args.chapter, args.verse, args.translation)
     print(f"\n{r['reference']}")
     if r.get("original"):
@@ -1614,7 +1778,7 @@ def cmd_trace(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
             print(f"    {lead['reference']:14} {lead['votes']:4} votes")
 
 
-def cmd_interlinear(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
+def cmd_interlinear(conn: sqlite3.Connection, args: argparse.Namespace) -> int | None:
     r = lookup_interlinear(conn, args.book, args.chapter, args.verse, interlinear=args.interlinear)
     print(f"{r['reference']} ({INTERLINEARS[args.interlinear][2]})\n")
     if r.get("warning"):
@@ -1624,14 +1788,14 @@ def cmd_interlinear(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
         print(f"  {r['text']}\n")
     if not r["rows"]:
         print("  no alignment recorded for this verse")
-        return
+        return EXIT_NOTHING
     for row in r["rows"]:
         strong = row["strong"] or ""
         print(f"  {str(row['english'])[:34]:36} <- {row['content']}")
         print(f"  {'':36}    {str(row['lemma'] or ''):16} {strong:12} {row['morph'] or ''}")
 
 
-def cmd_section(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
+def cmd_section(conn: sqlite3.Connection, args: argparse.Namespace) -> int | None:
     r = lookup_section(conn, args.book, args.chapter, args.verse, args.verse_end)
     print(f"{r['reference']} ({r.get('source', '')})\n")
     for s in r["sections"]:
@@ -1642,7 +1806,7 @@ def cmd_section(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
         print(f"  named as parallel by: {p['book']} {p['chapter']}:{p['verse']}  \"{p['heading']}\"")
 
 
-def cmd_names(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
+def cmd_names(conn: sqlite3.Connection, args: argparse.Namespace) -> int | None:
     if args.book:
         r = lookup_names(conn, book=args.book, chapter=args.chapter, verse=args.verse)
     else:
@@ -1660,11 +1824,11 @@ def cmd_names(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
         print(f"      {p['verse_count']} verses, from {', '.join(p['first_verses'][:4])}")
 
 
-def cmd_grammar(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
+def cmd_grammar(conn: sqlite3.Connection, args: argparse.Namespace) -> int | None:
     rows = lookup_grammar(conn, args.term, full=args.full, language=args.language)
     if not rows:
         print(f"no grammar article matching {args.term!r}")
-        return
+        return EXIT_NOTHING
     for row in rows[: 1 if args.full else 6]:
         print(f"\n  {row['title']}  ({row['slug']}, {row['work_id']})")
         for line in str(row["body"]).splitlines():
@@ -1672,7 +1836,7 @@ def cmd_grammar(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
                 print(f"    {line}")
 
 
-def cmd_translation_notes(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
+def cmd_translation_notes(conn: sqlite3.Connection, args: argparse.Namespace) -> int | None:
     r = lookup_translation_notes(conn, args.book, args.chapter, args.verse, args.verse_end, args.support,
                                  include_intro=args.intro, limit=args.limit)
     print(f"{r['reference']}  ({r['numbering']}; {r['total']} notes)\n")
@@ -1687,7 +1851,7 @@ def cmd_translation_notes(conn: sqlite3.Connection, args: argparse.Namespace) ->
         print(f"  {r['warning']}")
 
 
-def cmd_alignment_diff(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
+def cmd_alignment_diff(conn: sqlite3.Connection, args: argparse.Namespace) -> int | None:
     r = lookup_alignment_diff(conn, args.book, args.chapter, args.verse, args.verse_end)
     print(f"{r['reference']}: {r.get('agreed', 0)} words rendered alike, "
           f"{len(r['differences'])} rendered differently, {len(r['text_differs'])} in one base text only\n")
@@ -1699,14 +1863,14 @@ def cmd_alignment_diff(conn: sqlite3.Connection, args: argparse.Namespace) -> No
         print(f"  {r['warning']}")
 
 
-def cmd_variants(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
+def cmd_variants(conn: sqlite3.Connection, args: argparse.Namespace) -> int | None:
     r = lookup_variants(conn, args.book, args.chapter, args.verse)
     print(f"{r['reference']} (masoretic numbering)\n")
     if not r["readings"]:
         print("  no scroll reading here that the Masoretic lacks")
         if r.get("warning"):
             print(f"  {r['warning']}")
-        return
+        return EXIT_NOTHING
     current = None
     for row in r["readings"]:
         ref = f"{row['book']} {row['chapter']}:{row['verse']}"
@@ -1718,7 +1882,7 @@ def cmd_variants(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
     print("\n  lemma-level, fully-extant scroll words only; weigh by how much of the verse survives")
 
 
-def cmd_quotations(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
+def cmd_quotations(conn: sqlite3.Connection, args: argparse.Namespace) -> int | None:
     r = lookup_links(conn, args.book, args.chapter, args.verse,
                      link_type=args.type, min_run=args.min_run)
     print(f"{r['reference']}\n")
@@ -1743,21 +1907,22 @@ def cmd_quotations(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
                   f" containment={q['containment']:.2f}")
     if not r["links_from"] and not r["links_to"]:
         print("  no link found")
-    else:
-        print("\n  * corroborated by an independent cross-reference list")
+        return EXIT_NOTHING
+    print("\n  * corroborated by an independent cross-reference list")
 
 
-def cmd_parallel(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
-    r = lookup_parallel(conn, args.book, args.chapter, args.verse, args.source, args.target)
+def cmd_parallel(conn: sqlite3.Connection, args: argparse.Namespace) -> int | None:
+    r = lookup_parallel(conn, args.book, args.chapter, args.verse, target=args.target, source=args.source)
     shift = f"  (verse offset {r['verse_offset']:+d})" if "verse_offset" in r else ""
     print(f"{r['source']} ({r['source_work']})  ->  {r.get('target', '--')} ({r['target_work']}){shift}\n")
     if r.get("text"):
         print(f"  {r['text']}")
     if r.get("warning"):
         print(f"  warning: {r['warning']}")
+        return EXIT_NOTHING
 
 
-def cmd_align(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
+def cmd_align(conn: sqlite3.Connection, args: argparse.Namespace) -> int | None:
     result = lookup_alignment(conn, args.book, args.chapter, args.verse, args.from_scheme)
     print(f"{result['query']} (given as {result['from_scheme']})\n")
     for scheme, info in result["schemes"].items():
@@ -1765,12 +1930,12 @@ def cmd_align(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
         print(f"  {scheme:<10} {ref:<16} {info['work_count']} works, e.g. {', '.join(info['example_works'])}")
 
 
-def cmd_crossref(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
+def cmd_crossref(conn: sqlite3.Connection, args: argparse.Namespace) -> int | None:
     rows = lookup_crossref(conn, args.book, args.chapter, args.verse, min_votes=args.min_votes,
                            limit=args.limit, from_scheme=args.from_scheme)
     if not rows:
         print("No cross-references found.")
-        return
+        return EXIT_NOTHING
     for r in rows:
         verse_range = (
             f"{r['to_verse_start']}" if r["to_verse_start"] == r["to_verse_end"]
@@ -1779,35 +1944,59 @@ def cmd_crossref(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
         print(f"{r['to_book']} {r['to_chapter']}:{verse_range:8} votes={r['votes']:<4} ({r['work_id']})")
 
 
-def cmd_works(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
+def cmd_search(conn: sqlite3.Connection, args: argparse.Namespace) -> int | None:
+    r = lookup_search(conn, args.phrase, args.translation, args.book, args.limit)
+    print(f"{r['occurrences']} occurrence(s) in {r['found_in']} verse(s) of {r['work_id']}")
+    for m in r["matches"]:
+        print(f"  {m['book']} {m['chapter']}:{m['verse']}  {m['text']}")
+    if r.get("truncated"):
+        print(f"  ... {r['truncated']}")
+    return EXIT_FOUND if r["matches"] else EXIT_NOTHING
+
+
+def cmd_works(conn: sqlite3.Connection, args: argparse.Namespace) -> int | None:
     for r in list_works(conn):
         print(f"{r['license_tier']:14} {r['work_id']:30} {r['title'] or ''}  ({r['license'] or 'no license recorded'})")
 
 
-def main() -> None:
+# As grep: a script can tell "nothing there" from "you asked wrongly".
+EXIT_FOUND, EXIT_NOTHING, EXIT_BAD_REQUEST = 0, 1, 2
+# Commands that take the end of a verse range as an option rather than a fourth word.
+_RANGE_BY_OPTION = {"tn", "aligndiff"}
+
+
+def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = parser.add_subparsers(dest="command", required=True)
 
     p_word = sub.add_parser("word", help="Look up a Strong's number or lemma")
     p_word.add_argument("--strongs", help="e.g. G680 or H5060 (G/H prefix optional)")
     p_word.add_argument("--lemma", help="exact lemma match, e.g. σῴζω")
-    p_word.add_argument("--book", help="restrict to one OSIS book code, e.g. Mark")
+    p_word.add_argument("--book", help="restrict to one book, e.g. Mark")
+    p_word.add_argument("--work-id", help="restrict to one source, e.g. macula-greek-sblgnt")
     p_word.set_defaults(func=cmd_word)
 
     p_conc = sub.add_parser("concordance", help="Every occurrence of a Strong's number, grouped by book")
     p_conc.add_argument("strongs", help="e.g. G4982 or H2930")
-    p_conc.add_argument("--book", help="restrict to one OSIS book code")
+    p_conc.add_argument("--book", help="restrict to one book")
     p_conc.add_argument("--work-id", help="restrict to one source, e.g. macula-greek-sblgnt")
     p_conc.add_argument("--count-only", action="store_true",
                          help="just the total, not every occurrence")
     p_conc.set_defaults(func=cmd_concordance)
+
+    p_search = sub.add_parser("search", help="Every verse containing an exact wording (BSB unless told otherwise)")
+    p_search.add_argument("phrase", help='e.g. "on that day"; reign* matches a beginning')
+    p_search.add_argument("--translation", help="e.g. WEB, KJV, sblgnt, ebible-grcbrent")
+    p_search.add_argument("--book")
+    p_search.add_argument("--limit", type=int, default=50)
+    p_search.set_defaults(func=cmd_search)
 
     p_dom = sub.add_parser("domain", help="Every word sharing a Louw-Nida/SDBH domain code")
     p_dom.add_argument("code", help="e.g. 23.136")
     p_dom.set_defaults(func=cmd_domain)
 
     p_verse = sub.add_parser("verse", help="Translation text + morphology + notes for one verse")
-    p_verse.add_argument("book", help="OSIS book code, e.g. Mark")
+    p_verse.add_argument("book", help="book name or code, e.g. Mark")
     p_verse.add_argument("chapter", type=int)
     p_verse.add_argument("verse", type=int)
     p_verse.add_argument("--translation", help="e.g. KJV, ASV, ebible-heb (default: the reading translation)")
@@ -1815,7 +2004,7 @@ def main() -> None:
 
     p_syntax = sub.add_parser(
         "syntax", help="Clause-level syntax + coreference for one verse (MACULA Hebrew/Greek only)")
-    p_syntax.add_argument("book", help="OSIS book code, e.g. Mark")
+    p_syntax.add_argument("book", help="book name or code, e.g. Mark")
     p_syntax.add_argument("chapter", type=int)
     p_syntax.add_argument("verse", type=int)
     p_syntax.add_argument("--work-id", dest="work_id",
@@ -1823,17 +2012,17 @@ def main() -> None:
     p_syntax.set_defaults(func=cmd_syntax)
 
     p_passage = sub.add_parser("passage", help="Translation text for a verse range")
-    p_passage.add_argument("book", help="OSIS book code, e.g. Mark")
+    p_passage.add_argument("book", help="book name or code, e.g. Mark")
     p_passage.add_argument("chapter", type=int, help="start chapter")
-    p_passage.add_argument("verse_start", type=int)
-    p_passage.add_argument("verse_end", type=int, help="end verse (in --end-chapter, if given, else in `chapter`)")
+    p_passage.add_argument("verse_start", type=int, nargs="?", help="omit for the whole chapter")
+    p_passage.add_argument("verse_end", type=int, nargs="?", help="end verse (in --end-chapter, if given, else in `chapter`)")
     p_passage.add_argument("--end-chapter", type=int, help="if the passage spans chapters (default: same as `chapter`)")
     p_passage.add_argument("--translation", help="e.g. KJV, ASV, ebible-heb (default: the reading translation)")
     p_passage.add_argument("--notes", action="store_true", help="include translator/study notes in range")
     p_passage.set_defaults(func=cmd_passage)
 
     p_xref = sub.add_parser("crossref", help="Cross-references for one verse, highest-voted first")
-    p_xref.add_argument("book", help="OSIS book code, e.g. Mark")
+    p_xref.add_argument("book", help="book name or code, e.g. Mark")
     p_xref.add_argument("chapter", type=int)
     p_xref.add_argument("verse", type=int)
     p_xref.add_argument("--min-votes", type=int, default=0, help="filter out low-confidence links")
@@ -1843,7 +2032,7 @@ def main() -> None:
     p_xref.set_defaults(func=cmd_crossref)
 
     p_trace = sub.add_parser("trace", help="Everything linking to a verse, with the evidence shown")
-    p_trace.add_argument("book", help="OSIS book code, e.g. Heb")
+    p_trace.add_argument("book", help="book name or code, e.g. Heb")
     p_trace.add_argument("chapter", type=int)
     p_trace.add_argument("verse", type=int)
     p_trace.add_argument("--translation", help="scheme the reference is given in (default: English)")
@@ -1852,7 +2041,7 @@ def main() -> None:
     p_trace.set_defaults(func=cmd_trace)
 
     p_inter = sub.add_parser("interlinear", help="Which original word each English word renders (ULT or BSB)")
-    p_inter.add_argument("book", help="OSIS book code, e.g. Gen")
+    p_inter.add_argument("book", help="book name or code, e.g. Gen")
     p_inter.add_argument("chapter", type=int)
     p_inter.add_argument("verse", type=int)
     p_inter.add_argument("--interlinear", choices=sorted(INTERLINEARS), default="ult")
@@ -1879,7 +2068,7 @@ def main() -> None:
     p_gram.set_defaults(func=cmd_grammar)
 
     p_tn = sub.add_parser("tn", help="unfoldingWord Translation Notes on a passage (a check on exegesis)")
-    p_tn.add_argument("book", help="OSIS book code, e.g. Matt")
+    p_tn.add_argument("book", help="book name or code, e.g. Matt")
     p_tn.add_argument("chapter", type=int)
     p_tn.add_argument("verse", type=int, nargs="?")
     p_tn.add_argument("--verse-end", type=int)
@@ -1889,20 +2078,20 @@ def main() -> None:
     p_tn.set_defaults(func=cmd_translation_notes)
 
     p_ad = sub.add_parser("aligndiff", help="Where the ULT and the Berean Interlinear render an original word differently")
-    p_ad.add_argument("book", help="OSIS book code, e.g. Rom")
+    p_ad.add_argument("book", help="book name or code, e.g. Rom")
     p_ad.add_argument("chapter", type=int)
     p_ad.add_argument("verse", type=int)
     p_ad.add_argument("--verse-end", type=int)
     p_ad.set_defaults(func=cmd_alignment_diff)
 
     p_var = sub.add_parser("variants", help="Scroll readings the Masoretic text does not carry")
-    p_var.add_argument("book", help="OSIS book code, e.g. Isa")
+    p_var.add_argument("book", help="book name or code, e.g. Isa")
     p_var.add_argument("chapter", type=int)
     p_var.add_argument("verse", type=int, nargs="?", help="omit for the whole chapter")
     p_var.set_defaults(func=cmd_variants)
 
     p_quot = sub.add_parser("quotations", help="What this verse quotes, and who quotes it")
-    p_quot.add_argument("book", help="OSIS book code, e.g. Heb")
+    p_quot.add_argument("book", help="book name or code, e.g. Heb")
     p_quot.add_argument("chapter", type=int)
     p_quot.add_argument("verse", type=int)
     p_quot.add_argument("--min-run", type=int, default=0,
@@ -1912,7 +2101,7 @@ def main() -> None:
     p_quot.set_defaults(func=cmd_quotations)
 
     p_par = sub.add_parser("parallel", help="The same verse in another work, chapter- and verse-aligned")
-    p_par.add_argument("book", help="OSIS book code, e.g. Ps")
+    p_par.add_argument("book", help="book name or code, e.g. Ps")
     p_par.add_argument("chapter", type=int)
     p_par.add_argument("verse", type=int)
     p_par.add_argument("--source", help="translation the reference is given in (default: the reading translation)")
@@ -1920,7 +2109,7 @@ def main() -> None:
     p_par.set_defaults(func=cmd_parallel)
 
     p_align = sub.add_parser("align", help="One reference as each versification scheme numbers it")
-    p_align.add_argument("book", help="OSIS book code, e.g. Joel")
+    p_align.add_argument("book", help="book name or code, e.g. Joel")
     p_align.add_argument("chapter", type=int)
     p_align.add_argument("verse", type=int)
     p_align.add_argument("--from-scheme", default="english", choices=versification.SCHEMES,
@@ -1930,16 +2119,29 @@ def main() -> None:
     p_works = sub.add_parser("works", help="List every ingested source and its license tier")
     p_works.set_defaults(func=cmd_works)
 
-    args = parser.parse_args()
+    argv = sys.argv[1:]
+    if argv:
+        argv = argv[:1] + bible_refs.split_reference(
+            argv[1:], "--verse-end" if argv[0] in _RANGE_BY_OPTION else None)
+    args = parser.parse_args(argv)
     try:
         conn = connect()
     except FileNotFoundError as e:
         raise SystemExit(str(e))
     try:
-        args.func(conn, args)
+        code = args.func(conn, args) or EXIT_FOUND
+        if code == EXIT_NOTHING and getattr(args, "book", None) and getattr(args, "chapter", None):
+            problem = missing_reference(conn, bible_refs.resolve_book(args.book), args.chapter,
+                                        getattr(args, "verse", None), getattr(args, "from_scheme", "english"))
+            if problem:
+                raise ValueError(problem)
+        return code
+    except ValueError as e:
+        print(f"{args.command}: {e}", file=sys.stderr)
+        return EXIT_BAD_REQUEST
     finally:
         conn.close()
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

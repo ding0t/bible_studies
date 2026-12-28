@@ -74,18 +74,23 @@ def test_missing_chapter_is_refused(conn):
         snq.lookup_note(conn, "John", None)
 
 
-def test_non_osis_book_is_refused(conn):
-    with pytest.raises(ValueError, match="OSIS book code"):
-        snq.lookup_verse(conn, "Jn", 6, 34)
+def test_a_book_outside_the_66_is_refused(conn):
+    with pytest.raises(ValueError, match="66 books only"):
+        snq.lookup_verse(conn, "Tobit", 1, 1)
+
+
+def test_a_translations_usual_name_is_its_work(conn):
+    """work_id="esv" once returned [] silently, and the ESV was reported as on an unmounted drive."""
+    assert snq.lookup_verse(conn, "John", 6, 34, work_id="esv") == \
+        snq.lookup_verse(conn, "John", 6, 34, work_id="esv-study-bible") != []
 
 
 @pytest.mark.parametrize("lookup", [
-    lambda c: snq.lookup_verse(c, "Matt", 18, 23, work_id="esv"),
-    lambda c: snq.lookup_note(c, "Matt", 18, 23, work_id="esv"),
-    lambda c: snq.lookup_intro(c, "Matt", work_id="esv"),
+    lambda c: snq.lookup_verse(c, "Matt", 18, 23, work_id="message"),
+    lambda c: snq.lookup_note(c, "Matt", 18, 23, work_id="message"),
+    lambda c: snq.lookup_intro(c, "Matt", work_id="message"),
 ])
 def test_unknown_work_id_is_refused_with_the_valid_ids(conn, lookup):
-    """work_id="esv" once returned [] silently, and the ESV was reported as on an unmounted drive."""
     with pytest.raises(ValueError, match="esv-study-bible"):
         lookup(conn)
 
@@ -107,20 +112,21 @@ def test_list_works_does_not_scan_by_default(conn):
     assert works and "notes" not in works[0]
 
 
-# --- P3: every record carries its own licence ------------------------------
+# --- the licence is stated once --------------------------------------------
 
-def test_every_record_is_tier_stamped(conn):
-    records = (
-        snq.lookup_verse(conn, "John", 6, 34)
-        + snq.lookup_note(conn, "John", 6, 10)
-        + snq.lookup_intro(conn, "Matt")
-        + snq.lookup_article(conn, "Passover")
-    )
-    assert records
-    for r in records:
-        assert r["tier"] == "quotation-only"
-        assert r["quote_allowance"]
-        assert r["attribution"], f"no attribution on {r.get('work_id')}"
+def test_the_licence_is_on_the_work_and_not_on_every_record(conn):
+    assert all(w["license_tier"] and w["attribution"] and w["quote_allowance"] for w in snq.list_works(conn))
+    records = snq.lookup_verse(conn, "John", 6, 34) + snq.lookup_note(conn, "John", 6, 10)
+    assert records and not {"tier", "attribution", "quote_allowance"} & {k for r in records for k in r}
+
+
+# --- searching for a wording ------------------------------------------------
+
+def test_search_finds_a_wording_in_verses_and_in_notes(conn):
+    niv = snq.lookup_search(conn, "wedding supper", "NIV")
+    assert [(m["book"], m["chapter"], m["verse"]) for m in niv["matches"]] == [("Rev", 19, 9)]
+    assert snq.lookup_search(conn, "wedding supper")["work_id"] == "esv-study-bible"
+    assert snq.lookup_search(conn, "Passover", book="John", where="notes", limit=1)["matches"][0]["text"]
 
 
 # --- truncation is always declared -----------------------------------------
@@ -134,12 +140,9 @@ def test_truncation_marks_itself(conn):
     assert len(rec["text"]) <= 201 + 1  # cap + ellipsis, after rstrip
 
 
-def test_untruncated_reports_full_length(conn):
+def test_a_whole_note_is_not_marked(conn):
     rows = snq.lookup_note(conn, "John", 6, 10, work_id="esv-study-bible", max_chars=None)
-    assert rows
-    for r in rows:
-        assert r["truncated"] is False
-        assert r["full_length"] == len(r["text"])
+    assert rows and not any("truncated" in r for r in rows)
 
 
 def test_verse_text_is_never_truncated(conn):
@@ -197,7 +200,6 @@ def test_esv_tags_align_genesis_16_13(conn):
         words[t["strongs"]].append(t["words"])
     assert words["H410"] == ["God"]
     assert words["H7210"] == ["seeing", "looks"]  # one word, rendered two ways
-    assert record["tier"] == "quotation-only"
 
 
 def test_esv_tags_two_words_one_original(conn):

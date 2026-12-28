@@ -18,7 +18,8 @@ import re
 from datetime import date
 from pathlib import Path
 
-from book_map import NUM_TO_SLUG, REFERENCE_NAME_TO_NUM
+from bible_refs import book_number
+from book_map import NUM_TO_SLUG
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 CONTENT_DIR = REPO_ROOT / "docs" / "content"
@@ -50,7 +51,6 @@ TODAY = date.today().isoformat()
 AUTO_START = "<!-- commentary-index:auto-start -->"
 AUTO_END = "<!-- commentary-index:auto-end -->"
 
-_NAME_TO_NUM_LOWER = {name.lower(): num for name, num in REFERENCE_NAME_TO_NUM.items()}
 _REF_PATTERN = re.compile(
     r"^\s*(\d?\s?[A-Za-z][A-Za-z ]*?)\s+(\d+)(?::(\d+)(?:-(\d+))?|-(\d+))?\s*$"
 )
@@ -78,7 +78,7 @@ def parse_reference(ref: str) -> tuple[int, int, str] | None:
     if not match:
         return None
     book_name, chapter, verse_start, verse_end, bare_end = match.groups()
-    book_num = _NAME_TO_NUM_LOWER.get(book_name.strip().lower())
+    book_num = book_number(book_name)
     if book_num is None:
         return None
     if CHAPTER_COUNTS[book_num] == 1 and verse_start is None and (chapter != "1" or bare_end):

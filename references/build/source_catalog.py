@@ -185,6 +185,23 @@ def profile_for(work_id: str) -> dict | None:
     return best
 
 
+def lookup_profile(work_id: str | None = None, kind: str | None = None) -> dict[str, object]:
+    """One source's profile, every profile of a kind, or the whole catalog."""
+    if work_id:
+        profile = profile_for(work_id)
+        if not profile:
+            return {"work_id": work_id, "profile": None,
+                    "note": "no profile covers this work_id; check the spelling against "
+                            "bible_works or study_works"}
+        return {"work_id": work_id} | profile
+    if kind:
+        known = vocabulary()["kinds"]
+        if kind not in known:
+            raise ValueError(f"unknown kind {kind!r}; it is one of {', '.join(known)}")
+        return {"kind": kind, "profiles": profiles_by_kind(kind)}
+    return {"vocabulary": vocabulary(), "profiles": profiles()}
+
+
 def profile_location(work_id: str) -> Path | None:
     """Where a raw-file source lives on disk (its profile's `location`), resolved; None if it has none."""
     profile = profile_for(work_id)

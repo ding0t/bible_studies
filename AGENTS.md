@@ -32,7 +32,7 @@ The four study skills answer *build it / is it true? / can it be read? / is it t
 - **Be accurate to Scripture always**, and give a reference for every claim.
 - **Default to ESV**; the other versions in use are the Masoretic Text, Septuagint, WEB, BSB, NASB
   and NIV. Name the translation of every quotation. The open texts (MT, LXX, WEB, BSB, ASV, YLT and
-  the Berean companions) are in `references/build/bible-text.db`; the ESV, NIV, NKJV and CSB are only
+  the Berean companions) are in `references/build/out/bible-text.db`; the ESV, NIV, NKJV and CSB are only
   in `study-notes.db` on the external media volume. **Verify ESV quotations against it rather than
   quoting from memory**: a study drafted from memory once had John 6:34 as "Lord, give us this bread"
   where the ESV reads "Sir". Details and tiers: [references/README.md](references/README.md).
@@ -107,10 +107,12 @@ uv run python commentary_index.py   # after editing bible_references / primary_p
 uv run python section_index.py      # after adding a study
 uv run python verify_claims.py <slug> --only-evidence
 uv run python build.py              # rebuild bible-text.db
+uv run python lookup.py bible_passage "Rom 8:28-30"   # any MCP lookup from the command line
 ```
 
 Beginning work on a passage: call the `passage_brief` MCP tool first; for several other lookups use
-`research_batch_run`.
+`research_batch_run`; to count or find a wording, use `bible_search` or `study_search` (ESV) and write no
+SQL. Every lookup takes any book name or code, or `reference="Rom 8:28-30"`.
 
 ## Where the rest lives
 

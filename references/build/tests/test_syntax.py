@@ -130,8 +130,6 @@ def test_no_syntax_on_translation_works(conn):
     assert count == 0, f"{count} non-MACULA rows carry a node_id"
 
 
-def test_lookup_syntax_warns_when_unannotated(conn):
-    """An English-only reference must return a warning, not a bare empty list."""
-    result = query.lookup_syntax(conn, "Gen", 1, 1, work_id="scrollmapper-KJV")
-    assert result["words"] == []
-    assert "warning" in result
+def test_lookup_syntax_refuses_a_work_with_no_annotation(conn):
+    with pytest.raises(ValueError, match="no word tagging"):
+        query.lookup_syntax(conn, "Gen", 1, 1, work_id="scrollmapper-KJV")

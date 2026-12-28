@@ -23,10 +23,9 @@ def conn():
     connection.close()
 
 
-def test_unrecognized_book_code_warns(conn):
-    result = query.lookup_verse(conn, "2Kng", 4, 42)
-    assert result["text"] is None
-    assert "recognized OSIS book code" in result["warning"]
+def test_unknown_book_is_refused(conn):
+    with pytest.raises(ValueError, match="'2Kng' is not a book name or code. Did you mean"):
+        query.lookup_verse(conn, "2Kng", 4, 42)
 
 
 def test_valid_book_not_covered_by_translation_warns(conn):
@@ -45,25 +44,24 @@ def test_uncovered_book_names_the_works_that_carry_it(conn):
 
 
 def test_translation_held_only_in_study_notes_points_to_study_verse(conn):
-    """The ESV is not in bible-text.db at all. Its warning used to say the translation 'may not
+    """The ESV is not in bible-text.db at all. This used to answer that the translation 'may not
     cover that book', sending the caller after a coverage gap that does not exist."""
-    result = query.lookup_verse(conn, "John", 3, 16, translation="ESV")
-    assert result["text"] is None
-    assert "'ESV' is not a translation in bible-text.db" in result["warning"]
-    assert "study_verse" in result["warning"]
+    with pytest.raises(ValueError, match="'ESV' is not a translation in bible-text.db.*study_verse"):
+        query.lookup_verse(conn, "John", 3, 16, translation="ESV")
 
 
-def test_book_given_by_name_suggests_its_code(conn):
+def test_a_book_by_name_is_the_book(conn):
+    """A name used to earn a warning naming the code, or, in a concordance, an empty list."""
     for name, code in [("Tobit", "Tob"), ("1 Samuel", "1Sam"), ("Psalms of Solomon", "PsSol")]:
-        result = query.lookup_verse(conn, name, 1, 1)
-        assert f"Use '{code}'" in result["warning"], name
+        assert query.lookup_verse(conn, name, 1, 1)["book"] == code
+    assert query.lookup_concordance(conn, "G932", book="Matthew") == \
+        query.lookup_concordance(conn, "G932", book="Matt") != []
 
 
 def test_bad_verse_in_covered_book_warns(conn):
     result = query.lookup_verse(conn, "Jude", 1, 999)
     assert result["text"] is None
-    assert "exists in" in result["warning"]
-    assert "not at the chapter/verse given" in result["warning"]
+    assert result["warning"] == "Jude 1 has 25 verses; there is no verse 999."
 
 
 def test_found_verse_has_no_warning(conn):
@@ -137,3 +135,74 @@ def test_parse_strongs_id_leaves_compounds_out():
     assert query.parse_strongs_id("0539a") == (539, "a")
     assert query.parse_strongs_id("1537+4053") is None
     assert query.parse_strongs_id("1886a|0725") is None
+
+
+# --- counting and searching -------------------------------------------------
+
+def test_a_count_is_per_source_and_never_a_sum(conn):
+    """G932 was reported as 581, which is the Septuagint's 419 and the New Testament's 162 added."""
+    counts = {r["work_id"]: r["count"] for r in query.lookup_concordance(conn, "G932", count_only=True)}
+    assert counts == {"lxx-lemmas": 419, "macula-greek-sblgnt": 162}
+
+
+def test_a_count_of_nothing_is_a_row_saying_nought(conn):
+    rows = query.lookup_concordance(conn, "G932", book="Phlm", count_only=True)
+    assert [r["count"] for r in rows] == [0]
+
+
+def test_a_work_without_word_tags_or_in_the_other_language_is_refused(conn):
+    with pytest.raises(ValueError, match="no word tagging"):
+        query.lookup_concordance(conn, "G932", work_id="berean-bsb")
+    with pytest.raises(ValueError, match="is a Greek number"):
+        query.lookup_concordance(conn, "G932", work_id="macula-hebrew-wlc")
+
+
+def test_a_tagged_work_asked_for_as_a_translation_gives_its_text(conn):
+    result = query.lookup_verse(conn, "John", 1, 1, translation="macula-greek-sblgnt")
+    assert result["text"].startswith("Ἐν ἀρχῇ")
+    assert {m["work_id"] for m in result["morphology"]} == {"macula-greek-sblgnt"}
+
+
+def test_a_passage_without_verses_is_the_chapter(conn):
+    assert len(query.lookup_passage(conn, "Ps", 117)["verses"]) == 2
+    assert len(query.lookup_passage(conn, "Rom", 8, 28)["verses"]) == 1
+
+
+def test_search_agrees_with_a_direct_reading_of_the_text(conn):
+    found = query.lookup_search(conn, "on that day", "KJV", "Zechariah", limit=3)
+    texts = [r[0].lower() for r in conn.execute(
+        "SELECT text FROM verses WHERE work_id='scrollmapper-KJV' AND book='Zech'")]
+    assert found["found_in"] == sum("on that day" in t for t in texts)
+    greek = query.lookup_search(conn, "εν αρχη ην ο λογος", "sblgnt")
+    assert [(m["book"], m["chapter"], m["verse"]) for m in greek["matches"]] == [("John", 1, 1)]
+
+
+@pytest.mark.parametrize("phrase", ["בראשית ברא", "ביום ההוא", "על פני", "כה אמר יהוה", "יהוה צבאות"])
+def test_hebrew_wording_counts_agree_across_two_editions(conn, phrase):
+    """morphhb-wlc divides its prefixes with slashes and scrollmapper-WLC does not. The first cut
+    found "in the beginning God created" nowhere, and a hand count of the same text agreed with it."""
+    divided = query.lookup_search(conn, phrase, "WLC")["occurrences"]
+    plain = query.lookup_search(conn, phrase, "scrollmapper-WLC")["occurrences"]
+    assert divided > 0 and abs(divided - plain) <= 1
+
+
+@pytest.mark.parametrize("typed,strongs,book", [
+    ("חסד", "H2617", "Ps"), ("חֶסֶד", "H2617", "Ps"), ("αγαπη", "G26", "1John"), ("ἀγάπη", "G26", "1John")])
+def test_a_word_is_found_with_or_without_its_points(conn, typed, strongs, book):
+    rows = [r for r in query.lookup_word_annotated(conn, lemma=typed, book=book) if "warning" not in r]
+    known = query.lookup_word(conn, strongs=strongs, book=book)
+    refs = {(r["chapter"], r["verse"]) for r in rows if r["work_id"].startswith("macula")}
+    assert refs and refs >= {(r["chapter"], r["verse"]) for r in known if r["work_id"].startswith("macula")}
+
+
+def test_a_greek_word_is_found_in_both_testaments_however_it_is_typed(conn):
+    """The Septuagint's lemmas carry no accents and MACULA's do, so each spelling found one of them."""
+    counts = [{w: sum(r.get("work_id") == w for r in query.lookup_word_annotated(conn, lemma=typed))
+               for w in ("lxx-lemmas", "macula-greek-sblgnt")} for typed in ("ἀγάπη", "αγαπη")]
+    assert counts[0] == counts[1] == {"lxx-lemmas": 19, "macula-greek-sblgnt": 116}
+
+
+def test_a_septuagint_passage_says_which_english_verses_it_is(conn):
+    psalm = query.lookup_passage(conn, "Ps", 23, 1, 2, translation="Brenton-LXX")
+    assert psalm["english_reference"] == "Ps 24:1 to Ps 24:2"
+    assert "english_reference" not in query.lookup_passage(conn, "Gen", 1, 1, 3, translation="Brenton-LXX")

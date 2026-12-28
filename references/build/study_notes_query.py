@@ -39,16 +39,19 @@ file** -- a sentence or two with attribution -- and NOT whether it may be looked
 explicit about this, and getting it backwards would defeat the module's main purpose: verifying a
 quotation requires reading the whole verse.
 
-So the caps below are deliberately generous enough to verify against, and the discipline is
-carried by `quote_allowance` and `attribution` riding on every returned record rather than by
-withholding text. Truncation, when it happens, is always declared (`truncated`, `full_length`) so
-a caller can never mistake a clipped note for a whole one.
+So the caps below are deliberately generous enough to verify against. The licence and attribution
+are the same for every record of a work, so they are stated once, by list_works and in the MCP
+server's instructions, and not repeated on each verse (the author's decision, 2026-12-28).
+Truncation, when it happens, is always declared (`truncated`, `full_length`) so a caller can never
+mistake a clipped note for a whole one.
 
 NOTE_CHARS default of 1500 keeps the great majority of notes whole (mean note length 267 chars),
 while bounding the outliers -- the longest note in the database is 18,405 characters.
 
 CLI examples:
     uv run python study_notes_query.py verse John 6 34 --work esv-study-bible
+    uv run python study_notes_query.py verse "John 6:34" --work ESV
+    uv run python study_notes_query.py search "in Christ" --book Ephesians
     uv run python study_notes_query.py note John 6 34
     uv run python study_notes_query.py intro Matt
     uv run python study_notes_query.py article "Passover"
@@ -58,13 +61,16 @@ CLI examples:
 import argparse
 import re
 import sqlite3
+import sys
 import threading
 
 import media_root
+import phrase as phrase_lib
 import source_catalog
+from bible_refs import split_reference, takes_book
 from book_map import NUM_TO_OSIS
 
-_ALL_OSIS_BOOKS = set(NUM_TO_OSIS.values())
+_BOOK_ORDER = {code: num for num, code in NUM_TO_OSIS.items()}
 _DB = "study-notes"
 
 # Reproduction limit for the quotation-only tier, applied per record. See the module docstring:
@@ -186,6 +192,12 @@ def connect() -> sqlite3.Connection:
     return conn
 
 
+def _require_canonical(book: str) -> None:
+    if book not in _BOOK_ORDER:
+        raise ValueError(f"study-notes.db holds the 66 books only, and {book} is not one of them; "
+                         f"bible_verse and bible_passage carry the Septuagint's other books.")
+
+
 def _require_indexed(book: str, chapter: int | None = None, *, need_chapter: bool = True) -> None:
     """Refuse a query that would scan `notes` or `verses`.
 
@@ -198,11 +210,7 @@ def _require_indexed(book: str, chapter: int | None = None, *, need_chapter: boo
             "lived on the NAS over SMB; still a needless full scan now it's local). "
             "Use idx_notes_ref / idx_sn_verses_ref by passing at least book and chapter."
         )
-    if book not in _ALL_OSIS_BOOKS:
-        raise ValueError(
-            f"{book!r} is not an OSIS book code. study-notes.db uses the same codes as "
-            f"bible-text.db (Matt, 1Cor, Ps, Joel)."
-        )
+    _require_canonical(book)
     if need_chapter and chapter is None:
         raise ValueError(
             f"chapter is required for {book} -- book alone still scans a large slice. "
@@ -210,47 +218,33 @@ def _require_indexed(book: str, chapter: int | None = None, *, need_chapter: boo
         )
 
 
-def _work_meta(conn: sqlite3.Connection) -> dict[str, dict]:
-    return {
-        r["work_id"]: {
-            "title": r["title"],
-            "publisher": r["publisher"],
-            "attribution": r["attribution"],
-            "tier": r["license_tier"],
-        }
-        for r in conn.execute(
-            "SELECT work_id, title, publisher, attribution, license_tier FROM works"
-        )
-    }
+# The names people use for these translations, and the work that holds each one's text.
+WORK_ALIASES = {
+    "ESV": "esv-study-bible", "NIV": "niv-biblical-theology-study-bible",
+    "NKJV": "nkjv-cultural-backgrounds-study-bible", "CSB": "csb-ancient-faith-study-bible",
+    "NASB": "nasb-2020", "LSB": "lsb-2021", "NLT": "nlt-life-application-study-bible",
+    "NA28": "na28-greek-nt",
+}
 
 
-def _require_work(meta: dict[str, dict], work_id: str | None) -> None:
-    """Refuse a work_id the database does not hold.
+def _resolve_work(conn: sqlite3.Connection, work_id: str | None) -> str | None:
+    """A work_id or a translation's usual name -> the work_id, refusing one the database lacks.
 
     An unknown id otherwise filters every row out, and the empty result reads as "no such verse"
     or "source unavailable": on 2026-12-07 work_id="esv" did exactly that, and the ESV was
     reported as needing an unmounted drive.
     """
-    if work_id and work_id not in meta:
+    if not work_id:
+        return None
+    wanted = WORK_ALIASES.get(work_id.upper(), work_id.lower())
+    known = [r[0] for r in conn.execute("SELECT work_id FROM works ORDER BY work_id")]
+    if wanted not in known:
         raise ValueError(
-            f"{work_id!r} is not a work_id in study-notes.db. Valid ids: {', '.join(sorted(meta))}. "
-            f"Omit work_id to get every work."
+            f"{work_id!r} is not in study-notes.db. It holds {', '.join(WORK_ALIASES)} "
+            f"(work_ids: {', '.join(known)}). Omit it to get every work. Public-domain "
+            f"translations such as the BSB, WEB and KJV are in bible_verse and bible_passage."
         )
-
-
-def _stamp(record: dict, meta: dict[str, dict]) -> dict:
-    """Attach licence and attribution to a record.
-
-    Every returned record carries its own tier. The alternative -- a separate `works` lookup the
-    caller is instructed to make first -- is an instruction rather than a guarantee, and an
-    instruction is the thing that gets skipped when it matters.
-    """
-    info = meta.get(record.get("work_id"), {})
-    record["tier"] = info.get("tier", DEFAULT_TIER)
-    record["attribution"] = info.get("attribution")
-    record["work_title"] = info.get("title")
-    record["quote_allowance"] = QUOTE_ALLOWANCE
-    return record
+    return wanted
 
 
 def _clip(text: str, limit: int | None) -> tuple[str, bool, int]:
@@ -260,6 +254,7 @@ def _clip(text: str, limit: int | None) -> tuple[str, bool, int]:
     return text[:limit].rstrip() + "…", True, full
 
 
+@takes_book
 def lookup_verse(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
                  work_id: str | None = None, verse_end: int | None = None) -> list[dict]:
     """A verse's text from the commercial translations (ESV, NIV, NKJV, CSB, NASB, LSB, NA28).
@@ -270,8 +265,7 @@ def lookup_verse(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
     passage costs one query rather than one per verse.
     """
     _require_indexed(book, chapter)
-    meta = _work_meta(conn)
-    _require_work(meta, work_id)
+    work_id = _resolve_work(conn, work_id)
     sql = ("SELECT work_id, book, chapter, verse, text FROM verses "
            "WHERE book=? AND chapter=? AND verse BETWEEN ? AND ?")
     params: list = [book, chapter, verse, max(verse, verse_end or verse)]
@@ -279,7 +273,7 @@ def lookup_verse(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
         sql += " AND work_id=?"
         params.append(work_id)
     sql += " ORDER BY work_id, verse"
-    return [_stamp(dict(r), meta) for r in conn.execute(sql, params)]
+    return [dict(r) for r in conn.execute(sql, params)]
 
 
 # How STEP counted the ESV's words: letters and apostrophes, a hyphen splitting a word. Measured
@@ -288,6 +282,7 @@ def lookup_verse(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
 _ESV_WORD = re.compile(r"[\w\u2019']+")
 
 
+@takes_book
 def lookup_esv_tags(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
                     verse_end: int | None = None) -> list[dict]:
     """Which ESV words render which Hebrew or Greek word, verse by verse.
@@ -310,7 +305,6 @@ def lookup_esv_tags(conn: sqlite3.Connection, book: str, chapter: int, verse: in
             "SELECT verse, word_start, word_end, strongs FROM esv_tags WHERE book=? AND chapter=? "
             "AND verse BETWEEN ? AND ? ORDER BY verse, word_start", (book, chapter, verse, end)):
         tags.setdefault(r["verse"], []).append(r)
-    meta = _work_meta(conn)
     results = []
     for v in range(verse, end + 1):
         words = _ESV_WORD.findall(text.get(v, ""))
@@ -319,12 +313,11 @@ def lookup_esv_tags(conn: sqlite3.Connection, book: str, chapter: int, verse: in
         record = {"work_id": "esv-study-bible", "reference": f"{book} {chapter}:{v}",
                   "aligned": aligned,
                   "tags": [{"words": " ".join(words[r["word_start"] - 1:r["word_end"]]) if aligned else None,
-                            "position": r["word_start"], "strongs": r["strongs"]} for r in rows],
-                  "tagged_by": (meta.get("step-ttesv") or {}).get("attribution")}
+                            "position": r["word_start"], "strongs": r["strongs"]} for r in rows]}
         if not aligned:
             record["warning"] = ("the tags point past this verse's words: the ESV text here differs "
                                  "from the 2011/2016 text STEP tagged, so no word is shown")
-        results.append(_stamp(record, meta))
+        results.append(record)
     return results
 
 
@@ -359,6 +352,38 @@ def esv_renderings(conn: sqlite3.Connection) -> dict[str, "Counter[str]"]:
     return found
 
 
+@takes_book
+def lookup_search(conn: sqlite3.Connection, phrase: str, work_id: str | None = None,
+                  book: str | None = None, where: str = "verses", limit: int = 50) -> dict[str, object]:
+    """Every verse of one commercial translation containing an exact wording, or, with
+    where="notes", every study note containing it. Defaults to the ESV.
+
+    Exempt from the no-scan rule: a phrase has no index to use, and reading one work's rows took
+    0.14s on 2026-12-28. A batch's deadline still interrupts it if the volume is slow.
+    """
+    if where not in ("verses", "notes"):
+        raise ValueError(f"where must be 'verses' or 'notes', not {where!r}")
+    wanted = phrase_lib.Phrase(phrase)
+    work_id = _resolve_work(conn, work_id or "ESV")
+    columns = "verse" if where == "verses" else "verse_start, verse_end, note_type"
+    sql = f"SELECT book, chapter, {columns}, text FROM {where} WHERE work_id=? AND text LIKE ?"
+    params: list = [work_id, wanted.like]
+    if book:
+        _require_canonical(book)
+        sql += " AND book=?"
+        params.append(book)
+    matches = []
+    for row in conn.execute(sql, params):
+        count = wanted.count(row["text"])
+        if count:
+            record = {**dict(row), "count": count}
+            if where == "notes":
+                record["text"] = _clip(record["text"], 400)[0]
+            matches.append(record)
+    return phrase_lib.summarise(phrase, work_id, matches, limit, lambda b: _BOOK_ORDER[b])
+
+
+@takes_book
 def lookup_note(conn: sqlite3.Connection, book: str, chapter: int, verse: int | None = None,
                 work_id: str | None = None, note_type: str | None = None,
                 max_chars: int | None = NOTE_CHARS, limit: int = MAX_ROWS) -> list[dict]:
@@ -375,8 +400,7 @@ def lookup_note(conn: sqlite3.Connection, book: str, chapter: int, verse: int | 
     for that.
     """
     _require_indexed(book, chapter)
-    meta = _work_meta(conn)
-    _require_work(meta, work_id)
+    work_id = _resolve_work(conn, work_id)
     sql = ("SELECT work_id, book, chapter, verse_start, verse_end, note_type, text FROM notes "
            "WHERE book=? AND chapter=?")
     params: list = [book, chapter]
@@ -395,11 +419,15 @@ def lookup_note(conn: sqlite3.Connection, book: str, chapter: int, verse: int | 
     out = []
     for row in conn.execute(sql, params):
         rec = dict(row)
-        rec["text"], rec["truncated"], rec["full_length"] = _clip(rec["text"], max_chars)
-        out.append(_stamp(rec, meta))
+        text, truncated, full_length = _clip(rec["text"], max_chars)
+        rec["text"] = text
+        if truncated:
+            rec["truncated"], rec["full_length"] = True, full_length
+        out.append(rec)
     return out
 
 
+@takes_book
 def lookup_intro(conn: sqlite3.Connection, book: str, work_id: str | None = None,
                  max_chars: int | None = NOTE_CHARS) -> list[dict]:
     """Book and section introductions -- authorship, date, audience, structure.
@@ -407,10 +435,9 @@ def lookup_intro(conn: sqlite3.Connection, book: str, work_id: str | None = None
     Exempt from _require_indexed's chapter rule: `introductions` holds 213 rows in total, so even
     a full scan of it is trivially cheap. idx_intro_book still covers the book filter.
     """
-    if book and book not in _ALL_OSIS_BOOKS:
-        raise ValueError(f"{book!r} is not an OSIS book code.")
-    meta = _work_meta(conn)
-    _require_work(meta, work_id)
+    if book:
+        _require_canonical(book)
+    work_id = _resolve_work(conn, work_id)
     sql = "SELECT work_id, scope, book, section_name, title, text FROM introductions WHERE book=?"
     params: list = [book]
     if work_id:
@@ -420,11 +447,15 @@ def lookup_intro(conn: sqlite3.Connection, book: str, work_id: str | None = None
     out = []
     for row in conn.execute(sql, params):
         rec = dict(row)
-        rec["text"], rec["truncated"], rec["full_length"] = _clip(rec["text"], max_chars)
-        out.append(_stamp(rec, meta))
+        text, truncated, full_length = _clip(rec["text"], max_chars)
+        rec["text"] = text
+        if truncated:
+            rec["truncated"], rec["full_length"] = True, full_length
+        out.append(rec)
     return out
 
 
+@takes_book
 def lookup_article(conn: sqlite3.Connection, term: str | None = None, book: str | None = None,
                    chapter: int | None = None, max_chars: int | None = NOTE_CHARS,
                    limit: int = MAX_ROWS) -> list[dict]:
@@ -434,8 +465,8 @@ def lookup_article(conn: sqlite3.Connection, term: str | None = None, book: str 
     1,992 rows, and a LIKE over its titles is cheap. The passage filter joins through
     topical_article_refs, which is indexed by nothing but is only 15,326 rows.
     """
-    if book and book not in _ALL_OSIS_BOOKS:
-        raise ValueError(f"{book!r} is not an OSIS book code.")
+    if book:
+        _require_canonical(book)
     if not term and not book:
         raise ValueError("pass a term, a book, or both -- an unfiltered article list is not useful.")
 
@@ -453,12 +484,14 @@ def lookup_article(conn: sqlite3.Connection, term: str | None = None, book: str 
     sql += " ORDER BY a.title LIMIT ?"
     params.append(limit)
 
-    meta = _work_meta(conn)
     out = []
     for row in conn.execute(sql, params):
         rec = dict(row)
-        rec["text"], rec["truncated"], rec["full_length"] = _clip(rec["text"], max_chars)
-        out.append(_stamp(rec, meta))
+        text, truncated, full_length = _clip(rec["text"], max_chars)
+        rec["text"] = text
+        if truncated:
+            rec["truncated"], rec["full_length"] = True, full_length
+        out.append(rec)
     return out
 
 
@@ -493,10 +526,11 @@ def list_works(conn: sqlite3.Connection, with_counts: bool = False) -> list[dict
 # CLI -- formats the same data the functions above return.
 # ---------------------------------------------------------------------------
 
-def _print_records(records: list[dict], body_key: str = "text") -> None:
+def _print_records(records: list[dict], body_key: str = "text") -> int:
+    """Prints them, and returns the exit code: 0 found, 1 nothing found, as query.py."""
     if not records:
         print("(no results)")
-        return
+        return 1
     for r in records:
         ref = r.get("title") or f"{r.get('book','')} {r.get('chapter','')}".strip()
         if r.get("verse_start") is not None:
@@ -508,22 +542,29 @@ def _print_records(records: list[dict], body_key: str = "text") -> None:
         flag = f"  [truncated, full {r['full_length']} chars]" if r.get("truncated") else ""
         print(f"\n{r['work_id']:38} {ref}{flag}")
         print(f"  {r.get(body_key,'')}")
+    return 0
 
 
 def cmd_verse(conn, args):
-    _print_records(lookup_verse(conn, args.book, args.chapter, args.verse, args.work))
+    return _print_records(lookup_verse(conn, args.book, args.chapter, args.verse, args.work, args.verse_end))
 
 
 def cmd_note(conn, args):
-    _print_records(lookup_note(conn, args.book, args.chapter, args.verse, args.work, args.type))
+    return _print_records(lookup_note(conn, args.book, args.chapter, args.verse, args.work, args.type))
 
 
 def cmd_intro(conn, args):
-    _print_records(lookup_intro(conn, args.book, args.work))
+    return _print_records(lookup_intro(conn, args.book, args.work))
 
 
 def cmd_article(conn, args):
-    _print_records(lookup_article(conn, args.term, args.book, args.chapter))
+    return _print_records(lookup_article(conn, args.term, args.book, args.chapter))
+
+
+def cmd_search(conn, args):
+    r = lookup_search(conn, args.phrase, args.work, args.book, args.where, args.limit)
+    print(f"{r['occurrences']} occurrence(s) in {r['found_in']} {args.where} of {r['work_id']}")
+    return _print_records([{"work_id": r["work_id"], **m} for m in r["matches"]])
 
 
 def cmd_works(conn, args):
@@ -542,29 +583,36 @@ def cmd_status(conn, args):  # conn unused: status must work when connect() woul
             print(f"  {k}: {status[k]}")
 
 
-def main() -> None:
+def main() -> int | None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     sub = parser.add_subparsers(dest="command", required=True)
 
     p_v = sub.add_parser("verse", help="Verse text from a commercial translation (ESV, NIV, …)")
     p_v.add_argument("book"); p_v.add_argument("chapter", type=int); p_v.add_argument("verse", type=int)
-    p_v.add_argument("--work", help="work_id, e.g. esv-study-bible")
+    p_v.add_argument("verse_end", type=int, nargs="?")
+    p_v.add_argument("--work", "--work-id", help="ESV, NIV, NASB ... or a work_id")
     p_v.set_defaults(func=cmd_verse)
 
     p_n = sub.add_parser("note", help="Study notes covering a verse")
     p_n.add_argument("book"); p_n.add_argument("chapter", type=int)
     p_n.add_argument("verse", type=int, nargs="?")
-    p_n.add_argument("--work"); p_n.add_argument("--type",
+    p_n.add_argument("--work", "--work-id"); p_n.add_argument("--type",
                                                  choices=["study_note", "footnote", "cross_reference"])
     p_n.set_defaults(func=cmd_note)
 
     p_i = sub.add_parser("intro", help="Book/section introductions")
-    p_i.add_argument("book"); p_i.add_argument("--work")
+    p_i.add_argument("book"); p_i.add_argument("--work", "--work-id")
     p_i.set_defaults(func=cmd_intro)
 
     p_a = sub.add_parser("article", help="Topical articles by title and/or passage")
     p_a.add_argument("term", nargs="?"); p_a.add_argument("--book"); p_a.add_argument("--chapter", type=int)
     p_a.set_defaults(func=cmd_article)
+
+    p_s = sub.add_parser("search", help="Every verse, or note, containing an exact wording")
+    p_s.add_argument("phrase"); p_s.add_argument("--work", "--work-id", help="default: the ESV")
+    p_s.add_argument("--book"); p_s.add_argument("--where", choices=["verses", "notes"], default="verses")
+    p_s.add_argument("--limit", type=int, default=50)
+    p_s.set_defaults(func=cmd_search)
 
     p_w = sub.add_parser("works", help="Every work with its tier and attribution")
     p_w.add_argument("--counts", action="store_true",
@@ -572,20 +620,22 @@ def main() -> None:
     p_w.set_defaults(func=cmd_works)
     sub.add_parser("status", help="Is the database reachable?").set_defaults(func=cmd_status)
 
-    args = parser.parse_args()
+    args = parser.parse_args(split_reference(sys.argv[1:]))
     if args.command == "status":
         return cmd_status(None, args)
     try:
         conn = connect()
     except SourceUnavailable as e:
-        raise SystemExit(f"{e.reason}\n{e.remedy}")
+        print(f"{e.reason}\n{e.remedy}", file=sys.stderr)
+        return 3
     try:
-        args.func(conn, args)
+        return args.func(conn, args)
     except ValueError as e:
-        raise SystemExit(str(e))
+        print(e, file=sys.stderr)
+        return 2
     finally:
         conn.close()
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

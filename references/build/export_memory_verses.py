@@ -27,6 +27,7 @@ import unicodedata
 from pathlib import Path
 
 import book_map
+from bible_refs import book_number
 import query
 import source_catalog
 import study_notes_query
@@ -59,7 +60,7 @@ def parse_ref(ref: str) -> dict:
     m = _REF.match(ref.strip())
     if not m:
         raise ValueError(f"cannot read reference {ref!r} -- expected e.g. 'Genesis 1:1' or 'Proverbs 3:5-6'")
-    num = book_map.REFERENCE_NAME_TO_NUM.get(m["book"].title())
+    num = book_number(m["book"])
     if num is None:
         raise ValueError(f"unknown book in {ref!r}")
     start = int(m["start"])

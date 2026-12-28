@@ -25,6 +25,7 @@ import sys
 from functools import lru_cache
 
 import source_catalog
+from bible_refs import takes_book
 
 _ROMAN = {"i": 1, "v": 5, "x": 10, "l": 50, "c": 100}
 _BOOKS = {
@@ -128,6 +129,7 @@ def _cited(para: str, book: str, chapter: int, verse: int | None) -> bool:
     return False
 
 
+@takes_book
 def lookup_edersheim(book: str, chapter: int, verse: int | None = None) -> dict[str, object]:
     """Edersheim's paragraphs on one Old Testament reference (English numbering), and the others
     that cite it in passing ('see our remarks on Gen. xlix. 10')."""
@@ -144,7 +146,6 @@ def lookup_edersheim(book: str, chapter: int, verse: int | None = None) -> dict[
     return {
         "reference": f"{book} {chapter}" + (f":{verse}" if verse else ""),
         "source": "Alfred Edersheim, The Life and Times of Jesus the Messiah (1883), Appendix IX",
-        "license_tier": "open",
         "about": about,
         "mentioned_in": mentioned,
         "caution": ("Edersheim (1883) lists where a rabbinic text applies the verse to the Messiah; "

@@ -19,7 +19,8 @@ import sqlite3
 import tomllib
 from pathlib import Path
 
-from book_map import NUM_TO_OSIS, REFERENCE_NAME_TO_NUM
+from bible_refs import find_book
+from book_map import NUM_TO_OSIS
 from unity_measures import (
     AUTHORSHIP, CHRIST_PROPHECY, CHRONOLOGY, DB, GREAT_ISAIAH_SCROLL, QUMRAN_FALLS, ROOT,
     chronology_years, date_range, load_authorship, parse_refs, qumran_copies, years_between,
@@ -56,11 +57,9 @@ def verse_keys(text: str, chapter_lengths) -> list[str]:
     for part in re.split(r"[;,]", text.split("(")[0]):
         part = part.strip()
         if m := _BOOKED.match(part):
-            name = "Psalms" if m[1] == "Psalm" else m[1]
-            if name not in REFERENCE_NAME_TO_NUM:
-                book = None
+            book = find_book(m[1])
+            if book is None:
                 continue
-            book = NUM_TO_OSIS[REFERENCE_NAME_TO_NUM[name]]
             c1, v1, c2, v2 = int(m[2]), int(m[3]), m[4], m[5]
         elif book and (m := _CHAPTERED.match(part)):
             c1, v1, c2, v2 = int(m[1]), int(m[2]), m[3], m[4]

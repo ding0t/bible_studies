@@ -31,7 +31,7 @@ from pathlib import Path
 import yaml
 
 import versification
-from book_map import NUM_TO_OSIS, REFERENCE_NAME_TO_NUM
+from book_map import NUM_TO_OSIS
 from commentary_index import CONTENT_DIR, SUBJECT_DIRS, parse_reference, split_compound
 
 DB_PATH = Path(__file__).resolve().parent / "out" / "bible-text.db"
@@ -188,6 +188,23 @@ def gaps_for(conn: sqlite3.Connection,
                     key=lambda e: (-e["quotation"], -e["parallel"], -e["candidate"], -e["crossref"],
                                    e["book"], e["chapter"]))
     return ranked
+
+
+def lookup_gaps(conn: sqlite3.Connection, study_path: str, limit: int = 10) -> dict[str, object]:
+    """What links to a study's passages that the study never mentions, for one study file given by
+    its path from the repo root. A study with no reference frontmatter reports that it is invisible
+    to this check."""
+    path = (REPO_ROOT / study_path).resolve()
+    if not path.is_file():
+        raise ValueError(f"no such study: {study_path} (give its path from the repo root, "
+                         f"docs/content/<section>/<study>.md)")
+    title, chapters, raw = study_references(path)
+    if not chapters:
+        return {"study": study_path, "title": title,
+                "warning": "no primary_passage or bible_references -- invisible to this check"}
+    ranked = [entry | {"from": sorted(entry["from"])} for entry in gaps_for(conn, chapters)]
+    return {"study": study_path, "title": title, "cites_chapters": len(chapters),
+            "cited_references": raw, "gap_count": len(ranked), "gaps": ranked[:limit]}
 
 
 def report(conn, md_file: Path, limit: int) -> int:

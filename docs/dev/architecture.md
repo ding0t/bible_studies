@@ -136,8 +136,8 @@ short. `AGENTS.md` keeps the rules that break things if forgotten.
 - **Two SQLite pipelines under `references/`, deliberately isolated by trust tier**:
   `bible-text.db` (open/restricted-nc sources; gitignored but built *inside* the repo tree) vs.
   `study-notes.db` (commercial study-Bible commentary, `quotation-only`; built entirely *outside*
-  the repo tree, on an external volume). Both are queried through the same `lookup_*` function
-  pattern that `mcp_server.py` re-exposes — see [references/README.md](../../references/README.md) before
+  the repo tree, on an external volume). Both are reached through one library,
+  `lookup.py`, which the MCP server, batches, evidence and command line share — see [references/README.md](../../references/README.md) before
   adding a new source or query.
 - **`references/open-data/` vs `references/restricted-data/` submodules partition by license
   tier** — the directory a source lives in *is* the license audit boundary; never move a source

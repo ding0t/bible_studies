@@ -85,6 +85,9 @@ DEUTEROCANON_BOS_TO_OSIS = {
 # The Odes and the Psalms of Solomon are not in Brenton; they come from Swete (work swete-lxx).
 SWETE_ONLY_OSIS = {"Odes", "PsSol"}
 DEUTEROCANON_OSIS = set(DEUTEROCANON_BOS_TO_OSIS.values()) | SWETE_ONLY_OSIS
+# Books the lxx-lemmas files carry in two textual forms (Old Greek Daniel beside Theodotion's, the A
+# and B texts of Judges), plus 2 Esdras. They hold morphology only; no work has their verses.
+LXX_WITNESS_BOOKS = {"2Esd", "BelOG", "DanOG", "JoshA", "JoshB", "JudgA", "JudgB", "SusOG", "TobBA", "TobS"}
 
 # Full names as a study would type them, for the resolvers that take a name as well as a code.
 DEUTEROCANON_NAME_TO_OSIS = {

@@ -238,4 +238,5 @@ here ([why-the-rules.md](../why-the-rules.md#develop-state-file)).
 
 The source rules that apply to every phase (a lookup miss is not absence; a reference is not a
 universal address; external material resolves through `$BIBLE_MEDIA_ROOT`) are in AGENTS.md and
-the `bible-references` server's instructions. Prefer the MCP tools; `query.py` is the fallback.
+the `bible-references` server's instructions. Prefer the MCP tools; `lookup.py` runs the
+same lookups from the command line.

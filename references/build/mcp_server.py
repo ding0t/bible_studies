@@ -1,24 +1,16 @@
 """MCP server exposing this repo's reference databases as tools for an agent session.
 
-Every tool below is a thin wrapper around a `lookup_*`/`list_works` function imported
-from query.py (bible-text.db), twot_lookup.py (TWOT root map) or study_notes_query.py
-(study-notes.db) -- no query logic lives in this file. That's deliberate: query.py and twot_lookup.py are usable standalone from the CLI whether
-or not this server is running (that's the fallback path for an agent without MCP configured,
-and the normal path for you at the terminal); this file only adds a second, structured
-front end over the exact same functions, so the two can never drift apart or disagree.
+Every lookup below is one line: it hands its arguments to lookup.py, the same door the batch, the
+recorded evidence and the command line use, so no front end can answer differently from another.
+No query, argument check or error wording lives in this file.
 
-To add a resource's tools here: write its `lookup_*` functions in a plain library module
-(pure functions returning JSON-friendly dicts/lists, a `connect()`/`load_*()` that raises
-FileNotFoundError rather than SystemExit -- see query.py/twot_lookup.py for the pattern), then add
-one `@mcp.tool()` wrapper per function below. Do not put SQL or JSON parsing in this file.
+To add a lookup: write its function in the library module that owns the data (query.py,
+study_notes_query.py, twot_lookup.py ...), add it to lookup.REGISTRY, then add a wrapper here with
+the same parameters. A test compares the two signatures.
 
-study-notes.db (external commercial commentary, quotation-only tier) is exposed through the
-`study_*` tools at the bottom of this file. It needs tighter discipline than bible-text.db and
-TWOT: it lives outside the repo tree on its own volume (an NAS share over SMB until
-2026-09-19, local disk since), so study_notes_query refuses queries that would scan it, and
-its returns are snippet-capped and stamped with attribution. Its tools answer with
-{available: false, reason, remedy} instead of raising when the volume is absent -- an agent that
-is told a source is unmounted behaves correctly; one that waits on a slow query invents a reason.
+An unreachable source answers {available: false, reason, remedy} instead of raising: an agent told a
+source is unmounted behaves correctly, and one that waits on a slow query invents a reason. A request
+that cannot be read is a tool error that says what the tool takes.
 
 Run directly for a quick check: `uv run python mcp_server.py` (stdio transport).
 Registered with Claude Code via ../../.mcp.json.
@@ -27,16 +19,18 @@ import pathlib
 import tomllib
 
 from mcp.server.fastmcp import FastMCP
+from mcp.server.fastmcp.exceptions import ToolError
+from mcp.types import TextContent, ToolAnnotations
 
 import evidence as evidence_lib
+import lookup
 import passage_brief as passage_brief_lib
-import query
 import research_batch
-import source_catalog
-import study_notes_query
-import study_structure
-import edersheim
-import twot_lookup
+
+# Longer answers are pushed out of the conversation into a file: in the logs of December 2026
+# nothing over 49,000 characters was shown.
+MAX_CHARS = 45_000
+
 
 def _version() -> str:
     """This server's own version, from references/build/pyproject.toml.
@@ -50,7 +44,40 @@ def _version() -> str:
         return tomllib.load(f)["project"]["version"]
 
 
-mcp = FastMCP(
+class Server(FastMCP):
+    """FastMCP, with arguments read by lookup.prepare and answers written as compact JSON."""
+
+    def add_tool(self, fn, *args, **kwargs):
+        # Structured output would send every answer twice and publish a schema for each.
+        kwargs["structured_output"] = False
+        kwargs["annotations"] = ToolAnnotations(readOnlyHint=True, openWorldHint=False)
+        super().add_tool(fn, *args, **kwargs)
+
+    async def call_tool(self, name, arguments):
+        tool = self._tool_manager.get_tool(name)
+        if tool is None:
+            raise ToolError(f"unknown tool {name!r}")
+        try:
+            arguments = lookup.prepare(name, arguments or {}, tool.fn)
+        except ValueError as e:
+            raise ToolError(str(e)) from None
+        value = await self._tool_manager.call_tool(name, arguments, context=self.get_context())
+        return [TextContent(type="text", text=lookup.dumps(value))]
+
+
+def _lookup(tool: str, args: dict):
+    record = lookup.call(tool, args)
+    if record["status"] in ("error", "timed_out"):
+        raise ToolError(record["error"])
+    if record["status"] == "unavailable":
+        return {k: record[k] for k in ("available", "reason", "remedy")}
+    records = {tool: record}
+    lookup.fit(records, MAX_CHARS)
+    extras = {k: records[tool][k] for k in ("note", "shortened") if k in records[tool]}
+    return {"result": records[tool]["result"], **extras} if extras else records[tool]["result"]
+
+
+mcp = Server(
     "bible-references",
     instructions=(
         "Local Bible reference data: bible-text.db (open/restricted translations, Greek/Hebrew "
@@ -69,10 +96,16 @@ mcp = FastMCP(
         "3. One specific fact -> the individual tool. Which individual a name means, and their "
         "family -> bible_names. Where a passage sits and what tells the same story -> "
         "bible_section.\n"
-        "4. A bare frequency claim (\"basileia occurs N times\"), not the occurrence list -> "
-        "bible_concordance with count_only=True. A common word's full list can exceed this "
-        "tool's own output limit (G932 unrestricted is 581 rows) and, inside "
-        "research_batch_run, can consume the whole batch's output budget by itself.\n"
+        "4. How often a word occurs -> bible_concordance with count_only=True, one count per "
+        "source. Never add sources together: two of them tag the same Hebrew text.\n"
+        "5. How often, or where, a wording occurs in a translation -> bible_search (BSB, WEB, KJV "
+        "and the other open texts) or study_search (ESV, NIV and the other commercial ones, and "
+        "their notes). Do not write SQL for this.\n"
+        "\n"
+        "ONE WAY TO ASK: every passage tool takes book, chapter and verse, or reference='Rom "
+        "8:28-30' in their place. A book is any name or code (Matthew, Matt, MAT, 1 Corinthians, "
+        "1Cor). `translation` and `work_id` mean the same, and ESV, NIV or NASB name their works. An "
+        "answer too long to show is shortened and says so in `shortened`.\n"
         "\n"
         "THINGS THAT FAIL SILENTLY:\n"
         "- The ESV, NIV, NKJV and CSB exist ONLY in study-notes.db. Use study_verse, and verify a "
@@ -81,9 +114,9 @@ mcp = FastMCP(
         "Psalm 22 is English Psalm 23. Reading one scheme's text under another's reference raises "
         "no error. passage_brief reports this for you; otherwise use bible_align or "
         "bible_parallel.\n"
-        "- Read a lookup's `warning` before concluding anything from an empty result. It says "
-        "whether the book code was wrong, the text is in study-notes.db, or another work holds the "
-        "book (the Septuagint spans ebible-grcbrent and swete-lxx).\n"
+        "- An empty answer carries a `note` or `warning`. A mistyped book, translation or verse is "
+        "an error, so an empty answer means nothing is recorded there; the Septuagint spans "
+        "ebible-grcbrent and swete-lxx, and the warning names the work that has the book.\n"
         "- A name is not a person: there are 29 Zechariahs. bible_names returns individuals, not "
         "spellings.\n"
         "- The BSB's section headings and parallel-passage lines are its translators' editorial "
@@ -92,12 +125,14 @@ mcp = FastMCP(
         "stop; never substitute recalled verse text. study_status says whether study-notes.db is "
         "reachable and how to fix it if not.\n"
         "\n"
-        "QUOTING: every result carries its own license tier. 'open' may be quoted at length; "
-        "'restricted-nc' briefly with attribution; 'quotation-only' is a sentence or two with "
-        "attribution in a committed file, though unrestricted for lookup and verification. "
-        "bible_works and study_works list the tiers. The default translation is the site's reading "
-        "translation, the BSB (public domain, set in references/sources.toml); the WEB is also "
-        "public domain. BLB, YLT and the interlinears are for checking, not quoting."
+        "QUOTING: answers do not repeat the licence. Everything from a study_* tool, and TWOT, is "
+        "quotation-only: a sentence or two with attribution in a committed file, though unrestricted "
+        "for lookup and verification (Bible text has the publisher's own larger allowance, in "
+        "references/README.md). The Dead Sea Scrolls (dss_*) are CC BY-NC: briefly, with "
+        "attribution. bible_works and study_works give every work's licence and attribution; check "
+        "before quoting at length. The default translation is the site's reading translation, the "
+        "BSB (public domain, set in references/sources.toml); the WEB is also public domain. BLB, "
+        "YLT and the interlinears are for checking, not quoting."
     ),
 )
 
@@ -113,15 +148,13 @@ mcp._mcp_server.version = _version()
 # ---------------------------------------------------------------------------
 
 @mcp.tool()
-def bible_word(strongs: str | None = None, lemma: str | None = None, book: str | None = None) -> list[dict]:
-    """Every occurrence of a Strong's number (e.g. 'G680', 'H1') or exact lemma across the
-    ingested Greek/Hebrew morphology sources. Give strongs or lemma (or both); optionally
-    restrict to one OSIS book code (e.g. 'Mark')."""
-    conn = query.connect()
-    try:
-        return query.lookup_word_annotated(conn, strongs=strongs, lemma=lemma, book=book)
-    finally:
-        conn.close()
+def bible_word(strongs: str | None = None, lemma: str | None = None, book: str | None = None,
+               work_id: str | None = None) -> list[dict]:
+    """Every occurrence of a Strong's number (e.g. 'G680', 'H1') or exact lemma, with each one's
+    form, lemma, gloss and semantic domain. Give strongs or lemma (or both), and name a book or
+    work_id: a common word unrestricted runs to thousands of rows. For references alone use
+    bible_concordance, and for a frequency its count_only."""
+    return _lookup("bible_word", locals())
 
 
 @mcp.tool()
@@ -130,29 +163,34 @@ def bible_concordance(strongs: str, book: str | None = None, work_id: str | None
     """Every occurrence of one Strong's number, for tracing how a word is used across the
     whole corpus (or one book/source). This is the word-study 'concordance' step.
 
-    Set count_only=True for a bare frequency claim ("basileia occurs N times in the NT").
-    A high-frequency word's full occurrence list can exceed this tool's own output limit --
-    G932 unrestricted is 581 rows, still 162 even restricted to work_id='macula-greek-sblgnt'
-    -- while the count is always exactly one row. Also the right choice inside
-    research_batch_run for the same reason: an uncapped concordance request there can blow the
-    whole batch's output budget by itself."""
-    conn = query.connect()
-    try:
-        return query.lookup_concordance(conn, strongs, book=book, work_id=work_id,
-                                         count_only=count_only)
-    finally:
-        conn.close()
+    Set count_only=True for a bare frequency claim ("basileia occurs N times in the NT"). It gives
+    one count per source, never a total: the Septuagint and the New Testament are different claims,
+    and two sources tag the same Hebrew text. Name a work_id (macula-greek-sblgnt,
+    macula-hebrew-wlc, lxx-lemmas) when the claim is about one."""
+    return _lookup("bible_concordance", locals())
+
+
+@mcp.tool()
+def bible_search(phrase: str, translation: str | None = None, book: str | None = None,
+                 limit: int = 50) -> dict:
+    """Every verse of one open translation containing an exact wording, with totals by book.
+
+    Use it for any claim about wording ("'on that day' occurs N times in Zechariah") and to find a
+    verse from a remembered phrase. Defaults to the BSB; translation takes WEB, KJV, ASV, sblgnt,
+    morphhb-wlc, ebible-grcbrent (Septuagint) and the rest of bible_works. Whole words only; case,
+    punctuation, accents and vowel points are ignored; a trailing * matches a word's beginning
+    ("reign*"). Greek and Hebrew may be typed with or without accents and points; a Hebrew word is
+    matched with its prefixes, so ליהוה is not יהוה. The count belongs to that text: for a word,
+    use bible_concordance.
+    For the ESV, NIV and other commercial translations use study_search."""
+    return _lookup("bible_search", locals())
 
 
 @mcp.tool()
 def bible_domain(code: str) -> list[dict]:
     """Every word sharing a Louw-Nida (Greek, e.g. '23.136') or SDBH (Hebrew) semantic
     domain code -- for the semantic-domain cross-check in a word study."""
-    conn = query.connect()
-    try:
-        return query.lookup_domain(conn, code)
-    finally:
-        conn.close()
+    return _lookup("bible_domain", locals())
 
 
 @mcp.tool()
@@ -160,11 +198,7 @@ def bible_verse(book: str, chapter: int, verse: int, translation: str | None = N
     """Translation text, word-by-word morphology, and any translator/study notes for one
     verse. translation defaults to the site's reading translation (the BSB); give a code like 'KJV', 'ASV', or 'ebible-heb'.
     For a range of verses, use bible_passage instead (cheaper -- no morphology noise)."""
-    conn = query.connect()
-    try:
-        return query.lookup_verse(conn, book, chapter, verse, translation=translation)
-    finally:
-        conn.close()
+    return _lookup("bible_verse", locals())
 
 
 @mcp.tool()
@@ -178,29 +212,18 @@ def bible_syntax(book: str, chapter: int, verse: int, work_id: str | None = None
     earlier. Hebrew OT and Greek NT only; a null field means 'not annotated', not 'no such role',
     so don't read absence off it. Use this after bible_verse when the argument turns on who is
     doing what to whom rather than on a single word's meaning."""
-    conn = query.connect()
-    try:
-        return query.lookup_syntax(conn, book, chapter, verse, work_id=work_id)
-    finally:
-        conn.close()
+    return _lookup("bible_syntax", locals())
 
 
 @mcp.tool()
-def bible_passage(book: str, chapter: int, verse_start: int, verse_end: int,
-                   end_chapter: int | None = None, translation: str | None = None,
+def bible_passage(book: str, chapter: int, verse_start: int | None = None,
+                   verse_end: int | None = None, end_chapter: int | None = None, translation: str | None = None,
                    include_notes: bool = False) -> dict[str, object]:
     """Translation text for a verse range (a pericope), in one call instead of one
     bible_verse call per verse. If the range crosses a chapter boundary, set end_chapter
     (verse_end is then read in end_chapter); otherwise verse_start/verse_end are both
-    within `chapter`. Text only unless include_notes=True."""
-    conn = query.connect()
-    try:
-        return query.lookup_passage(
-            conn, book, chapter, verse_start, verse_end,
-            end_chapter=end_chapter, translation=translation, include_notes=include_notes,
-        )
-    finally:
-        conn.close()
+    within `chapter`. Leave out both for the whole chapter. Text only unless include_notes=True."""
+    return _lookup("bible_passage", locals())
 
 
 @mcp.tool()
@@ -220,12 +243,7 @@ def bible_crossref(book: str, chapter: int, verse: int, min_votes: int = 0, limi
     Raise min_votes to drop low-confidence links. The data is numbered in the english scheme,
     so pass from_scheme='masoretic' or 'lxx' when your reference came off a Hebrew or
     Septuagint text -- otherwise Joel 3:1 returns the links for the wrong verse."""
-    conn = query.connect()
-    try:
-        return query.lookup_crossref(conn, book, chapter, verse, min_votes=min_votes, limit=limit,
-                                     from_scheme=from_scheme)
-    finally:
-        conn.close()
+    return _lookup("bible_crossref", locals())
 
 
 @mcp.tool()
@@ -239,16 +257,12 @@ def bible_parallel(book: str, chapter: int, verse: int, target: str, source: str
     English Psalm 40:6 is LXX Psalm 39:7, the verse Hebrews 10:5 quotes; without the verse step it
     resolves to 39:6 and returns the wrong text. `source` defaults to the reading translation (the BSB).
     """
-    conn = query.connect()
-    try:
-        return query.lookup_parallel(conn, book, chapter, verse, source, target)
-    finally:
-        conn.close()
+    return _lookup("bible_parallel", locals())
 
 
 @mcp.tool()
 def bible_links(book: str, chapter: int, verse: int, link_type: str | None = None,
-                min_run: int = 0) -> dict:
+                min_run: int = 0, from_scheme: str = "english") -> dict:
     """Derived scripture links at one reference, both directions, grouped by class.
 
     Prefer bible_trace when you want these plus the crowd-assembled cross-references and the
@@ -272,11 +286,7 @@ def bible_links(book: str, chapter: int, verse: int, link_type: str | None = Non
     `corroborated` means openbible independently names the same passage; a strong run without it is
     a link the tradition missed, not a weak one. Give references as an English Bible numbers them.
     """
-    conn = query.connect()
-    try:
-        return query.lookup_links(conn, book, chapter, verse, link_type=link_type, min_run=min_run)
-    finally:
-        conn.close()
+    return _lookup("bible_links", locals())
 
 
 @mcp.tool()
@@ -285,8 +295,7 @@ def review_gaps(study_path: str, limit: int = 10) -> dict:
 
     NOTE the name. This is about a STUDY FILE in docs/content/ -- a page you are reviewing. It has
     nothing to do with the `study_*` tools, which are about STUDY BIBLES (ESV, NIV, Cultural
-    Backgrounds) in study-notes.db. It was called `study_gaps` until 2026-09-18 and that alias
-    still works; prefer this name.
+    Backgrounds) in study-notes.db.
 
     Reads the study's own primary_passage and bible_references frontmatter, gathers quotation links
     (derived from the Greek), the BSB's parallel accounts and openbible cross-references against
@@ -299,41 +308,12 @@ def review_gaps(study_path: str, limit: int = 10) -> dict:
     cross-reference is a lead worth chasing. `study_path` is repo-relative, e.g.
     docs/content/last-things/rapture.md
     """
-    import sqlite3
-    import study_gaps as gaps
-
-    path = (gaps.REPO_ROOT / study_path).resolve()
-    if not path.is_file():
-        return {"error": f"no such study: {study_path}"}
-    conn = sqlite3.connect(f"file:{gaps.DB_PATH}?mode=ro", uri=True)
-    conn.row_factory = sqlite3.Row
-    try:
-        title, chapters, raw = gaps.study_references(path)
-        if not chapters:
-            return {"study": study_path, "title": title,
-                    "warning": "no primary_passage or bible_references -- invisible to this check"}
-        ranked = gaps.gaps_for(conn, chapters)
-        for entry in ranked:
-            entry["from"] = sorted(entry["from"])
-        return {"study": study_path, "title": title, "cites_chapters": len(chapters),
-                "cited_references": raw, "gap_count": len(ranked), "gaps": ranked[:limit]}
-    finally:
-        conn.close()
+    return _lookup("review_gaps", locals())
 
 
 @mcp.tool()
-def study_gaps(study_path: str, limit: int = 10) -> dict:
-    """Deprecated alias for review_gaps -- use that name instead.
-
-    Renamed 2026-09-18 because `study_gaps` sat in the same namespace as `study_verse`,
-    `study_note` and `study_intro`, which are about study BIBLES rather than about this repo's
-    study files. Kept so existing scripts and skill files keep working.
-    """
-    return review_gaps(study_path, limit=limit)
-
-
-@mcp.tool()
-def bible_interlinear(book: str, chapter: int, verse: int, interlinear: str = "ult") -> dict:
+def bible_interlinear(book: str, chapter: int, verse: int, from_scheme: str = "english",
+                      interlinear: str = "ult") -> dict:
     """Which original-language word each English word renders, for one verse.
 
     Reach for this whenever a study makes something turn on an English word -- before writing "the
@@ -357,15 +337,12 @@ def bible_interlinear(book: str, chapter: int, verse: int, interlinear: str = "u
     Run both when a study rests on a rendering: two independent translations that agree are
     worth more than either alone.
     """
-    conn = query.connect()
-    try:
-        return query.lookup_interlinear(conn, book, chapter, verse, interlinear=interlinear)
-    finally:
-        conn.close()
+    return _lookup("bible_interlinear", locals())
 
 
 @mcp.tool()
-def bible_alignment_diff(book: str, chapter: int, verse: int, verse_end: int | None = None) -> dict:
+def bible_alignment_diff(book: str, chapter: int, verse: int, verse_end: int | None = None,
+                         from_scheme: str = "english") -> dict:
     """Where the ULT and the Berean Interlinear render the same Hebrew or Greek word differently.
 
     The two are independent committees working from different base texts. A word they render alike
@@ -376,11 +353,7 @@ def bible_alignment_diff(book: str, chapter: int, verse: int, verse_end: int | N
     verse 1. A difference is reported, never judged: whether it matters is the study's call.
     Function-word and nested-frame artefacts are skipped. Give `verse_end` for a range in one chapter.
     """
-    conn = query.connect()
-    try:
-        return query.lookup_alignment_diff(conn, book, chapter, verse, verse_end)
-    finally:
-        conn.close()
+    return _lookup("bible_alignment_diff", locals())
 
 
 @mcp.tool()
@@ -400,11 +373,7 @@ def bible_grammar(term: str, full: bool = False, language: str | None = None) ->
     limits the search; each result names its work_id (uw-uhg or uw-ugg). Source is unfoldingWord's
     UHG and UGG, CC BY-SA 4.0.
     """
-    conn = query.connect()
-    try:
-        return query.lookup_grammar(conn, term, full=full, language=language)
-    finally:
-        conn.close()
+    return _lookup("bible_grammar", locals())
 
 
 @mcp.tool()
@@ -420,16 +389,12 @@ def bible_translation_notes(book: str, chapter: int, verse: int | None = None, v
     Numbered as the ULT is (English). CC BY-SA 4.0, so quote briefly with attribution to
     unfoldingWord. Pass `support` to filter, `include_intro` for the book and chapter introductions.
     """
-    conn = query.connect()
-    try:
-        return query.lookup_translation_notes(conn, book, chapter, verse, verse_end, support,
-                                              include_intro, limit)
-    finally:
-        conn.close()
+    return _lookup("bible_translation_notes", locals())
 
 
 @mcp.tool()
-def bible_variants(book: str, chapter: int, verse: int | None = None) -> dict:
+def bible_variants(book: str, chapter: int, verse: int | None = None,
+                   from_scheme: str = "english") -> dict:
     """Where the Dead Sea Scrolls read something the Masoretic text does not.
 
     Use it when a study rests on an Old Testament reading, especially one a New Testament writer
@@ -446,11 +411,7 @@ def bible_variants(book: str, chapter: int, verse: int | None = None) -> dict:
     Deuteronomy 32:8's reading is legible but sits in a verse where only two words do, and a study
     should say so rather than cite it flat. Omit `verse` for a whole chapter.
     """
-    conn = query.connect()
-    try:
-        return query.lookup_variants(conn, book, chapter, verse)
-    finally:
-        conn.close()
+    return _lookup("bible_variants", locals())
 
 
 @mcp.tool()
@@ -470,11 +431,7 @@ def dss_text(scroll: str | None = None, fragment: str | None = None, line: str |
     דויד), by consonants. CC BY-NC: quote briefly. Read `marks`: a word inside [ ] is a modern
     editor's reconstruction, not manuscript evidence -- check `extant_words` before leaning on a line.
     """
-    conn = query.connect()
-    try:
-        return query.lookup_dss_text(conn, scroll, fragment, line, line_end, search, limit)
-    finally:
-        conn.close()
+    return _lookup("dss_text", locals())
 
 
 @mcp.tool()
@@ -501,11 +458,7 @@ def bible_trace(book: str, chapter: int, verse: int, translation: str | None = N
     Matthew 21:5 is a good demonstration: it returns the Isaiah 62:11 quotation, the Zechariah 9:9
     echo, and a scroll variant -- which together show it to be a conflation of two passages.
     """
-    conn = query.connect()
-    try:
-        return query.lookup_trace(conn, book, chapter, verse, translation)
-    finally:
-        conn.close()
+    return _lookup("bible_trace", locals())
 
 
 @mcp.tool()
@@ -523,11 +476,7 @@ def bible_section(book: str, chapter: int, verse: int, verse_end: int | None = N
     most often catches. The headings and parallels are editorial, the translators' reading -- a
     map and a completeness check, never evidence and never to be quoted as Scripture.
     """
-    conn = query.connect()
-    try:
-        return query.lookup_section(conn, book, chapter, verse, verse_end, from_scheme)
-    finally:
-        conn.close()
+    return _lookup("bible_section", locals())
 
 
 @mcp.tool()
@@ -550,11 +499,7 @@ def bible_names(name: str | None = None, book: str | None = None, chapter: int |
     Pass `name` (exact, case-insensitive, ESV spelling), or book/chapter/verse for everyone the
     passage names.
     """
-    conn = query.connect()
-    try:
-        return query.lookup_names(conn, name, book, chapter, verse, verse_end)
-    finally:
-        conn.close()
+    return _lookup("bible_names", locals())
 
 
 @mcp.tool()
@@ -575,11 +520,7 @@ def bible_lists(list_id: str | None = None, book: str | None = None, chapter: in
     editorial reading: use them as a map and a completeness check, never as evidence. A range
     marked `uncertain` is one STEP gives with a '?'.
     """
-    conn = query.connect()
-    try:
-        return query.lookup_lists(conn, list_id, book, chapter, verse, verse_end, label)
-    finally:
-        conn.close()
+    return _lookup("bible_lists", locals())
 
 
 @mcp.tool()
@@ -593,11 +534,7 @@ def bible_align(book: str, chapter: int, verse: int, from_scheme: str = "english
     scheme has no counterpart for the verse at all. from_scheme is the scheme YOUR reference is
     in -- 'english' unless you are reading a number off a Hebrew or Septuagint text.
     """
-    conn = query.connect()
-    try:
-        return query.lookup_alignment(conn, book, chapter, verse, from_scheme)
-    finally:
-        conn.close()
+    return _lookup("bible_align", locals())
 
 
 @mcp.tool()
@@ -605,11 +542,7 @@ def bible_works() -> list[dict]:
     """Every ingested source (translation, lexicon, morphology set) with its license_tier.
     Check this before quoting a source at length in anything meant to be public -- only
     'open' tier is unrestricted; see references/README.md for what the other tiers allow."""
-    conn = query.connect()
-    try:
-        return query.list_works(conn)
-    finally:
-        conn.close()
+    return _lookup("bible_works", locals())
 
 
 # ---------------------------------------------------------------------------
@@ -621,7 +554,7 @@ def twot_root(root: str) -> list[dict]:
     """TWOT (Theological Wordbook of the Old Testament) entries under one root number,
     e.g. '1a'. Returns Strong's id, BDB id, lemma, transliteration, and gloss -- these
     bare facts are open-ish; the copyrighted discussion prose is not in this repo at all."""
-    return twot_lookup.lookup_root(root)
+    return _lookup("twot_root", locals())
 
 
 @mcp.tool()
@@ -629,7 +562,7 @@ def twot_strongs(strongs_id: str) -> list[dict]:
     """TWOT root(s) for a Strong's Hebrew number (e.g. 'H1', or bare '1'). Hebrew/Aramaic
     OT only -- there is no TWOT coverage for Greek (G-prefixed) numbers. A handful of
     Strong's numbers map to more than one TWOT root (sub-senses); this can return several."""
-    return twot_lookup.lookup_strongs(strongs_id)
+    return _lookup("twot_strongs", locals())
 
 
 @mcp.tool()
@@ -640,7 +573,7 @@ def twot_lemma(lemma: str) -> list[dict]:
     nothing, which looks identical to the word having no TWOT entry. If you have a Strong's number
     -- from bible_word or bible_interlinear -- use twot_strongs instead; it normalises MACULA's
     prefixed and zero-padded spellings (b:H7225, H0430) and is much harder to miss with."""
-    return twot_lookup.lookup_lemma(lemma)
+    return _lookup("twot_lemma", locals())
 
 
 @mcp.tool()
@@ -654,40 +587,15 @@ def edersheim_messianic(book: str, chapter: int, verse: int | None = None) -> di
     source by its compilation, which is nearly always after the New Testament. `mentioned_in`
     lists the paragraphs that cite the verse in passing. Public domain; read from the media volume.
     """
-    return edersheim.lookup_edersheim(book, chapter, verse)
+    return _lookup("edersheim_messianic", locals())
 
 
 # ---------------------------------------------------------------------------
 # study-notes.db -- commercial study-Bible commentary, quotation-only tier.
 #
-# Every tool here returns a structured {available: false, reason, remedy} dict rather than
-# raising when the external volume is absent, so an agent is told what happened instead of
-# inferring it. Do not add a tool that accepts free-form SQL: study_notes_query refuses
-# unindexed queries precisely because a scan of this database took 60-100s and read as a hung
-# volume back when it lived on the NAS over SMB (moved to local disk 2026-09-19; still refused,
-# since an unindexed scan of a 116 MB file has no reason to be the default even when it's fast).
-# See that module's docstring for the incident.
+# Do not add a tool that accepts free-form SQL: study_notes_query refuses unindexed queries because
+# a scan of this database once read as a hung volume. See that module's docstring for the incident.
 # ---------------------------------------------------------------------------
-
-def _study_notes(fn, *args, **kwargs):
-    """Run a study_notes_query lookup, turning both failure modes into data.
-
-    SourceUnavailable -> the volume/db is absent (with a remedy).
-    ValueError        -> the caller asked for something that would scan (with the index to use).
-    """
-    try:
-        conn = study_notes_query.connect()
-    except study_notes_query.SourceUnavailable as e:
-        return e.as_dict()
-    try:
-        return fn(conn, *args, **kwargs)
-    except ValueError as e:
-        # Each ValueError names its own remedy; one shared hint about the index misdirected the
-        # others (an unknown work_id, a non-OSIS book).
-        return {"error": str(e)}
-    finally:
-        conn.close()
-
 
 @mcp.tool()
 def study_status() -> dict:
@@ -695,7 +603,7 @@ def study_status() -> dict:
 
     Call this before concluding a commercial source is unavailable. A slow or empty lookup is
     not evidence of an unmounted volume -- this is."""
-    return study_notes_query.availability()
+    return _lookup("study_status", locals())
 
 
 @mcp.tool()
@@ -708,7 +616,18 @@ def study_verse(book: str, chapter: int, verse: int, work_id: str | None = None,
     rendered John 6:34 as 'Lord, give us this bread' where the ESV reads 'Sir'. Omit work_id to
     compare every translation at once. Give verse_end for a range within the chapter. Verse text
     is never truncated."""
-    return _study_notes(study_notes_query.lookup_verse, book, chapter, verse, work_id, verse_end)
+    return _lookup("study_verse", locals())
+
+
+@mcp.tool()
+def study_search(phrase: str, work_id: str | None = None, book: str | None = None,
+                 where: str = "verses", limit: int = 50) -> dict:
+    """Every verse of one commercial translation containing an exact wording, with totals by book.
+
+    The ESV unless work_id names another (NIV, NKJV, CSB, NASB, LSB, NLT, NA28). where="notes"
+    searches that study Bible's notes instead. Matching is as in bible_search: whole words, a
+    trailing * for a word's beginning. It finds a wording; it does not say what a word means."""
+    return _lookup("study_search", locals())
 
 
 @mcp.tool()
@@ -724,37 +643,39 @@ def study_esv_tags(book: str, chapter: int, verse: int, verse_end: int | None = 
 
     For checking what the ESV translates, never for quoting: the words are quotation-only.
     """
-    return _study_notes(study_notes_query.lookup_esv_tags, book, chapter, verse, verse_end)
+    return _lookup("study_esv_tags", locals())
 
 
 @mcp.tool()
 def study_note(book: str, chapter: int, verse: int | None = None, work_id: str | None = None,
-               note_type: str | None = None) -> object:
+               note_type: str | None = None, max_chars: int | None = 1500, limit: int = 50) -> object:
     """Study notes covering a verse (or a whole chapter, if verse is omitted).
 
     Notes are stored against verse spans, so a verse is often covered by several: the ESV covers
     John 6:10 with both its 6:1-15 note and its 6:10-11 note. An empty list is a real answer --
     the ESV has no note on John 6:34 though three other works do -- not a sign of unavailability.
-    note_type is one of 'study_note', 'footnote', 'cross_reference'."""
-    return _study_notes(study_notes_query.lookup_note, book, chapter, verse, work_id, note_type)
+    note_type is one of 'study_note', 'footnote', 'cross_reference'. A note longer than max_chars is
+    cut and says so (`truncated`, `full_length`); raise max_chars to read it whole."""
+    return _lookup("study_note", locals())
 
 
 @mcp.tool()
-def study_intro(book: str, work_id: str | None = None) -> object:
+def study_intro(book: str, work_id: str | None = None, max_chars: int | None = 1500) -> object:
     """Book and section introductions -- authorship, date, audience, occasion, structure.
 
     The historical-context step in develop-bible-study Phase 2 is what these are for."""
-    return _study_notes(study_notes_query.lookup_intro, book, work_id)
+    return _lookup("study_intro", locals())
 
 
 @mcp.tool()
 def study_article(term: str | None = None, book: str | None = None,
-                  chapter: int | None = None) -> object:
+                  chapter: int | None = None, max_chars: int | None = 1500,
+                  limit: int = 50) -> object:
     """Topical articles, by title match and/or the passage they are attached to.
 
     Cultural-background material (feasts, customs, institutions) lives here rather than in the
     per-verse notes. Pass a term, a book, or both."""
-    return _study_notes(study_notes_query.lookup_article, term, book, chapter)
+    return _lookup("study_article", locals())
 
 
 @mcp.tool()
@@ -764,7 +685,7 @@ def study_works() -> object:
     All are 'quotation-only': reproduce at most a sentence or two with attribution in a committed
     file. That limit governs what you may *publish*, not what you may look up -- verification is
     unrestricted."""
-    return _study_notes(study_notes_query.list_works)
+    return _lookup("study_works", locals())
 
 
 # ---------------------------------------------------------------------------
@@ -775,33 +696,31 @@ def study_works() -> object:
 def research_batch_run(requests: list[dict], budget_seconds: float = 30.0) -> dict:
     """Run many reference lookups in ONE call, over shared connections, with a deadline.
 
-    Prefer this over a sequence of individual tool calls whenever you need more than two or three
-    lookups for the same passage -- it opens one connection per database instead of one per
-    lookup, which on study-notes.db was a measured 9x saving over twelve lookups back when it was
-    NAS-mounted over SMB (moved to local disk 2026-09-19); reuse still avoids real, if smaller,
-    per-call connection overhead now.
+    Prefer this to a sequence of single calls whenever you need more than two or three lookups for
+    the same passage: it opens one connection per database for the whole batch.
 
-    Each request is {"id": "...", "tool": "...", "args": {...}} where `tool` is any of the
-    bible_*, study_* or twot_* lookups (call research_batch_tools for the list) and `args` are
-    that tool's own arguments. Results come back keyed by your ids.
+    Each request is {"id": "...", "tool": "...", "args": {...}}, `args` being that tool's own
+    arguments, listed below. Results come back keyed by your ids.
 
     Every request carries its own status -- ok | error | unavailable | timed_out | skipped -- and
     one failure never fails the batch. An `unavailable` result means that source could not be
     reached and says how to fix it; it is NOT licence to answer from memory. Identical requests
-    are executed once and shared.
+    are executed once and shared. If the whole is too long to show, the longest results are cut and
+    say so in `shortened`; ask for those again alone, or narrower.
     """
-    return research_batch.run_batch(requests, budget_seconds=budget_seconds)
+    out = research_batch.run_batch(requests, budget_seconds=budget_seconds)
+    if "results" in out:
+        cut = lookup.fit(out["results"], MAX_CHARS)
+        if cut:
+            out["summary"]["shortened"] = cut
+    return out
 
 
 @mcp.tool()
 def research_batch_tools() -> dict:
-    """Which lookups research_batch_run can dispatch, and which database each reads.
-
-    Call this before assembling a batch if you are unsure a tool is dispatchable -- a name that is
-    not in the registry comes back as a per-request error rather than being silently skipped, but
-    checking first saves the round trip. The source tells you which requests share a connection,
-    and which will report unavailable together if a database cannot be reached."""
-    return research_batch.known_tools()
+    """Every lookup research_batch_run can dispatch, with the arguments each takes (the optional
+    ones in brackets)."""
+    return research_batch.described_tools()
 
 
 @mcp.tool()
@@ -888,19 +807,7 @@ def source_profile(work_id: str | None = None, kind: str | None = None) -> dict:
 
     Read `limits` before resting an argument on any source.
     """
-    if work_id:
-        profile = source_catalog.profile_for(work_id)
-        if not profile:
-            return {"work_id": work_id, "profile": None,
-                    "note": "no profile covers this work_id; check the spelling against "
-                            "bible_works or study_works"}
-        return {"work_id": work_id} | profile
-    if kind:
-        known = source_catalog.vocabulary()["kinds"]
-        if kind not in known:
-            return {"error": f"unknown kind {kind!r}", "known_kinds": known}
-        return {"kind": kind, "profiles": source_catalog.profiles_by_kind(kind)}
-    return {"vocabulary": source_catalog.vocabulary(), "profiles": source_catalog.profiles()}
+    return _lookup("source_profile", locals())
 
 
 @mcp.tool()
@@ -926,15 +833,15 @@ def read_structure(study_path: str | None = None, verify_against: str | None = N
     Word counting matches Check 21 exactly -- tables, lists, block quotes and fenced code excluded,
     so a section already broken by sub-headings never counts as a wall.
     """
-    if study_path is None:
-        return study_structure.survey(limit=limit)
-    try:
-        result = {"outline": study_structure.outline(study_path)}
-        if verify_against:
-            result["prose_identity"] = study_structure.prose_identity(study_path, verify_against)
-        return result
-    except FileNotFoundError as e:
-        return {"error": str(e)}
+    return _lookup("read_structure", locals())
+
+
+# A batch's inner arguments appear in no schema, so a caller had to guess them: 104 requests failed
+# that way in December 2026. Written from the registry, so the list cannot fall behind.
+mcp._tool_manager.get_tool("research_batch_run").description += (
+    "\nLookups and their arguments (optional in brackets; reference='Rom 8:28-30' replaces "
+    "book, chapter and verse):\n"
+    + "\n".join(f"  {name}: {takes}" for name, takes in research_batch.described_tools().items()))
 
 
 if __name__ == "__main__":

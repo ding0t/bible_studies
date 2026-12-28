@@ -132,7 +132,10 @@ uv sync
 uv run python build.py             # builds out/bible-text.db (gitignored, regenerable)
 uv run pytest                      # completeness / query-diagnostics / syntax checks against out/bible-text.db
 uv run pytest tests/test_syntax.py # single suite (pythonpath is set in pyproject.toml — run from references/build)
-uv run python query.py --help      # word / concordance / verse / passage / cross-ref / align / parallel / scripture-link lookups
+uv run python lookup.py            # every lookup and its arguments; `lookup.py bible_verse "Rom 8:28"` runs one, --batch a file
+                                   # JSON out; exits 0 found, 1 nothing found, 2 bad request, 3 source unavailable
+uv run python query.py --help      # the open texts laid out for reading: verse / passage / search / concordance / trace ...
+uv run python study_notes_query.py --help  # the same for the ESV, NIV and study-Bible notes
 uv run python study_gaps.py docs/content/<study>.md   # what links to a study's passages that it never cites
                                                       # (MCP tool for the same thing: review_gaps)
 uv run python strongs_suggest.py docs/content/<study>.md  # glossed Greek/Hebrew words with no Strong's number, and the number
@@ -196,9 +199,11 @@ raw-only. External material — `study-notes.db`, patristics, TWOT scans — res
 through **`$BIBLE_MEDIA_ROOT`** via `references/build/media_root.py`, never a hardcoded path, because
 this repo is public.
 
-`references/build/mcp_server.py` (registered via `.mcp.json`) exposes the same `query.py`/
-`twot_lookup.py`/`study_notes_query.py` lookups as MCP tools — it's a thin wrapper, not a
-second implementation. **Before leaning on a source, call `source_profile`.** Every work in the database carries a
+`references/build/lookup.py` is the one library every lookup goes through: the MCP server
+(`mcp_server.py`, registered via `.mcp.json`), batches, recorded evidence and the command line. It
+reads any book name or code and `reference="Rom 8:28-30"`, and refuses what it cannot read with what
+to send ([how it works, and every tool](../../references/README.md#one-library-for-every-lookup)).
+**Before leaning on a source, call `source_profile`.** Every work in the database carries a
 profile in `references/sources.toml` — `kind`, `edition`, `era`, `purpose`, `strengths`,
 `limits` — so you can find out that Young's Literal is a cross-check and never a quotation
 source, or that the Delitzsch Hebrew New Testament is a 19th-century translation rather than a
@@ -207,7 +212,7 @@ Semitic original, without having read this file. The prose these were distilled 
 
 **Record what you verify as `evidence:` in the study's state file.** `claims:` only takes SQL
 returning one number, which is why only a handful of studies ever grew one; `evidence:` takes
-any tool call from `research_batch.REGISTRY` plus what its answer must contain, so a quotation's
+any lookup in `lookup.REGISTRY` plus what its answer must contain, so a quotation's
 wording, a gloss or a root number becomes re-checkable. `evidence_draft` turns lookups you have
 just made into entries to paste. Replay with `verify_claims.py --evidence`. An entry whose
 source is unreachable reports as **unverified**, never as failed — could-not-test and wrong are
