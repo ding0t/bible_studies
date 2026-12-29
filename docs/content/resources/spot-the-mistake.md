@@ -11,6 +11,7 @@ date_created: 2026-11-24
 date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5.5
+  - anthropic/claude-opus-5.6
 ---
 
 # Spot the Mistake

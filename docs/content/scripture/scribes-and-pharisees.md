@@ -10,6 +10,7 @@ date_created: 2026-10-01
 date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5.5
+  - anthropic/claude-opus-5.6
 ---
 
 # Scribes and Pharisees: a trade and a school

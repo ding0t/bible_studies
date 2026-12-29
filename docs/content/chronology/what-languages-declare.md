@@ -10,6 +10,7 @@ date_created: 2026-10-20
 date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5.5
+  - anthropic/claude-opus-5.6
 ---
 
 # What Languages Declare: Babel and the Arithmetic of Tongues
