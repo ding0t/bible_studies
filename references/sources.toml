@@ -131,6 +131,7 @@ fallback_note = "not in the critical Greek text; printed here from the Majority 
 [ingest]
 raw_only = [
   "references/open-data/scrollmapper-bible-databases-deuterocanonical",
+  "references/open-data/hebrew-vocab-tools",
   "references/restricted-data/bhsa",
   "references/restricted-data/mounce-dictionary",
 ]
@@ -253,7 +254,7 @@ kind = ["witness"]
 edition = "diplomatic"
 era = "medieval"
 language = "he"
-applies_to = ["morphhb", "morphhb-wlc", "macula-hebrew-wlc", "uw-uhb", "scrollmapper-MapM", "scrollmapper-WLC", "hebrew-vocab-tools-pericopes"]
+applies_to = ["morphhb", "morphhb-wlc", "macula-hebrew-wlc", "uw-uhb", "scrollmapper-MapM", "scrollmapper-WLC"]
 purpose = "The Hebrew Old Testament as the rabbinic tradition transmitted it -- the default base text for Old Testament work."
 strengths = [
   "Complete, meticulously transmitted, and the text nearly every modern English OT translates.",

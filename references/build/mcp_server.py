@@ -497,6 +497,10 @@ def bible_section(book: str, chapter: int, verse: int, verse_end: int | None = N
     as parallel to those sections, and `parallel_to` -- sections elsewhere that name this range as
     their parallel. Matthew 6:9 sits in "The Lord's Prayer" (6:5-15), parallel Luke 11:1-4.
 
+    For the Old Testament, `hebrew_paragraphs` and `hebrew_sections` are the scribes' own breaks in
+    the Leningrad Codex (minor and major), a witness to where a passage begins and ends that is
+    centuries older than chapters: Isaiah 52:13-53:12 is one paragraph. Manuscripts differ on some.
+
     Run it before writing on any gospel passage, anything in Samuel-Kings-Chronicles, or a psalm
     with a historical title: a parallel account the study never mentions is the omission a reader
     most often catches. The headings and parallels are editorial, the translators' reading -- a

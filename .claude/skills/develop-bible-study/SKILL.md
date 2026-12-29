@@ -56,7 +56,9 @@ completes.
 - Where does the passage sit in the book's argument or story, and why does the author move into it
   and out of it? Exegete the paragraph (or strophe), never a verse alone. The governing question:
   **"What's the point?"**
-- `bible_section` gives the BSB's section and the passages marked parallel; test it against your own
+- In the Old Testament, `bible_section` gives the Hebrew scribes' paragraph (`hebrew_paragraphs`), an
+  early witness to where the unit begins and ends: Isaiah 52:13-53:12 is one paragraph.
+- It also gives the BSB's section and the passages marked parallel; test it against your own
   reading of the unit. **Never quote a heading as Scripture.**
 - **A parallel account is literary context.** For a gospel passage, Samuel–Kings–Chronicles, or a
   psalm with a historical title, read each parallel in its own setting first, and ask what each

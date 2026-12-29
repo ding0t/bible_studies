@@ -1696,39 +1696,33 @@ def ingest_macula_hebrew(conn: sqlite3.Connection) -> None:
 
 
 def ingest_hebrew_literary_units(conn: sqlite3.Connection) -> None:
-    map_path = OPEN_DATA / "hebrew-vocab-tools" / "pericope_verse_map.txt"
-    commit = submodule_commit("hebrew-vocab-tools")
-    work_id = "hebrew-vocab-tools-pericopes"
-    conn.execute(
-        "INSERT INTO works (work_id, translation_code, title, language, source_id, source_repo_url, "
-        "source_commit, ingested_at, license, license_tier, attribution, notes) "
-        "VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
-        (work_id, None, "WLC Pericope Divisions (samekh/pe markers)", "heb", "hebrew-vocab-tools",
-         "https://github.com/ding0t/hebrew-vocab-tools", commit, TODAY, "CC BY 4.0", "open",
-         "fhardison/hebrew-vocab-tools, derived from the OSHB WLC (see morphhb above)",
-         "Paragraph-level units (paragraphs.txt) are token-index ranges, not verse refs, and aren't "
-         "ingested here -- would need cross-referencing against the tool's own tokens.txt to resolve "
-         "to verses. Only pericope-level units (already verse-ref-keyed) are loaded."),
-    )
-
-    def parse_ref(ref: str) -> tuple[str, int, int]:
-        book, chapter, verse = ref.rsplit(".", 2)
-        return book, int(chapter), int(verse)
-
-    unit_rows = []
-    with open(map_path, encoding="utf-8") as f:
-        for line in f:
-            _, start_ref, end_ref = line.split()
-            start_book, start_chapter, start_verse = parse_ref(start_ref)
-            _, end_chapter, end_verse = parse_ref(end_ref)
-            unit_rows.append((work_id, start_book, "pericope", start_chapter, start_verse, end_chapter, end_verse))
-
-    conn.executemany(
-        "INSERT INTO literary_units (work_id, book, unit_type, start_chapter, start_verse, "
-        "end_chapter, end_verse) VALUES (?,?,?,?,?,?,?)", unit_rows,
-    )
+    """The paragraph breaks in the Westminster Leningrad text itself. Psalms and Obadiah carry none, so
+    they get no rows: one unit the length of the Psalter would read as a finding."""
+    ns = "{http://www.bibletechnologies.net/2003/OSIS/namespace}"
+    rows = []
+    for path in sorted((OPEN_DATA / "morphhb" / "wlc").glob("*.xml")):
+        verses = []  # (chapter, verse, [(break, falls mid-verse)])
+        for verse in ElementTree.parse(path).getroot().iter(f"{ns}verse"):
+            _, chapter, number = verse.get("osisID").split(".")
+            parts = [{"x-pe": "major", "x-samekh": "minor"}.get(part.get("type")) or part.tag for part in verse]
+            breaks = [(part, f"{ns}w" in parts[i:]) for i, part in enumerate(parts) if part in ("major", "minor")]
+            verses.append((int(chapter), int(number), breaks))
+        if not any(breaks for *_, breaks in verses):
+            continue
+        for unit_type, closing in (("paragraph", ("major", "minor")), ("section", ("major",))):
+            start = None
+            for chapter, number, breaks in verses:
+                start = start or (chapter, number)
+                for mark, mid_verse in breaks:
+                    if mark in closing:
+                        rows.append(("morphhb-wlc", path.stem, unit_type, *start, chapter, number, mark, int(mid_verse)))
+                        start = (chapter, number) if mid_verse else None
+            if start:
+                rows.append(("morphhb-wlc", path.stem, unit_type, *start, *verses[-1][:2], "end of book", 0))
+    conn.executemany("INSERT INTO literary_units (work_id, book, unit_type, chapter, verse, end_chapter, end_verse, "
+                     "closes_with, ends_mid_verse) VALUES (?,?,?,?,?,?,?,?,?)", rows)
     conn.commit()
-    print(f"hebrew-vocab-tools: {len(unit_rows)} pericope units")
+    print(f"literary_units: {len(rows)} Hebrew paragraphs and sections")
 
 
 # BibleOrgSys's getVerseText documents that it "uses uncommon Unicode symbols to represent
@@ -3129,7 +3123,7 @@ def setup_problem() -> str | None:
     """What stops a build from being complete, and the command that mends it. Asked first, because an
     ingest whose source is absent only skips it, and the old database is deleted before the new begins."""
     # held for reference; no ingest opens these
-    unread = {"scrollmapper-bible-databases-deuterocanonical", "bhsa", "mounce-dictionary"}
+    unread = {"scrollmapper-bible-databases-deuterocanonical", "hebrew-vocab-tools", "bhsa", "mounce-dictionary"}
     hebrew = OPEN_DATA / "macula-hebrew" / "WLC" / "tsv" / "macula-hebrew.tsv"
     absent = []
     for path in re.findall(r"path = (references/\S+)", (REPO_ROOT / ".gitmodules").read_text(encoding="utf-8")):

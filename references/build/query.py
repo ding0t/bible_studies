@@ -1093,6 +1093,28 @@ def _overlap_sql(prefix: str = "") -> str:
     return (f"({c} < ? OR ({c} = ? AND {v} <= ?)) AND ({ec} > ? OR ({ec} = ? AND {ev} >= ?))")
 
 
+def _hebrew_units(conn: sqlite3.Connection, book: str, chapter: int, verse: int, end: int) -> dict[str, object]:
+    """The Hebrew scribes' own paragraphs over an english-numbered range; nothing for the New Testament."""
+    first = _move(conn, book, chapter, verse, "english", "masoretic")
+    last = _move(conn, book, chapter, end, "english", "masoretic")
+    if not conn.execute("SELECT 1 FROM verses WHERE work_id='morphhb-wlc' AND book=? LIMIT 1", (book,)).fetchone() \
+            or first is None or last is None:
+        return {}
+    found: dict[str, list] = {"paragraph": [], "section": []}
+    for r in conn.execute(
+            f"SELECT * FROM literary_units WHERE book=? AND {_overlap_sql()} ORDER BY chapter, verse",
+            (book, last[1], last[1], last[2], first[1], first[1], first[2])):
+        ends = [_move(conn, book, r[c], r[v], "masoretic", "english")
+                for c, v in (("chapter", "verse"), ("end_chapter", "end_verse"))]
+        unit = {"reference": _span_text(book, *ends[0][1:], *ends[1][1:]), "closes_with": r["closes_with"]}
+        if r["ends_mid_verse"]:
+            unit["ends_mid_verse"] = True
+        found[r["unit_type"]].append(unit)
+    if not found["paragraph"]:
+        return {"hebrew_paragraphs": [], "hebrew_note": "the Hebrew text marks no paragraphs in this book"}
+    return {"hebrew_paragraphs": found["paragraph"], "hebrew_sections": found["section"]}
+
+
 @takes_book
 def lookup_section(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
                    verse_end: int | None = None, from_scheme: str = "english") -> dict[str, object]:
@@ -1107,7 +1129,12 @@ def lookup_section(conn: sqlite3.Connection, book: str, chapter: int, verse: int
     as the heading), so a gospel passage gets every account of the same event. `parallel_to`
     runs the other way: sections elsewhere that name this range as their parallel.
 
-    Both are editorial -- the translators' reading of where the text turns and what it echoes.
+    `hebrew_paragraphs` and `hebrew_sections` are the breaks in the Leningrad Codex: a paragraph runs
+    to the next break, minor or major, and a section to the next major one. They are the scribes'
+    early reading of where the text turns, older than chapters and headings, and other manuscripts
+    place some of them differently.
+
+    The headings and parallels are editorial -- the translators' reading of where the text turns and what it echoes.
     They are a fast first map and a check that a parallel account was not missed, never evidence
     for a claim about the text and never to be quoted as Scripture.
     """
@@ -1133,7 +1160,8 @@ def lookup_section(conn: sqlite3.Connection, book: str, chapter: int, verse: int
                             + (f"-{row['to_end_verse']}" if row["to_end_chapter"] == row["to_chapter"]
                                else f"-{row['to_end_chapter']}:{row['to_end_verse']}"))
     return {"reference": f"{book} {chapter}:{verse}" + (f"-{end}" if end != verse else ""),
-            "sections": sections, "parallels": parallels, "parallel_to": parallel_to,
+            "sections": sections, **_hebrew_units(conn, book, chapter, verse, end),
+            "parallels": parallels, "parallel_to": parallel_to,
             "source": "BSB section headings and parallel lines (work_id berean-bsb); STEP Bible's "
                       "harmony of the gospels and OT parallels (work_id step-lists). Editorial; "
                       "never quote as Scripture"}
@@ -1881,6 +1909,9 @@ def cmd_section(conn: sqlite3.Connection, args: argparse.Namespace) -> int | Non
     print(f"{r['reference']} ({r.get('source', '')})\n")
     for s in r["sections"]:
         print(f"  [{s['level']:>2}] {s['chapter']}:{s['verse']}-{s['end_chapter']}:{s['end_verse']}  {s['text']}")
+    for kind in ("hebrew_sections", "hebrew_paragraphs"):
+        for u in r.get(kind, []):
+            print(f"  {kind[:-1].replace('_', ' ')}: {u['reference']}  ({u['closes_with']} break)")
     for p in r["parallels"]:
         print(f"  parallel: {p['reference']}  (under \"{p['heading']}\")")
     for p in r.get("parallel_to", []):

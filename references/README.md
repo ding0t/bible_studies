@@ -28,7 +28,7 @@ A fifth, `references/build/section_index.py`, fixes a real site bug rather than 
 | The Targums (Onkelos, Pseudo-Jonathan, the Fragment Targum, Jonathan on the Prophets, the Writings) | Sefaria-Export, fetched by `build.py` `ingest_targums` into `targum-*` works, Masoretic numbering — `bible_verse(translation='targum-jonathan')` | open (Aramaic public domain, Onkelos CC BY-SA; English only where Public Domain or CC0) | Quote freely; date each Targum by sources.toml [profiles.targums] — every one is later than the New Testament |
 | Edersheim, *Life and Times of Jesus the Messiah* (1883), Appendix IX: OT passages read of the Messiah in rabbinic writings | `$BIBLE_MEDIA_ROOT/reference/edersheim/` (CCEL text) — `edersheim.py` / `edersheim_messianic` | open | A finding list: follow each pointer to the Targum or midrash, and date that |
 | Clause syntax, coreference, Hebrew construct state / verb conjugation | `bible-text.db` `morphology` table (MACULA columns) — `query.py syntax` / `bible_syntax` | open | Cite freely; see the syntax section below for what the annotation does and doesn't cover |
-| Hebrew paragraph/pericope divisions (samekh/pe markers) for concordance chunking | `open-data/hebrew-vocab-tools` — ingested as work `hebrew-vocab-tools-pericopes` | open (CC BY 4.0) | Cite freely with attribution; used by [word-study-method.md](../.claude/skills/develop-bible-study/word-study-method.md) for Hebrew concordance grouping |
+| Hebrew paragraph breaks, minor (samekh) and major (pe), as the Leningrad Codex marks them | `literary_units`, read from `open-data/morphhb` (work `morphhb-wlc`) — `bible_section` / `query.py section` | open | Cite freely. A medieval manuscript's witness to where the text turns; other manuscripts place some breaks differently. Psalms and Obadiah have none |
 | Byzantine/TR Greek, BHSA syntax trees, Mounce dictionary | `restricted-data/*` | restricted-nc | Fine to use and cite now (site is non-commercial); flag if that ever changes. **BHSA is not ingested** — see the syntax section below for why MACULA is the better first stop |
 | Jewish literature (Mishnah, Talmud) for cultural/historical background | `references/build/sefaria.py` (Sefaria-Export) | varies per translation — check before quoting | Prefer a CC0/CC-BY/public-domain version; cite the specific version quoted |
 | Deuterocanonical / extra-biblical books (Tobit, 1-2 Maccabees, Sirach, 1 Enoch, Jubilees…) | `open-data/scrollmapper-bible-databases-deuterocanonical` — **raw files only**, `sources/<lang>/<book>/<book>.{json,md}`. `build.py` does not ingest this English text. The **Greek** of fourteen of these books (Tobit, Judith, Wisdom, Sirach, Baruch, the Letter of Jeremiah, Susanna, Bel, 1–4 Maccabees, 1 Esdras, the Prayer of Manasseh) **is** queryable, as Brenton's Septuagint (`ebible-grcbrent`; see the Septuagint section below) | text: public domain by age (the English is the KJV Apocrypha rendering); the dataset itself carries no license file | Quote the text with attribution, naming it as the KJV Apocrypha. Cite as an **extra-biblical historical witness**, never as Scripture — and note the upstream README's framing of these books as "perfectly valid scripture" is not this site's position |
@@ -58,7 +58,7 @@ It reports two things. **Undocumented** (exit 1) is a directory under `open-data
 `restricted-data/` that this file never mentions — add a row. **raw-only** is a source that *is*
 documented but that `build.py` does not ingest, so `query.py` and the MCP tools cannot see it and it
 must be read as raw files; that list is currently
-`scrollmapper-bible-databases-deuterocanonical`, `bhsa` and `mounce-dictionary`.
+`scrollmapper-bible-databases-deuterocanonical`, `hebrew-vocab-tools`, `bhsa` and `mounce-dictionary`.
 `stepbible-data` counts as ingested because parts of it are: the TIPNR proper names, the Greek
 lexicon and the tagged Greek New Testament's numbers. Its Hebrew lexicon is read as a raw file. Which ingests exist is read out of `build.py` itself, so adding one updates the
 check for free.
@@ -834,7 +834,7 @@ restart it after a change here.
 | `dss_text` | A scroll by column or fragment and line |
 | `bible_align` | One reference in English, Hebrew and Greek numbering |
 | `bible_parallel` | The same verse in another work, numbering allowed for |
-| `bible_section` | The BSB section a passage is in, and its parallel accounts |
+| `bible_section` | The BSB section a passage is in, the Hebrew scribes' paragraph, and its parallel accounts |
 | `bible_names` | Which individuals or places a name means |
 | `bible_lists` | STEP's lists: gospel harmony, quotations, miracles, a letter's parts |
 | `bible_works` | The works in bible-text.db, with licence and attribution |

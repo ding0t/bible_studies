@@ -126,15 +126,17 @@ CREATE INDEX idx_morph_domain ON morphology(domain_code);
 CREATE INDEX idx_morph_node ON morphology(work_id, node_id);   -- pointer resolution for subject_ref/referent
 CREATE INDEX idx_morph_role ON morphology(syntactic_role);
 
-CREATE TABLE literary_units (       -- paragraph/pericope boundaries, keyed to the Masoretic text's
-                                     -- own markers (samekh/pe), not modern chapter divisions
+CREATE TABLE literary_units (       -- the paragraphs the Hebrew scribes marked, in the masoretic numbering
     work_id TEXT NOT NULL REFERENCES works(work_id),
     book TEXT NOT NULL,
-    unit_type TEXT NOT NULL,        -- 'paragraph' | 'pericope'
-    start_chapter INTEGER NOT NULL, start_verse INTEGER NOT NULL,
-    end_chapter INTEGER NOT NULL, end_verse INTEGER NOT NULL
+    unit_type TEXT NOT NULL,        -- 'paragraph' runs to the next break of either kind; 'section' to the
+                                    -- next major one, so a section holds one or more paragraphs
+    chapter INTEGER NOT NULL, verse INTEGER NOT NULL,
+    end_chapter INTEGER NOT NULL, end_verse INTEGER NOT NULL,
+    closes_with TEXT NOT NULL,      -- 'major' (pe, a new line) | 'minor' (samekh, a gap in the line) | 'end of book'
+    ends_mid_verse INTEGER NOT NULL -- 1 where the break falls inside end_verse, as at Genesis 35:22
 );
-CREATE INDEX idx_units_ref ON literary_units(book, start_chapter, start_verse);
+CREATE INDEX idx_units_ref ON literary_units(book, chapter, verse);
 
 CREATE TABLE notes (                -- edition-bundled translator/study notes
     work_id TEXT NOT NULL REFERENCES works(work_id),
