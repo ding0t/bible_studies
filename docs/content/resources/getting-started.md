@@ -175,10 +175,14 @@ before application). `CLAUDE.md` is a symlink to it, so Claude Code loads it aut
 | `comic-video` | Can the comic be voiced, for a group to watch? |
 | `youth-bible-study` | How would I teach this to readers aged 8 to 16? |
 
-**3. Tools.** `.mcp.json` registers a local server, `bible-references`, that gives the agent about thirty lookup
+**3. Tools.** `.mcp.json` registers a local server, `bible-references`, that gives the agent about forty lookup
 tools (`passage_brief`, `bible_word`, `bible_concordance`, `bible_verse`, `bible_syntax`, `bible_crossref`,
 `bible_parallel`, `source_profile` and more). Each is a thin wrapper over a function you can also run from the
 terminal with `uv run python query.py --help`, so the agent and you always get the same answer.
+
+Two of them read studies instead of Bible texts. `library_search` finds the studies that cover a topic, a passage or
+a Greek or Hebrew word, and `library_study` shows one at a glance: its point, its outline and what it links to. They
+read this site's studies unless you set `BIBLE_STUDIES_DIR` to a folder of your own markdown files.
 
 Start the agent from the repository root, approve the project's MCP server when it asks, and confirm it registered:
 
