@@ -19,7 +19,10 @@
 
 title = "Flee, and Glorify God in Your Body"
 subtitle = "Sin and sexual immorality in one minute"
-layout = [[300, 3, 2], [300, 1], [320, 1, 1]]
+layout = [[375, 3, 2], [300, 1], [330, 1, 1]]
+phone = true
+share = { panel = 3 }
+phone_layout = [[385, 1], [330, 1], [350, 1], [340, 1], [330, 1]]
 note = "Potiphar’s wife is unnamed in Scripture; her Egyptian dress is drawn from the period, not the text."
 point = "Your body is the Lord’s: He bought it, He will raise it, and it is joined to Him. So flee, and glorify God in your body (1 Corinthians 6:13-20)."
 
@@ -28,17 +31,22 @@ ref = "1 Corinthians 6:12-13"
 scene = "street"
 sky = "day"
 caption = "Corinth: what some were saying."
-caption_w = 200
+caption_w = 300
 aside = "The quotation marks are the ESV’s reading: Paul quotes them."
-aside_w = 200
+aside_w = 300
 shows = "two men of Corinth talking in a city street"
 cast = [
-  { who = "man", id = "c1", name = "a Corinthian", x = 0.12, face = "right", pose = "open", tone = 4 },
-  { who = "man", id = "c2", name = "another Corinthian", x = 0.88, face = "left", pose = "point", tone = 2 },
+  { who = "man", id = "c1", name = "a Corinthian", x = 0.12, face = "right", pose = "open", tone = 4, s = 0.8 },
+  { who = "man", id = "c2", name = "another Corinthian", x = 0.88, face = "left", pose = "point", tone = 2, s = 0.8 },
 ]
 say = [
-  { by = "c1", text = "All things are *lawful* for me", source = "esv", at = [0.33, 0.56], w = 110 },
-  { by = "c2", text = "Food is meant for the stomach and the stomach for food", source = "esv", at = [0.66, 0.56], w = 125 },
+  { by = "c1", text = "All things are *lawful* for me", source = "esv", at = [0.24, 0.26], w = 150 },
+  { by = "c2", text = "Food is meant for the stomach and the stomach for food", source = "esv", at = [0.72, 0.26], w = 190 },
+]
+[panel.phone]
+say = [
+  { at = [0.24, 0.26], w = 135 },
+  { at = [0.73, 0.26], w = 170 },
 ]
 
 [[panel]]
@@ -48,10 +56,10 @@ caption = "Paul answers."
 caption_w = 140
 shows = "Paul standing in a room, holding a scroll"
 cast = [
-  { who = "paul", x = 0.22, face = "right", pose = "raise", holds = "scroll", tag = "Paul" },
+  { who = "paul", x = 0.18, face = "right", pose = "raise", holds = "scroll", tag = "Paul" },
 ]
 say = [
-  { by = "paul", text = "The body is not meant for sexual immorality, but *for the Lord*, and the Lord for the body.", source = "esv", at = [0.66, 0.40], w = 150 },
+  { by = "paul", text = "The body is not meant for sexual immorality, but *for the Lord*, and the Lord for the body.", source = "esv", at = [0.67, 0.36], w = 150 },
 ]
 
 [[panel]]
@@ -72,6 +80,18 @@ cast = [
 ]
 say = [
   { by = "paul", name = "Paul", from = [-0.05, 0.3], style = "text", text = "You are not your own, for you were *bought with a price*. So glorify God in your body.", source = "esv", at = [0.17, 0.48], w = 170 },
+]
+[panel.phone]
+caption_w = 300
+aside_w = 300
+props = [
+  { x = 0.70, s = 0.7 },
+]
+cast = [
+  { x = 0.20, s = 0.85 },
+]
+say = [
+  { at = [0.5, 0.25], w = 310 },
 ]
 
 [[panel]]
@@ -101,7 +121,7 @@ caption = "And such were some of you."
 caption_w = 180
 shows = "three believers in white robes standing in morning light, arms raised"
 cast = [
-  { who = "robed", id = "washed", name = "believers in white", n = 3, x = 0.14, x2 = 0.42, face = "right", pose = ["praise", "heart", "raise"] },
+  { who = "robed", id = "washed", name = "believers in white", n = 3, x = 0.12, x2 = 0.38, face = "right", pose = ["praise", "heart", "raise"] },
 ]
 say = [
   { by = "paul", name = "Paul", from = [1.05, 0.3], style = "text", text = "But you were *washed*, you were sanctified, you were justified", source = "esv", at = [0.74, 0.36], w = 130 },

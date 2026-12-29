@@ -17,7 +17,10 @@
 
 title = "Partakers of the Divine Nature"
 subtitle = "Given everything, the branch bears fruit"
-layout = [[300, 2, 3], [290, 1], [46, 1], [290, 1]]
+layout = [[400, 2, 3], [290, 1], [46, 1], [315, 1]]
+phone = true
+share = { panel = 2 }
+phone_layout = [[320, 1], [400, 1], [390, 1], [46, 1], [420, 1]]
 note = "Panel 3’s bread is one example of a deed. Panel 4 is Jesus’ parable of the talents."
 point = "God has given you everything for life and godliness and a share in His nature. So give every effort, the glad effort of a branch: the fruit is His, the load is light, and the welcome is joy (2 Peter 1:3-11)."
 
@@ -32,7 +35,11 @@ cast = [
   { who = "peter", x = 0.18, face = "right", stance = "sit", pose = "hold", holds = "scroll", tag = "Peter" },
 ]
 say = [
-  { by = "peter", text = "His divine power has *granted to us all things* that pertain to life and godliness.", source = "esv", at = [0.64, 0.40], w = 140 },
+  { by = "peter", text = "His divine power has *granted to us all things* that pertain to life and godliness.", source = "esv", at = [0.64, 0.38], w = 140 },
+]
+[panel.phone]
+say = [
+  { at = [0.66, 0.36], w = 190 },
 ]
 
 [[panel]]
@@ -43,16 +50,29 @@ caption = "Jesus: “I am the vine; you are the branches.”"
 caption_w = 190
 shows = "Jesus standing beside a grapevine heavy with clusters, two disciples listening"
 props = [
-  { what = "vine", x = 0.70, s = 1.0 },
+  { what = "vine", x = 0.58, s = 0.85 },
 ]
 cast = [
-  { who = "jesus", x = 0.16, face = "right", pose = "open" },
-  { who = "disciple", id = "d1", name = "a disciple", x = 0.88, face = "left", pose = "fold", s = 0.85 },
-  { who = "disciple", id = "d2", name = "a disciple", x = 0.96, face = "left", pose = "stand", s = 0.85, tone = 1 },
+  { who = "jesus", x = 0.16, face = "right", pose = "open", s = 0.88 },
+  { who = "disciple", id = "d1", name = "a disciple", x = 0.87, face = "left", pose = "fold", s = 0.8 },
+  { who = "disciple", id = "d2", name = "a disciple", x = 0.96, face = "left", pose = "stand", s = 0.8, tone = 1 },
 ]
 say = [
-  { by = "jesus", text = "Whoever abides in me and I in him, he it is that *bears much fruit*.", source = "esv", at = [0.46, 0.27], w = 170 },
-  { by = "jesus", text = "That my joy may be in you, and that your *joy may be full*.", source = "condensed", at = [0.47, 0.60], w = 230 },
+  { by = "jesus", text = "Whoever abides in me and I in him, he it is that *bears much fruit*.", source = "esv", at = [0.37, 0.17], w = 270 },
+  { by = "jesus", text = "That my joy may be in you, and that your *joy may be full*.", source = "condensed", at = [0.565, 0.372], w = 230 },
+]
+[panel.phone]
+props = [
+  { x = 0.58, s = 0.76 },
+]
+cast = [
+  { x = 0.15, s = 0.84 },
+  { x = 0.87, s = 0.7 },
+  { x = 0.96, s = 0.7 },
+]
+say = [
+  { at = [0.41, 0.16], w = 250 },
+  { at = [0.61, 0.365], w = 210 },
 ]
 
 [[panel]]
@@ -72,11 +92,25 @@ say = [
   { by = "peter", name = "Peter", from = [1.05, 0.2], style = "text", text = "Make every effort to supplement your faith with *virtue*.", source = "esv", at = [0.80, 0.24], w = 170 },
   { by = "john", name = "John", from = [1.05, 0.7], style = "text", text = "And his commandments are *not burdensome*.", source = "esv", at = [0.80, 0.62], w = 170 },
 ]
+[panel.phone]
+caption_w = 300
+cast = [
+  { x = 0.09, s = 0.76 },
+  { x = 0.38, s = 0.76 },
+  { x = 0.66, s = 0.76 },
+  { x = 0.80, s = 0.76 },
+]
+say = [
+  { at = [0.5, 0.16], w = 300 },
+  { at = [0.5, 0.32], w = 300 },
+]
 
 [[panel]]
 kind = "thread"
 text = "Eight qualities, faith to love, each grown “in” the one before"
 at = [0.5]
+[panel.phone]
+text = "Eight qualities, each in the one before"
 
 [[panel]]
 ref = "Matthew 25:21; 2 Peter 1:11"
@@ -94,4 +128,14 @@ cast = [
 ]
 say = [
   { by = "master", text = "Well done, good and faithful servant. *Enter into the joy* of your master.", source = "condensed", at = [0.52, 0.30], w = 170 },
+]
+[panel.phone]
+caption_w = 300
+aside_w = 300
+cast = [
+  { x = 0.24, s = 0.75 },
+  { x = 0.78, s = 0.75 },
+]
+say = [
+  { at = [0.46, 0.28], w = 280 },
 ]

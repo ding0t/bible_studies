@@ -18,7 +18,10 @@
 
 title = "Run the Race"
 subtitle = "Come to Me, all who are weary, in one minute"
-layout = [[300, 1], [300, 2, 3], [320, 3, 2]]
+layout = [[320, 1], [385, 2, 3], [320, 3, 2]]
+phone = true
+share = { panel = 1 }
+phone_layout = [[350, 1], [330, 1], [385, 1], [340, 1], [300, 1]]
 point = "Come to Jesus tired, just as you are. He gives rest, and He gives power to the faint, so you may run the long race looking to Him (Matthew 11:28; Isaiah 40:29; Hebrews 12:1-2)."
 
 [[panel]]
@@ -26,7 +29,7 @@ ref = "Matthew 11:28"
 scene = "hills"
 sky = "day"
 caption = "In the towns of Galilee, Jesus calls out to tired people."
-caption_w = 340
+caption_w = 260
 shows = "People bent under bundles on their backs walk toward Jesus, who stands with His arms open"
 cast = [
   { who = "man", id = "laden", x = 0.06, x2 = 0.44, n = 4, face = "right", pose = "hold", holds = "load" },
@@ -34,7 +37,17 @@ cast = [
   { who = "jesus", x = 0.80, face = "left", pose = "open" },
 ]
 say = [
-  { by = "jesus", text = "Come to me, all who labor and are heavy laden, and I will give you *rest*.", source = "esv", at = [0.62, 0.22], w = 240 },
+  { by = "jesus", text = "Come to me, all who labor and are heavy laden, and I will give you *rest*.", source = "esv", at = [0.70, 0.07], w = 260 },
+]
+[panel.phone]
+caption_w = 300
+cast = [
+  { x = 0.10, x2 = 0.52, s = 0.66 },
+  { x = 0.17, x2 = 0.42, s = 0.56 },
+  { x = 0.84, s = 0.8 },
+]
+say = [
+  { at = [0.60, 0.19], w = 260 },
 ]
 
 [[panel]]
@@ -60,15 +73,27 @@ caption = "He offers His own yoke."
 caption_w = 200
 aside = "Drawn: the load set down. \"I will give you rest\" (11:28)."
 aside_w = 210
-props = [ { what = "load", x = 0.06 } ]
+props = [ { what = "load", x = 0.27, s = 0.8 } ]
 shows = "A man has set his bundle down on the ground and stands before Jesus, who holds out a wooden yoke to him"
 cast = [
-  { who = "man", id = "rested", x = 0.19, face = "right", pose = "heart" },
-  { who = "jesus", x = 0.74, face = "left", pose = "offer", holds = "yoke" },
+  { who = "man", id = "rested", s = 0.82, x = 0.12, face = "right", pose = "heart" },
+  { who = "jesus", x = 0.74, face = "left", pose = "offer", holds = "yoke", s = 0.82 },
 ]
 say = [
-  { by = "jesus", text = "Take my yoke upon you, and learn from me,", source = "esv", at = [0.78, 0.06], w = 160 },
-  { by = "jesus", text = "For my yoke is easy, and my burden is *light*.", source = "esv", at = [0.45, 0.28], w = 140 },
+  { by = "jesus", text = "Take my yoke upon you, and learn from me,", source = "esv", at = [0.70, 0.27], w = 220 },
+  { by = "jesus", text = "For my yoke is easy, and my burden is *light*.", source = "esv", at = [0.43, 0.43], w = 200 },
+]
+[panel.phone]
+props = [
+  { x = 0.30 },
+]
+cast = [
+  { x = 0.12, s = 0.82 },
+  { x = 0.80, s = 0.82 },
+]
+say = [
+  { at = [0.66, 0.27], w = 215 },
+  { at = [0.45, 0.43], w = 190 },
 ]
 
 [[panel]]
@@ -87,7 +112,7 @@ cast = [
   { who = "man", id = "runner", x = 0.16, face = "right", stance = "walk", pose = "run", s = 1.0, tone = 2 },
 ]
 say = [
-  { from = [0.98, -0.1], by = "hebrews", name = "Hebrews", style = "text", text = "let us run with *endurance* the race that is set before us, looking to Jesus", source = "esv", at = [0.56, 0.60], w = 210 },
+  { from = [0.98, -0.1], by = "hebrews", name = "Hebrews", style = "text", text = "let us run with *endurance* the race that is set before us, looking to Jesus", source = "esv", at = [0.53, 0.63], w = 210 },
 ]
 
 [[panel]]
@@ -99,9 +124,9 @@ caption = "Isaiah, long before:"
 caption_w = 150
 shows = "The runner, upright and striding out over the hills in warm morning light"
 cast = [
-  { who = "man", id = "runner", x = 0.26, face = "right", stance = "walk", pose = "run", s = 1.0, tone = 2 },
+  { who = "man", id = "runner", x = 0.22, face = "right", stance = "walk", pose = "run", s = 1.0, tone = 2 },
 ]
 say = [
-  { from = [0.95, -0.1], by = "isaiah", name = "Isaiah", style = "text", text = "He gives power to the *faint*,", source = "esv", at = [0.68, 0.30], w = 140 },
-  { from = [0.95, -0.1], by = "isaiah", name = "Isaiah", style = "text", text = "they shall *run and not be weary*;", source = "esv", at = [0.68, 0.56], w = 140 },
+  { from = [0.95, -0.1], by = "isaiah", name = "Isaiah", style = "text", text = "He gives power to the *faint*,", source = "esv", at = [0.71, 0.27], w = 130 },
+  { from = [0.95, -0.1], by = "isaiah", name = "Isaiah", style = "text", text = "they shall *run and not be weary*;", source = "esv", at = [0.71, 0.55], w = 130 },
 ]
