@@ -8,13 +8,17 @@
 # feet, every metal broken "all together" and carried off like chaff (2:34-35); and the stone become a
 # mountain filling the earth, with the king fallen on his face before Daniel (2:35, 46-47).
 # Nebuchadnezzar is drawn in the royal dress of a Neo-Babylonian king: background, not Scripture (see
-# FIGURES["nebuchadnezzar"]). The image is drawn faceless and plain, with only the metals Daniel names.
+# FIGURES["nebuchadnezzar"]). The image is the prophecy chart's sculpted figure, in only the metals Daniel
+# names, with a stern face because "its appearance was frightening" (2:31).
 # The stone strikes the feet as the text says; which coming of Christ that is, the study argues and the
 # comic leaves to the point line.
 
 title = "The Dream and the Stone"
 subtitle = "Daniel 2: the kingdoms of men, and the kingdom of God"
-layout = [[300, 1, 1], [330, 1, 1], [300, 1]]
+layout = [[335, 1, 1], [365, 1, 1], [300, 1]]
+phone = true
+share = { panel = 3 }
+phone_layout = [[335, 1], [335, 1], [365, 1], [365, 1], [345, 1]]
 note = "Nebuchadnezzar's dress is Babylonian background; Daniel 2 does not describe it."
 point = "Every kingdom you live under will pass, and God will set up a kingdom that shall never be destroyed, His Son's (Daniel 2:44; 7:13-14)."
 
@@ -26,13 +30,13 @@ caption = "Babylon, 603 BC. The king cannot sleep."
 caption_w = 230
 shows = "Nebuchadnezzar lying awake on his couch at night"
 props = [
-  { what = "bed", x = 0.47, s = 1.1 },
+  { what = "bed", x = 0.56, s = 1.05 },
 ]
 cast = [
-  { who = "nebuchadnezzar", x = 0.51, face = "left", stance = "lie", dy = -0.075, s = 0.95, marks = ["sweat"], tag = "Nebuchadnezzar" },
+  { who = "nebuchadnezzar", x = 0.63, face = "left", stance = "lie", dy = -0.072, s = 0.9, marks = ["sweat"], tag = "Nebuchadnezzar" },
 ]
 say = [
-  { by = "nebuchadnezzar", text = "I had a dream, and my spirit is *troubled* to know the dream.", source = "esv", at = [0.55, 0.42], w = 200 },
+  { by = "nebuchadnezzar", text = "I had a dream, and my spirit is *troubled* to know the dream.", source = "esv", at = [0.56, 0.31], w = 210 },
 ]
 
 [[panel]]
@@ -42,11 +46,11 @@ caption = "Daniel before the king."
 caption_w = 200
 shows = "Daniel standing before Nebuchadnezzar, pointing upward"
 cast = [
-  { who = "daniel", x = 0.26, face = "right", pose = "raise", tag = "Daniel" },
-  { who = "nebuchadnezzar", x = 0.8, face = "left", pose = "fold" },
+  { who = "daniel", x = 0.26, face = "right", pose = "raise", tag = "Daniel", s = 0.85 },
+  { who = "nebuchadnezzar", x = 0.8, face = "left", pose = "fold", s = 0.88 },
 ]
 say = [
-  { by = "daniel", text = "There is *a God in heaven* who reveals mysteries.", source = "esv", at = [0.5, 0.56], w = 150 },
+  { by = "daniel", text = "There is *a God in heaven* who reveals mysteries.", source = "esv", at = [0.50, 0.14], w = 230 },
 ]
 
 [[panel]]
@@ -57,7 +61,7 @@ caption = "Gold, silver, bronze, iron, iron mixed with clay."
 caption_w = 240
 shows = "the great image standing in the dream: head of gold, chest and arms of silver, middle of bronze, legs of iron, feet of iron and clay"
 props = [
-  { what = "statue", x = 0.64, s = 1.12 },
+  { what = "statue", x = 0.68, s = 1.1 },
 ]
 cast = [
   { who = "daniel", x = 0.16, face = "right", pose = "point", s = 0.8 },
@@ -76,7 +80,7 @@ aside = "Broken “all together” and blown away like chaff."
 aside_w = 200
 shows = "the image struck: a stone flying at its feet; fragments of gold, silver, bronze, iron and clay blowing away on the wind"
 props = [
-  { what = "statue", x = 0.74, s = 0.84 },
+  { what = "statue", x = 0.76, s = 0.92 },
   { what = "stone", x = 0.5, y = 0.8, s = 1.1 },
   { what = "chaff", x = 0.52, y = 0.72, s = 0.9 },
 ]
@@ -97,4 +101,16 @@ cast = [
 ]
 say = [
   { by = "nebuchadnezzar", text = "Truly, your God is *God of gods* and Lord of kings.", source = "esv", at = [0.22, 0.4], w = 210 },
+]
+[panel.phone]
+caption_w = 300
+props = [
+  { x = 0.5, s = 1.2 },
+]
+cast = [
+  { x = 0.84, s = 0.8 },
+  { x = 0.57, s = 0.8 },
+]
+say = [
+  { at = [0.25, 0.42], w = 150 },
 ]

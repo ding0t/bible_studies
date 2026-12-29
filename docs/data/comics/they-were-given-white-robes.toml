@@ -18,7 +18,10 @@
 
 title = "They Were Given White Robes"
 subtitle = "Who are these, and where did the white come from?"
-layout = [[300, 1, 1], [360, 1, 1], [46, 1], [300, 1]]
+layout = [[385, 1, 1], [395, 1, 1], [46, 1], [320, 1]]
+phone = true
+share = { panel = 4 }
+phone_layout = [[385, 1], [385, 1], [395, 1], [395, 1], [46, 1], [480, 1]]
 note = "Panel 1 draws no one giving the clothes: Genesis gives no form. The Bride is Revelation’s picture of God’s people."
 point = "God puts the white on His people: the robe is washed white in the Lamb’s blood, and even the linen of their righteous deeds is granted. Stand in what He washed (Revelation 7:14; 19:8)."
 
@@ -27,19 +30,19 @@ ref = "Genesis 3:7, 21"
 scene = "grassland"
 sky = "dawn"
 caption = "Eden. Their fig leaves lie on the ground."
-caption_w = 200
+caption_w = 290
 aside = "Skins: an animal died to make them. The study’s reading."
-aside_w = 200
+aside_w = 290
 shows = "Adam and Eve standing in tunics of hide, the fig-leaf loincloths they had sewn lying on the ground between them"
 props = [
-  { what = "figleaves", x = 0.30, s = 1.1 },
+  { what = "figleaves", x = 0.50, s = 0.95 },
 ]
 cast = [
-  { who = "adam", x = 0.14, face = "right", pose = "fold", tag = "Adam" },
-  { who = "eve", x = 0.44, face = "left", pose = "fold", tag = "Eve" },
+  { who = "adam", x = 0.30, face = "right", pose = "fold", tag = "Adam", s = 0.78 },
+  { who = "eve", x = 0.70, face = "left", pose = "fold", tag = "Eve", s = 0.78 },
 ]
 say = [
-  { by = "genesis", name = "Genesis", from = [0.95, -0.1], style = "text", text = "And the LORD God made for Adam and for his wife garments of skins and *clothed them*.", source = "esv", at = [0.76, 0.12], w = 140 },
+  { by = "genesis", name = "Genesis", from = [0.95, -0.1], style = "text", text = "And the LORD God made for Adam and for his wife garments of skins and *clothed them*.", source = "esv", at = [0.5, 0.24], w = 300 },
 ]
 
 [[panel]]
@@ -50,12 +53,12 @@ caption = "Jesus’ picture: the son comes home."
 caption_w = 290
 shows = "a son in rags kneeling before his father, who holds out a robe to him"
 cast = [
-  { who = "beggar", id = "son", name = "the son", x = 0.20, face = "right", stance = "kneel", pose = "beg" },
-  { who = "man", id = "father", name = "the father", x = 0.55, face = "left", pose = "offer", holds = "robe", tone = 3 },
+  { who = "beggar", id = "son", name = "the son", x = 0.20, face = "right", stance = "kneel", pose = "beg", s = 0.9 },
+  { who = "man", id = "father", name = "the father", x = 0.55, face = "left", pose = "offer", holds = "robe", tone = 3, s = 0.88 },
 ]
 say = [
-  { by = "son", text = "I am no longer *worthy* to be called your son.", source = "esv", at = [0.25, 0.13], w = 140 },
-  { by = "father", text = "Bring quickly the best robe, and put it on him.", source = "esv", at = [0.80, 0.13], w = 110 },
+  { by = "son", text = "I am no longer *worthy* to be called your son.", source = "esv", at = [0.27, 0.13], w = 150 },
+  { by = "father", text = "Bring quickly the best robe, and put it on him.", source = "esv", at = [0.77, 0.13], w = 135 },
 ]
 
 [[panel]]
@@ -70,22 +73,22 @@ burst = { on = "jesus", color = "gold" }
 cast = [
   { who = "peter", x = 0.09, face = "right", stance = "kneel", pose = "fold", s = 0.85 },
   { who = "james", x = 0.24, face = "right", stance = "kneel", pose = "fold", s = 0.85 },
-  { who = "jesus", x = 0.74, face = "left", pose = "open", look = "radiant" },
+  { who = "jesus", x = 0.74, face = "left", pose = "open", look = "radiant", s = 0.88 },
   { who = "john", x = 0.40, face = "right", stance = "kneel", pose = "fold", s = 0.85 },
 ]
 say = [
-  { by = "mark", name = "Mark", from = [0.95, -0.1], style = "text", text = "His clothes became radiant, intensely white, *as no one on earth could bleach them*.", source = "esv", at = [0.30, 0.25], w = 170 },
+  { by = "mark", name = "Mark", from = [0.95, -0.1], style = "text", text = "His clothes became radiant, intensely white, *as no one on earth could bleach them*.", source = "esv", at = [0.42, 0.17], w = 250 },
 ]
 
 [[panel]]
 ref = "Revelation 7:9, 13-14"
 scene = "vista"
-horizon = 0.46
+horizon = 0.5
 sky = "day"
 caption = "An elder asks John: “Who are these, clothed in white robes?”"
-caption_w = 250
+caption_w = 290
 aside = "Drawn: a few dozen of a multitude no one could number."
-aside_w = 250
+aside_w = 295
 shows = "a great crowd in white robes holding palm branches, stretching to the horizon; in front an elder answers John"
 cast = [
   { who = "robed", id = "far", name = "the multitude", n = 11, x = 0.04, x2 = 0.96, depth = 0.62, face = "right", pose = "raise", holds = "palm" },
@@ -94,13 +97,16 @@ cast = [
   { who = "john", x = 0.88, face = "left", pose = "stand", s = 0.8 },
 ]
 say = [
-  { by = "elder", text = "They have washed their robes and made them *white in the blood of the Lamb*.", source = "esv", at = [0.52, 0.36], w = 180 },
+  { by = "elder", text = "They have washed their robes and made them *white in the blood of the Lamb*.", source = "esv", at = [0.5, 0.25], w = 300 },
 ]
 
 [[panel]]
 kind = "thread"
 text = "λευκαίνω, “make white”: its only two uses in the New Testament"
 at = [0.25, 0.75]
+[panel.phone]
+text = "λευκαίνω, “make white”, in both"
+at = [0.5]
 
 [[panel]]
 ref = "Revelation 19:7-8"
@@ -114,10 +120,21 @@ aside = "Granted: even the deeds are His gift (Ephesians 2:10)."
 aside_w = 230
 shows = "the Bride standing in bright white linen, arms raised, with the saints in white behind her"
 cast = [
-  { who = "robed", id = "saints", name = "the saints", n = 7, x = 0.04, x2 = 0.56, depth = 0.5, face = "right", pose = "praise" },
-  { who = "bride", x = 0.30, face = "right", pose = "praise" },
+  { who = "robed", id = "saints", name = "the saints", n = 7, x = 0.04, x2 = 0.50, depth = 0.5, face = "right", pose = "praise" },
+  { who = "bride", x = 0.27, face = "right", pose = "praise", s = 0.92 },
 ]
 say = [
-  { by = "john", name = "John", from = [1.05, 0.2], style = "text", text = "It was granted her to clothe herself with *fine linen, bright and pure*.", source = "esv", at = [0.70, 0.36], w = 220 },
-  { by = "john", name = "John", from = [1.05, 0.6], style = "text", text = "For the fine linen is the righteous deeds of the saints.", source = "esv", at = [0.70, 0.68], w = 220 },
+  { by = "john", name = "John", from = [1.05, 0.2], style = "text", text = "It was granted her to clothe herself with *fine linen, bright and pure*.", source = "esv", at = [0.75, 0.26], w = 220 },
+  { by = "john", name = "John", from = [1.05, 0.6], style = "text", text = "For the fine linen is the righteous deeds of the saints.", source = "esv", at = [0.75, 0.55], w = 220 },
+]
+[panel.phone]
+caption_w = 300
+aside_w = 300
+cast = [
+  { x = 0.05, x2 = 0.95 },
+  { x = 0.50, s = 0.68 },
+]
+say = [
+  { at = [0.5, 0.22], w = 300 },
+  { at = [0.5, 0.355], w = 300 },
 ]

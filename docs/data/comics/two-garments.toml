@@ -20,7 +20,10 @@
 
 title = "Two Garments"
 subtitle = "The white robe and the fine linen, side by side"
-layout = [[290, 1, 1], [46, 1], [300, 1, 1], [300, 1, 1], [280, 1]]
+layout = [[345, 1, 1], [46, 1], [370, 1, 1], [355, 1, 1], [290, 1]]
+phone = true
+share = { panel = 8 }
+phone_layout = [[345, 1], [345, 1], [46, 1], [370, 1], [370, 1], [355, 1], [355, 1], [380, 1]]
 headers = ["The white robe", "The fine linen"]
 note = "Panel 4’s bread is one example: Revelation names no deed. The Bride is Revelation’s picture of God’s people."
 point = "Both garments are given. The robe is your standing, washed white by the Lamb and never burned; the linen is the deeds God prepared for you to walk in. Wear both as His gift (Revelation 6:11; 19:8; Ephesians 2:10)."
@@ -33,11 +36,14 @@ caption = "Under the altar, the martyrs."
 caption_w = 200
 shows = "four martyrs in white robes looking up, under the altar of heaven"
 cast = [
-  { who = "robed", id = "martyrs", name = "the martyrs", n = 4, x = 0.10, x2 = 0.52, face = "right", pose = ["look_up", "fold", "look_up", "raise"] },
+  { who = "robed", id = "martyrs", name = "the martyrs", n = 4, x = 0.14, x2 = 0.82, face = "right", pose = ["look_up", "fold", "look_up", "raise"], s = 0.8 },
 ]
 say = [
-  { by = "john", name = "John", from = [1.05, 0.2], style = "text", text = "Then they were each *given a white robe* and told to rest a little longer.", source = "esv", at = [0.74, 0.34], w = 150 },
+  { by = "john", name = "John", from = [1.05, 0.2], style = "text", text = "Then they were each *given a white robe* and told to rest a little longer.", source = "esv", at = [0.5, 0.17], w = 300 },
 ]
+[panel.phone]
+caption = "The white robe: the martyrs, under the altar."
+caption_w = 260
 
 [[panel]]
 ref = "Revelation 19:7-8"
@@ -54,11 +60,17 @@ cast = [
 say = [
   { by = "john", name = "John", from = [1.05, 0.2], style = "text", text = "It was *granted her* to clothe herself with fine linen, bright and pure.", source = "esv", at = [0.68, 0.34], w = 160 },
 ]
+[panel.phone]
+caption = "The fine linen: the Bride, made ready."
+caption_w = 260
 
 [[panel]]
 kind = "thread"
 text = "ἐδόθη, “it was given”: the same word for both garments"
 at = [0.25, 0.75]
+[panel.phone]
+text = "ἐδόθη, “it was given”, for both"
+at = [0.5]
 
 [[panel]]
 ref = "Zechariah 3:3-4"
@@ -68,46 +80,52 @@ caption = "Joshua the high priest, in filthy garments."
 caption_w = 200
 shows = "Joshua in a ragged, stained garment, and an attendant holding out a clean white robe to him"
 cast = [
-  { who = "beggar", id = "joshua", name = "Joshua", x = 0.14, face = "right", pose = "fold", tag = "Joshua" },
-  { who = "man", id = "att", name = "an attendant", x = 0.38, face = "left", pose = "offer", holds = "robe", tone = 2 },
+  { who = "beggar", id = "joshua", name = "Joshua", x = 0.30, face = "right", pose = "fold", tag = "Joshua", s = 0.82 },
+  { who = "man", id = "att", name = "an attendant", x = 0.66, face = "left", pose = "offer", holds = "robe", tone = 2, s = 0.82 },
 ]
 say = [
-  { by = "angel", name = "the angel", from = [0.95, -0.2], style = "voice", text = "I have *taken your iniquity away* from you, and I will clothe you with pure vestments.", source = "esv", at = [0.76, 0.42], w = 140 },
+  { by = "angel", name = "the angel", from = [0.82, -0.2], style = "voice", text = "I have *taken your iniquity away* from you, and I will clothe you with pure vestments.", source = "esv", at = [0.5, 0.18], w = 290 },
 ]
+[panel.phone]
+caption = "The robe: Joshua the high priest, in filthy garments."
+caption_w = 280
 
 [[panel]]
 ref = "Revelation 19:8; Ephesians 2:10"
 scene = "street"
 sky = "day"
 caption = "The deeds God prepared."
-caption_w = 170
+caption_w = 230
 shows = "a believer in white holding out a loaf to a poor man sitting by the road"
 cast = [
-  { who = "beggar", id = "poor", name = "a poor man", x = 0.14, face = "right", stance = "sit", pose = "beg" },
-  { who = "robed", id = "saint", name = "a believer", x = 0.36, face = "left", pose = "offer", holds = "loaf", tone = 1 },
+  { who = "beggar", id = "poor", name = "a poor man", x = 0.24, face = "right", stance = "sit", pose = "beg", s = 0.8 },
+  { who = "robed", id = "saint", name = "a believer", x = 0.66, face = "left", pose = "offer", holds = "loaf", tone = 1, s = 0.8 },
 ]
 say = [
-  { by = "john", name = "John", from = [1.05, 0.1], style = "text", text = "For the fine linen is *the righteous deeds of the saints*.", source = "esv", at = [0.74, 0.12], w = 150 },
-  { by = "paul", name = "Paul", from = [1.05, 0.7], style = "text", text = "Good works, which *God prepared beforehand*.", source = "condensed", at = [0.74, 0.58], w = 150 },
+  { by = "john", name = "John", from = [1.05, 0.1], style = "text", text = "For the fine linen is *the righteous deeds of the saints*.", source = "esv", at = [0.5, 0.125], w = 300 },
+  { by = "paul", name = "Paul", from = [1.05, 0.7], style = "text", text = "Good works, which *God prepared beforehand*.", source = "condensed", at = [0.5, 0.30], w = 300 },
 ]
+[panel.phone]
+caption = "The linen: the deeds God prepared."
+caption_w = 290
 
 [[panel]]
 ref = "1 Corinthians 3:15"
 scene = "plain"
 sky = "dusk"
 caption = "The work burns. The robe holds."
-caption_w = 160
+caption_w = 260
 aside = "Robe and linen at the judgment seat: the study’s reading."
-aside_w = 160
+aside_w = 290
 shows = "a building of wood and straw burning, its builder walking out of it in a white robe with empty hands"
 props = [
-  { what = "burning", x = 0.22, s = 0.7 },
+  { what = "burning", x = 0.28, s = 0.64 },
 ]
 cast = [
-  { who = "robed", id = "b1", name = "the builder", x = 0.52, face = "right", stance = "walk", pose = "run", tone = 1, s = 0.7 },
+  { who = "robed", id = "b1", name = "the builder", x = 0.78, face = "right", stance = "walk", pose = "run", tone = 1, s = 0.75 },
 ]
 say = [
-  { by = "paul", name = "Paul", from = [1.05, 0.3], style = "text", text = "He himself will be *saved*, but only as through fire.", source = "esv", at = [0.80, 0.30], w = 120 },
+  { by = "paul", name = "Paul", from = [1.05, 0.3], style = "text", text = "He himself will be *saved*, but only as through fire.", source = "esv", at = [0.5, 0.25], w = 300 },
 ]
 
 [[panel]]
@@ -115,16 +133,16 @@ ref = "1 Corinthians 3:14"
 scene = "plain"
 sky = "dusk"
 caption = "The work survives the fire."
-caption_w = 150
+caption_w = 230
 shows = "a building of gold, silver and precious stones standing whole in the fire, its builder in white holding up a gold wreath"
 props = [
-  { what = "refined", x = 0.22, s = 0.7 },
+  { what = "refined", x = 0.28, s = 0.7 },
 ]
 cast = [
-  { who = "robed", id = "b2", name = "the builder", x = 0.52, face = "left", pose = "raise", holds = "crown", tone = 0, s = 0.7 },
+  { who = "robed", id = "b2", name = "the builder", x = 0.78, face = "left", pose = "raise", holds = "crown", tone = 0, s = 0.75 },
 ]
 say = [
-  { by = "paul", name = "Paul", from = [1.05, 0.3], style = "text", text = "If the work that anyone has built on the foundation survives, he will receive a *reward*.", source = "esv", at = [0.75, 0.26], w = 130 },
+  { by = "paul", name = "Paul", from = [1.05, 0.3], style = "text", text = "If the work that anyone has built on the foundation survives, he will receive a *reward*.", source = "esv", at = [0.5, 0.14], w = 300 },
 ]
 
 [[panel]]
@@ -142,4 +160,12 @@ cast = [
 ]
 say = [
   { by = "isaiah", name = "Isaiah", from = [1.05, 0.3], style = "text", text = "He has clothed me with the garments of salvation; he has covered me with *the robe of righteousness*.", source = "esv", at = [0.68, 0.38], w = 280 },
+]
+[panel.phone]
+cast = [
+  { x = 0.32, s = 0.75 },
+  { x = 0.66, s = 0.75 },
+]
+say = [
+  { at = [0.5, 0.17], w = 300 },
 ]

@@ -13,6 +13,7 @@ colour and pose, the way a reader recognises a figure in a stained-glass window.
 
 import math
 import re
+from pathlib import Path
 
 from lib import larkin
 from lib.larkin import (W, INK, MUTED, PAPER, CARD, RED, GOLD, GOLD_EDGE, GOLD_TINT, esc, text, svg_open, heading, banner,
@@ -295,7 +296,7 @@ POSES = {
 }
 
 # Where a figure's head sits, in its own units, by stance. The bubble tail aims here.
-HEAD = {"stand": (2, -90), "walk": (2, -90), "run": (16, -89), "kneel": (2, -66), "sit": (2, -50), "lie": (-90, -14)}
+HEAD = {"stand": (2, -90), "walk": (2, -90), "run": (16, -89), "kneel": (2, -66), "sit": (2, -50), "lie": (90, -16)}
 SPEAKER_NAMES = {k: v["name"] for k, v in CAST.items()}
 
 
@@ -1593,36 +1594,22 @@ def prop_rainbow(x, y, s):
     return "".join(out)
 
 
-# Nebuchadnezzar's image (Daniel 2:31-33) for the comics, 120 wide and 320 tall in its own units: head
-# 8-52, chest and arms 52-118, middle and thighs 118-178, legs 178-268, feet 268-300. Faceless like the
-# cast, and no crown or ornament: Daniel gives the metals and nothing more. Each metal has a texture of
-# its own as well as a colour, so the parts stay apart printed in grey. The Daniel's kingdoms chart has a
-# sculpted figure of its own (utils/build_statue.py).
-STATUE_GOLD, STATUE_GOLD_EDGE = "#d9a820", "#8a6510"
-STATUE_SILVER, STATUE_SILVER_EDGE = "#c9ced3", "#6e757c"
-STATUE_BRONZE, STATUE_BRONZE_EDGE = "#b8743a", "#6e4520"
-STATUE_IRON, STATUE_IRON_EDGE = "#5d636a", "#2b2f33"
-STATUE_CLAY = "#c49a6c"
+# Nebuchadnezzar's image (Daniel 2:31-33) is the figure sculpted for the Daniel's kingdoms chart
+# (utils/build_statue.py), so a reader meets one image across the site. It has a stern face, unlike the
+# cast: it is a thing of metal and "its appearance was frightening" (2:31). The colours below are its own
+# metals at mid-tone, for the pieces of it.
+STATUE = Path(__file__).resolve().parents[2] / "docs" / "data" / "chart-statue.svg"
+STATUE_GOLD, STATUE_SILVER, STATUE_BRONZE = "#d8a430", "#acb5bc", "#b06d37"
+STATUE_IRON, STATUE_CLAY = "#545d66", "#a57c66"
 
 
-def statue_body():
-    o = [f'<path d="M48 52 V44 Q38 40 38 28 Q38 8 60 8 Q82 8 82 28 Q82 40 72 44 V52 Z" fill="{STATUE_GOLD}" stroke="{STATUE_GOLD_EDGE}" stroke-width="1.6"/>']
-    o += [f'<circle cx="{x}" cy="{y}" r="1.1" fill="{STATUE_GOLD_EDGE}"/>' for x, y in ((50, 20), (60, 16), (70, 20), (55, 30), (65, 30), (60, 40))]
-    o.append(f'<path d="M26 58 Q30 52 48 52 H72 Q90 52 94 58 L90 118 H30 Z" fill="{STATUE_SILVER}" stroke="{STATUE_SILVER_EDGE}" stroke-width="1.6"/>')
-    o.append(f'<path d="M26 58 L14 70 L12 114 L22 116 L26 76 Z M94 58 L106 70 L108 114 L98 116 L94 76 Z" fill="{STATUE_SILVER}" stroke="{STATUE_SILVER_EDGE}" stroke-width="1.6"/>')
-    o += [f'<path d="M34 {y} H86" stroke="{STATUE_SILVER_EDGE}" stroke-width="0.8" opacity="0.7"/>' for y in range(66, 116, 8)]
-    o.append(f'<path d="M30 118 H90 L92 150 L88 178 H63 L60 156 L57 178 H32 L28 150 Z" fill="{STATUE_BRONZE}" stroke="{STATUE_BRONZE_EDGE}" stroke-width="1.6"/>')
-    o += [f'<path d="M{x} 120 l-12 12" stroke="{STATUE_BRONZE_EDGE}" stroke-width="0.8" opacity="0.7"/>' for x in range(44, 92, 8)]
-    o += [f'<path d="M{x} 146 l-10 10" stroke="{STATUE_BRONZE_EDGE}" stroke-width="0.8" opacity="0.7"/>' for x in (44, 52, 76, 84)]
-    o.append(f'<path d="M33 178 H57 L55 268 H37 Z M63 178 H87 L83 268 H65 Z" fill="{STATUE_IRON}" stroke="{STATUE_IRON_EDGE}" stroke-width="1.6"/>')
-    o.append('<path d="M42 184 V262 M72 184 V262" stroke="#8d949b" stroke-width="1.4" opacity="0.8"/>')
-    # Feet and toes, partly iron and partly clay: ten toes (Daniel 2:42).
-    for fx in (28, 62):
-        o.append(f'<path d="M{fx + 8} 268 H{fx + 26} L{fx + 30} 290 H{fx + 2} Z" fill="{STATUE_IRON}" stroke="{STATUE_IRON_EDGE}" stroke-width="1.4"/>')
-        o.append(f'<path d="M{fx + 12} 274 h6 v8 h-6 Z M{fx + 20} 280 h5 v8 h-5 Z M{fx + 6} 282 h5 v6 h-5 Z" fill="{STATUE_CLAY}"/>')
-        for t in range(5):
-            o.append(f'<rect x="{fx + 3 + t * 5.6:.1f}" y="290" width="4.8" height="10" rx="2" fill="{STATUE_IRON if t % 2 else STATUE_CLAY}" stroke="{STATUE_IRON_EDGE}" stroke-width="1"/>')
-    return "".join(o)
+def with_statue(svg):
+    """The sculpted image is 120 KB of traced bands, so it is written once in the drawing's defs, and only
+    in a comic that uses it."""
+    if "#daniel-2-image" not in svg:
+        return svg
+    figure_ = f'<defs><g id="daniel-2-image">{STATUE.read_text(encoding="utf-8").strip()}</g></defs>'
+    return svg.replace(DEFS, DEFS + figure_, 1)
 
 
 def stone_body():
@@ -1634,7 +1621,7 @@ def stone_body():
 def prop_statue(x, y, s):
     """Nebuchadnezzar's image standing on y, about 160 units tall at s = 1 (Daniel 2:31-33)."""
     k = s * 0.5
-    return f'<g transform="translate({x - 60 * k:.1f} {y - 300 * k:.1f}) scale({k:.3f})">{statue_body()}</g>'
+    return f'<use href="#daniel-2-image" transform="translate({x - 60 * k:.1f} {y - 300 * k:.1f}) scale({k:.3f})"/>'
 
 
 def prop_stone(x, y, s):
@@ -2655,8 +2642,10 @@ def _stage(w, h, p, key):
             cw = 150 * fs
             r = cw / (max(3, int(cw // 34)) * 1.55)
             front.append((fy, "".join(larkin_cloud(fx, fy - 42 * fs + 2.5 * r, cw, fill="#fbf7ee", stroke="#c9c2b0"))))
+        # Lying down, the brow faces the sky, so the marks go above the head and clear of a tall hat.
+        mx, my = (-12 * face * head[2], -14 * head[2]) if e.get("stance") == "lie" else (0, 0)
         for m in e.get("marks", []):
-            marks.append(emanata(m, head[0], head[1], head[2], face))
+            marks.append(emanata(m, head[0] + mx, head[1] + my, head[2], face))
         if e.get("tag"):
             tags.append(text(fx, fy + 17, e["tag"].upper(), 11.5, "middle", "bold", spacing="1.2",
                              extra=f'stroke="{PAPER}" stroke-width="3.5" paint-order="stroke"'))
@@ -3073,7 +3062,7 @@ def render_share(comic):
         out.append(text(cx, y, r, 31, "middle", fill=MUTED, italic=True))
         y += 42
     out += [text(cx, 590, "the-way.lewy.au", 24, "middle", "bold", fill=RED), "</svg>"]
-    return "\n".join(out)
+    return with_statue("\n".join(out))
 
 
 def render(comic):
@@ -3135,7 +3124,7 @@ def render(comic):
         out.append(text(W / 2, h - 40 - 16 * (len(note_rows) - 1 - k), r, 12, "middle", fill=MUTED, italic=True))
     out.append(credit(h))
     out.append('</svg>')
-    return "\n".join(out)
+    return with_statue("\n".join(out))
 
 
 def cast_sheet():

@@ -18,7 +18,10 @@
 
 title = "When Love Grows Cold"
 subtitle = "The falling away and the remnant, in one minute"
-layout = [[280, 1], [320, 2, 3], [300, 3, 2]]
+layout = [[305, 1], [370, 2, 3], [375, 3, 2]]
+phone = true
+share = { panel = 3 }
+phone_layout = [[410, 1], [340, 1], [470, 1], [375, 1], [375, 1]]
 point = "Jesus told you beforehand that love would grow cold. God still keeps a people for Himself, and Jesus goes ahead of those who stumble. Grieve a friend's cooling faith with hope, and go after them (Romans 11:5; Matthew 26:32)."
 
 [[panel]]
@@ -36,8 +39,21 @@ cast = [
   { who = "jesus", x = 0.78, face = "left", stance = "sit", pose = "open" },
 ]
 say = [
-  { by = "jesus", text = "And because lawlessness will be increased, the love of many will *grow cold*.", source = "esv", at = [0.62, 0.30], w = 250 },
-  { by = "jesus", text = "But the one who *endures* to the end will be saved.", source = "esv", at = [0.86, 0.10], w = 150 },
+  { by = "jesus", text = "And because lawlessness will be increased, the love of many will *grow cold*.", source = "esv", at = [0.43, 0.27], w = 285 },
+  { by = "jesus", text = "But the one who *endures* to the end will be saved.", source = "esv", at = [0.82, 0.10], w = 180 },
+]
+[panel.phone]
+caption_w = 300
+cast = [
+  { x = 0.11, s = 0.58 },
+  { x = 0.22, s = 0.58 },
+  { x = 0.33, s = 0.58 },
+  { x = 0.44, s = 0.58 },
+  { x = 0.82, s = 0.8 },
+]
+say = [
+  { at = [0.58, 0.24], w = 270 },
+  { at = [0.36, 0.44], w = 210 },
 ]
 
 [[panel]]
@@ -60,7 +76,7 @@ say = [
 ref = "1 Kings 19:18"
 scene = "vista"
 sky = "dawn"
-horizon = 0.40
+horizon = 0.43
 caption = "God's answer."
 caption_w = 140
 aside = "Drawn: a few dozen of the seven thousand."
@@ -75,7 +91,11 @@ cast = [
   { who = "elijah", x = 0.10, face = "right", s = 1.5, dy = 0.10, look = "silhouette" },
 ]
 say = [
-  { from = [0.62, -0.1], by = "the LORD", name = "The LORD", style = "voice", text = "Yet I will leave *seven thousand* in Israel, all the knees that have not bowed to Baal.", source = "esv", at = [0.66, 0.05], w = 230 },
+  { from = [0.62, -0.1], by = "the LORD", name = "The LORD", style = "voice", text = "Yet I will leave *seven thousand* in Israel, all the knees that have not bowed to Baal.", source = "esv", at = [0.74, 0.085], w = 185 },
+]
+[panel.phone]
+say = [
+  { at = [0.62, 0.225], w = 240, from = [0.80, -0.1] },
 ]
 
 [[panel]]
@@ -86,13 +106,13 @@ caption = "Two days later, after the Passover meal."
 caption_w = 200
 shows = "Night on the Mount of Olives: Jesus speaks to Peter and the disciples"
 cast = [
-  { who = "disciple", id = "others", x = 0.06, x2 = 0.15, n = 2, face = "right", pose = "stand", s = 0.9 },
-  { who = "peter", x = 0.25, face = "right", pose = "heart", tag = "Peter" },
-  { who = "jesus", x = 0.86, face = "left", pose = "open" },
+  { who = "disciple", id = "others", x = 0.06, x2 = 0.15, n = 2, face = "right", pose = "stand", s = 0.68 },
+  { who = "peter", x = 0.25, face = "right", pose = "heart", tag = "Peter", s = 0.75 },
+  { who = "jesus", x = 0.87, face = "left", pose = "open", s = 0.75 },
 ]
 say = [
-  { by = "jesus", text = "You will all *fall away* because of me this night.", source = "esv", at = [0.42, 0.22], w = 220 },
-  { by = "jesus", text = "But after I am raised up, I will *go before you* to Galilee.", source = "esv", at = [0.57, 0.56], w = 200 },
+  { by = "jesus", text = "You will all *fall away* because of me this night.", source = "esv", at = [0.55, 0.17], w = 250 },
+  { by = "jesus", text = "But after I am raised up, I will *go before you* to Galilee.", source = "esv", at = [0.41, 0.335], w = 220 },
 ]
 
 [[panel]]
@@ -105,10 +125,10 @@ caption = "In Galilee. Some doubt. Jesus comes to them."
 caption_w = 200
 shows = "On a Galilean hillside the risen Jesus speaks to His disciples; three worship with hands raised, one stands apart with a question mark over his head"
 cast = [
-  { who = "jesus", x = 0.12, face = "right", pose = "open" },
-  { who = "disciple", id = "eleven", x = 0.46, x2 = 0.70, n = 3, face = "left", pose = ["praise", "fold", "praise"] },
-  { who = "disciple", id = "doubter", name = "a doubting disciple", x = 0.91, face = "left", pose = "stand", marks = ["question"], tone = 2 },
+  { who = "jesus", x = 0.15, face = "right", pose = "open", s = 0.76 },
+  { who = "disciple", id = "eleven", x = 0.46, x2 = 0.70, n = 3, face = "left", pose = ["praise", "fold", "praise"], s = 0.72 },
+  { who = "disciple", id = "doubter", name = "a doubting disciple", x = 0.91, face = "left", pose = "stand", marks = ["question"], tone = 2, s = 0.72 },
 ]
 say = [
-  { by = "jesus", text = "I am with you *always*, to the end of the age.", source = "esv", at = [0.54, 0.20], w = 170 },
+  { by = "jesus", text = "I am with you *always*, to the end of the age.", source = "esv", at = [0.5, 0.17], w = 230 },
 ]

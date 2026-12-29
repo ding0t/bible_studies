@@ -15,8 +15,8 @@ Its units are 120 wide and 320 tall, and DanielKingdoms.jsx rules a line from ea
 (PART_Y): head to 60, chest and arms to 122, middle and thighs to 205, legs to 270, feet to 300.
 From the text: the metals, the ten toes, iron and clay in pieces that do not blend (Daniel 2:43), and a
 stern face for "its appearance was frightening". The kilt, the cap of hair and the pose are the
-drawing's own; no crown or emblem is given, so none is drawn. The comic keeps the flat statue_body() in
-lib/comic.py, which suits its cast.
+drawing's own; no crown or emblem is given, so none is drawn. The comic on Daniel 2 draws the
+same figure (prop_statue in lib/comic.py), so rebuild it too: python3 utils/build_comics.py.
 """
 
 from pathlib import Path
