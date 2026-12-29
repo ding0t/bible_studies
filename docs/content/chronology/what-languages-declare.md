@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Genesis 11:1-9"
 bible_references: ["Genesis 2:19", "Genesis 5:1", "Genesis 9:1", "Genesis 10:1-32", "Genesis 10:5", "Genesis 10:10", "Genesis 10:20", "Genesis 10:22", "Genesis 10:25", "Genesis 10:31-32", "Genesis 11:1-9", "Genesis 12:2-3", "Deuteronomy 32:8", "Isaiah 19:18", "Zephaniah 3:8-10", "Acts 2:1-11", "Acts 17:26-27", "Acts 19:32", "Acts 21:27-31", "Galatians 3:8", "Galatians 3:16", "Revelation 5:9", "Revelation 7:9"]
 date_created: 2026-10-20
-date_modified: 2026-11-04
+date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -155,7 +155,7 @@ God says "let us confound," συγχέωμεν (*synchéōmen*, G4797), and the 
 
 Three things in the text matter for what follows. God acts **at a stroke**: one decision, one
 descent, one result (Genesis 11:7-8). He acts on **speech itself**, so the people "may not understand
-one another" (Genesis 11:7, ESV). And the result is a **scattering over all the earth**, which Moses
+one another's speech" (Genesis 11:7, ESV). And the result is a **scattering over all the earth**, which Moses
 later sets in God's sovereign plan: "when he divided mankind, he fixed the borders of the peoples"
 (Deuteronomy 32:8, ESV). Paul tells the Athenians why: God "made from one man every nation of mankind
 … that they should seek God" (Acts 17:26-27, ESV).

@@ -8,7 +8,7 @@ llms: false
 search:
   exclude: true
 date_created: 2026-11-24
-date_modified: 2026-11-24
+date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -36,7 +36,7 @@ corrected before or after publishing.
 
 <div class="spot-answer">
 <p><span class="spot-s">The next day the crowd crossed to Capernaum looking for Jesus (John 6:24-25).</span>
-<span class="spot-s">He told them they were seeking Him because they "ate their fill of the loaves" (John 6:26, ESV).</span>
+<span class="spot-s">He told them why they were seeking Him: "because you ate your fill of the loaves" (John 6:26, ESV).</span>
 <span class="spot-s" data-wrong>They answered, "Lord, give us this bread always" (John 6:34, ESV).</span>
 <span class="spot-s">Jesus replied, "I am the bread of life" (John 6:35, ESV).</span></p>
 </div>

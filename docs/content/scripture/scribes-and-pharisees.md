@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Mark 2:16"
 bible_references: ["Mark 2:16", "Luke 5:30", "Acts 23:6-9", "Acts 19:35", "1 Corinthians 1:20", "Ezra 7:6-11", "Acts 5:17", "Acts 15:5", "Acts 26:5", "Philippians 3:5", "Matthew 5:20", "Matthew 23:1-36", "Luke 11:42-52", "Mark 12:38", "Mark 1:22", "John 7:15", "Matthew 13:52", "Matthew 23:34", "Mark 7:3", "Nehemiah 8:8", "Luke 11:53", "Acts 22:3"]
 date_created: 2026-10-01
-date_modified: 2026-10-31
+date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -35,7 +35,7 @@ makes scribes of His own disciples and sends them out.
   difference at once (Mark 1:22; John 7:15).
 - **Jesus asks for more than the best-trained teachers had.** He named the most learned men and the
   strictest school in Israel as the standard His disciples must exceed (Matthew 5:20).
-- **Jesus trains scribes.** A disciple taught by Him becomes "a scribe who has been trained for the
+- **Jesus trains scribes.** A disciple taught by Him becomes a "scribe who has been trained for the
   kingdom of heaven" (Matthew 13:52, ESV).
 - **Jesus sends them.** He speaks as the one who sends God's messengers, scribes among them
   (Matthew 23:34).

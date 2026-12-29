@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Matthew 24:45-25:46"
 bible_references: ["Matthew 24:3", "Matthew 24:45-51", "Matthew 25:1-46", "Matthew 9:15", "Matthew 10:40-42", "Matthew 12:48-50", "Matthew 13:10-17", "Matthew 13:34-35", "Matthew 15:15-16", "Matthew 18:23-35", "Matthew 20:1-16", "Psalm 78:2", "Isaiah 54:5", "Hosea 2:16", "Jeremiah 31:32", "Jeremiah 3:14", "Ezekiel 34:11-12", "Ezekiel 34:17-24", "Luke 12:35-48", "Luke 19:11-27", "John 3:29"]
 date_created: 2026-08-29
-date_modified: 2026-11-15
+date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -199,7 +199,7 @@ not just a building — this steward has real, delegated authority over other pe
 welfare, not a private task to complete unsupervised.
 
 The wicked servant's failure has a precise cause stated in the text: "that wicked servant says to
-himself, 'my master is delayed'" (Matthew 24:48, ESV) — the delay itself, not doubt about the master's
+himself, 'My master is delayed'" (Matthew 24:48, ESV) — the delay itself, not doubt about the master's
 return, produces the abuse that follows: beating his fellow servants, eating and drinking with
 drunkards (Matthew 24:49). The parable doesn't picture a servant who stops believing his master is coming
 back; it pictures one who correctly predicts a delay and uses the delay as license. The reward for

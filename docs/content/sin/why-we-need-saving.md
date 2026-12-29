@@ -8,7 +8,7 @@ draft: false
 primary_passage: "Romans 3:9-23"
 bible_references: ["Genesis 1:31", "Genesis 2:9", "Genesis 2:16-17", "Genesis 3:1-24", "Genesis 4:7", "Genesis 4:13", "Deuteronomy 6:24", "Deuteronomy 10:12-13", "Deuteronomy 30:15-20", "Psalm 119:68", "Psalm 84:11", "Isaiah 30:21", "Isaiah 5:20", "Hebrews 3:13", "Romans 7:11-13", "2 Corinthians 11:3", "Judges 20:16", "Lamentations 3:9", "2 Kings 8:20", "1 Kings 12:19", "Exodus 34:6-7", "Psalm 32:1-5", "Psalm 51:1-5", "1 John 3:4", "Isaiah 53:6", "Proverbs 14:12", "Jeremiah 6:16", "Romans 1:21-23", "Romans 8:30", "Romans 5:12-19", "Ephesians 2:1-5", "Isaiah 59:1-2", "Isaiah 59:16-20", "Romans 6:16-23", "Luke 3:14", "Romans 3:20", "Romans 5:6-8", "Luke 19:10", "John 10:10-11", "Acts 8:32-35", "Psalm 8:5", "Romans 1:18", "Romans 2:21-24", "1 Corinthians 15:22", "Exodus 20:17", "Joshua 7:21", "Romans 4:6-8"]
 date_created: 2026-10-23
-date_modified: 2026-11-16
+date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -392,7 +392,7 @@ crush the serpent (Genesis 3:15), and "the LORD God made for Adam and for his wi
 and clothed them" (Genesis 3:21, ESV). [They Were Given White Robes](../last-things/they-were-given-white-robes.md)
 follows that clothing through Scripture. The sheep of Isaiah 53:6 went astray, and the LORD laid
 their *avon*, their crookedness and its penalty, on His Servant. The New Testament names Him: Philip
-began from Isaiah 53 "and told him the good news about Jesus" (Acts 8:35, ESV). Jesus Himself said,
+began from Isaiah 53, and "he told him the good news about Jesus" (Acts 8:35, ESV). Jesus Himself said,
 "The thief comes only to steal and kill and destroy. I came that they may have life and have it
 abundantly" (John 10:10, ESV).
 
