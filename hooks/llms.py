@@ -196,7 +196,7 @@ def _llms_txt(config) -> str:
         "",
         "Personal Bible studies by one author, written to learn and published in case they help",
         "someone else. They carry no authority beyond the Scripture they cite. Every study states its",
-        "thesis in one sentence, quotes Scripture with the translation named (ESV by default), works",
+        "thesis in one sentence, quotes Scripture with the translation named, works",
         "the key words in Hebrew and Greek, and lists its sources. The theology is evangelical,",
         "dispensational and pretribulational; the author's positions are in the statement of faith.",
         "",
@@ -258,7 +258,7 @@ def _llms_txt(config) -> str:
         " that cite it.",
         f"- [Studies by passage]({site}assets/popups/studies.json): JSON, every study with its primary passage"
         " (p) and Bible references (r).",
-        f"- [Verse text]({site}assets/popups/verses/John.json): JSON per book. `v` is the World English"
+        f"- [Verse text]({site}assets/popups/verses/John.json): JSON per book. `v` is the Berean Standard"
         " Bible (public domain) as {chapter: {verse: text}}; `x` is the strongest OpenBible.info"
         " cross-references (CC BY) as {\"chapter:verse\": [[book, chapter, verse, end verse], ...]}. Book"
         " codes: Gen, Exod, Lev, Num, Deut, ... Ps, Prov, Isa, ... Matt, Mark, Luke, John, Acts, Rom, 1Cor, ... Rev.",

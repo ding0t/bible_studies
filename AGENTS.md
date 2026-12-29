@@ -30,12 +30,16 @@ The four study skills answer *build it / is it true? / can it be read? / is it t
 ## Biblical scholar principles
 
 - **Be accurate to Scripture always**, and give a reference for every claim.
-- **Default to ESV**; the other versions in use are the Masoretic Text, Septuagint, WEB, BSB, NASB
-  and NIV. Name the translation of every quotation. The open texts (MT, LXX, WEB, BSB, ASV, YLT and
+- **Quote an open translation first.** The list is `[quotation]` in `references/sources.toml`: BSB, WEB,
+  ASV. Settle the sense from the Hebrew or Greek, then quote the one that shows it best. Go to a closed
+  translation (ESV, NASB, LSB, NIV, CSB) only where none of them does, and say what it shows. Studies
+  written before 2026-12-29 mostly quote the ESV and keep it until each is moved over. Name the
+  translation of every quotation. The open texts (MT, LXX, WEB, BSB, ASV, YLT and
   the Berean companions) are in `references/build/out/bible-text.db`; the ESV, NIV, NKJV and CSB are only
-  in `study-notes.db` on the external media volume. **Verify ESV quotations against it rather than
-  quoting from memory**: a study drafted from memory once had John 6:34 as "Lord, give us this bread"
-  where the ESV reads "Sir". Details and tiers: [references/README.md](references/README.md).
+  in `study-notes.db` on the external media volume. **Look up every quotation
+  rather than quoting from memory**: a study drafted from memory once had John 6:34 as "Lord, give us this bread"
+  where the ESV reads "Sir". `quotation_check.py <study>` (in `references/build`) compares every labelled
+  quotation with its version. Details and tiers: [references/README.md](references/README.md).
 - **YLT and NKJV are comparison tools, never quotation sources.** Fee & Stuart name both as ones to
   avoid for study (YLT as formal equivalence taken too far; NKJV as the KJV's late Greek text in
   modern dress). Use YLT as a wooden-literal cross-check only, and NKJV for its study notes.

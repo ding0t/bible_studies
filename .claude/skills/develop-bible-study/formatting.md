@@ -8,10 +8,11 @@ rest is on the writer.
 
 Give the translation for every quotation (AGENTS.md), per quote, not once for the study. When a
 lookup tool returns text, check which `work_id` it came from before dropping it into prose rather
-than assuming ESV because ESV is the default. **Quoting WEB, ASV or another named translation is a
-legitimate choice** where it preserves something the ESV's smoother rendering loses. The failure is
-doing it *silently*, so a paragraph reads as continuing the ESV when it has drifted word for word to
-another version. Label every non-ESV quote in place (`(Genesis 8:20, WEB)`), not only in References.
+than assuming it. **Start from the open translations** (`[quotation]` in `references/sources.toml`: BSB,
+WEB, ASV) and quote the one that best shows the sense the Hebrew or Greek has already settled. Where none
+does, quote a closed one and say what it shows. Changing version is a legitimate choice; the failure is
+doing it *silently*, so a paragraph reads as continuing one version when it has drifted word for word to
+another. Label every quote in place (`(Genesis 8:20, WEB)`), not only in References.
 A review-bible-study pass caught exactly this drift across a whole section of an earlier study.
 
 ## Scripture quote block

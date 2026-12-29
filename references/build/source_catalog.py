@@ -127,6 +127,11 @@ def reading_translation() -> dict:
     return dict(catalog()["reading_translation"])
 
 
+def quotation_translations() -> list[str]:
+    """The open translations a study quotes from, in the order to try them."""
+    return list(catalog()["quotation"]["open"])
+
+
 def source_trees() -> dict[str, dict]:
     """The open-data/ and restricted-data/ trees. The directory a source sits in IS the licence
     audit boundary -- this describes it, it does not replace it."""

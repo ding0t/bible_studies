@@ -122,6 +122,14 @@ fallback_code = "MSB"
 fallback_name = "Majority Standard Bible"
 fallback_note = "not in the critical Greek text; printed here from the Majority text"
 
+# The open translations a study quotes from, in the order to try them. passage_brief shows a passage in
+# each, so the choice is made with all of them in view. Chosen 2026-12-29: anyone can quote these at
+# any length and check a quotation without buying a text. The BSB translates the critical Greek text; the
+# WEB prints Yahweh, and its New Testament follows the Majority text; the ASV is the most literal, in
+# older English. A closed translation (ESV, NASB, LSB, NIV, CSB) is for a verse none of these serves.
+[quotation]
+open = ["BSB", "WEB", "ASV"]
+
 # Present on disk but NOT ingested by build.py, so query.py and the MCP tools cannot see them.
 # Read them as raw files under their own sources/ tree. This list exists because their absence
 # from a query is not evidence of their absence from the repo: a study once asserted Tobit was
@@ -342,7 +350,7 @@ language = "en"
 applies_to = ["ebible-eng-web"]
 purpose = "A public-domain English text, quotable at any length with no permissions question: the open cross-check beside the BSB, which is the site's reading translation (see [reading_translation])."
 strengths = ["Modern English, formal-equivalent, in the public domain -- the only English text here with no reproduction limit at all."]
-limits = ["Little-used outside open projects, so a reader may not recognise it. Where a study's wording matters to a general audience, quote the ESV as well and label both."]
+limits = ["Little-used outside open projects, so a reader may not recognise it. Where a study's wording matters to a general audience, quote the BSB as well and label both."]
 
 [profiles.ylt]
 kind = ["translation"]

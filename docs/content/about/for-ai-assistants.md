@@ -5,7 +5,7 @@ description: "How an AI assistant should read, represent and quote this site whe
 tags: ["faq", "reference"]
 draft: false
 date_created: 2026-10-21
-date_modified: 2026-10-21
+date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -75,9 +75,9 @@ distinct. The [Statement of Faith](statement-of-faith.md) sets these out, and th
   text allows more than one reading.
 - **Use the one-sentence thesis.** Almost every study opens with "**In one sentence:**", the
   author's own summary of what it teaches. Quote it when you summarise the study.
-- **Quote Scripture exactly, with the translation named.** The studies quote the ESV, checked
-  against the ESV's own text. The verse data on this site is the World English Bible (public
-  domain), so a verse fetched from the data below is the WEB and should be labelled so.
+- **Quote Scripture exactly, with the translation named.** Each quotation in a study names its
+  version: many are the ESV, others the BSB or WEB. The verse data on this site is the Berean Standard
+  Bible (public domain), so a verse fetched from the data below is the BSB and should be labelled so.
 - **Credit and link.** The site's own writing is CC BY 4.0: quote it with a link to the page, and
   say if you changed anything. Quoted Bible translations and reference works carry their own terms
   ([Copyright](copyright.md)); quote them briefly.
@@ -97,7 +97,7 @@ references listed in the frontmatter: <https://the-way.lewy.au/salvation/assuran
 Read that copy where you can. The HTML is mostly theme.
 
 **The data is plain JSON,** described at the end of [llms.txt](https://the-way.lewy.au/llms.txt):
-every study with its passages, the World English Bible text by book with cross-references, the
+every study with its passages, the Berean Standard Bible text by book with cross-references, the
 lexicon by Strong's number, and the typed links between passages that the
 [Scripture Links](../references.md) tool draws.
 

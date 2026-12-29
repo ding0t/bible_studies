@@ -6,7 +6,7 @@ tags: ["translations", "versions", "lang/hebrew", "lang/greek", "septuagint", "m
 questions: ["Which Bible translation should I use?", "Why not use the KJV for study?"]
 draft: false
 date_created: 2025-06-07
-date_modified: 2026-12-20
+date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -55,14 +55,17 @@ because the license doesn't allow us to store the text locally.
 
 ## Translation philosophy
 
-Our default is the **ESV** for prose quotation. We cross-check it against **NASB**, **NIV**, and
-**NLT**, for how differently-weighted translation philosophies render a disputed or ambiguous verse.
+A new study quotes an open translation first: the **BSB**, the **WEB** or the **ASV**, whichever best shows
+what the Hebrew or Greek says. Anyone can quote these at any length and check the words for themselves. Where
+none of the three shows it, we quote a closed translation such as the **ESV** and say so. Studies written before
+December 2026 mostly quote the ESV, and each keeps it until it is moved over.
+
+We cross-check against **ESV**, **NASB**, **NIV**, and **NLT**, for how differently-weighted translation philosophies render a disputed or ambiguous verse.
 Against the **LSB** where the divine name is at stake, since it prints Yahweh where the others print
-LORD. And against **BSB**, **WEB**, **ASV**, and **YLT** when we need a text we can actually store,
-search, and quote in full without a permissions ceiling. That makes the **BSB** the translation
+LORD. And against **YLT** for a word-for-word rendering. The **BSB** is the translation
 readers see most: it is the verse text in every pop-up on the site and on every group sheet, and
 the one a study quotes when a passage has to be reproduced at length. It took that place from the
-WEB in October 2026 because it translates the same Greek text as the ESV the studies quote; the
+WEB in October 2026 because it translates the same Greek text as the ESV; the
 WEB's New Testament translates the Majority text and prints verses such as Matthew 17:21 that
 those studies treat as later additions. The Masoretic Text and Septuagint anchor original-
 language word studies. The Greek New Testament entries below anchor NT word studies and textual-
@@ -399,7 +402,7 @@ explained by the Septuagint alone with no scroll required.
 
 ## Why the "main" translations aren't in `bible-text.db`
 
-ESV, NASB, NIV, and NLT, the four translations we quote most in prose, are missing from `bible-text.db`, the ✅ database. They're commercially copyrighted, and Crossway/Lockman/Biblica/Tyndale's permissions policies allow generous quotation (a study citing a verse or a short passage with attribution is the intended use) but not bulk redistribution into a database anyone could dump wholesale. The BSB, WEB, ASV and YLT exist in our own database so we always have a fully open text for concordance searches, cross-reference generation, or any use that would otherwise require copying a commercial text at scale. The **BSB** is also the site's reading translation, set under `[reading_translation]` in `references/sources.toml`: the verse text of every pop-up and group sheet, and the one a study quotes when a passage has to be reproduced at length.
+ESV, NASB, NIV, and NLT, four translations we quote or compare in prose, are missing from `bible-text.db`, the ✅ database. They're commercially copyrighted, and Crossway/Lockman/Biblica/Tyndale's permissions policies allow generous quotation (a study citing a verse or a short passage with attribution is the intended use) but not bulk redistribution into a database anyone could dump wholesale. The BSB, WEB, ASV and YLT exist in our own database so we always have a fully open text for concordance searches, cross-reference generation, or any use that would otherwise require copying a commercial text at scale. The **BSB** is also the site's reading translation, set under `[reading_translation]` in `references/sources.toml`: the verse text of every pop-up and group sheet, and the one a study quotes when a passage has to be reproduced at length.
 
 All four get the same narrower exception, marked 🔒 above rather than ❌. Each one's verse text is a
 byproduct of a commercial study Bible loaded into `study-notes.db`, or for NASB a standalone

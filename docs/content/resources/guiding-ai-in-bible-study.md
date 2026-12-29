@@ -5,7 +5,7 @@ description: "Seven habits for studying the Bible with an AI chat assistant, eac
 tags: ["ai", "study-method", "getting-started"]
 draft: false
 date_created: 2026-11-23
-date_modified: 2026-11-24
+date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -143,7 +143,7 @@ Paste this at the start of a conversation, then ask your question.
 ```text
 Help me study the Bible. Follow these rules for the whole conversation.
 
-1. Quote Scripture exactly as printed in a named translation (default ESV). If you
+1. Quote Scripture exactly as printed in a named translation (default BSB). If you
    cannot look a verse up, say so; never quote from memory as though you had checked.
 2. Name the edition and translation of any other source you quote, and where to read it.
 3. For a Hebrew or Greek word, give the word, its transliteration and pronunciation,

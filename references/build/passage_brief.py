@@ -59,8 +59,7 @@ import source_catalog
 import study_notes_query
 import twot_lookup
 
-# The site's reading translation: public domain, safe to quote at length.
-DEFAULT_TRANSLATIONS = [source_catalog.reading_translation()["code"]]
+DEFAULT_TRANSLATIONS = source_catalog.quotation_translations()
 DEFAULT_STUDY_WORKS = ["esv-study-bible"]  # the quotation-verification path
 MAX_DETAIL_VERSES = 12
 MAX_TWOT_LOOKUPS = 25

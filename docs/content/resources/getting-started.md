@@ -282,7 +282,7 @@ hand.
 
 | Source | What it adds | What replaces it at Level 1 or 2 |
 |---|---|---|
-| **ESV, NIV, NKJV, CSB, NASB text** | The default English quotation text for the site, and the means to check an ESV quotation instead of trusting recall | The WEB, ASV, KJV and BSB, all open and quotable in full. Use your own licensed ESV (a print Bible or your Bible app) to check a quotation by hand |
+| **ESV, NIV, NKJV, CSB, NASB text** | The text most studies written before December 2026 quote, a second choice where no open translation shows the sense, and the means to check those quotations | The WEB, ASV, KJV and BSB, all open and quotable in full. Use your own licensed ESV (a print Bible or your Bible app) to check a quotation by hand |
 | **Translators' footnotes** (about 22,000, two-thirds from the LSB) | The committee's own record of a decision: "Or X", "Lit Y", "Some mss omit Z" | The Hebrew and Greek themselves, `bible_parallel` across 29 versions, and `bible_variants` for manuscript differences, backed by the Dead Sea Scrolls, Byzantine, Textus Receptus and Septuagint |
 | **Study notes** (about 54,000) | Editors' commentary and cultural background | The ancient witnesses the repository holds: the church fathers (ANF and NPNF, public domain), Sefaria's Mishnah and Talmud, and Swete's Septuagint |
 | **NA28 Greek** | A critical Greek text | SBLGNT and UGNT, both open, plus the Tischendorf and Byzantine texts |
@@ -314,9 +314,9 @@ answer through the Hebrew, a concordance and a parallel view, in more steps.
 
 Make these edits once, so the agent stops looking for a database you do not have.
 
-1. **Change the default translation.** In `AGENTS.md`, replace "Default to ESV" and the paragraph about ESV, NIV,
-   NKJV and CSB living in `study-notes.db` with the rule below. Quote the WEB unless you have a reason to name
-   another version, and label every quotation with its translation.
+1. **Keep to the open translations.** `AGENTS.md` already says to quote the BSB, WEB or ASV first. Remove its
+   sentences about going to a closed translation and about `study-notes.db`, and quote only from those three. The list is
+   `[quotation]` in `references/sources.toml`, if you want a different one.
 2. **Tell the agent the second database is absent.** The tools return `available: false` with a remedy when
    `study-notes.db` is missing, and the standing rule is that an unreachable source is a stop sign, not a prompt to
    improvise. Without a line telling it the absence is deliberate, a session can stall at the first `study_*` call.
@@ -324,18 +324,18 @@ Make these edits once, so the agent stops looking for a database you do not have
    footnotes as a matter of course, and the review skill verifies ESV quotations there. Tell the agent to treat
    those steps as not applicable and to use `bible_parallel` and `bible_variants` for the same purpose.
 4. **Expect small gaps.** The printable memory-verse cards take their ESV column from `study-notes.db`
-   (`export_memory_verses.py`), so build them from the WEB. `verify_claims.py --evidence` reports an entry whose
+   (`export_memory_verses.py`), so build them from the BSB. `verify_claims.py --evidence` reports an entry whose
    source is unreachable as unverified, not failed, which is the correct behaviour.
 
 Paste this into the agent to make all four changes at once:
 
 ```text
-I do not have study-notes.db and I am not going to build it. Update AGENTS.md so that: (1) the default
-quotation translation is the WEB, with the ASV and KJV for comparison, and every quotation names its
+I do not have study-notes.db and I am not going to build it. Update AGENTS.md so that: (1) quotations
+come only from the open translations (BSB, WEB, ASV), and every quotation names its
 translation; (2) study-notes.db and the study_* tools are noted as deliberately absent, so a missing source
 is expected and not an error to stop on; (3) the develop-bible-study and review-bible-study skills skip their
 study-notes and footnote steps and use bible_parallel and bible_variants instead; (4) memory-verse cards use
-the WEB. Show me the diff before you apply it, and do not weaken any rule about verifying quotations.
+the BSB. Show me the diff before you apply it, and do not weaken any rule about verifying quotations.
 ```
 
 ### If you do want the ESV

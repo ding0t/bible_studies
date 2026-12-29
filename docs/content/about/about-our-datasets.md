@@ -61,7 +61,8 @@ KJV is in the open tier.
 numbers, Louw-Nida and SDBH semantic domains, clause-level syntax and coreference, cross-references,
 and 33 English versions are all open. The BSB is the default English text in the data and the
 pop-ups, the ASV and KJV are there for comparison, and Young's Literal is a word-for-word
-cross-check that a study never quotes as a verse's meaning. Studies themselves quote the ESV. [Bible Translations & Source
+cross-check that a study never quotes as a verse's meaning. New studies quote
+an open translation first; those written before December 2026 mostly quote the ESV. [Bible Translations & Source
 Texts](../scripture/translations.md) carries a per-edition table for every English translation,
 Hebrew witness and Greek New Testament here.
 
@@ -128,7 +129,7 @@ It would matter only if this site published a dataset built from them.
 
 ### What each of the six does here
 
-They are working instruments, and no study quotes from them; studies quote the ESV by default. Each
+They are working instruments, and no study quotes from them. Each
 answers a question nothing else here can:
 
 | Source | What it answers | Where it shows up |
