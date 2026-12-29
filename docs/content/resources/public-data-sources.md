@@ -119,7 +119,7 @@ checked inside it before it was kept.
 
 ## eBible.org (not GitHub — fetched at build time, not forked)
 
-[eBible.org](https://ebible.org/find/) is a plain file host rather than a code repository, so its texts are fetched directly and pinned to a recorded version. It is where several of the public-domain translations behind this site come from.
+[eBible.org](https://ebible.org/find/) is a plain file host rather than a code repository, so there is nothing to fork. The build reads exact copies of its texts from [bible-source-files](https://github.com/ding0t/bible-source-files), which also keeps the Berean texts, the UBS dictionaries, Brown-Driver-Briggs, STEP's lists, the place locations and the open Sefaria texts. It is where several of the public-domain translations behind this site come from.
 
 | eBible.org id | What it is | License | Notes |
 |---|---|---|---|

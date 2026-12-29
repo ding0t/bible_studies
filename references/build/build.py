@@ -16,8 +16,6 @@ import sqlite3
 import subprocess
 import sys
 import unicodedata
-import urllib.error
-import urllib.request
 import zipfile
 from datetime import date, timezone
 from pathlib import Path
@@ -31,6 +29,7 @@ import brown_driver_briggs
 import phrase
 import quotations
 import source_catalog
+import source_files
 import versification
 from versification import scheme_for_work
 
@@ -40,7 +39,7 @@ RESTRICTED_DATA = REPO_ROOT / "references" / "restricted-data"
 BUILD_DIR = Path(__file__).resolve().parent
 OUT_DIR = BUILD_DIR / "out"
 DB_PATH = OUT_DIR / "bible-text.db"
-CACHE_DIR = BUILD_DIR / "cache"
+CACHE_DIR = source_files.CACHE_DIR
 TODAY = date.today().isoformat()
 
 # Licence string -> tier now lives in references/sources.toml alongside the tier definitions and
@@ -630,18 +629,12 @@ def _berean_file(name: str, url: str) -> tuple[Path, str]:
 
     Same reasoning as ingest_ebible: the Berean sites are file hosts, not git repos. BSB-publishing
     on GitHub re-cuts these files but drops the transliteration and parsing columns and has no BLB,
-    so the canonical downloads are taken instead. Nothing is pinned, so the hash goes into
-    source_commit -- two builds that disagree can at least tell they read different files.
+    so the canonical downloads are taken instead. The site gives them no version, so the hash goes
+    into source_commit.
     """
     import hashlib
 
-    path = CACHE_DIR / "berean" / name
-    if not path.exists():
-        path.parent.mkdir(parents=True, exist_ok=True)
-        request = urllib.request.Request(
-            url, headers={"User-Agent": "Mozilla/5.0 (compatible; bible_studies build script)"})
-        with urllib.request.urlopen(request) as response:
-            path.write_bytes(response.read())
+    path = source_files.fetch(f"berean/{name}", url)
     return path, "sha256:" + hashlib.sha256(path.read_bytes()).hexdigest()
 
 
@@ -788,12 +781,9 @@ def _usfm_plain(raw: str) -> str:
 def _berean_release_usfm(edition: str) -> Path:
     usfm_dir = CACHE_DIR / "berean" / f"{edition}_usfm_{BEREAN_RELEASE}"
     if not any(usfm_dir.glob("*.usfm")):
-        usfm_dir.mkdir(parents=True, exist_ok=True)
-        zip_path = usfm_dir / f"{edition}_usfm.zip"
         url = (f"https://github.com/BSB-publishing/bsb2usfm/releases/download/{BEREAN_RELEASE}/"
                f"{edition}_usfm.zip")
-        with urllib.request.urlopen(url) as response, open(zip_path, "wb") as f:
-            f.write(response.read())
+        zip_path = source_files.fetch(f"berean/{usfm_dir.name}/{edition}_usfm.zip", url)
         with zipfile.ZipFile(zip_path) as zf:
             zf.extractall(usfm_dir)
     return usfm_dir
@@ -1039,13 +1029,9 @@ _STEP_LIST_REF = re.compile(r"(?:([1-3]?[A-Z][a-z]+)\.)?(\d+)(?:[.:](\d+)[a-z]?)
 
 def fetch_step_app(name: str):
     """One JSON file from STEP's web app at the pinned commit, by its path under html/json/."""
-    path = CACHE_DIR / "step-app" / STEP_APP_COMMIT[:12] / f"{name}.json"
-    if not path.exists():
-        path.parent.mkdir(parents=True, exist_ok=True)
-        url = (f"https://raw.githubusercontent.com/STEPBible/step/{STEP_APP_COMMIT}/"
-               f"step-web/src/main/webapp/html/json/{name}.json")
-        with urllib.request.urlopen(url) as response:
-            path.write_bytes(response.read())
+    path = source_files.fetch(f"step-app/{STEP_APP_COMMIT[:12]}/{name}.json",
+                              f"https://raw.githubusercontent.com/STEPBible/step/{STEP_APP_COMMIT}/"
+                              f"step-web/src/main/webapp/html/json/{name}.json")
     return json.loads(path.read_text(encoding="utf-8"))
 
 
@@ -1189,14 +1175,8 @@ def ingest_openbible_geocoding(conn: sqlite3.Connection) -> None:
     should state. A place's TIPNR name_id comes from OpenBible's own linked_data.
     """
     base = f"https://raw.githubusercontent.com/openbibleinfo/Bible-Geocoding-Data/{GEOCODING_COMMIT}/data"
-    paths = {}
-    for name in ("ancient", "modern"):
-        path = CACHE_DIR / "openbible-geocoding" / f"{name}.jsonl"
-        if not path.exists():
-            path.parent.mkdir(parents=True, exist_ok=True)
-            with urllib.request.urlopen(f"{base}/{name}.jsonl") as response:
-                path.write_bytes(response.read())
-        paths[name] = path
+    paths = {name: source_files.fetch(f"openbible-geocoding/{name}.jsonl", f"{base}/{name}.jsonl")
+             for name in ("ancient", "modern")}
     conn.execute(
         "INSERT INTO works (work_id, translation_code, title, language, source_id, source_repo_url, "
         "source_commit, ingested_at, license, license_tier, attribution) VALUES (?,?,?,?,?,?,?,?,?,?,?)",
@@ -1745,10 +1725,8 @@ def ingest_ebible(
     """Fetches a USFM translation from eBible.org into a gitignored build cache and ingests it.
 
     eBible.org is a plain file host, not a git repo -- there's nothing to fork/submodule the way
-    every other source in this file works. Rather than vendoring raw USFM into this repo (one
-    translation per source would sprawl fast -- WEB today, several Greek/Hebrew texts are candidates
-    next), the zip is fetched on demand into CACHE_DIR and re-ingested on every build. Re-run this
-    function (or just build.py) to pick up any upstream edition update; nothing here is pinned.
+    every other source in this file works. source_files holds our copy of each zip, so every build
+    reads the same edition. For a newer one, replace the zip in the bible-source-files repository.
     """
     from BibleOrgSys import BibleOrgSysGlobals
     from BibleOrgSys.Formats.USFMBible import USFMBible
@@ -1758,14 +1736,8 @@ def ingest_ebible(
 
     usfm_dir = CACHE_DIR / ebible_id
     if not any(usfm_dir.glob("*.usfm")):
-        usfm_dir.mkdir(parents=True, exist_ok=True)
-        zip_path = usfm_dir / f"{ebible_id}_usfm.zip"
-        request = urllib.request.Request(
-            f"https://eBible.org/Scriptures/{ebible_id}_usfm.zip",
-            headers={"User-Agent": "Mozilla/5.0 (compatible; bible_studies build script)"},
-        )
-        with urllib.request.urlopen(request) as response, open(zip_path, "wb") as f:
-            f.write(response.read())
+        zip_path = source_files.fetch(f"{ebible_id}/{ebible_id}_usfm.zip",
+                                      f"https://eBible.org/Scriptures/{ebible_id}_usfm.zip")
         with zipfile.ZipFile(zip_path) as zf:
             zf.extractall(usfm_dir)
         # This edition tags words with USFM 3.0 word-level attributes (\w word|strong="G1234"\w*),
@@ -1797,9 +1769,8 @@ def ingest_ebible(
         (work_id, translation_code, title, language, "ebible.org",
          f"https://ebible.org/find/show.php?id={ebible_id}", edition_date, TODAY,
          license_str, license_tier, "eBible.org",
-         f"Not a submodule -- fetched from https://eBible.org/Scriptures/{ebible_id}_usfm.zip into "
-         "references/build/cache/ (gitignored) and re-ingested on every build, not pinned to a "
-         "specific upstream git revision (eBible.org isn't git-hosted). source_commit above holds the "
+         f"First downloaded from https://eBible.org/Scriptures/{ebible_id}_usfm.zip; the build reads "
+         "the copy kept in references/open-data/bible-source-files. source_commit above holds the "
          "USFM edition date self-reported in the \\id line, the closest thing to a version marker this "
          "source has. Confirm license per-id before adding another eBible.org source -- not all listed "
          "translations are public domain. LXX/deuterocanonical editions may use different "
@@ -2038,6 +2009,9 @@ _TORAH = ("Gen", "Exod", "Lev", "Num", "Deut")
 _PROPHETS = ("Josh", "Judg", "1Sam", "2Sam", "1Kgs", "2Kgs", "Isa", "Jer", "Ezek", "Hos", "Joel",
              "Amos", "Obad", "Jonah", "Mic", "Nah", "Hab", "Zeph", "Hag", "Zech", "Mal")
 _WRITINGS = ("Ps", "Job", "Prov", "Song", "Ruth", "Lam", "Eccl", "Esth")
+_NO_OPEN_ENGLISH_TARGUM = (
+    "Josh", "Judg", "2Sam", "1Kgs", "2Kgs",  # the community translation states no licence
+    "Hos", "Joel", "Amos", "Mic", "Nah", "Hab", "Zeph", "Hag", "Song", "Ruth", "Lam")  # and has none of these
 _TG = "Tanakh/Targum"
 _ETHERIDGE_PJ = "The Targum of Jonathan ben Uzziel, trans. J. W. Etheridge, London, 1862"
 _SEFARIA_CC0 = "Sefaria Community Translation"
@@ -2049,7 +2023,7 @@ def _targum_files(work_id: str) -> list[tuple[str, str, str, str, str | None]]:
     One work per Targum, because they are not one text and they are not one date: Onkelos is the
     official Babylonian Targum of the Torah, Pseudo-Jonathan a later Palestinian one that names
     Muhammad's wife and daughter (Genesis 21:21), and the Targum of the Writings was made book by
-    book. A file the export lacks for a book is skipped when fetched, not invented.
+    book. Every file named here is in bible-source-files, so a build never waits on Sefaria.
     """
     if work_id == "targum-onkelos":
         # The export's other full edition, Torat Emet, was relabelled non-commercial in 2026.
@@ -2074,7 +2048,7 @@ def _targum_files(work_id: str) -> list[tuple[str, str, str, str, str | None]]:
         files = [("Isa", f"{_TG}/Targum Jonathan/Prophets", "Targum Jonathan on Isaiah", "English",
                   "London Chaldee Paraphrase, 1871")]
         return files + [(b, f"{_TG}/Targum Jonathan/Prophets", f"Targum Jonathan on {_SEFARIA_BOOKS[b]}",
-                         "English", _SEFARIA_CC0) for b in _PROPHETS if b != "Isa"]
+                         "English", _SEFARIA_CC0) for b in _PROPHETS if b not in ("Isa", *_NO_OPEN_ENGLISH_TARGUM)]
     if work_id == "targum-writings":
         files = [(b, f"{_TG}/Aramaic Targum/Writings", f"Aramaic Targum to {_SEFARIA_BOOKS[b]}", "Hebrew",
                   "Mikraot Gedolot") for b in _WRITINGS]
@@ -2082,7 +2056,7 @@ def _targum_files(work_id: str) -> list[tuple[str, str, str, str, str | None]]:
                          "Wikisource Aramaic Targum to Chronicles") for b in ("1Chr", "2Chr")]
     if work_id == "targum-writings-en":
         files = [(b, f"{_TG}/Aramaic Targum/Writings", f"Aramaic Targum to {_SEFARIA_BOOKS[b]}", "English",
-                  _SEFARIA_CC0) for b in _WRITINGS]
+                  _SEFARIA_CC0) for b in _WRITINGS if b not in _NO_OPEN_ENGLISH_TARGUM]
         return files + [("1Chr", f"{_TG}/Targum Jerusalem", "Targum of I Chronicles", "English", _SEFARIA_CC0)]
     raise ValueError(work_id)
 
@@ -2134,7 +2108,7 @@ def ingest_targums(conn: sqlite3.Connection) -> None:
     Fail-closed on licence: a file is taken only when its own `license` field is Public Domain, CC0
     or CC BY-SA. That leaves out Cook's Psalms Targum and the Brill Targum of Samuel (unknown, CC BY-NC)
     and Neofiti (unknown) -- read those on sefaria.org. Each work's source_commit hashes the files
-    it was built from, as _berean_file does, because the export bucket is not pinned.
+    it was built from, as _berean_file does, because the export has no version number.
     """
     import hashlib
     import sefaria
@@ -2143,12 +2117,7 @@ def ingest_targums(conn: sqlite3.Connection) -> None:
     for work_id, (code, title, language, attribution) in TARGUM_WORKS.items():
         digest, licences, count = hashlib.sha256(), set(), 0
         for book, category, sefaria_title, sefaria_language, version in _targum_files(work_id):
-            try:
-                path = sefaria.fetch_path(category, sefaria_title, sefaria_language, version)
-            except urllib.error.HTTPError as error:
-                if error.code == 404:
-                    continue  # no such version of this book in the export
-                raise
+            path = sefaria.fetch_path(category, sefaria_title, sefaria_language, version)
             data = json.loads(path.read_text(encoding="utf-8"))
             licence = data.get("license") or "unknown"
             if licence not in _OPEN_SEFARIA_LICENCES:
@@ -2814,7 +2783,7 @@ def _liddell_scott() -> list[tuple]:
 
 def _brown_driver_briggs(conn: sqlite3.Connection, indexed: list[tuple], outlines: dict[str, str],
                          printed_order: dict[str, int]) -> list[tuple]:
-    files, corrections = brown_driver_briggs.download(CACHE_DIR / "brown-driver-briggs")
+    files, corrections = brown_driver_briggs.download()
     entries = brown_driver_briggs.entries_of(files)
     from_print = brown_driver_briggs.published(entries, corrections)
     brown_driver_briggs.name_the_books(entries)
@@ -2928,12 +2897,9 @@ def ingest_ubs_dictionaries(conn: sqlite3.Connection) -> None:
             ("grc", "G", "greek/JSON/UBSGreekNTDic-v1.1-en.JSON", "UBS Dictionary of the Greek New Testament"),
             ("heb", "H", "hebrew/JSON/UBSHebrewDic-v0.9.4-en.JSON", "UBS Dictionary of Biblical Hebrew")):
         work_id = "ubs-greek" if initial == "G" else "ubs-hebrew"
-        path = CACHE_DIR / "ubs" / Path(name).name
-        if not path.exists():
-            path.parent.mkdir(parents=True, exist_ok=True)
-            url = f"https://raw.githubusercontent.com/ubsicap/ubs-open-license/{UBS_COMMIT}/dictionaries/{name}"
-            with urllib.request.urlopen(url) as response:
-                path.write_bytes(response.read())
+        path = source_files.fetch(
+            f"ubs/{Path(name).name}",
+            f"https://raw.githubusercontent.com/ubsicap/ubs-open-license/{UBS_COMMIT}/dictionaries/{name}")
         conn.execute(
             "INSERT INTO works (work_id, title, language, source_id, source_repo_url, source_commit, ingested_at, "
             "license, license_tier, attribution, notes) VALUES (?,?,?,?,?,?,?,?,?,?,?)",

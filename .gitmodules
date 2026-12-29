@@ -62,3 +62,7 @@
 [submodule "references/open-data/uw-ugg"]
 	path = references/open-data/uw-ugg
 	url = https://github.com/ding0t/en_ugg.git
+[submodule "references/open-data/bible-source-files"]
+	path = references/open-data/bible-source-files
+	url = https://github.com/ding0t/bible-source-files.git
+	shallow = true

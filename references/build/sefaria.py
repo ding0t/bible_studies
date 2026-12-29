@@ -19,10 +19,10 @@ import argparse
 import json
 import re
 import urllib.parse
-import urllib.request
 from pathlib import Path
 
-CACHE_DIR = Path(__file__).resolve().parent / "cache" / "sefaria"
+import source_files
+
 BASE_URL = "https://storage.googleapis.com/sefaria-export/json"
 _TAG_PATTERN = re.compile(r"<[^>]+>")
 
@@ -40,15 +40,8 @@ def fetch_text(category: str, title: str, language: str, version_title: str) -> 
 def fetch_path(category: str, title: str, language: str, version_title: str) -> Path:
     """The cached file behind fetch_text, fetched on first use; build.py hashes it."""
     cache_key = f"{category}__{title}__{language}__{version_title}".replace("/", "_")
-    cache_path = CACHE_DIR / f"{cache_key}.json"
-    if not cache_path.exists():
-        CACHE_DIR.mkdir(parents=True, exist_ok=True)
-        path = "/".join(urllib.parse.quote(p) for p in (*category.split("/"), title, language, f"{version_title}.json"))
-        url = f"{BASE_URL}/{path}"
-        request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; bible_studies build script)"})
-        with urllib.request.urlopen(request) as response:
-            cache_path.write_bytes(response.read())
-    return cache_path
+    path = "/".join(urllib.parse.quote(p) for p in (*category.split("/"), title, language, f"{version_title}.json"))
+    return source_files.fetch(f"sefaria/{cache_key}.json", f"{BASE_URL}/{path}")
 
 
 def get_section(data: dict, chapter: int, section: int) -> str | None:

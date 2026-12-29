@@ -56,7 +56,7 @@ argues you can leave it out.**
 
 | Need | Why | Install |
 |---|---|---|
-| **git** | The data comes as 21 submodules | Preinstalled on macOS; `brew install git` otherwise |
+| **git** | The data comes as 22 submodules | Preinstalled on macOS; `brew install git` otherwise |
 | **Git LFS** | One Hebrew file (84 MB, the word-by-word data) is stored with it; without it you get a placeholder | `brew install git-lfs`, then `git lfs install`, both before you clone |
 | **uv** | Runs every Python script and fetches Python 3.14, which the build needs | `brew install uv`, or the installer at docs.astral.sh/uv |
 | **An AI coding agent** | Reads the skills, calls the database tools, drafts files | [Claude Code](https://docs.claude.com/en/docs/claude-code) is the one this repo is configured for |
@@ -110,8 +110,9 @@ cross-references, and unfoldingWord's word alignment.
 dictionary, which are held but not yet read by the build. The tier is free for a personal study desk. If you ever
 sell what you make, remove this folder and rebuild first.
 
-Some texts and dictionaries are downloaded during the build, so Step 2 needs a network connection the first
-time. The downloads are kept in `references/build/cache/` for the next one.
+Some publishers offer their files only as downloads, the BSB and the WEB among them. Exact copies of the openly
+licensed ones come with the sources, in [bible-source-files](https://github.com/ding0t/bible-source-files), so
+Step 2 reads the same editions this site does.
 
 ## Step 2: build the database
 
@@ -287,7 +288,7 @@ hand.
 | **Study notes** (about 54,000) | Editors' commentary and cultural background | The ancient witnesses the repository holds: the church fathers (ANF and NPNF, public domain), Sefaria's Mishnah and Talmud, and Swete's Septuagint |
 | **NA28 Greek** | A critical Greek text | SBLGNT and UGNT, both open, plus the Tischendorf and Byzantine texts |
 | **Bible Knowledge Commentary** | A dispensational reading to test your own against | Your own statement of faith, argued from the text |
-| **TWOT discussion prose** | Word-study essays | The committed TWOT map gives root numbers, lemmas and glosses; MACULA and the semantic domains carry the meaning |
+| **TWOT discussion prose** | Word-study essays | The full Brown-Driver-Briggs articles and the United Bible Societies' dictionaries, both open, carry the meaning; an open index gives the TWOT root numbers |
 
 ### How much difference they make
 

@@ -12,12 +12,11 @@ import hashlib
 import html
 import json
 import re
-import urllib.request
 from bisect import bisect_left, bisect_right
 from collections import Counter, defaultdict
 from collections.abc import Iterable
-from pathlib import Path
 
+import source_files
 from book_map import NUM_TO_OSIS
 
 AQUIFER = {"BDBHebrewLexicon": "977f7445a39828f077a4b4d583a5328fbeb1fba1",
@@ -52,24 +51,20 @@ def text_of(markup: str) -> str:
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<!--.*?-->|<[^>]+>", "", markup, flags=re.S))).strip()
 
 
-def download(folder: Path) -> tuple[list[list[dict]], list[dict]]:
+def download() -> tuple[list[list[dict]], list[dict]]:
     """The articles of each file, and the published corrections."""
     names = {f"{repo}-{n:03d}.json": f"{_RAW}/BibleAquifer/{repo}/{commit}/eng/json/{n:03d}.content.json"
              for repo, commit in AQUIFER.items() for n in range(_FILES)}
     names["corrections.json"] = (f"{_RAW}/mattsbennett/lamp-bdb-lexicon/{LAMP_COMMIT}"
                                  "/sources/bdb_aquifer/corrections.json")
-    folder.mkdir(parents=True, exist_ok=True)
+    paths = {name: source_files.fetch(f"brown-driver-briggs/{name}", url) for name, url in names.items()}
     digest = hashlib.sha256()
-    for name, url in names.items():
-        path = folder / name
-        if not path.exists():
-            with urllib.request.urlopen(url) as response:
-                path.write_bytes(response.read())
+    for path in paths.values():
         digest.update(path.read_bytes())
     if digest.hexdigest() != FINGERPRINT:
-        raise ValueError(f"The Brown-Driver-Briggs files in {folder} are not the ones this build was checked "
+        raise ValueError(f"The Brown-Driver-Briggs files in {path.parent} are not the ones this build was checked "
                          f"with ({digest.hexdigest()}). Delete that folder and build again.")
-    *articles, corrections = (json.loads((folder / name).read_text(encoding="utf-8")) for name in names)
+    *articles, corrections = (json.loads(path.read_text(encoding="utf-8")) for path in paths.values())
     return articles, corrections["corrections"]
 
 
