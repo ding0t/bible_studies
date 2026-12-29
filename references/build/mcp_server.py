@@ -101,6 +101,8 @@ mcp = Server(
         "5. How often, or where, a wording occurs in a translation -> bible_search (BSB, WEB, KJV "
         "and the other open texts) or study_search (ESV, NIV and the other commercial ones, and "
         "their notes). Do not write SQL for this.\n"
+        "6. What this site's own studies already say on a topic, passage or word -> library_search; "
+        "one of them at a glance -> library_study. The study_ tools are the study Bibles.\n"
         "\n"
         "ONE WAY TO ASK: every passage tool takes book, chapter and verse, or reference='Rom "
         "8:28-30' in their place. A book is any name or code (Matthew, Matt, MAT, 1 Corinthians, "
@@ -507,6 +509,30 @@ def bible_section(book: str, chapter: int, verse: int, verse_end: int | None = N
     map and a completeness check, never evidence and never to be quoted as Scripture.
     """
     return _lookup("bible_section", locals())
+
+
+@mcp.tool()
+def library_search(term: str | None = None, book: str | None = None, chapter: int | None = None,
+                   verse: int | None = None, verse_end: int | None = None, strongs: str | None = None,
+                   limit: int = 10) -> dict:
+    """The studies ALREADY WRITTEN for this site that cover a topic, a passage or an original word.
+
+    Run it before researching or drafting: a study that exists should be linked and built on. Each
+    study comes with its one-sentence point, its main passage, and the sections and sentences where
+    it treats what was asked. `term` needs every word in one sentence, in any order, and matches
+    words and not meanings, so try a second word (humility, lowly); a * ends a word that may run on
+    (humbl*). `role` says whether a passage is the study's own (primary), cited or only mentioned.
+    A `draft` must not be linked from a published page. The study_ tools are the study Bibles; these
+    two library_ tools are the site's own studies."""
+    return _lookup("library_search", locals())
+
+
+@mcp.tool()
+def library_study(study_path: str) -> dict:
+    """One of the site's own studies at a glance, by path, file name or title: its point, key
+    takeaways, outline, passages, the studies it links to and from, and the others on the same
+    chapter. Use it to decide whether to link a study, build on it or read it in full."""
+    return _lookup("library_study", locals())
 
 
 @mcp.tool()

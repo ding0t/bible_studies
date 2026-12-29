@@ -24,13 +24,15 @@ matched by number, so "Psalm 23" and "Psalms 23" are one chapter.
 """
 import argparse
 import collections
+import os
 import pathlib
 import re
 
 import book_map
 from bible_refs import book_number
 
-CONTENT = pathlib.Path(__file__).resolve().parent.parent.parent / "docs" / "content"
+CONTENT = pathlib.Path(os.environ.get("BIBLE_STUDIES_DIR")
+                       or pathlib.Path(__file__).resolve().parent.parent.parent / "docs" / "content").expanduser()
 REF_HEAD = re.compile(r'^((?:[1-3]\s)?[A-Za-z][A-Za-z ]*?)\s(\d+)')
 ROLE_ORDER = {"primary": 0, "cited": 1, "prose": 2}
 
@@ -99,21 +101,33 @@ def _chapter_pattern(num: int, chapter: int) -> re.Pattern:
     return re.compile(rf'(?<![123] )(?<!\w)(?:{alternation})\s+{chapter}(?!\d)')
 
 
-def sentences_about(text: str, num: int, chapter: int) -> list[str]:
-    """Prose sentences naming the chapter. Frontmatter and scripture quote blocks are skipped --
-    a quoted verse is not a claim the study is making."""
+def body_of(text: str) -> str:
     fm = re.match(r"^---\n.*?\n---\n", text, re.S)
-    body = text[fm.end():] if fm else text
+    return text[fm.end():] if fm else text
+
+
+def sentences(text: str) -> list[tuple[str, str]]:
+    """(heading it stands under, sentence) through a study. Frontmatter, scripture quote blocks and
+    fenced diagrams are skipped -- a quoted verse is not a claim the study is making."""
+    body = re.sub(r"^\s*```.*?^\s*```", "", body_of(text), flags=re.S | re.M)
     body = "\n".join(l for l in body.split("\n") if not l.lstrip().startswith(">"))
-    pattern = _chapter_pattern(num, chapter)
+    found, heading = [], ""
     # A heading, list item or table row ends a sentence even without a full stop.
-    blocks = re.split(r'\n\s*\n|\n(?=\s*(?:#|[-*] |\d+\. |\|))', body)
-    found = []
-    for block in blocks:
+    for block in re.split(r'\n\s*\n|\n(?=\s*(?:#|[-*] |\d+\. |\|))|(?<=\n)(?=#)', body):
+        title = re.match(r"\s*#+ ([^\n]+)(.*)", block, re.S)
+        if title:
+            heading, block = title[1].strip(), title[2]
+            found.append((heading, heading))
         for raw in re.split(r'(?<=[.!?])\s+(?=[A-Z"*])', block.replace("\n", " ")):
-            if pattern.search(raw):
-                found.append(re.sub(r"\s+", " ", raw).strip(" -#*|"))
+            if raw.strip():
+                found.append((heading, re.sub(r"\s+", " ", raw).strip(" -#*|")))
     return found
+
+
+def sentences_about(text: str, num: int, chapter: int) -> list[str]:
+    """Prose sentences naming the chapter."""
+    pattern = _chapter_pattern(num, chapter)
+    return [sentence for _, sentence in sentences(text) if pattern.search(sentence)]
 
 
 def sibling_studies(book: str, chapter: int, exclude: str | None = None,

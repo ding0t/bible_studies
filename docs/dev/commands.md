@@ -148,6 +148,8 @@ uv run python study_structure.py                      # corpus: studies ranked b
 uv run python verify_claims.py                        # re-run the SQL behind studies' recorded counts, compare to `expect:`
 uv run python verify_claims.py --evidence             # also replay `evidence:` blocks -- tool calls with expected answers
 uv run python verify_claims.py <slug> --only-evidence # just one study's evidence
+uv run python lookup.py library_search humility       # studies covering a topic, --reference "Rom 8:28" or --strongs G5011
+uv run python lookup.py library_study humility        # one study at a glance; BIBLE_STUDIES_DIR points both at another folder
 uv run python cross_study_claims.py --min-studies 4   # chapters several studies treat; add a chapter to see what each says
                                                       # ("John 4" --exclude <slug>.md: the siblings a new study should link or build on)
 uv run python commentary_index.py  # regenerate auto cross-ref pages — run after editing a study's bible_references/primary_passage

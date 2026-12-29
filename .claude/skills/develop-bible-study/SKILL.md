@@ -35,7 +35,8 @@ completes.
   uv run python cross_study_claims.py "John 4" --exclude <section>/<slug>.md
   ```
 
-  (`passage_brief` returns the same list as `existing_studies`.) Record each in `sibling_studies`
+  (`passage_brief` returns the same list as `existing_studies`.) For the topic, and for each key Hebrew
+  or Greek word, ask `library_search`; `library_study` shows one study at a glance. Record each in `sibling_studies`
   with a `use`: `link` (it covers ground this study needs; point to it in a sentence), `build-on`
   (this study takes its conclusion further), `enrich` (this study may find something it lacks) or
   `none`. This records coverage; it adopts no conclusion, and Phase 6 does the comparing. A primary

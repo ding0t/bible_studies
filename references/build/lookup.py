@@ -37,6 +37,7 @@ from dataclasses import dataclass, field
 
 import bible_refs
 import edersheim
+import library
 import query
 import source_catalog
 import study_gaps
@@ -104,6 +105,8 @@ REGISTRY: dict[str, Spec] = {
     "edersheim_messianic": Spec(edersheim.lookup_edersheim, "none"),
     "source_profile": Spec(source_catalog.lookup_profile, "none"),
     "read_structure": Spec(study_structure.lookup_structure, "none"),
+    "library_search": Spec(library.lookup_library_search, "none"),
+    "library_study": Spec(library.lookup_library_study, "none"),
 }
 
 
@@ -317,7 +320,7 @@ class Connections:
 _FINDINGS = ("text", "morphology", "verses", "matches", "words", "rows", "connections", "leads",
              "links_from", "links_to", "sections", "parallels", "parallel_to", "individuals",
              "unlinked_places", "entries", "readings", "lines", "fragments", "notes", "about",
-             "mentioned_in")
+             "mentioned_in", "studies")
 
 
 def is_empty(value) -> bool:

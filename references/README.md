@@ -838,6 +838,8 @@ restart it after a change here.
 | `bible_names` | Which individuals or places a name means |
 | `bible_lists` | STEP's lists: gospel harmony, quotations, miracles, a letter's parts |
 | `bible_works` | The works in bible-text.db, with licence and attribution |
+| `library_search` | The studies already written that cover a topic, a passage or a Hebrew or Greek word |
+| `library_study` | One of those studies at a glance: its point, takeaways, outline and links |
 | `study_verse` | A verse in the ESV, NIV, NKJV, CSB, NASB, LSB, NLT or NA28 |
 | `study_search` | Where, and how often, a wording occurs in one of those, or in its notes |
 | `study_esv_tags` | Which original word each ESV word renders |
