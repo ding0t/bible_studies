@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Hebrews 1:1-2"
 bible_references: ["Isaiah 46:9-10", "Isaiah 41:21-23", "Isaiah 45:21", "Isaiah 48:3-5", "Deuteronomy 18:21-22", "1 Peter 1:10-12", "2 Peter 1:19-21", "Luke 24:25-27", "Luke 24:44-45", "Genesis 2:9-10", "Genesis 3:17", "Genesis 3:22-24", "Revelation 20:2", "Revelation 22:1-3", "Isaiah 44:28", "Isaiah 45:1", "Ezra 1:1-4", "Jeremiah 25:11-12", "Jeremiah 26:18", "Micah 3:12", "Daniel 8:20-22", "Micah 5:2", "Matthew 2:1-6", "Isaiah 7:14", "Isaiah 9:1-2", "Isaiah 53:5", "Isaiah 53:9", "Isaiah 53:12", "Zechariah 9:9", "Zechariah 11:12-13", "Zechariah 12:10", "Psalm 22:16", "Psalm 22:18", "Psalm 16:10", "Psalm 34:20", "Exodus 12:46", "John 19:23-24", "John 19:36-37", "Malachi 3:1", "Daniel 9:25-26", "Luke 21:20-24", "Mark 13:2", "1 Kings 13:2", "2 Kings 23:15-16", "2 Timothy 3:16", "Jeremiah 43:8-13"]
 date_created: 2026-11-04
-date_modified: 2026-12-26
+date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -223,7 +223,7 @@ never met another. None had the finished book.
 
 OpenBible.info's cross-references record which verses readers find speak to each other, each with a
 count of the people who endorsed it. Taking only links at least ten people endorsed, there are
-**36,047** between different books.
+**28,777** between different books.
 
 - **Every book is joined to the whole.** The 66 books form one connected web. 1,431 of the 2,145
   possible pairs of books are linked directly; any book reaches any other in 1.33 steps on average.
@@ -231,13 +231,13 @@ count of the people who endorsed it. Taking only links at least ten people endor
 - **Every writer is joined to every other.** 519 of the 703 possible pairs of writers are linked
   directly, and the rest within two steps. On the critical view's 44 writers the figure is 697 of
   946, the same 74%.
-- **The links cross between writers.** 86% join one writer to another (91% on the critical view).
+- **The links cross between writers.** 86% join one writer to another (90% on the critical view).
 
 The chart draws each of those links as an arc between the dates its two books were written. Red
 arcs span a thousand years or more. On the critical view's dates the arcs shorten, and the web
 holds.
 
-[![Two arc diagrams of the 36,047 cross-references ten or more readers endorse, each book placed at the middle of its date range on a line of time from 1500 BC to AD 150. On traditional dates 35% of the links reach back more than 500 years and 8% more than 1,000; on the latest critical dates 31% still reach back more than 500 years. Red arcs span 1,000 years or more, blue 500 to 1,000, grey under 500.](../assets/img/what-literary-criticism-declares/one-web.svg)](../assets/img/what-literary-criticism-declares/one-web.svg)
+[![Two arc diagrams of the 28,777 cross-references ten or more readers endorse, each book placed at the middle of its date range on a line of time from 1500 BC to AD 150. On traditional dates 35% of the links reach back more than 500 years and 8% more than 1,000; on the latest critical dates 31% still reach back more than 500 years. Red arcs span 1,000 years or more, blue 500 to 1,000, grey under 500.](../assets/img/what-literary-criticism-declares/one-web.svg)](../assets/img/what-literary-criticism-declares/one-web.svg)
 
 Cross-references are a reader's judgment. Quotations are a textual fact. The site's derived links
 find 246 places where the Greek New Testament quotes the Greek Old
@@ -256,7 +256,7 @@ those books saying what they had seen happen.
 ### The two ends meet
 
 The Bible's first three chapters and its last three were written, on any dating, many centuries
-apart. Readers have connected them 25 times on OpenBible, with 307 endorsements between them. The
+apart. Readers have connected them 20 times on OpenBible, with 265 endorsements between them. The
 wording shows why. Comparing the Greek of Genesis 1-3 (the Septuagint) with the Greek of
 Revelation 20-22, these words occur in both, though each is rare in the New Testament:
 
@@ -505,9 +505,9 @@ declared the end from the beginning, and He has never yet failed to do what He s
   introductions; Psalms, Song of Songs and Revelation from its section introductions, with the *CSB
   Ancient Faith Study Bible* for Psalms' date range). A critical date is entered only where the
   source states one. Anonymous books count as one writer each, the choice that gives fewer writers.
-- **Cross-references.** OpenBible.info, 432,949 links, endorsed by at least ten readers for the
-  network figures. Until 2026-11-03 the site's copy had silently dropped Revelation's 17,516 links;
-  the figures here include them.
+- **Cross-references.** OpenBible.info, 344,799 links, endorsed by at least ten readers for the
+  network figures. Two faults in the site's copy are corrected in these figures: until 2026-11-03 it
+  left out Revelation, and until 2026-12-29 it counted a link to a range of verses twice, once for each end.
 - **Quotations.** The site's derived links (`quotation-greek`, the 246 strong links): Greek New Testament
   against the Septuagint, same words in the same language.
 - **Bookends.** Septuagint lemmas (Open Scriptures) for Genesis 1-3 against MACULA Greek lemmas for

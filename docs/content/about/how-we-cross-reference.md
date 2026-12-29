@@ -5,7 +5,7 @@ description: "Scripture links on this site are derived from the biblical texts t
 tags: ["data", "method/textual-criticism", "cross-references", "septuagint", "transparency"]
 draft: false
 date_created: 2026-09-04
-date_modified: 2026-12-28
+date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -105,7 +105,7 @@ cross-reference lists that have no connection to this method or to each other: a
 set and the World English Bible translators' footnotes. When they agree, two independent sources
 point the same way. When a strong textual match appears in neither, the method has found a
 connection the tradition did not record. The footnote list is small, a few hundred notes against
-830,000 crowd-voted links, but it concentrates on New Testament quotations of the Old, the same
+344,799 crowd-voted links, but it concentrates on New Testament quotations of the Old, the same
 ground these links cover. It caught three quotations the larger list had missed. A third list,
 unfoldingWord's Translation Notes, is kept out of this check, because the rules below were tested
 against it.
@@ -139,9 +139,9 @@ method scores, by alignment, and the share an outside list confirms.
 
 <div data-link-chart="curve"></div>
 
-Pairs aligning at 20 or more are confirmed 86% of the time, at 18-19 75%, at 15-17 49%, and at
-10-14 15%. The line for a strong alignment is 18, the last band where three links in four are
-confirmed. For a baseline, a verse from each Testament picked at random is confirmed **0.08%** of
+Pairs aligning at 20 or more are confirmed 87% of the time, at 18-19 75%, at 15-17 53%, and at
+10-14 17%. The line for a strong alignment is 18, the last band where three links in four are
+confirmed. For a baseline, a verse from each Testament picked at random is confirmed **0.09%** of
 the time, so even the weakest rule below is hundreds of times better than chance.
 
 ### Rules added in October 2026
@@ -192,8 +192,8 @@ and a rule with a lower rate can still be the only way to a real connection.
 Read the chart from the right. The Hebrew New Testament is confirmed almost every time but adds little
 of its own, because a translator who knew the tradition rendered the quotations the tradition already
 knew. Unique phrases sit high and to the right: trusted, and the only route to 35 quotations in the
-answer keys. Alignment, the original measure, now finds just four quotations nothing else does.
-Shared rare words sit furthest left, confirmed 46% of the time, yet 89 of their links come from no
+answer keys. Alignment, the original measure, now finds just five quotations nothing else does.
+Of the New Testament rules, shared rare words sit furthest left, confirmed 55% of the time, yet 89 of their links come from no
 other rule, which is why they are kept as a class of their own and labelled as echoes. In the Hebrew,
 chaining a run of verses is the least confirmed rule and the one that finds the most: 93 verses of
 the known parallels are reached by it alone.
@@ -214,8 +214,8 @@ own.
 
 <div data-link-chart="agree-nt"></div>
 
-Agreement tracks confirmation. Alignment with unique phrases is confirmed 91% of the time, and a
-connection found by three or more rules 64 times in 66; alignment alone, 47%. In the Hebrew, every
+Agreement tracks confirmation. Alignment with unique phrases is confirmed 94% of the time, and a
+connection found by three or more rules 65 times in 67; alignment alone, 48%. In the Hebrew, every
 link the printed wording finds is also found on dictionary forms, which is the rule working as
 designed: surface matches the lemmas did not confirm were formulas, and they were dropped.
 

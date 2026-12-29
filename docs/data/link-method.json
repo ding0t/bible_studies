@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-28",
- "baseline": 0.0008513173914589782,
+ "generated": "2026-12-29",
+ "baseline": 0.0008942838092714455,
  "curve": [
   {
    "from": 6,
    "pairs": 3394,
-   "confirmed": 94
+   "confirmed": 97
   },
   {
    "from": 8,
    "pairs": 648,
-   "confirmed": 75
+   "confirmed": 76
   },
   {
    "from": 10,
    "pairs": 931,
-   "confirmed": 97
+   "confirmed": 98
   },
   {
    "from": 12,
@@ -60,7 +60,7 @@
   {
    "from": 28,
    "pairs": 6,
-   "confirmed": 5
+   "confirmed": 6
   },
   {
    "from": 30,
@@ -95,13 +95,6 @@
  ],
  "threshold": 18,
  "rules": {
-  "greek-alignment": {
-   "links": 141,
-   "confirmed": 118,
-   "alone": 31,
-   "key": 84,
-   "keyAlone": 5
-  },
   "greek-formula": {
    "links": 80,
    "confirmed": 75,
@@ -109,9 +102,16 @@
    "key": 59,
    "keyAlone": 12
   },
+  "greek-alignment": {
+   "links": 141,
+   "confirmed": 119,
+   "alone": 31,
+   "key": 84,
+   "keyAlone": 5
+  },
   "greek-unique-phrases": {
    "links": 180,
-   "confirmed": 164,
+   "confirmed": 166,
    "alone": 54,
    "key": 126,
    "keyAlone": 35
@@ -125,12 +125,12 @@
   },
   "hebrew-alignment": {
    "links": 740,
-   "confirmed": 357,
+   "confirmed": 360,
    "key": 67
   },
   "hebrew-lemma": {
    "links": 1549,
-   "confirmed": 742,
+   "confirmed": 745,
    "alone": 830,
    "keyAlone": 51,
    "key": 116
@@ -144,7 +144,7 @@
   },
   "allusion-lemma": {
    "links": 103,
-   "confirmed": 49,
+   "confirmed": 57,
    "alone": 89,
    "key": 13,
    "keyAlone": 3
@@ -163,7 +163,7 @@
     "allusion-lemma"
    ],
    "links": 89,
-   "confirmed": 37
+   "confirmed": 44
   },
   {
    "rules": [
@@ -178,7 +178,7 @@
     "greek-unique-phrases"
    ],
    "links": 47,
-   "confirmed": 43
+   "confirmed": 44
   },
   {
    "rules": [
@@ -316,7 +316,7 @@
     "greek-unique-phrases"
    ],
    "links": 3,
-   "confirmed": 2
+   "confirmed": 3
   },
   {
    "rules": [
@@ -389,7 +389,7 @@
     "hebrew-lemma"
    ],
    "links": 719,
-   "confirmed": 348
+   "confirmed": 351
   },
   {
    "rules": [

@@ -5,7 +5,7 @@ description: "What Bible text, lexical, and commentary data backs this site, org
 tags: ["data", "sources", "licensing", "transparency"]
 draft: false
 date_created: 2026-07-27
-date_modified: 2026-11-06
+date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -167,12 +167,12 @@ re-derived and checked.
 
 | Table | Rows | What it holds |
 |---|---|---|
-| `works` | 321 | one row per ingested text, with its licence and tier; every other table joins back to it |
-| `verses` | 1,222,501 | the text itself, every work, every verse |
-| `morphology` | 1,819,286 | per-word lemma, Strong's, parsing, and Louw-Nida/SDBH semantic domains, from MACULA |
-| `cross_references` | 831,290 | two inherited lists: OpenBible.info's crowd-voted set (830,866) and the WEB translators' own footnotes (424) |
-| `word_alignment` | 475,036 | which original word each English word renders, from unfoldingWord's ULT |
-| `scripture_links` | 2,304 | quotations and allusions this project detects itself from the texts |
+| `works` | 348 | one row per ingested text, with its licence and tier; every other table joins back to it |
+| `verses` | 1,324,025 | the text itself, every work, every verse |
+| `morphology` | 1,819,287 | per-word lemma, Strong's, parsing, and Louw-Nida/SDBH semantic domains, from MACULA |
+| `cross_references` | 345,454 | three inherited lists: OpenBible.info's crowd-voted set (344,817), the WEB translators' own footnotes (424) and the quotations named in unfoldingWord's Translation Notes (213) |
+| `word_alignment` | 863,985 | which original word each English word renders, from unfoldingWord's ULT and the Berean Interlinear |
+| `scripture_links` | 7,673 | quotations and allusions this project detects itself from the texts; the 2,512 strong ones are shown |
 | `dss_variants` | 1,874 | where a Dead Sea Scroll reads something the Masoretic text does not |
 | `literary_units` | 1,181 | paragraph and pericope boundaries from the Masoretic markers |
 | `versification_map` | 2,033 | the Hebrew verse number for each verse the UHB numbers the English way, as the source states it |

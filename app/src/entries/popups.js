@@ -551,8 +551,8 @@ async function renderVerse(ref, withContext = false) {
     parts.push(
       el('div', { class: 'pop-section' },
         el('span', { class: 'pop-label' }, 'Often read with'),
-        el('span', { class: 'pop-chips' }, xrefs.map(([b, c, v, end]) => {
-          const target = { book: b, c1: c, v1: v, c2: c, v2: end ?? v };
+        el('span', { class: 'pop-chips' }, xrefs.map(([b, c, v, end, endChapter]) => {
+          const target = { book: b, c1: c, v1: v, c2: endChapter ?? c, v2: end ?? v };
           return el('button', { type: 'button', class: 'pop-chip', onclick: () => navigate({ kind: 'ref', value: target }) }, formatRef(target));
         }))
       )

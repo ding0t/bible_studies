@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Luke 24:27"
 bible_references: ["Luke 24:27", "Hebrews 1:1", "Leviticus 19:18", "Psalm 110:1", "Psalm 118:22", "Psalm 118:26", "Genesis 2:24", "Jeremiah 31:31-34", "Hebrews 8:8-12", "Mark 12:30", "Deuteronomy 6:5", "Psalm 14:3", "Romans 3:10-18", "Exodus 25-31", "Exodus 35-40", "2 Kings 23:28", "2 Chronicles 36:22-23", "Ezra 1:1-3", "Micah 5:2", "Matthew 2:6", "John 10:34", "Psalm 82:6", "Mark 14:62", "Daniel 7:13", "Philippians 1:19", "Job 13:16", "1 Corinthians 15:54", "Isaiah 25:8", "Matthew 26:31", "Zechariah 13:7", "Matthew 27:46", "Psalm 22:1", "Jude 14-15", "1 Chronicles 16:8", "Psalm 105:1", "Revelation 21:19-20", "Matthew 24:15", "Exodus 28:17-21", "Revelation 21:12-14", "Isaiah 40:8", "Psalm 53:3", "Daniel 12:11"]
 date_created: 2026-10-19
-date_modified: 2026-12-28
+date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5.5
   - anthropic/claude-opus-5.6
@@ -284,7 +284,7 @@ yourself"), Romans 1:17 ("The righteous shall live by faith"), and Jesus' answer
 (Matthew 4:7, 10) are short. They aligned at 11 to 15, under a line set at 18, so they sat in the
 database unshown. Each is introduced as Scripture, "as it is written", and each shares a phrase that
 occurs in only one Old Testament verse. That pairing is now a rule, and it holds: of the links it
-admits on its own, 83% are confirmed by independent cross-references.
+admits on its own, 84% are confirmed by independent cross-references.
 
 **A phrase of everyday words can be unique.** Jesus' defence in John 10:34 quotes Psalm 82:6:
 
@@ -417,10 +417,10 @@ parallel is a single short line.
 ## What readers connect
 
 Alongside the derived links, the page shows traditional cross-references, ranked by how many people
-voted for them on OpenBible.info. The page shows only the best supported of these, on 2,795 verses, and 2,386 of those have no derived
-link. Some 433 of them point only from one New Testament book to another, which the derived links never compare.
+voted for them on OpenBible.info. The page shows only the best supported of these, on 2,774 verses, and 2,365 of those have no derived
+link. Some 406 of them point only from one New Testament book to another, which the derived links never compare.
 
-The most-voted ones are revealing. Near the top of the list are Romans 8:29 to Ephesians 1:5 (1,268
+The most-voted ones are revealing. Near the top of the list are Romans 8:29 to Ephesians 1:4-5 (1,268
 votes), Isaiah 44:3 to Joel 2:28, Philippians 4:13 to Isaiah 41:10, and John 3:16 to Romans 5:8.
 They are well-loved verses joined to other well-loved verses on the same theme, and a few share a word, such as "predestined". None of them shares a
 quoted phrase. Readers connect Scripture by what it promises, and the word-matching method connects it

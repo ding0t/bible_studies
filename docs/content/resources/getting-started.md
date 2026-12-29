@@ -103,7 +103,7 @@ What you now hold, by tier. Nothing here needs a licence fee:
 
 **Open** (`references/open-data/`, quote at any length): the Hebrew text (morphhb, unfoldingWord's UHB), the Greek
 New Testament (SBLGNT, UGNT), the Septuagint (Swete, Brenton), MACULA's word-by-word morphology, syntax, semantic
-domains and coreference for both testaments, Strong's numbers, 33 English versions with the BSB as default, 831,290
+domains and coreference for both testaments, Strong's numbers, 33 English versions with the BSB as default, 344,799
 cross-references, and unfoldingWord's word alignment.
 
 **Restricted, non-commercial** (`references/restricted-data/`): 262 Dead Sea Scrolls, plus BHSA and the Mounce

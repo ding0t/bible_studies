@@ -387,8 +387,8 @@ export async function crossReferences(data, { reference }) {
     reference: refLabel(ref.book, ref.c1, ref.v1),
     text: book?.v?.[ref.c1]?.[ref.v1],
     cross_references: await Promise.all(
-      list.map(async ([b, c, v, end]) => ({
-        reference: refLabel(b, c, v) + (end ? `-${end}` : ''),
+      list.map(async ([b, c, v, end, endChapter]) => ({
+        reference: refLabel(b, c, v) + (end ? `-${endChapter ? `${endChapter}:` : ''}${end}` : ''),
         text: (await data.readingBook(b))?.v?.[c]?.[v],
       }))
     ),
