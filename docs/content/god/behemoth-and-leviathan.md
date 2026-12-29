@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Job 40:15-24; Job 41:1-34"
 bible_references: ["Job 3:8", "Job 7:12", "Job 9:32-33", "Job 38:4-8", "Job 40:15-24", "Job 41:1-34", "Job 42:1-6", "Genesis 1:2", "Genesis 1:21", "Genesis 2:7", "Psalm 18:8", "Psalm 74:12-15", "Psalm 104:24-26", "Isaiah 27:1", "Ezekiel 29:3", "Romans 1:19-20", "Romans 11:33-36", "1 Timothy 2:5"]
 date_created: 2026-08-23
-date_modified: 2026-11-15
+date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -147,7 +147,7 @@ So the picture is a creature lying in moving water, a named river driving agains
 >
 > 1 "Can you draw out Leviathan with a fishhook or press down his tongue with a cord? 2 Can you put a rope in his nose or pierce his jaw with a hook? 3 Will he make many pleas to you? Will he speak to you soft words? 4 Will he make a covenant with you to take him for your servant forever? 5 Will you play with him as with a bird, or will you put him on a leash for your girls? 6 Will traders bargain over him? Will they divide him up among the merchants? 7 Can you fill his skin with harpoons or his head with fishing spears?
 
-Leviathan is <span dir="rtl">לִוְיָתָן</span> (*livyatan*, H3882, TWOT root 1089b), from a root meaning to twine or coil — the twisted one. TWOT glosses it simply "serpent."
+Leviathan is <span dir="rtl">לִוְיָתָן</span> (*livyatan*, H3882, TWOT root 1089b), from a root meaning to twine or coil — the twisted one. The Brown-Driver-Briggs lexicon gives "serpent, dragon, leviathan."
 
 The *ESV Study Bible*'s note on Job 41:1 suggests the animal "may be the crocodile," adding that the focus is on "whatever powerful creature is being referred to." Biblical Hebrew has no word for crocodile at all, though the animal lived in Canaan — Greek and Latin place names in the region record it — so the identification is a guess about *livyatan*, not a translation of it. Four features in the chapter rule it out.
 
@@ -303,7 +303,7 @@ For the broader argument about what creation reveals about its maker, see [What 
 - **ESV Bible** (Crossway) — primary translation quoted throughout.
 - **Mart-Jan Paul, "Behemoth and leviathan in the book of Job,"** *Journal of Creation* 24(3):94-100 (2010) — the principal secondary source for this study. Paul is Professor of Old Testament at the Christelijke Hogeschool Ede and at the Evangelical Theological Faculty, Leuven. Source of the case that both creatures were real animals Job knew of, the detailed arguments against the hippopotamus and crocodile identifications, the Herodotus and Papyrus Cha material, the bombardier beetle as a precedent for chemical fire, and the caution that inaccurate examples have been used in this field before.
 - ***ESV Study Bible*** (Crossway, 2016) — notes on Job 40:15, 41:1, 41:9-11, 41:24, Psalm 74:14 and Psalm 104:25-26, consulted for the majority hippopotamus/crocodile identifications, from which this study departs on both.
-- **TWOT** (*Theological Wordbook of the Old Testament*, Harris, Archer & Waltke) — roots and glosses for *behemot* (H930, root 208b), *livyatan* (H3882, root 1089b), *tannin* (H8577, root 2528b), *nachash* (H5175, root 1347a) and *yatsar* (H3335, root 898).
+- **Francis Brown, S. R. Driver and Charles A. Briggs, *A Hebrew and English Lexicon of the Old Testament*** (1906, public domain) — the entries on *livyatan* (H3882), *tannin* (H8577), *nachash* (H5175) and *yatsar* (H3335). Its entry on *behemot* (H930) reads the animal as the hippopotamus, which this study does not. TWOT numbers are from the Open Scriptures Hebrew lexicon (CC BY 4.0).
 - **MACULA Hebrew Linguistic Datasets** (WLC, Clear Bible, CC BY 4.0) and the **Westminster Leningrad Codex** — Hebrew text and morphology for Job 40-41, including the simile-marking analysis of Hebrew 41:10-13 and the *ashaq* (H6231) concordance.
 - **Brenton Septuagint** (public domain) — the LXX readings of Job 40:23, Job 40:25, Job 41:11-12, Psalm 103:26 (MT 104:26) and Isaiah 27:1.
 - **Ugaritic Baal Cycle** (KTU 1.5, Ras Shamra, c. 13th century BC) — Lotan as "fleeing serpent" and "twisting serpent," cited for the shared epithets with Isaiah 27:1.

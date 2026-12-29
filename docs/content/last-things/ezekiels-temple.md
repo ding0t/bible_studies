@@ -8,7 +8,7 @@ draft: false
 primary_passage: "Ezekiel 40:1-48:35"
 bible_references: ["Ezekiel 8:1-11:25", "Ezekiel 16:62-63", "Ezekiel 20:40-41", "Ezekiel 34:11-24", "Ezekiel 36:22-28", "Ezekiel 37:22-28", "Ezekiel 39:28-29", "Zechariah 6:12-13", "Zechariah 14:4-9", "Zechariah 14:16", "Haggai 2:3-9", "Ezra 3:12", "Ezra 6:3", "Ezra 6:18", "Isaiah 9:6", "Daniel 9:25", "Isaiah 61:1-2", "Luke 4:16-21", "Hosea 5:15", "Jeremiah 30:9", "Leviticus 16:34", "Numbers 6:13-14", "Numbers 28:11", "Matthew 23:37-24:3", "Luke 19:37-44", "Luke 19:10", "Luke 20:35-36", "Luke 22:15-16", "John 1:14", "John 7:37-39", "John 10:11-16", "Acts 1:9-12", "Acts 5:31", "Acts 21:23-26", "2 Corinthians 6:16-7:1", "Joel 3:18", "Hebrews 9:7", "Hebrews 9:10-14", "Hebrews 10:9-11", "Hebrews 10:4", "Hebrews 10:18", "Revelation 1:15", "Revelation 11:1-2", "Revelation 20:1-9", "Revelation 21:1-4", "Revelation 21:10-27", "Revelation 22:1-4"]
 date_created: 2026-11-25
-date_modified: 2026-12-26
+date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -473,13 +473,14 @@ Revelation gives the order: Christ's return (Revelation 19), the thousand years 
 then "a new heaven and a new earth" (Revelation 21:1). Ezekiel's temple belongs to the second of
 those. John's city, which has no temple, belongs to the third.
 
-God says He will dwell in Ezekiel's house "forever" (Ezekiel 43:7), and John sees no temple in
-the final city. "Forever" is <span dir="rtl">עוֹלָם</span> (*olam*, H5769), and TWOT's gloss is
-"long duration". Ezekiel uses it 18 times. It looks back to "the people of old" (Ezekiel 26:20,
-ESV) and "the ancient heights" (Ezekiel 36:2, ESV) as readily as it looks ahead. He uses the same
-word for the daily grain offering, "a perpetual statute" (Ezekiel 46:14, ESV). Moses used it of the
-Day of Atonement, "a statute forever" (Leviticus 16:34, ESV), and Hebrews says that covenant is
-"ready to vanish away" (Hebrews 8:13, ESV). *Olam* lasts as long as the order it belongs to.
+God says He will dwell in Ezekiel's house "forever" (Ezekiel 43:7), and John sees no temple in the
+final city. "Forever" is <span dir="rtl">עוֹלָם</span> (*olam*, H5769), and the Brown-Driver-Briggs
+lexicon defines it as "long duration, antiquity, futurity". Ezekiel uses it 18 times. It looks back
+to "the people of old" (Ezekiel 26:20, ESV) and "the ancient heights" (Ezekiel 36:2, ESV) as readily
+as it looks ahead. He uses the same word for the daily grain offering, "a perpetual statute"
+(Ezekiel 46:14, ESV). Moses used it of the Day of Atonement, "a statute forever" (Leviticus 16:34,
+ESV), and Hebrews says that covenant is "ready to vanish away" (Hebrews 8:13, ESV). *Olam* lasts as
+long as the order it belongs to.
 
 The dwelling outlasts the building. Ezekiel 37:27's promise, "my dwelling place shall be with them",
 is the one Revelation 21:3 announces from the throne: "Behold, the dwelling place of God is with
@@ -777,8 +778,8 @@ answer places that one verse in the second temple; Rabbi Yohanan's leaves it to 
   renderings of Acts 3:15, Acts 5:31, Revelation 1:5 and Daniel 9:25.
 - Hebrew from the Westminster Leningrad Codex, with word counts from the MACULA Hebrew morphology in
   this site's `bible-text.db`; Brenton's Septuagint for Ezekiel 43:2; SBLGNT Greek.
-- *Theological Wordbook of the Old Testament* (Harris, Archer and Waltke, eds., Moody, 1980), roots
-  1421b (*nasi*, "one lifted up") and 1631a (*olam*, "long duration").
+- Francis Brown, S. R. Driver and Charles A. Briggs, *A Hebrew and English Lexicon of the Old
+  Testament* (1906, public domain), on *nasi* ("one lifted up") and *olam*.
 
 ### Commentaries and study Bibles
 

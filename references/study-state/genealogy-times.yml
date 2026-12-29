@@ -578,3 +578,5 @@ gaps_section_2026-11-02:
     records them.
   word_budget: "Study now 4,507 words against the default 4,000 (was about 3,600). Left for the author: raise word_budget with a reason, or simplify."
   sibling_edit: "flood-and-the-king-lists.md 'Contested, and a separate question' bullet now links here."
+lexicon_credit_2026-12-29:
+  changed: "Definitions credited to TWOT came from the Open Scriptures index, whose glosses are mostly BDB's. Now credited to the open source they come from."

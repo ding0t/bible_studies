@@ -608,8 +608,9 @@ def bible_works() -> list[dict]:
 @mcp.tool()
 def twot_root(root: str) -> list[dict]:
     """TWOT (Theological Wordbook of the Old Testament) entries under one root number,
-    e.g. '1a'. Returns Strong's id, BDB id, lemma, transliteration, and gloss -- these
-    bare facts are open-ish; the copyrighted discussion prose is not in this repo at all."""
+    e.g. '1a'. Returns Strong's id, BDB id, lemma, transliteration and gloss, from the Open
+    Scriptures Hebrew lexicon (CC BY 4.0). The gloss is mostly Brown-Driver-Briggs' and never
+    TWOT's own wording, so never write "TWOT defines it as ..." from this."""
     return _lookup("twot_root", locals())
 
 
@@ -617,13 +618,15 @@ def twot_root(root: str) -> list[dict]:
 def twot_strongs(strongs_id: str) -> list[dict]:
     """TWOT root(s) for a Strong's Hebrew number (e.g. 'H1', or bare '1'). Hebrew/Aramaic
     OT only -- there is no TWOT coverage for Greek (G-prefixed) numbers. A handful of
-    Strong's numbers map to more than one TWOT root (sub-senses); this can return several."""
+    Strong's numbers map to more than one TWOT root (sub-senses); this can return several.
+    The gloss is never TWOT's own wording (see twot_root)."""
     return _lookup("twot_strongs", locals())
 
 
 @mcp.tool()
 def twot_lemma(lemma: str) -> list[dict]:
-    """TWOT root(s) for an EXACT Hebrew lemma match, e.g. 'אָב'.
+    """TWOT root(s) for an EXACT Hebrew lemma match, e.g. 'אָב'. The gloss is never TWOT's own
+    wording (see twot_root).
 
     Exact means exact, including vowel points: an unpointed or differently-pointed form returns
     nothing, which looks identical to the word having no TWOT entry. If you have a Strong's number

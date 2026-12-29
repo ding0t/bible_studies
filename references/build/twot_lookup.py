@@ -6,9 +6,9 @@ resolve to that package instead of this module.
 
 Same split as query.py: plain `lookup_*` functions return JSON-friendly data, `main()` is
 a thin CLI wrapper, and mcp_server.py imports the same functions directly. This is a
-reverse-lookup index over 6,925 TWOT roots (id/lemma/gloss only -- open-ish bare facts,
-see references/README.md); it is NOT the copyrighted discussion prose, which isn't
-committed to this repo at all.
+reverse-lookup index over 6,925 TWOT roots, made from the Open Scriptures Hebrew lexicon
+(CC BY 4.0). Its gloss is that lexicon's, mostly the opening words of Brown-Driver-Briggs and
+never TWOT's own: ten studies once credited TWOT with it. TWOT's articles are not in this repo.
 
 CLI examples:
     uv run python twot_lookup.py root 1a

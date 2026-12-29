@@ -204,3 +204,5 @@ review_2026-10-09:
     - "Statement of faith: no conflict found (End times pretribulational, seventieth week)."
   validate: "npm run validate passed; no errors or warnings for this file."
   size: "4,501 words (wc, incl. frontmatter/references) against word_budget 4,000; net change of these fixes about +6 words. Over-budget question belongs to simplify-bible-study."
+lexicon_credit_2026-12-29:
+  changed: "Definitions credited to TWOT came from the Open Scriptures index, whose glosses are mostly BDB's. Now credited to the open source they come from."

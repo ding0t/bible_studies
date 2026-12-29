@@ -530,3 +530,5 @@ review_2026-10-27_applied:
   - "Q4 relabelled The hard part (was 'Already and not yet', not a facet label)."
   - "Do bullet trimmed to one action (a line a week); drops the four-steps link whose step count disagreed with prayer-as-communion's six-step pattern."
   - "lords-prayer-shape.svg removed from prayer-as-communion (week 1); it lives here, week 1 links #the-prayer-line-by-line."
+lexicon_credit_2026-12-29:
+  changed: "Definitions credited to TWOT came from the Open Scriptures index, whose glosses are mostly BDB's. Now credited to the open source they come from."

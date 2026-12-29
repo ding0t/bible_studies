@@ -130,3 +130,5 @@ review_2026-09-25:
   siblings: "conflict only with rapture.md (M2); the-way.md, israel-and-the-church.md, be-prepared.md consistent."
   statement_of_faith: "consistent."
   status: "Findings reported to the author; fixes pending."
+lexicon_credit_2026-12-29:
+  changed: "Definitions credited to TWOT came from the Open Scriptures index, whose glosses are mostly BDB's. Now credited to the open source they come from."

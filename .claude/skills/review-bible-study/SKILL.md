@@ -44,7 +44,8 @@ label, a second quotation sharing one label, and anything it lists as unchecked.
 
 - **Cross-references.** Check that each linked passage supports the stated relation. A
   plausible-sounding one that doesn't is common.
-- **Extra-biblical citations.** Spot-check TWOT roots (`twot_root`, `twot_strongs`), Strong's ids and
+- **Extra-biblical citations.** Spot-check TWOT roots (`twot_root`, `twot_strongs`; their gloss is never
+  TWOT's wording, so "TWOT defines it as" from one is a wrong citation), Strong's ids and
   glosses (`bible_word`) and named commentaries against the source. A wrong number reads exactly
   like a right one.
 - **What each reference and Strong's tag opens.** Each opens a pop-up, so a wrong one is a wrong

@@ -5,7 +5,7 @@ description: "The tech behind this site: mkdocs with React tools bundled in, the
 tags: ["architecture", "mkdocs", "mermaid", "tech-stack"]
 draft: false
 date_created: 2026-07-19
-date_modified: 2026-11-30
+date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -44,7 +44,7 @@ Two databases, two different safety postures, on purpose: `bible-text.db` holds 
 
 The two `*_index.py` generators solve the same problem in the same way: scan this repo's own content frontmatter, write markdown directly into `docs/content/`, and only ever touch a clearly delimited auto-generated section (`<!-- ...-index:auto-start/end -->`) so hand-written prose around them survives re-runs. `commentary_index.py` links a Bible chapter to every study that treats it; `section_index.py` generates the landing page for every directory (fixing what would otherwise be mkdocs falling through to the first alphabetical page when you click a nav section with nothing to show).
 
-There's also an in-progress, not-yet-integrated piece: `references/build/twot/`, an OCR/segmentation pipeline for the Theological Wordbook of the Old Testament. Its committed output today is just `twot_strongs_map.json` (Strong's number → TWOT root/lemma/gloss); the fuller entry-discussion-text extraction is real work-in-progress, not wired into anything above yet.
+There's also an in-progress, not-yet-integrated piece: `references/build/twot/`, an OCR/segmentation pipeline for the Theological Wordbook of the Old Testament. The TWOT root numbers the site uses come from the Open Scriptures Hebrew lexicon instead (`twot_strongs_map.json`: Strong's number → TWOT root, word and short definition); the fuller entry-discussion-text extraction is real work-in-progress, not wired into anything above yet.
 
 ## Quick reference
 

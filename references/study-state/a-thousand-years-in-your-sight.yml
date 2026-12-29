@@ -383,3 +383,5 @@ evidence:
   - {id: ps90-10-esv, what: "ESV Ps 90:10", tool: study_verse, args: {book: Ps, chapter: 90, verse: 10, work_id: esv-study-bible}, expect_contains: "The years of our life are seventy, or even by reason of strength eighty", checked: 2026-10-20}
   - {id: isa40-17-esv, what: "ESV Isa 40:17", tool: study_verse, args: {book: Isa, chapter: 40, verse: 17, work_id: esv-study-bible}, expect_contains: "they are accounted by him as less than nothing and emptiness", checked: 2026-10-20}
   - {id: heb1-8-12-esv, what: "Heb 1:8 'of the Son' + 1:12 years no end", tool: study_verse, args: {book: Heb, chapter: 1, verse: 8, verse_end: 12, work_id: esv-study-bible}, expect_contains: "your years will have no end", checked: 2026-10-20}
+lexicon_credit_2026-12-29:
+  changed: "Definitions credited to TWOT came from the Open Scriptures index, whose glosses are mostly BDB's. Now credited to the open source they come from."

@@ -344,3 +344,5 @@ review_2026-12-27:
   minor: []
   timeline: "docs/data/chronology.json now opens this study from the last-days view (#last-days), at the section that treats each event."
   status_after: "Author approved the fixes the same day. Applied: reign linked to the wife study; one sentence tightened."
+lexicon_credit_2026-12-29:
+  changed: "Definitions credited to TWOT came from the Open Scriptures index, whose glosses are mostly BDB's. Now credited to the open source they come from."

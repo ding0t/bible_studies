@@ -8,7 +8,7 @@ draft: false
 primary_passage: "Revelation 20:7-21:8"
 bible_references: ["Revelation 20:7-15", "Revelation 21:1-8", "Revelation 22:1-5", "Revelation 22:13", "Revelation 22:17", "Revelation 17:11", "Revelation 7:9", "Revelation 7:15", "Revelation 13:1", "Isaiah 65:17-25", "Isaiah 66:22", "Isaiah 43:19", "Isaiah 25:8", "Isaiah 55:1", "Isaiah 60:21", "Isaiah 61:1-2", "1 Peter 3:21", "Leviticus 12:3", "Romans 8:21", "Hebrews 1:12", "Luke 4:17-19", "Ephesians 1:10", "Revelation 20:5", "Revelation 21:27", "2 Peter 3:6-7", "2 Peter 3:7-13", "2 Peter 2:9", "Genesis 8:22", "Genesis 9:11", "Luke 17:30", "2 Thessalonians 1:7-8", "2 Peter 2:5", "1 Peter 3:20", "2 Samuel 7:14", "Leviticus 9:1", "Leviticus 9:23-24", "Leviticus 14:10", "Leviticus 23:36", "Leviticus 23:39-40", "Genesis 17:12", "Exodus 22:30", "Leviticus 26:11-12", "Ezekiel 37:27", "Zechariah 14:16", "Daniel 12:2", "John 1:14", "John 7:37-38", "Matthew 28:1", "Matthew 24:3", "1 Corinthians 15:23", "Matthew 19:28", "Mark 10:30", "Luke 1:33", "Luke 20:34-36", "Ephesians 1:21", "Ephesians 2:7", "Hebrews 2:5", "Hebrews 4:9", "Hebrews 6:5", "Hebrews 12:26-28", "1 Corinthians 15:20", "1 Corinthians 15:24-28", "2 Corinthians 5:17", "Romans 8:19-23"]
 date_created: 2026-09-28
-date_modified: 2026-12-27
+date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5.5
   - anthropic/claude-opus-5.6
@@ -193,13 +193,13 @@ order He set.
 > remembered or come into mind. 18 But be glad and rejoice forever in that which I create; for
 > behold, I create Jerusalem to be a joy, and her people to be a gladness.
 
-"Create" is <span dir="rtl">בָּרָא</span> (*bara*, H1254), the verb of Genesis 1:1. The
-*Theological Wordbook of the Old Testament* notes that in its basic form it "is used … only of God's
-activity and is thus a purely theological term," and that it "denotes the concept of 'initiating
-something new,'" citing this verse (TWOT 278). "New" is <span dir="rtl">חָדָשׁ</span> (*chadash*,
+"Create" is <span dir="rtl">בָּרָא</span> (*bara*, H1254), the verb of Genesis 1:1. In its basic
+form the verb occurs 38 times in the Hebrew Bible, and the one who creates is God every time. Isaiah
+uses it for what no one has heard of before. God promises "new things" and says, "They are created
+now, and not long ago" (Isaiah 48:6-7, BSB). "New" is <span dir="rtl">חָדָשׁ</span> (*chadash*,
 H2319). Isaiah uses the same verb for the city in the next breath: "I create Jerusalem to be a joy"
-(Isaiah 65:18). The new creation and the new Jerusalem arrive together in Isaiah and together in Revelation
-21:1-2.
+(Isaiah 65:18). The new creation and the new Jerusalem arrive together in Isaiah and together in
+Revelation 21:1-2.
 
 The next chapter adds how long it lasts, and who it is kept for: "For as the new heavens and the new
 earth that I make shall remain before me, says the LORD, so shall your offspring and your name
@@ -500,8 +500,9 @@ cannot be shaken" (Hebrews 12:28, ESV).
   7:37.
 - *NIV Biblical Theology Study Bible* (Zondervan) — notes on Revelation 21:1-8, consulted.
 - CSB and LSB translators' footnotes on Revelation 21:3 ("tent", "tabernacle").
-- R. Laird Harris, Gleason L. Archer and Bruce K. Waltke, eds., *Theological Wordbook of the Old
-  Testament* (Moody), entry 278, בָּרָא (*bara*), by Thomas E. McComiskey.
+- Francis Brown, S. R. Driver and Charles A. Briggs, *A Hebrew and English Lexicon of the Old
+  Testament* (1906, public domain), on <span dir="rtl">בָּרָא</span> (*bara*): "always of divine
+  activity" in its basic form (the Qal). The 38 uses are counted in MACULA Hebrew.
 - MACULA Greek and Hebrew morphology with Louw-Nida domains, and the Septuagint lemma data (open
   licence) — occurrences of καινός, σκηνόω, ὄγδοος, μέρος and παλιγγενεσία; the Greek Old Testament
   at Isaiah 43:19, 65:17 and Leviticus 23:39.

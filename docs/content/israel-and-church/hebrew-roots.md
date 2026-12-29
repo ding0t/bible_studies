@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Colossians 2:16-17"
 bible_references: ["2 Timothy 3:16-17", "2 Timothy 3:8", "Luke 24:25-27", "Luke 24:44", "Matthew 5:17-18", "Hebrews 10:1", "1 Corinthians 5:7-8", "Leviticus 23:2-4", "Genesis 2:2-3", "Psalm 119:105", "Romans 15:4", "Acts 17:11", "Galatians 5:1-4", "Acts 15:1-29", "Acts 21:20-25", "Romans 11:13-18", "Ephesians 2:11-16", "Ephesians 3:4-6", "Colossians 2:14", "Hebrews 7:12", "Hebrews 8:5", "Romans 14:5-6", "Exodus 31:17", "Malachi 3:1", "Revelation 3:21", "Romans 5:14", "John 2:13", "John 7:10", "Jude 1:9", "Jude 1:14-15", "Deuteronomy 34:5-7", "Acts 24:14", "John 1:41", "John 4:22", "John 4:25", "Acts 17:2-3", "Luke 1:32-33", "Acts 1:6-11", "Acts 2:30-36", "Acts 3:18-22", "Acts 8:32-35", "Romans 9:4-5", "Romans 15:8-9", "Romans 1:3", "Galatians 3:16", "Hebrews 7:14", "Matthew 1:1", "Matthew 1:22-23", "Matthew 2:5-6", "Matthew 21:4-5", "Mark 1:2-3", "2 Corinthians 1:20", "Micah 5:2", "Isaiah 7:14", "Isaiah 53:7-8", "Zechariah 9:9", "Zechariah 14:4", "Psalm 2:2", "Psalm 16:10", "Psalm 110:1", "Daniel 9:25-26", "Leviticus 4:3", "1 Samuel 24:6"]
 date_created: 2025-05-21
-date_modified: 2026-12-26
+date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -234,15 +234,17 @@ through in full.
 ### Torah
 
 **Torah**, <span dir="rtl">תּוֹרָה</span> (*torah*, toh-RAH, H8451), is usually rendered "law" in
-English. TWOT glosses it *direction*, a noun from <span dir="rtl">יָרָה</span> (*yarah*, yah-RAH,
-H3384), a verb that can mean to point out or to teach. Jesus held every letter of it in place: "Not
-an iota, not a dot, will pass from the Law until all is accomplished" (Matthew 5:18), and He warned against
-relaxing the least of its commandments (Matthew 5:19). He also said why He came: "to fulfill" the Law and the
-Prophets (Matthew 5:17, ESV). Matthew uses that verb, πληρόω (*plēroō*, G4137), twelve times of Scripture coming to
-its fulfilment, from the virgin's son (Matthew 1:22) to the thirty pieces of silver (Matthew 27:9). Hebrews names what
-follows: "when there is a change in the priesthood, there is necessarily a change in the law as well"
-(Hebrews 7:12, ESV). **So the Torah stands as Scripture to its last stroke, and it reaches its goal in
-Christ.** Read it as the psalmist did, as a lamp to walk by (Psalm 119:105), and look for Him in it.
+English. The Brown-Driver-Briggs lexicon defines it as "direction, instruction, law." It is a noun
+from <span dir="rtl">יָרָה</span> (*yarah*, yah-RAH, H3384), a verb that can mean to point out or to
+teach. Jesus held every letter of it in place: "Not an iota, not a dot, will pass from the Law until
+all is accomplished" (Matthew 5:18), and He warned against relaxing the least of its commandments
+(Matthew 5:19). He also said why He came: "to fulfill" the Law and the Prophets (Matthew 5:17, ESV).
+Matthew uses that verb, πληρόω (*plēroō*, G4137), twelve times of Scripture coming to its
+fulfilment, from the virgin's son (Matthew 1:22) to the thirty pieces of silver (Matthew 27:9).
+Hebrews names what follows: "when there is a change in the priesthood, there is necessarily a change
+in the law as well" (Hebrews 7:12, ESV). **So the Torah stands as Scripture to its last stroke, and
+it reaches its goal in Christ.** Read it as the psalmist did, as a lamp to walk by (Psalm 119:105),
+and look for Him in it.
 
 ### Festivals
 
@@ -337,8 +339,9 @@ Trumpets](../feasts/trumpets.md).
 - ESV Bible (Crossway) — primary translation quoted throughout.
 - MACULA Hebrew (WLC) Linguistic Dataset, via this repo's `references/build/bible-text.db` — Hebrew
   forms above.
-- *Theological Wordbook of the Old Testament* (Moody, 1980) — root glosses for <span dir="rtl">תּוֹרָה</span> (*torah*,
-  H8451, "direction") and <span dir="rtl">מוֹעֵד</span> (*moed*, H4150, "appointed time"), via this repo's TWOT lookup tools.
+- Francis Brown, S. R. Driver and Charles A. Briggs, *A Hebrew and English Lexicon of the Old
+  Testament* (1906, public domain) — the entries on <span dir="rtl">תּוֹרָה</span> (*torah*, H8451)
+  and <span dir="rtl">מוֹעֵד</span> (*moed*, H4150, "appointed time, place, meeting").
 - Mishnah, Sefaria Community Translation (CC0), via [sefaria.org](https://www.sefaria.org) — the
   source behind the Mishnah citations on the Feasts pages linked above.
 

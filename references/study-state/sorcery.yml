@@ -416,3 +416,5 @@ review_2026-12-26:
     - "References trimmed of material no longer in the body. 'The hinge' moved up; new sub-headings."
   open:
     - "RESOLVED 2026-12-26: 1 Samuel 28:6 has shaal of the LORD and 28:7 darash of the medium; 1 Chronicles 10:14 denies darash. Marked likely, since 10:13 uses both verbs of the medium."
+lexicon_credit_2026-12-29:
+  changed: "Definitions credited to TWOT came from the Open Scriptures index, whose glosses are mostly BDB's. Now credited to the open source they come from."

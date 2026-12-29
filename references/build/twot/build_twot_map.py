@@ -2,8 +2,8 @@
 already-forked, already-verified open-data/hebrew-lexicon submodule's
 LexicalIndex.xml -- the Open Scriptures project's own unified numbering
 cross-reference. This is a bare correspondence between numbering schemes
-(which TWOT entry a given Strong's/BDB entry maps to), not TWOT's copyrighted
-prose, so it lives in the open tier even though the TWOT commentary text
+(which TWOT entry a given Strong's/BDB entry maps to). The gloss is the index's own, mostly
+the opening words of BDB; none of it is TWOT's copyrighted prose, so it lives in the open tier even though the TWOT commentary text
 itself (sourced separately via OCR) cannot.
 """
 import json

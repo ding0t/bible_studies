@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Psalm 90:1-17"
 bible_references: ["Psalm 90:1-17", "Psalm 89:46-52", "Psalm 92:1-14", "Psalm 106:45", "Psalm 102:27", "Exodus 32:12-14", "Exodus 34:6", "Numbers 14:29", "Numbers 14:34", "Deuteronomy 33:1", "Genesis 3:19", "Ecclesiastes 6:6", "Judges 7:19", "Hebrews 1:8-12", "Hebrews 13:8", "John 1:14", "2 Timothy 1:10", "1 Corinthians 15:58", "2 Peter 3:4", "2 Peter 3:8-9"]
 date_created: 2026-09-26
-date_modified: 2026-12-27
+date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -152,12 +152,13 @@ verse 4 a statement of scale.
 
 The psalm's own word for God's eternity is <span dir="rtl">עוֹלָם</span> (*olam*, H5769), used twice
 in verse 2 — <span dir="rtl">מֵעוֹלָם עַד־עוֹלָם</span> (*me'olam ad-olam*), which the MACULA gloss
-renders "from antiquity to perpetuity" and TWOT defines as "long duration" (root 1631a). It is a
-word for the *extent* of time. And the psalm keeps addressing God inside time after verse 4: "Return,
-O LORD! How long?" (Psalm 90:13); "for as many days as you have afflicted us, and for as many years as
-we have seen evil" (Psalm 90:15). The *NIV Biblical Theology Study Bible* reads verse 4 the same way, as
-marking "the difference between the Lord's and humankind's existence in time," and says God
-"does not account for time in the same way that humans do."
+renders "from antiquity to perpetuity" and the Brown-Driver-Briggs lexicon defines as "long
+duration, antiquity, futurity." It is a word for the *extent* of time. And the psalm keeps
+addressing God inside time after verse 4: "Return, O LORD! How long?" (Psalm 90:13); "for as many
+days as you have afflicted us, and for as many years as we have seen evil" (Psalm 90:15). The *NIV
+Biblical Theology Study Bible* reads verse 4 the same way, as marking "the difference between the
+Lord's and humankind's existence in time," and says God "does not account for time in the same way
+that humans do."
 
 ### Is God outside time?
 
@@ -368,8 +369,9 @@ becomes the song of people who flourish in His house.
 - **NIV Cultural Backgrounds Study Bible** (Zondervan) — note on the title of Psalm 92.
 - **Legacy Standard Bible** (Lockman Foundation / Three Sixteen) and **CSB Ancient Faith Study
   Bible** (Holman) — footnotes on Psalm 90:1, 12 and 13.
-- **Theological Wordbook of the Old Testament** (Harris, Archer, Waltke, eds.) — roots 1581a
-  (*ma'on*), 1631a (*olam*), 2340 (*shuv*), 1213 (*manah*), 1344 (*nacham*), 698a (*chesed*).
+- **Francis Brown, S. R. Driver and Charles A. Briggs, *A Hebrew and English Lexicon of the Old
+  Testament*** (1906, public domain) — the entries on *ma'on*, *olam*, *shuv*, *manah*, *nacham* and
+  *chesed*. TWOT numbers are from the Open Scriptures Hebrew lexicon (CC BY 4.0).
 - Original-language data from this project's `bible-text.db` — MACULA Hebrew (WLC) glosses and the
   unfoldingWord interlinear for Psalm 90:1-17, Psalm 92:2, 4, Psalm 106:45, Exodus 32:12 and Genesis
   3:19.

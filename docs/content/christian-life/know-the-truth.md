@@ -7,7 +7,7 @@ draft: false
 primary_passage: "John 8:31-47"
 bible_references: ["John 18:37-38", "John 1:14", "John 1:17", "John 14:6", "John 16:13", "John 17:17", "Exodus 34:6", "Psalm 31:5", "Psalm 119:160", "Isaiah 65:16", "Revelation 3:14", "Hebrews 6:18", "Luke 1:4", "Luke 23:46", "1 John 2:21", "1 John 4:6", "1 John 5:20", "Genesis 3:1", "Genesis 3:4", "2 Corinthians 4:4", "2 Corinthians 11:3", "2 Corinthians 11:14", "Revelation 12:9", "2 Thessalonians 2:10-11", "Romans 1:25", "Romans 11:1", "Romans 11:29", "John 1:12", "2 Thessalonians 2:7", "Ephesians 4:14-15", "Ephesians 6:14", "1 Timothy 3:15", "2 Timothy 3:7"]
 date_created: 2026-09-25
-date_modified: 2026-11-15
+date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -84,9 +84,9 @@ In Jesus' name. Amen.
 ### Emet: what is firm
 
 The Old Testament word is <span dir="rtl">אֱמֶת</span> (*emet*, H571; "EH-met"). It comes from the
-root <span dir="rtl">אָמַן</span> (*aman*, H539), and the *Theological Wordbook of the Old Testament* files
-it under that root with the gloss "firmness" (TWOT 116k). *Emet* occurs 127 times. What is *emet* is
-what holds when you put your weight on it.
+root <span dir="rtl">אָמַן</span> (*aman*, H539), and the Brown-Driver-Briggs lexicon defines *emet*
+as "firmness, faithfulness, truth." *Emet* occurs 127 times. What is *emet* is what holds when you
+put your weight on it.
 
 So the word describes God before it describes a sentence. When the LORD proclaims His own name to
 Moses, He ends with it: "a God merciful and gracious, slow to anger, and abounding in steadfast love
@@ -303,8 +303,8 @@ Timothy 3:7, ESV). Jesus promised arrival — "you will know the truth" — to t
 - **NIV Biblical Theology Study Bible** (Zondervan) — notes on John 8:32 and 8:44.
 - **NIV Cultural Backgrounds Study Bible** (Zondervan) — notes on John 8:31 and 8:33.
 - **CSB Ancient Faith Study Bible** (Holman) — footnote on John 8:44.
-- **Theological Wordbook of the Old Testament** — root 116 (*aman*) and 116k (*emet*), from this
-  project's TWOT root map.
+- **Francis Brown, S. R. Driver and Charles A. Briggs, *A Hebrew and English Lexicon of the Old
+  Testament*** (1906, public domain) — the entry on *emet*.
 - Original-language data from this project's `bible-text.db` — MACULA Hebrew (WLC) and Greek
   (SBLGNT) for <span dir="rtl">אֱמֶת</span> (*emet*, H571), <span dir="rtl">אָמֵן</span> (*amen*,
   H543) and ἀλήθεια (*alētheia*, G225), with the occurrence counts given above; unfoldingWord

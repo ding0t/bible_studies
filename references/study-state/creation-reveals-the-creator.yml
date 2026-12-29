@@ -267,3 +267,5 @@ review_2026-12-26:
     - "Science corrected: syn3.0's 473 genes; Type III system descended from the flagellum (Abby and Rocha 2012); upright trees buried quickly on the mainstream view too; Schweitzer once held a young earth; JWST masses revised (Chworowsky 2024); Paluxy withdrawn 1986."
     - "The young earth stated as the site's own view, with a link to the FAQ."
   read_in_summary_only: ["Abby and Rocha 2012", "Chworowsky 2024", "Carriveau and Han 1976", "Morris 1986"]
+lexicon_credit_2026-12-29:
+  changed: "Definitions credited to TWOT came from the Open Scriptures index, whose glosses are mostly BDB's. Now credited to the open source they come from."

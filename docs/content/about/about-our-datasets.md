@@ -87,11 +87,13 @@ is the check to run when a study says what the dispensational reading holds.
 
 ## TWOT: one source, split across two tiers
 
-The *Theological Wordbook of the Old Testament* splits across two tiers. Its bare facts, the
-Strong's number that points to a TWOT root with its lemma and one-line gloss, are committed as a
-plain JSON map (`references/build/twot/twot_strongs_map.json`) and used freely. Its discussion
-prose, the paragraphs of argument behind each root, is quotation-only: cited by root number and
-gloss, and quoted a sentence at a time with attribution.
+The *Theological Wordbook of the Old Testament* splits across two tiers. Its root numbers are open.
+The Open Scriptures Hebrew lexicon (CC BY 4.0) lists the TWOT number for each Strong's number, with
+the word and a short definition, and the site keeps that index as
+`references/build/twot/twot_strongs_map.json`. **Those short definitions are the open lexicon's own,
+mostly the opening words of Brown-Driver-Briggs.** A study that quotes one credits Brown, Driver and
+Briggs. TWOT's articles, the paragraphs of argument behind each root, are quotation-only: quoted a
+sentence at a time with attribution.
 
 ## What sits outside both databases
 

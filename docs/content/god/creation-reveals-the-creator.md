@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Romans 1:19-23"
 bible_references: ["Psalm 19:1-4", "Acts 14:15-17", "Acts 17:24-28", "Job 38:4-7", "Ephesians 2:10", "Colossians 1:15-17", "Hebrews 1:1-3", "Romans 10:14-17", "Romans 3:11", "Romans 10:18", "Psalm 19:7", "Psalm 106:20", "Deuteronomy 4:16-18", "Acts 17:30-31", "Job 41:33", "Exodus 20:11"]
 date_created: 2026-08-04
-date_modified: 2026-12-27
+date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -204,7 +204,7 @@ Romans 1:19-23 makes a real, specific claim. Every person, everywhere, has been 
 - **ESV Bible** (Crossway) -- primary translation quoted throughout.
 - **World English Bible** (WEB, public domain), **NASB 2020** and **NIV** -- translation comparison; no meaningful divergence on Romans 1:20 among the versions compared.
 - ***ESV Study Bible*** (Crossway, 2016) -- notes on Romans 1:18-32 and 1:19-20, consulted for general revelation's limits.
-- **TWOT** (*Theological Wordbook of the Old Testament*, Harris, Archer & Waltke) -- roots and glosses for *behemot* (H930, root 208b) and *livyatan* (H3882, root 1089b).
+- **Francis Brown, S. R. Driver and Charles A. Briggs, *A Hebrew and English Lexicon of the Old Testament*** (1906, public domain) -- the entries on *behemot* (H930), which it reads as the hippopotamus, and *livyatan* (H3882).
 - **MACULA Greek Linguistic Datasets** (SBLGNT, Biblica/Clear Bible, CC BY 4.0) -- source of the word studies and clause syntax for Romans 1:19-20.
 - [Behemoth and Leviathan: The Lord's Two Exhibits in Job 40-41](behemoth-and-leviathan.md) -- the companion study on Job 40-41, carrying the Hebrew, Septuagint and Ugaritic sources for that material.
 - **Answers in Genesis** -- primary source for the young-earth readings throughout: the dinosaurs section (answersingenesis.org/dinosaurs/), David Menton, "Does Soft Tissue in Fossils Confirm a Young Earth?" (2012), Ken Ham, "Does the James Webb Space Telescope Show the Big Bang Didn't Happen?" (2022), and its irreducible-complexity/DNA articles.

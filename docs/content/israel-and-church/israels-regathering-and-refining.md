@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Ezekiel 36:22-28; Zechariah 12:10-13:9"
 bible_references: ["Ezekiel 33:21", "Ezekiel 36:22-28", "Ezekiel 36:31-32", "Ezekiel 37:11-12", "Ezekiel 37:15-22", "Ezekiel 20:34-37", "Zechariah 1:1", "Zechariah 10:8-10", "Zechariah 10:6-7", "Ezekiel 38:8", "Ezekiel 20:38", "Ezra 7:6", "Romans 9:24", "Amos 9:11", "Isaiah 27:9", "John 19:35", "Zechariah 12:10", "Zechariah 13:1", "Zechariah 13:3", "Zechariah 13:7-9", "Amos 9:15", "Isaiah 11:11", "Isaiah 59:20", "Psalm 14:7", "Hosea 1:9-10", "Hosea 5:15", "Deuteronomy 4:30-31", "Jeremiah 30:7", "Daniel 12:1", "Numbers 25:8", "1 Samuel 31:4", "Matthew 24:15-20", "Matthew 26:31", "John 19:37", "Acts 1:6-7", "Acts 15:14-16", "Romans 9:25-26", "Romans 11:26-27", "Romans 11:29", "John 19:34", "Revelation 1:7"]
 date_created: 2026-09-26
-date_modified: 2026-11-15
+date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -239,10 +239,10 @@ shepherd: "Strike the shepherd, and the sheep will be scattered" (Zechariah 13:7
 > and test them as gold is tested. They will call upon my name, and I will answer them. I will say,
 > 'They are my people'; and they will say, 'The LORD is my God.'
 
-"Refine" is <span dir="rtl">צָרַף</span> (*tsaraph*, H6884; "tsah-RAF"), which the *Theological
-Wordbook of the Old Testament* glosses "smelt" (TWOT 1972). A smelter heats ore to draw the metal out
-of it, and he does it to metal he intends to keep. The covenant formula closes the verse, *they are
-my people*, *the LORD is my God*, spoken over the refined remnant of Israel itself.
+"Refine" is <span dir="rtl">צָרַף</span> (*tsaraph*, H6884; "tsah-RAF"), which the
+Brown-Driver-Briggs lexicon defines as "smelt, refine, test." A smelter heats ore to draw the metal
+out of it, and he does it to metal he intends to keep. The covenant formula closes the verse, *they
+are my people*, *the LORD is my God*, spoken over the refined remnant of Israel itself.
 
 **When the refining happens is contested.** Jesus applied Zechariah 13:7 to His own arrest (Matthew 26:31), so
 some readers place the scattering and refining of Zechariah 13:8-9 in the first century, in the years leading
@@ -400,8 +400,8 @@ his line follows Isaiah's Greek closely.
   12:10-14, 13:8-9.
 - **NKJV Cultural Backgrounds Study Bible** and **NIV Cultural Backgrounds Study Bible** (Zondervan) —
   notes on Romans 11:26 and Paul's blending of Isaiah 59:20 with Psalm 14:7.
-- **Theological Wordbook of the Old Testament** — roots 1972 (*tsaraph*) and 449 (*daqar*), from this
-  project's TWOT root map.
+- **Francis Brown, S. R. Driver and Charles A. Briggs, *A Hebrew and English Lexicon of the Old
+  Testament*** (1906, public domain) — the entries on *tsaraph* and *daqar*.
 - Original-language data from this project's `bible-text.db` — MACULA Hebrew (WLC) for
   <span dir="rtl">צָרַף</span> (*tsaraph*, H6884) and <span dir="rtl">דָּקַר</span> (*daqar*,
   H1856); unfoldingWord interlinear for Zechariah 12:10 and 13:9; SBLGNT and Brenton's Septuagint for

@@ -8,7 +8,7 @@ draft: false
 primary_passage: "Genesis 6:1-4"
 bible_references: ["Genesis 1:24-25", "Genesis 3:15", "Genesis 6:1-13", "Genesis 7:1", "Genesis 17:1", "Exodus 12:5", "Luke 3:36-38", "Hebrews 2:14", "Genesis 9:19", "Genesis 14:5", "Numbers 13:22", "Numbers 13:25-33", "Deuteronomy 1:28", "Numbers 14:36-37", "Deuteronomy 2:10-11", "Deuteronomy 2:20-21", "Deuteronomy 3:11", "Deuteronomy 9:2", "Joshua 11:21-22", "Joshua 15:13-14", "Amos 2:9", "1 Samuel 17:4", "2 Samuel 21:15-22", "1 Chronicles 20:4-8", "Psalm 29:1", "Psalm 89:6", "Daniel 3:25-28", "Matthew 22:30", "Luke 17:26-27", "Job 1:6", "Job 2:1", "Job 38:7", "2 Peter 2:4-5", "Jude 1:6-7", "Matthew 24:37-39"]
 date_created: 2026-08-04
-date_modified: 2026-12-26
+date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -227,7 +227,7 @@ Some things are left open: who the sons of God were, though the evidence leans o
 - The Septuagint in the editions of Brenton and Swete, for *gigantes* and for the two readings of Genesis 6:2.
 - Justin Martyr, *Second Apology* 5 (*Ante-Nicene Fathers* 1), and Julius Africanus, *Chronography* (*Ante-Nicene Fathers* 6).
 - Ruth Hestrin and Miriam Tadmor, "A Hoard of Tools and Weapons from Kfar Monash," *Israel Exploration Journal* 13 (1963) — the original publication of the hoard, which this study knows only second-hand.
-- MACULA Hebrew (WLC) and the *Theological Wordbook of the Old Testament* — Strong's numbers, roots and glosses.
+- MACULA Hebrew (WLC) and the Open Scriptures Hebrew lexicon (CC BY 4.0) — Strong's numbers, roots and short definitions.
 - Dead Sea Scroll 4Q51 at 1 Samuel 17:4, in the ETCBC transcription.
 - 1 Enoch 7 and 15, and Jubilees 5, trans. R. H. Charles — ancient Jewish books, useful for what readers believed, and not Scripture.
 - Chuck Missler's teaching on Genesis 6 (Koinonia House, [khouse.org](https://www.khouse.org/)) — already cited elsewhere on this site (see [The Rapture](../last-things/rapture.md)) as a starting point for dispensational prophecy teaching; his well-known reading connects the Nephilim to a targeted corruption of the messianic bloodline and to a possible end-times recurrence. That extension goes beyond what this study's own exegesis of Matthew 24:37 supports (see above) — worth hearing as a popular voice in this tradition, not adopted here as this study's conclusion.

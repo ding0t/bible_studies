@@ -147,3 +147,5 @@ read_2026-10-01:
   left_alone: "'The fast God chooses' (216 words, Isaiah 58 then Zechariah/Jeremiah/Mishnah) reads cleanly as one unit; its anchor is linked from the Isaiah 58:6 misuse section."
   validate: "npm run validate: no fasting.md warnings"
   verifies_nothing: "Structure only; accuracy rests on review_2026-10-01 above."
+lexicon_credit_2026-12-29:
+  changed: "Definitions credited to TWOT came from the Open Scriptures index, whose glosses are mostly BDB's. Now credited to the open source they come from."

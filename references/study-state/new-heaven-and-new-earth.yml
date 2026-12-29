@@ -213,3 +213,6 @@ review_2026-12-27:
     - "Discussion questions have no facet labels and no Be Transformed question (already queued in the discussion-questions sweep)."
   timeline: "docs/data/chronology.json now opens this study from the last-days view (#last-days), at the section that treats each event."
   status_after: "Author approved the fixes the same day. Applied: Booths closing day disclosed, Ezek 43:27 row and references added, resurrection line and thirty-four years corrected, links."
+lexicon_credit_2026-12-29:
+  changed: "Definitions credited to TWOT came from the Open Scriptures index, whose glosses are mostly BDB's. Now credited to the open source they come from."
+  bara: "MACULA Hebrew: 38 Qal, God the subject of each; 10 Niphal; 5 Piel and 1 Hiphil, the human senses. BDB on the Qal: 'always of divine activity'."

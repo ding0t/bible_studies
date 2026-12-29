@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Exodus 25:10-22"
 bible_references: ["Exodus 25:10-22", "Exodus 16:33-34", "Exodus 40:20-21", "Leviticus 16:2", "Leviticus 16:12-16", "Numbers 7:89", "Numbers 10:33-36", "Numbers 17:10", "Joshua 3:3-4", "1 Samuel 4:3-4", "1 Samuel 4:11", "1 Samuel 4:21-22", "1 Samuel 5:3-4", "2 Samuel 6:6-7", "1 Kings 6:23-28", "1 Kings 8:6-11", "1 Chronicles 28:2", "2 Chronicles 35:3", "Psalm 99:1", "Psalm 132:7-8", "Jeremiah 3:16-17", "Genesis 50:26", "2 Kings 12:9", "Romans 1:13", "Romans 3:23-26", "Ephesians 1:9", "Hebrews 4:16", "Hebrews 9:4-7", "Revelation 11:19", "Revelation 21:22", "Exodus 19:16", "Exodus 2:3", "2 Kings 25:13-17", "Numbers 4:15", "Hebrews 8:5", "Exodus 25:9", "Exodus 25:40", "1 Kings 8:8", "Leviticus 16:34", "Jeremiah 3:6", "Jeremiah 52:17-23", "Ezekiel 43:14", "Exodus 40:23", "Leviticus 24:8", "Romans 1:18"]
 date_created: 2026-09-28
-date_modified: 2026-12-21
+date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -162,14 +162,14 @@ seen from the Holy Place" (1 Kings 8:8, ESV).
 
 ### The word
 
-"Mercy seat" is <span dir="rtl">כַּפֹּרֶת</span> (*kapporet*, kah-POH-ret, H3727). It occurs 27 times,
-all in Exodus, Leviticus 16, Numbers 7:89 and 1 Chronicles 28:11, and always of this lid. The
-*Theological Wordbook of the Old Testament* files it under the root of <span dir="rtl">כִּפֶּר</span>
-(*kipper*, H3722, "make atonement") and glosses it "propitiatory." The *ESV Study Bible* is more cautious:
-the noun "may be related" to *kipper* (note on Exodus 25:17-22). The *Legacy Standard Bible* footnotes
-it "Or propitiatory seat, place of atonement," and the NIV translates it "atonement cover." The Greek
-Old Testament rendered it ἱλαστήριον (*hilastērion*, hil-as-TAY-ree-on, G2435), and that word matters
-in Romans.
+"Mercy seat" is <span dir="rtl">כַּפֹּרֶת</span> (*kapporet*, kah-POH-ret, H3727). It occurs 27
+times, all in Exodus, Leviticus 16, Numbers 7:89 and 1 Chronicles 28:11, and always of this lid. The
+Brown-Driver-Briggs lexicon defines it as "propitiatory" and derives it from the root of
+<span dir="rtl">כִּפֶּר</span> (*kipper*, H3722, "make atonement"). The *ESV Study Bible* is more
+cautious: the noun "may be related" to *kipper* (note on Exodus 25:17-22). The *Legacy Standard
+Bible* footnotes it "Or propitiatory seat, place of atonement," and the NIV translates it "atonement
+cover." The Greek Old Testament rendered it ἱλαστήριον (*hilastērion*, hil-as-TAY-ree-on, G2435),
+and that word matters in Romans.
 
 ### The voice from between the cherubim
 
@@ -399,8 +399,8 @@ you will find mercy there.
   25:10, Jeremiah 3:16, Romans 3:25, Hebrews 9:5 and Revelation 11:19.
 - ***NIV Cultural Backgrounds Study Bible*** (Zondervan, 2016), eds. Craig S. Keener and John H.
   Walton — notes on Exodus 25:16 (throne or footstool), Romans 3:25 and Revelation 11:19.
-- ***Theological Wordbook of the Old Testament***, eds. R. Laird Harris, Gleason L. Archer Jr. and
-  Bruce K. Waltke (Moody, 1980) — entry 1023c, *kapporet*.
+- ***A Hebrew and English Lexicon of the Old Testament***, by Francis Brown, S. R. Driver and
+  Charles A. Briggs (1906, public domain) — the entry on *kapporet*.
 - ***Legacy Standard Bible*** (Lockman, 2021) — footnotes on Exodus 25:17 and Romans 3:25. ***KJV***
   and ***ASV*** compared at Exodus 25:12.
 - ***2 Maccabees*** 2:4-8, King James Version Apocrypha (public domain). Extra-biblical; cited as

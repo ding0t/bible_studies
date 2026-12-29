@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Exodus 3:13-15"
 bible_references: ["Exodus 3:11-15", "Exodus 6:2-8", "Exodus 33:18-19", "Exodus 34:5-7", "Genesis 14:18-22", "Genesis 15:2", "Genesis 15:7", "Genesis 16:13", "Genesis 17:1-2", "Genesis 22:7-14", "Exodus 15:23-26", "Exodus 17:15", "Judges 6:22-24", "1 Samuel 1:10-11", "Ruth 1:20", "Isaiah 7:14", "Isaiah 9:6", "Isaiah 10:21", "Jeremiah 23:5-6", "Jeremiah 33:16", "Numbers 13:16", "Matthew 1:21-23", "Matthew 27:46", "John 8:58", "John 17:11", "Philippians 2:9-11", "Isaiah 45:23", "Joel 2:32", "Romans 10:13", "Matthew 28:19", "Genesis 4:26", "Isaiah 42:8", "1 Samuel 1:3", "Numbers 21:8-9", "Isaiah 11:10", "John 1:29", "John 3:14", "2 Corinthians 5:21", "1 Corinthians 1:30", "Exodus 17:9-11", "Genesis 49:25", "Numbers 14:17-19", "Genesis 1:1", "Isaiah 6:1", "Judges 6:12"]
 date_created: 2026-10-18
-date_modified: 2026-12-26
+date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -238,9 +238,11 @@ the fifth promises "blessings of the breasts and of the womb" (Genesis 49:25, ES
 
 What *Shaddai* means is contested. The Greek translators did not agree on it: "your God" at Genesis
 17:1, "the Sufficient One" (*ho hikanos*) at Ruth 1:20 and "the Almighty" (*pantokratōr*) at Job
-5:17 (Brenton LXX). The *Theological Wordbook of the Old Testament* (TWOT 2333) gives "sufficient".
-What Genesis shows is clearer than the etymology: *El Shaddai* is the name God gave to people who could not have children, as He promised
-them nations.
+5:17 (Brenton LXX). The United Bible Societies' Hebrew dictionary marks the "exact meaning unsure"
+and suggests "the All-Sufficient One". The Brown-Driver-Briggs lexicon of 1906 called the origin
+doubtful and knew of no modern scholar who held to "sufficient". What Genesis shows is clearer than
+the etymology: *El Shaddai* is the name God gave to people who could not have children, as He
+promised them nations.
 
 The same name is on the lips of the grieving. Naomi, widowed and childless, said, "the Almighty has
 dealt very bitterly with me" (Ruth 1:20, ESV), and the book of Job uses it 31 times. Scripture
@@ -531,8 +533,9 @@ of Jesus](../jesus/names-of-jesus.md) follows the names the rest of Scripture gi
   "the LORD God of hosts".
 - **Greek.** Brenton's Septuagint (Exodus 3:14; Numbers 13:16; Genesis 17:1; Ruth 1:20; Job 5:17;
   Isaiah 45:23; Joel 3:5); SBL Greek New Testament.
-- **Lexicons.** *Theological Wordbook of the Old Testament* (Moody), entry 2333 on *Shaddai*;
-  Strong's numbers as tagged.
+- **Lexicons.** United Bible Societies, *Dictionary of Biblical Hebrew* (CC BY-SA 4.0), and Brown,
+  Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament* (1906, public domain), on
+  *Shaddai*; Strong's numbers as tagged.
 - **Study Bibles consulted.** *ESV Study Bible* (Crossway), notes on Exodus 3:13-15 and 6:2-8;
   footnotes in the CSB, LSB and NLT at Exodus 3:14.
 - **Translation.** Scripture quotations are from the ESV® Bible unless marked. Septuagint quotations

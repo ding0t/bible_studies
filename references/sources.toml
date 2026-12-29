@@ -546,6 +546,7 @@ applies_to = ["twot"]
 purpose = "Theological Wordbook of the Old Testament -- Hebrew roots with theological discussion."
 strengths = ["Organised by root, so it shows a word's family rather than one form in isolation. Good for tracing a concept across the Old Testament."]
 limits = [
+  "twot_root and twot_strongs return an open index (Open Scriptures, CC BY 4.0), whose gloss is mostly Brown-Driver-Briggs' and never TWOT's. Credit a definition from them to BDB.",
   "1980, and written from a consciously evangelical standpoint. Its theological judgements are arguments, not data -- attribute them.",
   "Does not carry Strong's homograph suffixes: H1254a and H1254b both resolve to H1254, so a lookup can return two unrelated senses. twot_strongs marks these `matched_without_suffix`; pick deliberately.",
 ]

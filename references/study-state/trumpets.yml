@@ -194,3 +194,5 @@ shout_of_the_king_2026-10-02:
     - "Key Takeaways (Types, Lessons about Jesus), Study outline, bible_references, References updated to match."
   verified: "All quotations against study-notes.db (ESV) / bible-text.db (WLC, SBLGNT, LXX lemmas); Mishnah RH 4:5-6 via sefaria.py (Sefaria Community Translation, CC0)."
   readability: "study_structure.py: 25 sections, median 109 words, longest 366 (What the feast teaches), 0 over target, 0 walls. validate: only Check 18 'occurs once' warnings (rosh hashanah, keleusma) -- both verified. Under word_budget (Check 23 silent). mkdocs build --strict passes."
+lexicon_credit_2026-12-29:
+  changed: "Definitions credited to TWOT came from the Open Scriptures index, whose glosses are mostly BDB's. Now credited to the open source they come from."

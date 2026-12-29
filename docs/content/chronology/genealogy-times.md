@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Genesis 5; Genesis 11:10-32"
 bible_references: ["Genesis 3:15", "Genesis 5:1-32", "Genesis 11:10-32", "Genesis 12:4", "Luke 3:23-38", "Matthew 1:1-17", "Acts 7:4", "Romans 5:12-21", "1 Corinthians 15:22", "1 Corinthians 15:45", "Genesis 4:25-26", "Genesis 10:25-29", "Genesis 46:17-18", "Exodus 6:16-20", "1 Chronicles 3:11-12", "Ruth 4:18-22", "1 Peter 3:20", "2 Peter 3:4-9", "Jude 1:14"]
 date_created: 2026-07-24
-date_modified: 2026-12-26
+date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -354,7 +354,8 @@ together, that gives something like: *Man is appointed mortal sorrow, but the Bl
 down, teaching that his death shall bring the despairing rest.* Whether it holds is
 a question for the lexicon, name by name.
 
-From this repo's TWOT root data (`references/build/twot_lookup.py`):
+From the Open Scriptures Hebrew lexicon, which gives each word's TWOT root number and a short
+definition, mostly from the Brown-Driver-Briggs lexicon:
 
 | Name | Verdict | What's actually attested |
 | --- | --- | --- |
@@ -543,8 +544,8 @@ Years](four-hundred-and-eighty-years.md).
 - Primary texts (queried directly via `references/build/query.py` against
   `references/build/bible-text.db`): `morphhb-wlc` (Westminster Leningrad Codex, MT),
   `ebible-grcbrent` (Brenton Septuagint, LXX), `scrollmapper-SP` (Samaritan Pentateuch)
-- TWOT root/Strong's/gloss data (`twot_strongs_map.json`), queried via
-  `references/build/twot_lookup.py`, for every word study above
+- The Open Scriptures Hebrew lexicon (CC BY 4.0), for the TWOT root numbers and short definitions in
+  every word study above, queried via `references/build/twot_lookup.py`
 - ***NLT Life Application Study Bible*** (Tyndale) — the textual note at Genesis 11:32 recording
   the 145-year reading for Terah and cross-referencing 11:26 and 12:4
 - ***ESV Study Bible*** (Crossway) and ***NIV Biblical Theology Study Bible*** (Zondervan), notes on

@@ -155,3 +155,5 @@ review_2026-09-28:
     - "Plate strip: 'In English Bible order' (in Hebrew order 2 Chronicles 35:3 is last)."
   kept:
     - "Tag 'atonement' is new to the corpus; kept deliberately (propitiation is the page's doctrine)."
+lexicon_credit_2026-12-29:
+  changed: "Definitions credited to TWOT came from the Open Scriptures index, whose glosses are mostly BDB's. Now credited to the open source they come from."

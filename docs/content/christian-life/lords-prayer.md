@@ -8,7 +8,7 @@ draft: false
 primary_passage: "Matthew 6:9-13; Luke 11:2-4"
 bible_references: ["Matthew 6:5-15", "Matthew 6:25-34", "John 1:12", "Galatians 4:4-6", "Psalm 27:10", "Ecclesiastes 5:2", "Ezekiel 36:20-22", "1 Peter 3:15", "John 17:6", "John 12:28", "Matthew 4:1-4", "John 6:35", "Habakkuk 3:17-18", "Philippians 4:11-12", "Colossians 2:13-14", "Matthew 18:21-35", "Luke 23:34", "Hebrews 4:15", "John 17:15", "Luke 22:31-32", "1 Corinthians 10:13", "John 14:13", "Luke 11:1-13", "Isaiah 63:16", "Isaiah 64:8", "Ezekiel 36:23", "Exodus 16:4", "Exodus 16:19-26", "Proverbs 30:8-9", "Deuteronomy 15:1-2", "James 1:13-14", "Matthew 6:33", "1 Kings 18:26-29", "Luke 5:33", "Daniel 2:44", "1 Chronicles 29:11", "Matthew 12:28", "Luke 11:20", "Matthew 25:34", "Acts 1:6-7", "Matthew 26:41", "Revelation 3:10", "Ephesians 4:32", "1 Peter 5:7", "1 Thessalonians 5:17"]
 date_created: 2026-07-22
-date_modified: 2026-12-27
+date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -472,6 +472,9 @@ Either way, read each account first in its own setting before blending the two.
 - *ESV Study Bible* (Crossway) -- notes on Matthew 6:5-15, Matthew 6:13 and Luke 11:1, cited above.
 - World English Bible (WEB), American Standard Version (ASV, 1901), and Young's Literal Translation (YLT) -- used for direct textual/translation comparison, especially the Matthew 6:13 doxology and the Luke 11:2 shorter-text question.
 - MACULA Greek Linguistic Datasets (SBLGNT) and MACULA Hebrew Linguistic Datasets (WLC), queried via this repo's `references/build/bible-text.db` -- source of all morphology, Strong's numbers, and occurrence counts cited above.
-- *Theological Wordbook of the Old Testament* (TWOT), ed. R. Laird Harris, Gleason L. Archer Jr., and Bruce K. Waltke (Moody Publishers) -- root entries for *qadash*/"be set apart" (root 1990) and *choq*/"something prescribed" (root 728a), consulted via this repo's committed TWOT Strong's-number map.
+- Francis Brown, S. R. Driver and Charles A. Briggs, *A Hebrew and English Lexicon of the Old
+  Testament* (1906, public domain) -- the entries on *qadash*, "be set apart, consecrated", and
+  *choq*, "something prescribed". TWOT numbers are from the Open Scriptures Hebrew lexicon (CC BY
+  4.0).
 - Cyprian of Carthage, *On the Lord's Prayer* 8 and 12, and the *Didache* 8:2-3, both quoted from *Ante-Nicene Fathers* vols. 5 and 7 (public domain).
 - Origen and Jerome on *epiousios* -- the ancient uncertainty over this word's derivation (including Jerome's two different Vulgate renderings of the same Greek word in Matthew and Luke) is widely discussed in NT lexical scholarship; consult a critical Matthew or Luke commentary (e.g., W. D. Davies and Dale C. Allison's *Matthew* [ICC], or Joel B. Green's *Luke* [NICNT]) for the fuller textual history.

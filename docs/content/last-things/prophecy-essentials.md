@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Luke 24:27"
 bible_references: ["Micah 5:2", "Matthew 2:1-6", "2 Samuel 5:2", "Isaiah 53:5", "Isaiah 53:9", "Psalm 22:16-18", "John 19:23-24", "Matthew 27:57-60", "Daniel 9:24-27", "Luke 19:41-44", "Matthew 24:1-2", "Matthew 24:33-34", "Matthew 24:14-15", "Matthew 24:21", "Matthew 24:34", "Mark 13:1-8", "Mark 13:14-27", "Mark 13:32", "1 Thessalonians 4:16-17", "1 Thessalonians 5:9", "Revelation 19:11-16", "Revelation 20:1-6", "Colossians 2:16-17", "Micah 5:4", "Isaiah 46:10", "Acts 8:32-35", "1 Peter 2:24", "Luke 22:37", "John 7:42", "Hebrews 2:12", "Luke 21:20-24", "John 20:25-27", "Ephesians 3:4-6"]
 date_created: 2026-07-24
-date_modified: 2026-12-26
+date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -187,10 +187,11 @@ this?" and Philip, "beginning with this Scripture ... told him the good news abo
 says it of the cross: "By his wounds you have been healed" (1 Peter 2:24, ESV). Jesus said it first, of Himself:
 "this Scripture must be fulfilled in me" (Luke 22:37, ESV, quoting Isaiah 53:12).
 
-**Pierced** translates <span dir="rtl">מְחֹלָל</span> (*mecholal*, H2490a), from a Hebrew root that Strong's number H2490
-happens to share with a completely different word, "to profane." TWOT splits the homonyms into
-separate roots: **660**, "bore, pierce," is the one active here, and **661** is "pollute".
-Isaiah uses the verb again of a real wound: "who pierced the dragon" (Isaiah 51:9, ESV).
+**Pierced** translates <span dir="rtl">מְחֹלָל</span> (*mecholal*, H2490a), from a Hebrew root that
+Strong's number H2490 happens to share with a completely different word, "to profane." The
+Brown-Driver-Briggs lexicon lists them as separate words. The one here means "bore, pierce," and the
+other "pollute, defile, profane" (TWOT 660 and 661). Isaiah uses the verb again of a real wound:
+"who pierced the dragon" (Isaiah 51:9, ESV).
 
 > ✝️ Isaiah 53:9 (ESV)
 >
@@ -401,8 +402,9 @@ one knows" (Mark 13:32, ESV).
 - Westminster Leningrad Codex (WLC) and Brenton's Septuagint (LXX), source of the
   Hebrew and Greek cited above. The Nahal Hever psalms scroll (5/6HevPs) is read in the transcription of Abegg, Bowley and
   Cook (CC BY-NC).
-- *Theological Wordbook of the Old Testament* (Archer, Harris & Waltke, Moody Publishers) -- TWOT
-  roots 660/661 (*chalal*, pierce and profane).
+- Francis Brown, S. R. Driver and Charles A. Briggs, *A Hebrew and English Lexicon of the Old
+  Testament* (1906, public domain) -- the entries on *chalal*, "pierce" and "profane". TWOT numbers
+  are from the Open Scriptures Hebrew lexicon (CC BY 4.0).
 - J. Barton Payne, *Encyclopedia of Biblical Prophecy* (1973) -- source of the ~27%-predictive-verses
   figure cited above.
 - *ESV Study Bible* (Crossway, 2016) -- notes on Psalm 22 and Daniel 9, consulted as an independent

@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Leviticus 23:23-25"
 bible_references: ["Leviticus 23:23-25", "Numbers 29:1-6", "Numbers 10:1-10", "Leviticus 25:9", "Psalm 81:3", "Ezekiel 40:1", "Exodus 2:24", "Exodus 19:16-20", "Exodus 24:12", "Numbers 23:21", "Psalm 47:5-7", "Psalm 89:15", "Proverbs 30:27", "Daniel 12:1-2", "Jude 9", "Isaiah 27:13", "1 Corinthians 15:51-53", "1 Thessalonians 4:16-17", "Revelation 1:10-13", "Revelation 4:1", "Revelation 11:12-15", "Matthew 24:30-31", "Matthew 24:36", "Matthew 24:42-44", "Joel 2:1", "Joel 2:15"]
 date_created: 2025-08-10
-date_modified: 2026-12-26
+date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -127,14 +127,14 @@ offerings. The day was a Sabbath rest as well: Leviticus 23:24 calls it <span di
 
 ### The word
 
-<span dir="rtl">תְּרוּעָה</span> (*teruah*, teh-roo-AH, H8643) comes from the verb <span dir="rtl">רוּעַ</span>
-(*rua*, H7321), which the *Theological Wordbook of the Old Testament* glosses "raise a shout" (TWOT
-2135; *teruah* is 2135b, "shout of war"). The noun occurs 36 times in the Hebrew Bible. It is
-Israel's war cry and alarm (Amos 1:14; 2:2; Ezekiel 21:22; Zephaniah 1:16). It is the shout when the
-ark came into the camp and when David brought it up to Jerusalem (1 Samuel 4:5-6; 2 Samuel 6:15). It
-is the people's joy at the temple's foundation (Ezra 3:11-13) and the shout that brought down
-Jericho's wall (Joshua 6:20). A teruah is a loud sound made before God or before an enemy, by voice
-or by horn.
+<span dir="rtl">תְּרוּעָה</span> (*teruah*, teh-roo-AH, H8643) comes from the verb
+<span dir="rtl">רוּעַ</span> (*rua*, H7321), "raise a shout." The Brown-Driver-Briggs lexicon
+defines *teruah* as a "shout or blast of war, alarm, or joy." The noun occurs 36 times in the Hebrew
+Bible. It is Israel's war cry and alarm (Amos 1:14; 2:2; Ezekiel 21:22; Zephaniah 1:16). It is the
+shout when the ark came into the camp and when David brought it up to Jerusalem (1 Samuel 4:5-6; 2
+Samuel 6:15). It is the people's joy at the temple's foundation (Ezra 3:11-13) and the shout that
+brought down Jericho's wall (Joshua 6:20). A teruah is a loud sound made before God or before an
+enemy, by voice or by horn.
 
 ### The instrument Leviticus does not name
 
@@ -414,8 +414,9 @@ ESV). So live awake, and let the sound of the trumpet be the thing you are liste
   `references/build/sefaria.py`.
 - ***Pirkei de-Rabbi Eliezer* 31**, trans. Gerald Friedlander (London, 1916; public domain), via
   Sefaria.
-- ***Theological Wordbook of the Old Testament*** — root 2135 (<span dir="rtl">רוּעַ</span>), with
-  *teruah* at 2135b; *zikkaron* at 551b.
+- ***A Hebrew and English Lexicon of the Old Testament***, by Francis Brown, S. R. Driver and
+  Charles A. Briggs (1906, public domain) — the entries on *rua* and *teruah*. *Zikkaron* is TWOT
+  551b in the Open Scriptures Hebrew lexicon (CC BY 4.0).
 - ***ESV Study Bible***, note on Leviticus 23:23-25; ***NIV Biblical Theology Study Bible***, note on
   Leviticus 23:24 — consulted, each cited for a phrase; ***ESV Study Bible***, note on
   1 Thessalonians 4:16-17 (Psalm 47:5; *apantēsis*).
