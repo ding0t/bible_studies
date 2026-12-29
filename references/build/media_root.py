@@ -25,6 +25,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
+import os
 import source_catalog
 
 # The env var name, the default root and every subdirectory below now come from

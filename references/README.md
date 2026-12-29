@@ -668,8 +668,8 @@ Only verses that differ from English are stored: a verse with no row keeps its n
 | `wording` | the words agree and STEPBible does not list it |
 | `step` | STEPBible lists it and the words are too few or too different to confirm it |
 | `sequence` | only the run of the passage says so; the least sure |
-| `read` | settled by reading both texts: the Greek tabernacle chapters, Exodus 37-39 |
-| `absent` | the numbering has no such verse |
+| `read` | settled by reading both texts: the Greek tabernacle chapters, Exodus 37-39, and a few joined verses in the Geneva, Douay, Tyndale and Open English Bibles |
+| `absent` | the text has no such verse. Where an edition joins two verses, the joined verse is given instead: Douay Isaiah 46:12 holds English 46:12 and 46:13 |
 
 **How it is made.** `verse_numbering.py` runs during the build, from two witnesses. One is STEPBible's versification table (`open-data/stepbible-data/Versification`, CC BY), whose rules carry tests such as "chapter 21 ends at verse 37" that show which rule fits a given edition. The other is the texts themselves: English Bibles are compared with the BSB, Hebrew ones with the UHB, Greek New Testaments with the Textus Receptus, and the Septuagint with the Hebrew through a vocabulary learned from the two texts. The Septuagint passages STEPBible numbers by another edition were settled by reading, and are listed with their reasons in `_REVIEWED_GREEK`. The same sources always give the same table.
 
@@ -690,6 +690,10 @@ Only verses that differ from English are stored: a verse with no row keeps its n
 **Three independent checks.** The 1917 JPS prints the Hebrew number wherever it differs, and all 23,145 of its verses are compared with the table: the few that differ are its own way of counting the commandments, and Nehemiah 7, where the Leningrad Codex lacks a verse. The UHB states the Hebrew number of each verse itself (`versification_map`, below), and no part of `verse_map` was made from it; all but one of its verified rows agree, and that one is an error in ours. `tests/test_versification.py` also compares the wording of whole Bibles, and the two copies of the Septuagint with each other.
 
 **Known gaps in the texts.** `scrollmapper-MapM` prints `—` at Joshua 21:36-37, which the Leningrad Codex omits. A short chapter in Brenton is usually an omission: the edition keeps the numbers and leaves the verse out.
+
+A few copies have holes of their own: `scrollmapper-KJVPCE` has no Romans 8:1, for one. `tests/test_clean_text.py` lists every verse each text lacks, so a new gap fails the tests.
+
+**What the build takes out.** Upstream copies arrive with codes, Strong's numbers and publishers' notes inside the verse. `clean_text.py` removes them during the build, by a rule for each work, and never removes a word of the text. It also lists what an edition really prints and so keeps, with the reason. `scrollmapper-Byz` prints its comparison with other editions inside 100 or so verses (`OMIT`, `OR`). Which words are its text cannot be told from the file, so those verses are left as they are and a lookup returns a note with them.
 
 Verse text from eBible sources had BibleOrgSys's style markers (`¶ ¦ § ₁₂`) in 47% of WEB verses and 24% of the LXX; they are stripped at ingest, while the Greek ano teleia and Hebrew sof pasuq are kept.
 

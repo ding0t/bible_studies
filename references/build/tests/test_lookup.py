@@ -5,6 +5,7 @@ import pytest
 
 import edersheim
 import lookup
+import query
 import study_notes_query
 
 needs_study_notes = pytest.mark.skipif(
@@ -121,3 +122,12 @@ def test_no_answer_repeats_the_licence():
                        ("bible_translation_notes", {"reference": "John 6:34"})]:
         text = lookup.dumps(lookup.call(tool, args)["result"])
         assert not any(f'"{k}"' in text for k in ("tier", "license", "license_tier", "attribution")), tool
+
+
+def test_a_study_may_ask_for_the_septuagint_or_the_masoretic_text_by_name():
+    conn = query.connect()
+    try:
+        assert query.lookup_verse(conn, "Isa", 7, 14, "LXX")["work_id"] == "ebible-grcbrent"
+        assert query.lookup_verse(conn, "Isa", 7, 14, "MT")["work_id"] == "morphhb-wlc"
+    finally:
+        conn.close()

@@ -11,11 +11,12 @@ history:
   - 2026-10-20 revised after the link rules changed; several absences were the method's
   - 2026-10-20 reviewed against the shipped data: genealogy allusions 35->32, deuterocanon 20->19, OpenBible verses with no derived link 2,224->2,234 (English-scheme targets), Psalm 95 "seven verses"; six claims added
   - '2026-11-04 OpenBible verses 2,640->2,795 and no derived link 2,234->2,385 after the Revelation cross-references were restored (book_map ''Revelation''). Rule, reproduced on the old export: a key of scripture-links.json `leads` that is neither any link''s `f` nor its English-scheme target (`te` where present, else `t`). Unchanged: the most-voted pairs, 83% (formula+phrases, 20 of 24), 88% (crosslang, 42 of 48)'
+  - 2026-12-29 strong links 2,512->2,511 and quotations read against the Hebrew 60->59 after the verse table (0.19.0); every other claim unchanged. Romans 61->62, out of date before then, now a claim
 claims:
   - id: strong-total
     what: strong links of every kind
     sql: "SELECT COUNT(*) FROM scripture_links WHERE strong"
-    expect: 2512
+    expect: 2511
   - id: strong-greek-quotations
     what: strong Greek quotations, NT to Septuagint
     sql: "SELECT COUNT(*) FROM scripture_links WHERE link_type='quotation-greek' AND strong"
@@ -27,7 +28,7 @@ claims:
   - id: crosslang
     what: quotations read against the Hebrew
     sql: "SELECT COUNT(*) FROM scripture_links WHERE link_type='quotation-crosslang' AND strong"
-    expect: 60
+    expect: 59
   - id: weak-greek
     what: Greek matches no rule admits
     sql: "SELECT COUNT(*) FROM scripture_links WHERE link_type='quotation-greek' AND NOT strong"
@@ -36,6 +37,10 @@ claims:
     what: strong links from Hebrews
     sql: "SELECT COUNT(*) FROM scripture_links WHERE from_book='Heb' AND strong"
     expect: 65
+  - id: romans-links
+    what: strong links from Romans
+    sql: "SELECT COUNT(*) FROM scripture_links WHERE from_book='Rom' AND strong"
+    expect: 62
   - id: revelation-quotations
     what: strong Greek quotations in Revelation
     sql: "SELECT COUNT(*) FROM scripture_links WHERE from_book='Rev' AND link_type='quotation-greek' AND strong"

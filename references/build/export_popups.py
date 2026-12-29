@@ -480,6 +480,7 @@ def english_spans(text: str, words: list[list], english_order: list[int | None])
     lowered = text.lower()
     for i in sorted((i for i, o in enumerate(english_order) if o is not None), key=lambda i: english_order[i]):
         phrase = re.sub(r"\s+", " ", words[i][3].replace("[", "").replace("]", "")).strip()
+        phrase = re.sub(r" (?=[,;:])", "", phrase)  # "Jeshaiah [, Shimei]" is printed "Jeshaiah, Shimei"
         at = text.find(phrase, cursor)
         if at < 0:
             at = lowered.find(phrase.lower(), cursor)

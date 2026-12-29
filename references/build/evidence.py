@@ -80,6 +80,9 @@ ASSERTIONS = ("expect_contains", "expect_absent", "expect_equals", "expect_count
 # Result statuses, in report order. 'unverified' is deliberately not a failure -- see the docstring.
 PASS, FAIL, UNVERIFIED, MALFORMED = "ok", "FAIL", "unverified", "malformed"
 
+# A source read on paper, in a PDF or on the web. No tool can replay it, so it counts as unverified.
+READ_BY_HAND = ("manual", "web")
+
 
 def resolve_path(value, path: str | None):
     """Walk a dotted path into a result. '0.text' -> value[0]['text'].
@@ -180,6 +183,10 @@ def check_entries(entries: list[dict], budget_seconds: float = 60.0) -> list[dic
     for position, entry in enumerate(entries):
         eid = str(entry.get("id") or f"e{position}")
         tool = entry.get("tool")
+        if tool in READ_BY_HAND:
+            records.append({"id": eid, "what": entry.get("what", ""), "tool": tool, "status": UNVERIFIED,
+                            "detail": f"read by hand on {entry.get('checked', 'a date not recorded')}; no tool can replay it"})
+            continue
         if tool not in research_batch.REGISTRY:
             records.append({"id": eid, "what": entry.get("what", ""), "tool": tool,
                             "status": MALFORMED,

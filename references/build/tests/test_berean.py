@@ -9,6 +9,7 @@ from pathlib import Path
 
 import pytest
 
+import export_popups
 import query
 
 DB_PATH = Path(__file__).parent.parent / "out" / "bible-text.db"
@@ -96,3 +97,8 @@ def test_names_are_individuals_not_spellings(conn):
 def test_a_disputed_site_reports_its_alternatives(conn):
     emmaus = query.lookup_names(conn, "Emmaus")["individuals"][0]["location"]
     assert emmaus["score"] < 500 and len(json.loads(emmaus["alternatives"])) >= 3
+
+
+def test_a_word_is_found_in_its_verse_where_the_interlinear_spaces_its_comma():
+    words = [["", "", 0, "Jeshaiah [, Shimei]", ""], ["", "", 0, "Hashabiah", ""]]
+    assert export_popups.english_spans("Zeri, Jeshaiah, Shimei, Hashabiah", words, [1, 2]) == [(6, 22), (24, 33)]

@@ -172,17 +172,17 @@ re-derived and checked.
 | Table | Rows | What it holds |
 |---|---|---|
 | `works` | 347 | one row per ingested text, with its licence and tier; every other table joins back to it |
-| `verses` | 1,324,025 | the text itself, every work, every verse |
+| `verses` | 1,323,951 | the text itself, every work, every verse |
 | `morphology` | 1,819,287 | per-word lemma, Strong's, parsing, and Louw-Nida/SDBH semantic domains, from MACULA |
 | `cross_references` | 345,454 | three inherited lists: OpenBible.info's crowd-voted set (344,817), the WEB translators' own footnotes (424) and the quotations named in unfoldingWord's Translation Notes (213) |
 | `word_alignment` | 863,985 | which original word each English word renders, from unfoldingWord's ULT and the Berean Interlinear |
-| `scripture_links` | 7,673 | quotations and allusions this project detects itself from the texts; the 2,512 strong ones are shown |
+| `scripture_links` | 7,672 | quotations and allusions this project detects itself from the texts; the 2,511 strong ones are shown |
 | `dss_variants` | 1,874 | where a Dead Sea Scroll reads something the Masoretic text does not |
 | `literary_units` | 4,411 | the paragraphs the Hebrew scribes marked: 3,196 to the next break of either kind, 1,215 to the next major one |
 | `versification_map` | 2,033 | the Hebrew verse number for each verse the UHB numbers the English way, as the source states it |
-| `verse_map` | 21,996 | which English verse each verse of the Hebrew, Greek, Latin and other numberings is, with what the match rests on |
-| `notes` | 1,297 | the translators' own footnotes: where they judged the text ambiguous, and what the alternative was |
-| `grammar_articles` | 88 | what a Hebrew *form* does, as distinct from what a word means |
+| `verse_map` | 22,106 | which English verse each verse of the Hebrew, Greek, Latin and other numberings is, with what the match rests on |
+| `notes` | 12,900 | the translators' own footnotes: where they judged the text ambiguous, and what the alternative was |
+| `grammar_articles` | 182 | what a Hebrew *form* does, as distinct from what a word means |
 
 `study-notes.db` is built by `build_study_notes.py` from the commercial study-Bible ebooks and kept
 **entirely outside this project's public repository**, on local storage.

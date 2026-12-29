@@ -30,6 +30,7 @@ import phrase
 import quotations
 import source_catalog
 import source_files
+import clean_text
 import verse_numbering
 import versification
 
@@ -3113,6 +3114,7 @@ def main() -> None:
     ingest_dss(conn)
     ingest_targums(conn)
     ingest_lxx_lemmas(conn)
+    clean_text.clean_verses(conn)  # before the numbering, which reads the wording
     verse_numbering.number_works(conn, DB_PATH)
     derive_word_ids(conn)        # after the Berean, MACULA, OSHB and Septuagint words
     derive_scripture_links(conn)  # after derive_word_ids: reads its Greek numbers

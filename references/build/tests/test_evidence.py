@@ -201,3 +201,21 @@ def test_load_evidence_rejects_a_non_list(tmp_path):
     path.write_text("evidence: just a string\n", encoding="utf-8")
     entries, parse_error = ev.load_evidence(path)
     assert parse_error == "`evidence` is not a list"
+
+
+def test_a_source_read_by_hand_is_unverified_and_not_malformed():
+    records = ev.check_entries([{"id": "jets", "what": "read in a PDF", "tool": "manual", "checked": "2026-11-22"}])
+    assert records[0]["status"] == ev.UNVERIFIED and "2026-11-22" in records[0]["detail"]
+
+
+def test_every_recorded_entry_can_be_run():
+    """Seven entries named no tool or no answer, and the replay counted them with the unreachable ones."""
+    broken = []
+    for path in sorted(ev.STATE_DIR.glob("*.yml")):
+        for position, entry in enumerate(ev.load_evidence(path)[0]):
+            if entry.get("tool") in ev.READ_BY_HAND:
+                continue
+            one_answer = sum(k in entry for k in ev.ASSERTIONS) == 1
+            if entry.get("tool") not in ev.research_batch.REGISTRY or not isinstance(entry.get("args"), dict) or not one_answer:
+                broken.append(f"{path.stem}: {entry.get('id', position)}")
+    assert not broken, broken

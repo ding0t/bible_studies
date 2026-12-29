@@ -58,6 +58,10 @@ def connect() -> sqlite3.Connection:
     return conn
 
 
+# What a study calls them, when it means the text and not one edition of it
+_BY_TRADITION = {"lxx": "ebible-grcbrent", "septuagint": "ebible-grcbrent", "mt": "morphhb-wlc", "masoretic": "morphhb-wlc"}
+
+
 def _resolve_work_id(conn: sqlite3.Connection, translation: str | None) -> str:
     """A translation code or work_id -> the work_id actually in the database.
 
@@ -79,6 +83,8 @@ def _resolve_work_id(conn: sqlite3.Connection, translation: str | None) -> str:
     ).fetchall()
     if rows:
         return rows[0]["work_id"]
+    if named := _BY_TRADITION.get(translation.lower()):
+        return named
     known = [r[0] for r in conn.execute("SELECT work_id FROM works")]
     close = [w for w in known if w.endswith(translation.lower())] or difflib.get_close_matches(
         translation.lower(), known, n=3)

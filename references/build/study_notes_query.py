@@ -59,6 +59,7 @@ CLI examples:
     uv run python study_notes_query.py status
 """
 import argparse
+import collections
 import re
 import sqlite3
 import sys
@@ -321,7 +322,7 @@ def lookup_esv_tags(conn: sqlite3.Connection, book: str, chapter: int, verse: in
     return results
 
 
-def esv_renderings(conn: sqlite3.Connection) -> dict[str, "Counter[str]"]:
+def esv_renderings(conn: sqlite3.Connection) -> dict[str, collections.Counter[str]]:
     """Every Strong's number's ESV renderings across the canon, counted: {'H3727': {'mercy seat': 22}}.
 
     A deliberate whole-table read of `esv_tags` and the ESV `verses`, for
@@ -331,12 +332,11 @@ def esv_renderings(conn: sqlite3.Connection) -> dict[str, "Counter[str]"]:
     for each. Single-word renderings only leave this function: the text is the ESV's
     (quotation-only), the tags Tyndale House's (CC BY-NC).
     """
-    from collections import Counter
 
     text = {(r["book"], r["chapter"], r["verse"]): r["text"] for r in conn.execute(
         "SELECT book, chapter, verse, text FROM verses WHERE work_id='esv-study-bible'")}
     words_of: dict = {}
-    found: dict[str, Counter] = {}
+    found: dict[str, collections.Counter] = {}
     for r in conn.execute("SELECT book, chapter, verse, word_start, word_end, strongs FROM esv_tags"):
         key = (r["book"], r["chapter"], r["verse"])
         if key not in words_of:
@@ -348,7 +348,7 @@ def esv_renderings(conn: sqlite3.Connection) -> dict[str, "Counter[str]"]:
         for sid in r["strongs"].split("+"):
             m = re.match(r"([HG])0*(\d+)", sid)
             if m:
-                found.setdefault(m.group(1) + m.group(2), Counter())[english] += 1
+                found.setdefault(m.group(1) + m.group(2), collections.Counter())[english] += 1
     return found
 
 

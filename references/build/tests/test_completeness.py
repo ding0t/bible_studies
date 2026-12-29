@@ -80,7 +80,7 @@ PARTIAL_COVERAGE = {
                           "targum-fragment", "targum-fragment-en")},
     "targum-jonathan": {"Josh", "Judg", "1Sam", "2Sam", "1Kgs", "2Kgs", "Isa", "Jer", "Ezek", "Hos",
                         "Joel", "Amos", "Obad", "Jonah", "Mic", "Nah", "Hab", "Zeph", "Hag", "Zech", "Mal"},
-    "targum-jonathan-en": {"1Sam", "Isa", "Jer", "Ezek", "Jonah", "Obad", "Zech", "Mal"},
+    "targum-jonathan-en": {"1Sam", "Isa", "Jer", "Ezek", "Jonah", "Obad", "Mal"},
     "targum-writings": {"Ps", "Job", "Prov", "Song", "Ruth", "Lam", "Eccl", "Esth", "1Chr", "2Chr"},
     "targum-writings-en": {"Ps", "Job", "Prov", "Eccl", "Esth", "1Chr"},
 }

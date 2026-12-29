@@ -135,9 +135,11 @@ class SameLanguage:
     holds_both = .5  # the share of a missing English verse that must be in its neighbour
     turns_about = .45  # how much better two neighbours must read the other way round
     two_languages = False
+    disputed: frozenset[Ref] = frozenset()  # verses the oldest manuscripts lack, which a text may simply leave out
 
-    def __init__(self, hub: dict[Ref, frozenset[str]]):
+    def __init__(self, hub: dict[Ref, frozenset[str]], disputed: frozenset[Ref] = frozenset()):
         self.hub = hub
+        self.disputed = disputed
         seen = collections.Counter(w for words in hub.values() for w in words)
         self.weights = {w: math.log((len(hub) + 1) / (1 + n)) + .01 for w, n in seen.items()}
         self.unseen = math.log(len(hub) + 1) + .01
@@ -162,6 +164,14 @@ class SameLanguage:
     def held(self, words: frozenset[str], ref: Ref) -> float:
         """How much of the English verse is in these words -- for a verse that holds two."""
         return self._sum(words & self.hub[ref]) / self.total[ref] if self.hub.get(ref) else 0.0
+
+    def goes_on_to(self, words: frozenset[str], holds: list[Ref], ref: Ref) -> bool:
+        """Has this verse room for another after what it holds, and some of that other's own words?"""
+        held = frozenset().union(*(self.hub.get(h, frozenset()) for h in holds))
+        own = self.hub[ref] - held
+        # a verse that already holds three goes on repeating common words, so its length says less
+        room = len(words) >= 1.25 * len(held) or len(holds) > 2
+        return bool(own) and room and len(words & own) >= .2 * len(own)
 
     def nearest(self, words: frozenset[str], book: str, how_many: int = 3) -> list[Ref]:
         score = collections.Counter()
@@ -286,6 +296,24 @@ _READ_IN_EXODUS = {
 }
 
 
+# English Bibles where one verse joins several, or neighbours change places, and the wording alone did not
+# settle it. Read beside the King James on 2026-12-29.
+_READ_IN_ENGLISH = {
+    "scrollmapper-Geneva1599": {
+        ("Job", 39, 30): [(39, 27), (39, 28), (39, 29), (39, 30), (40, 1), (40, 2), (40, 3), (40, 4), (40, 5)],
+        ("Ps", 72, 19): [(72, 19), (72, 20)], ("Prov", 8, 33): [(8, 33), (8, 34)], ("Prov", 8, 34): [(8, 35)],
+        ("Eccl", 7, 27): [(7, 25)], ("Eccl", 7, 29): [(7, 27), (7, 28), (7, 29)],
+        ("2John", 1, 11): [(1, 11), (1, 12)],
+    },
+    "scrollmapper-DRC": {("2Thess", 2, 10): [(2, 10), (2, 11)]},
+    "scrollmapper-Tyndale": {("Rev", 21, 26): [(21, 27)]},  # it has no 21:26
+    **{f"scrollmapper-{oeb}": {
+        ("Ps", 110, 1): [(110, v) for v in range(1, 8)], ("Ps", 111, 1): [(111, v) for v in range(1, 8)],
+        ("1Cor", 1, 1): [(1, 2)], ("1Cor", 1, 2): [(1, 1)],  # the sender after the church, as a letter opens now
+    } for oeb in ("OEB", "OEBcth")},
+}
+
+
 def reviewed_greek(refs) -> dict[Ref, Ref | None]:
     out = {}
     for book, chapter, verse in refs:
@@ -329,6 +357,7 @@ def place(verses: dict[Ref, frozenset[str]], sizes: dict[Ref, int], alike: SameL
         # every verse already reads as the English verse of its own number
         if all(alike.likeness(verses[ref], ref) >= .4 for ref in refs):
             placed.update({ref: ([ref], "wording") for ref in refs})
+            _second_halves(book, placed, verses, alike, passed, following)
             continue
         settled = _best_path([r for r in refs if r not in outside], verses, alike, passed, listed, following, reviewed)
         settled.update({ref: None for ref in refs if ref in outside})
@@ -506,11 +535,25 @@ def _second_halves(book, placed, verses, alike, passed, following) -> None:
             continue
         neighbours = [*holder.get(before.get(english), ()), *holder.get(following.get(english), ())]
         said = [ref for ref in neighbours if english in passed[ref]]
-        scored = [(alike.held(verses[ref], english), ref) for ref in neighbours]
+        # the BSB's Mark 11:25 has most of the words of 11:26, which it leaves out
+        scored = [(alike.held(verses[ref], english), ref) for ref in neighbours if english not in alike.disputed]
         if said or (scored and max(scored)[0] >= alike.holds_both):
             ref = said[0] if said else max(scored)[1]
             placed[ref] = (sorted([*placed[ref][0], english]), placed[ref][1])
             holder[english].append(ref)
+    if alike.two_languages:
+        return
+    unreached = [e for e in unreached if e not in alike.disputed]
+    # An edition with fewer verses joins two, and in another translation's words: Douay Isaiah 46:12
+    # goes on to the end of English 46:13. A joined verse is longer than what it already holds.
+    for english in [*unreached, *reversed(unreached)]:
+        if english in holder:
+            continue
+        for ref in [*holder.get(before.get(english), ()), *holder.get(following.get(english), ())]:
+            if alike.goes_on_to(verses[ref], placed[ref][0], english):
+                placed[ref] = (sorted([*placed[ref][0], english]), placed[ref][1])
+                holder[english].append(ref)
+                break
 
 
 def _titles(placed, passed, listed) -> None:
@@ -561,8 +604,12 @@ def _sizes(texts: dict[Ref, str]) -> dict[Ref, int]:
 
 def _place_same_language(conn, work: str, words, hub: dict[Ref, str]):
     texts = _texts(conn, work)
-    return place({ref: words(t) for ref, t in texts.items()}, _sizes(texts),
-                 SameLanguage({ref: words(t) for ref, t in hub.items()}))
+    disputed = frozenset() if words is hebrew_words else frozenset(hub.keys() - _texts(conn, HUB).keys())
+    placed = place({ref: words(t) for ref, t in texts.items()}, _sizes(texts),
+                   SameLanguage({ref: words(t) for ref, t in hub.items()}, disputed))
+    for ref, english in _READ_IN_ENGLISH.get(work, {}).items():
+        placed[ref] = ([(ref[0], *e) for e in english], "read")
+    return placed
 
 
 def _place_greek_old_testament(conn, work: str, hebrew_places) -> dict:

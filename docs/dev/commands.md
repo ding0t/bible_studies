@@ -173,8 +173,10 @@ uv run python export_prophecies.py # prophecies-of-christ.toml -> .json: years w
                                    # charts; re-run after editing the ledger (check_prophecies.py fails if stale)
 ```
 
-`utils/pre_push.sh` runs those tests before any push that changes `references/`, on the exact commit
-being pushed, and stops the push if one fails. Install it once per clone, from the repo root:
+`utils/pre_push.sh` checks the exact commit being pushed and stops the push if anything fails. A push
+that changes `references/` runs those tests, replays every study's recorded evidence and looks for
+undefined names in the Python. That push, and any that changes a study, also compares every labelled
+Bible quotation with its version. Install it once per clone, from the repo root:
 `ln -s ../../utils/pre_push.sh .git/hooks/pre-push`. `git push --no-verify` skips it.
 
 **Source catalog drift check** (run from the repo root, stdlib only):

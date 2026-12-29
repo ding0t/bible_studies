@@ -37,7 +37,7 @@ _OTHER_ABBREVIATIONS = {
     "Jas": "jm", "1Pet": "1pt", "2Pet": "2pt", "1John": "1jo", "2John": "2jo", "3John": "3jo",
     "Rev": "rv re apocalypse",
     # USFM's deuterocanon, which BibleOrgSys spells its own way
-    "1Macc": "1ma", "2Macc": "2ma", "3Macc": "3ma", "4Macc": "4ma", "1Esd": "1es", "2Esd": "2es",
+    "1Macc": "1ma", "2Macc": "2ma", "3Macc": "3ma", "4Macc": "4ma", "1Esd": "1es", "2Esd": "2es 2esdras",
     "EpJer": "lje", "PsSol": "pss.sol pssol",
 }
 _ORDINAL = re.compile(r"^(?:(iii|3rd|third)|(ii|2nd|second)|(i|1st|first)|(iv|4th|fourth))[\s._-]+")

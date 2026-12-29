@@ -1,7 +1,7 @@
 ---
 title: "What the Scripture Links Reveal"
 category: "bible"
-description: "What 2,512 links derived from the Hebrew and Greek texts show about how Scripture quotes Scripture: the verses the New Testament quotes most, the book that quotes most densely, the psalm that may carry Paul's words, the gaps that turned out to be the method's, and the connections carried by meaning more than wording."
+description: "What 2,511 links derived from the Hebrew and Greek texts show about how Scripture quotes Scripture: the verses the New Testament quotes most, the book that quotes most densely, the psalm that may carry Paul's words, the gaps that turned out to be the method's, and the connections carried by meaning more than wording."
 tags: ["cross-references", "septuagint", "method/textual-criticism", "data", "lang/greek", "lang/hebrew"]
 draft: false
 primary_passage: "Luke 24:27"
@@ -15,7 +15,7 @@ ai_provider_models:
 
 # What the Scripture Links Reveal
 
-The [Scripture Links](../references.md) page holds 2,512 connections between verses, each one found
+The [Scripture Links](../references.md) page holds 2,511 connections between verses, each one found
 by comparing the Hebrew and Greek texts themselves. [How We Cross-Reference
 Scripture](../about/how-we-cross-reference.md) explains the method. This study reads the results as a
 whole and asks what they show: which passages the Bible returns to most, how its writers handled the
@@ -95,7 +95,7 @@ Every link belongs to one of five kinds, kept apart because they are different e
 |---|---|---|
 | Quotation (Greek) | the Greek New Testament against the Septuagint | 246 |
 | Quotation (Hebrew) | the Hebrew Old Testament against itself | 2,054 |
-| Quotation (from the Hebrew) | the Greek New Testament against the Hebrew Old Testament, through the Septuagint's own vocabulary | 60 |
+| Quotation (from the Hebrew) | the Greek New Testament against the Hebrew Old Testament, through the Septuagint's own vocabulary | 59 |
 | Allusion | rare Greek words shared by a New Testament and a Septuagint verse | 103 |
 | Candidate | a 19th-century Hebrew translation of the New Testament against the Hebrew Old Testament | 49 |
 
@@ -153,7 +153,7 @@ Measured against its length, Hebrews quotes the Old Testament more densely than 
 | Book | Strong links | Verses | Per 100 verses |
 |---|---|---|---|
 | Hebrews | 65 | 303 | 21.5 |
-| Romans | 61 | 430 | 14.2 |
+| Romans | 62 | 430 | 14.4 |
 | 1 Peter | 11 | 105 | 10.5 |
 | Acts | 82 | 1,002 | 8.2 |
 | Matthew | 72 | 1,068 | 6.7 |

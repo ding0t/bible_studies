@@ -91,9 +91,10 @@ def report_evidence(paths, budget: float) -> tuple[int, int, int, list[tuple[str
         print(f"\n{path.stem}  (evidence)")
         for record in records:
             checked += 1
-            if record["status"] == evidence_lib.FAIL:
+            # an entry nothing can run looks like cover and is not, so it fails with the wrong ones
+            if record["status"] in (evidence_lib.FAIL, evidence_lib.MALFORMED):
                 failed += 1
-            elif record["status"] in (evidence_lib.UNVERIFIED, evidence_lib.MALFORMED):
+            elif record["status"] == evidence_lib.UNVERIFIED:
                 unverified += 1
             label = {evidence_lib.PASS: "ok  ", evidence_lib.FAIL: "FAIL",
                      evidence_lib.UNVERIFIED: "----", evidence_lib.MALFORMED: "????"}[record["status"]]

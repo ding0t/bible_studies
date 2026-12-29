@@ -207,6 +207,8 @@ def compare(quoted: str, citation: str, version: str, texts: Texts) -> tuple[str
     fragments = _fragments(quoted)
     source = _passage(verses, spans)
     if not source:
+        if not {book for book, *_ in verses} & {span[0] for span in spans}:
+            return "unchecked", f"the {version} here does not include {spans[0][0]}"
         return "verse", f"the {version} has no such verse"
     if not fragments:
         return "ok", ""

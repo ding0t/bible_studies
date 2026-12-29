@@ -58,13 +58,17 @@ stages:
   review: {done: false, validated: false}
 
 evidence:
-  - {claim: "πολυμερῶς and πολυτρόπως occur only at Hebrews 1:1 in the NT", tool: bible_concordance, args: {strongs: G4181, work_id: macula-greek-sblgnt}, expect: "1 row, Heb 1:1 (G4187 likewise)"}
-  - {claim: "Isaiah uses נגד (H5046) 32 times", tool: bible_concordance, note: "count_only without work_id returns 64 = two Hebrew works (morphhb-wlc, macula-hebrew-wlc) at 32 each; first draft said 64 -- caught on review"}
-  - {claim: "LXX Isaiah 7:14 reads παρθένος; MT הָעַלְמָה H5959", tool: bible_verse}
-  - {claim: "Psalm 22:17 MT כָּאֲרִי; LXX 21:17 ὤρυξαν; 5/6HevPs reads כרה with 5 extant words", tool: dss_variants}
-  - {claim: "Sirach prologue: αὐτὸς ὁ νόμος, καὶ αἱ προφητεῖαι, καὶ τὰ λοιπὰ τῶν βιβλίων; 38th year of Euergetes; Sirach 49:10 τῶν δώδεκα προφητῶν", tool: bible_verse, args: {book: Sir, chapter: 1, verse: 1, translation: ebible-grcbrent}}
+  - {id: polymeros, what: "πολυμερῶς occurs only at Hebrews 1:1 in the NT", tool: bible_concordance, args: {strongs: G4181, work_id: macula-greek-sblgnt}, expect_count: 1, checked: 2026-12-29}
+  - {id: polytropos, what: "πολυτρόπως occurs only at Hebrews 1:1 in the NT", tool: bible_concordance, args: {strongs: G4187, work_id: macula-greek-sblgnt}, expect_count: 1, checked: 2026-12-29}
+  - {id: nagad-isaiah, what: "Isaiah uses נגד (H5046) 32 times", tool: bible_concordance, args: {strongs: H5046, work_id: macula-hebrew-wlc, book: Isa}, expect_count: 32, checked: 2026-12-29, note: "without work_id it returns 64: two Hebrew works at 32 each. The first draft said 64, caught on review"}
+  - {id: isa7-14-lxx, what: "LXX Isaiah 7:14 reads παρθένος", tool: bible_verse, args: {book: Isa, chapter: 7, verse: 14, translation: ebible-grcbrent}, expect_contains: "παρθένος", checked: 2026-12-29}
+  - {id: isa7-14-mt, what: "MT Isaiah 7:14 reads הָעַלְמָה, H5959", tool: bible_concordance, args: {strongs: H5959, work_id: macula-hebrew-wlc, book: Isa}, path: "0.verse", expect_equals: 14, checked: 2026-12-29}
+  - {id: ps22-lxx, what: "LXX Psalm 21:17 reads ὤρυξαν", tool: bible_verse, args: {book: Ps, chapter: 21, verse: 17, translation: ebible-grcbrent}, expect_contains: "ρυξαν", checked: 2026-12-29}
+  - {id: ps22-hev, what: "5/6HevPs reads כרה at Hebrew Psalm 22:17", tool: bible_variants, args: {book: Ps, chapter: 22, verse: 16}, expect_contains: "כר", checked: 2026-12-29}
+  - {id: sirach-prologue, what: "Sirach prologue: αὐτὸς ὁ νόμος, καὶ αἱ προφητεῖαι, καὶ τὰ λοιπὰ τῶν βιβλίων", tool: bible_verse, args: {book: Sir, chapter: 1, verse: 1, translation: ebible-grcbrent}, expect_contains: "αὐτὸς ὁ νόμος", checked: 2026-12-29}
+  - {id: sirach-twelve, what: "Sirach 49:10 names τῶν δώδεκα προφητῶν", tool: bible_verse, args: {book: Sir, chapter: 49, verse: 10, translation: ebible-grcbrent}, expect_contains: "δώδεκα προφητῶν", checked: 2026-12-29}
   - {claim: "ESV Ezekiel 36:24", tool: study_verse, args: {book: Ezek, chapter: 36, verse: 24, work_id: esv-study-bible}, expect_contains: "I will take you from the nations and gather you from all the countries and bring you into your own land", checked: 2026-11-04}
-  - {claim: "all figures in Parts two-four", tool: "references/build/unity_measures.py", expect: "docs/data/unity-measures.json"}
+  - {id: unity-measures, what: "all figures in Parts two-four are in docs/data/unity-measures.json, written by references/build/unity_measures.py", tool: manual, checked: 2026-12-26}
 
 open_questions:
   - "132 BC for the Sirach prologue converts 'the 38th year of Euergetes' (Ptolemy VIII); the conversion is standard but not verified against a source in this repo."

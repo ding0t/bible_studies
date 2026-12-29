@@ -162,7 +162,8 @@ def main() -> None:
         if sid:
             renderings[sid][r["english"].lower()] += 1
 
-    for r in conn.execute("SELECT work_id, book, chapter, verse, note_type, text FROM notes"):
+    # 'editor' notes warn about the Byzantine file's own wording, a text the connector does not serve
+    for r in conn.execute("SELECT work_id, book, chapter, verse, note_type, text FROM notes WHERE note_type<>'editor'"):
         verse = verse_at(english_ref(conn, r["book"], r["chapter"], r["verse"], r["work_id"]))
         if verse is not None:
             verse.setdefault("notes", []).append([r["work_id"], r["note_type"], r["text"]])

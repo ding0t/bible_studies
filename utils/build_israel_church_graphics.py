@@ -623,7 +623,7 @@ def type_stands_on():
 # wife-of-the-lamb.md: the marriage and what it brings (replaced a mermaid flowchart).
 # ---------------------------------------------------------------------------------------------
 
-from lib.larkin import (PAPER, credit, node, arrow, closing, rows_svg)  # noqa: E402
+from lib.larkin import (PAPER, node, arrow, closing, rows_svg)  # noqa: E402
 from lib.pictos import pict  # noqa: E402
 
 GIFTS = [
