@@ -23,7 +23,10 @@ doesn't, say so in the report, and don't backfill a trail for phases nobody trac
 
 ## Phase 1 — Scripture accuracy
 
-Re-query every quoted verse from source.
+Run `uv run python quotation_check.py <study>` (from `references/build`) first. It compares every quotation
+labelled with its verse and version, and names what differs. A finding is a lead: a literal rendering
+placed beside an ESV label is reported too. Then re-query from source what it leaves: quotations with no
+label, a second quotation sharing one label, and anything it lists as unchecked.
 
 - **ESV/NIV/NKJV/CSB**: `study-notes.db`'s `verses` table, via `study_verse` or the access pattern in
   [references/README.md](../../../references/README.md#study-notesdb-commercial-study-bible-commentary-external-not-in-this-repo-at-all)

@@ -145,6 +145,7 @@ uv run pytest tests/test_invariants.py                # every declared table has
 uv run python study_structure.py <path>               # section-by-section prose measurements for the read-bible-study skill
 uv run python study_structure.py <path> --verify-against HEAD  # prove a restructure changed no sentence
 uv run python study_structure.py                      # corpus: studies ranked by their worst unbroken prose run
+uv run python quotation_check.py                      # every labelled Bible quotation against its version; add a study to check one
 uv run python verify_claims.py                        # re-run the SQL behind studies' recorded counts, compare to `expect:`
 uv run python verify_claims.py --evidence             # also replay `evidence:` blocks -- tool calls with expected answers
 uv run python verify_claims.py <slug> --only-evidence # just one study's evidence
