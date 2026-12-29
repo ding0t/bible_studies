@@ -8,7 +8,7 @@ draft: false
 primary_passage: "John 4:21-24"
 bible_references: ["Genesis 22:5-8", "Exodus 20:3-6", "Exodus 25:8-9", "Deuteronomy 6:13", "Deuteronomy 32:43", "Nehemiah 9:6", "Psalm 29:2", "Psalm 51:16-17", "Psalm 95:6-7", "Isaiah 2:2-3", "Isaiah 6:1-5", "Isaiah 29:13", "Isaiah 42:8", "Isaiah 66:23", "Micah 6:6-8", "Zechariah 14:9", "Zechariah 14:16", "Daniel 3:17-18", "Daniel 4:30-34", "Ezekiel 45:15-17", "Matthew 4:8-10", "Matthew 14:33", "Matthew 15:8-9", "Matthew 28:9", "Matthew 28:17", "John 2:19-21", "John 9:38", "John 20:28", "Acts 2:42", "Acts 10:25-26", "Acts 12:21-23", "Acts 14:11-15", "Acts 20:7", "Romans 12:1", "Philippians 2:9-11", "Philippians 3:3", "Colossians 2:18", "Colossians 3:16", "2 Thessalonians 2:4", "Hebrews 1:6", "Hebrews 10:19-22", "Hebrews 12:28-29", "Hebrews 13:15-16", "1 Peter 2:5", "Revelation 4:8-11", "Revelation 5:8-14", "Revelation 7:9-12", "Revelation 13:4", "Revelation 13:8", "Revelation 13:15", "Revelation 14:6-11", "Revelation 20:4", "Revelation 15:4", "Revelation 19:10", "Revelation 21:22", "Revelation 22:3-4", "Revelation 22:8-9"]
 date_created: 2026-10-22
-date_modified: 2026-11-16
+date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -16,9 +16,9 @@ ai_provider_models:
 # True Worship
 
 Twice near the end of Revelation, John falls at the feet of the angel who has been showing him the
-future. Twice the angel stops him: "You must not do that! I am a fellow servant with you and your
-brothers the prophets, and with those who keep the words of this book. Worship God" (Revelation
-22:9, ESV; also 19:10).
+future. Twice the angel stops him: "Do not do that! I am a fellow servant with you and your brothers
+the prophets, and with those who keep the words of this book. Worship God!" (Revelation 22:9, BSB;
+also 19:10).
 
 Earlier in the same book John had watched that same heaven fall down before the Lamb.
 
@@ -33,41 +33,41 @@ Redeemer, and it belongs to Him alone: angels refuse it, the beast demands it, a
 
 ### Types & Prophecy
 
-- **The lamb God provides.** On the way up Moriah to worship, Abraham told his son, "God will provide
-  for himself the lamb for a burnt offering, my son" (Genesis 22:8, ESV). Heaven's worship is sung to
-  "the Lamb who was slain" (Revelation 5:12, ESV).
-- **The nations going up to worship.** "Everyone who survives of all the nations … shall go up year
-  after year to worship the King, the LORD of hosts" (Zechariah 14:16, ESV). This is a prophecy of the
-  thousand-year reign of Jesus on earth.
+- **The lamb God provides.** On the way up Moriah to worship, Abraham told his son, "God Himself
+  will provide the lamb for the burnt offering, my son" (Genesis 22:8, BSB). Heaven's worship is
+  sung to "the Lamb who was slain" (Revelation 5:12, BSB).
+- **The nations going up to worship.** "All the survivors from the nations that came against
+  Jerusalem will go up year after year to worship the King, the LORD of Hosts" (Zechariah 14:16,
+  BSB). This is a prophecy of the thousand-year reign of Jesus on earth.
 
 ### Lessons about Jesus
 
 - **Jesus receives the worship angels refuse.** The angel says "Worship God" (Revelation 22:9), and
-  of the Son God says, "Let all God's angels worship him" (Hebrews 1:6, ESV). Jesus is God.
-- **Jesus is the new temple.** "He was speaking about the temple of his body" (John 2:21, ESV). Worship
-  now comes to the Father through Him.
-- **Jesus is the way in.** We "enter the holy places by the blood of Jesus, by the new and living way
-  that he opened for us" (Hebrews 10:19-20, ESV).
+  of the Son God says, "Let all God's angels worship Him" (Hebrews 1:6, BSB). Jesus is God.
+- **Jesus is the new temple.** "Jesus was speaking about the temple of His body" (John 2:21, BSB).
+  Worship now comes to the Father through Him.
+- **Jesus is the way in.** We "enter the Most Holy Place by the blood of Jesus, by the new and
+  living way opened for us" (Hebrews 10:19-20, BSB).
 
 ### Memory verses
 
-> ✝️ John 4:23-24 (ESV)
+> ✝️ John 4:23-24 (BSB)
 >
-> 23 But the hour is coming, and is now here, when the true worshipers will worship the Father in
-> spirit and truth, for the Father is seeking such people to worship him. 24 God is spirit, and those
-> who worship him must worship in spirit and truth."
+> 23 But a time is coming and has now come when the true worshipers will worship the Father in
+> spirit and in truth, for the Father is seeking such as these to worship Him. 24 God is Spirit, and
+> His worshipers must worship Him in spirit and in truth."
 
-> ✝️ Revelation 4:11 (ESV)
+> ✝️ Revelation 4:11 (BSB)
 >
-> 11 "Worthy are you, our Lord and God, to receive glory and honor and power, for you created all
-> things, and by your will they existed and were created."
+> 11 "Worthy are You, our Lord and God, to receive glory and honor and power, for You created all
+> things; by Your will they exist and were created."
 
 ### Be Transformed
 
 - **Think.** Worship is your whole life presented to God (Romans 12:1), and it is also the words of
   praise you speak to Him (Hebrews 13:15). Both are His due.
-- **Attitude.** Come with "reverence and awe, for our God is a consuming fire" (Hebrews 12:28-29, ESV),
-  and with confidence, because the blood of Jesus has opened the way (Hebrews 10:19).
+- **Attitude.** Come with "reverence and awe, for our God is a consuming fire" (Hebrews 12:28-29,
+  WEB), and with confidence, because the blood of Jesus has opened the way (Hebrews 10:19).
 - **Do.** This week, gather with God's people, offer God one sacrifice of praise in words and one
   sacrifice of sharing what you have (Hebrews 13:15-16).
 
@@ -103,121 +103,125 @@ In Jesus' name. Amen.
 ### Bowing down
 
 The Old Testament's main word for worship is a posture. <span dir="rtl">הִשְׁתַּחֲוָה</span>
-(*hishtachavah*, hish-ta-kha-VAH, H7812) means to bow down to the ground. It occurs 162 times. Its first two
-uses are how Abraham greets honoured guests and how Lot meets the angels at Sodom's gate (Genesis
-18:2; 19:1). Then Abraham uses it for what he is going up Mount Moriah to do: "I and the boy will go
-over there and worship and come again to you" (Genesis 22:5, ESV). The New Testament word carries the
-same picture. προσκυνέω (*proskyneō*, pros-koo-NEH-oh, G4352) is to fall down before someone. It
-occurs 60 times in the New Testament, and 24 of them are in Revelation.
+(*hishtachavah*, hish-ta-kha-VAH, H7812) means to bow down to the ground. It occurs 162 times. Its
+first two uses are how Abraham greets honoured guests and how Lot meets the angels at Sodom's gate
+(Genesis 18:2; 19:1). Then Abraham uses it for what he is going up Mount Moriah to do: "The boy and
+I will go over there to worship, and then we will return to you" (Genesis 22:5, BSB). The New
+Testament word carries the same picture. προσκυνέω (*proskyneō*, pros-koo-NEH-oh, G4352) is to fall
+down before someone. It occurs 60 times in the New Testament, and 24 of them are in Revelation.
 
 ### Serving
 
-The second pair of words is about service. <span dir="rtl">עָבַד</span> (*ʿavad*, ah-VAD, H5647) is to serve,
-and in Greek λατρεύω (*latreuō*, lat-ryoo-OH, G3000) is to serve God in worship. The first commandment
-puts the two side by side: "You shall not bow down to them or serve them" (Exodus 20:5, ESV). So does
-Jesus: "You shall worship the Lord your God and him only shall you serve" (Matthew 4:10, ESV). Worship
-is the bowing; service is the life that follows it.
+The second pair of words is about service. <span dir="rtl">עָבַד</span> (*ʿavad*, ah-VAD, H5647) is
+to serve, and in Greek λατρεύω (*latreuō*, lat-ryoo-OH, G3000) is to serve God in worship. The first
+commandment puts the two side by side: "you shall not bow yourself down to them, nor serve them"
+(Exodus 20:5, WEB). So does Jesus: "Worship the Lord your God and serve Him only" (Matthew 4:10,
+BSB). Worship is the bowing; service is the life that follows it.
 
 ### Both senses
 
-The New Testament speaks of worship in both senses. Paul calls the whole of a Christian's life worship: "present
-your bodies as a living sacrifice, holy and acceptable to God, which is your spiritual worship"
-(Romans 12:1, ESV). Hebrews names particular acts: "let us continually offer up a sacrifice of praise
-to God, that is, the fruit of lips that acknowledge his name" (Hebrews 13:15, ESV). True worship is the
-two together: a life laid down before God, and a mouth that says so.
+The New Testament speaks of worship in both senses. Paul calls the whole of a Christian's life
+worship: "offer your bodies as living sacrifices, holy and pleasing to God, which is your spiritual
+service of worship" (Romans 12:1, BSB). Hebrews names particular acts: "let us continually offer to
+God a sacrifice of praise, the fruit of lips that confess His name" (Hebrews 13:15, BSB). True
+worship is the two together: a life laid down before God, and a mouth that says so.
 
 ## Why we worship
 
 ### He made us
 
-God is worthy of your worship first because He made you. "Oh come, let us worship and bow down; let us kneel before the LORD, our Maker! For he is our God, and
-we are the people of his pasture" (Psalm 95:6-7, ESV). The reason is in the title, "our Maker". Heaven
-gives the same reason: "Worthy are you, our Lord and God, to receive glory and honor and power, for you
-created all things" (Revelation 4:11, ESV).
+God is worthy of your worship first because He made you. "O come, let us worship and bow down; let
+us kneel before the LORD our Maker. For He is our God, and we are the people of His pasture" (Psalm
+95:6-7, BSB). The reason is in the title, "our Maker". Heaven gives the same reason: "Worthy are
+You, our Lord and God, to receive glory and honor and power, for You created all things" (Revelation
+4:11, BSB).
 
-God made you for this. He calls His people those "whom I created for my glory" (Isaiah 43:7, ESV).
-When people refuse Him, the need to worship stays and finds something else, which is the story
+God made you for this. He calls His people those "created for My glory" (Isaiah 43:7, BSB). When
+people refuse Him, the need to worship stays and finds something else, which is the story
 [Idolatry](../sin/idolatry.md#made-to-worship) tells.
 
 ### He redeemed us
 
-The second song in heaven gives the second reason. To the Lamb the elders sing, "Worthy are you to take
-the scroll and to open its seals, for you were slain, and by your blood you ransomed people for God
-from every tribe and language and people and nation" (Revelation 5:9, ESV). God is worthy because He
-made you, and worthy again because in His Son Jesus He bought you back.
+The second song in heaven gives the second reason. To the Lamb the elders sing, "Worthy are You to
+take the scroll and open its seals, because You were slain, and by Your blood You purchased for God
+those from every tribe and tongue and people and nation" (Revelation 5:9, BSB). God is worthy
+because He made you, and worthy again because in His Son Jesus He bought you back.
 
 ### His glory is His own
 
-"I am the LORD; that is my name; my glory I give to no other, nor my praise to carved idols" (Isaiah
-42:8, ESV). This shows that God is jealous for His glory because it is true. Only He is Creator. Only
-He is Redeemer. Worship given anywhere else is given to something that did neither.
+"I am the LORD; that is My name! I will not yield My glory to another or My praise to idols" (Isaiah
+42:8, BSB). This shows that God is jealous for His glory because it is true. Only He is Creator.
+Only He is Redeemer. Worship given anywhere else is given to something that did neither.
 
 ## Before Jesus
 
 ### Moriah
 
-At Moriah Abraham calls the hardest thing he ever did "worship". He is going up the mountain to offer
-the son he loves (Genesis 22:2), and he tells his servants he is going to worship (Genesis 22:5). When Isaac asks where
-the lamb is, Abraham answers, "God will provide for himself the lamb for a burnt offering, my son"
-(Genesis 22:8, ESV). Worship before God is giving Him what is dearest, and trusting Him to provide. God
-did provide: a ram that day (Genesis 22:13), and His own Son at the end.
+At Moriah Abraham calls the hardest thing he ever did "worship". He is going up the mountain to
+offer the son he loves (Genesis 22:2), and he tells his servants he is going to worship (Genesis
+22:5). When Isaac asks where the lamb is, Abraham answers, "God Himself will provide the lamb for
+the burnt offering, my son" (Genesis 22:8, BSB). Worship before God is giving Him what is dearest,
+and trusting Him to provide. God did provide: a ram that day (Genesis 22:13), and His own Son at the
+end.
 
 ### A place to dwell
 
-At Sinai God gave Israel a place: "let them make me a sanctuary, that I may dwell in their midst.
-Exactly as I show you concerning the pattern of the tabernacle … so you shall make it" (Exodus
-25:8-9, ESV). The tabernacle and then the temple gave Israel's worship a centre, a priesthood and a
-calendar of sacrifice. The point of it all was God's presence: "that I may dwell in their midst".
-[The Heavenly Pattern](../jesus/the-heavenly-pattern/index.md) walks through what the furniture
-showed.
+At Sinai God gave Israel a place: "they are to make a sanctuary for Me, so that I may dwell among
+them. You must make the tabernacle and design all its furnishings according to the pattern I show
+you" (Exodus 25:8-9, BSB). The tabernacle and then the temple gave Israel's worship a centre, a
+priesthood and a calendar of sacrifice. The point of it all was God's presence: "so that I may dwell
+among them". [The Heavenly Pattern](../jesus/the-heavenly-pattern/index.md) walks through what the
+furniture showed.
 
 ### Isaiah's vision
 
 The clearest picture of worship in the Old Testament is a man undone by it:
 
-> ✝️ Isaiah 6:1-3, 5 (ESV)
+> ✝️ Isaiah 6:1-3, 5 (BSB)
 >
-> 1 In the year that King Uzziah died I saw the Lord sitting upon a throne, high and lifted up; and
-> the train of his robe filled the temple. 2 Above him stood the seraphim. Each had six wings: with
-> two he covered his face, and with two he covered his feet, and with two he flew. 3 And one called
-> to another and said: "Holy, holy, holy is the LORD of hosts; the whole earth is full of his glory!"
-> … 5 And I said: "Woe is me! For I am lost; for I am a man of unclean lips …; for my eyes have seen
-> the King, the LORD of hosts!"
+> 1 In the year that King Uzziah died, I saw the Lord seated on a throne, high and exalted; and the
+> train of His robe filled the temple. 2 Above Him stood seraphim, each having six wings: With two
+> wings they covered their faces, with two they covered their feet, and with two they were flying. 3
+> And they were calling out to one another: "Holy, holy, holy is the LORD of Hosts; all the earth is
+> full of His glory." … 5 Then I said: "Woe is me, for I am ruined, because I am a man of unclean
+> lips …; for my eyes have seen the King, the LORD of Hosts."
 
-Worship begins with seeing who God is. "Worship the LORD in the splendor of holiness" (Psalm 29:2,
-ESV).
+Worship begins with seeing who God is. "Worship the LORD in the splendor of His holiness" (Psalm
+29:2, BSB).
 
 ### Worship without the heart
 
-The prophets show the sacrifices could be kept while the worship was lost. "This people draw near
-with their mouth and honor me with their lips, while their hearts are far from me" (Isaiah 29:13,
-ESV). David, after his sin, knew what God was looking for: "The sacrifices of God are a broken spirit;
-a broken and contrite heart, O God, you will not despise" (Psalm 51:17, ESV). Micah asks what to bring
-"before the LORD" and answers: "to do justice, and to love kindness, and to walk humbly with your God"
-(Micah 6:6, 8, ESV). God gave the altar. He was always after the heart that came to it.
+The prophets show the sacrifices could be kept while the worship was lost. "These people draw near
+to Me with their mouths and honor Me with their lips, but their hearts are far from Me" (Isaiah
+29:13, BSB). David, after his sin, knew what God was looking for: "The sacrifices of God are a
+broken spirit; a broken and a contrite heart, O God, You will not despise" (Psalm 51:17, BSB). Micah
+asks what to bring "before the LORD" and answers: "to act justly, to love mercy, and to walk humbly
+with your God" (Micah 6:6, 8, BSB). God gave the altar. He was always after the heart that came to
+it.
 
 ## What Jesus taught
 
 ### Him only
 
 When the devil offered Jesus "all the kingdoms of the world and their glory" for one act of worship,
-Jesus answered from Deuteronomy: "Be gone, Satan! For it is written, 'You shall worship the Lord your
-God and him only shall you serve'" (Matthew 4:8-10, ESV). Deuteronomy 6:13 reads "It is the LORD your
-God you shall fear. Him you shall serve" (ESV). Jesus' wording puts "worship" where Moses has "fear",
-and His "only" matches the Septuagint's αὐτῷ μόνῳ. The fear of the LORD bows down. The temptation was
-to worship, and the answer was to worship God alone.
+Jesus answered from Deuteronomy: "Away from Me, Satan! … For it is written: 'Worship the Lord your
+God and serve Him only'" (Matthew 4:8-10, BSB). Deuteronomy 6:13 reads "You shall fear Yahweh your
+God; and you shall serve him" (WEB). Jesus' wording puts "worship" where Moses has "fear", and His
+"only" matches the Septuagint's αὐτῷ μόνῳ. The fear of the LORD bows down. The temptation was to
+worship, and the answer was to worship God alone.
 
 ### In spirit and truth
 
-At Jacob's well a Samaritan woman raised the old dispute: "Our fathers worshiped on this mountain, but
-you say that in Jerusalem is the place where people ought to worship" (John 4:20, ESV). Jesus answered:
+At Jacob's well a Samaritan woman raised the old dispute: "Our fathers worshiped on this mountain,
+but you Jews say that the place where one must worship is in Jerusalem" (John 4:20, BSB). Jesus
+answered:
 
-> ✝️ John 4:21, 23-24 (ESV)
+> ✝️ John 4:21, 23-24 (BSB)
 >
-> 21 Jesus said to her, "Woman, believe me, the hour is coming when neither on this mountain nor in
-> Jerusalem will you worship the Father. … 23 But the hour is coming, and is now here, when the true
-> worshipers will worship the Father in spirit and truth, for the Father is seeking such people to
-> worship him. 24 God is spirit, and those who worship him must worship in spirit and truth."
+> 21 "Believe Me, woman," Jesus replied, "a time is coming when you will worship the Father neither
+> on this mountain nor in Jerusalem. … 23 But a time is coming and has now come when the true
+> worshipers will worship the Father in spirit and in truth, for the Father is seeking such as these
+> to worship Him. 24 God is Spirit, and His worshipers must worship Him in spirit and in truth."
 
 She asked *where* one must worship. He answered *how*, and John marks the turn with the same word,
 δεῖ (*dei*, G1163), "must", in her question and in His answer (John 4:20, 24).
@@ -226,20 +230,20 @@ conversation: why she pointed at Gerizim, what "salvation is from the Jews" kept
 most naturally means the Holy Spirit, the living water Jesus gives (John 7:39).
 
 Three things in Jesus' answer shape everything after it. Worship is to "the Father", a God known as
-Father through the Son. It is "in spirit and truth": by the Holy Spirit, and true to who God has shown
-Himself to be. And the Father "is seeking such people". God goes looking for worshippers. He came to a
-well in Samaria to find one.
+Father through the Son. It is "in spirit and in truth": by the Holy Spirit, and true to who God has
+shown Himself to be. And the Father "is seeking such as these". God goes looking for worshippers. He
+came to a well in Samaria to find one.
 
 ### Lips and heart
 
-Jesus took up Isaiah's charge against the religious leaders of His day: "This people honors me with
-their lips, but their heart is far from me; in vain do they worship me, teaching as doctrines the
-commandments of men" (Matthew 15:8-9, ESV). Worship can be correct in form and empty, "in vain".
+Jesus took up Isaiah's charge against the religious leaders of His day: "These people honor Me with
+their lips, but their hearts are far from Me. They worship Me in vain; they teach as doctrine the
+precepts of men" (Matthew 15:8-9, BSB). Worship can be correct in form and empty, "in vain".
 
 ### The temple of His body
 
-"Destroy this temple, and in three days I will raise it up," Jesus said, and John explains: "he was
-speaking about the temple of his body" (John 2:19, 21, ESV). The place where God dwells with His
+"Destroy this temple, and in three days I will raise it up," Jesus said, and John explains: "Jesus
+was speaking about the temple of His body" (John 2:19, 21, BSB). The place where God dwells with His
 people is now a person. That is why the mountain no longer matters: worshippers come to the Father
 through the Son.
 
@@ -249,83 +253,85 @@ through the Son.
 
 John fell down before the angel twice, and twice heard the same command:
 
-> ✝️ Revelation 19:10 (ESV)
+> ✝️ Revelation 19:10 (BSB)
 >
-> 10 Then I fell down at his feet to worship him, but he said to me, "You must not do that! I am a
-> fellow servant with you and your brothers who hold to the testimony of Jesus. Worship God." For the
-> testimony of Jesus is the spirit of prophecy.
+> 10 So I fell at his feet to worship him. But he told me, "Do not do that! I am a fellow servant
+> with you and your brothers who rely on the testimony of Jesus. Worship God! For the testimony of
+> Jesus is the spirit of prophecy."
 
 The Greek is two words, Ὅρα μή (*hora mē*, HOR-ah may, G3708), "See that you don't!" The angel names
-himself "a fellow servant", σύνδουλος (*syndoulos*, SOON-doo-los, G4889), a slave of the same Master. However glorious he is, he is a creature, and
-creatures do not receive worship. He says it again in Revelation 22:8-9. Paul names the same error in
-the church and warns against anyone "insisting on asceticism and worship of angels" (Colossians 2:18,
-ESV).
+himself "a fellow servant", σύνδουλος (*syndoulos*, SOON-doo-los, G4889), a slave of the same
+Master. However glorious he is, he is a creature, and creatures do not receive worship. He says it
+again in Revelation 22:8-9. Paul names the same error in the church and warns against anyone "who
+delights in false humility and the worship of angels" (Colossians 2:18, BSB).
 
 ### Apostles refuse it
 
-When Cornelius fell at Peter's feet and worshipped him, "Peter lifted him up, saying, 'Stand up; I too
-am a man'" (Acts 10:25-26, ESV). At Lystra the crowd called Barnabas Zeus and Paul Hermes, and the
-priest of Zeus brought oxen to sacrifice. The two apostles "tore their garments and rushed out into
-the crowd, crying out, 'Men, why are you doing these things? We also are men … turn from these vain
-things to a living God, who made the heaven and the earth'" (Acts 14:14-15, ESV).
+When Cornelius fell at Peter's feet and worshipped him, "Peter helped him up. 'Stand up,' he said,
+'I am only a man myself'" (Acts 10:25-26, BSB). At Lystra the crowd called Barnabas Zeus and Paul
+Hermes, and the priest of Zeus brought oxen to sacrifice. The two apostles "tore their clothes and
+rushed into the crowd, shouting, 'Men, why are you doing this? We too are only men … turn from these
+worthless things to the living God, who made heaven and earth'" (Acts 14:14-15, BSB).
 
 ### Kings who took it were judged
 
-Herod Agrippa sat on his throne in royal robes while the crowd shouted, "The voice of a god, and not
-of a man!" "Immediately an angel of the Lord struck him down, because he did not give God the glory"
-(Acts 12:22-23, ESV). Nebuchadnezzar set up a golden image for every people to worship, and three
-young men answered him, "we will not serve your gods or worship the golden image that you have set up"
-(Daniel 3:18, ESV). Later he claimed the glory for himself, looking over Babylon "which I have built by my mighty power as a
-royal residence and for the glory of my majesty" (Daniel 4:30, ESV), and was driven out to live with the
-beasts until he knew "that the Most High rules" (Daniel 4:32, ESV). He ended the story with his eyes
-lifted to heaven: "I blessed the Most High, and praised and honored him who lives forever" (Daniel 4:34,
-ESV). [Pride](../sin/pride.md#you-are-gods) sets out the men in Scripture who claimed to be gods, and
-how each one ended.
+Herod Agrippa sat on his throne in royal robes while the crowd shouted, "This is the voice of a god,
+not a man!" "Immediately, because Herod did not give glory to God, an angel of the Lord struck him
+down" (Acts 12:22-23, BSB). Nebuchadnezzar set up a golden image for every people to worship, and
+three young men answered him, "we will not serve your gods or worship the golden image which you
+have set up" (Daniel 3:18, WEB). Later he claimed the glory for himself, looking over Babylon "which
+I myself have built as a royal residence by the might of my power and for the glory of my majesty"
+(Daniel 4:30, BSB), and was driven out to live with the beasts until he knew "that the Most High
+rules" (Daniel 4:32, BSB). He ended the story with his eyes lifted to heaven: "I praised the Most
+High, and I honored and glorified Him who lives forever" (Daniel 4:34, BSB).
+[Pride](../sin/pride.md#you-are-gods) sets out the men in Scripture who claimed to be gods, and how
+each one ended.
 
 ### The beast demands it
 
-The last man to claim worship is the man of lawlessness, "who opposes and exalts himself against every
-so-called god or object of worship, so that he takes his seat in the temple of God, proclaiming
-himself to be God" (2 Thessalonians 2:4, ESV). In Revelation the world "worshiped the dragon, for he
-had given his authority to the beast, and they worshiped the beast" (Revelation 13:4, ESV). The beast's
-image causes "those who would not worship the image of the beast to be slain" (Revelation 13:15, ESV),
-and "all who dwell on earth will worship it, everyone whose name has not been written … in the book of
-life of the Lamb who was slain" (Revelation 13:8, ESV).
+The last man to claim worship is the man of lawlessness. "He will oppose and exalt himself above
+every so-called god or object of worship. So he will seat himself in the temple of God, proclaiming
+himself to be God" (2 Thessalonians 2:4, BSB). In Revelation the world "worshiped the dragon who had
+given authority to the beast, and they worshiped the beast" (Revelation 13:4, BSB). The beast's
+image is able to "speak and cause all who refused to worship it to be killed" (Revelation 13:15,
+BSB), and "all who dwell on the earth will worship the beast—all whose names have not been written …
+in the Book of Life belonging to the Lamb who was slain" (Revelation 13:8, BSB).
 
-Against that, God sends His own call through an angel with "an eternal gospel" to every nation: "Fear
-God and give him glory, because the hour of his judgment has come, and worship him who made heaven and
-earth, the sea and the springs of water" (Revelation 14:6-7, ESV). A third angel follows with the
-warning: "If anyone worships the beast and its image and receives a mark on his forehead or on his
-hand, he also will drink the wine of God's wrath" (Revelation 14:9-10, ESV). The last days come down
-to one question. Whom will you worship?
+Against that, God sends His own call through an angel with "the eternal gospel" to every nation:
+"Fear God and give Him glory, because the hour of His judgment has come. Worship the One who made
+the heavens and the earth and the sea and the springs of waters" (Revelation 14:6-7, BSB). A third
+angel follows with the warning: "If anyone worships the beast and its image and receives its mark on
+his forehead or on his hand, he too will drink the wine of God's anger" (Revelation 14:9-10, BSB).
+The last days come down to one question. Whom will you worship?
 
 ## Jesus receives it
 
 ### In the Gospels
 
-Set the angel's "You must not do that!" beside the Gospels. Jesus never says it. The disciples in the
-boat "worshiped him, saying, 'Truly you are the Son of God'" (Matthew 14:33, ESV). The man born blind
-said, "'Lord, I believe,' and he worshiped him" (John 9:38, ESV). The women running from the empty tomb "took hold
-of his feet and worshiped him" (Matthew 28:9, ESV). Thomas said to Him, "My Lord and my God!" (John
-20:28, ESV). Jesus accepted every one.
+Set the angel's "Do not do that!" beside the Gospels. Jesus never says it. The disciples in the boat
+"worshiped Him, saying, 'Truly You are the Son of God!'" (Matthew 14:33, BSB). The man born blind
+said, "'Lord, I believe!' and he worshiped him" (John 9:38, WEB). The women running from the empty
+tomb "grasped His feet, and worshiped Him" (Matthew 28:9, BSB). Thomas said to Him, "My Lord and my
+God!" (John 20:28, BSB). Jesus accepted every one.
 
 ### Hebrews 1:6 and the Song of Moses
 
-Heaven does the same. Hebrews quotes the Song of Moses: "when he brings the firstborn into the world, he
-says, 'Let all God's angels worship him'" (Hebrews 1:6, ESV). The line is the Septuagint of Deuteronomy
-32:43 word for word as Brenton's edition prints it, καὶ προσκυνησάτωσαν αὐτῷ πάντες ἄγγελοι θεοῦ
-(other Greek witnesses read "sons of God" in this line and "angels" in the next; CSB footnote on
-Deuteronomy 32:43). The Masoretic text of that verse is shorter and lacks it, but a Dead Sea Scroll of
-Deuteronomy (4Q44) has the Hebrew line, with "bow down" and "gods", and the ESV translates from it:
-"bow down to him, all gods" (Deuteronomy 32:43, ESV). It is the same Song in which Israel "sacrificed to demons that were no gods"
-(Deuteronomy 32:17, ESV). The Song that condemns worship given to the wrong beings ends by commanding
-heaven's beings to worship Him, and Hebrews says that "Him" is the Son.
+Heaven does the same. Hebrews quotes the Song of Moses: "when God brings His firstborn into the
+world, He says: 'Let all God's angels worship Him'" (Hebrews 1:6, BSB). The line is the Septuagint
+of Deuteronomy 32:43 word for word as Brenton's edition prints it, καὶ προσκυνησάτωσαν αὐτῷ πάντες
+ἄγγελοι θεοῦ (other Greek witnesses read "sons of God" in this line and "angels" in the next; CSB
+footnote on Deuteronomy 32:43). The Masoretic text of that verse is shorter and lacks it, but a Dead
+Sea Scroll of Deuteronomy (4Q44) has the Hebrew line, with "bow down" and "gods", and the ESV
+translates from it: "bow down to him, all gods" (Deuteronomy 32:43, ESV). It is the same Song in
+which Israel "sacrificed to demons, not to God" (Deuteronomy 32:17, BSB). The Song that condemns
+worship given to the wrong beings ends by commanding heaven's beings to worship Him, and Hebrews
+says that "Him" is the Son.
 
 ### Every knee
 
 So every knee bows to Jesus: "at the name of Jesus every knee should bow, in heaven and on earth and
 under the earth, and every tongue confess that Jesus Christ is Lord, to the glory of God the Father"
-(Philippians 2:10-11, ESV). The angels refuse worship because they are servants. Jesus receives it
+(Philippians 2:10-11, BSB). The angels refuse worship because they are servants. Jesus receives it
 because He is God the Son, and the Father is glorified when He is worshipped.
 
 ## The mightiest beings worship
@@ -333,19 +339,19 @@ because He is God the Son, and the Father is glorified when He is worshipped.
 The most powerful beings Scripture shows us spend their existence worshipping. The seraphim stand
 above the throne and cover their faces before Him (Isaiah 6:2-3). Around the throne in Revelation:
 
-> ✝️ Revelation 4:8, 10 (ESV)
+> ✝️ Revelation 4:8, 10 (BSB)
 >
-> 8 And the four living creatures, each of them with six wings, are full of eyes all around and
-> within, and day and night they never cease to say, "Holy, holy, holy, is the Lord God Almighty, who
-> was and is and is to come!" … 10 the twenty-four elders fall down before him who is seated on the
-> throne and worship him who lives forever and ever. They cast their crowns before the throne,
+> 8 And each of the four living creatures had six wings and was covered with eyes all around and
+> within. Day and night they never stop saying: "Holy, Holy, Holy, is the Lord God Almighty, who was
+> and is and is to come!" … 10 the twenty-four elders fall down before the One seated on the throne,
+> and they worship Him who lives forever and ever. They cast their crowns before the throne …
 
 When the Lamb takes the scroll, the creatures and elders fall down before Him (Revelation 5:8), then
-"many angels, numbering myriads of myriads and thousands of thousands" (Revelation 5:11, ESV), then
-"every creature in heaven and on earth and under the earth and in the sea" (Revelation 5:13, ESV). Later
-"all the angels … fell on their faces before the throne and worshiped God" (Revelation 7:11, ESV).
-The Levites' prayer in Nehemiah had already confessed it: "the host of heaven worships you" (Nehemiah
-9:6, ESV).
+"many angels encircling the throne … And their number was myriads of myriads and thousands of
+thousands" (Revelation 5:11, BSB), then "every creature in heaven and on earth and under the earth
+and in the sea" (Revelation 5:13, BSB). Later "all the angels … fell facedown before the throne and
+worshiped God" (Revelation 7:11, BSB). The Levites' prayer in Nehemiah had already confessed it:
+"the host of heaven worships You" (Nehemiah 9:6, BSB).
 
 The elders cast their crowns. Whatever authority a creature holds, it holds from God, and in His
 presence it lays it down. This shows that God is so great that nothing He made, however mighty, stands
@@ -357,76 +363,81 @@ upright before Him. If the seraphim cover their faces, so may you.
 
 Since the cross every believer may come into God's presence, and the way in is the blood of Jesus.
 
-> ✝️ Hebrews 10:19-22 (ESV)
+> ✝️ Hebrews 10:19-22 (BSB)
 >
-> 19 Therefore, brothers, since we have confidence to enter the holy places by the blood of Jesus,
-> 20 by the new and living way that he opened for us through the curtain, that is, through his flesh,
-> 21 and since we have a great priest over the house of God, 22 let us draw near with a true heart in
-> full assurance of faith, with our hearts sprinkled clean from an evil conscience and our bodies
-> washed with pure water.
+> 19 Therefore, brothers, since we have confidence to enter the Most Holy Place by the blood of
+> Jesus, 20 by the new and living way opened for us through the curtain of His body, 21 and since we
+> have a great priest over the house of God, 22 let us draw near with a sincere heart in full
+> assurance of faith, having our hearts sprinkled to cleanse us from a guilty conscience and our
+> bodies washed with pure water.
 
-Under the old covenant only the high priest went behind the curtain, once a year. The church is "a holy priesthood, to offer spiritual
-sacrifices acceptable to God through Jesus Christ" (1 Peter 2:5, ESV). Its people "worship by the
-Spirit of God and glory in Christ Jesus" (Philippians 3:3, ESV). Its sacrifices are bodies presented to
-God (Romans 12:1), praise from the lips, and good shared with others: "Do not neglect to do good and to
-share what you have, for such sacrifices are pleasing to God" (Hebrews 13:16, ESV). It comes "with
-reverence and awe, for our God is a consuming fire" (Hebrews 12:28-29, ESV).
+Under the old covenant only the high priest went behind the curtain, once a year. The church is "a
+holy priesthood, offering spiritual sacrifices acceptable to God through Jesus Christ" (1 Peter 2:5,
+BSB). Its people are those "who worship by the Spirit of God, who glory in Christ Jesus"
+(Philippians 3:3, BSB). Its sacrifices are bodies presented to God (Romans 12:1), praise from the
+lips, and good shared with others: "do not neglect to do good and to share with others, for with
+such sacrifices God is pleased" (Hebrews 13:16, BSB). It comes "with reverence and awe, for our God
+is a consuming fire" (Hebrews 12:28-29, WEB).
 
 ### Where: wherever His people are, and together
 
 The Spirit makes the believer, and the church together, the place God dwells (1 Corinthians 3:16;
 6:19). So you can worship anywhere. Worship is also something the church does gathered. The first
-believers "devoted themselves to the apostles' teaching and the fellowship, to the breaking of bread
-and the prayers" (Acts 2:42, ESV), and when they met they sang: "singing psalms and hymns and spiritual
-songs, with thankfulness in your hearts to God" (Colossians 3:16, ESV). Hebrews warns against
-"neglecting to meet together" (Hebrews 10:25, ESV).
+believers "devoted themselves to the apostles' teaching and to the fellowship, to the breaking of
+bread and to prayer" (Acts 2:42, BSB), and when they met they sang. Paul speaks of it: "as you sing
+psalms, hymns, and spiritual songs with gratitude in your hearts to God" (Colossians 3:16, BSB).
+Hebrews says, "Let us not neglect meeting together" (Hebrews 10:25, BSB).
 
 ### When: continually, and on the first day
 
-The sacrifice of praise is offered "continually" (Hebrews 13:15). The church also had a day. At Troas
-the believers gathered "on the first day of the week … to break bread" (Acts 20:7, ESV), the day Jesus
-rose (Luke 24:1). The New Testament records that practice; it gives no command fixing a day.
+The sacrifice of praise is offered "continually" (Hebrews 13:15). The church also had a day. At
+Troas the believers gathered "on the first day of the week … to break bread" (Acts 20:7, BSB), the
+day Jesus rose (Luke 24:1). The New Testament records that practice; it gives no command fixing a
+day.
 
 ## Worship in the kingdom and forever
 
 ### The thousand-year reign
 
 The people who refused the beast's worship reign with the King. John saw "those who had not
-worshiped the beast or its image and had not received its mark on their foreheads or their hands. They
-came to life and reigned with Christ for a thousand years" (Revelation 20:4, ESV).
+worshiped the beast or its image and had not received its mark on their foreheads or hands. And they
+came to life and reigned with Christ for a thousand years" (Revelation 20:4, BSB).
 
-When Jesus returns and reigns on earth, worship will have a centre again. "The LORD will be king over
-all the earth" (Zechariah 14:9, ESV), and the nations will come to Him: "everyone who survives of all
-the nations that have come against Jerusalem shall go up year after year to worship the King, the LORD
-of hosts, and to keep the Feast of Booths" (Zechariah 14:16, ESV). Isaiah saw the same stream: "all the
-nations shall flow to it, and many peoples shall come, and say: 'Come, let us go up to the mountain of
-the LORD'" (Isaiah 2:2-3, ESV), and "all flesh shall come to worship before me" (Isaiah 66:23, ESV).
-[Tabernacles: God Dwelling with His People](../feasts/tabernacles.md) follows that feast into the kingdom.
+When Jesus returns and reigns on earth, worship will have a centre again. "On that day the LORD will
+become King over all the earth" (Zechariah 14:9, BSB), and the nations will come to Him: "all the
+survivors from the nations that came against Jerusalem will go up year after year to worship the
+King, the LORD of Hosts, and to celebrate the Feast of Tabernacles" (Zechariah 14:16, BSB). Isaiah
+saw the same stream: "all nations will stream to it. And many peoples will come and say: 'Come, let
+us go up to the mountain of the LORD'" (Isaiah 2:2-3, BSB), and "all mankind will come to worship
+before Me" (Isaiah 66:23, BSB). [Tabernacles: God Dwelling with His
+People](../feasts/tabernacles.md) follows that feast into the kingdom.
 
 Ezekiel 40-48 describes a temple with priests and offerings, and dispensational readers, this site
-among them, place it in the thousand years. How those offerings, given "to make atonement on behalf of
-the house of Israel" (Ezekiel 45:17, ESV), stand beside the once-for-all sacrifice of Hebrews 10 is
+among them, place it in the thousand years. How those offerings, given "to make atonement for the
+house of Israel" (Ezekiel 45:17, BSB), stand beside the once-for-all sacrifice of Hebrews 10 is
 debated among them: some read them as memorials looking back to the cross, others as offerings for
-ceremonial cleansing in a kingdom where mortal people still live. Scripture is clear that the nations
-will worship the King in Jerusalem; what Ezekiel's offerings will mean then is the part that stays
-open. [The Thousand Years](../last-things/the-thousand-years.md#the-temple-ezekiel-saw) sets out the four
-answers held and where the text leans.
+ceremonial cleansing in a kingdom where mortal people still live. Scripture is clear that the
+nations will worship the King in Jerusalem; what Ezekiel's offerings will mean then is the part that
+stays open. [The Thousand Years](../last-things/the-thousand-years.md#the-temple-ezekiel-saw) sets
+out the four answers held and where the text leans.
 
 ### The new creation
 
-At the end there is no temple at all. "I saw no temple in the city, for its temple is the Lord God the
-Almighty and the Lamb" (Revelation 21:22, ESV). Every place is His presence. "All nations will come and
-worship you, for your righteous acts have been revealed" (Revelation 15:4, ESV). And worship becomes
-sight:
+At the end there is no temple at all. "I saw no temple in the city, because the Lord God Almighty
+and the Lamb are its temple" (Revelation 21:22, BSB). Every place is His presence. "All nations will
+come and worship before You, for Your righteous acts have been revealed" (Revelation 15:4, BSB). And
+worship becomes sight:
 
-> ✝️ Revelation 22:3-4 (ESV)
+> ✝️ Revelation 22:3-4 (BSB)
 >
-> 3 No longer will there be anything accursed, but the throne of God and of the Lamb will be in it, and
-> his servants will worship him. 4 They will see his face, and his name will be on their foreheads.
+> 3 No longer will there be any curse. The throne of God and of the Lamb will be within the city,
+> and His servants will worship Him. 4 They will see His face, and His name will be on their
+> foreheads.
 
-The verb is λατρεύσουσιν (*latreusousin*, G3000), "they will serve" in worship, from λατρεύω, the verb
-behind Romans 12:1's noun λατρεία (*latreia*, G2999), "spiritual worship". The life of worship you begin now is the life you will live forever, with His face before
-you. [The New Jerusalem](../last-things/new-jerusalem.md) describes the city where it happens.
+The verb is λατρεύσουσιν (*latreusousin*, G3000), "they will serve" in worship, from λατρεύω, the
+verb behind Romans 12:1's noun λατρεία (*latreia*, G2999), "service of worship". The life of worship
+you begin now is the life you will live forever, with His face before you. [The New
+Jerusalem](../last-things/new-jerusalem.md) describes the city where it happens.
 
 This shows that God's purpose for His people has always been to dwell with them and be worshipped by
 them: in a garden, a tent, a temple, His Son, His church, a kingdom and a city. So you may start now.
@@ -439,9 +450,9 @@ The Father is seeking worshippers, and through His Son Jesus and by the Holy Spi
    what you mean when you say "worship"?
 2. **The text in its context.** The woman at the well asked *where* to worship, and Jesus answered
    *how* (John 4:20-24). Why did the place matter so much to her, and why does it stop mattering?
-3. **Christ.** The angel told John "You must not do that! … Worship God" (Revelation 19:10), yet the
-   disciples worshipped Jesus and He accepted it (Matthew 14:33; 28:9). What does that tell you about
-   who Jesus is?
+3. **Christ.** The angel told John "Do not do that! … Worship God!" (Revelation 19:10, BSB), yet the
+   disciples worshipped Jesus and He accepted it (Matthew 14:33; 28:9). What does that tell you
+   about who Jesus is?
 4. **The hard part.** Hebrews says Christ's sacrifice was once for all (Hebrews 10:10-14), and Ezekiel
    40-48 describes offerings in a future temple. How would you hold those together, and what do you
    need to be sure of either way?
@@ -451,10 +462,12 @@ The Father is seeking worshippers, and through His Son Jesus and by the Holy Spi
 
 ## References & Recommended Reading
 
-- Scripture quotations are from the ESV unless marked. Greek New Testament text and word counts from
-  the SBLGNT (MACULA Greek); the Hebrew count for H7812 from the Westminster Leningrad Codex (OSHB
-  morphology); Septuagint text from Brenton's edition; Dead Sea Scroll readings from this site's scroll
-  data (4Q44 at Deuteronomy 32:43).
+- Each Scripture quotation names its translation. Most are the BSB. The WEB is quoted where it keeps
+  a word the study turns on, and the ESV once, at Deuteronomy 32:43, because it translates the Dead
+  Sea Scroll reading discussed there. Greek New Testament text and word counts from the SBLGNT
+  (MACULA Greek); the Hebrew count for H7812 from the Westminster Leningrad Codex (OSHB morphology);
+  Septuagint text from Brenton's edition; Dead Sea Scroll readings from this site's scroll data
+  (4Q44 at Deuteronomy 32:43).
 - *ESV Study Bible* (Crossway), notes on John 4:24, Romans 12:1, Hebrews 1:6 and Revelation 19:9-10.
 - *NIV Cultural Backgrounds Study Bible* (Zondervan), note on Matthew 4:10.
 

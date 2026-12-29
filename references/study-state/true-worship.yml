@@ -65,7 +65,7 @@ stages:
     cross_refs:
       - {ref: "Hebrews 1:6 <- Deuteronomy 32:43 LXX", relation: "quotation-greek, strength 12, corroborated. MT lacks the line; 4Q44 (4QDeut-q) has חוה and אלהים, 18 words of the verse survive."}
       - {ref: "Matthew 4:10 <- Deuteronomy 6:13", relation: "Matthew προσκυνήσεις where MT 'fear' and Brenton LXX φοβηθήσῃ; μόνῳ ('only') matches the LXX."}
-    translations_compared: ["ESV", "LXX (Brenton)", "SBLGNT", "MT (WLC)"]
+    translations_compared: ["BSB", "WEB", "ASV", "ESV", "LXX (Brenton)", "SBLGNT", "MT (WLC)"]
     divergences_noted: "Deut 32:43: MT shorter than LXX and 4Q44."
   drafting: {done: true, file: "docs/content/christian-life/true-worship.md"}
   review: {done: true, validated: true}
@@ -77,7 +77,7 @@ open_questions:
 resources_consulted:
   - {type: commentary, title: "ESV Study Bible", author: "Crossway", note: "Heb 1:6 note confirmed: only God is worthy of worship, so the angels' worship of the Son shows His deity; cites Deut 32:43 LXX or Ps 97:7. Rev 19:9-10 note confirmed John's double rebuke as 'dramatic confirmation of the deity of Jesus'. Rom 12:1 note contributed the broad (whole life) and narrow (acts of praise) senses of worship. John 4:24 note: God is spirit, so worship is not confined to one place."}
   - {type: commentary, title: "NIV Cultural Backgrounds Study Bible", author: "Zondervan", note: "Matt 4:10: Jesus follows Deut 6:13's context, which forbids idolatry (6:14)."}
-last_updated: "2026-10-22"
+last_updated: "2026-12-29"
 review_2026-10-22:
   checked: "Every ESV quotation re-queried from study-notes.db (esv-study-bible); counts re-run (H7812 162 morphhb-wlc; G4352 60, 24 in Rev; G3000 21; all confirmed); Heb 1:6 vs Brenton Deut 32:43, Swete Odes 2:43, 4Q44 (18 extant words) and MT; Matt 4:10 vs MT and Brenton Deut 6:13 (proskyneseis for phobethese, auto monoi = LXX, confirmed); footnotes on John 4:23-24, Deut 32:43, Heb 1:6, Rev 19:10; 22:9; NIV BTSB John 4:23 and NIV CBSB Heb 1:6 as independent commentary (both confirm); review_gaps (no quotation gap bearing on the argument); siblings woman-at-well, idolatry, pride, tabernacles, new-jerusalem, those-called-gods (no contradictions); statement-of-faith End times (consistent); validate-content (no warnings for this file)."
   fixed:
@@ -99,3 +99,9 @@ review_2026-10-22:
     - "Rev 14:9-11 (the warning against worshipping the beast) and Rev 20:4 (those who refused it reign a thousand years) would close the beast section and tie it to the millennium section; not added."
     - "Matt 4:10: some LXX witnesses (e.g. Codex Alexandrinus) are often reported to read proskyneseis at Deut 6:13; not verifiable in this repo's data, so not added."
     - "those-called-gods could take Heb 1:6 / Deut 32:43 / 4Q44 from this study (suggestion for that study's own review)."
+translation_2026-12-29:
+  changed: "Quotations moved from the ESV to open translations: 73 BSB, 6 WEB, 1 ESV. quotation_check.py: all 80 match."
+  web_where: "Exod 20:5 (keeps 'serve'), Deut 6:13 (no 'only', as in the MT, so the Matt 4:10 point stands), Dan 3:18 ('image'), John 9:38 ('him'), Heb 12:28-29 twice (one sentence)."
+  esv_where: "Deut 32:43, the 4Q44 reading 'gods', which the BSB, WEB and ASV do not show."
+  author_decided: "BSB kept at Heb 10:20 ('the curtain of His body') and Rev 22:3 ('worship' for latreuo, explained in the next sentence)."
+  left: "The one-minute comic still quotes the ESV ('You must not do that!')."
