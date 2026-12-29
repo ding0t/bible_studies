@@ -109,19 +109,21 @@ def export_verses(conn) -> int:
             (reading["work_id"],)):
         books[row["book"]]["n"].setdefault(f"{row['chapter']}:{row['verse']}", []).append(row["text"])
 
-    # The OpenBible import carries duplicate rows; DISTINCT before ranking so a doubled row does
-    # not take two of the five places.
     ranked = conn.execute(
-        """SELECT DISTINCT from_book, from_chapter, from_verse, to_book, to_chapter,
-                  to_verse_start, to_verse_end, votes
+        """SELECT from_book, from_chapter, from_verse, to_book, to_chapter,
+                  to_verse_start, to_chapter_end, to_verse_end, votes
            FROM cross_references WHERE work_id='openbible-crossrefs' AND votes > 0
            ORDER BY from_book, from_chapter, from_verse, votes DESC""")
     for r in ranked:
         key = f"{r['from_chapter']}:{r['from_verse']}"
         refs = books[r["from_book"]]["x"].setdefault(key, [])
         if len(refs) < CROSSREFS_PER_VERSE:
-            end = r["to_verse_end"] if r["to_verse_end"] != r["to_verse_start"] else None
-            refs.append([r["to_book"], r["to_chapter"], r["to_verse_start"], end])
+            target = [r["to_book"], r["to_chapter"], r["to_verse_start"]]
+            if r["to_chapter_end"] != r["to_chapter"]:
+                target += [r["to_verse_end"], r["to_chapter_end"]]
+            else:
+                target.append(r["to_verse_end"] if r["to_verse_end"] != r["to_verse_start"] else None)
+            refs.append(target)
 
     for book, data in books.items():
         dump(OUT / "verses" / f"{book}.json", data)

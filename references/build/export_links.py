@@ -118,11 +118,10 @@ def main() -> int:
         "SELECT DISTINCT book FROM verses WHERE work_id='sblgnt'")}
     leads: dict[str, list] = {}
     for row in conn.execute(
-            # DISTINCT because the upstream data stores every edge twice; without it the cap
-            # fills with duplicates and pushes real leads out -- Psalm 110:1 vanished from
-            # Matthew 26:64 that way, which is precisely the reference this tier exists to carry
-            "SELECT DISTINCT from_book, from_chapter, from_verse, to_book, to_chapter, "
-            "to_verse_start, votes FROM cross_references WHERE votes >= 14 "
+            # One lead per target verse: the list can name both a verse and a range that opens with it
+            "SELECT from_book, from_chapter, from_verse, to_book, to_chapter, "
+            "to_verse_start, MAX(votes) AS votes FROM cross_references WHERE votes >= 14 "
+            "GROUP BY from_book, from_chapter, from_verse, to_book, to_chapter, to_verse_start "
             "ORDER BY from_book, from_chapter, from_verse, votes DESC"):
         source = f"{row['from_book']} {row['from_chapter']}:{row['from_verse']}"
         crosses_testament = (row["from_book"] in new_testament) != (row["to_book"] in new_testament)
@@ -302,13 +301,18 @@ def write_method(conn, new_testament):
     nt_verses = conn.execute("SELECT COUNT(*) FROM verses WHERE work_id='sblgnt'").fetchone()[0]
     ot_verses = {(b, c, v) for b, c, v in conn.execute(
         "SELECT book, chapter, verse FROM verses WHERE work_id=?", (ENGLISH,)) if b not in new_testament}
+    ot_chapters: dict[str, dict[int, list]] = collections.defaultdict(lambda: collections.defaultdict(list))
+    for b, c, v in ot_verses:
+        ot_chapters[b][c].append(v)
     windows: dict[tuple, set] = collections.defaultdict(set)
-    for r in conn.execute("SELECT DISTINCT from_book, from_chapter, from_verse, to_book, to_chapter, to_verse_start "
-                          "FROM cross_references WHERE work_id != 'uw-tn-quotations'"):
-        if r[0] in new_testament:
-            for d in range(-2, 3):
-                if (r[3], r[4], r[5] + d) in ot_verses:
-                    windows[(r[0], r[1], r[2])].add((r[3], r[4], r[5] + d))
+    for *source, book, chapter, start, end_chapter, end in conn.execute(
+            "SELECT from_book, from_chapter, from_verse, to_book, to_chapter, to_verse_start, to_chapter_end, "
+            "to_verse_end FROM cross_references WHERE work_id != 'uw-tn-quotations'"):
+        if source[0] in new_testament and book in ot_chapters:
+            for c in range(chapter, end_chapter + 1):
+                windows[tuple(source)].update(
+                    (book, c, v) for v in ot_chapters[book][c]
+                    if (c > chapter or v >= start - 2) and (c < end_chapter or v <= end + 2))
     baseline = sum(len(w) for w in windows.values()) / (nt_verses * len(ot_verses))
 
     payload = {

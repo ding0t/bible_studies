@@ -198,39 +198,42 @@ def ingest_scrollmapper(conn: sqlite3.Connection) -> None:
         print(f"  SKIPPED {code}: {reason}")
 
 
-def ingest_scrollmapper_crossrefs(conn: sqlite3.Connection) -> None:
-    extras_dir = OPEN_DATA / "scrollmapper-bible-databases" / "formats" / "sqlite" / "extras"
-    commit = submodule_commit("scrollmapper-bible-databases")
+def ingest_openbible_crossrefs(conn: sqlite3.Connection) -> None:
+    """OpenBible.info's list, from the text file it publishes. The SQLite shards made from that file
+    split each range into its two end verses (Romans 5:3-5 became 5:3 and 5:5) and repeat rows."""
     work_id = "openbible-crossrefs"
     conn.execute(
         "INSERT INTO works (work_id, translation_code, title, language, source_id, source_repo_url, "
         "source_commit, ingested_at, license, license_tier, attribution) VALUES (?,?,?,?,?,?,?,?,?,?,?)",
         (work_id, None, "OpenBible.info Cross References", None, "scrollmapper-bible-databases",
-         "https://github.com/ding0t/bible_databases", commit, TODAY, "CC-BY", "open",
-         "openbible.info, https://www.openbible.info/labs/cross-references/"),
+         "https://github.com/ding0t/bible_databases", submodule_commit("scrollmapper-bible-databases"), TODAY,
+         "CC-BY", "open", "openbible.info, https://www.openbible.info/labs/cross-references/"),
     )
-    total = 0
-    for shard in sorted(extras_dir.glob("cross_references_*.db")):
-        src = sqlite3.connect(f"file:{shard}?mode=ro", uri=True)
-        rows = src.execute(
-            "SELECT from_book, from_chapter, from_verse, to_book, to_chapter, to_verse_start, to_verse_end, votes "
-            "FROM cross_references"
-        ).fetchall()
-        mapped = []
-        for from_book, fc, fv, to_book, tc, tvs, tve, votes in rows:
-            fb, tb = SCROLLMAPPER_NAME_TO_OSIS.get(from_book), SCROLLMAPPER_NAME_TO_OSIS.get(to_book)
-            if fb is None or tb is None:
-                continue
-            mapped.append((work_id, fb, fc, fv, tb, tc, tvs, tve, votes))
-        conn.executemany(
-            "INSERT INTO cross_references (work_id, from_book, from_chapter, from_verse, "
-            "to_book, to_chapter, to_verse_start, to_verse_end, votes) VALUES (?,?,?,?,?,?,?,?,?)",
-            mapped,
-        )
-        total += len(mapped)
-        src.close()
+
+    def place(text: str) -> tuple[str, int, int]:
+        book, chapter, verse = text.split(".")
+        return book, int(chapter), int(verse)
+
+    rows = []
+    source = OPEN_DATA / "scrollmapper-bible-databases" / "sources" / "extras" / "cross_references.txt"
+    with source.open(encoding="utf-8") as fh:
+        next(fh)
+        for line in fh:
+            from_verse, to, votes = line.rstrip("\n").split("\t")[:3]
+            first, _, last = to.partition("-")
+            first = place(first)
+            last = place(last) if last else first
+            spans = [(first, last)]
+            if first[0] != last[0]:  # 2 Chronicles 36:22 - Ezra 1:3: one range in each book
+                end = conn.execute("SELECT chapter, verse FROM verses WHERE work_id='scrollmapper-KJV' AND book=? "
+                                   "ORDER BY chapter DESC, verse DESC LIMIT 1", (first[0],)).fetchone()
+                spans = [(first, (first[0], *end)), ((last[0], 1, 1), last)]
+            rows += [(work_id, *place(from_verse), *start, *stop[1:], int(votes)) for start, stop in spans]
+    conn.executemany(
+        "INSERT INTO cross_references (work_id, from_book, from_chapter, from_verse, to_book, to_chapter, "
+        "to_verse_start, to_chapter_end, to_verse_end, votes) VALUES (?,?,?,?,?,?,?,?,?,?)", rows)
     conn.commit()
-    print(f"cross_references: loaded {total} rows")
+    print(f"cross_references: loaded {len(rows)} rows")
 
 
 # The WEB's own footnote cross-references, as its translators marked them in the USFM. Tiny beside
@@ -309,10 +312,10 @@ def ingest_web_crossrefs(conn: sqlite3.Connection) -> None:
                     skipped[book] += 1
                     continue
                 rows.append((work_id, from_book, int(chapter), int(verse),
-                             osis, to_chapter, start, end, None))
+                             osis, to_chapter, start, to_chapter, end, None))
     conn.executemany(
-        "INSERT INTO cross_references (work_id, from_book, from_chapter, from_verse, "
-        "to_book, to_chapter, to_verse_start, to_verse_end, votes) VALUES (?,?,?,?,?,?,?,?,?)",
+        "INSERT INTO cross_references (work_id, from_book, from_chapter, from_verse, to_book, to_chapter, "
+        "to_verse_start, to_chapter_end, to_verse_end, votes) VALUES (?,?,?,?,?,?,?,?,?,?)",
         rows,
     )
     conn.commit()
@@ -1374,9 +1377,9 @@ def ingest_uw_tn_quotations(conn: sqlite3.Connection) -> None:
                 found += [(names[n.lower()], c, v) for n, c, v in named.findall(row[6])]
                 for target, c, v in found:
                     if target in old_testament:
-                        rows.add(("uw-tn-quotations", book, int(chapter), int(verse), target, int(c), int(v), int(v)))
+                        rows.add(("uw-tn-quotations", book, int(chapter), int(verse), target, int(c), int(v), int(c), int(v)))
     conn.executemany("INSERT INTO cross_references (work_id, from_book, from_chapter, from_verse, to_book, "
-                     "to_chapter, to_verse_start, to_verse_end) VALUES (?,?,?,?,?,?,?,?)", sorted(rows))
+                     "to_chapter, to_verse_start, to_chapter_end, to_verse_end) VALUES (?,?,?,?,?,?,?,?,?)", sorted(rows))
     conn.commit()
     print(f"uw-tn-quotations: {len(rows)} New Testament verses' quotations named")
 
@@ -2490,8 +2493,9 @@ def derive_scripture_links(conn: sqlite3.Connection) -> None:
                 # The Translation Notes stay out: they are the answer key the new rules were tested on.
                 "SELECT 1 FROM cross_references WHERE work_id != 'uw-tn-quotations' "
                 "AND from_book=? AND from_chapter=? AND from_verse=? "
-                "AND to_book=? AND to_chapter=? AND ABS(to_verse_start - ?) <= 2 LIMIT 1",
-                (fb, fc, fv, english[0], english[1], english[2])).fetchone() else 0
+                "AND to_book=? AND (to_chapter, to_verse_start - 2) <= (?, ?) "
+                "AND (to_chapter_end, to_verse_end + 2) >= (?, ?) LIMIT 1",
+                (fb, fc, fv, english[0], *english[1:], *english[1:])).fetchone() else 0
         rows.append((link_type, from_work, fb, fc, fv, to_work, tb, tc, tv, pair["shared_ngrams"],
                      pair["containment"], pair["longest_run"], pair["alignment"],
                      pair["idf_overlap"], corroborated,
@@ -3154,7 +3158,7 @@ def main() -> None:
         sys.exit(problem)
     conn = init_db()
     ingest_scrollmapper(conn)
-    ingest_scrollmapper_crossrefs(conn)
+    ingest_openbible_crossrefs(conn)  # after ingest_scrollmapper: reads the KJV's chapter lengths
     ingest_morphhb(conn)
     ingest_sblgnt(conn)
     ingest_macula_greek(conn)

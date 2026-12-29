@@ -242,14 +242,15 @@ CREATE TABLE scripture_links (      -- derived here rather than ingested: see qu
 CREATE INDEX idx_link_from ON scripture_links(link_type, from_book, from_chapter, from_verse);
 CREATE INDEX idx_link_to ON scripture_links(link_type, to_book, to_chapter, to_verse);
 
-CREATE TABLE cross_references (     -- verse-to-verse, translation-independent
+CREATE TABLE cross_references (     -- a verse to a verse or a range, translation-independent
     work_id TEXT NOT NULL REFERENCES works(work_id),
     from_book TEXT NOT NULL, from_chapter INTEGER NOT NULL, from_verse INTEGER NOT NULL,
-    to_book TEXT NOT NULL, to_chapter INTEGER NOT NULL,
-    to_verse_start INTEGER NOT NULL, to_verse_end INTEGER NOT NULL,
+    to_book TEXT NOT NULL, to_chapter INTEGER NOT NULL, to_verse_start INTEGER NOT NULL,
+    to_chapter_end INTEGER NOT NULL, to_verse_end INTEGER NOT NULL,
     votes INTEGER
 );
 CREATE INDEX idx_xref_from ON cross_references(from_book, from_chapter, from_verse);
+CREATE INDEX idx_xref_to ON cross_references(to_book, to_chapter);
 
 CREATE TABLE word_alignment (       -- which original-language word each English word renders,
                                     -- from unfoldingWord's ULT and the Berean Interlinear (BSB).

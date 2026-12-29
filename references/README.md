@@ -488,7 +488,7 @@ So the threshold is **alignment ≥ 18**: 140 pairs at 84%, against the old run 
 
 That is the case for local alignment in one table: adapted quotation is the normal case, and a run of contiguous words breaks at the first edit. **A strong alignment that no list carries is a quotation the cross-reference tradition missed, not a weak result** — the point of deriving this at all, and a test asserts those keep existing.
 
-**Two witnesses, and only two.** `corroborated` checks both `openbible-crossrefs` (830,866 rows, crowd-voted, CC-BY) and `web-crossrefs` (424 rows, the WEB translators' own footnotes, public domain, parsed from the raw USFM because BibleOrgSys drops notes at ingest). The second is tiny but independent, and sits almost entirely on New Testament quotations of the Old — exactly where these links are scored. **Scrollmapper's `cross_references.txt` is not a third witness:** its header reads `#www.openbible.info CC-BY`, so it and `openbible-crossrefs` are one source counted twice. Checking a link against a list that shares provenance with the list already checked corroborates nothing.
+**Two witnesses, and only two.** `corroborated` checks both `openbible-crossrefs` (344,817 rows, crowd-voted, CC-BY) and `web-crossrefs` (424 rows, the WEB translators' own footnotes, public domain, parsed from the raw USFM because BibleOrgSys drops notes at ingest). The second is tiny but independent, and sits almost entirely on New Testament quotations of the Old — exactly where these links are scored. **It is read from Scrollmapper's `cross_references.txt`,** OpenBible's own published file. The SQLite shards beside it are made from that file and split each range into its two end verses, so Romans 5:3-5 became 5:3 and 5:5. Checking a link against a list that shares provenance with the list already checked corroborates nothing.
 
 Matthew 11:10 is the case that shows why a second witness is worth having: both lists carry the Malachi 3:1 half of its conflated quotation, neither carries the Exodus 23:20 half, and the derived link finds it on nine verbatim Greek words. `tests/test_crossrefs.py` asserts that stays true.
 
@@ -827,7 +827,7 @@ restart it after a change here.
 | `bible_interlinear` | English aligned to the original (ULT or BSB) |
 | `bible_alignment_diff` | Where the ULT and BSB render a word differently |
 | `bible_translation_notes` | Translation notes on figures and hard phrases |
-| `bible_crossref` | Cross-references, by votes |
+| `bible_crossref` | Cross-references to and from a verse, passage or chapter, by votes |
 | `bible_links` | Quotations and echoes derived from the texts |
 | `bible_trace` | Every connection of one verse, with its evidence |
 | `bible_variants` | Dead Sea Scrolls readings that differ, and how much survives |

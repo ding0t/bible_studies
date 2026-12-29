@@ -780,27 +780,72 @@ def lookup_passage(conn: sqlite3.Connection, book: str, chapter: int, verse_star
     return result
 
 
-@takes_book
-def lookup_crossref(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
-                     min_votes: int = 0, limit: int = 20, from_scheme: str = "english") -> list[dict]:
-    """Cross-references for one verse (OpenBible.info / TSK-style data), highest-voted
-    first -- the Phase 6 'gather cross-references' step without hand SQL.
+def _span_text(book: str, chapter: int, verse: int, end_chapter: int, end_verse: int) -> str:
+    """'Rom 8:28', 'Rom 5:3-5' or 'John 7:53-8:11'."""
+    if (chapter, verse) == (end_chapter, end_verse):
+        return f"{book} {chapter}:{verse}"
+    return f"{book} {chapter}:{verse}-{end_verse if end_chapter == chapter else f'{end_chapter}:{end_verse}'}"
 
-    The cross-reference data is numbered in the english scheme, so a reference read off a Hebrew
-    or Septuagint text has to be aligned first: pass from_scheme='masoretic' for Joel 3:1 out of
-    the WLC and you get the links for english Joel 2:28, which is the verse it actually is.
+
+@takes_book
+def lookup_crossref(conn: sqlite3.Connection, book: str, chapter: int, verse: int | None = None,
+                    verse_end: int | None = None, end_chapter: int | None = None, min_votes: int = 0,
+                    limit: int = 20, from_scheme: str = "english") -> dict[str, object]:
+    """Cross-references for a verse, a passage or a whole chapter (OpenBible.info), in both directions.
+
+    `links_from` are the passages this one points to, `links_to` the verses elsewhere that point
+    here, each highest-voted first and up to `limit`; `found` counts them all. A link between two
+    verses of the passage itself is left out. In a passage, `verses` says which of its verses a link
+    belongs to; in links_to, `names` is given where the link is to a wider or narrower range.
+
+    The data is numbered in the english scheme, so a reference read off a Hebrew or Septuagint text
+    has to be moved first: from_scheme='masoretic' for Joel 3:1 out of the WLC gives the links for
+    english Joel 2:28, which is the verse it is.
     """
-    aligned = _move(conn, book, chapter, verse, from_scheme, "english")
-    if aligned is None:
-        return []
-    book, chapter, verse = aligned
-    rows = conn.execute(
-        "SELECT DISTINCT to_book, to_chapter, to_verse_start, to_verse_end, votes, work_id "
-        "FROM cross_references WHERE from_book=? AND from_chapter=? AND from_verse=? AND votes >= ? "
-        "ORDER BY votes DESC LIMIT ?",
-        (book, chapter, verse, min_votes, limit),
-    ).fetchall()
-    return [dict(r) for r in rows]
+    end_chapter = end_chapter or chapter
+    if verse_end is None:
+        numbered_in = ENGLISH_WORK if from_scheme == "english" else ORIGINAL_WORK[from_scheme]
+        verse_end = verse if verse and end_chapter == chapter else (
+            _chapter_verse_count(conn, numbered_in, book, end_chapter) or _LAST_VERSE)
+    first = _move(conn, book, chapter, verse or 1, from_scheme, "english")
+    last = _move(conn, book, end_chapter, verse_end, from_scheme, "english")
+    if first is None or last is None:
+        return {"links_from": [], "links_to": []}
+    book, start, end = first[0], first[1:], last[1:]
+    asked = _span_text(book, *start, *end)
+    inside = "to_book = ? AND (to_chapter, to_verse_start) >= (?, ?) AND (to_chapter_end, to_verse_end) <= (?, ?)"
+    span = (book, *start, *end)
+
+    pointing_out: dict[tuple, dict] = {}
+    for r in conn.execute(
+            "SELECT * FROM cross_references WHERE from_book = ? AND (from_chapter, from_verse) >= (?, ?) "
+            f"AND (from_chapter, from_verse) <= (?, ?) AND votes >= ? AND NOT ({inside}) "
+            "ORDER BY votes DESC, from_chapter, from_verse", (*span, min_votes, *span)):
+        target = _span_text(r["to_book"], r["to_chapter"], r["to_verse_start"], r["to_chapter_end"], r["to_verse_end"])
+        link = pointing_out.setdefault((target, r["work_id"]), {
+            "reference": target, "votes": r["votes"], "work_id": r["work_id"], "verses": []})
+        link["verses"].append(f"{r['from_chapter']}:{r['from_verse']}")
+
+    pointing_in: dict[tuple, dict] = {}
+    for r in conn.execute(
+            "SELECT * FROM cross_references WHERE to_book = ? AND to_chapter <= ? AND to_chapter_end >= ? "
+            "AND (to_chapter, to_verse_start) <= (?, ?) AND (to_chapter_end, to_verse_end) >= (?, ?) AND votes >= ? "
+            "AND NOT (from_book = ? AND (from_chapter, from_verse) >= (?, ?) AND (from_chapter, from_verse) <= (?, ?)) "
+            "ORDER BY votes DESC, from_chapter, from_verse",
+            (book, end[0], start[0], *end, *start, min_votes, *span)):
+        source = f"{r['from_book']} {r['from_chapter']}:{r['from_verse']}"
+        link = pointing_in.setdefault((source, r["work_id"]), {
+            "reference": source, "votes": r["votes"], "work_id": r["work_id"], "names": []})
+        link["names"].append(_span_text(book, r["to_chapter"], r["to_verse_start"], r["to_chapter_end"], r["to_verse_end"]))
+
+    for link in pointing_out.values():
+        if start == end:
+            del link["verses"]
+    for link in pointing_in.values():
+        if link["names"] == [asked]:
+            del link["names"]
+    return {"reference": asked, "found": {"links_from": len(pointing_out), "links_to": len(pointing_in)},
+            "links_from": list(pointing_out.values())[:limit], "links_to": list(pointing_in.values())[:limit]}
 
 
 def _chapter_verse_count(conn: sqlite3.Connection, work_id: str, book: str, chapter: int) -> int | None:
@@ -1568,13 +1613,19 @@ def lookup_trace(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
                             "WHERE book=? AND chapter=? AND verse=?", masoretic)]
                 result["connections"].append(entry)
 
-    for row in lookup_crossref(conn, *english_ref, min_votes=8, limit=12):
-        result["leads"].append({
-            "reference": f"{row['to_book']} {row['to_chapter']}:{row['to_verse_start']}",
-            "votes": row["votes"],
-            "english": _verse_text(conn, ENGLISH_WORK, row["to_book"], row["to_chapter"],
-                                   row["to_verse_start"]),
-        })
+    crossrefs = lookup_crossref(conn, *english_ref, min_votes=8, limit=12)
+    leads: dict[str, dict] = {}
+    for direction, rows in (("points to", crossrefs["links_from"]), ("pointed to by", crossrefs["links_to"])):
+        for row in rows:
+            lead = leads.setdefault(row["reference"], {"reference": row["reference"], "votes": row["votes"],
+                                                       "direction": direction})
+            if lead["direction"] != direction:
+                lead.update(direction="both ways", votes=max(lead["votes"], row["votes"]))
+    for lead in sorted(leads.values(), key=lambda lead: -lead["votes"])[:12]:
+        first = bible_refs.parse_reference(lead["reference"].split("-")[0])
+        text = _verse_text(conn, ENGLISH_WORK, first.book, first.chapter, first.verse)
+        lead["english"] = f"{text} …" if text and "-" in lead["reference"] else text
+        result["leads"].append(lead)
     return result
 
 
@@ -1961,18 +2012,16 @@ def cmd_align(conn: sqlite3.Connection, args: argparse.Namespace) -> int | None:
 
 
 def cmd_crossref(conn: sqlite3.Connection, args: argparse.Namespace) -> int | None:
-    rows = lookup_crossref(conn, args.book, args.chapter, args.verse, min_votes=args.min_votes,
-                           limit=args.limit, from_scheme=args.from_scheme)
-    if not rows:
+    found = lookup_crossref(conn, args.book, args.chapter, args.verse, args.verse_end, min_votes=args.min_votes,
+                            limit=args.limit, from_scheme=args.from_scheme)
+    if not (found["links_from"] or found["links_to"]):
         print("No cross-references found.")
         return EXIT_NOTHING
-    for r in rows:
-        verse_range = (
-            f"{r['to_verse_start']}" if r["to_verse_start"] == r["to_verse_end"]
-            else f"{r['to_verse_start']}-{r['to_verse_end']}"
-        )
-        print(f"{r['to_book']} {r['to_chapter']}:{verse_range:8} votes={r['votes']:<4} ({r['work_id']})")
-
+    for heading, side in (("points to", "links_from"), ("is pointed to by", "links_to")):
+        print(f"{found['reference']} {heading} {found['found'][side]}:")
+        for r in found[side]:
+            detail = ", ".join(r.get("verses") or r.get("names") or [])
+            print(f"  {r['reference']:18} votes={r['votes']:<4} {detail}")
 
 def cmd_search(conn: sqlite3.Connection, args: argparse.Namespace) -> int | None:
     r = lookup_search(conn, args.phrase, args.translation, args.book, args.limit)
@@ -1992,7 +2041,7 @@ def cmd_works(conn: sqlite3.Connection, args: argparse.Namespace) -> int | None:
 # As grep: a script can tell "nothing there" from "you asked wrongly".
 EXIT_FOUND, EXIT_NOTHING, EXIT_BAD_REQUEST = 0, 1, 2
 # Commands that take the end of a verse range as an option rather than a fourth word.
-_RANGE_BY_OPTION = {"tn", "aligndiff"}
+_RANGE_BY_OPTION = {"tn", "aligndiff", "crossref"}
 
 
 def main() -> int:
@@ -2051,10 +2100,11 @@ def main() -> int:
     p_passage.add_argument("--notes", action="store_true", help="include translator/study notes in range")
     p_passage.set_defaults(func=cmd_passage)
 
-    p_xref = sub.add_parser("crossref", help="Cross-references for one verse, highest-voted first")
+    p_xref = sub.add_parser("crossref", help="Cross-references to and from a verse or passage")
     p_xref.add_argument("book", help="book name or code, e.g. Mark")
     p_xref.add_argument("chapter", type=int)
     p_xref.add_argument("verse", type=int)
+    p_xref.add_argument("--verse-end", type=int, help="last verse of a passage")
     p_xref.add_argument("--min-votes", type=int, default=0, help="filter out low-confidence links")
     p_xref.add_argument("--limit", type=int, default=20)
     p_xref.add_argument("--from-scheme", default="english", choices=versification.SCHEMES,

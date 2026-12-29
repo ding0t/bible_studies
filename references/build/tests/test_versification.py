@@ -140,14 +140,14 @@ def test_crossref_lookup_aligns_the_query_reference(conn):
     Peter quotes at Pentecost, so aligned it must reach Acts 2; taken at face value it returns the
     links for english Joel 3:1, a different verse entirely."""
     aligned = query.lookup_crossref(conn, "Joel", 3, 1, from_scheme="masoretic", limit=5)
-    assert any(r["to_book"] == "Acts" and r["to_chapter"] == 2 for r in aligned)
+    assert any(r["reference"].startswith("Acts 2:") for r in aligned["links_from"])
 
     unaligned = query.lookup_crossref(conn, "Joel", 3, 1, limit=5)
-    assert not any(r["to_book"] == "Acts" for r in unaligned)
+    assert not any(r["reference"].startswith("Acts") for r in unaligned["links_from"])
 
 
 def test_crossref_returns_nothing_for_a_verse_the_english_scheme_lacks(conn):
-    assert query.lookup_crossref(conn, "Ps", 151, 1, from_scheme="lxx") == []
+    assert query.lookup_crossref(conn, "Ps", 151, 1, from_scheme="lxx")["links_from"] == []
 
 
 @pytest.mark.parametrize("chapter,verse", [

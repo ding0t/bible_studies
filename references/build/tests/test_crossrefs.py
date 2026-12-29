@@ -11,7 +11,8 @@ from pathlib import Path
 
 import pytest
 
-from build import _parse_web_targets
+import query
+from build import OPEN_DATA, _parse_web_targets
 
 DB_PATH = Path(__file__).parent.parent / "out" / "bible-text.db"
 
@@ -48,7 +49,10 @@ def test_web_target_shapes(payload, expected):
 def test_both_witnesses_present(conn):
     counts = {r["work_id"]: r["n"] for r in conn.execute(
         "SELECT work_id, COUNT(*) n FROM cross_references GROUP BY work_id")}
-    assert counts.get("openbible-crossrefs", 0) > 800_000
+    # every line of the published file after its heading, and 18 ranges that cross into the next book
+    published = OPEN_DATA / "scrollmapper-bible-databases" / "sources" / "extras" / "cross_references.txt"
+    with published.open(encoding="utf-8") as fh:
+        assert counts["openbible-crossrefs"] == sum(1 for _ in fh) - 1 + 18
     # small by design: these are quotation footnotes, not a chain reference
     assert 300 < counts.get("web-crossrefs", 0) < 1_000
 
@@ -61,6 +65,24 @@ def test_openbible_covers_every_book(conn):
         books = {r[0] for r in conn.execute(
             f"SELECT DISTINCT {side} FROM cross_references WHERE work_id='openbible-crossrefs'")}
         assert len(books) == 66, f"{side}: missing {66 - len(books)} books"
+
+
+def test_a_range_is_found_from_every_verse_in_it(conn):
+    """Romans 8:28 points to Romans 5:3-5. Until 2026-12-29 that was stored as 5:3 and 5:5."""
+    out = query.lookup_crossref(conn, "Rom", 8, 28, limit=100)
+    assert "Rom 5:3-5" in {r["reference"] for r in out["links_from"]}
+    into = query.lookup_crossref(conn, "Rom", 5, 4, limit=500)
+    assert {"reference": "Rom 8:28", "votes": 263, "work_id": "openbible-crossrefs", "names": ["Rom 5:3-5"]} \
+        in into["links_to"]
+
+
+def test_a_passage_gathers_its_verses_and_leaves_out_its_own(conn):
+    passage = query.lookup_crossref(conn, "Rom", 8, 28, 30, limit=1000)
+    alone = [query.lookup_crossref(conn, "Rom", 8, v, limit=1000) for v in (28, 29, 30)]
+    inside = {"Rom 8:28", "Rom 8:29", "Rom 8:30", "Rom 8:28-29", "Rom 8:29-30", "Rom 8:28-30"}
+    for side in ("links_from", "links_to"):
+        assert {r["reference"] for r in passage[side]} == {r["reference"] for one in alone for r in one[side]} - inside
+        assert passage["found"][side] == len(passage[side])
 
 
 def test_web_crossrefs_sit_on_new_testament_quotations(conn):

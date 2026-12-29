@@ -248,9 +248,14 @@ def bible_passage(book: str, chapter: int, verse_start: int | None = None,
 
 
 @mcp.tool()
-def bible_crossref(book: str, chapter: int, verse: int, min_votes: int = 0, limit: int = 20,
-                   from_scheme: str = "english") -> list[dict]:
-    """Cross-references for one verse (OpenBible.info/TSK-style data), highest-voted first.
+def bible_crossref(book: str, chapter: int, verse: int | None = None, verse_end: int | None = None,
+                   end_chapter: int | None = None, min_votes: int = 0, limit: int = 20,
+                   from_scheme: str = "english") -> dict:
+    """Cross-references for a verse, a passage or a chapter (OpenBible.info), in both directions.
+
+    `links_from` are the passages this one points to, `links_to` the verses that point here, each
+    highest-voted first; `found` counts them all, so raise `limit` when it is larger. In a passage,
+    `verses` says which of its verses a link belongs to.
 
     ONE OF THREE related tools -- pick by what you need, they answer different questions:
       bible_crossref  (this)  crowd/tradition-assembled links. Broad coverage, no evidence
