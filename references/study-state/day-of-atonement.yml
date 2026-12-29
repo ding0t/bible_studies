@@ -23,7 +23,7 @@ resources_consulted:
   - {type: commentary, title: "ESV Study Bible", note: "Lev 16:1-2, 16:1-34, 16:3-10; Rom 3:25 (propitiation)"}
   - {type: commentary, title: "NIV Biblical Theology Study Bible", note: "Lev 16:8 Azazel"}
   - {type: other, title: "CSB Ancient Faith / LSB footnotes", note: "Lev 16:8"}
-last_updated: "2026-10-02"
+last_updated: "2026-12-29"
 review_2026-10-02:
   scope: "review-bible-study, full pass (phases 1-8)"
   checked:
@@ -54,3 +54,7 @@ post_review_2026-10-02: >-
   (Heb 9:26) and verses cited; John 19:37 and Revelation 1:7 cited for Zech 12:10; Heb 9:28 marked as
   a promise to believers before turning to Israel; Heb 4:16 cited in Attitude, Num 29:7-11 dropped;
   Heb 10:17 marked as quoting Jer 31:34. Diagram 456px; validator clean.
+translation_2026-12-29:
+  changed: "Quotations moved from the ESV to open translations: 36 BSB, 4 ASV, 2 WEB. quotation_check.py: all 42 match."
+  asv_where: "Rom 3:25 twice and 1 John 2:2 ('propitiation'; the BSB and WEB have 'atoning sacrifice'), Lev 16:8 ('Azazel'; they have 'the scapegoat')."
+  web_where: "Rom 3:26 ('just and the justifier'), Heb 10:20 ('through the veil, that is to say, his flesh', beside the torn veil)."

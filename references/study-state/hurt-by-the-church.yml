@@ -61,7 +61,7 @@ stages:
     cross_refs:
       - {ref: "1 Corinthians 5:12-13", relation: "church judges insiders, God outsiders: the corrective to applying the tares to the church"}
       - {ref: "Leviticus 25:43", relation: "perek forbidden between Israelites; Ezekiel 34:4 shepherds did it to the flock"}
-    translations_compared: ["ESV"]
+    translations_compared: ["BSB", "WEB", "ASV", "ESV"]
     divergences_noted: ""
   drafting: {done: true, file: "docs/content/christian-life/hurt-by-the-church.md"}
   review:
@@ -104,4 +104,8 @@ resources_consulted:
   - {type: commentary, title: "NIV Cultural Backgrounds Study Bible", author: "Zondervan", note: "Ezekiel 34:4 (remedial duties of the shepherd)."}
   - {type: lexicon, title: "MACULA Greek (SBLGNT) and Hebrew (WLC)", author: "bible-text.db", note: "counts above"}
 
-last_updated: "2026-10-04"
+last_updated: "2026-12-29"
+translation_2026-12-29:
+  changed: "Quotations moved from the ESV to open translations: 61 BSB, 3 WEB. quotation_check.py: all 64 match."
+  web_where: "Ezek 34:15-16 ('I myself will be the shepherd', taken up in John 10:11), Lev 25:43 (perek as 'harshness', singular 'him'), Ps 34:18 ('crushed'; the BSB has 'contrite')."
+  added: "The ASV has 'rigor' at all six uses of perek: Exod 1:13, 14; Lev 25:43, 46, 53; Ezek 34:4."

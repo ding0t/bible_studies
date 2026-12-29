@@ -23,7 +23,7 @@ resources_consulted:
   - {type: commentary, title: "ESV Study Bible", note: "John 7:37; John 8:12; Zech 14:16"}
   - {type: commentary, title: "NIV Biblical Theology Study Bible", note: "John 7:37 water rite; Zech 14:16"}
   - {type: commentary, title: "NKJV Cultural Backgrounds Study Bible", note: "John 7:37-39 water-drawing ceremony"}
-last_updated: "2026-10-02"
+last_updated: "2026-12-29"
 review_2026-10-02:
   checked:
     - "ESV text of every quotation re-queried from study-notes.db (Lev 23:34-43; Exod 23:16; Num 29:12-38; Deut 16:13-15; 31:10-13; Hos 12:9; 1 Kgs 8:2; Ezra 3:4; Neh 8:14-18; John 1:14; 7:2-14, 37-39; 8:12-20; Isa 9:2; 12:3; Zech 14:8-19; Rev 7:9-17; 21:3): all verbatim"
@@ -54,3 +54,7 @@ post_review_2026-10-02: >-
   and Col 2:17 given before the site's millennial reading and its reasons (place, "year after year",
   no-rain penalty, Zech 14:9). Call 6 applied (style phrases). Calls 2 (Davidson CC-BY-NC quote, kept,
   precedent in copyright.md), 3, 4, 5 left for the author.
+translation_2026-12-29:
+  changed: "Quotations moved from the ESV to open translations: 35 BSB, 2 WEB. quotation_check.py: all 37 match."
+  web_where: "Lev 23:34 ('booths', beside sukkot), John 8:20 ('in the treasury'; the BSB has 'near')."
+  author_decided: "BSB kept at Neh 8:17 ('had not celebrated like this'; the Hebrew says 'had not done so')."
