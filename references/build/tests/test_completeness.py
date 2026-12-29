@@ -11,11 +11,13 @@ the Samaritan Pentateuch, the LXX's deuterocanonical gap). Those are named in PA
 below with the exact book set actually expected, so a new gap in a full-Bible source still fails
 loudly instead of blending into the list of "known" partial ones.
 """
+import re
 import sqlite3
 from pathlib import Path
 
 import pytest
 
+import build
 from book_map import DEUTEROCANON_OSIS, NUM_TO_OSIS, SWETE_ONLY_OSIS
 
 DB_PATH = Path(__file__).parent.parent / "out" / "bible-text.db"
@@ -91,6 +93,20 @@ def conn():
     connection = sqlite3.connect(DB_PATH)
     yield connection
     connection.close()
+
+
+def test_a_build_without_its_sources_says_what_to_run(tmp_path, monkeypatch):
+    assert build.setup_problem() is None
+    (tmp_path / "dss").mkdir()
+    monkeypatch.setattr(build, "RESTRICTED_DATA", tmp_path)
+    assert build.setup_problem().endswith("--force references/restricted-data/dss")
+    monkeypatch.setattr(build, "OPEN_DATA", tmp_path)
+    assert "git submodule update --init" in build.setup_problem()
+    for name in re.findall(r"-data/(\S+)", (build.REPO_ROOT / ".gitmodules").read_text(encoding="utf-8")):
+        (tmp_path / name / "WLC" / "tsv").mkdir(parents=True, exist_ok=True)
+    assert build.setup_problem().endswith("--force references/open-data/macula-hebrew")
+    (tmp_path / "macula-hebrew/WLC/tsv/macula-hebrew.tsv").write_text("version https://git-lfs.github.com/spec/v1\n")
+    assert "git lfs install" in build.setup_problem()
 
 
 def test_full_bible_sources_have_all_66_books(conn):

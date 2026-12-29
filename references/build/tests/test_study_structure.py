@@ -14,6 +14,10 @@ import study_structure as ss
 SCRIBE = "docs/content/scripture/scribe-trained-for-the-kingdom.md"
 # The commit that restructured the scribe study; its parent is the pre-restructure draft.
 RESTRUCTURE = "c8bad96f"
+# The guide recommends a shallow clone, which holds only the latest commit and so has neither version.
+needs_history = pytest.mark.skipif(
+    subprocess.run(["git", "-C", str(ss.REPO_ROOT), "cat-file", "-e", f"{RESTRUCTURE}^"], capture_output=True).returncode != 0,
+    reason="a shallow clone does not hold the commits this compares")
 
 
 def _text_at(ref: str, path: str = SCRIBE) -> str:
@@ -105,6 +109,7 @@ def test_missing_file_raises_rather_than_returning_empty():
 
 # --- prose identity: the check the pass rests on ---------------------------
 
+@needs_history
 def test_a_real_restructure_reports_no_sentence_changed():
     """Compared ref-to-ref (RESTRUCTURE against its own parent), not disk-to-ref: this test used
     to read the file's current working-tree content as the "after" side, which put a later,
@@ -118,6 +123,7 @@ def test_a_real_restructure_reports_no_sentence_changed():
     assert result["added_allowed"], "the one-line summary should show as a permitted addition"
 
 
+@needs_history
 def test_provenance_edits_do_not_register_as_prose_changes():
     """date_modified is rewritten by refresh_frontmatter_provenance.py on every run.
 

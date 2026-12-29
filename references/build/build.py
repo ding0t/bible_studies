@@ -3121,7 +3121,37 @@ def derive_word_ids(conn: sqlite3.Connection) -> None:
     print(f"word_ids: {len(out)} words, {sum(1 for r in out if r[6])} with the Septuagint's word for them")
 
 
+def setup_problem() -> str | None:
+    """What stops a build from being complete, and the command that mends it. Asked first, because an
+    ingest whose source is absent only skips it, and the old database is deleted before the new begins."""
+    # held for reference; no ingest opens these
+    unread = {"scrollmapper-bible-databases-deuterocanonical", "bhsa", "mounce-dictionary"}
+    hebrew = OPEN_DATA / "macula-hebrew" / "WLC" / "tsv" / "macula-hebrew.tsv"
+    absent = []
+    for path in re.findall(r"path = (references/\S+)", (REPO_ROOT / ".gitmodules").read_text(encoding="utf-8")):
+        tree, name = path.split("/")[1:]
+        source = (OPEN_DATA if tree == "open-data" else RESTRICTED_DATA) / name
+        if name in unread or (tree == "restricted-data" and not source.exists()):
+            continue  # the guide says to remove the restricted folder before selling anything
+        # a download cut short leaves only Git's own marker, and a plain update then does nothing
+        if not source.is_dir() or all(f.name == ".git" for f in source.iterdir()):
+            absent.append(path)
+    if "references/open-data/macula-hebrew" not in absent and not hebrew.exists():
+        absent.append("references/open-data/macula-hebrew")
+    if absent:
+        return (f"These source texts are not downloaded, or only in part: {', '.join(p.split('/')[-1] for p in absent)}.\n"
+                f"From the top of the repository, run:\n  git submodule update --init --depth 1 --force {' '.join(absent)}")
+    with open(hebrew, "rb") as f:
+        if f.read(7) == b"version":
+            return ("The Hebrew word data is only a placeholder, because Git LFS was not installed when it was "
+                    "downloaded.\nInstall Git LFS (macOS: brew install git-lfs), then from the top of the "
+                    "repository run:\n  git lfs install\n  git -C references/open-data/macula-hebrew lfs pull")
+    return None
+
+
 def main() -> None:
+    if problem := setup_problem():
+        sys.exit(problem)
     conn = init_db()
     ingest_scrollmapper(conn)
     ingest_scrollmapper_crossrefs(conn)
