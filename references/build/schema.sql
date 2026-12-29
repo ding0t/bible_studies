@@ -23,10 +23,11 @@ CREATE TABLE works (
     license_tier TEXT NOT NULL,     -- 'open' | 'restricted-nc' | 'unknown' | 'quotation-only'
     attribution TEXT,
 
-    -- what (book, chapter, verse) MEANS for this work: 'masoretic' | 'lxx' | 'english'.
-    -- Two works with different schemes disagree about whole chapters -- MT Joel 3:1 is EN Joel
-    -- 2:28, LXX Ps 22 is EN Ps 23 -- and comparing them without aligning returns the wrong verse
-    -- with no error. Set by set_versification() in build.py; align with versification.align().
+    -- what (book, chapter, verse) MEANS for this work. versification is the tradition it is nearest:
+    -- 'masoretic' | 'lxx' | 'latin' | 'english'. numbered_as is exact: the work whose verse_map rows
+    -- place its verses, NULL where every verse has the usual English number. Read them through
+    -- versification.move(); set by verse_numbering.number_works() from the text itself.
+    numbered_as TEXT,
     versification TEXT NOT NULL DEFAULT 'english',
     notes TEXT                      -- e.g. caveats like the strongs/TWOT one, or classification rationale
 );
@@ -276,6 +277,17 @@ CREATE TABLE word_alignment (       -- which original-language word each English
 );
 CREATE INDEX idx_align_ref ON word_alignment(book, chapter, verse);
 CREATE INDEX idx_align_strong ON word_alignment(strong);
+
+CREATE TABLE verse_map (          -- where each text's verses fall in the usual English numbering. Only what
+                                  -- differs is kept: a verse with no row has its own number in English.
+    work_id TEXT NOT NULL REFERENCES works(work_id),
+    book TEXT, chapter INTEGER, verse INTEGER,          -- as this work numbers it; NULL: it lacks the English verse
+    english_book TEXT, english_chapter INTEGER, english_verse INTEGER,  -- NULL: nothing in English answers to it.
+                                  -- verse 0 is a psalm's title. A verse that holds two has a row for each.
+    evidence TEXT NOT NULL        -- 'step+wording' | 'wording' | 'step' | 'sequence' (the run of the passage) | 'absent'
+);
+CREATE INDEX idx_verse_map_own ON verse_map(work_id, book, chapter, verse);
+CREATE INDEX idx_verse_map_english ON verse_map(work_id, english_book, english_chapter, english_verse);
 
 CREATE TABLE versification_map (  -- per-verse Hebrew numbering, recorded by the source itself
                                     -- rather than inferred. UHB numbers verses the ULT's (English)

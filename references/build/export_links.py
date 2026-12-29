@@ -12,7 +12,6 @@ Usage: uv run python export_links.py
 """
 import collections
 import json
-import sqlite3
 from datetime import date
 from pathlib import Path
 
@@ -67,10 +66,10 @@ def main() -> int:
         target = (row["to_book"], row["to_chapter"], row["to_verse"])
         target_english = ((row["to_book"], row["to_english_chapter"], row["to_english_verse"])
                           if row["to_english_chapter"] else
-                          versification.align(*target, target_scheme, "english"))
+                          versification.move(conn, *target, target_scheme, "english").printed)
 
-        source_key = remember(source_scheme, *source, versification.align(
-            *source, source_scheme, "english"))
+        source_key = remember(source_scheme, *source, versification.move(
+            conn, *source, source_scheme, "english").printed)
         target_key = remember(target_scheme, *target, target_english)
         entry = {
             "f": source_key, "t": target_key, "m": kind,
@@ -89,7 +88,7 @@ def main() -> int:
             entry["sh"] = shared
         # a scroll's variant lemma travels; its verse text does not (restricted-nc)
         if target_english:
-            masoretic = versification.align(*target_english, "english", "masoretic")
+            masoretic = versification.move(conn, *target_english, "english", "masoretic").ref
             if masoretic:
                 variants = [{"w": r["work_id"].removeprefix("dss-"), "l": r["lemma"],
                              "n": r["extant_words"]}

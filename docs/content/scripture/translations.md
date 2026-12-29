@@ -188,9 +188,8 @@ Translations split, and the split is invisible unless you line them up:
 | YLT — "a flame of Jah!" | Geneva (1599) — "vehement flame" |
 | JPS (1917) — "a very flame of the LORD" | |
 
-The JPS line is the 1917 printing, as Mechon-Mamre transcribes it. The Scrollmapper e-text of the
-JPS in `bible-text.db` reads "a very flame of HaShem", the e-text's own substitution for the
-printed "the LORD".
+The JPS line is the 1917 printing, from the copy in `bible-text.db`; Mechon-Mamre's transcription
+reads the same.
 
 A reader of the CSB and a reader of the ESV are reading different claims about this verse. Only the
 LSB, among the commercial translations, prints the name itself rather than the substitute "LORD", which is the case for keeping it on the

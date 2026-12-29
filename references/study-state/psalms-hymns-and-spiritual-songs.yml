@@ -154,8 +154,8 @@ evidence:
   - {id: niv-ex15-2-defense, what: "NIV renders zimrat 'defense'", tool: study_verse, args: {book: Exod, chapter: 15, verse: 2, work_id: niv-biblical-theology-study-bible}, expect_contains: "my strength and my defense", checked: 2026-10-25}
   - {id: csb-fn-ex15-2, what: "CSB footnote 'Or might' at Exod 15:2", tool: study_note, args: {book: Exod, chapter: 15, verse: 2, note_type: footnote, work_id: csb-ancient-faith-study-bible}, expect_contains: "Or might", checked: 2026-10-25}
   - {id: csb-fn-col3-16, what: "CSB footnote 'songs prompted by the Spirit'", tool: study_note, args: {book: Col, chapter: 3, verse: 16, note_type: footnote, work_id: csb-ancient-faith-study-bible}, expect_contains: "songs prompted by the Spirit", checked: 2026-10-25}
-  - {id: web-rev19-6, what: "songbook Hallelujah first line is Rev 19:6", tool: bible_verse, args: {book: Rev, chapter: 19, verse: 6}, path: text, expect_contains: "Hallelujah! For the Lord our God, the Almighty, reigns!", checked: 2026-10-25}
-  - {id: web-hab3-18, what: "songbook Habakkuk first line is 3:17-18", tool: bible_verse, args: {book: Hab, chapter: 3, verse: 18}, path: text, expect_contains: "I will be joyful in the God of my salvation!", checked: 2026-10-25}
+  - {id: web-rev19-6, what: "songbook Hallelujah first line is Rev 19:6", tool: bible_verse, args: {book: Rev, chapter: 19, verse: 6, translation: WEB}, path: text, expect_contains: "Hallelujah! For the Lord our God, the Almighty, reigns!", checked: 2026-10-25}
+  - {id: web-hab3-18, what: "songbook Habakkuk first line is 3:17-18", tool: bible_verse, args: {book: Hab, chapter: 3, verse: 18, translation: WEB}, path: text, expect_contains: "I will be joyful in the God of my salvation!", checked: 2026-10-25}
 
 open_questions:
   - "Phos Hilaron / Basil, On the Holy Spirit 29.73 -- NPNF2 vol 8 not in the patristics corpus; do not cite unless sourced."

@@ -73,9 +73,7 @@ def strongs_id(raw: str | None, greek: bool) -> str | None:
 
 @functools.cache
 def english_ref(conn, book, chapter, verse, scheme) -> tuple[str, int, int]:
-    # query._move, not versification.align: align() leaves a psalm's verse where the Hebrew title
-    # put it, which hung every psalm's Hebrew words on the English verse before
-    return query._move(conn, book, chapter, verse, scheme, "english") or (book, chapter, verse)
+    return versification.move(conn, book, chapter, verse, scheme, "english").printed or (book, chapter, verse)
 
 
 def ref_text(ref) -> str:
@@ -165,8 +163,7 @@ def main() -> None:
             renderings[sid][r["english"].lower()] += 1
 
     for r in conn.execute("SELECT work_id, book, chapter, verse, note_type, text FROM notes"):
-        scheme = versification.scheme_for_work(r["work_id"])
-        verse = verse_at(english_ref(conn, r["book"], r["chapter"], r["verse"], scheme))
+        verse = verse_at(english_ref(conn, r["book"], r["chapter"], r["verse"], r["work_id"]))
         if verse is not None:
             verse.setdefault("notes", []).append([r["work_id"], r["note_type"], r["text"]])
 

@@ -150,7 +150,7 @@ they note "may make some resources that are keyed to the WLC more difficult to u
 text". So the UHB and the Westminster Leningrad Codex name different verses for the same reference
 in about 1,500 places, mostly in Joel, 1 Chronicles, 1 Kings, Numbers, Job, Ezekiel and Malachi. The
 UHB records its own Hebrew numbering verse by verse, and this site keeps that record as the
-`versification_map` table. See [versification](../glossary.md#versification).
+`versification_map` table, as a check on the wider `verse_map`. See [versification](../glossary.md#versification).
 
 Where the Masoretes left two readings, the UHB prints the written one: "in order to avoid
 subjectivity, the text of the UHB uses the Ketiv of the WLC", where the Westminster Leningrad Codex
@@ -180,6 +180,7 @@ re-derived and checked.
 | `dss_variants` | 1,874 | where a Dead Sea Scroll reads something the Masoretic text does not |
 | `literary_units` | 4,411 | the paragraphs the Hebrew scribes marked: 3,196 to the next break of either kind, 1,215 to the next major one |
 | `versification_map` | 2,033 | the Hebrew verse number for each verse the UHB numbers the English way, as the source states it |
+| `verse_map` | 21,996 | which English verse each verse of the Hebrew, Greek, Latin and other numberings is, with what the match rests on |
 | `notes` | 1,297 | the translators' own footnotes: where they judged the text ambiguous, and what the alternative was |
 | `grammar_articles` | 88 | what a Hebrew *form* does, as distinct from what a word means |
 
@@ -192,7 +193,8 @@ re-derived and checked.
 |---|---|
 | `build.py` | Builds `bible-text.db` from the sources, and does the cleaning: collapsing upstream's duplicate verses, and stripping formatting symbols that had reached 47% of WEB verses and 24% of the Brenton Septuagint |
 | `quotations.py` | Derives `scripture_links`: an n-gram index finds candidates, then Smith-Waterman local alignment scores them. Joining Hebrew morpheme separators, where splitting on them had found 12% of known quotations, raised that to 81%. Every threshold was set by measurement against the cross-reference lists |
-| `versification.py` | Moves a reference between the Masoretic, Septuagint and English schemes. Hebrew Joel 3:1 is English Joel 2:28, and reading one under the other raises no error |
+| `verse_numbering.py` | Works out `verse_map` during the build, from STEPBible's versification table and from the wording of the texts themselves |
+| `versification.py` | Moves a reference between any two works, or between the English, Hebrew, Greek and Latin numberings. Hebrew Joel 3:1 is English Joel 2:28, and reading one under the other raises no error |
 | `query.py` | The query layer over the finished database, with a command line |
 | `mcp_server.py` | Exposes the same lookups, over both databases, as tools an AI agent can call |
 | `export_popups.py` | Writes the verse and word pop-up data from the open tier only, since it ships to every reader's browser |

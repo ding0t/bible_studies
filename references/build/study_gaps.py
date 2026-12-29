@@ -30,7 +30,6 @@ from pathlib import Path
 
 import yaml
 
-import versification
 from book_map import NUM_TO_OSIS
 from commentary_index import CONTENT_DIR, SUBJECT_DIRS, parse_reference, split_compound
 
@@ -140,23 +139,18 @@ def gaps_for(conn: sqlite3.Connection,
                  f"{r['to_english_chapter']}:{r['to_english_verse']} (align {r['alignment']}){mark}",
                  source)
 
-        # and links INTO it -- the reference has to be aligned into each class's own scheme first
-        for link_type, scheme in (("quotation-greek", "lxx"), ("inner-biblical", "masoretic"),
-                                  ("quotation-hebrew", "masoretic")):
-            target = versification.align(book, chapter, 1, "english", scheme)
-            if target is None:
+        # and links INTO it
+        for r in conn.execute(
+            "SELECT link_type, from_book, from_chapter, from_verse, to_english_verse, alignment, corroborated "
+            "FROM scripture_links WHERE link_type IN ('quotation-greek', 'inner-biblical', 'quotation-hebrew') "
+            "AND to_book=? AND to_english_chapter=? AND alignment>=?", (book, chapter, STRONG_ALIGNMENT)):
+            if not in_range(r["to_english_verse"]):
                 continue
-            for r in conn.execute(
-                "SELECT from_book, from_chapter, from_verse, to_verse, alignment, corroborated "
-                "FROM scripture_links WHERE link_type=? AND to_book=? AND to_chapter=? AND alignment>=?",
-                (link_type, target[0], target[1], STRONG_ALIGNMENT)):
-                if not in_range(r["to_verse"]):
-                    continue
-                mark = "*" if r["corroborated"] else " "
-                kind = "candidate" if link_type == "quotation-hebrew" else "quotation"
-                note(r["from_book"], r["from_chapter"], r["from_verse"], kind,
-                     f"{r['from_book']} {r['from_chapter']}:{r['from_verse']} quotes {source} "
-                     f"(align {r['alignment']}){mark}", source)
+            mark = "*" if r["corroborated"] else " "
+            kind = "candidate" if r["link_type"] == "quotation-hebrew" else "quotation"
+            note(r["from_book"], r["from_chapter"], r["from_verse"], kind,
+                 f"{r['from_book']} {r['from_chapter']}:{r['from_verse']} quotes {source} "
+                 f"(align {r['alignment']}){mark}", source)
 
         # a section's parallels count when the section overlaps the cited verses, in either direction
         for r in conn.execute(

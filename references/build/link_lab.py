@@ -10,12 +10,12 @@ Measures each candidate technique against two answer keys that have no connectio
 Usage (from references/build):  uv run python link_lab.py [nt|ot|xl|all]
 """
 import collections
+import functools
 import math
 import sqlite3
 import sys
 
 import versification
-from build import chapter_lengths
 
 DB = "out/bible-text.db"
 NT_BOOKS = "Matt Mark Luke John Acts Rom 1Cor 2Cor Gal Eph Phil Col 1Thess 2Thess 1Tim 2Tim Titus Phlm Heb Jas 1Pet 2Pet 1John 2John 3John Jude Rev".split()
@@ -32,25 +32,11 @@ conn = sqlite3.connect(f"file:{DB}?mode=ro", uri=True)
 
 # --- references ---------------------------------------------------------------------------------
 
-_eng_cache: dict = {}
-
-
+@functools.cache
 def english_of(book, chapter, verse, scheme):
     """A verse in the LXX or Masoretic numbering, as an English reference (or None)."""
-    key = (book, chapter, verse, scheme)
-    if key in _eng_cache:
-        return _eng_cache[key]
-    b = LXX_BOOK.get(book, book) if scheme == "lxx" else book
-    aligned = versification.align(b, chapter, verse, scheme, "english")
-    result = None
-    if aligned is not None:
-        src = "ebible-grcbrent" if scheme == "lxx" else "morphhb-wlc"
-        offset = versification.superscription_offset(chapter_lengths(conn, src, b, chapter),
-                                                     chapter_lengths(conn, "ebible-eng-web", aligned[0], aligned[1]))
-        v = aligned[2] - offset
-        result = (aligned[0], aligned[1], v if v >= 1 else aligned[2])
-    _eng_cache[key] = result
-    return result
+    work = "lxx-lemmas" if scheme == "lxx" and book in LXX_BOOK else scheme
+    return versification.move(conn, book, chapter, verse, work, "english").ref
 
 
 def load_gold():
@@ -758,9 +744,9 @@ def learn_lexicon(iters=6):
     heb = {r: [norm(k) for k in seq] for r, seq in key_sequences("morphhb-wlc").items()}
     pairs = []
     for (b, c, v), g in lxx.items():
-        m = versification.align(LXX_BOOK.get(b, b), c, v, "lxx", "masoretic")
-        if m and m in heb:
-            pairs.append((g, heb[m]))
+        for m in versification.move(conn, b, c, v, "lxx-lemmas", "masoretic").places:
+            if m in heb:
+                pairs.append((g, heb[m]))
     print(f"aligned verse pairs: {len(pairs)}")
     t = collections.defaultdict(lambda: 1e-3)
     for _ in range(iters):

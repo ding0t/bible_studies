@@ -196,7 +196,9 @@ def _addressing(results: dict) -> dict:
         return {"available": False,
                 "note": "versification alignment unavailable -- do not assume the reference "
                         "carries between works"}
-    refs = {name: data.get("reference") for name, data in (align.get("schemes") or {}).items()}
+    # the Latin numbers matter only to someone quoting a Vulgate Bible, and bible_align gives them
+    schemes = {name: data for name, data in (align.get("schemes") or {}).items() if name != "latin"}
+    refs = {name: data.get("reference") for name, data in schemes.items()}
     distinct = {r for r in refs.values() if r}
     out = {"schemes": refs, "agree": len(distinct) <= 1}
     if len(distinct) > 1:
@@ -205,6 +207,12 @@ def _addressing(results: dict) -> dict:
             f"Quoting one scheme's text under another's reference is silent -- no error is raised. "
             f"Use bible_parallel to move the reference between two named works."
         )
+    titles = {name: data["title"] for name, data in schemes.items() if data.get("title")}
+    if titles:
+        out["title_verses"] = titles
+    differ = {name: data["works_that_differ"] for name, data in schemes.items() if data.get("works_that_differ")}
+    if differ:
+        out["works_that_differ"] = differ
     return out
 
 

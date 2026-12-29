@@ -98,7 +98,7 @@ evidence:
   - id: methuselah-969
     what: "Methuselah lived 969 years; flood-year chronology 187 + 182 + 600 = 969"
     tool: bible_passage
-    args: {book: Gen, chapter: 5, verse_start: 25, verse_end: 29}
+    args: {book: Gen, chapter: 5, verse_start: 25, verse_end: 29, translation: WEB}
     expect_contains: "nine hundred sixty-nine years"
     checked: 2026-09-27
   - id: kings-2-10-esv

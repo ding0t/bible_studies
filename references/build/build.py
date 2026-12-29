@@ -17,7 +17,7 @@ import subprocess
 import sys
 import unicodedata
 import zipfile
-from datetime import date, timezone
+from datetime import date
 from pathlib import Path
 from xml.etree import ElementTree
 
@@ -30,8 +30,8 @@ import phrase
 import quotations
 import source_catalog
 import source_files
+import verse_numbering
 import versification
-from versification import scheme_for_work
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 OPEN_DATA = REPO_ROOT / "references" / "open-data"
@@ -104,6 +104,9 @@ def scrollmapper_scope() -> dict[str, str]:
     # The BSB comes from its publisher's own release instead (ingest_berean_release), with its
     # footnotes and headings, which scrollmapper's copy drops.
     scope.pop("BSB", None)
+    # scrollmapper's JPS leaves 19 verses blank, Malachi 3:19-24 among them, and prints "HaShem" and
+    # "L-rd" where the 1917 edition has "the LORD"; eBible.org's copy is whole (ingest_ebible, below).
+    scope.pop("JPS", None)
     return scope
 
 
@@ -368,8 +371,8 @@ def _alt_ref_row(work_id: str, book: str, chapter: int, verse: int,
                  alt: tuple[int | None, int]) -> tuple:
     r"""One versification_map row, resolving the chapter when \va did not state it.
 
-    A bare \va gives the verse only, so the chapter comes from the scheme map -- which is exactly
-    the part that is sometimes wrong (English Jonah 1:17 is Hebrew 2:1; align() leaves it at 1:17).
+    A bare \va gives the verse only, so the chapter starts as the English one, which is wrong at a
+    chapter boundary (English Jonah 1:17 is Hebrew 2:1).
     The label set here is provisional -- _resolve_alt_chapters() then checks the chapter against the
     WLC text and upgrades it to 'verse+verified' or downgrades it to 'verse+unverified', so a caller
     is never left trusting an unchecked chapter as much as a stated one.
@@ -377,9 +380,7 @@ def _alt_ref_row(work_id: str, book: str, chapter: int, verse: int,
     alt_chapter, alt_verse = alt
     if alt_chapter is not None:
         return (work_id, book, chapter, verse, "masoretic", alt_chapter, alt_verse, "explicit")
-    ref = versification.align(book, chapter, max(verse, 1), "english", "masoretic")
-    resolved_chapter = ref[1] if ref is not None else chapter
-    return (work_id, book, chapter, verse, "masoretic", resolved_chapter, alt_verse, "verse+provisional")
+    return (work_id, book, chapter, verse, "masoretic", chapter, alt_verse, "verse+provisional")
 
 
 def _hebrew_letters(text: str) -> str:
@@ -1831,6 +1832,8 @@ def ingest_ebible(
                 if not verse_text:
                     continue
                 verse_text = _strip_bos_style_markers(verse_text)
+                if ebible_id == "engjps":  # it prints the Hebrew number in the text: "(3-19) For, behold"
+                    verse_text = re.sub(r"\s*\(\d+-\d+\)\s*", " ", verse_text).strip()
                 if not verse_text:
                     continue
                 book, chapter = osis_book, c
@@ -1845,24 +1848,6 @@ def ingest_ebible(
     )
     conn.commit()
     print(f"ebible-{ebible_id}: {len(verse_rows)} verses")
-
-
-def set_versification(conn: sqlite3.Connection) -> None:
-    """Stamp each work with the scheme its (book, chapter, verse) references belong to.
-
-    Done as one pass at the end rather than threaded through eight separate works INSERTs, so the
-    classification lives in one readable place -- versification.scheme_for_work -- instead of
-    being scattered across every ingest function.
-    """
-    rows = conn.execute("SELECT work_id FROM works").fetchall()
-    conn.executemany(
-        "UPDATE works SET versification=? WHERE work_id=?",
-        [(scheme_for_work(work_id), work_id) for (work_id,) in rows],
-    )
-    conn.commit()
-    counts = dict(conn.execute("SELECT versification, COUNT(*) FROM works GROUP BY versification"))
-    print(f"versification: {counts}")
-
 
 
 # Abegg's book codes are OSIS apart from these two, which between them carry a third of the
@@ -2062,7 +2047,7 @@ def _targum_files(work_id: str) -> list[tuple[str, str, str, str, str | None]]:
 
 
 # work_id -> (code, title, language, attribution). Every one is in masoretic versification
-# (versification.scheme_for_work): Sefaria aligns each Targum, and each translation of one, to the
+# (verse_numbering._by_kinship): Sefaria aligns each Targum, and each translation of one, to the
 # Hebrew verse it renders -- Targum Psalm 22 has the Hebrew's 32 verses, Micah's Bethlehem verse is 5:1.
 TARGUM_WORKS = {
     "targum-onkelos": ("Tg-Onkelos", "Targum Onkelos (Aramaic), vocalized by the Yemenite Taj", "arc",
@@ -2153,13 +2138,6 @@ def ingest_targums(conn: sqlite3.Connection) -> None:
     conn.executemany(
         "INSERT INTO verses (work_id, book, chapter, verse, text) VALUES (?,?,?,?,?)", verse_rows)
     conn.commit()
-
-
-
-def chapter_lengths(conn: sqlite3.Connection, work_id: str, book: str, chapter: int) -> int:
-    return conn.execute("SELECT COUNT(*) FROM verses WHERE work_id=? AND book=? AND chapter=?",
-                        (work_id, book, chapter)).fetchone()[0]
-
 
 
 # The Open Scriptures lemma files use their own book codes, and split Daniel, Susanna and Bel into
@@ -2425,31 +2403,14 @@ def derive_scripture_links(conn: sqlite3.Connection) -> None:
         "SELECT DISTINCT book FROM verses WHERE work_id='sblgnt'")}
     rows: list[tuple] = []
 
-    def english_ref(book, chapter, verse, scheme, source_work):
-        aligned = versification.align(book, chapter, verse, scheme, "english")
-        if aligned is None:
-            return None
-        # the chapter comes from the scheme, the verse has to be measured -- otherwise Hebrews
-        # 10:5's source records as English Psalm 40:7 when the verse it quotes is 40:6
-        # Only Psalms carry titles. align() already places every other book's verse, and measuring
-        # anyway shifted LXX Micah 5:1 to English 5:3 because the chapters differ in length.
-        offset = versification.superscription_offset(
-            chapter_lengths(conn, source_work, book, chapter),
-            chapter_lengths(conn, "ebible-eng-web", aligned[0], aligned[1])) if aligned[0] == "Ps" else 0
-        shifted = aligned[2] - offset
-        # A title shift that lands below verse 1 was never a title: the two chapters differ for
-        # some other reason, and shifting the front is the wrong correction. Hosea is now mapped
-        # explicitly above, but the guard stays -- it is what turned that bug into a visible
-        # impossible reference (English Hosea 2:-1) rather than a plausible wrong one.
-        if shifted < 1:
-            return (aligned[0], aligned[1], aligned[2])
-        return (aligned[0], aligned[1], shifted)
+    def english_ref(book, chapter, verse, source_work):
+        return versification.move(conn, book, chapter, verse, source_work, "english").printed
 
     def record(link_type, from_work, to_work, pair, to_scheme, strong=0, basis=None, phrases=None,
                lemma_score=None):
         fb, fc, fv = pair["from"]
         tb, tc, tv = pair["to"]
-        english = english_ref(tb, tc, tv, to_scheme, to_work)
+        english = english_ref(tb, tc, tv, to_work)
         corroborated = 0
         if english is not None:
             corroborated = 1 if conn.execute(
@@ -2663,12 +2624,11 @@ def derive_scripture_links(conn: sqlite3.Connection) -> None:
         k = strongs_key(s)
         if k:
             heb_seq[(b, c, v)].append(k)
-    two_form = {"DanOG": "Dan", "JoshA": "Josh", "JoshB": "Josh", "JudgA": "Judg", "JudgB": "Judg"}
     verse_pairs = []
     for (b, c, v), greek_keys in lxx_seq.items():
-        m = versification.align(two_form.get(b, b), c, v, "lxx", "masoretic")
-        if m and m in heb_seq:
-            verse_pairs.append((greek_keys, heb_seq[m]))
+        for m in versification.move(conn, b, c, v, "lxx-lemmas", "masoretic").places:
+            if m in heb_seq:
+                verse_pairs.append((greek_keys, heb_seq[m]))
     lexicon = quotations.learn_lexicon(verse_pairs)
     heb_df = collections.Counter(k for seq in heb_seq.values() for k in set(seq))
     heb_weights = {k: math.log(len(heb_seq) / n) for k, n in heb_df.items()}
@@ -3125,6 +3085,7 @@ def main() -> None:
     ingest_macula_hebrew(conn)
     ingest_hebrew_literary_units(conn)
     ingest_ebible(conn, "eng-web", "WEB", "World English Bible", "eng")
+    ingest_ebible(conn, "engjps", "JPS", "The Holy Scriptures (Jewish Publication Society, 1917)", "eng")
     ingest_web_crossrefs(conn)   # after ingest_ebible: reads the USFM that call caches
     ingest_ebible(conn, "grcbrent", "Brenton-LXX", "Brenton Septuagint (Greek)", "grc")
     ingest_swete(conn)
@@ -3152,7 +3113,7 @@ def main() -> None:
     ingest_dss(conn)
     ingest_targums(conn)
     ingest_lxx_lemmas(conn)
-    set_versification(conn)
+    verse_numbering.number_works(conn, DB_PATH)
     derive_word_ids(conn)        # after the Berean, MACULA, OSHB and Septuagint words
     derive_scripture_links(conn)  # after derive_word_ids: reads its Greek numbers
     derive_dss_variants(conn)

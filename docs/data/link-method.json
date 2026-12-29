@@ -5,7 +5,7 @@
   {
    "from": 6,
    "pairs": 3394,
-   "confirmed": 97
+   "confirmed": 98
   },
   {
    "from": 8,
@@ -15,7 +15,7 @@
   {
    "from": 10,
    "pairs": 931,
-   "confirmed": 98
+   "confirmed": 100
   },
   {
    "from": 12,
@@ -95,26 +95,26 @@
  ],
  "threshold": 18,
  "rules": {
-  "greek-formula": {
-   "links": 80,
-   "confirmed": 75,
-   "alone": 18,
-   "key": 59,
-   "keyAlone": 12
-  },
-  "greek-alignment": {
-   "links": 141,
-   "confirmed": 119,
-   "alone": 31,
-   "key": 84,
-   "keyAlone": 5
-  },
   "greek-unique-phrases": {
    "links": 180,
    "confirmed": 166,
    "alone": 54,
    "key": 126,
    "keyAlone": 35
+  },
+  "greek-alignment": {
+   "links": 141,
+   "confirmed": 119,
+   "alone": 30,
+   "key": 84,
+   "keyAlone": 5
+  },
+  "greek-formula": {
+   "links": 80,
+   "confirmed": 75,
+   "alone": 18,
+   "key": 59,
+   "keyAlone": 12
   },
   "hebrew-lemma-run": {
    "links": 505,
@@ -144,15 +144,15 @@
   },
   "allusion-lemma": {
    "links": 103,
-   "confirmed": 57,
-   "alone": 89,
+   "confirmed": 58,
+   "alone": 88,
    "key": 13,
    "keyAlone": 3
   },
   "quotation-crosslang": {
-   "links": 60,
+   "links": 59,
    "confirmed": 53,
-   "alone": 19,
+   "alone": 18,
    "key": 46,
    "keyAlone": 12
   }
@@ -162,7 +162,7 @@
    "rules": [
     "allusion-lemma"
    ],
-   "links": 89,
+   "links": 88,
    "confirmed": 44
   },
   {
@@ -184,8 +184,8 @@
    "rules": [
     "greek-alignment"
    ],
-   "links": 31,
-   "confirmed": 15
+   "links": 30,
+   "confirmed": 14
   },
   {
    "rules": [
@@ -198,17 +198,17 @@
   },
   {
    "rules": [
-    "quotation-crosslang"
-   ],
-   "links": 19,
-   "confirmed": 13
-  },
-  {
-   "rules": [
     "greek-formula"
    ],
    "links": 18,
    "confirmed": 14
+  },
+  {
+   "rules": [
+    "quotation-crosslang"
+   ],
+   "links": 18,
+   "confirmed": 13
   },
   {
    "rules": [
@@ -340,6 +340,14 @@
   },
   {
    "rules": [
+    "allusion-lemma",
+    "greek-alignment"
+   ],
+   "links": 2,
+   "confirmed": 1
+  },
+  {
+   "rules": [
     "greek-formula",
     "greek-unique-phrases",
     "quotation-hebrew"
@@ -355,14 +363,6 @@
    ],
    "links": 1,
    "confirmed": 1
-  },
-  {
-   "rules": [
-    "allusion-lemma",
-    "greek-alignment"
-   ],
-   "links": 1,
-   "confirmed": 0
   },
   {
    "rules": [

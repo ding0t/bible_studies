@@ -127,7 +127,8 @@ _SYNONYMS = (
     ("limit", "max_results"),
 )
 _REFERENCE_NAMES = ("reference", "ref", "passage")
-_SCHEME_NAMES = {"hebrew": "masoretic", "mt": "masoretic", "greek": "lxx", "septuagint": "lxx"}
+_SCHEME_NAMES = {"hebrew": "masoretic", "mt": "masoretic", "greek": "lxx", "septuagint": "lxx",
+                 "vulgate": "latin"}
 
 
 @functools.cache

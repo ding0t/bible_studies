@@ -6,13 +6,13 @@ method's behaviour, the specific quotations it must find, and the properties the
 keep -- determinism above all, because it feeds content and a re-run that differs makes a diff
 unreviewable.
 """
-import sqlite3
 from pathlib import Path
 
 import pytest
 
 import quotations
 import query
+import versification
 
 DB_PATH = Path(__file__).parent.parent / "out" / "bible-text.db"
 
@@ -138,15 +138,16 @@ def test_uncorroborated_strong_quotations_exist(conn):
     assert n > 10
 
 
-def test_no_pair_points_at_an_unmapped_passage_with_an_english_reference(conn):
-    """LXX Jeremiah 30 and the Proverbs 24 tail have no English counterpart. Those pairs must carry
-    a NULL rather than an invented reference."""
-    bad = conn.execute(
-        "SELECT COUNT(*) n FROM scripture_links WHERE link_type='quotation-greek' "
-        "AND to_english_chapter IS NOT NULL "
-        "AND ((to_book='Jer' AND to_chapter=30) OR (to_book='Prov' AND to_chapter=24 AND to_verse>=35))"
-    ).fetchone()["n"]
-    assert bad == 0
+def test_each_greek_quotation_carries_the_english_verse_it_answers_to(conn):
+    """Septuagint Jeremiah 30 and the end of Proverbs 24 stand elsewhere in English. The stored English
+    verse must be the one the numbering table gives, and empty where English has no such verse."""
+    rows = conn.execute("SELECT DISTINCT to_book, to_chapter, to_verse, to_english_chapter, to_english_verse "
+                        "FROM scripture_links WHERE link_type='quotation-greek'").fetchall()
+    assert len(rows) > 300
+    for book, chapter, verse, english_chapter, english_verse in map(tuple, rows):
+        there = versification.move(conn, book, chapter, verse, "lxx", "english").printed
+        assert (there and there[1:]) == ((english_chapter, english_verse) if english_chapter else None), \
+            (book, chapter, verse)
 
 
 # --- the gap detector -------------------------------------------------------------------------

@@ -52,7 +52,7 @@ def test_every_download_the_build_reads_is_one_we_hold(tmp_path, monkeypatch):
     monkeypatch.setattr(urllib.request, "urlopen", lambda request: pytest.fail(f"asked {request.full_url}"))
     source = Path(build.__file__).read_text(encoding="utf-8")
     texts = re.findall(r'ingest_ebible\(conn, "([a-z-]+)"', source)
-    assert len(texts) == 5
+    assert len(texts) == 6
     assert all((source_files.HELD_DIR / name / f"{name}_usfm.zip").exists() for name in texts)
     for name, url in re.findall(r'_berean_file\("([\w.]+)", "([^"]+)"\)', source):
         build._berean_file(name, url)

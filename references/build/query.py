@@ -139,28 +139,13 @@ def _empty_result_reason(conn: sqlite3.Connection, work_id: str, book: str,
     # absent from the other; say which number to ask for instead of implying user error.
     if chapter is not None and verse is not None:
         target_scheme = _work_scheme(conn, work_id)
-        if target_scheme == "masoretic" and from_scheme == "english":
-            stated = _stated_alt_ref(conn, book, chapter, verse)
-            if stated and conn.execute(
-                "SELECT 1 FROM verses WHERE work_id=? AND book=? AND chapter=? AND verse=?",
-                (work_id, book, stated["alt_chapter"], stated["alt_verse"]),
-            ).fetchone():
-                return (f"{work_id} uses masoretic versification. UHB records that "
-                        f"{book} {chapter}:{verse} is {book} {stated['alt_chapter']}:"
-                        f"{stated['alt_verse']} in Hebrew numbering -- ask for that reference.")
-        if target_scheme != from_scheme:
-            ref = _move(conn, book, chapter, verse, from_scheme, target_scheme)
-            if ref is not None:
-                a_book, a_chapter, a_verse = ref
-                exists = conn.execute(
-                    "SELECT 1 FROM verses WHERE work_id=? AND book=? AND chapter=? AND verse=?",
-                    (work_id, a_book, a_chapter, a_verse),
-                ).fetchone()
-                if exists:
-                    return (f"{work_id} uses {target_scheme} versification, where "
-                            f"{book} {chapter}:{verse} ({from_scheme}) is "
-                            f"{a_book} {a_chapter}:{a_verse}. Ask for that reference, or use "
-                            f"`query.py parallel` to resolve it work to work.")
+        moved = versification.move(conn, book, chapter, verse, from_scheme, work_id)
+        if moved.places and moved.ref != (book, chapter, verse) and _verse_text(conn, work_id, *moved.ref):
+            return (f"{work_id} uses {target_scheme} numbering, where {book} {chapter}:{verse} ({from_scheme}) is "
+                    f"{versification.places_text(moved.places)}. Ask for that reference, or use bible_parallel to "
+                    f"move it from work to work.")
+        if not moved.places and from_scheme != target_scheme:
+            return f"{work_id} has no verse that answers to {book} {chapter}:{verse} ({from_scheme})."
     missing = missing_reference(conn, book, chapter, verse, from_scheme) if chapter else None
     return missing or f"{book} exists in {work_id}, but not at the chapter/verse given -- check the reference."
 
@@ -564,101 +549,23 @@ def _work_scheme(conn: sqlite3.Connection, work_id: str) -> str:
     return row["versification"] if row else "english"
 
 
-# The work whose verse counts stand for a scheme when the caller names no work.
-_SCHEME_WORK = {"english": "berean-bsb", "masoretic": "morphhb-wlc", "lxx": "ebible-grcbrent"}
+def _move(conn: sqlite3.Connection, book: str, chapter: int, verse: int, from_: str,
+          to: str) -> tuple[str, int, int] | None:
+    """The one verse to read, where a lookup wants one. None: no counterpart, or a psalm's title."""
+    return versification.move(conn, book, chapter, verse, from_, to).ref
 
 
-def _move(conn: sqlite3.Connection, book: str, chapter: int, verse: int, from_scheme: str,
-          to_scheme: str, from_work: str | None = None) -> tuple[str, int, int] | None:
-    """One verse moved between schemes, psalm titles included. None means no counterpart.
-
-    versification.align() moves the chapter and deliberately not the verse (see its SCOPE note), so
-    on its own it put English Psalm 22:18 at Hebrew 22:18 -- "I count all my bones" -- when the
-    garments verse is Hebrew 22:19, and every verse-level lookup that trusted it read the verse
-    before in every psalm with a title. The shift is measured between two works' verse counts, as
-    lookup_parallel does, because which English editions count the title is per digitisation.
-    It sits between english and masoretic only: the lxx numbers a psalm's verses as the Hebrew
-    does, so an lxx move goes through masoretic and changes the chapter alone.
-    """
-    if from_scheme not in versification.SCHEMES:
-        raise ValueError(f"unknown numbering {from_scheme!r}; it is one of {', '.join(versification.SCHEMES)}")
-    if from_scheme == to_scheme:
-        return (book, chapter, verse)
-    if book != "Ps":
-        return versification.align(book, chapter, verse, from_scheme, to_scheme)
-    if from_scheme == "lxx":
-        hebrew = versification.align(book, chapter, verse, "lxx", "masoretic")
-        if hebrew is None or to_scheme == "masoretic":
-            return hebrew
-        return _move(conn, *hebrew, "masoretic", to_scheme)
-    if to_scheme == "lxx":
-        hebrew = _move(conn, book, chapter, verse, from_scheme, "masoretic", from_work)
-        return hebrew and versification.align(*hebrew, "masoretic", "lxx")
-    # UHB states the Hebrew number per verse (versification_map), which also catches the chapters a
-    # count cannot: Psalm 13 has six verses in both, yet English 13:5-6 is Hebrew 13:6. Its numbers
-    # are the standard English ones, so they hold only for a work that counts the chapter that way.
-    standard = from_work is None or from_scheme != "english" or (
-        _chapter_verse_count(conn, from_work, book, chapter)
-        == _chapter_verse_count(conn, _SCHEME_WORK["english"], book, chapter))
-    if standard:
-        stated = conn.execute(
-            "SELECT book, alt_chapter, alt_verse FROM versification_map WHERE book=? AND chapter=? "
-            "AND verse=? AND source IN ('explicit', 'verse+verified') LIMIT 1"
-            if from_scheme == "english" else
-            "SELECT book, chapter, verse FROM versification_map WHERE book=? AND alt_chapter=? "
-            "AND alt_verse=? AND verse > 0 AND source IN ('explicit', 'verse+verified') "
-            "ORDER BY chapter, verse LIMIT 1",
-            (book, chapter, verse)).fetchone()
-        if stated:
-            return tuple(stated)
-    ref = versification.align(book, chapter, verse, from_scheme, to_scheme)
-    if ref is None:
-        return None
-    offset = versification.superscription_offset(
-        _chapter_verse_count(conn, from_work or _SCHEME_WORK[from_scheme], book, chapter),
-        _chapter_verse_count(conn, _SCHEME_WORK[to_scheme], ref[0], ref[1]))
-    # a Hebrew title verse (Psalm 51:1-2) has no English verse of its own
-    return (ref[0], ref[1], ref[2] - offset) if ref[2] - offset >= 1 else None
-
-
-def _aligned_refs(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
-                   from_scheme: str, from_work: str | None = None) -> dict[str, tuple[str, int, int]]:
-    """This reference expressed in every versification scheme present in the database. A scheme is
-    absent from the result when it has no counterpart for the verse (LXX Psalm 151, say). Pass the
-    work the reference was read from, so a psalm's title is counted the way that work counts it."""
-    schemes = [r[0] for r in conn.execute("SELECT DISTINCT versification FROM works")]
-    resolved = {}
-    for scheme in schemes:
-        ref = _move(conn, book, chapter, verse, from_scheme, scheme, from_work)
-        if ref is not None:
-            resolved[scheme] = ref
-    return resolved
-
-
-def _stated_alt_ref(conn: sqlite3.Connection, book: str, chapter: int, verse: int):
-    """The Hebrew reference UHB itself records for this verse, or None.
-
-    Preferred over `versification.align()` wherever it exists, because the verse is stated per verse
-    by the source rather than inferred from two works' verse counts, and the chapter is checked
-    against the WLC text rather than assumed. `source` says which: 'explicit' and 'verse+verified'
-    are both checked, 'verse+unverified' is not. Measured against morphhb-wlc it lands
-    on the right verse for 2,014 of 2,027 rows, where align() alone manages 173 -- and it is the only
-    thing here that gets English Jonah 1:17 to Hebrew 2:1 or English Job 41:2 to Hebrew 40:26.
-    """
-    row = conn.execute(
-        "SELECT alt_chapter, alt_verse, source FROM versification_map "
-        "WHERE book=? AND chapter=? AND verse=? LIMIT 1", (book, chapter, verse),
-    ).fetchone()
-    return dict(row) if row else None
-
-
-def _stated_english_ref(conn: sqlite3.Connection, book: str, chapter: int, verse: int):
-    """The reverse: given a Hebrew (masoretic) reference, the English number UHB gives it."""
-    row = conn.execute(
-        "SELECT chapter, verse FROM versification_map "
-        "WHERE book=? AND alt_chapter=? AND alt_verse=? LIMIT 1", (book, chapter, verse),
-    ).fetchone()
-    return dict(row) if row else None
+def _hebrew_places(conn: sqlite3.Connection, book: str, chapter: int, first: int | None, last: int | None,
+                   from_: str = "english") -> list[tuple[str, int, int]]:
+    """Every Hebrew verse a range holds, in order; the whole chapter, titles and all, without a verse."""
+    whole = first is None
+    if whole:
+        first, last = 1, _chapter_verse_count(conn, versification.STANDS_FOR.get(from_) or ENGLISH_WORK, book, chapter) or 1
+    places = {p for v in range(first, last + 1)
+              for p in versification.move(conn, book, chapter, v, from_, "masoretic").places}
+    if whole and from_ == "english" and book == "Ps":
+        places.update(versification.title_of(conn, chapter, "masoretic"))
+    return sorted(places, key=lambda p: p[1:])
 
 
 _LAST_VERSE = 999  # past the longest chapter: "to the end"
@@ -671,11 +578,34 @@ def _english_span(conn: sqlite3.Connection, work_id: str, rows: list, book: str)
     if scheme == "english" or not rows:
         return {}
     asked = [(book, r["chapter"], r["verse"]) for r in (rows[0], rows[-1])]
-    english = [_move(conn, *ref, scheme, "english", work_id) for ref in asked]
+    english = [_move(conn, *ref, work_id, "english") for ref in asked]
     if english == asked:
         return {}
     first, last = ("no verse of its own" if ref is None else "{} {}:{}".format(*ref) for ref in english)
     return {"numbering": scheme, "english_reference": first if first == last else f"{first} to {last}"}
+
+
+def _elsewhere(conn: sqlite3.Connection, book: str, chapter: int, verse: int, work_id: str) -> dict[str, str]:
+    """The verse's number in English, Hebrew and Greek, where it is not this one."""
+    out = {}
+    for scheme in ("english", "masoretic", "lxx"):
+        if scheme == _work_scheme(conn, work_id) and scheme != "english":
+            continue
+        if scheme != "english" and not conn.execute("SELECT 1 FROM verses WHERE work_id=? AND book=? LIMIT 1", (
+                versification.STANDS_FOR[scheme], book)).fetchone():
+            continue
+        moved = versification.move(conn, book, chapter, verse, work_id, scheme)
+        if moved.places != ((book, chapter, verse),):
+            out[scheme] = _place_said(moved)
+    return out
+
+
+def _place_said(moved: versification.Move) -> str:
+    if moved.places:
+        return versification.places_text(moved.places)
+    if moved.title:
+        return f"{moved.title}, the title"
+    return versification.ref_text(moved.outside) if moved.outside else "no counterpart"
 
 
 @takes_book
@@ -697,21 +627,21 @@ def lookup_verse(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
     # numbers silently pairs an English verse with a different Hebrew one: ask for Joel 3:1 in an
     # English work and the unaligned query returns the morphology of Hebrew Joel 3:1, which is
     # English Joel 2:28 -- the Acts 2 verse, not the one asked for.
-    aligned = _aligned_refs(conn, book, chapter, verse, scheme, work_id)
     morph_rows, notes = [], []
-    for other_scheme, (a_book, a_chapter, a_verse) in aligned.items():
-        morph_rows += conn.execute(
-            "SELECT m.work_id, m.word_position, m.surface_form, m.lemma, m.strongs_id, m.gloss, "
-            "m.domain_code FROM morphology m JOIN works w ON w.work_id = m.work_id "
-            "WHERE w.versification=? AND m.book=? AND m.chapter=? AND m.verse=? "
-            + ("AND m.work_id=? " if tagged_by else "") + "ORDER BY m.work_id, m.word_position",
-            (other_scheme, a_book, a_chapter, a_verse, *([tagged_by] if tagged_by else [])),
-        ).fetchall()
-        notes += conn.execute(
-            "SELECT n.work_id, n.text FROM notes n JOIN works w ON w.work_id = n.work_id "
-            "WHERE w.versification=? AND n.book=? AND n.chapter=? AND n.verse=?",
-            (other_scheme, a_book, a_chapter, a_verse),
-        ).fetchall()
+    for (numbered_as,) in conn.execute("SELECT DISTINCT numbered_as FROM works ORDER BY 1").fetchall():
+        for place in versification.move(conn, book, chapter, verse, work_id, numbered_as or "english").places:
+            at = (numbered_as, *place)
+            morph_rows += conn.execute(
+                "SELECT m.work_id, m.word_position, m.surface_form, m.lemma, m.strongs_id, m.gloss, "
+                "m.domain_code FROM morphology m JOIN works w ON w.work_id = m.work_id "
+                "WHERE w.numbered_as IS ? AND m.book=? AND m.chapter=? AND m.verse=? "
+                + ("AND m.work_id=? " if tagged_by else "") + "ORDER BY m.work_id, m.word_position",
+                (*at, *([tagged_by] if tagged_by else [])),
+            ).fetchall()
+            notes += conn.execute(
+                "SELECT n.work_id, n.text FROM notes n JOIN works w ON w.work_id = n.work_id "
+                "WHERE w.numbered_as IS ? AND n.book=? AND n.chapter=? AND n.verse=?", at).fetchall()
+    morph_rows.sort(key=lambda row: row["work_id"])
 
     result = {
         "book": book, "chapter": chapter, "verse": verse, "work_id": work_id,
@@ -720,19 +650,9 @@ def lookup_verse(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
         "morphology": [dict(r) for r in morph_rows],
         "notes": [dict(r) for r in notes],
     }
-    # only worth reporting when the reference actually moves
-    realigned = {s: r for s, r in aligned.items() if s != scheme and r != (book, chapter, verse)}
-    if realigned:
-        result["aligned_references"] = {
-            s: f"{b} {c}:{v}" for s, (b, c, v) in realigned.items()
-        }
-    # A stated mapping beats an inferred one, and disagreements are worth showing rather than
-    # silently preferring one -- they mark the verses where the scheme map is wrong.
-    stated = _stated_alt_ref(conn, book, chapter, verse) if scheme == "english" else None
-    if stated:
-        result["stated_hebrew_reference"] = (
-            f"{book} {stated['alt_chapter']}:{stated['alt_verse']}")
-        result["stated_hebrew_source"] = stated["source"]
+    elsewhere = _elsewhere(conn, book, chapter, verse, work_id)
+    if elsewhere:
+        result["aligned_references"] = elsewhere
     if verse_row is None:
         result["warning"] = _empty_result_reason(conn, work_id, book, chapter, verse, scheme)
     return result
@@ -804,7 +724,7 @@ def lookup_crossref(conn: sqlite3.Connection, book: str, chapter: int, verse: in
     """
     end_chapter = end_chapter or chapter
     if verse_end is None:
-        numbered_in = ENGLISH_WORK if from_scheme == "english" else ORIGINAL_WORK[from_scheme]
+        numbered_in = versification.STANDS_FOR.get(from_scheme) or ENGLISH_WORK
         verse_end = verse if verse and end_chapter == chapter else (
             _chapter_verse_count(conn, numbered_in, book, end_chapter) or _LAST_VERSE)
     first = _move(conn, book, chapter, verse or 1, from_scheme, "english")
@@ -858,47 +778,31 @@ def _chapter_verse_count(conn: sqlite3.Connection, work_id: str, book: str, chap
 @takes_book
 def lookup_parallel(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
                     target: str, source: str | None = None) -> dict[str, object]:
-    """The same verse in another work, aligned in both directions a reference can move.
+    """The same verse in another work, at whatever number that work gives it.
 
-    versification.align() handles the chapter, which is a property of the scheme. The verse needs
-    a second step it cannot do: Hebrew and Greek count a psalm's superscription as verse 1 and most
-    English editions don't, and whether a given edition does is a per-digitisation choice rather
-    than a scheme rule -- scrollmapper-KJV counts them, ebible-eng-web doesn't. So the offset is
-    MEASURED between the two works actually named, from the verse counts already in the database.
-
-    Validated against 60 New Testament quotations of the Psalms, anchored independently on both the
-    Greek (NT against the LXX) and the English (NT against an English psalter): the measured offset
-    reproduces the true verse in every one. Without it, Hebrews 10:5's source resolved to LXX Psalm
-    39:6 when the verse it quotes is 39:7.
+    Where the other text splits the verse in two or sets it elsewhere, every part is read, in order.
     """
     src = _resolve_work_id(conn, source)
     tgt = _resolve_work_id(conn, target)
-    aligned = versification.align(book, chapter, verse,
-                                  _work_scheme(conn, src), _work_scheme(conn, tgt))
+    moved = versification.move(conn, book, chapter, verse, src, tgt)
     result: dict[str, object] = {
         "source": f"{book} {chapter}:{verse}", "source_work": src, "target_work": tgt,
-    }
-    if aligned is None:
-        result["warning"] = f"{tgt} has no counterpart for {book} {chapter}:{verse}"
+        "target": _place_said(moved)}
+    if not moved.places:
+        result["text"] = None
+        result["warning"] = (
+            f"{book} {chapter}:{verse} is {moved.title}'s title, which {tgt} does not number" if moved.title
+            else f"{tgt} has no counterpart for {book} {chapter}:{verse}")
         return result
-    a_book, a_chapter, a_verse = aligned
-
-    src_n = _chapter_verse_count(conn, src, book, chapter)
-    tgt_n = _chapter_verse_count(conn, tgt, a_book, a_chapter)
-    # Only Psalms carry titles; align() already places every other book's verse.
-    offset = versification.superscription_offset(src_n, tgt_n) if a_book == "Ps" else 0
-    if offset:
-        result["verse_offset"] = offset
-    a_verse -= offset
-
-    row = conn.execute(
-        "SELECT text FROM verses WHERE work_id=? AND book=? AND chapter=? AND verse=?",
-        (tgt, a_book, a_chapter, a_verse),
-    ).fetchone()
-    result["target"] = f"{a_book} {a_chapter}:{a_verse}"
-    result["text"] = row["text"] if row else None
-    if row is None:
-        result["warning"] = _empty_result_reason(conn, tgt, a_book)
+    parts = [(p, _verse_text(conn, tgt, *p)) for p in sorted(moved.places, key=lambda p: p[1:])]
+    read = [(p, text) for p, text in parts if text]
+    result["text"] = " ".join(text for _, text in read) or None
+    if len(moved.places) > 1:
+        result["parts"] = [{"reference": versification.ref_text(p), "text": text} for p, text in read]
+    if moved.evidence:
+        result["evidence"] = moved.evidence
+    if not read:
+        result["warning"] = _empty_result_reason(conn, tgt, moved.ref[0])
     return result
 
 
@@ -1095,16 +999,16 @@ def _overlap_sql(prefix: str = "") -> str:
 
 def _hebrew_units(conn: sqlite3.Connection, book: str, chapter: int, verse: int, end: int) -> dict[str, object]:
     """The Hebrew scribes' own paragraphs over an english-numbered range; nothing for the New Testament."""
-    first = _move(conn, book, chapter, verse, "english", "masoretic")
-    last = _move(conn, book, chapter, end, "english", "masoretic")
-    if not conn.execute("SELECT 1 FROM verses WHERE work_id='morphhb-wlc' AND book=? LIMIT 1", (book,)).fetchone() \
-            or first is None or last is None:
+    places = _hebrew_places(conn, book, chapter, verse, end)
+    if not places or not conn.execute("SELECT 1 FROM verses WHERE work_id='morphhb-wlc' AND book=? LIMIT 1",
+                                      (book,)).fetchone():
         return {}
+    first, last = places[0], places[-1]
     found: dict[str, list] = {"paragraph": [], "section": []}
     for r in conn.execute(
             f"SELECT * FROM literary_units WHERE book=? AND {_overlap_sql()} ORDER BY chapter, verse",
             (book, last[1], last[1], last[2], first[1], first[1], first[2])):
-        ends = [_move(conn, book, r[c], r[v], "masoretic", "english")
+        ends = [versification.move(conn, book, r[c], r[v], "masoretic", "english").printed
                 for c, v in (("chapter", "verse"), ("end_chapter", "end_verse"))]
         unit = {"reference": _span_text(book, *ends[0][1:], *ends[1][1:]), "closes_with": r["closes_with"]}
         if r["ends_mid_verse"]:
@@ -1398,20 +1302,17 @@ def lookup_variants(conn: sqlite3.Connection, book: str, chapter: int, verse: in
     any single row. A reading from a verse where six words survive carries less than one from
     twenty.
     """
-    reference = _move(conn, book, chapter, verse or 1, from_scheme, "masoretic")
-    if reference is None:
+    places = _hebrew_places(conn, book, chapter, verse, verse, from_scheme)
+    if not places:
         return {"reference": f"{book} {chapter}", "readings": [],
                 "warning": "no Masoretic counterpart for this reference"}
-    sql = ("SELECT work_id, book, chapter, verse, lemma, extant_words FROM dss_variants "
-           "WHERE book=? AND chapter=?")
-    params: list = [reference[0], reference[1]]
-    if verse is not None:
-        sql += " AND verse=?"
-        params.append(reference[2])
-    sql += " ORDER BY verse, extant_words DESC, work_id, lemma"
-    rows = [dict(r) for r in conn.execute(sql, params)]
+    rows = [dict(r) for place in places for r in conn.execute(
+        "SELECT work_id, book, chapter, verse, lemma, extant_words FROM dss_variants "
+        "WHERE book=? AND chapter=? AND verse=? ORDER BY extant_words DESC, work_id, lemma", place)]
+    one_chapter = f"{book} {places[0][1]}" if places[0][1] == places[-1][1] else None
     return {
-        "reference": f"{reference[0]} {reference[1]}" + (f":{reference[2]}" if verse else ""),
+        "reference": versification.places_text(places) if verse else
+        one_chapter or _span_text(book, *places[0][1:], *places[-1][1:]),
         "scheme": "masoretic",
         "readings": rows,
         "scrolls": sorted({r["work_id"] for r in rows}),
@@ -1583,8 +1484,8 @@ def lookup_trace(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
     reading the Masoretic lacks is attached to it -- so a study can see at once whether the verse a
     New Testament writer quoted is textually disputed.
     """
-    scheme = _work_scheme(conn, _resolve_work_id(conn, translation))
-    english_ref = _move(conn, book, chapter, verse, scheme, "english") or (book, chapter, verse)
+    read_in = _resolve_work_id(conn, translation)
+    english_ref = _move(conn, book, chapter, verse, read_in, "english") or (book, chapter, verse)
     result: dict[str, object] = {
         "reference": f"{book} {chapter}:{verse}",
         "english": _verse_text(conn, ENGLISH_WORK, *english_ref),
@@ -1592,14 +1493,14 @@ def lookup_trace(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
         "leads": [],
     }
     for work in ("sblgnt", "morphhb-wlc"):
-        own = _move(conn, book, chapter, verse, scheme, _work_scheme(conn, work))
+        own = _move(conn, book, chapter, verse, read_in, work)
         original = _verse_text(conn, work, *own) if own else None
         if original:
             result["original"] = original
             result["original_work"] = work
             break
 
-    links = lookup_links(conn, book, chapter, verse, from_scheme=scheme)
+    links = lookup_links(conn, book, chapter, verse, from_scheme=read_in)
     order = ["quotation-greek", "inner-biblical", "allusion-lemma", "quotation-hebrew"]
     for kind in order:
         for direction, rows in (("quotes", links["links_from"].get(kind, [])),
@@ -1659,23 +1560,54 @@ def lookup_trace(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
 
 @takes_book
 def lookup_alignment(conn: sqlite3.Connection, book: str, chapter: int, verse: int,
-                      from_scheme: str = "english") -> dict[str, object]:
-    """One reference expressed in every versification scheme in the database, with the works that
-    use each. The check to run before comparing a Hebrew or Greek verse against an English one."""
-    refs = _aligned_refs(conn, book, chapter, verse, from_scheme)
+                     from_scheme: str = "english", translation: str | None = None) -> dict[str, object]:
+    """One reference as English, Hebrew, Greek and Latin number it, and the texts that differ from
+    their own tradition there. The check to run before comparing a verse across languages.
+
+    from_scheme is the tradition the reference was read in; translation names the text itself, which
+    is surer: `translation="DRC"` for a number out of the Douay-Rheims.
+    """
+    side = _resolve_work_id(conn, translation) if translation else from_scheme
+    ref = (book, chapter, verse)
+    english = versification.move(conn, *ref, side, "english").ref
+    covering = {r[0] for r in conn.execute("SELECT DISTINCT work_id FROM verses WHERE book=?", (book,))}
     schemes = {}
     for scheme in versification.SCHEMES:
-        works = [r["work_id"] for r in conn.execute(
-            "SELECT work_id FROM works WHERE versification=? ORDER BY work_id", (scheme,))]
-        if not works:
+        works = conn.execute("SELECT work_id, numbered_as FROM works WHERE versification=? ORDER BY work_id",
+                             (scheme,)).fetchall()
+        stands = versification.STANDS_FOR[scheme]
+        if not works or (stands and stands not in covering):
             continue
-        ref = refs.get(scheme)
-        schemes[scheme] = {
-            "reference": f"{ref[0]} {ref[1]}:{ref[2]}" if ref else None,
-            "work_count": len(works),
-            "example_works": works[:4],
-        }
-    return {"query": f"{book} {chapter}:{verse}", "from_scheme": from_scheme, "schemes": schemes}
+        moved = versification.move(conn, *ref, side, scheme)
+        entry = {"reference": versification.places_text(moved.places) if moved.places else None}
+        if not moved.places:
+            entry["note"] = _place_said(moved)
+        elif moved.places != (ref,):
+            entry["evidence"] = moved.evidence
+        entry["work_count"] = len(works)
+        entry["example_works"] = [r["work_id"] for r in works if r["work_id"] in covering][:4]
+        opens = stands and english and english[0] == "Ps" and english[2] == 1  # English titles have no number
+        titles = versification.title_of(conn, english[1], scheme) if opens else []
+        if titles and set(titles) - set(moved.places):
+            entry["title"] = versification.places_text(titles)
+        differ: dict[str, list] = {}
+        for r in works:
+            if r["numbered_as"] != stands and r["work_id"] in covering:
+                own = versification.move(conn, *ref, side, r["work_id"])
+                if _place_said(own) != _place_said(moved):
+                    differ.setdefault(_place_said(own), []).append(r["work_id"])
+        if differ:
+            entry["works_that_differ"] = differ
+        schemes[scheme] = entry
+    result = {"query": f"{book} {chapter}:{verse}", "from_scheme": from_scheme, "schemes": schemes}
+    if translation:
+        result.update(from_work=side, from_scheme=_work_scheme(conn, side))
+    asked = versification.STANDS_FOR.get(side, side)
+    if asked and asked in covering and not versification.has(conn, asked, ref):
+        result["warning"] = f"{asked} has no {book} {chapter}:{verse}; check the reference"
+    elif not asked and (problem := missing_reference(conn, *ref)):
+        result["warning"] = problem
+    return result
 
 
 def list_works(conn: sqlite3.Connection) -> list[dict]:
@@ -2025,8 +1957,7 @@ def cmd_quotations(conn: sqlite3.Connection, args: argparse.Namespace) -> int | 
 
 def cmd_parallel(conn: sqlite3.Connection, args: argparse.Namespace) -> int | None:
     r = lookup_parallel(conn, args.book, args.chapter, args.verse, target=args.target, source=args.source)
-    shift = f"  (verse offset {r['verse_offset']:+d})" if "verse_offset" in r else ""
-    print(f"{r['source']} ({r['source_work']})  ->  {r.get('target', '--')} ({r['target_work']}){shift}\n")
+    print(f"{r['source']} ({r['source_work']})  ->  {r['target']} ({r['target_work']})\n")
     if r.get("text"):
         print(f"  {r['text']}")
     if r.get("warning"):
@@ -2035,11 +1966,18 @@ def cmd_parallel(conn: sqlite3.Connection, args: argparse.Namespace) -> int | No
 
 
 def cmd_align(conn: sqlite3.Connection, args: argparse.Namespace) -> int | None:
-    result = lookup_alignment(conn, args.book, args.chapter, args.verse, args.from_scheme)
-    print(f"{result['query']} (given as {result['from_scheme']})\n")
+    result = lookup_alignment(conn, args.book, args.chapter, args.verse, args.from_scheme, args.translation)
+    print(f"{result['query']} (as numbered in {result.get('from_work') or result['from_scheme']})\n")
     for scheme, info in result["schemes"].items():
-        ref = info["reference"] or "-- no counterpart --"
-        print(f"  {scheme:<10} {ref:<16} {info['work_count']} works, e.g. {', '.join(info['example_works'])}")
+        ref = info["reference"] or f"({info['note']})"
+        print(f"  {scheme:<10} {ref:<22} {info['work_count']} works, e.g. {', '.join(info['example_works'])}")
+        if info.get("title"):
+            print(f"  {'':<10} title: {info['title']}")
+        for place, works in info.get("works_that_differ", {}).items():
+            print(f"  {'':<10} {place}: {', '.join(works)}")
+    if result.get("warning"):
+        print(f"  warning: {result['warning']}")
+        return EXIT_NOTHING
 
 
 def cmd_crossref(conn: sqlite3.Connection, args: argparse.Namespace) -> int | None:
@@ -2225,6 +2163,7 @@ def main() -> int:
     p_align.add_argument("verse", type=int)
     p_align.add_argument("--from-scheme", default="english", choices=versification.SCHEMES,
                          help="scheme the reference is given in (default: english)")
+    p_align.add_argument("--translation", help="the text your reference came from, e.g. DRC or WLC")
     p_align.set_defaults(func=cmd_align)
 
     p_works = sub.add_parser("works", help="List every ingested source and its license tier")

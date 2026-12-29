@@ -113,9 +113,10 @@ mcp = Server(
         "- The ESV, NIV, NKJV and CSB exist ONLY in study-notes.db. Use study_verse, and verify a "
         "quotation against it rather than from memory.\n"
         "- A reference is not a universal address. Hebrew Joel 3:1 is English Joel 2:28; LXX "
-        "Psalm 22 is English Psalm 23. Reading one scheme's text under another's reference raises "
-        "no error. passage_brief reports this for you; otherwise use bible_align or "
-        "bible_parallel.\n"
+        "Psalm 22 is English Psalm 23; the Douay-Rheims is an English text with Latin numbers. "
+        "Reading one text under another's reference raises no error. passage_brief reports "
+        "this for you; otherwise bible_align gives a verse's number everywhere and bible_parallel "
+        "reads it in another work.\n"
         "- An empty answer carries a `note` or `warning`. A mistyped book, translation or verse is "
         "an error, so an empty answer means nothing is recorded there; the Septuagint spans "
         "ebible-grcbrent and swete-lxx, and the warning names the work that has the book.\n"
@@ -276,14 +277,14 @@ def bible_crossref(book: str, chapter: int, verse: int | None = None, verse_end:
 
 @mcp.tool()
 def bible_parallel(book: str, chapter: int, verse: int, target: str, source: str | None = None) -> dict:
-    """The same verse in another work, aligned by chapter AND verse.
+    """The same verse in another work, at whatever number that work gives it.
 
-    Use this rather than assuming a reference carries across, especially in the Psalms. The chapter
-    shift is a scheme property (English Psalm 40 is LXX Psalm 39); the verse shift is not -- Hebrew
-    and Greek count a psalm's superscription as verse 1 and most English editions don't, and which
-    a given edition does varies by edition, so it is measured between the two works you name.
-    English Psalm 40:6 is LXX Psalm 39:7, the verse Hebrews 10:5 quotes; without the verse step it
-    resolves to 39:6 and returns the wrong text. `source` defaults to the reading translation (the BSB).
+    Use this rather than assuming a reference carries across. English Psalm 22:18 is Hebrew 22:19 and
+    Greek 21:19; the Greek Jeremiah and the tabernacle chapters are in another order; the
+    Douay-Rheims numbers as the Latin does. `source` is the work your reference came from (the
+    BSB if you name none), `target` the one to read. A verse the target divides comes back whole, with its
+    `parts`; one it lacks says so in `target` and `warning`. `evidence` is what the match rests on:
+    'step+wording' is the surest, 'sequence' (only the run of the passage) the least.
     """
     return _lookup("bible_parallel", locals())
 
@@ -580,15 +581,20 @@ def bible_lists(list_id: str | None = None, book: str | None = None, chapter: in
 
 
 @mcp.tool()
-def bible_align(book: str, chapter: int, verse: int, from_scheme: str = "english") -> dict:
-    """One reference as each versification scheme numbers it, with the works using each scheme.
+def bible_align(book: str, chapter: int, verse: int, from_scheme: str = "english",
+                translation: str | None = None) -> dict:
+    """What a verse is numbered in English, Hebrew, Greek and Latin Bibles, and which works differ.
 
-    Run this before comparing a Hebrew or Greek verse against an English one. (book, chapter,
-    verse) is not a universal address: Hebrew and LXX Joel 3:1 is English Joel 2:28 (the verse
-    Acts 2 quotes), Hebrew Malachi 3:19 is English Malachi 4:1, and the LXX renumbers nearly the
-    whole psalter, so English Psalm 23 is LXX Psalm 22. A null reference for a scheme means that
-    scheme has no counterpart for the verse at all. from_scheme is the scheme YOUR reference is
-    in -- 'english' unless you are reading a number off a Hebrew or Septuagint text.
+    Run this before comparing a verse across languages or editions. (book, chapter, verse) is not a
+    universal address: Hebrew and Greek Joel 3:1 is English Joel 2:28 (the verse Acts 2 quotes), and
+    English Psalm 23 is Psalm 22 in the Greek and Latin. Say where your number came from, either way:
+    `translation` names the text ('DRC', 'WLC', 'KJV'), which is surest; `from_scheme` names a tradition
+    ('english', 'masoretic', 'lxx' or 'latin').
+
+    `reference` can hold several verses ("Num 25:19 + 26:1"). When it is null, `note` says why: no
+    counterpart, a psalm's title, or an addition such as the Song of the Three (PrAzar). `title` is where
+    that tradition numbers the psalm's title. `works_that_differ` lists the editions that depart from
+    their own tradition here: the SBLGNT's 2 Corinthians 13:13 is English 13:14.
     """
     return _lookup("bible_align", locals())
 

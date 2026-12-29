@@ -51,7 +51,7 @@ PARTIAL_COVERAGE = {
     # Hebrew/Masoretic OT texts -- no NT by design
     "morphhb-wlc": OT_BOOKS,
     "scrollmapper-WLC": OT_BOOKS,
-    "scrollmapper-JPS": OT_BOOKS,
+    "ebible-engjps": OT_BOOKS,
     "scrollmapper-MapM": OT_BOOKS,
     # Samaritan Pentateuch -- Torah only by design
     "scrollmapper-SP": {"Gen", "Exod", "Lev", "Num", "Deut"},

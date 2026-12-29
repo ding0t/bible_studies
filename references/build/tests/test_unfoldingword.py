@@ -171,14 +171,12 @@ def test_psalm_superscriptions_are_ingested_as_verse_zero(conn):
     assert letters(uhb) == letters(wlc)
 
 
-def test_versification_map_beats_the_scheme_map(conn):
-    r"""UHB records its Hebrew verse number in \va. That is stated evidence where
-    versification.align() is an inference from verse counts, and the two disagree exactly where the
-    inference breaks: at a chapter boundary. These two are the reference cases -- align() returns
-    both references unchanged, which is wrong in both."""
+def test_versification_map_gives_the_chapter_uhb_leaves_out(conn):
+    r"""\va often gives a bare verse number even where the chapter changes too, so the chapter is found
+    in the WLC's text."""
     for book, chapter, verse, want_chapter, want_verse in [
-        ("Jonah", 1, 17, 2, 1),      # align() leaves this at Jonah 1:17
-        ("Job", 41, 2, 40, 26),      # align() leaves this at Job 41:2
+        ("Jonah", 1, 17, 2, 1),
+        ("Job", 41, 2, 40, 26),
         ("Gen", 31, 55, 32, 1),      # \va states the chapter outright here
     ]:
         row = conn.execute(

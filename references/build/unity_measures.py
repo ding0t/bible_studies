@@ -37,7 +37,7 @@ from pathlib import Path
 import numpy as np
 
 from bible_refs import resolve_book
-from versification import align
+import versification
 
 ROOT = Path(__file__).resolve().parents[2]
 DB = Path(__file__).resolve().parent / "out" / "bible-text.db"
@@ -398,8 +398,8 @@ def measure_prophecy(conn, books) -> dict:
 
     def attested(ref):
         b, c, v = ref
-        m = align(b, c, v, "english", "masoretic")
-        return qumran.get(tuple(m), set()) if m else set()
+        places = versification.move(conn, b, c, v, "english", "masoretic").places
+        return set().union(*(qumran.get(p, set()) for p in places))
 
     def formula(nt):
         b, c, v = nt

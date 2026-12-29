@@ -1,25 +1,32 @@
-"""Cross-scheme reference alignment.
+"""Moving a reference between numberings.
 
 (book, chapter, verse) means different things in different works, and getting it wrong is silent:
-before versification.py existed, lookup_verse('Joel', 3, 1, 'WEB') returned the English text of
-Joel 3:1 with the Hebrew morphology of Joel 3:1 attached -- and Hebrew Joel 3:1 is English Joel
-2:28, the verse Acts 2 quotes. Two different verses, presented as one, with no warning.
+lookup_verse('Joel', 3, 1, 'WEB') once returned the English of Joel 3:1 with the Hebrew of Hebrew
+Joel 3:1 attached, which is English 2:28, the verse Acts 2 quotes.
 
-The rules in versification.py were each derived from this database rather than from a reference
-table, so these tests check them back against it.
+The named cases were each read in both languages. The last section compares the wording of whole
+Bibles, so a rebuild that puts verses in the wrong place fails here.
 """
-import sqlite3
+import collections
+import os
+import re
+import subprocess
+import sys
 import unicodedata
+import zipfile
 from pathlib import Path
 
 import pytest
 
+import lookup
 import query
+import source_files
+import verse_numbering
 import versification
-from versification import align
+from book_map import MACULA_USFM_TO_OSIS
 
 DB_PATH = Path(__file__).parent.parent / "out" / "bible-text.db"
-WLC, WEB, LXX = "morphhb-wlc", "ebible-eng-web", "ebible-grcbrent"
+WLC, LXX = "morphhb-wlc", "ebible-grcbrent"
 
 
 @pytest.fixture(scope="module")
@@ -31,359 +38,176 @@ def conn():
     connection.close()
 
 
-def chapter_lengths(conn, work_id, book):
-    return dict(conn.execute(
-        "SELECT chapter, COUNT(*) FROM verses WHERE work_id=? AND book=? GROUP BY chapter",
-        (work_id, book),
-    ).fetchall())
+def ref(text):
+    book, numbers = text.split()
+    return (book, *map(int, numbers.split(":")))
 
 
-def test_every_work_declares_a_scheme(conn):
-    bad = conn.execute(
-        "SELECT work_id FROM works WHERE versification IS NULL OR versification NOT IN (?,?,?)",
-        versification.SCHEMES,
-    ).fetchall()
-    assert not [r["work_id"] for r in bad]
+def moved(conn, text, from_, to):
+    places = versification.move(conn, *ref(text), from_, to).places
+    return versification.places_text(places) if places else None
 
 
-@pytest.mark.parametrize("book,chapter,verse,scheme_a,scheme_b,expected", [
-    # the English tradition is the outlier in Joel and Malachi -- the LXX keeps the Hebrew division
-    ("Joel", 3, 1, "masoretic", "english", ("Joel", 2, 28)),
-    ("Joel", 4, 1, "masoretic", "english", ("Joel", 3, 1)),
-    ("Joel", 3, 1, "lxx", "english", ("Joel", 2, 28)),
-    ("Joel", 3, 1, "masoretic", "lxx", ("Joel", 3, 1)),
-    ("Mal", 3, 19, "masoretic", "english", ("Mal", 4, 1)),
-    ("Mal", 3, 19, "lxx", "english", ("Mal", 4, 1)),
-    # Hosea is the same shape, and hid behind superscription_offset()'s two-verse window until a
-    # derived link resolved Romans 9:26's source to English Hosea 2:-1
-    ("Hos", 2, 1, "masoretic", "english", ("Hos", 1, 10)),   # the verse Rom 9:26 quotes
-    ("Hos", 2, 1, "lxx", "english", ("Hos", 1, 10)),
-    ("Hos", 2, 2, "masoretic", "english", ("Hos", 1, 11)),
-    ("Hos", 2, 3, "masoretic", "english", ("Hos", 2, 1)),
-    ("Hos", 2, 25, "masoretic", "english", ("Hos", 2, 23)),
-    ("Hos", 1, 9, "masoretic", "english", ("Hos", 1, 9)),    # before the split, unchanged
-    ("Hos", 2, 1, "masoretic", "lxx", ("Hos", 2, 1)),        # both keep the Hebrew division
-    # Daniel: here it is the Masoretic that is the outlier; english and lxx agree
-    ("Dan", 3, 31, "masoretic", "english", ("Dan", 4, 1)),
-    ("Dan", 4, 1, "masoretic", "english", ("Dan", 4, 4)),
-    # Psalms: the lxx renumbers nearly the whole psalter
-    ("Ps", 23, 1, "english", "lxx", ("Ps", 22, 1)),
-    ("Ps", 9, 22, "lxx", "english", ("Ps", 10, 1)),
-    ("Ps", 113, 9, "lxx", "english", ("Ps", 115, 1)),
-    ("Ps", 147, 1, "lxx", "english", ("Ps", 147, 12)),
-    ("Ps", 150, 1, "lxx", "english", ("Ps", 150, 1)),
-    ("Gen", 1, 1, "lxx", "masoretic", ("Gen", 1, 1)),
-])
-def test_known_alignments(book, chapter, verse, scheme_a, scheme_b, expected):
-    assert align(book, chapter, verse, scheme_a, scheme_b) == expected
+def text_of(conn, work, text):
+    row = conn.execute("SELECT text FROM verses WHERE work_id=? AND book=? AND chapter=? AND verse=?", (work, *ref(text)))
+    return row.fetchone()[0]
 
 
-@pytest.mark.parametrize("book,chapter,verse,scheme", [
-    ("Ps", 151, 1, "lxx"),      # supernumerary psalm
-    ("Prov", 24, 40, "lxx"),    # the Agur material relocated into LXX Proverbs 24's tail
-    ("Jer", 30, 1, "lxx"),      # oracles reordered within the chapter
-])
-def test_passages_with_no_english_counterpart(book, chapter, verse, scheme):
-    assert align(book, chapter, verse, scheme, "english") is None
+# --- named cases: (Hebrew or Greek or Latin, English) --------------------------------------------
+
+HEBREW = [
+    ("Joel 3:1", "Joel 2:28"), ("Joel 4:1", "Joel 3:1"), ("Mal 3:19", "Mal 4:1"), ("Hos 2:1", "Hos 1:10"),
+    ("Hos 2:25", "Hos 2:23"), ("Hos 1:9", "Hos 1:9"), ("Dan 3:31", "Dan 4:1"), ("Dan 4:1", "Dan 4:4"),
+    ("Dan 6:1", "Dan 5:31"), ("Dan 6:29", "Dan 6:28"), ("Num 17:23", "Num 17:8"), ("Num 17:1", "Num 16:36"),
+    ("2Kgs 12:1", "2Kgs 11:21"), ("Jonah 2:1", "Jonah 1:17"), ("Job 40:26", "Job 41:2"), ("Ps 22:19", "Ps 22:18"),
+    ("Exod 7:25", "Exod 7:25"), ("Num 16:35", "Num 16:35"), ("Gen 1:1", "Gen 1:1"),
+]
+GREEK = [
+    ("Joel 3:1", "Joel 2:28"), ("Mal 3:19", "Mal 4:1"), ("Hos 2:1", "Hos 1:10"), ("Dan 6:1", "Dan 5:31"),
+    ("Num 17:23", "Num 17:8"), ("Ps 22:1", "Ps 23:1"), ("Ps 9:22", "Ps 10:1"), ("Ps 113:9", "Ps 115:1"),
+    ("Ps 147:1", "Ps 147:12"), ("Ps 50:3", "Ps 51:1"), ("Ps 150:1", "Ps 150:1"), ("Prov 24:12", "Prov 24:12"),
+    ("Prov 31:10", "Prov 31:10"),
+    # the books the Greek sets in another order
+    ("1Kgs 21:1", "1Kgs 20:1"), ("1Kgs 20:1", "1Kgs 21:1"),                              # Ben-hadad; Naboth
+    ("Mal 3:22", "Mal 4:5"), ("Mal 3:23", "Mal 4:6"), ("Mal 3:24", "Mal 4:4"),           # Elijah; the law of Moses
+    ("Jer 26:2", "Jer 46:2"), ("Jer 27:1", "Jer 50:1"), ("Jer 28:1", "Jer 51:1"), ("Jer 29:1", "Jer 47:1"),
+    ("Jer 31:1", "Jer 48:1"), ("Jer 25:14", "Jer 49:34"), ("Jer 25:19", "Jer 49:39"), ("Jer 32:15", "Jer 25:15"),
+    ("Jer 38:35", "Jer 31:37"), ("Jer 38:36", "Jer 31:35"), ("Jer 38:37", "Jer 31:36"),
+    ("Jer 38:31", "Jer 31:31"), ("Jer 38:34", "Jer 31:34"), ("Jer 51:30", "Jer 44:30"), ("Jer 51:31", "Jer 45:1"),
+    # no rule covered these before 2026-12-29: each either had no answer or the wrong verse
+    ("Jer 30:1", "Jer 49:7"), ("Jer 30:17", "Jer 49:1"), ("Jer 30:23", "Jer 49:28"),     # Edom; Ammon; Kedar
+    ("Jer 30:29", "Jer 49:23"),                                                          # Damascus
+    ("Num 1:24", "Num 1:26"), ("Num 1:36", "Num 1:24"), ("Num 1:37", "Num 1:25"),                 # Judah; Gad
+    ("Ps 129:4", "Ps 130:4"), ("Ps 86:7", "Ps 87:7"), ("Ezek 21:18", "Ezek 21:13"), ("Ezek 7:10", "Ezek 7:10"),
+    ("Prov 24:35", "Prov 30:15"), ("Prov 24:54", "Prov 31:1"),                           # the leech; Lemuel
+    ("Dan 3:91", "Dan 3:24"), ("Dan 3:97", "Dan 3:30"),                                  # after the Song of the Three
+    ("Exod 20:13", "Exod 20:14"), ("Exod 20:14", "Exod 20:15"), ("Exod 20:15", "Exod 20:13"),
+    ("Num 26:15", "Num 26:19"), ("Lev 8:20", "Lev 8:21"), ("1Kgs 7:38", "1Kgs 7:1"), ("1Kgs 5:15", "1Kgs 5:1"),
+    ("Exod 38:1", "Exod 37:1"), ("Exod 37:2", "Exod 36:9"), ("Exod 36:9", "Exod 39:2"),
+]
 
 
-@pytest.mark.parametrize("book,chapter,verse", [
-    ("Joel", 3, 1), ("Joel", 4, 21), ("Mal", 3, 24), ("Dan", 4, 34), ("Gen", 1, 1),
-])
-def test_alignment_round_trips(book, chapter, verse):
-    english = align(book, chapter, verse, "masoretic", "english")
-    assert align(*english, "english", "masoretic") == (book, chapter, verse)
+@pytest.mark.parametrize("scheme,theirs,english", [
+    *(("masoretic", *case) for case in HEBREW), *(("lxx", *case) for case in GREEK),
+    ("latin", "Ps 22:1", "Ps 23:1"), ("latin", "Ps 50:3", "Ps 51:1")])
+def test_a_verse_moves_to_english_and_back(conn, scheme, theirs, english):
+    assert moved(conn, theirs, scheme, "english") == english
+    assert versification.move(conn, *ref(english), "english", scheme).ref == ref(theirs)
 
 
-@pytest.mark.parametrize("book,scheme,work_id", [
-    ("Joel", "masoretic", WLC), ("Joel", "lxx", LXX), ("Mal", "masoretic", WLC), ("Mal", "lxx", LXX),
-    ("Jer", "lxx", LXX), ("Dan", "masoretic", WLC),
-    # Psalms is deliberately absent: its chapter mapping is right, but the superscription counted
-    # as verse 1 in Hebrew and Greek is not modelled, so a verse can legitimately overrun the
-    # English chapter by one or two. That limitation gets its own test below.
-])
-def test_rules_agree_with_what_the_works_actually_contain(conn, book, scheme, work_id):
-    """A rule that maps into an English chapter which is too short to hold the verse is wrong.
-    This catches a mis-typed delta, which the hand-written cases above cannot."""
-    english = chapter_lengths(conn, WEB, book)
-    for chapter, length in chapter_lengths(conn, work_id, book).items():
-        for verse in (1, length):
-            mapped = align(book, chapter, verse, scheme, "english")
-            if mapped is None:
-                continue
-            _, e_chapter, e_verse = mapped
-            assert e_chapter in english, f"{book} {chapter}:{verse} -> missing English chapter {e_chapter}"
-            assert 1 <= e_verse <= english[e_chapter], (
-                f"{book} {chapter}:{verse} -> {e_chapter}:{e_verse}, but English {book} "
-                f"{e_chapter} has {english[e_chapter]} verses")
+@pytest.mark.parametrize("scheme,english,theirs", [
+    ("masoretic", "Num 26:1", "Num 25:19 + 26:1"), ("masoretic", "1Kgs 22:43", "1Kgs 22:43 + 22:44"),
+    ("scrollmapper-DRC", "Rev 13:1", "Rev 12:18 + 13:1"), ("sblgnt", "3John 1:14", "3John 1:14 + 1:15")])
+def test_every_part_of_a_divided_verse_is_given(conn, scheme, english, theirs):
+    assert moved(conn, english, "english", scheme) == theirs
 
 
-def test_lookup_verse_attaches_morphology_from_the_aligned_reference(conn):
-    """The original bug, pinned. English Joel 3:1 must not carry Hebrew Joel 3:1's morphology."""
-    english = query.lookup_verse(conn, "Joel", 3, 1, "WEB")
-    assert english["versification"] == "english"
-    assert english["aligned_references"]["masoretic"] == "Joel 4:1"
-    glosses = " ".join(str(m["gloss"]) for m in english["morphology"])
-    assert "pour.out" not in glosses, "picked up Hebrew Joel 3:1, which is English Joel 2:28"
-
-    # and the verse that genuinely is the Hebrew's Joel 3:1
-    acts_quote = query.lookup_verse(conn, "Joel", 2, 28, "WEB")
-    assert "pour.out" in " ".join(str(m["gloss"]) for m in acts_quote["morphology"])
+@pytest.mark.parametrize("kept", ["Jer 2:2", "Jer 7:2", "1Sam 23:13", "Ezek 40:31"])
+def test_a_verse_does_not_slide_into_the_gap_of_one_the_greek_lacks(conn, kept):
+    assert versification.move(conn, *ref(kept), "lxx", "english").places[0] == ref(kept)
 
 
-def test_lookup_verse_reports_no_alignment_when_none_is_needed(conn):
+def test_two_english_verses_may_be_one_elsewhere(conn):
+    assert moved(conn, "Isa 63:19", "masoretic", "english") == "Isa 63:19 + 64:1"
+    assert moved(conn, "Isa 64:1", "english", "masoretic") == "Isa 63:19"
+    assert moved(conn, "Ps 13:6", "masoretic", "english") == "Ps 13:5 + 13:6"
+
+
+@pytest.mark.parametrize("english,to", [
+    ("Prov 30:1", "lxx"), ("1Sam 17:31", "lxx"), ("Jer 33:14", "lxx"), ("Acts 8:37", "berean-bsb"), ("Acts 8:37", "sblgnt")])
+def test_a_verse_the_text_lacks_has_no_place_in_it(conn, english, to):
+    assert versification.move(conn, *ref(english), "english", to).places == ()
+
+
+@pytest.mark.parametrize("greek,english", [
+    ("Exod 38:18", "Exod 36:34 + 36:36"), ("Exod 39:10", "Exod 38:30"), ("Exod 39:11", "Exod 39:32"),
+    ("Exod 39:13", "Exod 39:1"), ("Exod 39:16", "Exod 39:37 + 39:38"), ("Exod 39:19", "Exod 39:41"),
+    ("Exod 39:21", "Exod 39:34 + 39:40"), ("Exod 39:12", None)])  # the gold left over is only in the Greek
+def test_the_greek_tabernacle_chapters_as_read(conn, greek, english):
+    assert moved(conn, greek, "lxx", "english") == english
+
+
+@pytest.mark.parametrize("scheme,first,psalm", [
+    ("masoretic", "Ps 54:1", 54), ("lxx", "Ps 53:1", 54), ("lxx", "Ps 20:1", 21), ("latin", "Ps 20:1", 21)])
+def test_a_title_belongs_to_the_psalm_it_heads(conn, scheme, first, psalm):
+    """Psalms 54 and 55, and many of David's, open with the same words."""
+    assert versification.move(conn, *ref(first), scheme, "english").title == f"Ps {psalm}"
+
+
+def test_a_psalm_title_is_said_to_be_one(conn):
+    first = versification.move(conn, "Ps", 51, 1, "masoretic", "english")
+    assert first.places == () and first.title == "Ps 51"
+    assert moved(conn, "Ps 51:2", "masoretic", "lxx") == "Ps 50:2"
+    assert query.lookup_alignment(conn, "Ps", 51, 1)["schemes"]["masoretic"]["title"] == "Ps 51:1 + 51:2"
+
+
+def test_the_latin_additions_to_esther_are_not_taken_for_esther(conn):
+    assert versification.move(conn, "Esth", 15, 1, "scrollmapper-DRC", "english").places == ()
+    assert moved(conn, "Esth 9:1", "scrollmapper-DRC", "english") == "Esth 9:1"
+
+
+def test_the_song_of_the_three_is_named_as_an_addition(conn):
+    song = versification.move(conn, "Dan", 3, 52, "lxx", "english")
+    assert song.places == () and song.outside[0] == "PrAzar"
+    assert versification.move(conn, "Dan", 3, 52, "lxx", "masoretic").places == ()
+
+
+@pytest.mark.parametrize("work,theirs,english", [
+    ("scrollmapper-DRC", "Ps 23:1", "Ps 24:1"), ("ebible-engjps", "Dan 4:4", "Dan 4:4"),
+    ("ebible-eng-web", "Rom 14:24", "Rom 16:25"), ("ebible-eng-web", "Matt 23:13", "Matt 23:14"),
+    ("berean-msb", "Matt 23:14", "Matt 23:13"), ("scrollmapper-KJV", "Phil 1:16", "Phil 1:17"),
+    ("scrollmapper-KJV", "Phil 1:17", "Phil 1:16"),
+    ("scrollmapper-YLT", "Phil 1:16", "Phil 1:17"), ("scrollmapper-ASV", "Phil 1:16", "Phil 1:16"),
+    ("scrollmapper-DRC", "Matt 5:4", "Matt 5:5"), ("sblgnt", "2Cor 13:13", "2Cor 13:14"),
+    ("macula-greek-sblgnt", "2Cor 13:13", "2Cor 13:14"), ("lxx-lemmas", "JoshB 1:1", "Josh 1:1")])
+def test_a_work_is_read_by_its_own_numbers(conn, work, theirs, english):
+    assert moved(conn, theirs, work, "english") == english
+
+
+def test_every_work_is_placed_in_a_tradition(conn):
+    schemes = dict(conn.execute("SELECT work_id, versification FROM works").fetchall())
+    assert set(schemes.values()) == set(versification.SCHEMES)
+    assert schemes["ebible-engjps"] == "english" and schemes["scrollmapper-DRC"] == "latin"
+    assert schemes["lxx-lemmas"] == "lxx" and schemes["scrollmapper-HebModern"] == "english"
+    lost = conn.execute("SELECT work_id FROM works WHERE numbered_as IS NOT NULL AND numbered_as NOT IN "
+                        "(SELECT work_id FROM verse_map)").fetchall()
+    assert not lost
+
+
+def test_an_unknown_numbering_is_refused(conn):
+    with pytest.raises(ValueError, match="vulgata"):
+        versification.move(conn, "Ps", 23, 1, "vulgata", "english")
+
+
+# --- the lookups ---------------------------------------------------------------------------------
+
+def test_verse_lookup_attaches_the_words_of_the_same_verse(conn):
+    joel = query.lookup_verse(conn, "Joel", 3, 1, "WEB")
+    assert joel["aligned_references"] == {"masoretic": "Joel 4:1", "lxx": "Joel 4:1"}
+    assert "pour.out" not in " ".join(str(m["gloss"]) for m in joel["morphology"])
+    assert "pour.out" in " ".join(str(m["gloss"]) for m in query.lookup_verse(conn, "Joel", 2, 28, "WEB")["morphology"])
+
+    psalm = query.lookup_verse(conn, "Ps", 22, 18, "BSB")
+    assert [m["strongs_id"] for m in psalm["morphology"] if m["work_id"] == WLC][0].startswith("2505")  # "divide"
+    almonds = query.lookup_verse(conn, "Num", 17, 8, "WEB")["morphology"]
+    assert "8247" in {m["strongs_id"] for m in almonds if m["work_id"] == "macula-hebrew-wlc"}
+    assert {"καρυον", "κάρυον"} & {m["lemma"] for m in almonds if m["work_id"] == "lxx-lemmas"}
+    # the Greek New Testament is numbered by its own edition too
+    grace = query.lookup_verse(conn, "2Cor", 13, 14, "BSB")["morphology"]
+    assert "χάρις" in {m["lemma"] for m in grace if m["work_id"] == "macula-greek-sblgnt"}
     assert "aligned_references" not in query.lookup_verse(conn, "Gen", 1, 1, "WEB")
 
 
-def test_crossref_lookup_aligns_the_query_reference(conn):
-    """The cross-reference data is numbered in the english scheme. Hebrew Joel 3:1 is the verse
-    Peter quotes at Pentecost, so aligned it must reach Acts 2; taken at face value it returns the
-    links for english Joel 3:1, a different verse entirely."""
+def test_a_lookup_missing_a_verse_says_where_it_is(conn):
+    warning = query.lookup_verse(conn, "Joel", 4, 1, "WEB")["warning"]
+    assert "check the reference" in warning or "no" in warning
+    assert query.lookup_verse(conn, "Acts", 8, 37, "BSB")["text"] is None
+
+
+def test_crossrefs_are_found_from_a_hebrew_number(conn):
     aligned = query.lookup_crossref(conn, "Joel", 3, 1, from_scheme="masoretic", limit=5)
     assert any(r["reference"].startswith("Acts 2:") for r in aligned["links_from"])
-
-    unaligned = query.lookup_crossref(conn, "Joel", 3, 1, limit=5)
-    assert not any(r["reference"].startswith("Acts") for r in unaligned["links_from"])
-
-
-def test_crossref_returns_nothing_for_a_verse_the_english_scheme_lacks(conn):
     assert query.lookup_crossref(conn, "Ps", 151, 1, from_scheme="lxx")["links_from"] == []
-
-
-@pytest.mark.parametrize("chapter,verse", [
-    (3, 11), (11, 31), (24, 12), (24, 34), (25, 21), (29, 1), (31, 10),
-])
-def test_lxx_proverbs_keeps_the_hebrew_numbering(chapter, verse):
-    """Brenton preserves the Hebrew verse numbers and omits what the LXX lacks -- chapter 20 runs
-    to verse 30 with 14-22 absent, chapter 31 opens at verse 10 -- so a shorter chapter here is
-    not a renumbered one. Six NT quotations confirm it independently."""
-    assert align("Prov", chapter, verse, "lxx", "english") == ("Prov", chapter, verse)
-
-
-def test_lxx_proverbs_relocated_agur_material_is_unmapped():
-    """Chapter 24 runs to verse 62, its tail carrying what English prints as chapter 30."""
-    assert align("Prov", 24, 35, "lxx", "english") is None
-    assert align("Prov", 24, 62, "lxx", "english") is None
-
-
-def test_english_proverbs_thirty_has_no_lxx_counterpart():
-    """There is no LXX Proverbs 30 at all. Without an explicit absence the reverse lookup would
-    fall through and hand back a reference to a chapter that does not exist."""
-    assert align("Prov", 30, 1, "english", "lxx") is None
-    assert align("Prov", 31, 10, "english", "lxx") == ("Prov", 31, 10)
-
-
-@pytest.mark.parametrize("lxx_chapter,verse,english_chapter", [
-    (38, 32, 31), (38, 33, 31), (38, 34, 31),   # Hebrews 8:9-11 anchor this block
-    (1, 1, 1), (24, 1, 24),                      # the unshifted opening block
-    (33, 1, 26), (51, 1, 44),                    # the -7 block's edges
-])
-def test_lxx_jeremiah_mapped_blocks(lxx_chapter, verse, english_chapter):
-    assert align("Jer", lxx_chapter, verse, "lxx", "english") == ("Jer", english_chapter, verse)
-
-
-def test_lxx_psalms_chapter_mapping_is_right_but_verse_level_is_not_modelled(conn):
-    """The documented limit: chapters map, verses may not. Hebrew and Greek count a psalm's
-    superscription as verse 1 and most English editions do not, and that is a per-digitisation
-    choice rather than a scheme property, so it is not encoded. Callers comparing psalm verse
-    numbers across schemes have to check."""
-    lxx = chapter_lengths(conn, LXX, "Ps")
-    english = chapter_lengths(conn, WEB, "Ps")
-    overruns = [n for n in range(1, 151)
-                if (m := align("Ps", n, lxx.get(n, 1), "lxx", "english"))
-                and m[2] > english.get(m[1], 0)]
-    assert overruns, "expected the superscription offset to still be visible"
-    assert all(lxx[n] - english[align("Ps", n, 1, "lxx", "english")[1]] <= 2 for n in overruns)
-
-
-def test_hebrews_new_covenant_quotation_resolves(conn):
-    """The concrete payoff: Hebrews 8 quotes the new covenant passage, which the LXX numbers as
-    Jeremiah 38 and every English Bible as Jeremiah 31."""
-    _, chapter, verse = align("Jer", 38, 31, "lxx", "english")
-    text = conn.execute(
-        "SELECT text FROM verses WHERE work_id='ebible-eng-web' AND book='Jer' AND chapter=? AND verse=?",
-        (chapter, verse)).fetchone()[0]
-    assert "new covenant" in text.lower()
-
-
-# LXX Jeremiah's relocated oracles, each chapter identified by the nation it is against -- Greek
-# and English proper nouns agreeing, then verse deltas confirmed by verse-by-verse name matching.
-@pytest.mark.parametrize("lxx_chapter,english_chapter,nation", [
-    (26, 46, "Egypt"), (27, 50, "Babylon"), (28, 51, "Babylon"),
-    (29, 47, "the Philistines"), (31, 48, "Moab"),
-])
-def test_lxx_jeremiah_oracle_chapters(lxx_chapter, english_chapter, nation):
-    assert align("Jer", lxx_chapter, 1, "lxx", "english") == ("Jer", english_chapter, 1)
-
-
-@pytest.mark.parametrize("lxx_ref,english_ref", [
-    ((25, 1), (25, 1)), ((25, 14), (49, 34)), ((25, 19), (49, 39)),   # the Elam oracle
-    ((32, 15), (25, 15)), ((32, 38), (25, 38)),                        # the cup of wrath
-    ((52, 1), (52, 1)),
-])
-def test_lxx_jeremiah_split_chapters(lxx_ref, english_ref):
-    assert align("Jer", *lxx_ref, "lxx", "english") == ("Jer", *english_ref)
-
-
-@pytest.mark.parametrize("chapter,verse", [(30, 1), (30, 20), (25, 20)])
-def test_lxx_jeremiah_genuinely_unmappable_parts(chapter, verse):
-    """Chapter 30's sub-oracles are reordered inside the chapter, so no delta holds; 25:20 is a
-    displaced Elam superscription whose English slot 49:34 is already occupied."""
-    assert align("Jer", chapter, verse, "lxx", "english") is None
-
-
-def test_lxx_jeremiah_content_matches_where_mapped(conn):
-    """Spot-check that a mapped reference actually lands on the same text in both works, using a
-    proper noun that survives translation."""
-    for lxx_ch, lxx_v, name_gk, name_en in [(26, 2, "αιγυπτ", "Egypt"), (31, 1, "μωαβ", "Moab")]:
-        greek = conn.execute(
-            "SELECT text FROM verses WHERE work_id=? AND book='Jer' AND chapter=? AND verse=?",
-            (LXX, lxx_ch, lxx_v)).fetchone()[0]
-        _, e_ch, e_v = align("Jer", lxx_ch, lxx_v, "lxx", "english")
-        english = conn.execute(
-            "SELECT text FROM verses WHERE work_id=? AND book='Jer' AND chapter=? AND verse=?",
-            (WEB, e_ch, e_v)).fetchone()[0]
-        flat = "".join(ch for ch in unicodedata.normalize("NFD", greek)
-                       if not unicodedata.combining(ch)).lower()
-        assert name_gk in flat and name_en in english
-
-
-@pytest.mark.parametrize("mt_ref,english_ref", [
-    ((6, 1), (5, 31)),      # "Darius the Mede received the kingdom" closes English chapter 5
-    ((6, 2), (6, 1)), ((6, 29), (6, 28)),
-])
-def test_masoretic_daniel_five_six_boundary(mt_ref, english_ref):
-    """The Daniel chapter break moves twice, not once. 3/4 was known; 5/6 shifts the same way."""
-    assert align("Dan", *mt_ref, "masoretic", "english") == ("Dan", *english_ref)
-
-
-@pytest.mark.parametrize("lxx_ref,english_ref", [
-    ((51, 1), (44, 1)), ((51, 30), (44, 30)),   # the body stays in English chapter 44
-    ((51, 31), (45, 1)), ((51, 35), (45, 5)),   # the word to Baruch becomes English chapter 45
-])
-def test_lxx_jeremiah_fiftyone_splits(lxx_ref, english_ref):
-    assert align("Jer", *lxx_ref, "lxx", "english") == ("Jer", *english_ref)
-
-
-@pytest.mark.parametrize("scheme", ["masoretic", "lxx"])
-def test_daniel_five_six_boundary_applies_to_both_original_language_schemes(scheme):
-    """Daniel divides differently in each direction, so neither "the LXX follows the Hebrew" nor
-    "the LXX follows the English" is safe. At 3/4 the LXX sides with English; at 5/6 it sides with
-    the Hebrew -- LXX Daniel 6:1 is verbatim English 5:31."""
-    assert align("Dan", 6, 1, scheme, "english") == ("Dan", 5, 31)
-    assert align("Dan", 6, 2, scheme, "english") == ("Dan", 6, 1)
-
-
-# --- verse-level alignment between two named works -------------------------------------------
-# versification.align handles the chapter, which belongs to the scheme. The verse offset does not:
-# Hebrew and Greek count a psalm's superscription as verse 1 and most English editions don't, and
-# which a given edition does is a per-digitisation choice (scrollmapper-KJV counts them and differs
-# from ebible-eng-web in 116 psalms). So lookup_parallel measures it between the two works named.
-
-@pytest.mark.parametrize("en_ref,lxx_ref,quoted_by", [
-    ((40, 6), (39, 7), "Hebrews 10:5"),      # "a body you have prepared for me"
-    ((40, 7), (39, 8), "Hebrews 10:7"),
-    ((45, 6), (44, 7), "Hebrews 1:8"),
-    ((102, 25), (101, 26), "Hebrews 1:10"),
-    ((22, 22), (21, 23), "Hebrews 2:12"),
-    ((69, 22), (68, 23), "Romans 11:9"),
-    ((110, 1), (109, 1), "Matthew 22:44"),   # no superscription -- offset 0
-    ((118, 22), (117, 22), "Matthew 21:42"),
-])
-def test_english_psalm_resolves_to_the_lxx_verse_the_nt_quotes(conn, en_ref, lxx_ref, quoted_by):
-    result = query.lookup_parallel(conn, "Ps", *en_ref, source="WEB", target="Brenton-LXX")
-    assert result["target"] == f"Ps {lxx_ref[0]}:{lxx_ref[1]}", f"({quoted_by})"
-    assert result["text"], "aligned to a verse that has no text"
-
-
-def test_hebrews_ten_five_finds_the_body_reading(conn):
-    """The case that exposed the gap. English Psalm 40:6 reads 'you have opened my ears'; the LXX
-    verse Hebrews quotes reads 'a body you prepared for me'. Landing one verse early returns
-    neither."""
-    lxx = query.lookup_parallel(conn, "Ps", 40, 6, source="WEB", target="Brenton-LXX")
-    assert "σῶμα" in lxx["text"]
-    mt = query.lookup_parallel(conn, "Ps", 40, 6, source="WEB", target="WLC")
-    assert "אָ֭זְנַיִם" in mt["text"] or "אזנים" in "".join(
-        ch for ch in unicodedata.normalize("NFD", mt["text"]) if not unicodedata.combining(ch))
-
-
-def test_parallel_does_not_shift_when_the_gap_is_too_large_to_be_a_superscription(conn):
-    """A one- or two-verse gap is the title. A larger one means the target omits verses somewhere
-    else, and a front-shift would be the wrong correction -- so none is applied."""
-    result = query.lookup_parallel(conn, "Prov", 20, 1, source="WEB", target="Brenton-LXX")
-    assert "verse_offset" not in result
-
-
-def test_parallel_reports_when_the_target_has_no_counterpart(conn):
-    result = query.lookup_parallel(conn, "Prov", 30, 1, source="WEB", target="Brenton-LXX")
-    assert "warning" in result and result.get("target") is None
-
-
-# The 35 chapter boundaries added on 2026-10-09 were read off versification_map, so the map is the
-# check: every verified row outside the Psalms (whose superscription offset is per-work, see above)
-# must be what align() produces. 2 Kgs 11:21 is the one row the map files under the wrong chapter;
-# the rule follows the text, which reads "seven years old" at MT and LXX 12:1.
-KNOWN_BAD_MAP_ROWS = {("2Kgs", 11, 21): "map says MT 11:1; MT 12:1 is the verse"}
-
-
-def test_align_agrees_with_every_verified_stated_hebrew_reference(conn):
-    rows = conn.execute(
-        "SELECT book, chapter, verse, alt_chapter, alt_verse FROM versification_map "
-        "WHERE alt_scheme='masoretic' AND source IN ('explicit', 'verse+verified') AND book != 'Ps'"
-    ).fetchall()
-    assert len(rows) > 900
-    wrong = []
-    for r in rows:
-        key = (r["book"], r["chapter"], r["verse"])
-        if key in KNOWN_BAD_MAP_ROWS:
-            continue
-        stated = (r["book"], r["alt_chapter"], r["alt_verse"])
-        if align(*key, "english", "masoretic") != stated or align(*stated, "masoretic", "english") != key:
-            wrong.append(f"EN {key} -> {align(*key, 'english', 'masoretic')}, map says {stated}")
-    assert not wrong, f"{len(wrong)} disagree, e.g. {wrong[:5]}"
-
-
-# --- psalm titles in the verse-level lookups --------------------------------------------------
-# Until 2026-11-26 every lookup that moved a verse between schemes used align() alone, so in every
-# psalm with a title it read the verse before: bible_verse on English Psalm 22:18 attached the
-# Hebrew of 22:17, "I count all my bones", to "They divide my garments". query._move adds the title.
-
-def test_every_verified_psalm_verse_moves_to_the_hebrew_number_uhb_states(conn):
-    rows = conn.execute(
-        "SELECT chapter, verse, alt_chapter, alt_verse FROM versification_map WHERE book='Ps' "
-        "AND verse > 0 AND source IN ('explicit', 'verse+verified')").fetchall()
-    assert len(rows) > 900
-    wrong = [f"EN {r['chapter']}:{r['verse']} -> {got}, UHB says {r['alt_chapter']}:{r['alt_verse']}"
-             for r in rows
-             if (got := query._move(conn, "Ps", r["chapter"], r["verse"], "english", "masoretic"))
-             != ("Ps", r["alt_chapter"], r["alt_verse"])]
-    assert not wrong, f"{len(wrong)} disagree, e.g. {wrong[:5]}"
-
-
-def test_verse_lookup_attaches_the_hebrew_of_the_same_psalm_verse(conn):
-    result = query.lookup_verse(conn, "Ps", 22, 18, "BSB")
-    assert result["aligned_references"] == {"masoretic": "Ps 22:19", "lxx": "Ps 21:19"}
-    hebrew = [m["strongs_id"] for m in result["morphology"] if m["work_id"] == WLC]
-    assert hebrew[0].startswith("2505"), "the first Hebrew word should be chalaq, 'divide'"
-
-
-@pytest.mark.parametrize("english,lxx", [
-    ((51, 1), (50, 3)),    # a two-verse title
-    ((10, 1), (9, 22)),    # the lxx joins Psalms 9 and 10; Psalm 10 has no title
-    ((1, 1), (1, 1)),      # no title, no renumbering
-])
-def test_lxx_psalm_verse_counts_the_title_as_the_hebrew_does(conn, english, lxx):
-    assert query.lookup_alignment(conn, "Ps", *english)["schemes"]["lxx"]["reference"] == \
-        f"Ps {lxx[0]}:{lxx[1]}"
-
-
-def test_a_work_that_counts_titles_its_own_way_is_measured_not_mapped(conn):
-    """scrollmapper-KJV numbers some psalms differently from the BSB, so UHB's English numbers
-    cannot be applied to it; its garments verse still has to reach Hebrew 22:19."""
-    verse = conn.execute("SELECT verse FROM verses WHERE work_id='scrollmapper-KJV' AND book='Ps' "
-                         "AND chapter=22 AND text LIKE '%garments%'").fetchone()[0]
-    assert query._move(conn, "Ps", 22, verse, "english", "masoretic", "scrollmapper-KJV") == \
-        ("Ps", 22, 19)
 
 
 def test_trace_and_variants_read_the_hebrew_at_the_english_psalm_verse(conn):
@@ -391,64 +215,168 @@ def test_trace_and_variants_read_the_hebrew_at_the_english_psalm_verse(conn):
     assert query.lookup_variants(conn, "Ps", 22, 16)["reference"] == "Ps 22:17"
 
 
-@pytest.mark.parametrize("scheme", ["masoretic", "lxx"])
-def test_aarons_almonds_are_hebrew_numbers_seventeen_twenty_three(conn, scheme):
-    """The reference that surfaced the missing rules: align() called Numbers 17:8 'agreeing'."""
-    assert align("Num", 17, 8, "english", scheme) == ("Num", 17, 23)
-    assert align("Num", 16, 36, "english", scheme) == ("Num", 17, 1)
-    english = query.lookup_verse(conn, "Num", 17, 8, "WEB")
-    assert "8247" in {m["strongs_id"] for m in english["morphology"] if m["work_id"] == "macula-hebrew-wlc"}
+@pytest.mark.parametrize("english,greek", [  # each quoted in the New Testament from the Greek
+    ("Ps 40:6", "Ps 39:7"), ("Ps 45:6", "Ps 44:7"), ("Ps 102:25", "Ps 101:26"), ("Ps 22:22", "Ps 21:23"),
+    ("Ps 69:22", "Ps 68:23"), ("Ps 110:1", "Ps 109:1"), ("Ps 118:22", "Ps 117:22")])
+def test_parallel_finds_the_greek_the_new_testament_quotes(conn, english, greek):
+    result = query.lookup_parallel(conn, *ref(english), source="WEB", target="Brenton-LXX")
+    assert result["target"] == greek and result["text"]
 
 
-@pytest.mark.parametrize("book,chapter,verse", [
-    ("Exod", 7, 1), ("Exod", 7, 25), ("Dan", 3, 30), ("Num", 16, 35), ("1Kgs", 22, 43),
-])
-def test_english_verses_before_a_moved_boundary_keep_their_number(book, chapter, verse):
-    """from_english's guard used to refuse a whole chapter when any of its verses moved."""
-    assert align(book, chapter, verse, "english", "masoretic") == (book, chapter, verse)
+def test_parallel_reads_every_part_and_says_when_there_is_none(conn):
+    assert "σῶμα" in query.lookup_parallel(conn, "Ps", 40, 6, source="WEB", target="Brenton-LXX")["text"]
+    numbers = query.lookup_parallel(conn, "Num", 26, 1, target="WLC")
+    assert [p["reference"] for p in numbers["parts"]] == ["Num 25:19", "Num 26:1"]
+    absent = query.lookup_parallel(conn, "Prov", 30, 1, source="WEB", target="Brenton-LXX")
+    assert absent["text"] is None and absent["target"] == "no counterpart" and absent["warning"]
 
 
-@pytest.mark.parametrize("book", ["Num", "Deut", "Exod", "Lev", "1Sam", "2Kgs", "Neh", "Jonah", "Zech"])
-@pytest.mark.parametrize("scheme,work_id", [("masoretic", WLC), ("lxx", LXX)])
-def test_new_rules_land_inside_real_english_chapters(conn, book, scheme, work_id):
-    english = chapter_lengths(conn, WEB, book)
-    for chapter, length in chapter_lengths(conn, work_id, book).items():
-        for verse in (1, length):
-            mapped = align(book, chapter, verse, scheme, "english")
-            if mapped is None:
-                continue
-            assert 1 <= mapped[2] <= english.get(mapped[1], 0), f"{book} {chapter}:{verse} -> {mapped}"
+def test_the_shared_library_takes_a_text_or_a_tradition():
+    """The MCP server and the command line both answer through lookup.py."""
+    def align(**args):
+        return lookup.call("bible_align", args)["result"]
+    assert align(reference="Ps 23:1", translation="DRC")["schemes"]["english"]["reference"] == "Ps 24:1"
+    assert align(reference="Ps 22:1", from_scheme="vulgate")["schemes"]["english"]["reference"] == "Ps 23:1"
+    assert "sblgnt" in align(reference="2 Cor 13:14")["schemes"]["english"]["works_that_differ"]["2Cor 13:13"]
 
 
-def test_lxx_lemmas_are_read_at_the_septuagint_number(conn):
-    """lxx-lemmas numbers the Septuagint way; filed as english it gave English Numbers 17:8 the
-    lemmas of LXX 17:8 (Moses and Aaron coming to the tent, English 16:43)."""
-    assert versification.scheme_for_work("lxx-lemmas") == "lxx"
-    english = query.lookup_verse(conn, "Num", 17, 8, "WEB")
-    lemmas = {m["lemma"] for m in english["morphology"] if m["work_id"] == "lxx-lemmas"}
-    assert "καρυον" in lemmas or "κάρυον" in lemmas, sorted(lemmas)
+def test_a_verse_that_is_not_in_the_text_asked_about_is_said_to_be_missing(conn):
+    assert "ebible-grcbrent has no Jer 26:1" in query.lookup_alignment(conn, "Jer", 26, 1, "lxx")["warning"]
+    assert "no chapter 17" in query.lookup_alignment(conn, "Rom", 17, 1)["warning"]
+    assert "warning" not in query.lookup_alignment(conn, "Joel", 2, 28)
 
 
-@pytest.mark.parametrize("lxx_ref, english_ref", [
-    (("1Kgs", 21, 1), ("1Kgs", 20, 1)),    # Ben-hadad besieges Samaria
-    (("1Kgs", 20, 1), ("1Kgs", 21, 1)),    # Naboth's vineyard
-    (("Mal", 3, 22), ("Mal", 4, 5)),       # Elijah
-    (("Mal", 3, 23), ("Mal", 4, 6)),       # the hearts of the fathers
-    (("Mal", 3, 24), ("Mal", 4, 4)),       # the law of Moses, last in the LXX
-])
-def test_lxx_passages_in_a_different_order_land_on_the_same_words(lxx_ref, english_ref):
-    assert align(*lxx_ref, "lxx", "english") == english_ref
-    assert align(*english_ref, "english", "lxx") == lxx_ref
+# --- the wording of whole Bibles ------------------------------------------------------------------
+
+def test_every_verified_hebrew_number_uhb_states_is_the_one_given(conn):
+    """UHB records the Hebrew number of each verse itself, and no part of verse_map was made from it."""
+    rows = conn.execute("SELECT book, chapter, verse, alt_chapter, alt_verse FROM versification_map "
+                        "WHERE verse > 0 AND source IN ('explicit', 'verse+verified')").fetchall()
+    assert len(rows) > 1900
+    wrong = [tuple(r) for r in rows if (r["book"], r["alt_chapter"], r["alt_verse"]) not in
+             versification.move(conn, r["book"], r["chapter"], r["verse"], "english", "masoretic").places]
+    # UHB's bare "1" was filed under chapter 11; Hebrew 12:1 is the verse, "seven years old"
+    assert [w for w in wrong if w[:3] != ("2Kgs", 11, 21)] == []
 
 
-@pytest.mark.parametrize("english_ref", [("Exod", 37, 1), ("Exod", 38, 1), ("1Kgs", 4, 21), ("1Kgs", 7, 1)])
-def test_lxx_reordered_building_chapters_are_unmapped_both_ways(english_ref):
-    assert align(*english_ref, "english", "lxx") is None
-    assert align(english_ref[0], english_ref[1], english_ref[2], "lxx", "english") is None
+def test_the_hebrew_numbers_the_jps_prints_are_the_ones_given(conn):
+    """The 1917 JPS prints "(3-19)" where a Hebrew verse begins under another number. The build takes these
+    out of the text and reads nothing from them, so they are a second outside check on every Old Testament verse."""
+    held = source_files.HELD_DIR / "engjps" / "engjps_usfm.zip"
+    if not held.exists():
+        pytest.skip("bible-source-files submodule not checked out")
+    checked, wrong = 0, set()
+    with zipfile.ZipFile(held) as zf:
+        for name in sorted(n for n in zf.namelist() if n.endswith(".usfm")):
+            text = zf.read(name).decode("utf-8")
+            book, chapter = MACULA_USFM_TO_OSIS[re.search(r"\\id (\w+)", text)[1]], 0
+            for c, v, words in re.findall(r"\\c (\d+)|\\v (\d+)\s((?:(?!\\[cv] ).)*)", text, re.S):
+                if c:
+                    chapter = int(c)
+                    continue
+                stated = [(book, int(a), int(b)) for a, b in re.findall(r"\((\d+)-(\d+)\)", words)]
+                ours = {*versification.move(conn, book, chapter, int(v), "english", "masoretic").places}
+                if book == "Ps" and v == "1":
+                    ours.update(versification.title_of(conn, chapter, "masoretic"))
+                checked += 1
+                if not set(stated or [(book, chapter, int(v))]) <= ours:
+                    wrong.add((book, chapter))
+    assert checked == 23145
+    assert wrong == {("Exod", 20), ("Deut", 5),  # it counts the four short commandments as one verse
+                     ("Neh", 7),                  # it has verse 68, which the Leningrad Codex lacks
+                     ("Ps", 70)}                  # this copy leaves out that psalm's numbers
 
 
-def test_lxx_names_in_the_swapped_kings_chapters(conn):
-    """Naboth (Ναβουθαι) opens EN 1 Kgs 21 and LXX 3 Kgdms 20."""
-    text = conn.execute("SELECT text FROM verses WHERE work_id=? AND book='1Kgs' AND chapter=? AND verse=1",
-                        (LXX, align("1Kgs", 21, 1, "english", "lxx")[1])).fetchone()[0]
-    assert "Ναβουθαὶ" in text
+def test_every_english_verse_finds_its_own_hebrew(conn):
+    def texts(work):
+        return {(b, c, v): verse_numbering.hebrew_words(t) for b, c, v, t in conn.execute(
+            "SELECT book, chapter, verse, text FROM verses WHERE work_id=?", (work,))}
+    hebrew, wrong = texts(WLC), []
+    for place, words in texts("uw-uhb").items():
+        if place[2] == 0:
+            continue
+        there = set().union(*(hebrew.get(p, ()) for p in versification.move(conn, *place, "english", WLC).places))
+        if len(words & there) < .8 * len(words):
+            wrong.append(place)
+    assert wrong == [("Neh", 7, 68)]  # the Leningrad Codex has no such verse
+
+
+@pytest.mark.parametrize("work", ["ebible-engjps", "scrollmapper-DRC", "scrollmapper-CPDV", "scrollmapper-Geneva1599",
+                                  "ebible-eng-web", "scrollmapper-ASV", "scrollmapper-KJV"])
+def test_an_english_bible_reads_as_the_verse_it_is_placed_at(conn, work):
+    def texts(w):
+        return {(b, c, v): verse_numbering.english_words(t) for b, c, v, t in conn.execute(
+            "SELECT book, chapter, verse, text FROM verses WHERE work_id=?", (w,))}
+    alike, misplaced, total = verse_numbering.SameLanguage(texts("berean-bsb")), [], 0
+    for place, words in texts(work).items():
+        english = versification.move(conn, *place, work, "english").ref
+        if english not in alike.hub or not words:
+            continue
+        total += 1
+        here = alike.likeness(words, english)
+        if here < .25:
+            best = alike.nearest(words, place[0], 1)
+            if best and alike.likeness(words, best[0]) > here + .25:
+                misplaced.append((place, english, best[0]))
+    assert len(misplaced) <= .003 * total, misplaced[:8]
+
+
+def test_two_copies_of_the_septuagint_agree(conn):
+    """Brenton's text and the lemma file are numbered apart and were placed apart, so the same Greek
+    sentence must reach the same English verse from both. Only a sentence found once can be compared:
+    Numbers 7 gives the same offering twelve times, and "the word of the LORD came to me" is everywhere."""
+    by_words = collections.defaultdict(list)
+    for place, text in verse_numbering._texts(conn, LXX).items():
+        by_words[place[0]].append((place, verse_numbering.greek_words(text)))
+    same, different = 0, []
+    for place, lemma in verse_numbering._lemma_texts(conn, "lxx-lemmas").items():
+        if place[0] not in ("Exod", "Num", "1Kgs", "Prov", "Jer", "Dan", "Mal"):
+            continue
+        words = verse_numbering.greek_words(lemma)
+        (best, there), (second, _) = sorted(
+            ((len(w & words) / (len(w | words) or 1), p) for p, w in by_words[place[0]]), reverse=True)[:2]
+        if best < .5 or best - second < .2 or len(words) < 6:
+            continue
+        ours = versification.move(conn, *place, "lxx-lemmas", "english").places
+        theirs = versification.move(conn, *there, LXX, "english").places
+        if set(ours) & set(theirs) or ours == theirs:
+            same += 1
+        else:
+            different.append((place, ours, there, theirs))
+    assert same > 1000 and len(different) <= 3, (same, different)
+
+
+def test_the_lemma_file_counts_on_through_proverbs(conn):
+    assert moved(conn, "Prov 32:1", "lxx-lemmas", "english") == "Prov 25:1"
+    assert moved(conn, "Prov 36:27", "lxx-lemmas", "english") == "Prov 29:27"
+
+
+def test_the_greek_names_the_nation_the_english_does(conn):
+    for greek, stem in [("Jer 26:2", "αιγυπτ"), ("Jer 31:1", "μωαβ"), ("Jer 30:29", "δαμασκ"), ("Jer 30:23", "κηδαρ")]:
+        plain = "".join(c for c in unicodedata.normalize("NFD", text_of(conn, LXX, greek).lower())
+                        if not unicodedata.combining(c))
+        nation = {"αιγυπτ": "Egypt", "μωαβ": "Moab", "δαμασκ": "Damascus", "κηδαρ": "Kedar"}[stem]
+        assert stem in plain and nation in text_of(conn, "berean-bsb", moved(conn, greek, "lxx", "english"))
+
+
+_PLACE_TWO_BOOKS = """
+import hashlib, sqlite3, sys
+import verse_numbering as vn
+conn = sqlite3.connect(f"file:{sys.argv[1]}?mode=ro", uri=True)
+books = ("Ps", "Jer")
+greek = {r: vn.greek_words(t) for r, t in vn._texts(conn, vn.GREEK).items() if r[0] in books}
+hebrew = {r: vn.hebrew_words(t) for r, t in vn._texts(conn, "uw-uhb").items() if r[0] in books}
+alike = vn.GreekToHebrew(hebrew, [(w, r) for r, w in greek.items()])
+placed = vn.place(greek, {r: len(w) for r, w in greek.items()}, alike, vn.reviewed_greek(greek))
+print(hashlib.sha256(repr(sorted(placed.items())).encode()).hexdigest())
+"""
+
+
+def test_the_numbering_comes_out_the_same_every_time(conn):
+    """Sets are read in a different order each run, and until 2026-12-29 a tie went to whichever verse
+    came first: Psalm 130:4 had a Greek verse in one build and none in the next."""
+    runs = [subprocess.Popen([sys.executable, "-c", _PLACE_TWO_BOOKS, str(DB_PATH)], stdout=subprocess.PIPE, text=True,
+                             cwd=DB_PATH.parent.parent, env={**os.environ, "PYTHONHASHSEED": seed})
+            for seed in ("1", "2", "3")]
+    answers = {run.communicate(timeout=60)[0] for run in runs}
+    assert len(answers) == 1 and answers.pop().strip()

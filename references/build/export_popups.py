@@ -459,29 +459,15 @@ def macula_hebrew(conn, book: str, chapter: int, verse: int, aramaic: set[int]) 
 
 
 def hebrew_verses_of(conn, book: str) -> dict[tuple[int, int], list[tuple[int, int]]]:
-    """The Hebrew verses each English verse of a book holds. A Hebrew verse is placed by UHB's own
-    per-verse record of its number, else the scheme map; one no English verse claims -- a psalm's
-    title, which the BSB prints inside verse 1 -- goes to the English verse after it."""
-    english = [(r["chapter"], r["verse"]) for r in conn.execute(
-        "SELECT chapter, verse FROM verses WHERE work_id='berean-bsb' AND book=? ORDER BY chapter, verse",
-        (book,))]
-    claimed = {}
-    for c, v in english:
-        stated = query._stated_alt_ref(conn, book, c, v)
-        ref = ((book, stated["alt_chapter"], stated["alt_verse"]) if stated
-               else versification.align(book, c, v, "english", "masoretic"))
-        if ref and (ref[1], ref[2]) not in claimed:
-            claimed[(ref[1], ref[2])] = (c, v)
+    """The Hebrew verses each English verse of a book holds. A psalm's title goes to verse 1, where the
+    BSB prints it; a Hebrew verse that holds two English ones is shown under both."""
     held: dict[tuple[int, int], list] = defaultdict(list)
-    pending = []
     for r in conn.execute("SELECT DISTINCT chapter, verse FROM morphology WHERE work_id='macula-hebrew-wlc' "
                           "AND book=? ORDER BY chapter, verse", (book,)):
         hv = (r["chapter"], r["verse"])
-        if hv in claimed:
-            held[claimed[hv]] += pending + [hv]
-            pending = []
-        else:
-            pending.append(hv)
+        moved = versification.move(conn, book, *hv, "masoretic", "english")
+        for place in moved.places or filter(None, [moved.printed]):
+            held[place[1:]].append(hv)
     return held
 
 
@@ -636,7 +622,7 @@ def export_originals(conn, grammar: dict, used: dict) -> int:
             # found from each Hebrew verse rather than from the English one.
             septuagint = []
             for hv in held.get((c, v), []):
-                ref = versification.align(book, *hv, "masoretic", "lxx")
+                ref = versification.move(conn, book, *hv, "masoretic", "lxx").ref
                 text = ref and conn.execute("SELECT text FROM verses WHERE work_id='ebible-grcbrent' AND "
                                             "book=? AND chapter=? AND verse=?", ref).fetchone()
                 if text:

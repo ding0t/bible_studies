@@ -60,7 +60,7 @@ documented but that `build.py` does not ingest, so `query.py` and the MCP tools 
 must be read as raw files; that list is currently
 `scrollmapper-bible-databases-deuterocanonical`, `hebrew-vocab-tools`, `bhsa` and `mounce-dictionary`.
 `stepbible-data` counts as ingested because parts of it are: the TIPNR proper names, the Greek
-lexicon and the tagged Greek New Testament's numbers. Its Hebrew lexicon is read as a raw file. Which ingests exist is read out of `build.py` itself, so adding one updates the
+lexicon, the tagged Greek New Testament's numbers and the versification table. Its Hebrew lexicon is read as a raw file. Which ingests exist is read out of `build.py` itself, so adding one updates the
 check for free.
 
 ### The source catalog (`references/sources.toml`)
@@ -407,12 +407,10 @@ English way, so a title that is Hebrew verse 1 cannot be a `\v` at all. `_uw_ver
 and cannot see those, so `_uw_superscriptions` covers them; without it the Qere readings on
 Jeduthun's name at Psalms 39 and 77 are silently dropped.
 
-**`versification_map` — 2,033 rows, and the answer to the trap above.** UHB does not merely use a
-different numbering, it *records the Hebrew one alongside*, in a `\va` marker on each affected
-verse. That is strictly better evidence than `versification.superscription_offset()`, which infers a
-whole-chapter shift from two works' verse counts: this is stated per verse, and it fixes references
-the scheme-level `align()` gets wrong outright — English Jonah 1:17 is Hebrew **Jonah 2:1** and
-English Job 41:2 is Hebrew **Job 40:26**, where `align()` returns both unchanged.
+**`versification_map` — 2,033 rows: the UHB's own statement of the Hebrew numbers.** The UHB numbers
+verses the English way and records the Hebrew number beside each one that differs, in a `\va` marker.
+The lookups use `verse_map` (see [Versification](#versification--book-chapter-verse-is-not-a-universal-address)); this table is kept apart
+from it so that each can check the other.
 
 `\va` is inconsistent about the chapter — 130 markers give it outright ("32:1"), the rest a bare
 verse number even where the chapter rolls over — so the chapter is resolved by testing candidates
@@ -425,8 +423,7 @@ against the WLC text rather than assumed. The `source` column says how far to tr
 | `verse+unverified` | 8 | no candidate chapter matched — an unconfirmed inference, don't lean on it |
 
 Measured against `morphhb-wlc`: 1,828 rows land on identical consonantal text and a further 194 on
-the right verse with a Ketiv/Qere difference — 99%+ — where `align()` alone manages 173.
-`query.py verse` prints the stated reference whenever it disagrees with the scheme map.
+the right verse with a Ketiv/Qere difference — 99%+.
 
 **The `\d` superscription text is now ingested too**, as **verse 0** of its psalm. Verse 0 is the
 only number that cannot collide with a real verse, and it keeps the title as its own row rather than
@@ -642,52 +639,59 @@ Reading the corpus needs the `text-fabric` package, which `references/build` now
 
 ### Versification — `(book, chapter, verse)` is not a universal address
 
-Three schemes live in `bible-text.db`, and `works.versification` says which one each work uses (`masoretic`, 6 works; `lxx`, 1; `english`, 44). They disagree about **whole chapters**, so comparing across them without aligning returns the wrong verse and no error:
+Works number verses differently, and reading one work's text under another's reference returns the wrong verse with no error. `bible-text.db` therefore keeps a **verse-by-verse table, `verse_map`**, that says for each numbering which English verse every one of its verses is.
 
-| Book | What differs |
-|---|---|
-| Joel | Hebrew **and LXX** have 4 chapters, English 3 — Joel 3:1 in both is **English Joel 2:28**, the verse Acts 2 quotes |
-| Malachi | Hebrew and LXX have 3 chapters, English 4 — Malachi 3:19–24 is English 4:1–6 |
-| Daniel | Divides differently in each direction, so no generalisation about "the LXX follows X" is safe. At **3/4** the LXX sides with English against the Masoretic (MT 3:31–33 is English 4:1–3). At **5/6** it sides with the Masoretic against English — "Darius the Mede received the kingdom" closes English chapter 5 but opens chapter 6 in both Hebrew and Greek |
-| Psalms | The LXX renumbers nearly the whole psalter — English Psalm 23 is **LXX Psalm 22** — and adds Psalm 151 |
-| Proverbs | Mostly identity. Brenton preserves the **Hebrew** verse numbering and omits what the LXX lacks (chapter 20 runs to verse 30 with 14–22 absent; chapter 31 opens at verse 10), so a shorter chapter here is not a renumbered one. Only chapter 24's tail is relocated — it carries the Agur material English prints as chapter 30, and there is no LXX chapter 30 at all |
-| Jeremiah | Reordered, and the chapter *count* matches at 52, so a count-based check sees nothing. Now fully mapped except chapter 30 — see the table below |
-
-**LXX Jeremiah in detail.** The book was derived chapter by chapter from this database, not from a published table: each relocated chapter names the nation it is against, and proper nouns survive translation, so the Greek and English names identify the same chapter independently. Verse deltas were then confirmed by matching place names verse by verse.
-
-| LXX | English | How it was confirmed |
-|---|---|---|
-| 1–24 | same | 16 chapters' verse counts match exactly; nothing contradicts |
-| 25:1–13 | 25:1–13 | 5 of 5 name hits at delta 0 |
-| 25:14–19 | 49:34–39 | Elam. LXX 25:14 is verbatim English 49:34; 25:19 is 49:39 |
-| 25:20 | — | a displaced Elam superscription; English 49:34 is already taken |
-| 26 | 46 | Egypt, 15 of 16 name hits at delta 0 |
-| 27 | 50 | Babylon, 37 of 38 |
-| 28 | 51 | Babylon continued, 40 of 41 |
-| 29 | 47 | the Philistines, 3 of 3 |
-| 30 | — | Edom, Damascus, Kedar and Ammon, whose sub-oracles the LXX orders differently *within* the chapter, so no single delta holds. **Unmapped** |
-| 31 | 48 | Moab, 27 of 27 |
-| 32:15–38 | 25:15–38 | the cup of wrath. Brenton keeps the Hebrew verse numbers here, so this chapter runs 15–38 |
-| 33–50 | 26–43 | offset −7; 13 verse counts match, and Hebrews 8:9–11 anchors LXX 38:32–34 to English 31:32–34 |
-| 51:1–30 | 44:1–30 | same offset |
-| 51:31–35 | 45:1–5 | the word to Baruch, which English prints as its own chapter. LXX 51:31 is verbatim English 45:1 |
-| 52 | 52 | 28 of 29 name hits at delta 0 |
-
-Two smaller cleanups belong to the same family. Verse text from eBible sources had BibleOrgSys's style markers (`¶ ¦ § ₁₂`) in 47% of WEB verses and 24% of the LXX; they are stripped at ingest, while Greek ano teleia and Hebrew sof pasuq are deliberately kept. And a translation code now resolves against `works` rather than by assuming `scrollmapper-{code}` — five codes live under a different prefix, WEB among them, so `lookup_verse(..., 'WEB')` had been returning nothing at all.
-
-One known oddity left alone: `scrollmapper-MapM` stores Joshua 21:36–37 as `—`, that edition's placeholder for verses the Leningrad Codex omits. Faithful to the source, but it is text, not an absence.
-
-Align with `versification.align()`, or from the command line / MCP:
+**From the command line or MCP** (both answer through `lookup.py`):
 
 ```bash
-uv run python query.py align Joel 2 28     # -> masoretic Joel 3:1, lxx Joel 3:1, english Joel 2:28
+uv run python lookup.py bible_align "Joel 2:28"                       # its number in English, Hebrew, Greek and Latin
+uv run python lookup.py bible_align "Ps 23:1" --translation DRC       # the number came out of the Douay-Rheims
+uv run python lookup.py bible_parallel "Num 26:1" --target WLC        # read it there: Hebrew 25:19 + 26:1
 ```
 
-`lookup_verse` does this for you: it reads the reference in the requested work's scheme and fetches morphology and notes at whatever that verse is called in *theirs*, reporting the shift under `aligned_references`. Before this existed, asking for English Joel 3:1 returned English text with the morphology of Hebrew Joel 3:1 — a different verse — attached.
+`bible_verse`, `bible_passage`, `bible_trace`, `bible_crossref`, `bible_variants`, `bible_word_study` and `passage_brief` move references themselves; `bible_verse` lists the other numbers under `aligned_references`. In code, call `versification.move(conn, book, chapter, verse, from_, to)`. It is the only place a reference is moved, and each side is a `work_id` or a tradition's name.
 
-That last point generalises: **Brenton preserves the Hebrew verse numbers throughout and simply omits verses the LXX lacks**, which is why the edition shows 278 verse-number gaps. A short chapter is an omission, not a renumbering — the two look identical in a verse count and are completely different for alignment.
+**The table.** The meeting point is English numbering as the BSB prints it, with a psalm's title as verse 0.
 
-**Not modelled:** verse-level offsets *within* an aligned chapter, chiefly the psalm superscription counted as verse 1 in Hebrew and Greek. That is a per-digitisation choice rather than a property of the scheme — `scrollmapper-KJV` counts superscriptions and differs from `ebible-eng-web` in 116 psalms — so a single rule would be wrong for half the English works here. Compare psalm verse counts between two works before trusting a verse number.
+| Column | Holds |
+|---|---|
+| `work_id` | the numbering, named by one work that uses it; `works.numbered_as` says which numbering each work uses (empty when it is English throughout) |
+| `book`, `chapter`, `verse` | the verse as that numbering has it; empty when it has no such verse |
+| `english_book`, `english_chapter`, `english_verse` | the English verse; several rows when it holds more than one; empty when English has no counterpart |
+| `evidence` | what the row rests on, below |
+
+Only verses that differ from English are stored: a verse with no row keeps its number.
+
+| `evidence` | Meaning |
+|---|---|
+| `step+wording` | STEPBible's rule and the words of the two verses agree |
+| `wording` | the words agree and STEPBible does not list it |
+| `step` | STEPBible lists it and the words are too few or too different to confirm it |
+| `sequence` | only the run of the passage says so; the least sure |
+| `read` | settled by reading both texts: the Greek tabernacle chapters, Exodus 37-39 |
+| `absent` | the numbering has no such verse |
+
+**How it is made.** `verse_numbering.py` runs during the build, from two witnesses. One is STEPBible's versification table (`open-data/stepbible-data/Versification`, CC BY), whose rules carry tests such as "chapter 21 ends at verse 37" that show which rule fits a given edition. The other is the texts themselves: English Bibles are compared with the BSB, Hebrew ones with the UHB, Greek New Testaments with the Textus Receptus, and the Septuagint with the Hebrew through a vocabulary learned from the two texts. The Septuagint passages STEPBible numbers by another edition were settled by reading, and are listed with their reasons in `_REVIEWED_GREEK`. The same sources always give the same table.
+
+**What differs, by tradition.** `works.versification` names the tradition nearest to each work: `english`, `masoretic`, `lxx` or `latin`.
+
+| Where | What differs |
+|---|---|
+| Psalms | Hebrew, Greek and Latin number most titles, so English 51:1 is Hebrew 51:3. Greek and Latin also join and divide psalms, so English Psalm 23 is their Psalm 22 |
+| Joel, Malachi | Hebrew and Greek Joel 3:1 is **English 2:28**, the verse Acts 2 quotes; Hebrew Malachi 3:19 is English 4:1 |
+| Daniel | Hebrew 3:31 is English 4:1. The Greek adds the Song of the Three after 3:23, so its 3:91 is English 3:24. Hebrew and Greek open chapter 6 at English 5:31 |
+| Jeremiah (Greek) | The oracles against the nations stand mid-book in another order: English 46 is Greek 26, and English 31:31, the new covenant, is Greek 38:31 |
+| Exodus 35-40, 1 Kings 4-7, 20-21, Proverbs 24-31 (Greek) | Set in another order; some verses are absent. Exodus 37-39 is retold in fewer words, and one Greek verse often holds parts of two; those were settled by reading |
+| Matthew 5:4-5, 23:13-14; Philippians 1:16-17 | Neighbouring verses change places: the Beatitudes in the Latin, the two woes in the Majority Text and the WEB, the two motives in the King James |
+| Exodus 20 (Greek) | The commandments run adultery, theft, murder. Brenton's Deuteronomy 5 keeps the English order |
+| The Greek New Testament | Editions differ: 2 Corinthians 13:14 is 13:13 in the SBLGNT, and the WEB prints Romans 16:25-27 at 14:24-26 |
+| The Douay-Rheims and CPDV | English texts with Latin numbers |
+
+**Three independent checks.** The 1917 JPS prints the Hebrew number wherever it differs, and all 23,145 of its verses are compared with the table: the few that differ are its own way of counting the commandments, and Nehemiah 7, where the Leningrad Codex lacks a verse. The UHB states the Hebrew number of each verse itself (`versification_map`, below), and no part of `verse_map` was made from it; all but one of its verified rows agree, and that one is an error in ours. `tests/test_versification.py` also compares the wording of whole Bibles, and the two copies of the Septuagint with each other.
+
+**Known gaps in the texts.** `scrollmapper-MapM` prints `—` at Joshua 21:36-37, which the Leningrad Codex omits. A short chapter in Brenton is usually an omission: the edition keeps the numbers and leaves the verse out.
+
+Verse text from eBible sources had BibleOrgSys's style markers (`¶ ¦ § ₁₂`) in 47% of WEB verses and 24% of the LXX; they are stripped at ingest, while the Greek ano teleia and Hebrew sof pasuq are kept.
 
 ### The Septuagint in `bible-text.db` — what's there, and where it doesn't line up
 
