@@ -5,9 +5,10 @@ description: "Set up the same open-data Bible workbench and AI agent this site i
 tags: ["getting-started", "study-method", "ai", "data"]
 draft: false
 date_created: 2026-10-19
-date_modified: 2026-12-28
+date_modified: 2026-12-29
 ai_provider_models:
   - anthropic/claude-opus-5.5
+  - anthropic/claude-opus-5.6
   - anthropic/claude-sonnet-5.5
 ---
 
@@ -56,14 +57,15 @@ argues you can leave it out.**
 | Need | Why | Install |
 |---|---|---|
 | **git** | The data comes as 21 submodules | Preinstalled on macOS; `brew install git` otherwise |
+| **Git LFS** | One Hebrew file (84 MB, the word-by-word data) is stored with it; without it you get a placeholder | `brew install git-lfs`, then `git lfs install`, both before you clone |
 | **uv** | Runs every Python script and fetches Python 3.14, which the build needs | `brew install uv`, or the installer at docs.astral.sh/uv |
 | **An AI coding agent** | Reads the skills, calls the database tools, drafts files | [Claude Code](https://docs.claude.com/en/docs/claude-code) is the one this repo is configured for |
 | **Node 20+** | Only for the interactive timeline and pop-ups | `brew install node`; skip it if you only want to study |
-| **~25 GB free disk** | See below | n/a |
+| **~30 GB free disk** | See below | n/a |
 
 Disk is the surprise. On the author's machine the open submodules occupy about 16 GB and the restricted ones
-about 3.4 GB, mostly git history. The database built from them is 1.2 GB. A shallow clone (Step 1) cuts the
-history, though I have not measured the saving, so check `du -sh references/` after your own clone.
+about 3.4 GB. A fresh shallow clone (Step 1), measured in December 2026, came to 24 GB, and 26 GB once the
+database was built. The largest single source, a collection of Bible translations, takes 15 GB of that.
 
 Two habits to adopt before you start:
 
@@ -80,12 +82,22 @@ git clone --recurse-submodules https://github.com/<your-fork>/bible_studies.git
 cd bible_studies
 ```
 
-To trim the download, ask for shallow history instead. This is the variant I would try first. If a submodule
-refuses it, rerun without the two `--depth`/`--shallow` flags:
+To trim the download, ask for shallow history instead. This is the variant I would try first. The download
+took about 20 minutes on the author's connection:
 
 ```bash
 git clone --recurse-submodules --depth 1 --shallow-submodules https://github.com/<your-fork>/bible_studies.git
 ```
+
+If the download stops partway, finish it from the top of the repository with the command below. Without `--force`,
+git reports success and leaves the unfinished folders empty. `--force` also discards any edits you made inside the
+source folders:
+
+```bash
+git submodule update --init --depth 1 --force
+```
+
+If it sits on `macula-hebrew` for more than a few minutes, check that your firewall lets `git-lfs` through.
 
 What you now hold, by tier. Nothing here needs a licence fee:
 
@@ -106,9 +118,12 @@ time. The downloads are kept in `references/build/cache/` for the next one.
 ```bash
 cd references/build
 uv sync
-uv run python build.py        # writes out/bible-text.db (gitignored, about 1.2 GB)
+uv run python build.py        # about 6 minutes; writes out/bible-text.db (gitignored, about 1.2 GB)
 uv run pytest                 # completeness, query and syntax checks against the new database
 ```
+
+If a source text is missing or only partly downloaded, `build.py` stops before it changes anything and prints the
+command that fetches it.
 
 `build.py` ingests every open and restricted source into one SQLite file, tagging each row with the work it came
 from and that work's licence tier. Check the tier before you copy any result into something you publish:

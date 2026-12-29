@@ -46,7 +46,8 @@ Dev server at http://localhost:4321/.
 ### Bible-text database (word studies, cross-references)
 
 ```bash
-git submodule update --init --depth 1   # the source texts: several GB, once
+git lfs install                         # once per machine; first: brew install git-lfs
+git submodule update --init --depth 1   # the source texts: about 24 GB, once; add --force to finish a broken download
 cd references/build
 uv sync
 uv run python build.py       # downloads the rest, then builds references/build/out/bible-text.db

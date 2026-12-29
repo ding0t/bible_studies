@@ -107,7 +107,8 @@ configuration.
 ## bible-text.db — text, morphology, cross-references
 
 ```bash
-git submodule update --init --depth 1   # the source texts, if you cloned without them
+git lfs install                         # once per machine; one Hebrew file needs Git LFS
+git submodule update --init --depth 1   # the source texts, if you cloned without them; add --force to finish a broken download
 cd references/build
 uv sync
 uv run python build.py
