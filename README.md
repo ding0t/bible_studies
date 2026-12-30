@@ -45,6 +45,18 @@ Dev server at http://localhost:4321/.
 
 ### Bible-text database (word studies, cross-references)
 
+The quick way is to download the open edition (123 MB, about 1 GB unpacked). It has the openly licensed texts, and
+needs no source files:
+
+```bash
+cd references/build
+uv sync
+uv run python fetch_open_edition.py
+uv run python query.py passage "Romans 8:28-30"
+```
+
+To have every text, the Dead Sea Scrolls included, build it:
+
 ```bash
 git lfs install                         # once per machine; first: brew install git-lfs
 git submodule update --init --depth 1   # the source texts: about 24 GB, once; add --force to finish a broken download

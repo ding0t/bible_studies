@@ -2,7 +2,7 @@
 
 Master build artifact -- gitignored, fully regenerable from the submodules.
 Contains ALL license tiers (open / restricted-nc / unknown) with heritage
-metadata per work; tier filtering happens at export time (see export.py),
+metadata per work; tier filtering happens at export time (see export_open_edition.py),
 not here.
 """
 import collections

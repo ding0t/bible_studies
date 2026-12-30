@@ -25,6 +25,7 @@ from mcp.types import TextContent, ToolAnnotations
 import evidence as evidence_lib
 import lookup
 import passage_brief as passage_brief_lib
+import query
 import research_batch
 
 # Longer answers are pushed out of the conversation into a file: in the logs of December 2026
@@ -75,6 +76,19 @@ def _lookup(tool: str, args: dict):
     lookup.fit(records, MAX_CHARS)
     extras = {k: records[tool][k] for k in ("note", "shortened") if k in records[tool]}
     return {"result": records[tool]["result"], **extras} if extras else records[tool]["result"]
+
+
+def _open_edition() -> str:
+    """Said at the start, because a passage's missing scroll readings look like a passage without any."""
+    try:
+        conn = query.connect()
+    except FileNotFoundError:
+        return ""
+    try:
+        note = query.edition_note(conn)
+    finally:
+        conn.close()
+    return f"\n\nTHIS COPY: {note}" if note else ""
 
 
 mcp = Server(
@@ -136,6 +150,7 @@ mcp = Server(
         "before quoting at length. The default translation is the site's reading translation, the "
         "BSB (public domain, set in references/sources.toml); the WEB is also public domain. BLB, "
         "YLT and the interlinears are for checking, not quoting."
+        + _open_edition()
     ),
 )
 

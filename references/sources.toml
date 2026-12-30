@@ -79,6 +79,12 @@ query_module = "references/build/query.py"
 default_tier = "open"        # per-work tier is authoritative, in the works.license_tier column
 connect = "ro"
 
+# The open texts alone, for anyone who would rather not build: made by export_open_edition.py and downloaded by
+# fetch_open_edition.py, which refuses a file that does not match this checksum.
+[databases.bible-text.open_edition]
+url = "https://github.com/ding0t/bible_studies/releases/download/bible-text-0.20.0/bible-text-open-0.20.0.db.xz"
+sha256 = "76011526dd5aa84599408163057e3fd73559ea4422eaa2d78fe7a7806b68636f"
+
 [databases.study-notes]
 path = "${media.local_only_build}/study-notes.db"
 location = "media"           # entirely outside the repo tree -- stronger than a .gitignore line

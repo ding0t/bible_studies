@@ -129,7 +129,9 @@ by hand after editing content. It applies 26 checks in nine groups:
 ```bash
 cd references/build
 uv sync
+uv run python fetch_open_edition.py  # downloads the open texts as out/bible-text.db, in place of building it
 uv run python build.py             # builds out/bible-text.db (gitignored, regenerable)
+uv run python export_open_edition.py  # packs the open texts for others to download -> out/open/; publishes nothing
 uv run pytest                      # completeness / query-diagnostics / syntax checks against out/bible-text.db
 uv run pytest tests/test_syntax.py # single suite (pythonpath is set in pyproject.toml — run from references/build)
 uv run python lookup.py            # every lookup and its arguments; `lookup.py bible_verse "Rom 8:28"` runs one, --batch a file

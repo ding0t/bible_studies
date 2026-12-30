@@ -52,10 +52,17 @@ def connect() -> sqlite3.Connection:
     other than the CLI -- the MCP server, a test, another script -- can catch it instead
     of the process being killed."""
     if not DB_PATH.exists():
-        raise FileNotFoundError(f"{DB_PATH} not found -- run `uv run python build.py` first.")
+        raise FileNotFoundError(f"{DB_PATH} not found -- run `uv run python fetch_open_edition.py`, or build.py for every text.")
     conn = sqlite3.connect(f"file:{DB_PATH}?mode=ro", uri=True)
     conn.row_factory = sqlite3.Row
     return conn
+
+
+def edition_note(conn: sqlite3.Connection) -> str | None:
+    """What this copy leaves out, when it is the open edition (export_open_edition.py); None for the full database."""
+    if not conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='edition'").fetchone():
+        return None
+    return conn.execute("SELECT note FROM edition").fetchone()[0]
 
 
 # What a study calls them, when it means the text and not one edition of it
@@ -91,7 +98,8 @@ def _resolve_work_id(conn: sqlite3.Connection, translation: str | None) -> str:
     raise ValueError(
         f"{translation!r} is not a translation in bible-text.db (bible_works lists them)."
         + (f" Did you mean {' or '.join(close[:3])}?" if close else "")
-        + " The ESV, NIV, NKJV, CSB, NASB, LSB and NLT are in study-notes.db only: use study_verse.")
+        + " The ESV, NIV, NKJV, CSB, NASB, LSB and NLT are in study-notes.db only: use study_verse."
+        + (f" {left_out}" if (left_out := edition_note(conn)) else ""))
 
 
 # Works that tag words but hold no verse text, and the work whose text they tag. Asked for as a

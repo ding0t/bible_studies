@@ -114,6 +114,10 @@ uv sync
 uv run python build.py
 ```
 
+**Or download the open edition** with `uv run python fetch_open_edition.py`: one checked file, no sources needed. It
+leaves out the non-commercial texts (the Dead Sea Scrolls among them), texts with no clear terms, and MACULA's
+semantic-domain codes. A lookup that finds nothing there says so. It answers every other question as a full build does.
+
 Gitignored, fully regenerable (`references/build/out/`, `references/build/cache/`). Ingests every `open-data/` submodule. Texts their publishers offer only as downloads (BSB, WEB, UBS dictionaries, BDB, Targums) come from the `bible-source-files` submodule, our own exact copies, by way of `source_files.fetch`; the publisher is asked only for a file we do not hold. See `references/build/schema.sql` for tables (`works`, `verses`, `morphology`, `notes`, `cross_references`, `literary_units`) — every row traces to a `work_id` in `works`, which carries `license_tier`, so check that before citing a row:
 
 ```sql
@@ -881,7 +885,7 @@ schemas.** LM Studio reads `~/.lmstudio/mcp.json` (an `mcpServers` object, same 
 
 **`passage_brief` is the entry point for starting on a passage.** It composes registered batch lookups — a test asserts every request it builds is a tool in `research_batch.REGISTRY`, so it cannot become a second implementation — and returns them in the develop skill's exegesis order. Two things it does that a hand-assembled set of calls reliably does not: it computes **versification unconditionally and puts it first**, flagging a reference whose numbering differs across traditions (the Joel 2:28 / Joel 3:1 class, which raises no error and so goes unnoticed); and it routes a translation name to whichever database actually holds it, so asking for the ESV returns the ESV rather than an empty result from the open database. Per-verse detail is capped at 12 verses and says when it truncated.
 
-**There is currently no `export.py`** in this pipeline (referenced in `build.py`'s own docstring but not yet built) — tier-filtering to keep `restricted-nc` rows out of anything meant to go fully public (vs. "public but non-commercial," which is fine) is a manual discipline right now, not an enforced guarantee. Check the work's tier with `bible_works` before copying a query result into a committed file.
+**`export_open_edition.py` makes the copy anyone may download.** It takes the works in the `open` tier, less three whose label is not enough (`LEFT_OUT`) and with two whose publishers say more than the label does (`VERIFIED`), each with its reason. It also clears MACULA's `domain_code`: MACULA is CC BY, but those codes are the United Bible Societies', "used with permission". Before packing it checks that no other tier, no unaccounted table and no broken reference is left, and stops if one is. It writes `out/open/` and publishes nothing. To release one: bump the version, run it, put the file's checksum and address in `sources.toml` `[databases.bible-text.open_edition]`, and attach the file, its `.sha256` and `CREDITS.md` to a GitHub release named for the version. For anything else copied out of the full database, check the work's tier with `bible_works` first.
 
 ## study-notes.db — commercial study-Bible commentary (external, not in this repo at all)
 

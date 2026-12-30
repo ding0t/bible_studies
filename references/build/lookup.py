@@ -303,7 +303,8 @@ class Connections:
             self._failed[source] = {
                 "available": False,
                 "reason": str(e),
-                "remedy": "Build it: `uv run python build.py` from references/build.",
+                "remedy": "From references/build: `uv run python fetch_open_edition.py` downloads the open texts; "
+                          "`uv run python build.py` builds every text.",
             }
             return None, self._failed[source]
         conn.set_progress_handler(lambda: 1 if self.deadline.expired else 0, _PROGRESS_INTERVAL)
@@ -349,6 +350,10 @@ def execute(tool: str, args: dict, connections: Connections) -> dict:
                 record = {"status": "error", "tool": tool, "error": problem}
             else:
                 record["note"] = "Nothing recorded for this. The request was read correctly."
+        if spec.source == "bible-text" and is_empty(value) and record["status"] == "ok" \
+                and (left_out := query.edition_note(conn)):
+            # beside any warning too, which would blame the reader's spelling
+            record["note"] = f"{record.get('note', '')} {left_out}".strip()
     except sqlite3.OperationalError as e:
         # The progress handler aborts with "interrupted" when the budget runs out.
         timed_out = "interrupt" in str(e).lower()
