@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "the-way": { "type": "http", "url": "https://the-way.lewy.au/mcp" }
+  }
+}

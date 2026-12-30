@@ -13,6 +13,12 @@ import { handleMessage, TOOLS } from './server.js';
 const SITE = process.env.CONNECTOR_SITE ?? join(import.meta.dirname, '../../../site');
 const data = createData((path) => readFile(join(SITE, path), 'utf8').catch(() => null));
 
+async function rpc(method, params = {}) {
+  const response = await handleMessage(data, { jsonrpc: '2.0', id: 1, method, params });
+  assert.ok(response.result, JSON.stringify(response.error));
+  return response.result;
+}
+
 async function call(name, args = {}) {
   const response = await handleMessage(data, {
     jsonrpc: '2.0',
@@ -110,7 +116,7 @@ test('a traditional grammar name finds the article under its tag name', async ()
   );
 });
 
-test('a skill is served as a prompt with the connector adapter', async () => {
+test('a study skill is served as a prompt, written for these tools', async () => {
   const { result } = await handleMessage(data, {
     jsonrpc: '2.0',
     id: 1,
@@ -118,8 +124,107 @@ test('a skill is served as a prompt with the connector adapter', async () => {
     params: { name: 'develop_bible_study', arguments: { passage_or_topic: 'Ezekiel 9' } },
   });
   const text = result.messages[0].content.text;
-  assert.match(text, /beneath_the_english/);
-  assert.match(text, /# Develop a Bible Study/);
+  assert.match(text, /^Work on: Ezekiel 9/);
+  assert.match(text, /# Study a passage/);
+  assert.doesNotMatch(text, /undefined|^name:/m);
+});
+
+test('every skill the connector lists can be read', async () => {
+  for (const { uri } of (await rpc('resources/list')).resources) {
+    const { contents } = await rpc('resources/read', { uri });
+    assert.ok(contents[0].text?.length > 200, uri);
+  }
+});
+
+const check = async (...quotations) =>
+  (
+    await call('check_quotations', {
+      quotations: quotations.map(([reference, text, translation]) => ({
+        reference,
+        text,
+        translation,
+      })),
+    })
+  ).results;
+
+test('a quotation in the words of its verse matches, in part, with an ellipsis or an added word', async () => {
+  const results = await check(
+    ['John 3:16', 'For God so loved the world that He gave His one and only Son', 'BSB'],
+    ['John 3:16', '“God so loved the world … shall not perish but have eternal life.”', 'BSB'],
+    [
+      'Romans 5:8',
+      'God proves His love for us in this: While we were still sinners, Christ died [in our place]',
+      'Berean Standard Bible',
+    ],
+    ['Romans 16:25', 'Now to Him who is able to strengthen you by my gospel', 'BSB']
+  );
+  for (const r of results.slice(0, 2)) assert.equal(r.result, 'match', JSON.stringify(r));
+  assert.equal(results[2].result, 'match', JSON.stringify(results[2]));
+  assert.equal(results[3].result, 'match', JSON.stringify(results[3]));
+});
+
+test('one changed word is found, and the right text given', async () => {
+  const [r] = await check([
+    'John 3:16',
+    'For God so loved the world that He sent His one and only Son',
+    'BSB',
+  ]);
+  assert.equal(r.result, 'wording_differs');
+  assert.deepEqual(r.differences, [{ quoted: 'sent', text_has: 'gave' }]);
+  assert.match(
+    r.correct_text.text,
+    /^For God so loved the world that He gave His one and only Son/
+  );
+});
+
+test('words left out without an ellipsis are found', async () => {
+  const [r] = await check(['Genesis 1:1', 'In the beginning God created the earth', 'BSB']);
+  assert.equal(r.result, 'wording_differs');
+  assert.match(r.differences[0].text_has, /heavens/);
+});
+
+test('right words under the wrong name or the wrong verse are told apart', async () => {
+  const kjv = 'whosoever believeth in him should not perish, but have everlasting life';
+  const [name, verse] = await check(['John 3:16', kjv, 'BSB'], ['John 3:17', kjv, 'KJV']);
+  assert.equal(name.result, 'another_translation');
+  assert.match(name.say, /KJV/);
+  assert.equal(verse.result, 'another_verse');
+  assert.equal(verse.correct_reference, 'John 3:16');
+});
+
+test('a translation not held is never called checked', async () => {
+  const [r] = await check(['John 6:34', 'Sir, give us this bread always.', 'ESV']);
+  assert.equal(r.result, 'translation_not_held');
+  assert.ok(r.correct_text.text);
+});
+
+test('one bad reference does not lose the rest of the batch', async () => {
+  const results = await check(
+    ['Hezekiah 4:1', 'God helps those who help themselves'],
+    ['Psalm 23:1', 'The Lord is my shepherd', 'BSB'],
+    ['John 3:16, 18', 'Whoever believes in Him is not condemned', 'BSB']
+  );
+  assert.deepEqual(
+    results.map((r) => r.result),
+    ['unreadable_reference', 'match', 'match']
+  );
+  assert.match(results[1].capitals, /LORD/);
+});
+
+test('the doxology of Romans is read at 16:25, and its missing Greek is said', async () => {
+  const passage = await call('read_passage', {
+    reference: 'Romans 16:25',
+    translations: ['kjv', 'bsb'],
+  });
+  assert.match(passage.verses[0].kjv, /stablish/);
+  assert.equal(passage.verses[0].numbered_elsewhere_as.web, 'Romans 14:24');
+  assert.match(passage.not_in_the_greek_text, /Romans 16:25/);
+});
+
+test("the United Bible Societies' domain codes are not served", async () => {
+  const { verses } = await call('original_words', { reference: 'John 3:16' });
+  assert.ok(verses[0].words[0].class, 'the fields after the one removed still line up');
+  assert.doesNotMatch(JSON.stringify(verses), /domain/);
 });
 
 test('a bad reference is a tool error, not a protocol error', async () => {

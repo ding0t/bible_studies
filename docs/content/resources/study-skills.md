@@ -5,7 +5,7 @@ description: "The written instructions the AI behind this site follows to build,
 tags: ["ai", "study-method", "getting-started"]
 draft: false
 date_created: 2026-11-24
-date_modified: 2026-11-25
+date_modified: 2026-12-30
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -110,9 +110,9 @@ Both depend on this site's own drawing tools, so their text is kept with the
 ## Using them yourself
 
 The skills call on this site's Bible database tools by name, so they run best in the
-[workbench Getting Started sets up](getting-started.md). An assistant connected to the site's public
-connector receives the four study skills as ready-made prompts
-([For AI Assistants](../about/for-ai-assistants.md)). In an ordinary chat, the
+[workbench Getting Started sets up](getting-started.md). Four shorter ones do the same work with the
+site's public connector, and [Use This with Your AI](../about/use-with-your-ai.md) shows how to add them
+to Claude, ChatGPT, Copilot and others. In an ordinary chat, the
 [prompt card](guiding-ai-in-bible-study.md#the-prompt-card) carries their main rules in a form any
 assistant can follow, and [Spot the Mistake](spot-the-mistake.md) gives practice in catching what
 they catch.

@@ -68,9 +68,20 @@ short. `AGENTS.md` keeps the rules that break things if forgotten.
   the hook, `assets/search/` (the site search's index re-cut by the hook into per-word files, so
   `search_studies` reads the full text of every section a few words at a time), and the chronology bundled from `app/src/utils/chronology.js`. So it is never staler
   than the deploy, except the language data, which changes only when re-exported and published.
+  Which translations it serves is `TRANSLATIONS` in `export_connector.py`, written to
+  `assets/lang/translations.json`; the tools read that. `check_quotations` (`quotations.js`) follows
+  the rules of `references/build/quotation_check.py`. MACULA's semantic-domain codes are left out:
+  they are the United Bible Societies', used by permission given to MACULA alone.
   `npm run test:connector` (CONNECTOR_SITE=<built site>) runs in CI after the mkdocs build. Serve
   open-tier data and the CC BY-NC scrolls only; study-notes.db and TWOT never leave this machine.
   [For AI Assistants](../content/about/for-ai-assistants.md) is the human-readable side.
+- **The plugin is `plugin/`**: the connector's address and four study skills, for a reader to install in
+  their own assistant ([Use This with Your AI](../content/about/use-with-your-ai.md)). It is the only copy of
+  those skills: the connector's prompts and `/skills/` are read from it. It carries two manifests with the
+  same contents, `.claude-plugin/plugin.json` with `.mcp.json` for Claude, and `plugin.json` with `mcp.json`
+  for the shared format OpenAI and VS Code read; `utils/check_skills.py` checks that they agree and that
+  each skill names only the connector's tools. It is published as its own repository, `the-way-plugin`,
+  because installing a plugin downloads the whole repository it is in.
 - **Every Bible reference and Strong's tag on a page pops up.** `app/src/entries/popups.js`, loaded
   site-wide through `extra_javascript`, scans the rendered page (not the markdown) with
   `app/src/utils/scriptureRefs.js` and opens a card: the verse (WEB), its context, OpenBible

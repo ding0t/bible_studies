@@ -8,8 +8,6 @@ const MAX_VERSES = 12;
 const MAX_CHAPTERS_FOR_DISTINCTIONS = 3;
 
 export const SOURCES = {
-  web: 'World English Bible (public domain)',
-  bsb: 'Berean Standard Bible (public domain)',
   ult: 'unfoldingWord Literal Text, with its word alignment (CC BY-SA 4.0)',
   sblgnt: 'SBL Greek New Testament (CC BY 4.0)',
   wlc: 'Westminster Leningrad Codex (public domain), Masoretic numbering',
@@ -29,7 +27,6 @@ const WORD = [
   'lemma',
   'morph',
   'gloss',
-  'domain',
   'class',
   'role',
   'type',
@@ -45,6 +42,9 @@ const pretty = (label) => {
   const r = splitLabel(label);
   return r ? refLabel(r.book, r.chapter, r.verse) : label;
 };
+
+const numbering = (v) =>
+  v.numbering && Object.fromEntries(Object.entries(v.numbering).map(([k, at]) => [k, pretty(at)]));
 
 async function passage(data, input, cap = MAX_VERSES) {
   const ref = readRef(input);
@@ -71,27 +71,43 @@ async function withLexicon(data, ids) {
   return out;
 }
 
-export async function readPassage(data, { reference, include_original = true }) {
-  const { verses, note } = await passage(data, reference, 40);
+export async function readPassage(data, { reference, translations, include_original = true }) {
+  const [{ verses, note }, held] = await Promise.all([
+    passage(data, reference, 40),
+    data.translations(),
+  ]);
+  const codes = translations?.length
+    ? translations.map((t) => String(t).toLowerCase())
+    : Object.keys(held).filter((code) => held[code].shown);
+  const unknown = codes.filter((code) => !held[code]);
+  if (unknown.length)
+    throw new Error(
+      `Not held here: ${unknown.join(', ').toUpperCase()}. Ask for ${Object.keys(held).join(', ').toUpperCase()}.`
+    );
+  const greekMissing = (v) => include_original && !v.ot && !v.data.orig;
   return {
     reference,
     note,
     verses: verses.map(({ book, chapter, verse, data: v }) => ({
       reference: refLabel(book, chapter, verse),
-      web: v.web,
-      bsb: v.bsb,
-      ult: v.ult,
+      ...Object.fromEntries(codes.map((code) => [code, v[code]])),
       ...(include_original && { original: v.orig, septuagint: v.lxx }),
-      ...(v.numbering && { numbered_elsewhere_as: v.numbering }),
+      ...(v.numbering && { numbered_elsewhere_as: numbering(v) }),
     })),
+    ...(verses.some(greekMissing) && {
+      not_in_the_greek_text: `The SBL Greek New Testament does not print ${verses
+        .filter(greekMissing)
+        .map((v) => refLabel(v.book, v.chapter, v.verse))
+        .join(', ')}. See textual_notes before resting anything on it.`,
+    }),
     sources: [
-      SOURCES.web,
-      SOURCES.bsb,
-      SOURCES.ult,
+      ...codes.map((code) => `${code.toUpperCase()}: ${held[code].name} (${held[code].licence})`),
       ...(include_original ? [SOURCES.sblgnt, SOURCES.wlc, SOURCES.lxx] : []),
     ],
-    quoting:
-      'The WEB and BSB are public domain and may be quoted freely. Name the translation with every quotation.',
+    quoting: `Quote ${Object.keys(held)
+      .filter((code) => held[code].quote)
+      .join(', ')
+      .toUpperCase()} freely, and name the translation every time. Look up every verse you cite, and before you answer run check_quotations on all you quote.`,
   };
 }
 
@@ -329,8 +345,6 @@ export async function originalWords(data, { reference }) {
         };
       }),
     })),
-    domain_codes:
-      'Greek domains are Louw-Nida numbers (25.43 is "love, affection"); Hebrew domains are SDBH codes.',
     sources: [SOURCES.macula, SOURCES.stepbible],
   };
 }
@@ -365,7 +379,7 @@ export async function textualNotes(data, { reference }) {
     verses: verses
       .map(({ book, chapter, verse, data: v }) => ({
         reference: refLabel(book, chapter, verse),
-        numbered_elsewhere_as: v.numbering,
+        numbered_elsewhere_as: numbering(v),
         notes: (v.notes ?? []).map(([work, type, text]) => ({ source: work, type, text })),
         scroll_readings: (v.scrolls ?? []).map(([scroll, lemma, extant]) => ({
           scroll,

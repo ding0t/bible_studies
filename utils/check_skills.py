@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the agent skills in .claude/skills/ against the repo they describe.
+"""Check the agent skills in .claude/skills/ and plugin/skills/ against what they describe.
 
 Why this exists: a skill is instructions for an agent that will follow them literally, and nothing
 fails when one goes stale. A review on 2026-10-31 found the placement table still calling
@@ -19,12 +19,17 @@ Errors (exit non-zero):
 4. **Missing path.** A backticked repo path with a directory in it (`hooks/youth.py`,
    `docs/content/wisdom/`) that is not on disk. Paths with placeholders (`<slug>`, `*`) are skipped.
 
+A plugin skill (plugin/skills/) runs on a reader's machine with only the public connector, so there
+every backticked `name_like_this` must be a tool in app/src/connector/server.js, and a path of this
+repo is an error. The plugin's two manifests, one for each format assistants read, must agree.
+
 Warning: a SKILL.md over WORD_BUDGET words. SKILL.md is loaded whole every time the skill runs;
 detail belongs in a companion file it links to. See .claude/skills/README.md.
 
 Run from the repo root:  python3 utils/check_skills.py
 """
 
+import json
 import re
 import sys
 import unicodedata
@@ -33,6 +38,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SKILLS = ROOT / ".claude" / "skills"
 MCP_SERVER = ROOT / "references" / "build" / "mcp_server.py"
+PLUGIN = ROOT / "plugin"
+CONNECTOR = ROOT / "app" / "src" / "connector" / "server.js"
 
 # Lowered from 5,000 on 2026-11-23, when every SKILL.md was trimmed to under 2,300 words.
 WORD_BUDGET = 2500
@@ -165,12 +172,34 @@ def check_file(md: Path, tools: set[str], errors: list[str]) -> None:
                 errors.append(f"{rel}: path `{token}` does not exist")
 
 
+def check_plugin(errors: list[str]) -> None:
+    source = CONNECTOR.read_text(encoding="utf-8")
+    tools = set(re.findall(r"^    name: '(\w+)',$", source[: source.index("const RESOURCES")], re.M))
+    for md in sorted((PLUGIN / "skills").rglob("*.md")):
+        rel = md.relative_to(ROOT)
+        for token in CODE.findall(FENCE.sub("", md.read_text(encoding="utf-8"))):
+            if re.fullmatch(r"[a-z]+(_[a-z]+)+", token) and token not in tools:
+                errors.append(f"{rel}: `{token}` is not a tool of the public connector")
+            if looks_like_path(token):
+                errors.append(f"{rel}: path `{token}` does not exist where this skill runs")
+    claude = json.loads((PLUGIN / ".claude-plugin" / "plugin.json").read_text(encoding="utf-8"))
+    portable = json.loads((PLUGIN / "plugin.json").read_text(encoding="utf-8"))
+    portable.pop("$schema")
+    if claude != portable:
+        errors.append("plugin/plugin.json and plugin/.claude-plugin/plugin.json differ")
+    urls = {server["url"] for name in (".mcp.json", "mcp.json")
+            for server in json.loads((PLUGIN / name).read_text(encoding="utf-8"))["mcpServers"].values()}
+    if len(urls) != 1:
+        errors.append("plugin/.mcp.json and plugin/mcp.json give different addresses")
+
+
 def main() -> int:
     errors: list[str] = []
     warnings: list[str] = []
     tools = registered_tools()
 
-    for skill in sorted(p for p in SKILLS.iterdir() if (p / "SKILL.md").exists()):
+    skills = [p for root in (SKILLS, PLUGIN / "skills") for p in root.iterdir() if (p / "SKILL.md").exists()]
+    for skill in sorted(skills):
         skill_md = skill / "SKILL.md"
         text = skill_md.read_text(encoding="utf-8")
         fm = frontmatter(text)
@@ -191,6 +220,7 @@ def main() -> int:
 
     for md in sorted(SKILLS.rglob("*.md")):
         check_file(md, tools, errors)
+    check_plugin(errors)
 
     for w in warnings:
         print(f"warning: {w}")

@@ -14,7 +14,8 @@ Seven outputs, all from the pages draft_pages.py kept, so a draft never reaches 
   an assistant reading 200 pages. The generated commentary chapter pages are described by their
   URL pattern instead of listed, since there are about 790 of them.
 - **The study skills** (.claude/skills/) at /skills/<name>/, the method every study here is built
-  and checked with, readable by anyone and served as the connector's prompts.
+  and checked with, readable by anyone; and beside them the plugin's (plugin/skills/), the same
+  method written for the connector's tools, which it serves as its prompts.
 - **assets/gospel.json**, the gospel section of the home page, which llms.txt also opens with and
   the connector's first tool serves.
 - **assets/studies-index.json**, every page's title, URL, thesis, passage, questions and tags, for
@@ -62,7 +63,7 @@ _PLACEHOLDER = "<!-- study-questions -->"
 _GOSPEL = re.compile(r"^## The gospel\n(.*?)(?=^## )", re.MULTILINE | re.DOTALL)
 _GOSPEL_REF = re.compile(r"\(((?:[1-3] )?[A-Z][a-z]+ \d+:\d+(?:-\d+)?)\)")
 _COMMENTARY = "commentaries/"
-# The study skills, published at /skills/ for anyone to read and for the connector's prompts.
+# The study skills, published at /skills/ for anyone to read.
 # one-minute-comic is left out: it draws the site's own comics and needs its tooling.
 _SKILLS = ("develop-bible-study", "review-bible-study", "read-bible-study", "simplify-bible-study")
 
@@ -212,12 +213,22 @@ def _llms_txt(config) -> str:
         f"- [Glossary]({site}glossary/index.md): terms used across the studies.",
         f"- [Public connector]({site}mcp): an MCP server (Streamable HTTP) with the gospel, study search,"
         " the Hebrew and Greek under every verse, word studies, what translations hide, quotations,"
-        " manuscript readings, the chronology and the prophetic outline. Add it to an assistant as a"
-        " connector to answer from this site's data.",
+        " manuscript readings, a check on quotations, the chronology and the prophetic outline. Add it"
+        " to an assistant as a connector to answer from this site's data.",
+        f"- [Use this with your AI]({site}about/use-with-your-ai/index.md): how to add the connector and its"
+        " study skills to Claude, ChatGPT, Copilot and others.",
         "",
         "## How the studies are made",
         "",
-        "The method every study is built and checked with, as instructions an assistant can follow:",
+        "The method every study is built and checked with, as instructions an assistant can follow. With the"
+        " connector, use the four written for its tools:",
+        "",
+        f"- [Answer from Scripture]({site}skills/answer-from-scripture/SKILL.md),"
+        f" [Study a passage]({site}skills/study-a-passage/SKILL.md),"
+        f" [Study a word]({site}skills/study-a-word/SKILL.md) and"
+        f" [Check a Bible study]({site}skills/check-a-bible-study/SKILL.md).",
+        "",
+        "The site's own, written for its source repository:",
         "",
         f"- [Develop a Bible study]({site}skills/develop-bible-study/SKILL.md): exegesis before"
         " application, the words in Hebrew and Greek, genre, then the bridge to today.",
@@ -341,6 +352,10 @@ def on_post_build(config):
             out = site_dir / "skills" / name / source.name
             out.parent.mkdir(parents=True, exist_ok=True)
             out.write_text(source.read_text(encoding="utf-8"), encoding="utf-8")
+    for source in (Path(config["config_file_path"]).parent / "plugin" / "skills").glob("*/SKILL.md"):
+        out = site_dir / "skills" / source.parent.name / source.name
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(source.read_text(encoding="utf-8"), encoding="utf-8")
     # The skills link their corpus cases here, one level up.
     (site_dir / "skills" / "why-the-rules.md").write_text(
         (skills / "why-the-rules.md").read_text(encoding="utf-8"), encoding="utf-8")

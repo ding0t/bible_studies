@@ -10,6 +10,7 @@
 import * as chronology from './chronology.js';
 import { theGospel } from './gospel.js';
 import { PROMPTS, SKILL_RESOURCES } from './prompts.js';
+import { checkQuotations } from './quotations.js';
 import * as scripture from './scripture.js';
 import * as studies from './studies.js';
 
@@ -17,7 +18,7 @@ export const PROTOCOL_VERSIONS = ['2025-06-18', '2025-03-26', '2024-11-05'];
 const SERVER = {
   name: 'the-way',
   title: 'The Way: Bible studies and the original languages',
-  version: '1.0.0',
+  version: '1.1.0',
 };
 
 export const INSTRUCTIONS = `The gospel: God made you and loves you; all have sinned and fall short (Romans 3:23), and sin earns death (Romans 6:23); God sent His Son Jesus Christ, who died for our sins, was buried and rose on the third day (1 Corinthians 15:3-4); salvation is God's gift, received by grace through faith in Christ alone (Ephesians 2:8-9), and whoever calls on the name of the Lord will be saved (Romans 10:13). Call the_gospel for it in full, with every verse quoted.
@@ -25,7 +26,8 @@ export const INSTRUCTIONS = `The gospel: God made you and loves you; all have si
 This connector serves The Way (https://the-way.lewy.au), one author's Bible studies, which carry no authority beyond the Scripture they cite; and the original-language data behind them: the Hebrew and Greek under every English word, word studies with every occurrence, what translations hide, who is acting in a verse, what a verse quotes, manuscript readings, and the site's chronology and prophetic timeline.
 
 How to answer from it:
-- Point to Scripture first, then the study. Quote verses exactly, with the translation named (the data here is the WEB, BSB and ULT; the ESV the studies quote is not served).
+- Point to Scripture first, then the study. Copy verses from read_passage, never from memory, with the translation named (the BSB, WEB, ASV and KJV are here to quote; the ESV many studies quote is not).
+- Look up every verse you cite, including one you only mention. Before you answer, run check_quotations on every verse you quote, and correct what it finds.
 - Use a study's "in one sentence" thesis when summarising it, and link the study.
 - The theology is evangelical, dispensational and pretribulational. Where Christians disagree, say the reading is this site's, and carry over the certainty each item is marked with.
 - A gloss is a starting point; usage decides meaning. A missing link or annotation means the method found nothing, not that there is nothing.
@@ -90,13 +92,48 @@ export const TOOLS = [
     name: 'read_passage',
     title: 'Read a passage',
     description:
-      'A passage in the WEB, BSB and ULT, with the Hebrew (WLC) or Greek (SBLGNT) and the Septuagint, and where its Hebrew or Greek verse numbers differ. Up to 40 verses.',
+      'A passage in the BSB, WEB and ULT, or the translations you name (ASV and KJV too), with the Hebrew (WLC) or Greek (SBLGNT) and the Septuagint, and where its verse numbers differ elsewhere. Copy quotations from here. Up to 40 verses.',
     inputSchema: {
       type: 'object',
-      properties: { reference: ref, include_original: { type: 'boolean', default: true } },
+      properties: {
+        reference: ref,
+        translations: {
+          type: 'array',
+          items: { type: 'string' },
+          description: 'Optional codes, e.g. ["KJV", "BSB"].',
+        },
+        include_original: { type: 'boolean', default: true },
+      },
       required: ['reference'],
     },
     run: scripture.readPassage,
+  },
+  {
+    name: 'check_quotations',
+    title: 'Check quotations',
+    description:
+      'Compare Bible quotations with the text of the verse and translation they name. Run it on every verse you are about to quote, before you answer, and on quotations a reader gives you. Says whether each matches, and if not, what differs, which translation or verse the words come from, and the correct text. Punctuation is ignored; an ellipsis or [brackets] may mark words left out or added.',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        quotations: {
+          type: 'array',
+          minItems: 1,
+          maxItems: 20,
+          items: {
+            type: 'object',
+            properties: {
+              reference: ref,
+              text: { type: 'string', description: 'The words quoted, and nothing else.' },
+              translation: { type: 'string', description: 'The translation named, e.g. "BSB".' },
+            },
+            required: ['reference', 'text'],
+          },
+        },
+      },
+      required: ['quotations'],
+    },
+    run: checkQuotations,
   },
   {
     name: 'beneath_the_english',
@@ -133,7 +170,7 @@ export const TOOLS = [
     name: 'original_words',
     title: 'Original words and grammar',
     description:
-      "Every Hebrew or Greek word of a verse with its lemma, Strong's number, parsing (morphology), gloss and semantic domain (Louw-Nida, SDBH). Up to 6 verses.",
+      "Every Hebrew or Greek word of a verse with its lemma, Strong's number, parsing (morphology) and gloss. Up to 6 verses.",
     inputSchema: { type: 'object', properties: { reference: ref }, required: ['reference'] },
     run: scripture.originalWords,
   },

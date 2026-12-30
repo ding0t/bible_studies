@@ -32,6 +32,7 @@ export function createData(fetchText) {
     readingBook: (book) => json(`assets/popups/verses/${book}.json`),
     studiesIndex: () => json('assets/studies-index.json'),
     studiesByPassage: () => json('assets/popups/studies.json'),
+    translations: () => json('assets/lang/translations.json'),
     grammar: () => json('assets/lang/grammar.json'),
     searchSections: () => json('assets/search/sections.json'),
     searchTerms: (prefix) => json(`assets/search/terms/${prefix}.json`),
@@ -44,12 +45,15 @@ function bucket(id) {
 
 // A reference as a user or an AI types it: "john 3:16", "1 cor 13", "Ps. 23:1-3". The site's parser
 // wants a capitalised book name (in prose "job 3" is a noun), so capitalise before parsing.
-export function readRef(input) {
-  if (!input) return null;
-  const text = String(input)
+export function capitalised(input) {
+  return String(input ?? '')
     .trim()
     .replace(/\b([a-z])/g, (c) => c.toUpperCase());
-  const ref = parseRef(text);
+}
+
+export function readRef(input) {
+  if (!input) return null;
+  const ref = parseRef(capitalised(input));
   if (!ref) return null;
   return ref;
 }

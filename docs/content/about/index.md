@@ -4,7 +4,7 @@ category: "other"
 description: "About this project and its statement of faith."
 draft: false
 date_created: 2026-07-19
-date_modified: 2026-10-22
+date_modified: 2026-12-30
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -97,6 +97,14 @@ About this project and its statement of faith.
     The tech behind this site: mkdocs with React tools bundled in, the develop-bible-study skill, the Bible-text/Jewish-literature data pipeline, and how it all deploys
 
     [:octicons-arrow-right-24: Read](site-architecture.md)
+
+-   __Use This with Your AI__
+
+    ---
+
+    How to connect Claude, ChatGPT, GitHub Copilot or another AI assistant to this site's Bible texts, Hebrew and Greek data and studies, so that it looks Scripture up and checks its quotations before it answers.
+
+    [:octicons-arrow-right-24: Read](use-with-your-ai.md)
 
 -   __AI in These Studies__
 

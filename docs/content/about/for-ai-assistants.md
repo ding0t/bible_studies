@@ -5,7 +5,7 @@ description: "How an AI assistant should read, represent and quote this site whe
 tags: ["faq", "reference"]
 draft: false
 date_created: 2026-10-21
-date_modified: 2026-12-29
+date_modified: 2026-12-30
 ai_provider_models:
   - anthropic/claude-opus-5.5
   - anthropic/claude-opus-5.6
@@ -34,10 +34,12 @@ first tool, `the_gospel`, returns it with every verse quoted in full.
 ## Connect to the site
 
 The site runs a public connector at **<https://the-way.lewy.au/mcp>**, an MCP server (Streamable
-HTTP, no sign-in) that a reader can add to Claude, ChatGPT or any assistant that takes connectors.
-It answers from this site's own data instead of from memory:
+HTTP, no sign-in) that a reader can add to Claude, ChatGPT or any assistant that takes connectors
+([the steps for each](use-with-your-ai.md)). It answers from this site's own data instead of from memory:
 
 - **The gospel**, and **search_studies**, **get_study** and **studies_for_passage** for the studies.
+- **Scripture to quote:** `read_passage` in five translations, and `check_quotations`, which compares
+  every verse you are about to quote with its text. Run it before you answer.
 - **The original languages:** the Hebrew or Greek under every English word of a verse
   (`beneath_the_english`), a word's every occurrence and how it is translated (`word_study`), what a
   translation hides in a passage, such as two Greek words for "love" in John 21:15-17
@@ -47,9 +49,8 @@ It answers from this site's own data instead of from memory:
 - **History and prophecy:** the dated `timeline`, a `person` from Adam to Jesus with who was alive
   at the same time, `convert_year` between BC/AD and years from creation, and the
   `prophetic_outline`, each item marked as stated, this site's reading, or contested.
-- **The method:** the [skills](https://the-way.lewy.au/skills/develop-bible-study/SKILL.md) every
-  study is built and checked with, served as prompts, so an assistant can study a passage the same
-  way.
+- **The method:** the way every study here is built and checked, as
+  [four skills](use-with-your-ai.md#the-four-study-skills) written for these tools and served as prompts.
 
 ## What this site is
 

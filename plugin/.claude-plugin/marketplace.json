@@ -1,0 +1,14 @@
+{
+  "name": "the-way",
+  "description": "Bible study tools from the-way.lewy.au",
+  "owner": { "name": "The Way" },
+  "plugins": [
+    {
+      "name": "the-way",
+      "source": "./",
+      "description": "Bible study from the text, with the Hebrew and Greek, and a check on every quotation.",
+      "category": "education",
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_USE" }
+    }
+  ]
+}
