@@ -58,6 +58,14 @@ About this project and its statement of faith.
 
     [:octicons-arrow-right-24: Read](copyright.md)
 
+-   __Who Were the Early Church Fathers?__
+
+    ---
+
+    Who taught the church fathers, from the apostles to Eusebius: a drawn lineage that marks what is first-hand, reported or disputed, what each man wrote, and whether this site holds it.
+
+    [:octicons-arrow-right-24: Read](early-church-fathers.md)
+
 -   __For AI Assistants__
 
     ---

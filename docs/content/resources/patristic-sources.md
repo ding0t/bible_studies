@@ -10,6 +10,7 @@ date_modified: 2026-12-30
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
+  - anthropic/claude-opus-5.6
 ---
 
 # Patristic sources
@@ -20,6 +21,8 @@ in the New Testament at all. Everything else comes from the early church fathers
 tradition, and those sources vary enormously in reliability.
 
 This page catalogues what this site actually consults, and how much weight each one carries.
+[Who Were the Early Church Fathers?](../about/early-church-fathers.md) introduces the men themselves, with a
+chart of who taught whom.
 
 ## Why grade traditions rather than repeat them
 
