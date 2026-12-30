@@ -16,6 +16,9 @@ punctuation is not. What an author may do is allowed for: leave words out at an 
     capitals   the same words with different capitals inside the quotation
     unchecked  the text could not be read: a version not held, or a reference that will not parse
 
+An early church writing is read the same way from "..." (*Against Heresies* 3.3.3), where the database holds
+it. The Apostolic Fathers are held in one translation of several in use, so other words there are unchecked.
+
 It changes nothing. Exits 0 when all that could be checked agree, 1 when something differs. The ESV and
 the other commercial versions are only in study-notes.db; without it their quotations are unchecked.
 """
@@ -24,6 +27,7 @@ from __future__ import annotations
 import argparse
 import collections
 import difflib
+import functools
 import json
 import re
 import sys
@@ -31,6 +35,7 @@ from dataclasses import asdict, dataclass
 
 import bible_refs
 import cross_study_claims as claims
+import fathers
 import library
 import query
 import study_notes_query
@@ -39,6 +44,7 @@ COMMERCIAL = ("ESV", "NIV", "NKJV", "CSB", "NASB", "LSB", "NLT")
 OPEN = ("BSB", "WEB", "KJV", "ASV", "YLT")
 _VERSION = rf"(?:{'|'.join(COMMERCIAL + OPEN)})"
 _CITATION = re.compile(rf"\(((?:[^()]|\n)*?\d(?:[^()]|\n)*?),\s+({_VERSION})\b([^()]*)\)")
+_FATHER = re.compile(r"\(((?:[^()*]*,\s*)?\*[^*()]+\*,?\s+\d[\d.:]*(?:[-–]\d+)?)[^()]*\)")
 _BARE = re.compile(rf"\(({_VERSION})\)")
 _BLOCK = re.compile(rf"^([ \t]*)> ✝️ ([^\n(]+?) \(({_VERSION})\)[^\n]*((?:\n[ \t]*>[^\n]*)*)", re.M)
 _NOT_THE_TEXT = re.compile(r"Study Bible|note|introduction|Apocrypha|LXX|margin|adapted|paraphras", re.I)
@@ -72,6 +78,10 @@ class Texts:
     def __init__(self):
         self._held: dict[str, dict[Verse, str]] = {}
 
+    @functools.cached_property
+    def fathers(self) -> Fathers:
+        return Fathers()
+
     def verses(self, version: str) -> dict[Verse, str]:
         if version not in self._held:
             self._held[version] = self._read(version)
@@ -91,6 +101,38 @@ class Texts:
         held = {(r["book"], r["chapter"], r["verse"]): r["text"] or "" for r in rows}
         conn.close()
         return held
+
+
+class Fathers:
+    """The early church writings, by citation: (their name, their sections' words, the chapter's) or None."""
+
+    def __init__(self):
+        self.conn = query.connect()
+        self.held = fathers.writings(self.conn)
+
+    def compare(self, quoted: str, citation: str) -> tuple[str, str, str] | None:
+        """(kind, the edition, what to say), or None for a writing the database does not hold."""
+        try:
+            writing, kind, numbers, end = fathers.resolve(self.held, citation.replace("*", ""))
+        except ValueError:
+            return None
+        try:
+            rows, extra = fathers._sections(self.conn, writing, kind, numbers, end)
+        except ValueError as e:
+            return "verse", writing["work_id"], str(e)
+        if rows is None:
+            return "unchecked", writing["work_id"], "the citation gives no chapter"
+        fragments = _fragments(quoted)
+        source = [w for r in rows for w in _words(r["text"])]
+        if _in_order(fragments, source, fold=True):
+            return "ok", writing["work_id"], ""
+        for r in self.conn.execute("SELECT chapter, section, text FROM father_text WHERE writing=? AND work_id=? ORDER BY position",
+                                   (writing["writing"], writing["work_id"])):
+            if sum(map(len, fragments)) > 3 and _in_order(fragments, _words(r["text"]), fold=True):
+                return "verse", writing["work_id"], f"the words are at {fathers.cite(writing, r['chapter'], r['section'])}"
+        if writing["work_id"] == "fathers-lake-en":
+            return "unchecked", writing["work_id"], "not in Lake's translation, the one held here"
+        return "words", writing["work_id"], _difference(fragments, source)
 
 
 def _words(text: str) -> list[str]:
@@ -299,8 +341,21 @@ def quotations(text: str) -> list[tuple[int, str, list[str], str]]:
     return sorted(found, key=lambda q: q[0])
 
 
+def fathers_quoted(text: str) -> list[tuple[int, str, str]]:
+    """(offset, words quoted, citation) for every quotation followed by an early writing's title and place."""
+    text = _TAG.sub(_blank, _WRONG_ON_PURPOSE.sub(_blank, text))
+    return [(*quote, hit[1]) for hit in _FATHER.finditer(text) if (quote := _quote_before(text, hit.start()))]
+
+
 def check_study(slug: str, text: str, texts: Texts) -> tuple[collections.Counter, list[Finding]]:
     counts, findings = collections.Counter(), []
+    for offset, quoted, citation in fathers_quoted(text):
+        if answer := texts.fathers.compare(quoted, citation):
+            kind, edition, detail = answer
+            counts[kind] += 1
+            if kind != "ok":
+                findings.append(Finding(slug, text.count("\n", 0, offset) + 1, kind, re.sub(r"\s+", " ", citation), edition,
+                                        re.sub(r"\s+", " ", quoted).strip()[:160], detail))
     for offset, quoted, citations, version in quotations(text):
         answers = [(citation, *compare(quoted, citation, version, texts)) for citation in citations]
         citation, kind, detail = next((a for a in answers if a[1] == "ok"), answers[0])

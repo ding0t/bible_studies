@@ -37,6 +37,7 @@ from dataclasses import dataclass, field
 
 import bible_refs
 import edersheim
+import fathers
 import library
 import query
 import source_catalog
@@ -87,6 +88,9 @@ REGISTRY: dict[str, Spec] = {
     "bible_names": Spec(query.lookup_names, "bible-text"),
     "bible_lists": Spec(query.lookup_lists, "bible-text"),
     "bible_works": Spec(query.list_works, "bible-text"),
+    "fathers_search": Spec(fathers.lookup_search, "bible-text"),
+    "fathers_read": Spec(fathers.lookup_read, "bible-text"),
+    "fathers_on_passage": Spec(fathers.lookup_on_passage, "bible-text"),
     "review_gaps": Spec(study_gaps.lookup_gaps, "bible-text"),
     # study-notes.db
     "study_verse": Spec(study_notes_query.lookup_verse, "study-notes"),

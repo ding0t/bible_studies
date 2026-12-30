@@ -70,6 +70,8 @@ Then read it as the kind of writing it is:
 - State the principle in a sentence. Find where Scripture teaches it outright, since a story shows a
   truth more often than it establishes one.
 - Say what the passage shows about God: finish the sentence "this shows that God…".
+- `fathers_on_passage` shows who used the passage in the first centuries, and `read_father` what he said. Give
+  his date, and weigh him as an early reader: the point rests on the passage.
 - Now compare the site's studies (`get_study`) and any commentary. Where they differ from you, go back
   to the text and weigh the reasons.
 

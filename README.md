@@ -45,7 +45,7 @@ Dev server at http://localhost:4321/.
 
 ### Bible-text database (word studies, cross-references)
 
-The quick way is to download the open edition (123 MB, about 1 GB unpacked). It has the openly licensed texts, and
+The quick way is to download the open edition (125 MB, about 1 GB unpacked). It has the openly licensed texts, and
 needs no source files:
 
 ```bash

@@ -9,6 +9,7 @@ import { join } from 'node:path';
 import { test } from 'node:test';
 
 import { createData } from './data.js';
+import { resolve } from './fathers.js';
 import { handleHttp, handleMessage, MAX_BATCH, MAX_BYTES, TOOLS } from './server.js';
 
 const SITE = process.env.CONNECTOR_SITE ?? join(import.meta.dirname, '../../../site');
@@ -226,6 +227,62 @@ test("the United Bible Societies' domain codes are not served", async () => {
   const { verses } = await call('original_words', { reference: 'John 3:16' });
   assert.ok(verses[0].words[0].class, 'the fields after the one removed still line up');
   assert.doesNotMatch(JSON.stringify(verses), /domain/);
+});
+
+test('a father is found by his citation, however it is written', async () => {
+  const citations = JSON.parse(
+    await readFile(join(import.meta.dirname, 'fathers_citations.json'), 'utf8')
+  );
+  const writings = await data.fathers();
+  for (const [citation, id, kind, numbers] of citations) {
+    if (!id) assert.throws(() => resolve(writings, citation), Error, citation);
+    else {
+      const read = resolve(writings, citation);
+      assert.deepEqual([read.writing.id, read.kind ?? '', read.numbers], [id, kind, numbers]);
+    }
+  }
+});
+
+test('a father is read with his date, his Greek and any doubt about who wrote it', async () => {
+  const ignatius = await call('read_father', { citation: 'Ignatius, Smyrnaeans 7.1' });
+  assert.match(ignatius.date, /107/);
+  assert.match(ignatius.sections[0].text, /the Eucharist is the flesh of our Saviour/);
+  assert.match(ignatius.sections[0].greek, /σάρκα/);
+  assert.match(ignatius.how_to_use, /not Scripture/);
+  assert.match(
+    (await call('read_father', { citation: '2 Clement 1' })).authorship,
+    /did not write/
+  );
+  const contents = await call('read_father', { citation: 'Irenaeus' });
+  assert.ok(contents.contents.length > 150);
+});
+
+test('the fathers are found by a verse and by their words', async () => {
+  const { places } = await call('fathers_on_passage', { reference: 'Matthew 28:19' });
+  assert.ok(places.some((p) => p.citation === 'Didache 7'));
+  const none = await call('fathers_on_passage', { reference: 'Philemon 3' });
+  assert.equal(none.found, 0);
+  assert.match(none.next, /does not show/);
+  const { results } = await call('search_fathers', { query: 'eucharist flesh of our Saviour' });
+  assert.equal(results[0].citation, 'Ignatius, To the Smyrnaeans 7.1');
+  const only = await call('search_fathers', { query: 'Antichrist', writer: 'Irenaeus' });
+  assert.ok(only.results.every((r) => r.citation.startsWith('Irenaeus')));
+});
+
+test("a father's words are checked as his, and a verse as Scripture", async () => {
+  const flesh = 'the Eucharist is the flesh of our Saviour Jesus Christ';
+  const [right, changed, place, paul] = await check(
+    ['Ignatius, Smyrnaeans 7.1', flesh],
+    ['Ignatius, Smyrnaeans 7.1', flesh.replace('is the flesh', 'means the flesh')],
+    ['Ignatius, Smyrnaeans 7.2', flesh],
+    ['Ephesians 2:8', 'For it is by grace you have been saved through faith', 'BSB']
+  );
+  assert.equal(right.result, 'match');
+  assert.match(right.say, /Lake/);
+  assert.deepEqual(changed.differences, [{ quoted: 'means', text_has: 'is' }]);
+  assert.equal(place.correct_reference, 'Ignatius, To the Smyrnaeans 7.1');
+  assert.equal(paul.result, 'match');
+  assert.equal(paul.early_writing, undefined);
 });
 
 test('a bad reference is a tool error, not a protocol error', async () => {

@@ -72,6 +72,8 @@ short. `AGENTS.md` keeps the rules that break things if forgotten.
   `assets/lang/translations.json`; the tools read that. `check_quotations` (`quotations.js`) follows
   the rules of `references/build/quotation_check.py`. MACULA's semantic-domain codes are left out:
   they are the United Bible Societies', used by permission given to MACULA alone.
+  The early church writings are `assets/lang/fathers/`, from `export_fathers.py`, read by `fathers.js`. A citation
+  is read there and in `references/build/fathers.py` by the same rules, and both are tested on `fathers_citations.json`.
   `npm run test:connector` (CONNECTOR_SITE=<built site>) runs in CI after the mkdocs build. Serve
   open-tier data and the CC BY-NC scrolls only; study-notes.db and TWOT never leave this machine.
   [For AI Assistants](../content/about/for-ai-assistants.md) is the human-readable side.
@@ -80,7 +82,7 @@ short. `AGENTS.md` keeps the rules that break things if forgotten.
   `/visit` answer 429 until midnight UTC, and so do the account's other Workers; the site's pages are static
   files and stay up, and nothing is billed. Two things guard it:
   - *Size, in the Worker* (`server.js`, `quotations.js`, `studies.js`): 64 KB and 10 messages a request, 1,500
-    words a quotation check, 30 words a search. When adding a tool, time it: on a Mac every
+    words a quotation check, 30 words a search of the studies and 12 of the fathers. When adding a tool, time it: on a Mac every
     tool answers an ordinary question in under 8 ms.
   - *Rate, in front of the Worker*: a rate limiting rule on the zone blocks an address for 10 seconds after
     20 requests to `/mcp` in 10 seconds. It has to be there: a request the Worker refuses has already been

@@ -1,0 +1,592 @@
+# The early church writings in the database, and how fathers_text.py finds each one in its source.
+#
+# date       the usual scholarly range. Few are certain.
+# authorship said only where the name is doubted or the work is anonymous.
+# link       what ties the writer to the apostles, from a text held here where there is one.
+# names      other names people cite it by; the author and title already count.
+# main       the one meant when only the author is named.
+#
+# Left out on purpose: the letters under Ignatius's name that he did not write and the longer version of the
+# seven he did (both in the Ante-Nicene Fathers), and Lake and Oulton's English Eusebius (1926-32), which is too
+# recent to pass on.
+
+[editions.lake-en]
+title = "The Apostolic Fathers, trans. Kirsopp Lake (1912-13)"
+language = "en"
+license = "Creative Commons: BY-SA 4.0"
+url = "https://github.com/PerseusDL/canonical-greekLit"
+commit = "7d430e754771db61a4ae6dc3e79965bf937623e9"
+attribution = "Kirsopp Lake, The Apostolic Fathers (Loeb Classical Library, 1912-13); digital text by the Perseus Digital Library, Tufts University, CC BY-SA 4.0"
+
+[editions.lake-grc]
+title = "The Apostolic Fathers in Greek, ed. Kirsopp Lake (1912-17)"
+language = "grc"
+license = "Creative Commons: BY-SA 4.0"
+url = "https://github.com/OpenGreekAndLatin/First1KGreek"
+commit = "7d1ceb0a8849a07f79705836bd573917432bd173"
+attribution = "Kirsopp Lake, The Apostolic Fathers (Loeb Classical Library, 1912-17); digital text by the Open Greek and Latin Project, Leipzig, CC BY-SA 4.0"
+
+[editions.anf]
+title = "Ante-Nicene Fathers, ed. Alexander Roberts, James Donaldson and A. Cleveland Coxe (1885-87)"
+language = "en"
+license = "Public Domain"
+url = "https://tertullian.org/fathers2/"
+attribution = "Ante-Nicene Fathers, ed. Roberts, Donaldson and Coxe (1885-87); text from tertullian.org"
+
+# tertullian.org does not have volume 9. Wikisource does, and names its licence.
+[editions.anf9]
+title = "Ante-Nicene Fathers, vol. 9, ed. Allan Menzies (1896-97)"
+language = "en"
+license = "Creative Commons: BY-SA 4.0"
+url = "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IX"
+commit = "revisions 12653879 and 11999026"
+attribution = "D. M. Kay, trans., in Ante-Nicene Fathers, vol. 9 (public domain); digital text by the contributors to Wikisource, CC BY-SA 4.0"
+
+[editions.npnf]
+title = "Eusebius: Church History, trans. and annotated by Arthur Cushman McGiffert (1890)"
+language = "en"
+license = "Public Domain"
+url = "https://tertullian.org/fathers2/"
+attribution = "Nicene and Post-Nicene Fathers, Series 2, vol. 1, trans. A. C. McGiffert (1890); text from tertullian.org"
+
+# ---- The Apostolic Fathers: Lake's Greek and English, section for section -----------------------------------
+# `cites` is the same work in the Ante-Nicene Fathers, whose footnotes name the Bible verses. Lake's seldom do.
+
+[[writing]]
+id = "1-clement"
+author = "Clement of Rome"
+title = "1 Clement"
+date = "about 96"
+authorship = "Sent by the church at Rome. The letter names no writer; early writers call it Clement's."
+link = "Irenaeus says Clement had seen the apostles (Against Heresies 3.3.3)."
+names = ["First Epistle of Clement to the Corinthians", "I Clement"]
+edition = "lake"
+tei = "tlg1271/tlg001/tlg1271.tlg001"
+cites = "ANF-01/anf01-05"
+cites_to = 56  # that edition lost chapters 58-63 with a leaf of the manuscript, and numbers the end differently
+misprints = { "follow ed" = "followed" }
+
+[[writing]]
+id = "2-clement"
+author = "Unknown"
+title = "2 Clement"
+date = "about 120-160"
+authorship = "An early sermon by an unknown preacher, long copied with 1 Clement. Clement did not write it."
+names = ["Second Epistle of Clement to the Corinthians", "II Clement"]
+edition = "lake"
+tei = "tlg1271/tlg002/tlg1271.tlg002"
+cites = "ANF-07/anf07-55"
+misprints = { "Mt. 7, 21" = " " }
+
+[[writing]]
+id = "ignatius-ephesians"
+author = "Ignatius of Antioch"
+title = "To the Ephesians"
+date = "about 107-117"
+link = "Eusebius calls him the second bishop of Antioch after Peter (Church History 3.36)."
+edition = "lake"
+tei = "tlg1443/tlg001/tlg1443.tlg001"
+letter = "1"
+cites = "ANF-01/anf01-16"
+short_version = true
+
+[[writing]]
+id = "ignatius-magnesians"
+author = "Ignatius of Antioch"
+title = "To the Magnesians"
+date = "about 107-117"
+link = "Eusebius calls him the second bishop of Antioch after Peter (Church History 3.36)."
+edition = "lake"
+tei = "tlg1443/tlg001/tlg1443.tlg001"
+letter = "2"
+cites = "ANF-01/anf01-17"
+short_version = true
+
+[[writing]]
+id = "ignatius-trallians"
+author = "Ignatius of Antioch"
+title = "To the Trallians"
+date = "about 107-117"
+link = "Eusebius calls him the second bishop of Antioch after Peter (Church History 3.36)."
+edition = "lake"
+tei = "tlg1443/tlg001/tlg1443.tlg001"
+letter = "3"
+cites = "ANF-01/anf01-18"
+short_version = true
+
+[[writing]]
+id = "ignatius-romans"
+author = "Ignatius of Antioch"
+title = "To the Romans"
+date = "about 107-117"
+link = "Eusebius calls him the second bishop of Antioch after Peter (Church History 3.36)."
+edition = "lake"
+tei = "tlg1443/tlg001/tlg1443.tlg001"
+letter = "4"
+cites = "ANF-01/anf01-19"
+short_version = true
+
+[[writing]]
+id = "ignatius-philadelphians"
+author = "Ignatius of Antioch"
+title = "To the Philadelphians"
+date = "about 107-117"
+link = "Eusebius calls him the second bishop of Antioch after Peter (Church History 3.36)."
+edition = "lake"
+tei = "tlg1443/tlg001/tlg1443.tlg001"
+letter = "5"
+cites = "ANF-01/anf01-20"
+short_version = true
+
+[[writing]]
+id = "ignatius-smyrnaeans"
+author = "Ignatius of Antioch"
+title = "To the Smyrnaeans"
+date = "about 107-117"
+link = "Eusebius calls him the second bishop of Antioch after Peter (Church History 3.36)."
+edition = "lake"
+tei = "tlg1443/tlg001/tlg1443.tlg001"
+letter = "6"
+cites = "ANF-01/anf01-21"
+short_version = true
+misprints = { "Th ey abstain" = "They abstain", "πρυσευχῆς" = "προσευχῆς" }
+
+[[writing]]
+id = "ignatius-polycarp"
+author = "Ignatius of Antioch"
+title = "To Polycarp"
+date = "about 107-117"
+link = "Eusebius calls him the second bishop of Antioch after Peter (Church History 3.36)."
+edition = "lake"
+tei = "tlg1443/tlg001/tlg1443.tlg001"
+letter = "7"
+cites = "ANF-01/anf01-22"
+short_version = true
+
+[[writing]]
+id = "polycarp-philippians"
+author = "Polycarp of Smyrna"
+title = "To the Philippians"
+date = "about 110-140"
+link = "Irenaeus, who saw him in his youth, says he was taught by apostles and appointed bishop by them (Against Heresies 3.3.4)."
+main = true
+edition = "lake"
+tei = "tlg1622/tlg001/tlg1622.tlg001"
+cites = "ANF-01/anf01-11"
+
+[[writing]]
+id = "martyrdom-of-polycarp"
+author = "The church at Smyrna"
+title = "Martyrdom of Polycarp"
+date = "about 155-170"
+link = "An account of Polycarp's death by his own church. Irenaeus says he was taught by apostles (Against Heresies 3.3.4)."
+names = ["Mart Polyc"]
+edition = "lake"
+tei = "tlg1484/tlg001/tlg1484.tlg001"
+cites = "ANF-01/anf01-13"
+
+[[writing]]
+id = "didache"
+author = "Unknown"
+title = "Didache"
+date = "about 50-120"
+authorship = "Anonymous. It calls itself the teaching of the twelve apostles; no apostle is known to have written it."
+names = ["Teaching of the Twelve Apostles", "Did"]
+edition = "lake"
+tei = "tlg1311/tlg001/tlg1311.tlg001"
+cites = "ANF-07/anf07-36"
+
+[[writing]]
+id = "barnabas"
+author = "Unknown"
+title = "Epistle of Barnabas"
+date = "about 70-135"
+authorship = "Anonymous. The name of Barnabas was attached to it early, and few now think Paul's companion wrote it."
+names = ["Barn"]
+edition = "lake"
+tei = "tlg1216/tlg001/tlg1216.tlg001"
+greek = "opp-grc1"
+cites = "ANF-01/anf01-41"
+
+[[writing]]
+id = "shepherd-of-hermas"
+author = "Hermas"
+title = "Shepherd of Hermas"
+date = "about 100-150"
+names = ["Herm"]
+edition = "lake"
+tei = "tlg1419/tlg001/tlg1419.tlg001"
+misprints = { "needs must€ enter" = "needs must enter" }
+
+[[writing]]
+id = "diognetus"
+author = "Unknown"
+title = "Epistle to Diognetus"
+date = "about 130-200"
+authorship = "Anonymous. Chapters 11 and 12 look like the end of another work."
+names = ["Diogn", "Mathetes"]
+edition = "lake"
+tei = "tlg0646/tlg004/tlg0646.tlg004"
+cites = "ANF-01/anf01-08"
+
+# ---- The Ante-Nicene Fathers --------------------------------------------------------------------------------
+# shape: chapters   the page is one book of numbered chapters
+#        books      one page a book, each of numbered chapters
+#        fragments  pieces with their own headings, numbered here in the order printed
+#        whole      one piece
+
+[[writing]]
+id = "papias-fragments"
+author = "Papias of Hierapolis"
+title = "Fragments"
+date = "about 95-130"
+authorship = "His five books are lost. These are quotations of them, and reports about him, by later writers named with each."
+link = "Irenaeus calls him a hearer of John (Against Heresies 5.33.4). Eusebius doubts that this was the apostle (Church History 3.39)."
+names = ["Exposition of the Oracles of the Lord"]
+edition = "anf"
+shape = "fragments"
+pages = ["ANF-01/anf01-43"]
+
+[[writing]]
+id = "quadratus-fragment"
+author = "Quadratus of Athens"
+title = "Apology (fragment)"
+date = "about 125"
+authorship = "All that is left is this quotation in Eusebius (Church History 4.3)."
+link = "He says that some whom Jesus healed had lived to his own day."
+edition = "anf"
+shape = "whole"
+pages = ["ANF-08/anf08-162"]
+start_at = "From the Apology for the Christian Religion."
+
+[[writing]]
+id = "aristides-apology"
+author = "Aristides of Athens"
+title = "Apology"
+date = "about 125, or about 140"
+authorship = "Eusebius says it was addressed to Hadrian (Church History 4.3); the heading of this Syriac version also names Antoninus Pius, who followed him. The Syriac is the only complete version."
+names = ["Apology of Aristides the Philosopher"]
+main = true
+edition = "anf9"
+wiki = 12653879
+start_at = "Here follows the defence"
+stop_at = "The Apology of Aristides the Philosopher is finished."
+
+[[writing]]
+id = "aristides-apology-greek"
+author = "Aristides of Athens"
+title = "Apology, from the Greek"
+date = "about 125, or about 140"
+authorship = "The Greek as a later romance, Barlaam and Josaphat, wove it into its story. It shortens the account of how Christians live, which the Syriac version has in full."
+names = ["Barlaam and Josaphat"]
+edition = "anf9"
+wiki = 11999026
+start_at = "I. I, O King"
+
+[[writing]]
+id = "aristo-fragments"
+author = "Aristo of Pella"
+title = "Disputation of Jason and Papiscus (fragments)"
+date = "about 140"
+authorship = "Lost, and known from later quotations."
+edition = "anf"
+shape = "fragments"
+pages = ["ANF-08/anf08-163"]
+
+[[writing]]
+id = "justin-1-apology"
+author = "Justin Martyr"
+title = "First Apology"
+date = "about 155"
+names = ["1 Apology", "I Apology", "Apology 1"]
+edition = "anf"
+shape = "chapters"
+pages = ["ANF-01/anf01-46"]
+
+[[writing]]
+id = "justin-2-apology"
+author = "Justin Martyr"
+title = "Second Apology"
+date = "about 155-160"
+names = ["2 Apology", "II Apology", "Apology 2"]
+edition = "anf"
+shape = "chapters"
+pages = ["ANF-01/anf01-47"]
+
+[[writing]]
+id = "justin-dialogue"
+author = "Justin Martyr"
+title = "Dialogue with Trypho"
+date = "about 155-165"
+names = ["Dial"]
+edition = "anf"
+shape = "chapters"
+pages = ["ANF-01/anf01-48"]
+
+[[writing]]
+id = "justin-hortatory-address"
+author = "Justin Martyr (disputed)"
+title = "Hortatory Address to the Greeks"
+date = "uncertain, about 200-300"
+authorship = "Under Justin's name, and doubted by most."
+edition = "anf"
+shape = "chapters"
+pages = ["ANF-01/anf01-49"]
+
+[[writing]]
+id = "justin-sole-government"
+author = "Justin Martyr (disputed)"
+title = "On the Sole Government of God"
+date = "uncertain"
+authorship = "Under Justin's name, and doubted by most."
+edition = "anf"
+shape = "chapters"
+pages = ["ANF-01/anf01-50"]
+
+[[writing]]
+id = "justin-resurrection"
+author = "Justin Martyr (disputed)"
+title = "On the Resurrection (fragments)"
+date = "uncertain, about 150-200"
+authorship = "Under Justin's name, and disputed."
+edition = "anf"
+shape = "chapters"
+pages = ["ANF-01/anf01-51"]
+
+[[writing]]
+id = "martyrdom-of-justin"
+author = "Unknown"
+title = "Martyrdom of Justin"
+date = "about 165-200"
+authorship = "An anonymous account of the trial."
+edition = "anf"
+shape = "chapters"
+pages = ["ANF-01/anf01-54"]
+
+[[writing]]
+id = "tatian-address"
+author = "Tatian"
+title = "Address to the Greeks"
+date = "about 155-175"
+authorship = "Tatian was Justin's pupil. After Justin's death he left the church and taught error (Irenaeus, Against Heresies 1.28.1)."
+edition = "anf"
+shape = "chapters"
+pages = ["ANF-02/anf02-37"]
+cut = "[Archelaus (a.d. 280)"
+
+[[writing]]
+id = "melito-fragments"
+author = "Melito of Sardis"
+title = "Fragments"
+date = "about 170"
+authorship = "Quotations by later writers, and pieces in Syriac whose genuineness is open to question."
+edition = "anf"
+shape = "fragments"
+pages = ["ANF-08/anf08-164"]
+
+[[writing]]
+id = "hegesippus-fragments"
+author = "Hegesippus"
+title = "Memoirs (fragments)"
+date = "about 170-180"
+authorship = "His five books are lost. These are quotations, most of them in Eusebius."
+edition = "anf"
+shape = "whole"
+pages = ["ANF-08/anf08-165"]
+start_at = "I."
+
+[[writing]]
+id = "dionysius-of-corinth-fragments"
+author = "Dionysius of Corinth"
+title = "Letter to the Roman Church (fragments)"
+date = "about 170"
+authorship = "Quotations in Eusebius."
+edition = "anf"
+shape = "fragments"
+pages = ["ANF-08/anf08-166"]
+start_at = "I."
+
+[[writing]]
+id = "claudius-apollinaris-fragments"
+author = "Claudius Apollinaris of Hierapolis"
+title = "Fragments"
+date = "about 170"
+authorship = "Quotations by later writers."
+edition = "anf"
+shape = "fragments"
+pages = ["ANF-08/anf08-169"]
+
+[[writing]]
+id = "athenagoras-plea"
+author = "Athenagoras of Athens"
+title = "Plea for the Christians"
+date = "about 177"
+names = ["Embassy", "Legatio"]
+main = true
+edition = "anf"
+shape = "chapters"
+pages = ["ANF-02/anf02-46"]
+misprints = { "He rodotus" = "Herodotus" }
+
+[[writing]]
+id = "athenagoras-resurrection"
+author = "Athenagoras of Athens"
+title = "On the Resurrection of the Dead"
+date = "about 177-200"
+authorship = "Some doubt that Athenagoras wrote it."
+edition = "anf"
+shape = "chapters"
+pages = ["ANF-02/anf02-47"]
+cut = "[This concluding chapter is of itself"
+
+[[writing]]
+id = "vienne-and-lyons"
+author = "The churches of Vienne and Lyons"
+title = "Letter on the Martyrs of Lyons"
+date = "177"
+authorship = "Kept by Eusebius (Church History 5.1-2)."
+names = ["Letter of the Churches of Vienna and Lugdunum"]
+edition = "anf"
+shape = "whole"
+pages = ["ANF-08/anf08-176"]
+
+[[writing]]
+id = "irenaeus-against-heresies"
+author = "Irenaeus of Lyons"
+title = "Against Heresies"
+date = "about 180"
+link = "He saw Polycarp in his youth, and says Polycarp was taught by apostles (3.3.4)."
+names = ["Adversus Haereses", "Adv Haer", "Haer", "AH"]
+main = true
+edition = "anf"
+shape = "books"
+numbered = true
+pages = ["ANF-01/anf01-58", "ANF-01/anf01-59", "ANF-01/anf01-60", "ANF-01/anf01-62", "ANF-01/anf01-63"]
+misprints = { "5. Such [a line of conduct]" = "2. Such [a line of conduct]", "and true, land substantial" = "and true, and substantial" }
+
+[[writing]]
+id = "irenaeus-fragments"
+author = "Irenaeus of Lyons"
+title = "Fragments"
+date = "about 175-200"
+authorship = "Quotations by later writers, some of them doubted."
+link = "He saw Polycarp in his youth, and says Polycarp was taught by apostles (Against Heresies 3.3.4)."
+edition = "anf"
+shape = "fragments"
+pages = ["ANF-01/anf01-64"]
+
+[[writing]]
+id = "theophilus-autolycus"
+author = "Theophilus of Antioch"
+title = "To Autolycus"
+date = "about 180-185"
+names = ["Ad Autolycum", "Autol"]
+main = true
+edition = "anf"
+shape = "books"
+pages = ["ANF-02/anf02-41", "ANF-02/anf02-42", "ANF-02/anf02-43"]
+# Two headings are missing from the page, and are here from the printed volume.
+splits = [
+  { after = "2.6", chapter = "2.7", begins = "Why need I recount the Greek fables", heading = "Fabulous Heathen Genealogies." },
+  { after = "2.7", chapter = "2.8", begins = "And why should I recount further", heading = "Opinions Concerning Providence." },
+]
+misprints = { "Chapter XXXVILI." = "Chapter XXXVIII." }
+
+[[writing]]
+id = "rhodon-fragments"
+author = "Rhodon"
+title = "Fragments"  # his book was against Marcion's followers; "Against Marcion" is Tertullian's, not held
+date = "about 180-190"
+authorship = "Quotations in Eusebius (Church History 5.13), from a book against the followers of Marcion."
+edition = "anf"
+shape = "whole"
+pages = ["ANF-08/anf08-167"]
+skip = 1
+
+[[writing]]
+id = "polycrates-letter"
+author = "Polycrates of Ephesus"
+title = "Letter to Victor (fragment)"
+date = "about 190"
+authorship = "Quoted in Eusebius (Church History 5.24)."
+link = "He names Philip and John among those buried in Asia, and says seven of his own family had been bishops."
+edition = "anf"
+shape = "whole"
+pages = ["ANF-08/anf08-170"]
+start_at = "From His Epistle to Victor and the Roman Church Concerning the Day of Keeping the Passover."
+
+[[writing]]
+id = "theophilus-of-caesarea-fragment"
+author = "Theophilus of Caesarea"
+title = "Letter on the Passover (fragment)"
+date = "about 190"
+authorship = "Quoted in Eusebius (Church History 5.25)."
+edition = "anf"
+shape = "whole"
+pages = ["ANF-08/anf08-171"]
+start_at = "From His Epistle on the Question of the Passover, Written in the Name of the Synod of Caesarea."
+
+[[writing]]
+id = "pantaenus-fragments"
+author = "Pantaenus of Alexandria"
+title = "Fragments"
+date = "about 180-200"
+authorship = "Reports by later writers."
+edition = "anf"
+shape = "fragments"
+pages = ["ANF-08/anf08-174"]
+
+[[writing]]
+id = "serapion-fragments"
+author = "Serapion of Antioch"
+title = "Fragments"
+date = "about 190-210"
+authorship = "Quotations in Eusebius."
+edition = "anf"
+shape = "fragments"
+pages = ["ANF-08/anf08-172"]
+
+[[writing]]
+id = "apollonius-fragments"
+author = "Apollonius"
+title = "Against the Montanists (fragments)"
+date = "about 200"
+authorship = "Quotations in Eusebius (Church History 5.18)."
+edition = "anf"
+shape = "fragments"
+pages = ["ANF-08/anf08-173"]
+
+# ---- Eusebius -----------------------------------------------------------------------------------------------
+
+[[writing]]
+id = "eusebius-church-history"
+author = "Eusebius of Caesarea"
+title = "Church History"
+date = "about 313-325"
+link = "Two centuries after the apostles. His worth is that he quotes earlier writers whose books are lost."
+names = ["Ecclesiastical History", "Historia Ecclesiastica", "Hist Eccl", "HE"]
+main = true
+edition = "npnf"
+shape = "books"
+numbered = true
+pages = ["NPNF2-01/Npnf2-01-06", "NPNF2-01/Npnf2-01-07", "NPNF2-01/Npnf2-01-08", "NPNF2-01/Npnf2-01-09", "NPNF2-01/Npnf2-01-10", "NPNF2-01/Npnf2-01-11", "NPNF2-01/Npnf2-01-12", "NPNF2-01/Npnf2-01-13", "NPNF2-01/Npnf2-01-14", "NPNF2-01/Npnf2-01-15"]
+stop_at = "Martyrs of Palestine."  # printed after Book VIII, and its own writing below
+# The page runs chapters 11 to 15 of Book IV together. The headings are from the printed volume.
+splits = [
+  { after = "4.11", chapter = "4.12", begins = "\"To the Emperor Titus", heading = "The Apology of Justin addressed to Antoninus." },
+  { after = "4.12", chapter = "4.13", begins = "1The Emperor Caesar Marcus", heading = "The Epistle of Antoninus to the Common Assembly of Asia in Regard to our Doctrine." },
+  { after = "4.13", chapter = "4.14", begins = "1At this time, while Anicetus", heading = "The Circumstances related of Polycarp, a Friend of the Apostles." },
+  { after = "4.14", chapter = "4.15", begins = "1At this time, when the greatest", heading = "Under Verus, Polycarp with Others suffered Martyrdom at Smyrna." },
+]
+misprints = { "And 39 when he" = "And when he", "When 11 he had" = "When he had", "names 21 some" = "names some", "hetestifies" = "he testifies", "9 There was another man of Roman" = "2 There was another man of Roman" }
+
+[[writing]]
+id = "eusebius-martyrs-of-palestine"
+author = "Eusebius of Caesarea"
+title = "Martyrs of Palestine"
+date = "about 311"
+edition = "npnf"
+shape = "chapters"
+numbered = true
+pages = ["NPNF2-01/Npnf2-01-13"]
+start_at = "Martyrs of Palestine."

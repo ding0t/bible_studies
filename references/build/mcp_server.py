@@ -117,6 +117,9 @@ mcp = Server(
         "their notes). Do not write SQL for this.\n"
         "6. What this site's own studies already say on a topic, passage or word -> library_search; "
         "one of them at a glance -> library_study. The study_ tools are the study Bibles.\n"
+        "7. How the early church read a verse -> fathers_on_passage; a word or phrase in their "
+        "writings -> fathers_search; one of them by its citation -> fathers_read. They hold the "
+        "writers to about AD 200, and Eusebius.\n"
         "\n"
         "ONE WAY TO ASK: every passage tool takes book, chapter and verse, or reference='Rom "
         "8:28-30' in their place. A book is any name or code (Matthew, Matt, MAT, 1 Corinthians, "
@@ -136,6 +139,8 @@ mcp = Server(
         "ebible-grcbrent and swete-lxx, and the warning names the work that has the book.\n"
         "- A name is not a person: there are 29 Zechariahs. bible_names returns individuals, not "
         "spellings.\n"
+        "- A father is an early reader of Scripture, not Scripture. Give his date, and say where the "
+        "answer's `authorship` says a work is anonymous, disputed or only quoted by others.\n"
         "- The BSB's section headings and parallel-passage lines are its translators' editorial "
         "work. Use them as a map and a completeness check, never quote them as Scripture.\n"
         "- An unreachable source is not an answer. If a tool reports available:false, say so and "
@@ -676,6 +681,33 @@ def edersheim_messianic(book: str, chapter: int, verse: int | None = None) -> di
 # Do not add a tool that accepts free-form SQL: study_notes_query refuses unindexed queries because
 # a scan of this database once read as a hung volume. See that module's docstring for the incident.
 # ---------------------------------------------------------------------------
+
+@mcp.tool()
+def fathers_search(term: str, writing: str | None = None, limit: int = 10) -> dict[str, object]:
+    """Words in the early church writings: the Apostolic Fathers, Justin, Irenaeus and the others to
+    about AD 200, and Eusebius. Finds the sections holding every word, those with the exact phrase first
+    and then the earliest. It matches words, not meanings; baptis* finds baptism and baptised. Greek words
+    search the Greek of the Apostolic Fathers. `writing` narrows it to an author or title."""
+    return _lookup("fathers_search", locals())
+
+
+@mcp.tool()
+def fathers_read(citation: str, notes: bool = False) -> dict[str, object]:
+    """An early church writing by its usual citation: 'Irenaeus, Against Heresies 3.3.4', '1 Clement 5',
+    'Ignatius, Smyrnaeans 7', 'Hermas, Mandate 4.1', 'Eusebius, H.E. 3.39'. A title alone gives its contents.
+    Gives the date, whether the authorship is in doubt, the Greek of the Apostolic Fathers, and the Bible
+    verses the editors name; notes=True adds their footnotes (1885-1913). Copy quotations from here."""
+    return _lookup("fathers_read", locals())
+
+
+@mcp.tool()
+def fathers_on_passage(book: str, chapter: int, verse: int | None = None, verse_end: int | None = None,
+                       limit: int = 25) -> dict[str, object]:
+    """Where the early church writings use a Bible passage, from the verses their editors' footnotes name.
+    `how` is quoted, compared, or discussed (the editor's own remark, so check it with fathers_read). An
+    empty answer means no note names the verse, not that no father used it: try fathers_search too."""
+    return _lookup("fathers_on_passage", locals())
+
 
 @mcp.tool()
 def study_status() -> dict:

@@ -46,6 +46,10 @@ HTTP, no sign-in) that a reader can add to Claude, ChatGPT or any assistant that
   (`hidden_distinctions`), who is acting in a verse (`who_is_acting`), what a verse quotes and
   whether it follows the Septuagint or the Hebrew (`quotation_trace`), and manuscript readings
   (`textual_notes`).
+- **The early church:** `fathers_on_passage` for who used a verse, `search_fathers` for a word or phrase,
+  and `read_father` for a writing by its citation (*Against Heresies* 3.3.4). It holds the writers to about
+  AD 200, and Eusebius. `check_quotations` checks their words too. A father is an early reader of Scripture,
+  not Scripture: give his date, and say where the author is unknown or doubted.
 - **History and prophecy:** the dated `timeline`, a `person` from Adam to Jesus with who was alive
   at the same time, `convert_year` between BC/AD and years from creation, and the
   `prophetic_outline`, each item marked as stated, this site's reading, or contested.

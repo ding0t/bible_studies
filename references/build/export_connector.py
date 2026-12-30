@@ -26,6 +26,7 @@ TWOT or an `unknown`-tier work is read.
                              occurrence (English references) and the ULT's commonest renderings.
                              The gloss and transliteration stay in assets/popups/words/.
 - grammar.json               the unfoldingWord Hebrew Grammar articles.
+- fathers/                   the early church writings: see export_fathers.py.
 
 Usage: uv run python export_connector.py [--publish]
 
@@ -43,6 +44,7 @@ import tempfile
 from collections import Counter, defaultdict
 from pathlib import Path
 
+import export_fathers
 import query
 import versification
 
@@ -234,6 +236,7 @@ def main() -> None:
         {"slug": r["slug"], "title": r["title"], "body": r["body"]}
         for r in conn.execute("SELECT slug, title, body FROM grammar_articles ORDER BY title")])
     dump(OUT / "books.json", [[book, chapter, len(chapters[(book, chapter)])] for book, chapter in order])
+    export_fathers.write(conn, OUT / "fathers")
     print(f"{len(chapters)} chapters, {len(buckets)} word files, {len(linked)} linked verses -> {OUT}")
 
 

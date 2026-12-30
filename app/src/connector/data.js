@@ -34,6 +34,13 @@ export function createData(fetchText) {
     studiesByPassage: () => json('assets/popups/studies.json'),
     translations: () => json('assets/lang/translations.json'),
     grammar: () => json('assets/lang/grammar.json'),
+    // The early church writings (references/build/export_fathers.py)
+    fathers: () => json('assets/lang/fathers/writings.json'),
+    fatherChapter: (id, chapter) =>
+      json(`assets/lang/fathers/text/${id}/${chapter.toLowerCase().replace(' ', '-')}.json`),
+    fathersOnBook: (book) => json(`assets/lang/fathers/verses/${book}.json`),
+    fatherSections: () => json('assets/lang/fathers/search/sections.json'),
+    fatherTerms: (prefix) => json(`assets/lang/fathers/search/terms/${prefix}.json`),
     searchSections: () => json('assets/search/sections.json'),
     searchTerms: (prefix) => json(`assets/search/terms/${prefix}.json`),
   };

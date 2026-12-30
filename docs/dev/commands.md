@@ -164,6 +164,7 @@ uv run python export_harmony.py    # STEP's harmony of the gospels -> docs/data/
 uv run python step_chronology_check.py  # this site's dates against STEP's chronology (Hebrew_200_15); reports, never edits.
                                         # STEP's AM is not this site's AM: it compares AM only inside Genesis
 uv run python build_study_notes.py --esv-tags  # add STEP's TTESV ESV word tags to the existing study-notes.db
+uv run python export_fathers.py     # the early church writings alone, into assets/lang/fathers/; export_connector.py includes them
 uv run python export_connector.py --publish  # the connector's Hebrew/Greek data -> docs/content/assets/lang/ (130 MB,
                                              # gitignored) and the `lang-data` release the deploy downloads
 uv run python export_memory_verses.py  # docs/data/memory-verses.toml -> .json for the printable cards (macros/memory_verses.py);

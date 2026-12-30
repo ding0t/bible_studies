@@ -32,7 +32,8 @@ A fifth, `references/build/section_index.py`, fixes a real site bug rather than 
 | Byzantine/TR Greek, BHSA syntax trees, Mounce dictionary | `restricted-data/*` | restricted-nc | Fine to use and cite now (site is non-commercial); flag if that ever changes. **BHSA is not ingested** — see the syntax section below for why MACULA is the better first stop |
 | Jewish literature (Mishnah, Talmud) for cultural/historical background | `references/build/sefaria.py` (Sefaria-Export) | varies per translation — check before quoting | Prefer a CC0/CC-BY/public-domain version; cite the specific version quoted |
 | Deuterocanonical / extra-biblical books (Tobit, 1-2 Maccabees, Sirach, 1 Enoch, Jubilees…) | `open-data/scrollmapper-bible-databases-deuterocanonical` — **raw files only**, `sources/<lang>/<book>/<book>.{json,md}`. `build.py` does not ingest this English text. The **Greek** of fourteen of these books (Tobit, Judith, Wisdom, Sirach, Baruch, the Letter of Jeremiah, Susanna, Bel, 1–4 Maccabees, 1 Esdras, the Prayer of Manasseh) **is** queryable, as Brenton's Septuagint (`ebible-grcbrent`; see the Septuagint section below) | text: public domain by age (the English is the KJV Apocrypha rendering); the dataset itself carries no license file | Quote the text with attribution, naming it as the KJV Apocrypha. Cite as an **extra-biblical historical witness**, never as Scripture — and note the upstream README's framing of these books as "perfectly valid scripture" is not this site's position |
-| Early church fathers — post-apostolic tradition, what became of the apostles | `$BIBLE_MEDIA_ROOT/reference/patristics/` (external, see below) | mixed: NPNF **open**, Apostolic Fathers Greek **unknown/restricted** | Quote NPNF freely with attribution; quote the Greek corpus briefly, never redistribute |
+| Early church writings to about AD 200, and Eusebius | `bible-text.db` works `fathers-*`, from `fathers.toml` by `fathers_text.py` — `fathers_read`, `fathers_search`, `fathers_on_passage` ([below](#the-early-church-writings-in-the-database)) | open (Apostolic Fathers and Aristides CC BY-SA 4.0, the rest public domain) | Quote with the edition named, the date, and any doubt about the author |
+| Later church fathers, and critical editions in Greek and Latin | `$BIBLE_MEDIA_ROOT/reference/patristics/` (external, see below) | mixed: NPNF **open**, Apostolic Fathers Greek **unknown/restricted** | Quote NPNF freely with attribution; quote the Greek corpus briefly, never redistribute |
 | Fee & Stuart methodology, Stevens word-study method | Locally-synthesized into the skill files themselves | n/a | Already rewritten in our own words — cite the skill, not the source, for the *method*; don't reproduce the original PDFs' text |
 | TWOT word-study entries | `references/build/twot/twot_strongs_map.json` (committed) for id/lemma/gloss; full discussion prose is local-only, uncommitted OCR work | map: open (Open Scriptures Hebrew lexicon, CC BY 4.0); prose: quotation-only | Cite the root number freely. The gloss is mostly Brown-Driver-Briggs' and never TWOT's, so credit a definition to BDB (`bible_word`). Quote TWOT's own prose a sentence at a time, checked against the page |
 | Dispensational commentary (*The Bible Knowledge Commentary*, Walvoord & Zuck, eds., 2 vols) | `$BIBLE_MEDIA_ROOT/reference/The Bible Knowledge Commentary (2 Vols).epub` (external, local disk) — **raw EPUB only**, not in either database, so `query.py` and the MCP tools cannot see it | **quotation-only** | Quote a sentence or two with attribution, naming the contributor of the book (Revelation: John F. Walvoord). Profile in `sources.toml`: `bible-knowledge-commentary` |
@@ -853,6 +854,9 @@ restart it after a change here.
 | `bible_works` | The works in bible-text.db, with licence and attribution |
 | `library_search` | The studies already written that cover a topic, a passage or a Hebrew or Greek word |
 | `library_study` | One of those studies at a glance: its point, takeaways, outline and links |
+| `fathers_search` | Words in the early church writings, in English, or in Greek for the Apostolic Fathers |
+| `fathers_read` | An early church writing by its citation, with its date and any doubt about its author |
+| `fathers_on_passage` | Where the early church writings use a Bible passage |
 | `study_verse` | A verse in the ESV, NIV, NKJV, CSB, NASB, LSB, NLT or NA28 |
 | `study_search` | Where, and how often, a wording occurs in one of those, or in its notes |
 | `study_esv_tags` | Which original word each ESV word renders |
@@ -1013,6 +1017,32 @@ Git submodules of forked open-data repos (Bible texts, lexicons, morphology, cro
 ## study-state/
 
 One structured-data file per study in progress, tracking exegesis/hermeneutics progress so work can resume across sessions. See [study-state.template.yml](../.claude/skills/develop-bible-study/study-state.template.yml) for the schema. Safe to commit — it's metadata (passages, stages, sources consulted), not copyrighted source text. **Always fill in `resources_consulted`** as you go — that's what makes a study's reasoning traceable later, for any source tier.
+
+## The early church writings in the database
+
+`references/build/fathers.toml` lists the 46 writings held, each with its date, any doubt about its author, what
+ties him to the apostles, and where its text is. The author, title and date are what a reader needs before the
+words, so every lookup gives them.
+
+| Writings | Edition | Work |
+|---|---|---|
+| The Apostolic Fathers: 1 and 2 Clement, Ignatius's seven letters, Polycarp, his Martyrdom, the Didache, Barnabas, Hermas, Diognetus | Kirsopp Lake, 1912-13: English from Perseus, Greek from First1KGreek, both CC BY-SA 4.0 | `fathers-lake-en`, `fathers-lake-grc` |
+| Papias, Justin, Tatian, Melito, Hegesippus, Athenagoras, Irenaeus, Theophilus and the shorter fragments | *Ante-Nicene Fathers*, public domain, from tertullian.org | `fathers-anf` |
+| Aristides, *Apology*: the complete Syriac version, and the Greek that a later romance kept | *Ante-Nicene Fathers*, vol. 9, D. M. Kay's translation, from Wikisource (CC BY-SA 4.0), since tertullian.org lacks that volume | `fathers-anf9` |
+| Eusebius, *Church History* and *Martyrs of Palestine* | McGiffert, 1890, public domain, from tertullian.org | `fathers-npnf` |
+
+- **The verses** are those the editors' footnotes name, checked against the Bible's own chapter lengths. `how` says
+  what sort of note it was: `quoted`, `compared` or `discussed`. For the Apostolic Fathers they come from the
+  footnotes of the *Ante-Nicene Fathers*, so they are given by chapter and not by section.
+- **Left out on purpose:** the letters under Ignatius's name that he did not write and the longer version of the
+  seven he did, which the *Ante-Nicene Fathers* prints beside the shorter; and the English Eusebius of Lake and
+  Oulton (1926-32), which is too recent to pass on.
+- **Section numbers** are the printed ones. Where the page has lost a number, the lookup says which section the words
+  fall in. Justin, Tatian, Athenagoras and Theophilus are numbered by chapter alone.
+- **Slips of typing** found in the source pages are corrected in `misprints` in `fathers.toml`, never in the file.
+- **A new writing** goes in `fathers.toml`. The text comes through `source_files.fetch`, so put the page in
+  `bible-source-files` first.
+- `quotation_check.py` compares `"..." (*Against Heresies* 3.3.3)` in a study with the text held here.
 
 ## Patristic texts (external, not in this repo)
 

@@ -37,7 +37,7 @@ def test_every_registry_entry_is_a_library_function():
     for name, spec in rb.REGISTRY.items():
         module = getattr(spec.fn, "__module__", "")
         assert module in {"query", "study_notes_query", "twot_lookup", "edersheim", "study_gaps",
-                          "source_catalog", "study_structure", "word_study", "library"}, \
+                          "source_catalog", "study_structure", "word_study", "library", "fathers"}, \
             f"{name} dispatches to {module}, not a library module"
 
 

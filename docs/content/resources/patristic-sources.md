@@ -6,7 +6,7 @@ tags: ["church-fathers", "early-church", "sources", "method/textual-criticism", 
 draft: false
 bible_references: ["Acts 1:21-22"]
 date_created: 2026-08-08
-date_modified: 2026-12-20
+date_modified: 2026-12-30
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -146,6 +146,10 @@ sets it out in that order — and did not, in its first published version, which
 exists.
 
 ## Where the texts live, and what each kind can settle
+
+The writers to about AD 200, and Eusebius, can be searched and read by citation in this site's
+[database](../about/about-our-datasets.md), and by [your own AI assistant](../about/use-with-your-ai.md)
+through the site's connector. Each answer gives the date, and says where the author is unknown or doubted.
 
 The full texts are held on this project's own storage, each recorded with where it came from, when,
 and under what licence. They fall into two groups, and **the difference decides what a citation from

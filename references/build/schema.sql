@@ -502,3 +502,40 @@ CREATE TABLE sense_uses (           -- the verses the dictionary lists under eac
     PRIMARY KEY (book, chapter, verse, sense_id)
 ) WITHOUT ROWID;
 CREATE INDEX idx_sense_uses_sense ON sense_uses(sense_id);
+
+CREATE TABLE father_writings (      -- the early church writings, one row each: fathers.toml, read by fathers_text.py
+    writing TEXT PRIMARY KEY,       -- 'irenaeus-against-heresies'
+    work_id TEXT NOT NULL REFERENCES works(work_id),   -- the English edition
+    author TEXT NOT NULL, title TEXT NOT NULL,
+    date TEXT NOT NULL,             -- the usual scholarly range, as words: 'about 107-117'
+    authorship TEXT,                -- said where the name is doubted, the work anonymous or only quotations left
+    link TEXT,                      -- what ties the writer to the apostles, and who says so
+    names TEXT NOT NULL,            -- other names it is cited by, divided by '|'
+    main INTEGER NOT NULL,          -- 1: the one meant when only the author is named
+    position INTEGER NOT NULL
+);
+CREATE TABLE father_text (
+    work_id TEXT NOT NULL REFERENCES works(work_id),   -- fathers-lake-grc is the Greek of fathers-lake-en
+    writing TEXT NOT NULL REFERENCES father_writings(writing),
+    chapter TEXT NOT NULL,          -- '5', '3.3' (book and chapter), 'Vision 1.1', 'preface'
+    section TEXT,                   -- NULL where the edition numbers none
+    position INTEGER NOT NULL,
+    heading TEXT NOT NULL,          -- the editor's, never the father's
+    text TEXT NOT NULL
+);
+CREATE INDEX idx_father_text ON father_text(writing, chapter, section);
+CREATE TABLE father_notes (         -- the editors' footnotes
+    work_id TEXT NOT NULL REFERENCES works(work_id),
+    writing TEXT NOT NULL, chapter TEXT NOT NULL, section TEXT,
+    text TEXT NOT NULL
+);
+CREATE INDEX idx_father_notes ON father_notes(writing, chapter, section);
+CREATE TABLE father_citations (     -- the Bible verses those footnotes name
+    work_id TEXT NOT NULL REFERENCES works(work_id),
+    writing TEXT NOT NULL, chapter TEXT NOT NULL,
+    section TEXT,                   -- NULL for the Apostolic Fathers: the verses are another edition's, by chapter
+    book TEXT NOT NULL, bible_chapter INTEGER NOT NULL, verse INTEGER, verse_end INTEGER,
+    how TEXT NOT NULL,              -- 'quoted' | 'compared' | 'discussed': see fathers_text.note_kind
+    words TEXT                      -- the father's words just before the footnote mark
+);
+CREATE INDEX idx_father_citations ON father_citations(book, bible_chapter, verse);

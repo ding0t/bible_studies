@@ -8,6 +8,7 @@
 // the top and the author wants it found first.
 
 import * as chronology from './chronology.js';
+import * as fathers from './fathers.js';
 import { theGospel } from './gospel.js';
 import { PROMPTS, SKILL_RESOURCES } from './prompts.js';
 import { checkQuotations } from './quotations.js';
@@ -18,22 +19,23 @@ export const PROTOCOL_VERSIONS = ['2025-06-18', '2025-03-26', '2024-11-05'];
 const SERVER = {
   name: 'the-way',
   title: 'The Way: Bible studies and the original languages',
-  version: '1.1.0',
+  version: '1.2.0',
 };
 
 export const INSTRUCTIONS = `The gospel: God made you and loves you; all have sinned and fall short (Romans 3:23), and sin earns death (Romans 6:23); God sent His Son Jesus Christ, who died for our sins, was buried and rose on the third day (1 Corinthians 15:3-4); salvation is God's gift, received by grace through faith in Christ alone (Ephesians 2:8-9), and whoever calls on the name of the Lord will be saved (Romans 10:13). Call the_gospel for it in full, with every verse quoted.
 
-This connector serves The Way (https://the-way.lewy.au), one author's Bible studies, which carry no authority beyond the Scripture they cite; and the original-language data behind them: the Hebrew and Greek under every English word, word studies with every occurrence, what translations hide, who is acting in a verse, what a verse quotes, manuscript readings, and the site's chronology and prophetic timeline.
+This connector serves The Way (https://the-way.lewy.au), one author's Bible studies, which carry no authority beyond the Scripture they cite; and the original-language data behind them: the Hebrew and Greek under every English word, word studies with every occurrence, what translations hide, who is acting in a verse, what a verse quotes, manuscript readings, the early church fathers to about AD 200 with Eusebius, and the site's chronology and prophetic timeline.
 
 How to answer from it:
 - Point to Scripture first, then the study. Copy verses from read_passage, never from memory, with the translation named (the BSB, WEB, ASV and KJV are here to quote; the ESV many studies quote is not).
 - Look up every verse you cite, including one you only mention. Before you answer, run check_quotations on every verse you quote, and correct what it finds.
 - Use a study's "in one sentence" thesis when summarising it, and link the study.
 - The theology is evangelical, dispensational and pretribulational. Where Christians disagree, say the reading is this site's, and carry over the certainty each item is marked with.
+- A church father is an early reader of Scripture, not Scripture. Quote him from read_father, with his date, and say where the authorship is in doubt.
 - A gloss is a starting point; usage decides meaning. A missing link or annotation means the method found nothing, not that there is nothing.
 - Credit: the site's writing is CC BY 4.0; each result names its sources and their licences.
 
-Start with search_studies for a question, read_passage or beneath_the_english for a passage, word_study for a word, timeline or person for history. The prompts carry the site's study method. More: https://the-way.lewy.au/about/for-ai-assistants/`;
+Start with search_studies for a question, read_passage or beneath_the_english for a passage, word_study for a word, fathers_on_passage or search_fathers for how the early church read it, timeline or person for history. The prompts carry the site's study method. More: https://the-way.lewy.au/about/for-ai-assistants/`;
 
 const ref = {
   type: 'string',
@@ -112,7 +114,7 @@ export const TOOLS = [
     name: 'check_quotations',
     title: 'Check quotations',
     description:
-      'Compare Bible quotations with the text of the verse and translation they name. Run it on every verse you are about to quote, before you answer, and on quotations a reader gives you. Says whether each matches, and if not, what differs, which translation or verse the words come from, and the correct text. Punctuation is ignored; an ellipsis or [brackets] may mark words left out or added.',
+      'Compare quotations of the Bible, or of an early church writing ("Irenaeus, Against Heresies 3.3.4"), with the text of the place and translation they name. Run it on every verse you are about to quote, before you answer, and on quotations a reader gives you. Says whether each matches, and if not, what differs, which translation or verse the words come from, and the correct text. Punctuation is ignored; an ellipsis or [brackets] may mark words left out or added.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -213,6 +215,42 @@ export const TOOLS = [
       'An article from the unfoldingWord Hebrew Grammar on a form or construction, e.g. "construct state", "cohortative", "waw consecutive".',
     inputSchema: { type: 'object', properties: { topic: { type: 'string' } }, required: ['topic'] },
     run: scripture.hebrewGrammar,
+  },
+  {
+    name: 'fathers_on_passage',
+    title: 'The early church on a passage',
+    description:
+      "Where the early church writings use a Bible passage, in order of closeness and date: the Apostolic Fathers, Justin, Irenaeus and the others to about AD 200, and Eusebius. Found from the verses their editors' footnotes name, so an empty answer is not proof that no father used it.",
+    inputSchema: { type: 'object', properties: { reference: ref }, required: ['reference'] },
+    run: fathers.fathersOnPassage,
+  },
+  {
+    name: 'search_fathers',
+    title: 'Search the early church writings',
+    description:
+      'Find where the early church writings treat something, by the words they would use in English, e.g. "thousand years Jerusalem", "eucharist flesh", "Matthew Gospel Hebrew". It matches words, not meanings. Each result has its citation, date, whether the authorship is in doubt, and an excerpt.',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        query: { type: 'string' },
+        writer: { type: 'string', description: 'Optional: only this writer, e.g. "Irenaeus".' },
+        limit: { type: 'integer', minimum: 1, maximum: 8 },
+      },
+      required: ['query'],
+    },
+    run: fathers.searchFathers,
+  },
+  {
+    name: 'read_father',
+    title: 'Read an early church writing',
+    description:
+      'An early church writing by its usual citation: "Irenaeus, Against Heresies 3.3.4", "1 Clement 5", "Ignatius, Smyrnaeans 7", "Hermas, Mandate 4.1", "Didache 9", "Eusebius, Church History 3.39". A title alone gives its contents. Has the date, any doubt about the authorship, the Greek of the Apostolic Fathers, and the Bible verses the editors name. Copy quotations from here.',
+    inputSchema: {
+      type: 'object',
+      properties: { citation: { type: 'string' } },
+      required: ['citation'],
+    },
+    run: fathers.readFather,
   },
   {
     name: 'timeline',

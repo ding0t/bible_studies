@@ -5,7 +5,7 @@ description: "What Bible text, lexical, and commentary data backs this site, org
 tags: ["data", "sources", "licensing", "transparency"]
 draft: false
 date_created: 2026-07-27
-date_modified: 2026-12-29
+date_modified: 2026-12-30
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -97,8 +97,8 @@ sentence at a time with attribution.
 
 ## What sits outside both databases
 
-**The early church fathers** are kept as plain text on the same local storage, because they are
-read and never queried. There are nine works: two 19th-century English translation sets for finding
+**The later church fathers**, and critical editions of the earlier ones, are kept as plain text on the
+same local storage. The writers to about AD 200, and Eusebius, are in the open database. There are nine works outside it: two 19th-century English translation sets for finding
 a passage, and seven original-language critical editions in Greek and Latin for anything that turns
 on a father's actual words. Which of the two a citation rests on decides what it can support.
 [Patristic Sources](../resources/patristic-sources.md) sets out the difference, including a case
@@ -171,7 +171,7 @@ re-derived and checked.
 
 | Table | Rows | What it holds |
 |---|---|---|
-| `works` | 347 | one row per ingested text, with its licence and tier; every other table joins back to it |
+| `works` | 352 | one row per ingested text, with its licence and tier; every other table joins back to it |
 | `verses` | 1,323,951 | the text itself, every work, every verse |
 | `morphology` | 1,819,287 | per-word lemma, Strong's, parsing, and Louw-Nida/SDBH semantic domains, from MACULA |
 | `cross_references` | 345,454 | three inherited lists: OpenBible.info's crowd-voted set (344,817), the WEB translators' own footnotes (424) and the quotations named in unfoldingWord's Translation Notes (213) |
@@ -182,6 +182,8 @@ re-derived and checked.
 | `versification_map` | 2,033 | the Hebrew verse number for each verse the UHB numbers the English way, as the source states it |
 | `verse_map` | 22,106 | which English verse each verse of the Hebrew, Greek, Latin and other numberings is, with what the match rests on |
 | `notes` | 12,900 | the translators' own footnotes: where they judged the text ambiguous, and what the alternative was |
+| `father_text` | 7,207 | the early church writings to about AD 200, and Eusebius, by chapter and section |
+| `father_citations` | 3,474 | the Bible verses their editors' footnotes name, at the place in the father's text |
 | `grammar_articles` | 182 | what a Hebrew *form* does, as distinct from what a word means |
 
 `study-notes.db` is built by `build_study_notes.py` from the commercial study-Bible ebooks and kept

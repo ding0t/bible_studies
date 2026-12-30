@@ -8,6 +8,7 @@ import pytest
 
 import brown_driver_briggs
 import build
+import fathers_text
 import source_files
 
 
@@ -64,4 +65,5 @@ def test_every_download_the_build_reads_is_one_we_hold(tmp_path, monkeypatch):
     build.ingest_targums(conn)
     build.ingest_ubs_dictionaries(conn)
     build.ingest_openbible_geocoding(conn)
+    fathers_text.ingest_fathers(conn)
     conn.close()

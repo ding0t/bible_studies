@@ -82,8 +82,8 @@ connect = "ro"
 # The open texts alone, for anyone who would rather not build: made by export_open_edition.py and downloaded by
 # fetch_open_edition.py, which refuses a file that does not match this checksum.
 [databases.bible-text.open_edition]
-url = "https://github.com/ding0t/bible_studies/releases/download/bible-text-0.20.0/bible-text-open-0.20.0.db.xz"
-sha256 = "76011526dd5aa84599408163057e3fd73559ea4422eaa2d78fe7a7806b68636f"
+url = "https://github.com/ding0t/bible_studies/releases/download/bible-text-0.22.0/bible-text-open-0.22.0.db.xz"
+sha256 = "d6578eecd8e98e828723c2ef85bce04ca93c9c7e7c1ff10939dab49d6210c663"
 
 [databases.study-notes]
 path = "${media.local_only_build}/study-notes.db"
@@ -751,6 +751,25 @@ limits = [
   "Raw file on the media volume, not in either database; references are in the Authorised Version's numbering with the Hebrew in brackets.",
 ]
 
+[profiles.early-fathers]
+kind = ["commentary"]
+era = "ancient"
+language = "en"
+applies_to = ["fathers-*"]
+purpose = "The early church writings in bible-text.db: the writers to about AD 200, and Eusebius. For how a passage was read, by whom and how early."
+strengths = [
+  "PRIMARY evidence for what was believed and disputed in the first generations after the apostles.",
+  "Read by citation, by word, and by the Bible verse their editors' footnotes name: fathers_read, fathers_search, fathers_on_passage.",
+  "The Apostolic Fathers have Lake's Greek beside his English, section for section, which settles a father's wording where the English cannot.",
+]
+limits = [
+  "Secondary for exegesis of Scripture itself: a father is a reader, however early. Antiquity is not correctness.",
+  "Apart from the Apostolic Fathers these are 19th-century translations. They show what a father argues, never which words he used.",
+  "Some works are anonymous, doubted or known only from later quotations. The answers say so in `authorship`; carry it over.",
+  "The verses come from the editors' footnotes (1885-90), so a verse with no entry may still be used by a father. Hermas has none.",
+  "The digital text has slips of typing. Those found are corrected in fathers.toml; check an odd word against the printed page.",
+]
+
 [profiles.patristics]
 kind = ["commentary"]
 era = "ancient"
@@ -764,7 +783,7 @@ strengths = [
 limits = [
   "Secondary for exegesis of Scripture itself -- a father is a reader, however early. Antiquity is not correctness.",
   "Mixed licence: NPNF is open, the Apostolic Fathers Greek corpus is not. Check before reproducing.",
-  "Not in either SQLite pipeline -- raw files on the media volume, so query.py and the MCP tools cannot see them.",
+  "Raw files on the media volume, so the lookups cannot see them. The writers to about AD 200, and Eusebius, are also in bible-text.db: use the fathers_ lookups for those.",
 ]
 
 [profiles.historic-commentary]

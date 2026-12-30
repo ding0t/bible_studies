@@ -31,6 +31,7 @@ import quotations
 import source_catalog
 import source_files
 import clean_text
+import fathers_text
 import verse_numbering
 import versification
 
@@ -3121,6 +3122,7 @@ def main() -> None:
     derive_dss_variants(conn)
     ingest_dictionaries(conn)
     ingest_ubs_dictionaries(conn)
+    fathers_text.ingest_fathers(conn)  # after ingest_scrollmapper: reads the KJV's chapter lengths
     conn.close()
     print(f"\nBuild complete: {DB_PATH}")
 

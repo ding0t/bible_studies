@@ -11,8 +11,9 @@ const STOP = new Set(
   )
 );
 
-// Must split words exactly as `_words` in hooks/llms.py, which built the word index this searches.
-function words(text) {
+// Must split words exactly as `_words` in hooks/llms.py and `words` in references/build/export_fathers.py,
+// which built the word indexes this searches.
+export function words(text) {
   return (
     String(text ?? '')
       .toLowerCase()
@@ -32,20 +33,18 @@ export function stem(word) {
     .replace(/(.{3,})e$/, '$1');
 }
 
-const tokens = (text) => words(text).map(stem);
-const STOP_STEMS = new Set(tokens([...STOP].join(' ')));
+export const tokens = (text) => words(text).map(stem);
+export const STOP_STEMS = new Set(tokens([...STOP].join(' ')));
 
-// The site search's index, by section (hooks/llms.py, assets/search/), scored by BM25: which
-// sections of which pages use the query's words, weighted by how rare each word is.
-async function fullText(data, wanted) {
-  const sections = await data.searchSections();
-  const byPage = new Map();
+// A word index scored by BM25: which sections use the query's words, weighted by how rare each word
+// is. `sections` end in their length in words, and `termsOf` gives the words that open with two letters.
+export async function rank(sections, termsOf, wanted) {
   const missing = [];
-  if (!sections?.length) return { byPage, missing };
-  const average = sections.reduce((n, s) => n + s[3], 0) / sections.length;
   const bySection = new Map();
+  if (!sections?.length) return { bySection, missing };
+  const average = sections.reduce((n, s) => n + s[3], 0) / sections.length;
   for (const word of wanted) {
-    const shard = (await data.searchTerms(word.slice(0, 2))) ?? {};
+    const shard = (await termsOf(word.slice(0, 2))) ?? {};
     const tf = new Map();
     for (const [key, postings] of Object.entries(shard)) {
       // Stemming changes only a word's end, so this skips most of the file without stemming it.
@@ -60,6 +59,14 @@ async function fullText(data, wanted) {
       bySection.set(i, (bySection.get(i) ?? 0) + score);
     }
   }
+  return { bySection, missing };
+}
+
+// The site search's index, by section (hooks/llms.py, assets/search/).
+async function fullText(data, wanted) {
+  const sections = await data.searchSections();
+  const { bySection, missing } = await rank(sections, data.searchTerms, wanted);
+  const byPage = new Map();
   for (const [i, score] of bySection) {
     const [url, anchor, title] = sections[i];
     if (!byPage.has(url)) byPage.set(url, []);

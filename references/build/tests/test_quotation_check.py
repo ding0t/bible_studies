@@ -65,3 +65,11 @@ def test_a_misquotation_made_on_purpose_is_left_alone(texts):
 def test_a_finding_gives_its_line(texts):
     [finding] = qc.check_study("page.md", '# Title\n\nText.\n\n"Jesus cried" (John 11:35, BSB)', texts)[1]
     assert finding.line == 5
+
+
+def test_a_father_quoted_by_title_and_place_is_checked(texts):
+    page = "# Title\n\n\"{}\" (*Against Heresies* {})"
+    assert kinds(page.format("had seen the blessed apostles", "3.3.3"), texts) == []
+    assert kinds(page.format("had met the blessed apostles", "3.3.3"), texts) == ["words"]
+    assert kinds(page.format("had seen the blessed apostles", "3.3.4"), texts) == ["verse"]
+    assert kinds('# Title\n\n"Anything at all" (*Against Marcion* 3.24)', texts) == []

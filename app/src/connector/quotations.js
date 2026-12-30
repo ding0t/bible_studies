@@ -5,12 +5,15 @@
 
 import { findRefs } from '../utils/scriptureRefs.js';
 import { capitalised, refLabel, versesOf } from './data.js';
+import { citation, fatherCited, HOW_TO_USE } from './fathers.js';
 
 const MAX_QUOTATIONS = 20;
 const MAX_WORDS = 600;
 const MAX_WORDS_IN_CALL = 1500;
 const MAX_VERSES = 60;
 const VERSES_SHOWN = 8;
+// Comparing words costs the product of the two lengths; past this only a match is looked for.
+const MAX_COMPARED = 600_000;
 // Fewer words than this turn up in many verses, so finding them elsewhere proves nothing.
 const ENOUGH_TO_PLACE = 4;
 const GAP = '\u0000';
@@ -131,19 +134,60 @@ function heldCode(translations, named) {
   );
 }
 
+// The same check for an early church writing, held here in one English translation of each.
+function checkFather({ writing, sections, chapters }, runs, answer) {
+  const inSections = (list) => list.flatMap((s) => words(s.text));
+  const held = { early_writing: writing.cite, date: writing.date, authorship: writing.authorship };
+  const source = inSections(sections);
+  if (inOrder(runs, source))
+    return answer('match', { ...held, say: `Name the translation: ${writing.edition}.` });
+  const size = runs.flat().length;
+  const chapter = chapters.flatMap((c) => c.sections.map((s) => ({ ...s, chapter: c.n })));
+  const place = size >= ENOUGH_TO_PLACE && chapter.find((s) => inOrder(runs, words(s.text)));
+  if (place)
+    return answer('another_verse', {
+      ...held,
+      say: `These words are at ${citation(writing, place.chapter, place.n)}.`,
+      correct_reference: citation(writing, place.chapter, place.n),
+    });
+  const compared = size * source.length <= MAX_COMPARED ? compare(runs, source) : null;
+  const close = compared && compared.shared * 2 >= size;
+  return answer('wording_differs', {
+    ...held,
+    say: `${close ? '' : 'Few of these words are there. '}The translation held here is ${writing.edition}. Another translation words it differently, so quote this one, or tell the reader the wording is unchecked.`,
+    differences: close ? compared.differences : undefined,
+    correct_text: {
+      translation: writing.edition,
+      text: source.length > 400 ? undefined : sections.map((s) => s.text).join(' '),
+      read_it_with:
+        source.length > 400
+          ? `read_father, citation "${citation(writing, sections[0].chapter, sections[0].n)}"`
+          : undefined,
+    },
+  });
+}
+
 async function check(data, translations, { reference, text, translation }) {
   const label = (code) => code.toUpperCase();
   const answer = (result, rest) => ({ reference, translation, result, ...rest });
-  const refs = findRefs(capitalised(reference)).map((r) => r.ref);
-  if (!refs[0]?.book)
+  // First, because "Ignatius, Ephesians 7.2" has a verse of Paul's inside it
+  let father;
+  try {
+    father = await fatherCited(data, reference);
+  } catch (e) {
+    return answer('unreadable_reference', { say: e.message });
+  }
+  const refs = father ? [] : findRefs(capitalised(reference)).map((r) => r.ref);
+  if (!father && !refs[0]?.book)
     return answer('unreadable_reference', {
-      say: 'This is not a verse of the 66 books held here. Give the book, chapter and verse: "John 3:16".',
+      say: 'This is not a verse of the 66 books, or an early church writing, held here. Give the book, chapter and verse: "John 3:16", or the writing: "Irenaeus, Against Heresies 3.3.4".',
     });
   const runs = fragments(text);
   const size = runs.flat().length;
   if (!size) return answer('no_words', { say: 'There are no words to check.' });
   if (size > MAX_WORDS)
     return answer('too_long', { say: `Check at most ${MAX_WORDS} words at a time.` });
+  if (father) return checkFather(father, runs, answer);
 
   const verses = [];
   for (const ref of refs) verses.push(...(await versesOf(data, ref, MAX_VERSES)).verses);
@@ -228,14 +272,16 @@ export async function checkQuotations(data, { quotations }) {
   const results = [];
   for (const quotation of quotations) results.push(await check(data, translations, quotation));
   const wrong = results.filter((r) => r.result !== 'match').length;
+  const fathers = results.some((r) => r.early_writing);
   return {
     all_match: wrong === 0,
     results,
     translations_held: Object.entries(translations).map(
       ([code, t]) => `${code.toUpperCase()}: ${t.name}`
     ),
+    about_the_fathers: fathers ? HOW_TO_USE : undefined,
     next: wrong
       ? 'Correct every quotation that is not a match before you answer: copy correct_text, or fix the verse or the translation named. Then check it again, and give the reader your whole answer.'
-      : 'Every quotation has the words of its verse. This says nothing about whether the verse supports the point: read it in its passage with read_passage. If you have, give the reader your whole answer now, in this message.',
+      : 'Every quotation has the words of its place. This says nothing about whether they support the point: read a verse in its passage with read_passage, and a father with read_father. If you have, give the reader your whole answer now, in this message.',
   };
 }
