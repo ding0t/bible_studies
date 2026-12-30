@@ -175,6 +175,19 @@ uv run python export_prophecies.py # prophecies-of-christ.toml -> .json: years w
                                    # charts; re-run after editing the ledger (check_prophecies.py fails if stale)
 ```
 
+**Publishing the plugin.** `plugin/` is also the repository [the-way-plugin](https://github.com/ding0t/the-way-plugin).
+Raise `version` in both its manifests, commit and push here, and let the deploy finish if a skill names a new
+tool. Then push the folder there from a clone of its own, because this repository's pre-push check compares
+with history the plugin does not have:
+
+```bash
+split=$(git subtree split --prefix=plugin HEAD)
+clone=$(mktemp -d)
+git init -q -b main "$clone"
+git -C "$clone" pull -q "$PWD" "$split"
+git -C "$clone" push https://github.com/ding0t/the-way-plugin.git main
+```
+
 `utils/pre_push.sh` checks the exact commit being pushed and stops the push if anything fails. A push
 that changes `references/` runs those tests, replays every study's recorded evidence and looks for
 undefined names in the Python. That push, and any that changes a study, also compares every labelled
