@@ -1,4 +1,4 @@
-/* global Response */
+/* global Response, Blob */
 // The Way's public MCP connector: a stateless Streamable HTTP server (JSON responses, no session,
 // no server-sent events), so any request can be answered by any Worker instance and needs no
 // storage. Read-only, no authentication, and every tool reads data the site already publishes.
@@ -405,6 +405,25 @@ const CORS = {
   'Access-Control-Allow-Headers': 'Content-Type, Accept, Mcp-Protocol-Version, Mcp-Session-Id',
 };
 
+// The largest honest request, 20 long quotations, is well under this. Both limits keep one request
+// inside the 10 ms of computing Cloudflare's free plan allows it. How often a reader may ask is
+// limited in front of the Worker (docs/dev/architecture.md): a request refused here still counts
+// towards the plan's daily total.
+export const MAX_BYTES = 64 * 1024;
+export const MAX_BATCH = 10;
+
+// Counts what arrives, since a Content-Length header can be missing or wrong. It reads to the end
+// even when refusing: leaving a body half read broke the connection under `wrangler dev`.
+async function readBody(request) {
+  const chunks = [];
+  let size = 0;
+  for await (const chunk of request.body ?? []) {
+    size += chunk.length;
+    if (size <= MAX_BYTES) chunks.push(chunk);
+  }
+  return size > MAX_BYTES ? null : new Blob(chunks).text();
+}
+
 export async function handleHttp(request, data) {
   if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
   if (request.method === 'GET') {
@@ -424,13 +443,20 @@ export async function handleHttp(request, data) {
   }
   if (request.method !== 'POST')
     return new Response('Method not allowed', { status: 405, headers: CORS });
+  const refuse = (status, code, message) =>
+    json({ jsonrpc: '2.0', id: null, error: { code, message } }, status);
+  const text = await readBody(request);
+  if (text === null)
+    return refuse(413, -32600, `Send at most ${MAX_BYTES / 1024} KB in one request.`);
   let body;
   try {
-    body = await request.json();
+    body = JSON.parse(text);
   } catch {
-    return json({ jsonrpc: '2.0', id: null, error: { code: -32700, message: 'Parse error' } }, 400);
+    return refuse(400, -32700, 'Parse error');
   }
   if (Array.isArray(body)) {
+    if (body.length > MAX_BATCH)
+      return refuse(400, -32600, `Send at most ${MAX_BATCH} messages in one request.`);
     const responses = (await Promise.all(body.map((m) => handleMessage(data, m)))).filter(Boolean);
     return responses.length ? json(responses) : new Response(null, { status: 202, headers: CORS });
   }

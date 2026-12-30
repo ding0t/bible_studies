@@ -75,6 +75,19 @@ short. `AGENTS.md` keeps the rules that break things if forgotten.
   `npm run test:connector` (CONNECTOR_SITE=<built site>) runs in CI after the mkdocs build. Serve
   open-tier data and the CC BY-NC scrolls only; study-notes.db and TWOT never leave this machine.
   [For AI Assistants](../content/about/for-ai-assistants.md) is the human-readable side.
+- **What keeps the connector inside Cloudflare's free plan.** The plan allows 100,000 Worker requests a day,
+  shared by every Worker in the account, and 10 ms of computing a request. Past the daily total `/mcp` and
+  `/visit` answer 429 until midnight UTC, and so do the account's other Workers; the site's pages are static
+  files and stay up, and nothing is billed. Two things guard it:
+  - *Size, in the Worker* (`server.js`, `quotations.js`, `studies.js`): 64 KB and 10 messages a request, 1,500
+    words a quotation check, 30 words a search. When adding a tool, time it: on a Mac every
+    tool answers an ordinary question in under 8 ms.
+  - *Rate, in front of the Worker*: a rate limiting rule on the zone blocks an address for 10 seconds after
+    20 requests to `/mcp` in 10 seconds. It has to be there: a request the Worker refuses has already been
+    counted. The free plan allows one such rule, by path and address only, with those two 10-second periods.
+    Assistants on the web call from their companies' servers, so many readers can share one address; raise
+    the 20 if readers report 429s. It stops a runaway script. A patient one, at two requests a second, could
+    still use up the day: block its address with a custom rule (Security rules in the dashboard).
 - **The plugin is `plugin/`**: the connector's address and four study skills, for a reader to install in
   their own assistant ([Use This with Your AI](../content/about/use-with-your-ai.md)). It is the only copy of
   those skills: the connector's prompts and `/skills/` are read from it. It carries two manifests with the

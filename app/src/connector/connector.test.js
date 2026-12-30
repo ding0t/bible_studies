@@ -1,3 +1,4 @@
+/* global Request, ReadableStream, TextEncoder */
 // The connector against a built site: run after `mkdocs build`, with CONNECTOR_SITE naming the
 // site directory (the deploy workflow's "Test connector" step). It reads the same files the Worker
 // reads through its ASSETS binding, so a missing export or a renamed field fails here, not live.
@@ -8,7 +9,7 @@ import { join } from 'node:path';
 import { test } from 'node:test';
 
 import { createData } from './data.js';
-import { handleMessage, TOOLS } from './server.js';
+import { handleHttp, handleMessage, MAX_BATCH, MAX_BYTES, TOOLS } from './server.js';
 
 const SITE = process.env.CONNECTOR_SITE ?? join(import.meta.dirname, '../../../site');
 const data = createData((path) => readFile(join(SITE, path), 'utf8').catch(() => null));
@@ -235,4 +236,50 @@ test('a bad reference is a tool error, not a protocol error', async () => {
     params: { name: 'read_passage', arguments: { reference: 'Hezekiah 4:1' } },
   });
   assert.equal(response.result.isError, true);
+});
+
+const post = (body) =>
+  handleHttp(new Request('https://the-way.lewy.au/mcp', { method: 'POST', body }), data);
+const ping = { jsonrpc: '2.0', id: 1, method: 'ping' };
+
+test('a request over the size limit is refused, whatever its header says', async () => {
+  const padded = (size) => JSON.stringify(ping).padEnd(size);
+  assert.equal((await post(padded(MAX_BYTES))).status, 200);
+  assert.equal((await post(padded(MAX_BYTES + 1))).status, 413);
+
+  const chunk = new TextEncoder().encode(' '.repeat(1024));
+  let left = 1000;
+  const body = new ReadableStream({
+    pull: (controller) => (left-- ? controller.enqueue(chunk) : controller.close()),
+  });
+  const streamed = new Request('https://the-way.lewy.au/mcp', {
+    method: 'POST',
+    body,
+    duplex: 'half',
+  });
+  assert.equal((await handleHttp(streamed, data)).status, 413);
+  assert.equal(left, -1, 'the body was not read to its end');
+});
+
+test('a batch is answered up to its limit and refused past it', async () => {
+  const batch = (n) => JSON.stringify(Array.from({ length: n }, (_, id) => ({ ...ping, id })));
+  const answered = await post(batch(MAX_BATCH));
+  assert.equal((await answered.json()).length, MAX_BATCH);
+  const refused = await post(batch(MAX_BATCH + 1));
+  assert.equal(refused.status, 400);
+  assert.match((await refused.json()).error.message, /at most 10 messages/);
+});
+
+test('too many words for one check, or one search, says how many are allowed', async () => {
+  const long = Array(550).fill('word').join(' ');
+  const check = await rpc('tools/call', {
+    name: 'check_quotations',
+    arguments: { quotations: Array(3).fill({ reference: 'John 3:16', text: long }) },
+  });
+  assert.ok(check.isError);
+  assert.match(check.content[0].text, /at most 1500 words/);
+  const query = Array.from({ length: 40 }, (_, i) => `w${i}x`).join(' ');
+  const search = await rpc('tools/call', { name: 'search_studies', arguments: { query } });
+  assert.ok(search.isError);
+  assert.match(search.content[0].text, /at most 30 words/);
 });

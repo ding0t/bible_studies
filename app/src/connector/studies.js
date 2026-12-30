@@ -4,6 +4,7 @@ import { BOOK_ORDER } from '../utils/scriptureRefs.js';
 import { readRef, refLabel } from './data.js';
 
 export const SITE = 'https://the-way.lewy.au/';
+const MAX_SEARCH_WORDS = 30;
 const STOP = new Set(
   'a an the and or of to in on is are was be do does did i my me can how what why who when where which about with for it its this that you your'.split(
     ' '
@@ -47,7 +48,8 @@ async function fullText(data, wanted) {
     const shard = (await data.searchTerms(word.slice(0, 2))) ?? {};
     const tf = new Map();
     for (const [key, postings] of Object.entries(shard)) {
-      if (stem(key) !== word) continue;
+      // Stemming changes only a word's end, so this skips most of the file without stemming it.
+      if (!key.startsWith(word.slice(0, -1)) || stem(key) !== word) continue;
       for (const [i, n] of postings) tf.set(i, (tf.get(i) ?? 0) + n);
     }
     if (!tf.size) missing.push(word);
@@ -71,6 +73,10 @@ export async function searchStudies(data, { query, limit = 6 }) {
   const index = (await data.studiesIndex()) ?? [];
   const wanted = [...new Set(tokens(query).filter((t) => !STOP_STEMS.has(t)))];
   if (!wanted.length) throw new Error('Give a question or topic to search for.');
+  if (wanted.length > MAX_SEARCH_WORDS)
+    throw new Error(
+      `Search for at most ${MAX_SEARCH_WORDS} words: the question, not the whole text.`
+    );
   const exact = String(query)
     .toLowerCase()
     .trim()
@@ -83,11 +89,11 @@ export async function searchStudies(data, { query, limit = 6 }) {
         [s.title, 3],
         [s.tags.join(' '), 2],
         [s.summary, 1],
-      ];
+      ].map(([text, weight]) => [new Set(tokens(text)), weight]);
       let score = 0;
       for (const w of wanted) {
-        for (const [text, weight] of fields) {
-          if (tokens(text).includes(w)) score += weight;
+        for (const [used, weight] of fields) {
+          if (used.has(w)) score += weight;
         }
       }
       if (s.questions.some((x) => x.toLowerCase().replace(/[?.!]+$/, '') === exact)) score += 50;

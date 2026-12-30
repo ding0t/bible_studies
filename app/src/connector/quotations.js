@@ -8,6 +8,7 @@ import { capitalised, refLabel, versesOf } from './data.js';
 
 const MAX_QUOTATIONS = 20;
 const MAX_WORDS = 600;
+const MAX_WORDS_IN_CALL = 1500;
 const MAX_VERSES = 60;
 const VERSES_SHOWN = 8;
 // Fewer words than this turn up in many verses, so finding them elsewhere proves nothing.
@@ -88,7 +89,15 @@ function compare(runs, source) {
   return { shared: length[0][0], differences: differences.slice(0, 6) };
 }
 
-const passageWords = (verses, code) => verses.flatMap((v) => words(v.data[code]));
+// Kept for the request: a misquotation is looked for in three chapters of every translation, and
+// Cloudflare's free plan allows a request 10 ms of computing.
+const kept = new WeakMap();
+function verseWords({ data }, code) {
+  if (!kept.has(data)) kept.set(data, {});
+  return (kept.get(data)[code] ??= words(data[code]));
+}
+
+const passageWords = (verses, code) => verses.flatMap((v) => verseWords(v, code));
 const passageText = (verses, code) =>
   verses
     .slice(0, VERSES_SHOWN)
@@ -100,8 +109,9 @@ async function placeNearby(data, ref, runs, codes) {
   if (runs.flat().length < ENOUGH_TO_PLACE) return null;
   for (const chapter of [ref.c1, ref.c1 - 1, ref.c1 + 1]) {
     const { verses } = await versesOf(data, { book: ref.book, c1: chapter, c2: chapter }, 200);
+    const printed = codes.filter((code) => inOrder(runs, passageWords(verses, code)));
     for (const span of [1, 2, 3])
-      for (const code of codes)
+      for (const code of printed)
         for (let i = 0; i + span <= verses.length; i++)
           if (inOrder(runs, passageWords(verses.slice(i, i + span), code)))
             return {
@@ -210,6 +220,10 @@ export async function checkQuotations(data, { quotations }) {
     throw new Error('Give quotations: a list of {reference, text, translation}.');
   if (quotations.length > MAX_QUOTATIONS)
     throw new Error(`Check at most ${MAX_QUOTATIONS} quotations in one call.`);
+  if (quotations.reduce((n, q) => n + words(q?.text).length, 0) > MAX_WORDS_IN_CALL)
+    throw new Error(
+      `Check at most ${MAX_WORDS_IN_CALL} words in one call. Send the rest in another.`
+    );
   const translations = await data.translations();
   const results = [];
   for (const quotation of quotations) results.push(await check(data, translations, quotation));
