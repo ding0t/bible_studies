@@ -7,7 +7,7 @@ draft: false
 bible_references: ["2 Timothy 2:2", "Philippians 4:3", "Acts 17:11", "Acts 20:29-30", "1 Corinthians 3:11", "2 Thessalonians 2:1-2", "2 Corinthians 11:13", "Galatians 1:8", "Romans 16:14", "Acts 17:34", "Acts 21:8-9", "1 Timothy 1:3", "Titus 1:5", "1 Peter 5:13"]
 questions: ["Who were the early church fathers?", "Which church fathers were taught by the apostles?", "What did the early church fathers write?", "Did false teachers claim to be taught by the apostles?", "How does this site choose which church fathers to use?"]
 date_created: 2026-12-30
-date_modified: 2026-12-30
+date_modified: 2026-12-31
 ai_provider_models:
   - anthropic/claude-opus-5.6
 ---
@@ -18,6 +18,9 @@ Paul wrote his last letter to Timothy from prison, and he was thinking about who
 "And the things that you have heard me say among many witnesses, entrust these to faithful men who
 will be qualified to teach others as well" (2 Timothy 2:2, BSB). Count the links. Paul taught
 Timothy, Timothy was to teach faithful men, and they were to teach others.
+
+Nothing Timothy wrote has come down to us. His name stands beside Paul's at the head of six letters,
+and the rest of his work was done in people.
 
 The church fathers are the teachers who came after. The name covers the Christian writers of the
 first centuries whose works were kept, copied and quoted. This page follows them from the apostles
