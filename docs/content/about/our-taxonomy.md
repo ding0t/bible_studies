@@ -101,8 +101,8 @@ teaching/           wisdom/
 ```
 
 Twenty top-level entries sounds like a lot, so the sidebar groups most of them under three
-captions: **Topics** (the doctrinal sections, Teaching and the Commentaries), **Explore** (Scripture
-Links and the Prophetic Timeline), and **Learn** (Hebrew, Greek, the Glossary and Resources).
+captions: **Explore** (Read the Bible, the Dictionary, Scripture Links, the Prophetic Timeline and the
+Prophecies of Christ), **Topics** (the doctrinal sections, Teaching and the Commentaries), and **Learn** (Hebrew, Greek, the Glossary and Resources).
 **Study Series**, the **Blog**, the **FAQ** and **About** stand at the top level on their own. On a
 phone, `navigation.sections` does not apply and each caption is a level to tap into, so these four
 are one tap from the menu; under a single "About this site" caption they were two, and the statement
@@ -130,6 +130,7 @@ it:
 ```yaml
 nav:
   - index.md
+  - Explore: [read.md, dictionary.md, references.md, timeline.md, prophecies-of-christ.md]
   - Topics:
     - scripture
     - god
@@ -148,7 +149,6 @@ nav:
     - teaching
     - commentaries
   - series
-  - Explore: [references.md, timeline.md]
   - Learn: [hebrew, greek, glossary.md, resources]
   - blog
   - faq.md

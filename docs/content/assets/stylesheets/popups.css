@@ -189,6 +189,20 @@ button.pop-chip:hover {
   font-size: 0.9rem;
   font-weight: 700;
 }
+.pop-why {
+  margin: 0.2rem 0 !important;
+  font-size: 0.75rem;
+  color: var(--md-default-fg-color--light);
+}
+.pop-why summary {
+  cursor: pointer;
+}
+.pop-why p {
+  margin: 0.2rem 0 0 !important;
+}
+.pop-inline {
+  display: inline-flex;
+}
 .pop-grammar {
   margin: 0.2rem 0 0 !important;
 }

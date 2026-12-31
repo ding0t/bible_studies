@@ -158,6 +158,25 @@ uv run python cross_study_claims.py --min-studies 4   # chapters several studies
 uv run python commentary_index.py  # regenerate auto cross-ref pages — run after editing a study's bible_references/primary_passage
 uv run python section_index.py     # regenerate category landing pages — run after adding a study or new content section
 uv run python build_study_notes.py # commercial study-Bible db, writes outside this repo — see references/README.md
+uv run python export_layout.py     # paragraphs, poetry and headings for the Read page -> docs/content/assets/layout/
+uv run python export_witnesses.py  # scrolls and Targum for the Read page's Through time -> docs/content/assets/witnesses/
+uv run python word_meanings.py      # weighs every Hebrew meaning on our cards against the translations, lexicons, UBS senses,
+                                   # Septuagint, roots and (if LM Studio is running) an embedding model -> out/word-review.json
+uv run python word_meanings.py H2131  # the evidence for one word
+uv run python word_review.py       # judge its proposals at http://127.0.0.1:8770/ -> references/word-meanings.toml (committed);
+                                   # then run the three below, which put the accepted ones before readers
+uv run python word_imagery.py      # finds sound, look, picture, wordplay and explained names for the author to judge at
+                                   # http://127.0.0.1:8770/imagery -> references/word-imagery.toml (committed)
+uv run python related_studies.py   # finds studies on the same passages with no link between them, to judge at
+                                   # http://127.0.0.1:8770/related -> references/related-studies.toml (committed);
+                                   # with --write it puts the accepted links into the studies
+uv run python question_search.py --export    # the home page's question box -> docs/content/assets/ask/ (committed). Run it after
+                                   # adding, renaming or rewriting a study, with LM Studio running
+uv run python question_search.py --measure   # how often the right study comes up, on the studies' own `questions:`
+(cd ../../app && node scripts/preview-worker.js)   # the site with its Worker at http://127.0.0.1:8788/, LM Studio standing in for
+                                   # Cloudflare's model; `mkdocs serve -a 127.0.0.1:8766` must be running
+uv run python master_dictionary.py # our own dictionary: the `entries` and `imagery` tables (build.py runs it too)
+uv run python export_popups.py && uv run python export_dictionary.py     # the cards, then the Dictionary page's data
 uv run python export_popups.py     # verse + word pop-up data -> docs/content/assets/popups/ (committed; re-run when bible-text.db changes)
 uv run python export_harmony.py    # STEP's harmony of the gospels -> docs/data/gospel-harmony.json (committed), the timeline's
                                    # "Also told in"; re-run after build.py's STEP_APP_COMMIT moves

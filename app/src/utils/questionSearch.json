@@ -1,0 +1,8 @@
+{
+  "cloudflareModel": "@cf/google/embeddinggemma-2",
+  "localModel": "text-embedding-embeddinggemma-2",
+  "questionPrefix": "task: search result | query: ",
+  "aboutWeight": 0.2,
+  "nothingNear": 0.48,
+  "longestQuestion": 300
+}

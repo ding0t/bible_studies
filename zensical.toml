@@ -37,6 +37,8 @@ extra_css = [
   "assets/stylesheets/study-sheet.css",
   "assets/stylesheets/series.css",
   "assets/stylesheets/prophecies.css",
+  "assets/stylesheets/read.css",
+  "assets/stylesheets/dictionary.css",
 ]
 
 # Verse and word pop-ups on every page; built by `npm run build:tools` (app/src/entries/popups.js).

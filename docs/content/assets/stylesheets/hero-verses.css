@@ -31,3 +31,26 @@
   line-height: 1.5;
   font-style: italic;
 }
+
+/* The four doors under the banner: one row, or two by two on a phone. */
+.md-typeset .way-doors p { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.5rem; margin: 0.8rem 0; }
+.md-typeset .way-doors .md-button { padding: 0.5em 0.3em; text-align: center; border-width: 1px; }
+@media (max-width: 44.9em) { .md-typeset .way-doors p { grid-template-columns: repeat(2, 1fr); } }
+
+/* The question box (app/src/entries/ask.js). Its height is held so that the page does not jump when it appears. */
+#ask-root { min-height: 8.6rem; margin: 1rem 0; }
+#ask-root label { display: block; font-weight: 700; font-size: 0.9rem; margin-bottom: 0.3rem; }
+.ask-row { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.ask-input { flex: 1 1 12rem; min-width: 0; padding: 0.5rem 0.8rem; font: inherit; font-size: 0.85rem; color: var(--md-default-fg-color); background: var(--md-default-bg-color); border: 1px solid var(--md-default-fg-color--light); border-radius: 0.2rem; }
+.ask-input::placeholder { color: var(--md-default-fg-color--light); }
+.ask-input:focus-visible, .ask-example:focus-visible { outline: 2px solid var(--md-accent-fg-color); outline-offset: 2px; }
+.md-typeset .ask-row .md-button { padding: 0.5em 1.2em; cursor: pointer; }
+.ask-examples { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.5rem 0; }
+.ask-example { font: inherit; font-size: 0.7rem; color: var(--md-typeset-a-color); cursor: pointer; padding: 0.3rem 0.7rem; border: 1px solid var(--md-default-fg-color--lighter); border-radius: 1rem; }
+.md-typeset .ask-found p { margin: 0.2rem 0; }
+.md-typeset .ask-found ol { margin: 0.6rem 0; }
+.md-typeset .ask-found li { margin-bottom: 0.7rem; }
+.ask-title { font-weight: 700; }
+.md-typeset .ask-part, .md-typeset .ask-note { font-size: 0.7rem; color: var(--md-default-fg-color--light); }
+.md-typeset .ask-note { margin: 0.3rem 0 0; }
+@media (max-width: 44.9em) { #ask-root { min-height: 13rem; } .ask-row .md-button { flex: 1 1 100%; } }

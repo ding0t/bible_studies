@@ -5,7 +5,7 @@ category: "other"
 description: "Personal Bible study notes: the Old and New Testaments read in context, with word studies in the original languages and every claim traceable to a source."
 draft: false
 date_created: 2026-07-10
-date_modified: 2026-12-10
+date_modified: 2026-12-31
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -16,7 +16,16 @@ ai_provider_models:
 
 # The Way
 
+<div id="ask-root"></div>
+<script type="module" src="/assets/js/ask.js"></script>
+
 [![The Way, one road through Scripture: a road rising from Isaiah 30:21, "This is the way, walk in it", past Isaiah 40:3, Malachi 3:1 and Mark 1:3, to John 14:6, "I am the way", Hebrews 10:20, "the new and living way", and Acts 9:2, "belonging to the Way", ending in light marked "to the Father"](assets/img/about/the-way.svg)](jesus/the-way.md){ .way-banner }
+
+<div class="way-doors" markdown="1">
+
+[Read the Bible](read.md){ .md-button } [Look up a word](dictionary.md){ .md-button } [Trace a verse](references.md){ .md-button } [See the timeline](timeline.md){ .md-button }
+
+</div>
 
 <div class="hero-verses" markdown="1">
 
@@ -41,6 +50,71 @@ ordinary word for a road (Acts 9:2). That's this site's name, and its subject.
 
 See the [full word study](jesus/the-way.md) for how it traces from Isaiah's "way of the LORD"
 through John 14:6 and into the book of Acts.
+
+## Explore
+
+Start with a passage, a word, a date or a prophecy, and look for yourself.
+
+<div class="grid cards" markdown>
+
+-   :material-book-open-variant:{ .lg .middle } __Read the Bible__
+
+    ---
+
+    The English beside the Hebrew, the Greek or the Septuagint, side by side, verse by verse or word
+    by word. Touch any word for its meaning, its form and how it sounds.
+
+    [:octicons-arrow-right-24: Open a chapter](read.md)
+
+-   :material-alphabet-greek:{ .lg .middle } __Dictionary of Hebrew and Greek__
+
+    ---
+
+    Type "mercy" or *chesed* and see every verse the word stands in, how it is translated, the words
+    it keeps company with, its root, and how the New Testament takes it up.
+
+    [:octicons-arrow-right-24: Look up a word](dictionary.md)
+
+-   :material-link-variant:{ .lg .middle } __Scripture Links__
+
+    ---
+
+    Look up a verse and see what it quotes, what quotes it, and what it echoes, with the shared
+    wording highlighted in the original Greek or Hebrew. Every link is derived from the wording of
+    the texts themselves, so you can see why it was made.
+
+    [:octicons-arrow-right-24: Look up a verse](references/)
+
+-   :material-chart-timeline-variant:{ .lg .middle } __Prophetic Timeline__
+
+    ---
+
+    The millennial week, charted: creation to the millennial reign across seven thousand-year
+    "days", with the dated anchors of history, and zoomable down to AD 33 hour by hour against
+    the feasts it fell on.
+
+    [:octicons-arrow-right-24: Open the timeline](timeline/)
+
+-   :material-family-tree:{ .lg .middle } __Genealogy__
+
+    ---
+
+    Adam to Jesus, a row per person on the same timeline: Hebrew name studies, lifespans in both
+    calendars, family, the events each took part in, and who was alive at the same time as whom.
+
+    [:octicons-arrow-right-24: Open the family tree](timeline/#view=family)
+
+-   :material-filter-variant:{ .lg .middle } __Prophecies of Christ__
+
+    ---
+
+    Every Old Testament prophecy the New Testament reads of Jesus, and those tradition reads of Him,
+    with where each came to pass. Filter them by subject, by who brought them about, and by whether
+    Israel read them of the Messiah before Jesus came.
+
+    [:octicons-arrow-right-24: Browse the prophecies](prophecies-of-christ.md)
+
+</div>
 
 ## What these studies cover
 
@@ -167,53 +241,6 @@ Faith in Christ rests on evidence that can be examined. Here is what convinces m
 
 </div>
 
-## Interactive tools
-
-Four tools you can explore: three charts, and a ledger you can filter.
-
-<div class="grid cards" markdown>
-
--   :material-link-variant:{ .lg .middle } __Scripture Links__
-
-    ---
-
-    Look up a verse and see what it quotes, what quotes it, and what it echoes, with the shared
-    wording highlighted in the original Greek or Hebrew. Every link is derived from the wording of
-    the texts themselves, so you can see why it was made.
-
-    [:octicons-arrow-right-24: Look up a verse](references/)
-
--   :material-chart-timeline-variant:{ .lg .middle } __Prophetic Timeline__
-
-    ---
-
-    The millennial week, charted: creation to the millennial reign across seven thousand-year
-    "days", with the dated anchors of history, and zoomable down to AD 33 hour by hour against
-    the feasts it fell on.
-
-    [:octicons-arrow-right-24: Open the timeline](timeline/)
-
--   :material-family-tree:{ .lg .middle } __Genealogy__
-
-    ---
-
-    Adam to Jesus, a row per person on the same timeline: Hebrew name studies, lifespans in both
-    calendars, family, the events each took part in, and who was alive at the same time as whom.
-
-    [:octicons-arrow-right-24: Open the family tree](timeline/#view=family)
-
--   :material-filter-variant:{ .lg .middle } __Prophecies of Christ__
-
-    ---
-
-    Every Old Testament prophecy the New Testament reads of Jesus, and those tradition reads of Him,
-    with where each came to pass. Filter them by subject, by who brought them about, and by whether
-    Israel read them of the Messiah before Jesus came.
-
-    [:octicons-arrow-right-24: Browse the prophecies](prophecies-of-christ.md)
-
-</div>
-
 ## Drawn from the studies
 
 Charts and plates drawn to what the text states, in the tradition of Clarence Larkin's
@@ -248,7 +275,7 @@ dispensational charts. Each one opens the study it belongs to.
 
 </div>
 
-## Explore
+## Where to start
 
 <div class="grid cards" markdown>
 

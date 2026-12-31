@@ -191,6 +191,17 @@ export function parseRef(text) {
   return found.length && found[0].start === 0 ? found[0].ref : null;
 }
 
+// A reference typed into a box: "heb 10.5", "Ps 40". Looser than prose, where an abbreviation without a
+// verse is more often some other word.
+export function typedRef(text) {
+  const typed = String(text ?? '').trim().replace(/(\d)\.(\d)/g, '$1:$2').replace(/^(\d?\s*)([a-z])/, (_, n, c) => n + c.toUpperCase());
+  const ref = parseRef(typed);
+  if (ref) return ref;
+  const chapter = typed.match(/^(.+?)\s+(\d{1,3})$/);
+  const asVerse = chapter && parseRef(`${chapter[1]} ${chapter[2]}:1`);
+  return asVerse ? { book: asVerse.book, c1: asVerse.c1, c2: asVerse.c1 } : null;
+}
+
 // Every reference in a run of text, as {start, end, ref}. Relative references ("vv. 3-5") come back
 // with ref.book undefined; the caller decides what they are relative to.
 export function findRefs(text) {

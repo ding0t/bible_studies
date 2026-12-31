@@ -549,6 +549,8 @@ extra_css:
   - assets/stylesheets/study-sheet.css
   - assets/stylesheets/series.css
   - assets/stylesheets/prophecies.css
+  - assets/stylesheets/read.css
+  - assets/stylesheets/dictionary.css
   # Study text's size and line spacing.
   - assets/stylesheets/reading.css
   # The light and dark palettes' paper, ink and link colours. Last, so it sets Material's variables for the rest.

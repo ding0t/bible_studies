@@ -1,0 +1,97 @@
+/* The Read page (app/src/components/Reader.jsx). Colours come from the site's palettes, so both follow the
+ * light and dark toggle. */
+.rd { position: relative; font-size: 0.9rem; line-height: 1.7; }
+.rd h2 { margin: 0; flex: 1; }
+.rd :is(.rd-bar, .rd-heading) { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.6rem; margin: 0 0 0.7rem; }
+.rd :is(.rd-bar, .rd-heading) :is(button, select, input) {
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 1em;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+  padding: 0.25rem 0.8rem;
+  font: inherit;
+  font-size: 0.75rem;
+}
+.rd-bar form { display: flex; gap: 0.3rem; }
+.rd-bar label { font-size: 0.75rem; }
+.rd-bar input { width: 11rem; }
+.rd button { cursor: pointer; }
+.rd button:disabled { opacity: 0.5; cursor: default; }
+.rd-bar button[aria-pressed="true"] { background: var(--md-code-bg-color); border-color: var(--md-accent-fg-color); font-weight: 700; }
+.rd :is(button, select, input, summary, .rd-w):focus-visible { outline: 2px solid var(--md-accent-fg-color); outline-offset: 1px; }
+
+.rd-heb { font-family: "Noto Serif Hebrew", "SBL Hebrew", "Ezra SIL", "Times New Roman", serif; font-size: 1.25em; line-height: 1.9; }
+.rd-grc { font-size: 1.03em; }
+:is(.rd-label, .rd-alt, .rd-muted, .rd-note, .rd-source, .rd-date) { color: var(--md-default-fg-color--light); font-family: var(--md-text-font-family, sans-serif); font-size: 0.72rem; line-height: 1.5; }
+.rd-label { display: none; font-weight: 700; }
+.rd-num, .rd-clock, .rd-link { border: 0; background: none; padding: 0; font: inherit; color: var(--md-typeset-a-color); }
+.rd-num { font-size: 0.72rem; font-weight: 700; margin-right: 0.3em; }
+.rd-clock { font-size: 0.85rem; margin-right: 0.35em; color: var(--md-accent-fg-color); }
+.rd-link:hover { text-decoration: underline; }
+.rd-link + .rd-link { margin-left: 1rem; }
+
+.rd-row { display: grid; grid-template-columns: 2.6rem repeat(var(--rd-cols), minmax(0, 1fr)); gap: 0 1.4rem; padding: 0.35rem 0.4rem; border-bottom: 1px solid var(--md-default-fg-color--lightest); }
+.rd-heads { font-size: 0.72rem; font-weight: 700; color: var(--md-default-fg-color--light); }
+.rd-verse { display: grid; grid-template-columns: 2.6rem minmax(0, 1fr); padding: 0.5rem 0.4rem; border-bottom: 1px solid var(--md-default-fg-color--lightest); }
+.rd-verse .rd-label { display: block; }
+.rd-verse .rd-cell { margin: 0 0 0.4rem; }
+.rd-cited { background: var(--md-accent-fg-color--transparent); }
+.rd-running { max-width: 34rem; line-height: 1.8; }
+/* A printed Bible's setting: paragraphs indented by their gap, poetry by its line, a long line hanging. */
+.rd-running .rd-set { margin: 0 0 0.8em; }
+.rd-running :is(.rd-q1, .rd-q2, .rd-li1, .rd-li2) { margin: 0; text-indent: -1.5rem; }
+.rd-running :is(.rd-q1, .rd-li1) { padding-left: 2.5rem; }
+.rd-running :is(.rd-q2, .rd-li2) { padding-left: 4rem; }
+.rd-running :is(.rd-q1, .rd-q2, .rd-li1, .rd-li2) + :is(.rd-p, .rd-m) { margin-top: 0.8em; }
+.rd-running .rd-qr { margin: 0; text-align: right; font-style: italic; }
+.rd-running .rd-c { text-align: center; }
+.rd-running .rd-d { font-style: italic; }
+.rd-running .rd-b { height: 0.8em; margin: 0; }
+.rd-running h3 { margin: 1.4em 0 0.4em; font-size: 1.05em; font-weight: 700; color: var(--md-default-fg-color--light); }
+.rd-running h4 { margin: 1em 0 0.3em; font-size: 0.95em; color: var(--md-default-fg-color--light); }
+
+.rd-stacks { display: flex; flex-wrap: wrap; gap: 0.5rem 0.9rem; }
+.rd-stack { display: inline-flex; flex-direction: column; align-items: center; }
+.rd-stack :is(.rd-tr, .rd-en) { font-family: var(--md-text-font-family, sans-serif); font-size: 0.68rem; line-height: 1.35; max-width: 8rem; text-align: center; }
+.rd-tr { font-style: italic; color: var(--md-default-fg-color--light); }
+
+.rd-w { border-radius: 3px; cursor: pointer; }
+.rd-w.rd-lit { background: var(--md-accent-fg-color); color: var(--md-default-bg-color); }
+.rd-shared { background: var(--md-accent-fg-color--transparent); box-shadow: 0 1px 0 var(--md-accent-fg-color); }
+.rd-tip { position: absolute; z-index: 4; max-width: 20rem; padding: 0.2rem 0.6rem; border-radius: 4px; background: var(--md-default-fg-color); color: var(--md-default-bg-color); font-size: 0.75rem; line-height: 1.5; pointer-events: none; }
+.rd-tip b { font-size: 1.15em; }
+
+/* Through time opens with the verse and a line of its witnesses. */
+.rd-lead { font-size: 1.15em; line-height: 1.6; margin: 0 0 0.5rem; }
+/* The id outweighs the theme's own rule for lists. */
+#read-root .rd-key { display: grid; grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr)); gap: 0.4rem; list-style: none; margin: 0.6rem 0 1.4rem; padding: 0; }
+#read-root .rd-key li { margin: 0; }
+.rd-key button { width: 100%; height: 100%; padding: 0.4rem 0.6rem; border: 0; border-top: 4px solid var(--md-accent-fg-color); background: var(--md-code-bg-color); color: var(--md-default-fg-color); font: inherit; font-size: 0.75rem; line-height: 1.4; text-align: left; }
+.rd-key button:hover { background: var(--md-accent-fg-color--transparent); }
+.rd-key :is(strong, span) { display: block; }
+.rd-key span { color: var(--md-default-fg-color--light); }
+.rd-key .rd-key-targum button { border-top-style: dashed; border-top-color: var(--md-default-fg-color--light); }
+.rd-key .rd-key-church button { border-top-style: double; border-top-color: var(--md-default-fg-color--light); }
+.rd-witness { scroll-margin-top: 3.2rem; }
+.rd-witness { margin: 0 0 1rem; padding: 0.7rem 1rem; border-left: 4px solid var(--md-accent-fg-color); }
+.rd-witness header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.8rem; }
+.rd-witness h3 { margin: 0; }
+.rd-witness p { margin: 0.4rem 0; }
+.rd-targum { border-left: 4px dashed var(--md-default-fg-color--light); background: var(--md-code-bg-color); }
+.rd-church { border: 1px solid var(--md-default-fg-color--lighter); border-radius: 6px; background: var(--md-code-bg-color); }
+.rd-restored { color: var(--md-default-fg-color--light); }
+.rd-own { background: var(--md-accent-fg-color--transparent); box-shadow: 0 2px 0 var(--md-accent-fg-color); }
+.rd-use + .rd-use, .rd-scroll + .rd-scroll { margin-top: 0.8rem; padding-top: 0.5rem; border-top: 1px solid var(--md-default-fg-color--lightest); }
+.rd-father-text { max-height: 22rem; overflow: auto; padding-right: 0.5rem; }
+.rd .rd-notes { font-size: 0.75rem; }
+
+@media (max-width: 44.984375em) {
+  .rd-row, .rd-verse { grid-template-columns: 2.4rem minmax(0, 1fr); gap: 0 0.2rem; }
+  .rd-row > .rd-cell { grid-column: 2; margin-bottom: 0.4rem; }
+  .rd-row > .rd-nums { grid-row: 1; }
+  .rd-side .rd-label { display: block; }
+  .rd-heads { display: none; }
+  .rd-num, .rd-clock { padding: 0.3rem 0.15rem; }
+}
+
+@media print { .rd :is(.rd-bar, .rd-step, .rd-clock, .rd-tip) { display: none; } }

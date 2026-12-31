@@ -8,6 +8,7 @@ date_modified: 2026-12-30
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
+  - anthropic/claude-opus-5.6
   - anthropic/claude-sonnet-5
 ---
 

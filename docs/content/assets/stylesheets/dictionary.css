@@ -1,0 +1,69 @@
+/* The Dictionary page (app/src/components/Dictionary.jsx). Colours come from the site's palettes, so it follows the
+ * light and dark toggle. */
+.dt { font-size: 0.85rem; line-height: 1.6; scroll-margin-top: 4rem; }
+.dt :is(button, input) { font: inherit; color: var(--md-default-fg-color); }
+.dt button { cursor: pointer; }
+.dt :is(button, input):focus-visible { outline: 2px solid var(--md-accent-fg-color); outline-offset: 1px; }
+.dt-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.8rem; margin: 0 0 1rem; }
+.dt-bar label { font-weight: 700; }
+.dt-bar input { flex: 1 1 14rem; min-width: 0; padding: 0.45rem 0.9rem; border: 1px solid var(--md-default-fg-color--light); border-radius: 1.2em; background: var(--md-default-bg-color); }
+.dt-bar span { display: inline-flex; gap: 0.3rem; }
+.dt-bar button, .dt-chip, .dt-back { border: 1px solid var(--md-default-fg-color--lighter); border-radius: 1em; background: var(--md-default-bg-color); padding: 0.2rem 0.75rem; }
+.dt-bar button[aria-pressed="true"], .dt-chip[aria-expanded="true"] { background: var(--md-code-bg-color); border-color: var(--md-accent-fg-color); font-weight: 700; }
+.dt-chip:hover, .dt-back:hover { border-color: var(--md-accent-fg-color); }
+.dt-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; margin: 0.3rem 0; }
+.dt-chip { font-size: 0.75rem; line-height: 1.6; text-align: left; }
+.dt-open { padding-left: 0.6rem; border-left: 3px solid var(--md-accent-fg-color); }
+.dt-soft { color: var(--md-default-fg-color--light); font-size: 0.92em; font-weight: 400; }
+
+.dt-heb { font-family: "Noto Serif Hebrew", "SBL Hebrew", "Ezra SIL", "Times New Roman", serif; font-size: 1.25em; font-weight: 400; unicode-bidi: isolate; }
+.dt-big { font-size: 1.7em; }
+.dt-sound { font-style: italic; font-weight: 400; font-size: 0.8em; color: var(--md-default-fg-color--light); }
+
+/* The id outweighs the theme's own rules for lists and headings. */
+#dictionary-root .dt-list { list-style: none; margin: 0; padding: 0; }
+#dictionary-root .dt-list li { margin: 0; border-bottom: 1px solid var(--md-default-fg-color--lightest); }
+.dt-list button { display: grid; grid-template-columns: minmax(6rem, 9rem) 1fr; gap: 0.2rem 1rem; align-items: baseline; width: 100%; padding: 0.5rem 0.4rem; border: 0; background: none; text-align: left; }
+.dt-list button:hover { background: var(--md-accent-fg-color--transparent); }
+.dt-what { overflow-wrap: anywhere; }
+#dictionary-root :is(.dt-entry h2, .dt-entry h3) { margin: 0; }
+#dictionary-root .dt-entry h2:focus { outline: none; }
+#dictionary-root .dt-section h3 { font-size: 0.8rem; font-weight: 700; color: var(--md-default-fg-color--light); }
+.dt-entry { margin-top: 0.8rem; }
+.dt-entry p { margin: 0.4rem 0; }
+.dt-entry .dt-meaning { font-size: 1.15rem; font-weight: 700; }
+.dt-why { padding: 0.5rem 0.9rem; border-left: 3px solid var(--md-accent-fg-color); background: var(--md-code-bg-color); }
+.dt-section { margin: 0.9rem 0; }
+.dt-several { font-weight: 700; }
+.dt-word { margin: 0.9rem 0; padding: 0.7rem 1rem; border: 1px solid var(--md-default-fg-color--lightest); border-radius: 0.5rem; }
+#dictionary-root .dt-word > h3 { font-size: 1rem; }
+@media (max-width: 600px) { .dt-list button { grid-template-columns: 5.5rem 1fr; } .dt-word { padding: 0.6rem 0.7rem; } }
+
+/* The word study (app/src/components/WordStudy.jsx). */
+.dt-chip[aria-pressed="true"], .dt-forms button[aria-pressed="true"] { background: var(--md-code-bg-color); border-color: var(--md-accent-fg-color); font-weight: 700; }
+.dt-link { border: 0; background: none; padding: 0; color: var(--md-typeset-a-color) !important; font-size: inherit; }
+.dt-link:hover { text-decoration: underline; }
+.dt button:disabled { cursor: default; opacity: 0.45; }
+.dt-books { margin: 0.4rem 0 0.8rem; }
+.dt-bars { display: flex; gap: 0.5rem; }
+.dt-part { flex: 1 1 0; min-width: 0; }
+.dt-part-bars { display: flex; align-items: flex-end; height: 5.5rem; border-bottom: 1px solid var(--md-default-fg-color--light); }
+.dt-part-bars button { flex: 1 1 0; min-width: 0; height: 100%; display: flex; align-items: flex-end; border: 0; padding: 0 1px; background: none; }
+.dt-part-bars span { display: block; width: 100%; max-width: 1.6rem; margin: 0 auto; background: var(--md-primary-fg-color); border-radius: 2px 2px 0 0; }
+.dt-part-bars button:hover:enabled { background: var(--md-accent-fg-color--transparent); }
+.dt-part-bars button[aria-pressed="true"] span, .dt-part:has(.dt-part-name[aria-pressed="true"]) .dt-part-bars span { background: var(--md-accent-fg-color); }
+.dt-part-name { display: block; width: 100%; padding: 0.15rem 0; border: 0; background: none; font-size: 0.7rem !important; line-height: 1.3; text-align: center; overflow-wrap: anywhere; }
+.dt-part-name[aria-pressed="true"] { font-weight: 700 !important; text-decoration: underline; }
+.dt-forms { display: grid; gap: 0.3rem; margin: 0.5rem 0; }
+.dt-forms button { display: grid; grid-template-columns: 6.5rem 3rem 1fr; gap: 0.6rem; align-items: baseline; border: 1px solid var(--md-default-fg-color--lightest); border-radius: 0.4rem; background: none; padding: 0.25rem 0.7rem; text-align: left; font-size: 0.78rem; }
+#dictionary-root :is(.dt-verses, .dt-met) { list-style: none; margin: 0.4rem 0; padding: 0; }
+#dictionary-root :is(.dt-verses, .dt-met) li { margin: 0 0 0.55rem; }
+#dictionary-root .dt-met { display: grid; grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr)); gap: 0 1rem; }
+.dt-verse mark { background: var(--md-accent-fg-color--transparent); color: inherit; font-weight: 700; padding: 0 0.1em; border-radius: 2px; }
+.dt-pair { margin: 0.5rem 0; padding-left: 0.8rem; border-left: 3px solid var(--md-default-fg-color--lighter); }
+.dt-article { max-height: 28rem; overflow-y: auto; padding: 0.2rem 0.9rem; border: 1px solid var(--md-default-fg-color--lightest); border-radius: 0.4rem; font-size: 0.78rem; }
+@media (max-width: 600px) {
+  #dictionary-root .dt-met { grid-template-columns: 1fr; }
+  .dt-bars { gap: 0.25rem; }
+  .dt-forms button { grid-template-columns: 5.2rem 2.6rem 1fr; gap: 0.3rem; padding: 0.3rem 0.5rem; }
+}

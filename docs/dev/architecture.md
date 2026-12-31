@@ -85,7 +85,7 @@ short. `AGENTS.md` keeps the rules that break things if forgotten.
     words a quotation check, 30 words a search of the studies and 12 of the fathers. When adding a tool, time it: on a Mac every
     tool answers an ordinary question in under 8 ms.
   - *Rate, in front of the Worker*: a rate limiting rule on the zone blocks an address for 10 seconds after
-    20 requests to `/mcp` in 10 seconds. It has to be there: a request the Worker refuses has already been
+    20 requests to `/mcp` or `/ask`, counted together, in 10 seconds. It has to be there: a request the Worker refuses has already been
     counted. The free plan allows one such rule, by path and address only, with those two 10-second periods.
     Assistants on the web call from their companies' servers, so many readers can share one address; raise
     the 20 if readers report 429s. It stops a runaway script. A patient one, at two requests a second, could
@@ -137,6 +137,54 @@ short. `AGENTS.md` keeps the rules that break things if forgotten.
   English (`parse/` + `grammar.json`, STEP's TEGMC/TEHMC), and a name gets who it is (TIPNR's
   individuals, family, and a link into the family tree where `genealogy_check.py` matches one) and
   its other testament's spelling (Jesse: H3448 in the OT, G2421 in the NT).
+- **The meanings on the word cards** come from STEPBible's lexicon, corrected where it gives another word's
+  meaning (`read_lexicon` in `export_popups.py`), and then from `references/word-meanings.toml`, the author's
+  own decisions, each with a reason the card shows under "Why this meaning". `word_meanings.py` finds the
+  entries worth judging and proposes a meaning for each; `word_review.py` records the author's choice. Several
+  Hebrew words can share one Strong's number, so a proposal names each common one, by its use in the text. The
+  embedding model tells a synonym from a different meaning; it decides nothing without a translation or a
+  lexicon beside it. A decision comes up again only if the entry it was made on changes. Hebrew only so far.
+- **The master dictionary** is two tables of `bible-text.db`, written by `master_dictionary.py`. `entries` has a row
+  for each dictionary word with our meaning, who it is taken from, the author's reason and its root (BDB's families,
+  or Strong's derivation in Greek); the sources stay as they are in their own tables. `imagery` has the sounds,
+  looks, pictures and wordplays the author accepted from
+  `word_imagery.py`'s suggestions. Unlike words can share a Strong's number, so a card lists each (`m`), and
+  a chapter's original file says which one a verse has (`h`) unless it is the commonest. A card opened from
+  Job 41:7 then says "fishing spear" and from Psalm 150:5 "cymbals". Neither table names a work, so
+  `export_open_edition.py` stops until `WITHOUT_A_WORK` says on what terms they are published.
+- **The question box on the home page (`app/src/entries/ask.js`)** finds the studies nearest a reader's question by
+  meaning. It writes no answer. Three pieces share one settings file, `app/src/utils/questionSearch.json`:
+  - `question_search.py --export` reads every section of every published study into the embedding model on this
+    machine and writes `assets/ask/`: the titles, and each section's 768 numbers packed two to a byte. CI cannot run
+    it, so it is committed; `npm test` stops a deploy when it names a study that is gone or a draft.
+  - The Worker's `/ask` turns the question into the same model's numbers through the `AI` binding. It must be the
+    model the export used, because two models' numbers cannot be compared: change both names together, export
+    again, and set `nothingNear` from `--measure` and a few off-topic questions. Cloudflare's copy was checked against
+    LM Studio's on 2026-12-31: for 48 questions and 8 passages the numbers point the same way (cosine 0.9996 or more)
+    and a right study is among the first three equally often. Cloudflare retires models with
+    about two weeks' notice (`embeddinggemma-300m` went on 2026-11-20); the box then says it is not answering.
+  - The browser does the comparing, which keeps the Worker under the free plan's 10 ms.
+  A question travels in the request's body and is never logged or stored. Workers AI gives 10,000 neurons a day
+  free, and a question costs a few thousandths of one, so the 100,000 requests a day are the nearer limit.
+- **The Dictionary page (`docs/content/dictionary.md`, `Dictionary.jsx`)** searches `assets/dictionary/index.json` and
+  shows a word's own card file with the evidence from `assets/dictionary/<shard>.json` (`export_dictionary.py`). Its
+  address holds the word and the search (`#word=H6767&q=cymbals`). The UBS and unfoldingWord wordings are
+  CC BY-SA and stay out of it.
+  Its word study (`WordStudy.jsx`) reads `assets/dictionary/studies/<shard>.json`: every use of the word with its
+  English and its verb form, which the page filters itself, and what `word_studies.py` works out from MACULA's tagging
+  (doers and deeds, company, partners in poetry, New Testament quotations). The keys are in `export_dictionary.py`'s
+  docstring. The full lexicon articles (`articles/`) load only when opened. A tagging slip goes in
+  `word_studies.NOT_ITS_DEED` with its reason.
+- **The Read page (`docs/content/read.md`)** sets a chapter in up to three columns in four layouts. Its address
+  holds the passage and layout (`#ref=Isa 7:14&view=side&cols=reading,original,lxx`; `reader.js`). Its text is
+  the pop-ups' own: their verse and original files, and `assets/lang/chapters/` for the translations
+  `translations.json` marks fit to quote. Hovering a word lights its partner; a click opens the pop-ups' word card through
+  `window.theWayPopups`. Only the reading translation is tied word by word to the Hebrew or Greek, because
+  only the Berean Interlinear records it. The Read layout sets paragraphs, lines of poetry and headings as the
+  translation does, from `assets/layout/` (`references/build/export_layout.py`). **One verse through time** (`Witnesses.jsx`) adds the scrolls and
+  the Targum from `assets/witnesses/`, written by `references/build/export_witnesses.py` for the chapters in
+  its `CHAPTERS`. The scrolls are CC BY-NC, so they stay out of the open-tier `assets/popups/`. The Targum
+  and the fathers each have a panel of their own look, apart from Scripture.
 - **Content frontmatter is the integration point.** `app/scripts/build-events.js` reads
   `docs/content/**/*.md` frontmatter (as the first half of `build:tools`) to generate
   `docs/data/events.json`, which the timeline bundle imports at build time. `references/build/commentary_index.py` and `section_index.py` also read it to

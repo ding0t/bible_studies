@@ -25,6 +25,7 @@ import {
   parseStrongs,
   resolveRelative,
 } from '../utils/scriptureRefs.js';
+import { bareWord, englishSegments, refCode, wordsOf } from '../utils/reader.js';
 import { canSpeak, speak } from '../utils/speech.js';
 import { sendVisit } from '../utils/visits.js';
 
@@ -428,7 +429,7 @@ async function render() {
   body.replaceChildren(el('p', { class: 'pop-muted' }, 'Loading…'));
   try {
     if (item.kind === 'ref') await renderVerse(item.value, item.context);
-    else await renderWord(item.value, item.form, item.morph);
+    else await renderWord(item.value, item.form, item.morph, item.here);
   } catch {
     body.replaceChildren(el('p', { class: 'pop-muted' }, 'This could not be loaded. The reference is left as written.'));
   }
@@ -494,11 +495,11 @@ async function renderVerse(ref, withContext = false) {
       const borrowed = fromFallback.has(`${c}:${v}`)
         ? el('span', { class: 'pop-muted', title: book.t.fallback.note }, ` (${book.t.fallback.code}: ${book.t.fallback.note})`)
         : null;
-      const linked = borrowed ? words : englishLinked(words, chapters.get(c)?.v[v]);
+      const linked = borrowed ? words : englishLinked(words, chapters.get(c)?.v[v], { book: ref.book, c, v });
       text.append(el('span', { class: cited ? 'pop-verse' : 'pop-verse pop-around' }, el('sup', {}, String(v)), ' ', linked, borrowed, ' '));
     }
   } else if (chapters.size && [...chapters.values()].every(Boolean)) {
-    source = renderOriginal(text, shown, chapters, lens, testament, chapterHeading, spoken);
+    source = renderOriginal(text, shown, chapters, lens, testament, chapterHeading, spoken, ref.book);
   } else {
     text.append(el('p', { class: 'pop-muted' }, 'The original-language text could not be loaded.'));
   }
@@ -522,6 +523,9 @@ async function renderVerse(ref, withContext = false) {
       }, withContext ? 'Hide context' : 'Show context')
     );
   }
+  actions.append(
+    el('a', { class: 'pop-link', href: `${new URL('read/', SITE).href}#ref=${encodeURIComponent(refCode(ref))}` }, 'Open in Read')
+  );
   const linkCounts = ref.v1 !== undefined && ref.v1 === ref.v2 && ref.c1 === ref.c2 ? await scriptureLinksAt(`${ref.book} ${ref.c1}:${ref.v1}`) : null;
   if (linkCounts) {
     const [quotes, quoted] = linkCounts;
@@ -623,45 +627,36 @@ function lensSwitch(testament, current, readingCode) {
 // The BSB's own words, each opening the Hebrew or Greek word it renders. The Berean Interlinear
 // records where each word's English falls in the verse (export_popups.py english_spans), so the
 // reader can point at "one and only" and reach μονογενής.
-function englishLinked(verseText, original) {
-  const words = Array.isArray(original) ? original : original?.p.flatMap(([, ws]) => ws) ?? [];
-  const placed = words.filter((w) => w.length > 6 && w[1]).sort((a, b) => a[5] - b[5]);
-  if (!placed.length) return verseText;
-  const out = [];
-  let at = 0;
-  for (const [form, id, morph, english, translit, start, end] of placed) {
-    // The spans were measured against the same BSB text; a verse re-exported since is left plain.
-    const phrase = english.replace(/[[\]]/g, '').replace(/\s+/g, ' ').trim();
-    if (start < at || verseText.slice(start, end).toLowerCase() !== phrase.toLowerCase()) continue;
-    out.push(verseText.slice(at, start));
-    out.push(el('button', {
+function englishLinked(verseText, original, here) {
+  const words = wordsOf(original);
+  return englishSegments(verseText, words).map(({ text, at }) => {
+    if (at === undefined) return text;
+    const [form, id, morph, , translit] = words[at];
+    return el('button', {
       type: 'button',
       class: 'pop-en-w',
       title: `${form} \u00b7 ${translit}`,
-      onclick: () => navigate({ kind: 'word', value: id, form: form.replace(/[.,;·:—־׃]+$/, ''), morph: morph || undefined }),
-    }, verseText.slice(start, end)));
-    at = end;
-  }
-  out.push(verseText.slice(at));
-  return out;
+      onclick: () => navigate({ kind: 'word', value: id, form: bareWord(form), morph: morph || undefined, here }),
+    }, text);
+  });
 }
 
 // spoken collects the cited verses' text, a verse to an entry, for "Hear the verse".
-function renderOriginal(text, shown, chapters, lens, testament, chapterHeading, spoken) {
+function renderOriginal(text, shown, chapters, lens, testament, chapterHeading, spoken, book) {
   const hebrew = (testament === 'ot' && lens !== 'lxx') || lens === 'hebrew-nt';
   const lang = hebrew ? 'he' : 'grc';
   text.classList.add('pop-orig', lens === 'interlinear' ? 'pop-interlinear' : 'pop-running');
   text.lang = lang;
   if (hebrew) text.dir = 'rtl';
 
-  const word = ([form, id, morph, english, translit], shared) => {
+  const word = ([form, id, morph, english, translit], shared, here) => {
     const [, bare, stop] = /^(.*?)([.,;·:—׃]*)$/.exec(form);
     const shownForm = id
       ? el('button', {
           type: 'button',
           class: shared ? 'pop-w pop-shared' : 'pop-w',
           title: [translit, english].filter(Boolean).join(' \u00b7 '),
-          onclick: () => navigate({ kind: 'word', value: id, form: bare.replace(/־$/, ''), morph: morph || undefined }),
+          onclick: () => navigate({ kind: 'word', value: id, form: bare.replace(/־$/, ''), morph: morph || undefined, here }),
         }, bare)
       : el('span', {}, bare);
     if (lens !== 'interlinear') return [shownForm, stop, /־$/.test(bare) ? '' : ' '];
@@ -696,7 +691,7 @@ function renderOriginal(text, shown, chapters, lens, testament, chapterHeading, 
       let index = 0;
       for (const [label, words] of Array.isArray(found) ? [[null, found]] : found?.p ?? []) {
         if (label) verse.append(alt(label), ' ');
-        verse.append(...words.flatMap((w) => word(w, shared.has(index++))));
+        verse.append(...words.flatMap((w) => word(w, shared.has(index++), { book, c, v })));
         said.push(words.map(([form]) => form).join(' '));
       }
     }
@@ -826,13 +821,80 @@ async function commentaryUrl(ref) {
 // ---------------------------------------------------------------------------------------------
 // Words
 
-async function renderWord(id, form, morph) {
+const lexiconEntry = (id) =>
+  load(`words/${id[0]}${String(Math.floor(parseInt(id.slice(1), 10) / 100)).padStart(2, '0')}.json`).then((shard) => shard[parseInt(id.slice(1), 10)]);
+
+// Unlike words can share a Strong's number. Which of them stands in a verse is in that chapter's file, under `h`,
+// unless it is the commonest, which leads the entry's list. Null where the number has one word or it is not known.
+async function standingHere(word, id, here) {
+  if (!word?.m || !here) return null;
+  const chapter = await load(`original/${here.book}/${here.c}.json`).catch(() => null);
+  if (!chapter) return null;
+  const letters = chapter.h?.[here.v]?.[id] ?? word.m[0][0];
+  const found = word.m.filter(([own]) => [...own].some((letter) => letters.includes(letter)));
+  return found.length ? found : null;
+}
+
+async function meaningAt(id, here) {
+  const word = await lexiconEntry(id);
+  const found = await standingHere(word, id, here);
+  return found ? found.map(([, , meaning]) => meaning).join('; ') : word?.g;
+}
+
+const verseChip = ([book, c, v]) => {
+  const target = { book, c1: c, v1: v, c2: c, v2: v };
+  return el('button', { type: 'button', class: 'pop-chip', onclick: () => navigate({ kind: 'ref', value: target }) }, formatRef(target));
+};
+
+// Where the word began: the sieve's root is "to move to and fro".
+function rootOf([id, word, sound, meaning]) {
+  const semitic = id[0] === 'H';
+  return el('p', { class: 'pop-grammar' },
+    el('span', { class: 'pop-muted' }, semitic ? 'Its root is ' : 'It comes from '),
+    el('button', { type: 'button', class: 'pop-link', onclick: () => navigate({ kind: 'word', value: id }) },
+      el('span', { lang: semitic ? 'he' : 'grc', dir: semitic ? 'rtl' : 'ltr' }, word), ` ${sound.replace(/\./g, '')}`),
+    `, \u201c${meaning}\u201d`);
+}
+
+function wordsSharing(word, id, found) {
+  return el('div', { class: 'pop-section' },
+    el('span', { class: 'pop-label' }, `${word.m.length} words share the number ${id}`),
+    el('ul', { class: 'pop-studies' }, word.m.map(([, hebrew, meaning, uses, places, root]) =>
+      el('li', {},
+        el(found?.some((m) => m[1] === hebrew && m[2] === meaning) ? 'strong' : 'span', {}, meaning), ' ',
+        el('span', { lang: 'he', dir: 'rtl' }, hebrew), ' ',
+        el('span', { class: 'pop-muted' }, `\u00d7${uses.toLocaleString()}`), ' ',
+        el('span', { class: 'pop-chips pop-inline' }, places.map(verseChip)),
+        root ? rootOf(root) : null))));
+}
+
+const IMAGERY = { sound: 'The sound of it', look: 'The look of it', picture: 'The picture in it', wordplay: 'Wordplay', name: 'The name' };
+
+function imageryOf(marks) {
+  return el('div', { class: 'pop-section' }, marks.flatMap(([kind, line, certainty, who, places]) => [
+    el('span', { class: 'pop-label' }, IMAGERY[kind]),
+    el('p', { class: 'pop-grammar' }, line, ' ',
+      el('span', { class: 'pop-muted' }, `${who === 'the author' ? 'This site' : who}${certainty === 'certain' ? '' : `, ${certainty}`}.`)),
+    el('span', { class: 'pop-chips' }, places.map((p) => verseChip(p.split(/[ :]/).map((x, i) => (i ? Number(x) : x))))),
+  ]));
+}
+
+// The word a Greek or Hebrew form belongs to, or null where the form belongs to more than one.
+async function wordOf(form) {
+  const exact = formKey(form);
+  for (const key of [exact, bareKey(exact)]) {
+    const found = (await load(`forms/${formShard(key)}.json`).catch(() => ({})))[key];
+    if (found) return typeof found === 'string' ? found : null;
+  }
+  return null;
+}
+
+async function renderWord(id, form, morph, here) {
   const prefix = id[0];
   const number = parseInt(id.slice(1), 10);
   title.textContent = `${prefix === 'H' ? 'Hebrew' : 'Greek'} word · ${id}`;
   card.setAttribute('aria-label', `Word study ${id}`);
-  const shard = await load(`words/${prefix}${String(Math.floor(number / 100)).padStart(2, '0')}.json`);
-  const word = shard[number];
+  const word = await lexiconEntry(id);
   if (!word) {
     body.replaceChildren(el('p', { class: 'pop-muted' }, `${id} is not in the lexicon.`));
     return;
@@ -847,6 +909,7 @@ async function renderWord(id, form, morph) {
   if (word.c.nt !== undefined) counts.push(`${times(word.c.nt)} in the New Testament`);
   if (word.c.lxx) counts.push(`${word.c.lxx.toLocaleString()} in the Septuagint`);
 
+  const found = await standingHere(word, id, here);
   const testament = semitic ? 'Old Testament' : 'New Testament';
   const total = semitic ? word.c.ot : word.c.nt;
   const parts = [
@@ -855,9 +918,15 @@ async function renderWord(id, form, morph) {
       el('span', { class: 'pop-translit' }, word.t.replace(/\./g, '\u00b7')),
       hearButton(word.l, semitic ? 'he' : 'el', 'Hear it')
     ),
-    el('p', { class: 'pop-gloss' }, word.g),
+    el('p', { class: 'pop-gloss' }, found ? found.map(([, , meaning]) => meaning).join('; ') : word.g,
+      found ? el('span', { class: 'pop-muted' }, ` in ${formatRef({ book: here.book, c1: here.c, v1: here.v, c2: here.c, v2: here.v })}`) : null),
+    ...(word.y ? [el('details', { class: 'pop-why' }, el('summary', {}, 'Why this meaning'), el('p', {}, word.y))] : []),
     el('p', { class: 'pop-counts' }, counts.join(' \u00b7 ')),
   ];
+
+  if (word.q) parts.push(rootOf(word.q));
+  if (word.i) parts.push(imageryOf(word.i));
+  if (word.m) parts.push(wordsSharing(word, id, found));
 
   // A name spelled in both testaments: Jesse is H3448 in the OT and G2421 in the NT.
   for (const other of word.x ?? []) {
@@ -882,10 +951,7 @@ async function renderWord(id, form, morph) {
     parts.push(
       el('div', { class: 'pop-section' },
         el('span', { class: 'pop-label' }, label),
-        el('span', { class: 'pop-chips' }, word.o.map(([b, c, v]) => {
-          const target = { book: b, c1: c, v1: v, c2: c, v2: v };
-          return el('button', { type: 'button', class: 'pop-chip', onclick: () => navigate({ kind: 'ref', value: target }) }, formatRef(target));
-        }))
+        el('span', { class: 'pop-chips' }, word.o.map(verseChip))
       )
     );
   } else if (word.b?.length) {
@@ -921,6 +987,7 @@ async function renderWord(id, form, morph) {
   }
 
   parts.push(
+    el('p', {}, el('a', { href: new URL(`dictionary/#word=${id}`, SITE).href }, 'Full entry in the dictionary \u2192')),
     el('p', { class: 'pop-source' }, semitic
       ? 'Lexicon, grammar and names: STEPBible.org (CC BY). Counts, places and renderings: MACULA Hebrew (CC BY 4.0); parsing: OSHB.'
       : 'Lexicon, grammar and names: STEPBible.org (CC BY). Counts, places, renderings and parsing: MACULA Greek (CC BY 4.0); Septuagint count: Open Scriptures.')
@@ -1032,7 +1099,22 @@ function init() {
   document.body.append(card);
   // The interactive tools render after this scan; they pass their own late-rendered panels here so
   // the references in them pop up like any other.
-  window.theWayPopups = { scan: (node) => node && scan(node) };
+  // The Read page draws its own words, so it opens the card itself and asks what a form means.
+  window.theWayPopups = {
+    scan: (node) => node && scan(node),
+    open: (node, item) => {
+      clearTimeout(openTimer);
+      clearTimeout(closeTimer);
+      show(item, node, true);
+    },
+    hide,
+    wordOf,
+    lexiconEntry,
+    meaningAt,
+    studiesUsing: async (id) => (await studiesUsing(id)).map((s) => ({ t: s.t, href: new URL(s.u, SITE).href })),
+  };
+  // "Open in Read" on the Read page itself changes only the address.
+  window.addEventListener('hashchange', hide);
 
   document.addEventListener('click', (event) => {
     const node = targetOf(event);

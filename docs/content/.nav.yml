@@ -7,6 +7,16 @@
 # documentation). A group here is a title only: it adds no directory, so no URL changes.
 nav:
   - index.md
+  # The interactive tools: ordinary mkdocs pages with a React
+  # bundle mounted into each (built by `npm run build:tools` in app/). They come before the studies, so a
+  # reader who arrives with a verse, a word or a date in mind meets them first.
+  - Explore:
+    - read.md
+    - dictionary.md
+    - references.md
+    - timeline.md
+    # The ledger and its filter. The study that argues from it is jesus/foretold-long-ago.md.
+    - prophecies-of-christ.md
   # The doctrinal teaching order.
   - Topics:
     - scripture
@@ -31,14 +41,6 @@ nav:
   - series
   # Studies cut down for young readers, each from a full study (hooks/youth.py).
   - youth
-  # The interactive tools: ordinary mkdocs pages with a React
-  # bundle mounted into each (built by `npm run build:tools` in app/). references.md leads: it is
-  # the one a reader reaches for while actually studying a passage.
-  - Explore:
-    - references.md
-    - timeline.md
-    # The ledger and its filter. The study that argues from it is jesus/foretold-long-ago.md.
-    - prophecies-of-christ.md
   - Learn:
     - hebrew
     - greek

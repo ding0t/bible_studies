@@ -3,7 +3,7 @@
 // (`links`, `methodOrder`), so the diagrams change when export_links.py is re-run and nothing else
 // has to be touched. A method the data carries but METHODS does not know would vanish from every
 // diagram without a trace, so scriptureLinks.test.js fails on one.
-import { BOOK_ORDER, bookName, parseRef } from './scriptureRefs.js';
+import { BOOK_ORDER, bookName, typedRef } from './scriptureRefs.js';
 
 // `color` is a CSS variable set in tools.css for light and dark. `dash` makes each method readable
 // without colour: a printed or colour-blind reader still tells a quotation from an allusion.
@@ -217,14 +217,7 @@ export const chapterOfKey = (key) => key.slice(0, key.lastIndexOf(':'));
 // What a reader typed ("Hebrews 10:5", "heb 10.5", "Ps 40") as the data's own key. A chapter has
 // no verse and is matched as a prefix, so "Isaiah 53" finds the links anywhere in the chapter.
 export function lookupKey(text) {
-  const typed = String(text ?? '').trim().replace(/(\d)\.(\d)/g, '$1:$2').replace(/^(\d?\s*)([a-z])/, (_, n, c) => n + c.toUpperCase());
-  let ref = parseRef(typed);
-  // "Ps 40": an abbreviation without a verse is not a reference in prose, but it is one in a search box.
-  if (!ref) {
-    const bare = typed.match(/^(.+?)\s+(\d{1,3})$/);
-    const asVerse = bare && parseRef(`${bare[1]} ${bare[2]}:1`);
-    if (asVerse) ref = { book: asVerse.book, c1: asVerse.c1 };
-  }
+  const ref = typedRef(text);
   if (!ref) return null;
   if (ref.v1 === undefined) return { chapter: `${ref.book} ${ref.c1}`, label: `${bookName(ref.book)} ${ref.c1}` };
   return { key: `${ref.book} ${ref.c1}:${ref.v1}`, label: `${bookName(ref.book)} ${ref.c1}:${ref.v1}` };
