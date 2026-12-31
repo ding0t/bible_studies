@@ -131,3 +131,10 @@ def move(conn: sqlite3.Connection, book: str, chapter: int, verse: int, from_: s
     places.sort(key=lambda p: (p != ref, p[1:]))
     return Move(tuple(places), title, outside, why)
 
+
+def hebrew_in_english(conn: sqlite3.Connection) -> dict[tuple, tuple]:
+    """(book, chapter, verse) in the Hebrew numbering -> the English verse, where they differ. A psalm's title is
+    verse 0 in English and is read with verse 1."""
+    return {(r["book"], r["chapter"], r["verse"]): (r["english_book"], r["english_chapter"], max(r["english_verse"], 1))
+            for r in conn.execute("SELECT * FROM verse_map WHERE work_id='morphhb-wlc' AND book IS NOT NULL"
+                                  " AND english_verse IS NOT NULL ORDER BY rowid DESC")}

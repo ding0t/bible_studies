@@ -20,7 +20,8 @@ DB_PATH = Path(__file__).parent.parent / "out" / "bible-text.db"
 
 # A table may be legitimately empty only with a reason recorded here. An empty table with no entry
 # is a failure, which is the whole point.
-MAY_BE_EMPTY: dict[str, str] = {}
+MAY_BE_EMPTY: dict[str, str] = {    "imagery": "holds only what the author has accepted from word_imagery.py's suggestions",
+}
 
 
 @pytest.fixture(scope="module")

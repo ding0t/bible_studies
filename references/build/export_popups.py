@@ -51,6 +51,7 @@ import difflib
 import json
 import re
 import shutil
+import tomllib
 import unicodedata
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -69,6 +70,7 @@ FAMILY_SHOWN = 6
 CROSSREFS_PER_VERSE = 5
 RENDERINGS = 5
 EVERY_OCCURRENCE = 20
+VERSES_OF_A_WORD = 6
 TOP_BOOKS = 5
 
 POS = {
@@ -78,6 +80,11 @@ POS = {
     "Neg": "negative", "Cond": "conditional", "ImpP": "pronoun", "RecP": "pronoun", "RefP": "pronoun",
     "PosP": "pronoun", "IndP": "pronoun", "Cor": "correlative",
 }
+# The Greek lexicon writes the smaller words its own way, and an unclear one as "A / G:ADV".
+POS_GREEK = {
+    "a": "adjective", "adv": "adverb", "conj": "conjunction", "cond": "conditional", "prep": "preposition",
+    "prt": "particle", "inj": "interjection", "t": "article", "v": "verb",
+} | dict.fromkeys("cdfikpqrsx", "pronoun")
 LANGUAGE = {"H": "Hebrew", "A": "Aramaic", "G": "Greek", "N": "name"}
 
 
@@ -134,25 +141,100 @@ def export_verses(conn) -> int:
 _STEP_STRONGS = re.compile(r"([HG])(\d{1,4})")
 
 
-def read_lexicon(path: Path, prefix: str) -> dict[int, dict]:
-    """First entry per Strong's number. Later rows for the same number are STEPBible's
-    disambiguated sub-senses (usually proper names sharing the number); the first is the word.
-    Where a number has no plain row at all -- H1350 is only H1350a "to redeem" and H1350b
-    "redemption" -- the first lettered sense stands for it."""
-    entries: dict[int, dict] = {}
+_NOT_THE_WORD = re.compile(r"= a (Name|Part|Spelling) of")
+_CONSONANTS = re.compile("[^א-ת]")
+
+
+def is_the_word(cols: list[str], headword: str, kind: str) -> bool:
+    """Whether a row of STEPBible's Hebrew lexicon is the word Strong numbered. Rows of one number are in
+    letter order, so a name built on a word can stand before it: H6965's first row is "(Leb)-kamai", its second
+    "to arise". Such a row is marked as a name or part of another word, or is glossed like one, or has other
+    letters or another part of speech than Strong's headword."""
+    return (not _NOT_THE_WORD.search(cols[1])
+            and not re.match(r"[(A-Z]", cols[6])
+            and _CONSONANTS.sub("", cols[3].split(",")[0]) == _CONSONANTS.sub("", headword)
+            and cols[5].partition(":")[2][:1].lower() == kind[:1])
+
+
+def strongs_headwords(conn) -> dict[int, tuple[str, str]]:
+    """Strong's own headword and part of speech for each Hebrew number that is an ordinary word."""
+    return {int(r["word_id"][1:]): (r["headword"], r["part_of_speech"]) for r in conn.execute(
+        "SELECT word_id, headword, part_of_speech FROM dictionary WHERE work_id='strongs-hebrew'"
+        " AND part_of_speech IS NOT NULL AND part_of_speech NOT LIKE '%n-pr%'") if r["word_id"][1:].isdigit()}
+
+
+def same_english(a: str, b: str) -> bool:
+    """city and cities, praise and praised: the shorter word but for its last letter begins the longer."""
+    short, long = sorted((a, b), key=len)
+    return (a == b or (len(short) > 3 and long.startswith(short[:-1]))
+            or (len(short) == 3 and long in {short + ending for ending in ("s", "es", "ed", "ing")}))
+
+
+# MACULA glosses each word in its own verse, so a participle can come back as "he" or a
+# construct noun as "of". Those say nothing about the word.
+FUNCTION_WORDS = {"he", "she", "it", "they", "him", "her", "them", "i", "you", "we", "the", "a",
+                  "an", "of", "to", "and", "in", "that", "which", "who", "is", "be", "was", "his"}
+# English too common to show which word a translation means.
+SAYS_NOTHING = FUNCTION_WORDS | {"as", "me", "my", "your", "their", "its", "our", "us", "have", "has", "had", "will",
+                                 "shall", "not", "are", "were", "with", "from", "for", "on", "by", "at", "up"}
+
+
+def translated_as(conn) -> dict[str, Counter]:
+    """How the BSB translates each Strong's number, as counts of its English words, and of its uses under ""."""
+    found: dict[str, Counter] = defaultdict(Counter)
+    for r in conn.execute("SELECT work_id, strongs_id, english FROM interlinear_words WHERE english IS NOT NULL"):
+        number = query.parse_strongs_id(r["strongs_id"])
+        if number:
+            words = set(re.findall("[a-z]+", r["english"].lower())) - SAYS_NOTHING
+            if words:
+                found[f"{'G' if r['work_id'] == 'berean-greek' else 'H'}{number[0]}"].update(words | {""})
+    return found
+
+
+def agreement(gloss: str, english: Counter) -> int:
+    """How many uses of a word are translated by a word of this gloss."""
+    words = set(re.findall("[a-z]+", re.sub(r"\(.*?\)", "", gloss).lower())) - SAYS_NOTHING
+    return max((sum(n for e, n in english.items() if same_english(w, e)) for w in words), default=0)
+
+
+# Two words can share a spelling and a number: H5892 lists "excitement" before "city". The row taken by its
+# place gives way only where the translation all but never agrees with it and plainly agrees with another, in
+# a share of its uses and in more than a couple of them.
+NEVER, PLAINLY, ENOUGH = 0.05, 0.25, 3
+
+
+def read_lexicon(path: Path, prefix: str, headwords: dict[int, tuple[str, str]] | None = None,
+                 english: dict[str, Counter] | None = None) -> dict[int, dict]:
+    """One entry per Strong's number: the first row that is_the_word, else the first, unless the way the word is
+    translated shows it is another. Later rows for the same
+    number are STEPBible's disambiguated sub-senses (usually proper names sharing the number). Where a
+    number has no plain row at all -- H1350 is only H1350a "to redeem" and H1350b "redemption" -- the first
+    lettered sense stands for it."""
+    rows: dict[int, list[list[str]]] = defaultdict(list)
     for line in path.read_text(encoding="utf-8").splitlines():
         cols = line.split("\t")
-        if len(cols) < 7 or not re.fullmatch(rf"{prefix}\d{{4}}[a-zA-Z]?", cols[0]):
-            continue
-        number = int(cols[0][1:5])
-        if number in entries:
-            continue
+        if len(cols) >= 7 and re.fullmatch(rf"{prefix}\d{{4}}[a-zA-Z]?", cols[0]):
+            rows[int(cols[0][1:5])].append(cols)
+    entries: dict[int, dict] = {}
+    for number, found in rows.items():
+        known = (headwords or {}).get(number)
+        cols = found[0]
+        # Canaanite and the Nile are names in the lexicon's own marking and Strong's nouns: the name stays.
+        if known and not (cols[5].startswith("N") and _CONSONANTS.sub("", cols[3]) == _CONSONANTS.sub("", known[0])):
+            cols = next((r for r in found if is_the_word(r, *known)), cols)
+        uses = (english or {}).get(f"{prefix}{number}", Counter())
+        if agreement(cols[6], uses) < NEVER * uses[""]:
+            others = [r for r in found if not _NOT_THE_WORD.search(r[1])
+                      and (cols[5].startswith("N") or not re.search(r"^[A-Z]|\(", r[6]))]
+            best = max(others, key=lambda r: agreement(r[6], uses), default=cols)
+            if agreement(best[6], uses) >= max(ENOUGH, PLAINLY * uses[""]):
+                cols = best
         lang, _, rest = cols[5].partition(":")
         kind = rest.split("-")[0]
         entries[number] = {
             "l": cols[3].strip(),
             "t": cols[4].strip(),
-            "p": "name" if lang == "N" else POS.get(kind, kind.lower()),
+            "p": "name" if lang == "N" else POS.get(kind) or POS_GREEK.get(re.split(r"\s*[/+]", kind.lower())[0], kind.lower()),
             "lang": LANGUAGE.get(lang, ""),
             "g": plain_gloss(cols[6]),
         }
@@ -165,14 +247,9 @@ def read_lexicon(path: Path, prefix: str) -> dict[int, dict]:
 def plain_gloss(gloss: str) -> str:
     """STEPBible writes a sense as "word: sense" ("tree: wood", "to redeem: redeem"). Keep both
     halves unless the second only repeats the first."""
-    head, _, sense = (part.strip() for part in gloss.partition(":"))
+    head, _, sense = (part.strip() for part in gloss.replace("to to ", "to ").partition(":"))
     return head if not sense or sense.lower() in head.lower() else f"{head}, {sense}"
 
-
-# MACULA glosses each word in its own verse, so a participle can come back as "he" or a
-# construct noun as "of". Those say nothing about the word.
-FUNCTION_WORDS = {"he", "she", "it", "they", "him", "her", "them", "i", "you", "we", "the", "a",
-                  "an", "of", "to", "and", "in", "that", "which", "who", "is", "be", "was", "his"}
 
 
 def clean_gloss(gloss: str) -> str:
@@ -180,15 +257,15 @@ def clean_gloss(gloss: str) -> str:
     return re.sub(r"\s+", " ", gloss).strip().lower()
 
 
-def usage(conn, work_id: str) -> tuple[Counter, dict[int, Counter], dict[int, list]]:
-    """Occurrences and contextual glosses per Strong's number, counted as bible_concordance counts them,
-    so a pop-up agrees with the count a study was checked against: a Greek word by its dictionary word
-    (word_ids), and one form of it (G2258, "was") by that form's own number.
-    MACULA's lettered ids are not always senses of the plain word (0539a is "foster-father", a
-    sense of H539; 0001b is the Aramaic emphatic ending, glossed "king", nothing to do with H1), so
-    they count only for a number that has no plain rows at all.
+HEBREW = "macula-hebrew-wlc"
 
-    Also returns where each word occurs, one entry per verse in canonical order."""
+
+def usage(conn, work_id: str) -> tuple[Counter, dict[int, Counter], dict[int, list]]:
+    """Occurrences and contextual glosses per Strong's number, by the dictionary word each is (word_ids), and one
+    form of a Greek word (G2258, "was") by that form's own number. MACULA's own numbers cannot be counted for Hebrew:
+    it files 161 of the 165 uses of הלל "praise" under lettered ids. bible_concordance's OSHB count is the one that agrees.
+
+    Also returns where each word occurs, one entry per verse in canonical order, in the English numbering."""
     plain: Counter = Counter()
     lettered: Counter = Counter()
     glosses = {True: defaultdict(Counter), False: defaultdict(Counter)}
@@ -198,10 +275,13 @@ def usage(conn, work_id: str) -> tuple[Counter, dict[int, Counter], dict[int, li
         "LEFT JOIN word_ids w USING (work_id, book, chapter, verse, word_position) "
         "WHERE work_id=? AND m.strongs_id != '' ORDER BY m.rowid", (work_id,)).fetchall()
     words = {row["word_id"] for row in rows} if work_id == query.GREEK else set()
+    moved = versification.hebrew_in_english(conn) if work_id == HEBREW else {}
     counted = []
     for row in rows:
         numbers = {row["strongs_id"]}
-        if words:
+        if work_id == HEBREW:
+            numbers = {re.sub(r"\D", "", row["word_id"] or "")}
+        elif words:
             numbers = {row["word_id"], *(f"G{int(n)}" for n in numbers if n.isdigit() and f"G{int(n)}" not in words)}
         counted += [(number.lstrip("G"), row) for number in numbers if number]
     for number, row in counted:
@@ -212,7 +292,8 @@ def usage(conn, work_id: str) -> tuple[Counter, dict[int, Counter], dict[int, li
         (plain if is_plain else lettered)[number] += 1
         if row["gloss"]:
             glosses[is_plain][number][clean_gloss(row["gloss"])] += 1
-        places[is_plain][number][(row["book"], row["chapter"], row["verse"])] = None
+        place = (row["book"], row["chapter"], row["verse"])
+        places[is_plain][number][moved.get(place, place)] = None
     counts = Counter({n: plain[n] or lettered[n] for n in plain.keys() | lettered.keys()})
     chosen = {n: glosses[True][n] if plain[n] else glosses[False][n] for n in counts}
     where = {n: list(places[bool(plain[n])][n]) for n in counts}
@@ -273,18 +354,101 @@ DIVINE_NAME = {
     3068: {"l": "יְהוָה", "t": "Yahweh (read Adonai)"},
     3069: {"l": "יְהוִה", "t": "Yahweh (read Elohim)"},
 }
+# STEPBible's row for אֵל as God is marked as a name of H3068, so is_the_word passes it over for "god".
+GOD = 410
 # STEPBible files ὕψιστος "Most High" as "the Greek of" H3068, yet its own entry says the LXX uses it
 # "chiefly for עֶלְיוֹן"; kept, the YHWH card called it "the Greek spelling" of the name.
 NOT_THE_GREEK_OF = {5310}
 
 
-def export_words(conn) -> int:
-    hebrew = read_lexicon(next(LEXICONS.glob("TBESH*.txt")), "H")
-    greek = read_lexicon(next(LEXICONS.glob("TBESG*.txt")), "G")
+# Meanings the author has settled, with the reason for each: word_meanings.py proposes, word_review.py records.
+DECISIONS = Path(__file__).resolve().parents[1] / "word-meanings.toml"
+
+
+def decisions() -> dict[str, dict]:
+    return tomllib.loads(DECISIONS.read_text(encoding="utf-8")) if DECISIONS.exists() else {}
+
+
+def settle(hebrew: dict[int, dict]) -> None:
+    """Put the accepted meanings on their entries, each with the reason a reader can open."""
+    for word, settled in decisions().items():
+        if settled["decision"] == "accept":
+            hebrew[int(word[1:])].update({"g": settled["meaning"], "y": settled["reason"]})
+
+
+def lexicons(conn) -> tuple[dict[int, dict], dict[int, dict], dict[str, Counter]]:
+    """Every Hebrew and Greek word's card as the lexicons give it, corrected and with the author's own meanings."""
+    english = translated_as(conn)
+    hebrew = read_lexicon(next(LEXICONS.glob("TBESH*.txt")), "H", strongs_headwords(conn), english)
+    greek = read_lexicon(next(LEXICONS.glob("TBESG*.txt")), "G", english=english)
     for number, fix in DIVINE_NAME.items():
         hebrew[number].update(fix)
+    hebrew[GOD]["g"] = "God"
+    settle(hebrew)
     for number in NOT_THE_GREEK_OF:
         greek[number].pop("e", None)
+    return hebrew, greek, english
+
+
+def words_of(conn) -> dict[str, list]:
+    """Where unlike words share a number, each one from the master dictionary, the commonest first, as
+    [letters, Hebrew, meaning, uses, verses if few, root]: a card opened at Psalm 150:5 can then say "cymbals" for H6767
+    and at Job 41:7 "fishing spear"."""
+    heads = headwords(conn)
+    several = {n: groups for n, groups in by_meaning(conn).items() if len(groups) > 1}
+    group_of = {r["word_id"]: (n, i) for n, groups in several.items() for i, rows in enumerate(groups) for r in rows}
+    moved, places = versification.hebrew_in_english(conn), defaultdict(dict)
+    for r in conn.execute("SELECT word_id, book, chapter, verse FROM word_ids WHERE work_id=? ORDER BY rowid", (HEBREW,)):
+        if r["word_id"] in group_of:
+            at = (r["book"], r["chapter"], r["verse"])
+            places[group_of[r["word_id"]]][moved.get(at, at)] = None
+    return {n: [[letters_of(rows), rows[0]["headword"], rows[0]["meaning"], sum(r["uses"] for r in rows),
+                 [list(p) for p in places[n, i]] if len(places[n, i]) <= VERSES_OF_A_WORD else [], root_of(rows, heads)]
+                for i, rows in enumerate(groups)] for n, groups in several.items()}
+
+
+def by_meaning(conn) -> dict[str, list[list]]:
+    """Strong's number -> its entries, those that mean the same together, the commonest meaning first. MACULA leaves
+    some uses of a word without its letter, and a noun and adjective can both be "evil"."""
+    found: dict[str, dict[str, list]] = defaultdict(lambda: defaultdict(list))
+    for r in conn.execute("SELECT * FROM entries ORDER BY uses DESC, word_id"):
+        found[r["number"]][r["meaning"]].append(r)
+    return {n: sorted(groups.values(), key=lambda rows: -sum(r["uses"] for r in rows)) for n, groups in found.items()}
+
+
+def headwords(conn) -> dict[str, tuple[str, str]]:
+    return {r["word_id"]: (r["headword"], r["transliteration"]) for r in conn.execute("SELECT * FROM entries")}
+
+
+def root_of(rows: list, heads: dict[str, tuple[str, str]]) -> list | int:
+    """[the root's number, its word, its sound, its meaning] of the first of these that has one, or 0."""
+    row = next((r for r in rows if r["root"] in heads), None)
+    return [re.match(r"[HG]\d+", row["root"])[0], *heads[row["root"]], row["root_meaning"]] if row else 0
+
+
+def letters_of(rows: list) -> str:
+    return "".join(letter_of(r["word_id"]) for r in rows)
+
+
+def letter_of(word_id: str) -> str:
+    return re.sub(r"^[HG]\d+", "", word_id) or "-"
+
+
+def imagery_of(conn) -> dict[str, list]:
+    """Strong's number -> what the word does that English cannot show, as [kind, line, certainty, who says so, verses]."""
+    found = defaultdict(list)
+    for r in conn.execute("SELECT * FROM imagery ORDER BY mark_id"):
+        for number in dict.fromkeys(re.match(r"[HG]\d+", w)[0] for w in r["words"].strip("|").split("|")):
+            found[number].append([r["kind"], r["note"], r["certainty"], r["who_says"],
+                                  r["places"].strip("|").split("|") if r["places"] else []])
+    return found
+
+
+def export_words(conn) -> int:
+    hebrew, greek, _ = lexicons(conn)
+    several, marks = words_of(conn), imagery_of(conn)
+    heads = headwords(conn)
+    root = {n: root_of(groups[0], heads) for n, groups in by_meaning(conn).items() if len(groups) == 1}
     ot, ot_glosses, ot_places = usage(conn, "macula-hebrew-wlc")
     nt, nt_glosses, nt_places = usage(conn, "macula-greek-sblgnt")
     lxx, _, _ = usage(conn, "lxx-lemmas")
@@ -322,6 +486,12 @@ def export_words(conn) -> int:
                 entry.update(spread(nt_places[number]))
             useful = ((g, n) for g, n in renderings.most_common() if g and g not in FUNCTION_WORDS)
             entry["r"] = [[g, n] for g, n in list(useful)[:RENDERINGS]]
+            if f"{prefix}{number}" in several:
+                entry["m"] = several[f"{prefix}{number}"]
+            if root.get(f"{prefix}{number}"):
+                entry["q"] = root[f"{prefix}{number}"]
+            if f"{prefix}{number}" in marks:
+                entry["i"] = marks[f"{prefix}{number}"]
             shards[number // 100][str(number)] = entry
         for shard, data in shards.items():
             dump(OUT / "words" / f"{prefix}{shard:02d}.json", data)
@@ -392,7 +562,8 @@ def export_forms(conn, grammar: dict, used: dict) -> int:
             "SELECT lemma, strongs_id FROM morphology WHERE work_id='lxx-lemmas'"):
         add(septuagint, "G", row["lemma"], row["strongs_id"])
     for prefix, glob in (("H", "TBESH*.txt"), ("G", "TBESG*.txt")):
-        for number, entry in read_lexicon(next(LEXICONS.glob(glob)), prefix).items():
+        for number, entry in read_lexicon(next(LEXICONS.glob(glob)), prefix,
+                                          strongs_headwords(conn) if prefix == "H" else None).items():
             add(lexicon, prefix, entry["l"], str(number))
 
     def bare(tier: dict) -> dict:
@@ -545,9 +716,18 @@ def export_originals(conn, grammar: dict, used: dict) -> int:
     word is [form, Strong's id, grammar code, BSB English, transliteration, start, end]: the code is
     MACULA's (OSHB or Robinson, which grammar.json reads in plain English), matched to the word by
     Strong's sequence; start and end place the English in the BSB verse. A Hebrew verse the Hebrew
-    Bible numbers differently is split into its Hebrew verses, each labelled with its number."""
+    Bible numbers differently is split into its Hebrew verses, each labelled with its number.
+
+    Where a number covers unlike words, `h` says which of them (a card's `m`) this verse has, unless it is the
+    commonest: "" where the two tagged texts number the word differently, so nothing can be said."""
     aramaic = {n for n, e in read_lexicon(next(LEXICONS.glob("TBESH*.txt")), "H").items()
                if e["lang"] == "Aramaic"}
+    several = {n: rows[0][0] for n, rows in words_of(conn).items()}
+    standing = defaultdict(lambda: defaultdict(set))
+    for r in conn.execute("SELECT word_id, book, chapter, verse FROM word_ids WHERE work_id=? AND word_id IS NOT NULL", (HEBREW,)):
+        number = re.match(r"H\d+", r["word_id"])[0]
+        if number in several:
+            standing[r["book"], r["chapter"], r["verse"]][number].add(letter_of(r["word_id"]))
     files = 0
     books = [r[0] for r in conn.execute("SELECT DISTINCT book FROM interlinear_words")]
     for book in books:
@@ -597,6 +777,13 @@ def export_originals(conn, grammar: dict, used: dict) -> int:
                     labels[i] = labels[i] or labels[i - 1]
                 first = next((lab for lab in labels if lab), None)
                 labels = [lab or first for lab in labels]
+                here = {}
+                for number in {w[1] for w in words if w[1] in several}:
+                    letters = set().union(*(standing[(book, *hv)][number] for hv in segments))
+                    if not letters or not letters <= set(several[number]):
+                        here[number] = "".join(sorted(letters))
+                if here:
+                    chapters[c].setdefault("h", {})[str(v)] = dict(sorted(here.items()))
             for i, span in enumerate(english_spans(bsb.get((c, v), ""), words,
                                                    [r["english_position"] if r["english"] else None for r in rows])):
                 if span:

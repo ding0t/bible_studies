@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ask a question</title>
+<style>
+:root { --bg:#f8f0df; --card:#fffaf0; --ink:#2b2118; --soft:#6b5744; --line:#d9c9ab; --accent:#8b4513; --good:#2e6b3a; }
+@media (prefers-color-scheme: dark) { :root { --bg:#231c15; --card:#2e251c; --ink:#efe3cd; --soft:#c0ab8c; --line:#4d4030; --accent:#e0a458; --good:#8fce9b; } }
+* { box-sizing:border-box } body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 -apple-system,system-ui,sans-serif }
+header { position:sticky; top:0; z-index:1; background:var(--bg); border-bottom:1px solid var(--line); padding:.7rem 1rem }
+header, main { max-width:60rem; margin:auto } h1 { font-size:1.15rem; margin:0 0 .4rem } main { padding:1rem }
+button { font:inherit; color:var(--ink); background:var(--card); border:1px solid var(--line); border-radius:.5rem; padding:.35rem .8rem; cursor:pointer }
+button[aria-pressed=true] { border-color:var(--accent); font-weight:700 } button.go { background:var(--accent); border-color:var(--accent); color:var(--bg); font-weight:600 }
+button:focus-visible, textarea:focus-visible, input:focus-visible { outline:3px solid var(--accent); outline-offset:2px }
+.row { display:flex; flex-wrap:wrap; gap:.5rem; align-items:center } .soft { color:var(--soft); font-size:.9rem }
+article { background:var(--card); border:1px solid var(--line); border-radius:.7rem; padding:1rem; margin:0 0 1rem } article.done { opacity:.65 }
+.he { font:1.9rem/1.3 "SBL Hebrew","Ezra SIL","Times New Roman",serif } .was { text-decoration:line-through; color:var(--soft) } .new { font-size:1.2rem; font-weight:700 }
+.tag { border:1px solid var(--line); border-radius:1rem; padding:.05rem .6rem; font-size:.82rem } .strong { color:var(--good); border-color:var(--good) }
+label { display:block; margin:.6rem 0 0; font-size:.9rem; color:var(--soft) } input, textarea { width:100%; font:inherit; color:var(--ink); background:var(--bg); border:1px solid var(--line); border-radius:.4rem; padding:.4rem .6rem }
+textarea { min-height:5.2rem } dl { display:grid; grid-template-columns:9rem 1fr; gap:.25rem .8rem; margin:.6rem 0; font-size:.93rem } dt { color:var(--soft) } dd { margin:0 }
+summary { cursor:pointer; margin-top:.6rem } @media (max-width:36rem) { dl { grid-template-columns:1fr } dd { margin-bottom:.4rem } }
+select { font:inherit; color:var(--ink); background:var(--bg); border:1px solid var(--line); border-radius:.4rem; padding:.35rem .5rem }
+.pair { display:flex; flex-wrap:wrap; gap:.4rem 2rem } blockquote { margin:.6rem 0; padding-left:.8rem; border-left:3px solid var(--line) } textarea { min-height:3.4rem }
+</style></head><body>
+<header><h1>Ask a question</h1><p class="soft" style="margin:0 0 .4rem">A trial. It finds the studies nearest your question, writes no answer, and keeps no question.</p>
+<form class="row" id="ask"><input id="q" aria-label="Your question" placeholder="Can I lose my salvation?" style="flex:1;min-width:14rem" autocomplete="off" autofocus><button class="go">Find</button></form></header>
+<main id="list" aria-live="polite"></main>
+<script>
+const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids.filter((k) => k != null)); return n; };
+const list = document.getElementById('list');
+document.getElementById('ask').addEventListener('submit', async (event) => {
+  event.preventDefault();
+  const question = document.getElementById('q').value.trim();
+  if (!question) return;
+  list.textContent = 'Looking…';
+  const reply = await fetch('/ask', { method: 'POST', body: JSON.stringify(question) }).catch(() => null);
+  if (!reply?.ok) { list.textContent = 'That did not work. Are word_review.py and the embedding model running?'; return; }
+  const found = await reply.json();
+  list.replaceChildren(...(found.length ? found.map((m) => { const url = `https://the-way.lewy.au/${m.path.replace(/\.md$/, '/')}`; return el('article', {},
+    el('a', { className: 'new', style: 'color:inherit', target: '_blank', href: url }, m.title), el('div', { className: 'soft' }, m.about),
+    m.heading ? el('p', { style: 'margin:.5rem 0 0' }, 'Nearest part: ', el('a', { style: 'color:inherit', target: '_blank', href: `${url}#${m.anchor}` }, m.heading)) : null); }) : ['No study here is near that question.']));
+});
+</script></body></html>

@@ -32,6 +32,7 @@ import source_catalog
 import source_files
 import clean_text
 import fathers_text
+import master_dictionary
 import verse_numbering
 import versification
 
@@ -3123,6 +3124,7 @@ def main() -> None:
     ingest_dictionaries(conn)
     ingest_ubs_dictionaries(conn)
     fathers_text.ingest_fathers(conn)  # after ingest_scrollmapper: reads the KJV's chapter lengths
+    master_dictionary.write(conn)  # last: it reads every dictionary and the tagged texts
     conn.close()
     print(f"\nBuild complete: {DB_PATH}")
 
