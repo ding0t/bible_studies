@@ -70,6 +70,8 @@ export function neighbour(book, chapter, step, chaptersIn) {
 // the verse differently. Words are [form, id, parsing, English, transliteration, start, end].
 export const partsOf = (verse) => (!verse ? [] : Array.isArray(verse) ? [[null, verse]] : verse.p);
 export const wordsOf = (verse) => partsOf(verse).flatMap(([, words]) => words);
+// Which use of its word the one at `at` is, counted from 0: a verse can have the same word in two senses (Ezekiel 37:9).
+export const nthUse = (words, at) => words.slice(0, at).filter((word) => word[1] === words[at][1]).length;
 
 // The reading translation cut where its words render an original word: [{text, at}], `at` that word's place
 // in wordsOf(). The spans were measured against the same text; one that no longer fits is left plain.

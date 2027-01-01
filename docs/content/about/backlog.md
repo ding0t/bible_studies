@@ -5,7 +5,7 @@ description: "A public working list of study topics and research items still to 
 tags: ["backlog", "planning", "research", "development"]
 draft: false
 date_created: 2026-08-25
-date_modified: 2026-12-27
+date_modified: 2027-01-01
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -40,6 +40,8 @@ Add new items here. They get a number and move into their section.
 | [1.1](#11-extra-biblical-texts) | Extra-biblical texts | Scripture |
 | [1.2](#12-typed-scripture-links) | Typed scripture links | Scripture |
 | [1.3](#13-learning-hebrew) | Learning Hebrew | Scripture |
+| [1.4](#14-what-only-the-hebrew-shows) | What only the Hebrew shows | Scripture |
+| [1.5](#15-close-words-compared) | Close words compared | Scripture |
 | [11.1](#111-the-trinity) | The Trinity | God the Father |
 | [11.2](#112-the-nature-of-god-his-attributes) | The nature of God: His attributes | God the Father |
 | [2.4](#24-the-feedings-and-the-hardened-hearts) | The feedings and the hardened hearts | Jesus |
@@ -516,6 +518,60 @@ pages still missing them bound deliverable 3.
   ([The Names of God](../god/names-of-god.md), 2026-10-18), alongside the Names of Jesus and the Holy
   Spirit with their word cards. Plan and decisions: `references/study-state/learn-hebrew-section.yml`,
   whose `todo:` is now empty. Still to do from 1.3: the Hebrew memory verses above.
+
+### 1.4 What only the Hebrew shows
+
+A study of places where the Hebrew makes its point by sound, or by one word with several meanings, and
+the English has to let it go. Each one should end with what it shows about God. Begun 2027-01-01 from
+the word entries for the Dictionary.
+
+- **Isaiah 5:7, one letter apart.** God looked for *mishpat* (<span dir="rtl">מִשְׁפָּט</span>, justice) and found
+  *mispach* (<span dir="rtl">מִשְׂפָּח</span>, bloodshed). He looked for *tsedaqah* (<span dir="rtl">צְדָקָה</span>, righteousness) and
+  heard *tse'aqah* (<span dir="rtl">צְעָקָה</span>, a cry of distress). The counterfeit sounds almost like the real
+  thing, and the vineyard's owner can tell them apart.
+- **Ezekiel 37:1-14, one word three ways.** *Ruach* (<span dir="rtl">רוּחַ</span>) comes ten times. The BSB has to divide
+  it between "Spirit" (Ezekiel 37:1, 14), "breath" (Ezekiel 37:5-10) and "winds" (Ezekiel 37:9).
+  The Greek *pneuma* can carry the same play, as in John 3:8, so compare the two.
+- **More to weigh**, each checked in the Hebrew text:
+    - Jeremiah 1:11-12: an almond branch, *shaqed*, and the LORD is watching, *shoqed*.
+    - Amos 8:2: summer fruit, *qayits*, and the end, *qets*.
+    - Genesis 2:25 and Genesis 3:1: the man and his wife are *arummim*, naked, and the serpent is
+      *arum*, crafty.
+    - Genesis 2:7: *adam*, the man, from *adamah*, the ground.
+    - Isaiah 7:9: "stand firm in your faith" and "stand" are one verb, *aman*.
+- **A likeness to test: covenant and creation.** *Berit* (<span dir="rtl">בְּרִית</span>, covenant) looks like *bara*
+  (<span dir="rtl">בָּרָא</span>, created) and *bereshit* (<span dir="rtl">בְּרֵאשִׁית</span>, in the beginning) in Genesis 1:1. Strong's
+  links *berit* with *bara* through a sense of cutting; BDB gives no root. Use it to show how to tell a
+  play the writer makes from a likeness a reader notices. Jeremiah 33:20-25 does join covenant and
+  creation, in plain words.
+
+### 1.5 Close words compared
+
+For the Dictionary: several Hebrew or Greek words that English gives as one, set side by side with what
+sets each apart. Each group needs the uses counted, the words it stands beside, and a verse where two
+of them meet. Begun 2027-01-01.
+
+- **Sin.** *Chatta't*, *avon* and *pesha*: missing, bending and rebelling.
+  [Why We Need Saving](../sin/why-we-need-saving.md) already explains the three, so start there. All
+  three meet in Exodus 34:7, Leviticus 16:21 and Psalm 32:5, among eight verses.
+- **Gold.** Counted in the Hebrew text:
+
+    | Word | Uses | What sets it apart |
+    |---|---|---|
+    | *zahav* (<span dir="rtl">זָהָב</span>, H2091) | 389 | The everyday word: the tabernacle, the temple, jewellery, money. Silver is in 139 of its 336 verses |
+    | *charuts* (<span dir="rtl">חָרוּץ</span>, H2742) | 6 | Poetry only, with silver every time. A measure of wealth, and wisdom is better (Proverbs 3:14; Proverbs 8:10; Proverbs 16:16) |
+    | *ketem* (<span dir="rtl">כֶּתֶם</span>, H3800) | 9 | Choice gold, mostly in poetry. Seven times another word says what kind: Ophir (Job 28:16; Psalm 45:9; Isaiah 13:12), Uphaz, “pure”, “good” or *paz* |
+    | *paz* (<span dir="rtl">פַּז</span>, H6337) | 9 | Pure gold, and never given a word for its quality: the king's crown (Psalm 21:3), and less precious than God's commandments (Psalm 119:127) |
+    | *betser* (<span dir="rtl">בֶּצֶר</span>, H1220) | 2 | Only in Job 22:24-25. Perhaps gold as ore |
+    | *segor* (<span dir="rtl">סְגוֹר</span>, H5458) | 1 | Only in Job 28:15. Its meaning is uncertain |
+
+    - Where they meet: Proverbs 8:19 steps up from *charuts* to *paz*. Job 28:15-19 uses *segor*,
+      *ketem*, *zahav* and *paz* in turn, and wisdom is beyond the price of them all. That is the
+      point to land on.
+    - *Ketem* and *paz* meet twice. In Song of Solomon 5:11 *paz* tells how good the *ketem* is, and in
+      Isaiah 13:12 *paz* comes first and the *ketem* of Ophir second, so neither is ranked above the other.
+    - To test: in Zechariah 9:3 Tyre heaps up *charuts*. BDB gives the same word in Phoenician, Tyre's
+      own language. Whether the prophet meant it is a suggestion.
 
 ## 11. God the Father
 

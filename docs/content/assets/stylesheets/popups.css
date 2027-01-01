@@ -189,6 +189,15 @@ button.pop-chip:hover {
   font-size: 0.9rem;
   font-weight: 700;
 }
+.pop-senses ol {
+  margin: 0.2rem 0 0;
+  padding-left: 1.3rem;
+}
+.pop-senses .pop-here {
+  padding: 0.15rem 0.5rem;
+  border-left: 3px solid var(--md-accent-fg-color);
+  background: var(--md-code-bg-color);
+}
 .pop-why {
   margin: 0.2rem 0 !important;
   font-size: 0.75rem;

@@ -6,7 +6,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import {
-  chapterCounts, columnsFor, englishSegments, fathersAt, joinedMeaning, layoutBlocks, neighbour, parseHash, refCode, toHash, usedIn, wordsOf,
+  chapterCounts, columnsFor, englishSegments, fathersAt, joinedMeaning, layoutBlocks, neighbour, nthUse, parseHash, refCode, toHash, usedIn, wordsOf,
 } from './reader.js';
 
 const ASSETS = new URL('../../../docs/content/assets/', import.meta.url);
@@ -119,4 +119,14 @@ test('the Read layout loses no letter and breaks where the translation does', ()
   }
   const isa7 = layoutBlocks([{ v: 10, segments: [{ text: 'Again. ', at: 0 }] }, { v: 11, segments: [{ text: 'Ask' }] }], [[10, 0, 's1', 'The Sign'], [10, 0, 'p']]);
   assert.deepEqual(isa7.map((b) => b.heading ?? b.pieces.map((x) => x.v)), ['The Sign', [10, 11]]);
+});
+
+test('two uses of a word in one verse each have their own sense', () => {
+  const chapter = json('popups/original/Ezek/37.json');
+  const words = wordsOf(chapter.v[9]);
+  const sense = (english) => {
+    const at = words.findIndex((word) => word[1] === 'H7307' && word[3] === english);
+    return chapter.u[9].H7307[nthUse(words, at)];
+  };
+  assert.deepEqual([sense('winds'), sense('O breath')], [[6], [2]]);
 });

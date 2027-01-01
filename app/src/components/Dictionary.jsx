@@ -5,7 +5,7 @@ import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from 'rea
 import { Around, Article, Explorer, TakenUp } from './WordStudy.jsx';
 import { Original, Section, Verses, Words } from './DictionaryParts.jsx';
 import useFile from './useFile.js';
-import { IMAGERY, LANGUAGES, parseHash, prepare, search, shardOf, SHOWN, toHash, wordsIn } from '../utils/dictionary.js';
+import { choices, foundBy, IMAGERY, LANGUAGES, parseHash, prepare, search, shardOf, SHOWN, toHash, wordsIn } from '../utils/dictionary.js';
 import { holdAddress } from '../utils/heldAddress.js';
 
 const START = [['H2617', 'chesed'], ['H7965', 'shalom'], ['H6767', 'tsiltsal'], ['H6485', 'paqad'], ['G26', 'agapē'], ['G3056', 'logos'], ['G2434', 'hilasmos']];
@@ -23,6 +23,36 @@ function Root({ root: [id, word, sound, meaning], go }) {
       “{meaning}”
     </p>
   );
+}
+
+// The author's senses for a word that has been written up in full. The pop-ups' scan makes its references open.
+function Senses({ list }) {
+  const box = useRef(null);
+  useEffect(() => { popups()?.scan(box.current); }, []);
+  return <ol ref={box} className="dt-senses">{list.map(([name, text]) => <li key={name}><strong>{name}</strong>{text && `: ${text}`}</li>)}</ol>;
+}
+
+// Its senses by what they are about, as the United Bible Societies sort them. Each opens the other words of that field.
+function About({ senses, go }) {
+  return (
+    <Section title="What it is about">
+      <ul className="dt-about">
+        {senses.filter((s) => s.name).map((s) => (
+          <li key={s.code}>
+            <button type="button" className="dt-chip" onClick={() => go({ word: null, q: '', mark: '', language: 'all', about: s.code })}>{s.name}</button>
+            {s.english && <span>{s.english}</span>}
+          </li>
+        ))}
+      </ul>
+      <p className="dt-soft">Choose one for the other words about it. Sorted by the United Bible Societies.</p>
+    </Section>
+  );
+}
+
+// Why a word is among the results when its own meaning does not say what was typed.
+function Also({ entry, typed }) {
+  const english = foundBy(entry, typed);
+  return english && <span className="dt-also">also “{english}”</span>;
 }
 
 function Told({ line, go }) {
@@ -55,7 +85,7 @@ function Evidence({ id, letters, found, files, go }) {
   );
 }
 
-function Entry({ id, files, go }) {
+function Entry({ id, senses = [], files, go }) {
   const card = useFile(files, `popups/words/${shardOf(id)}.json`);
   const behind = useFile(files, `dictionary/${shardOf(id)}.json`);
   const [studies, setStudies] = useState([]);
@@ -86,6 +116,7 @@ function Entry({ id, files, go }) {
       <p className="dt-soft">{[word.lang !== 'name' && word.lang, word.p, id].filter(Boolean).join(' · ')}</p>
       <p className="dt-meaning">{word.g}</p>
       {word.y && <p className="dt-why"><b>Why this meaning.</b> {word.y}</p>}
+      {word.s && <Section title="Its senses"><Senses key={id} list={word.s} /></Section>}
       {word.q && <Root root={word.q} go={go} />}
       {word.i?.map(([kind, line, certainty, who, places]) => (
         <Section key={line} title={HEADS[kind]}>
@@ -94,6 +125,7 @@ function Entry({ id, files, go }) {
         </Section>
       ))}
       <p>{counts.join(' · ')}</p>
+      {senses.some((s) => s.name) && <About senses={senses} go={go} />}
       {behind.failed && <p role="alert">What stands behind this entry could not be loaded.</p>}
       {word.m
         ? (
@@ -119,12 +151,17 @@ export default function Dictionary({ files }) {
   const [state, setState] = useState(() => parseHash(window.location.hash));
   const latest = useRef(state);
   latest.current = state;
-  const { word, q, language, mark } = state;
+  const { word, q, language, mark, about } = state;
   const index = useFile(files, 'dictionary/index.json');
-  const entries = useMemo(() => prepare(index.data ?? []), [index.data]);
-  const found = useMemo(() => search(entries, q, language, mark), [entries, q, language, mark]);
+  const ubs = useFile(files, 'dictionary/ubs.json');
+  const entries = useMemo(() => prepare(index.data ?? [], ubs.data), [index.data, ubs.data]);
+  const found = useMemo(() => search(entries, q, language, mark, about), [entries, q, language, mark, about]);
+  const offered = useMemo(() => (ubs.data ? choices(entries, ubs.data, language, about) : null), [entries, ubs.data, language, about]);
+  const chosen = offered && (offered.fields.find((f) => f.id === about) ?? offered.subjects.find((s) => s.id === about))?.name;
   const marks = useMemo(() => Object.keys(IMAGERY).filter((m) => entries.some((e) => e.marks.includes(m))), [entries]);
   const top = useRef(null);
+  const [whole, setWhole] = useState(null);      // the results that are listed to the end
+  const listed = whole === found ? found : found.slice(0, SHOWN);
 
   // Typing keeps one step in the history; opening a word adds one, so Back returns to the results.
   const go = useCallback((change) => {
@@ -140,7 +177,7 @@ export default function Dictionary({ files }) {
   useEffect(() => {
     const follow = () => {
       const { hash } = window.location;
-      if (!hash || /[#&](word|q|in|mark)=/.test(hash)) setState(parseHash(hash));
+      if (!hash || /[#&](word|q|in|mark|about)=/.test(hash)) setState(parseHash(hash));
     };
     const release = holdAddress(() => toHash(latest.current));
     window.addEventListener('hashchange', follow);
@@ -152,18 +189,38 @@ export default function Dictionary({ files }) {
     };
   }, []);
 
-  const asking = q.trim() || mark;
+  const asking = q.trim() || mark || about;
+  // A field belongs to one language; its subject is in both.
+  const inLanguage = (id) => ({ language: id, about: id !== 'all' && /^[HG]\d/.test(about) && about[0] !== id ? offered?.open ?? '' : about });
   return (
     <div className="dt" ref={top}>
       <form className="dt-bar" role="search" onSubmit={(e) => { e.preventDefault(); if (found.length) go({ word: found[0].id }); }}>
         <label htmlFor="dt-q">Find a word</label>
         <input id="dt-q" type="search" value={q} autoComplete="off" autoCapitalize="off" spellCheck="false" placeholder="mercy, chesed, חסד, H2617" onChange={(e) => go({ q: e.target.value, word: null })} />
         <span role="group" aria-label="Language">
-          {LANGUAGES.map((l) => <button key={l.id} type="button" aria-pressed={language === l.id} onClick={() => go({ language: l.id })}>{l.label}</button>)}
+          {LANGUAGES.map((l) => <button key={l.id} type="button" aria-pressed={language === l.id} onClick={() => go(inLanguage(l.id))}>{l.label}</button>)}
         </span>
         {marks.length > 0 && (
           <span role="group" aria-label="Imagery">
             {marks.map((m) => <button key={m} type="button" aria-pressed={mark === m} onClick={() => go({ mark: mark === m ? '' : m, word: null })}>{IMAGERY[m]}</button>)}
+          </span>
+        )}
+        {offered && (
+          <span className="dt-pick">
+            <label htmlFor="dt-about">About</label>
+            <select id="dt-about" value={offered.open} onChange={(e) => go({ about: e.target.value, word: null })}>
+              <option value="">anything</option>
+              {offered.subjects.map((s) => <option key={s.id} value={s.id}>{`${s.name} (${s.count.toLocaleString()})`}</option>)}
+            </select>
+            {offered.open && (
+              <select aria-label="Narrow it to" value={offered.fields.some((f) => f.id === about) ? about : offered.open} onChange={(e) => go({ about: e.target.value, word: null })}>
+                <option value={offered.open}>all of it</option>
+                {[['H', 'Hebrew'], ['G', 'Greek']].map(([initial, name]) => {
+                  const fields = offered.fields.filter((f) => f.id[0] === initial);
+                  return fields.length > 0 && <optgroup key={initial} label={name}>{fields.map((f) => <option key={f.id} value={f.id}>{`${f.name} (${f.count.toLocaleString()})`}</option>)}</optgroup>;
+                })}
+              </select>
+            )}
           </span>
         )}
       </form>
@@ -171,24 +228,25 @@ export default function Dictionary({ files }) {
       {word
         ? (
           <>
-            {asking && <button type="button" className="dt-back" onClick={() => go({ word: null })}>← Results for {q.trim() ? `“${q.trim()}”` : IMAGERY[mark]}</button>}
-            <Entry key={word} id={word} files={files} go={go} />
+            {asking && <button type="button" className="dt-back" onClick={() => go({ word: null })}>← Results for {[q.trim() && `“${q.trim()}”`, IMAGERY[mark], chosen].filter(Boolean).join(', ')}</button>}
+            <Entry key={word} id={word} senses={entries.find((e) => e.id === word)?.senses} files={files} go={go} />
           </>
         )
         : asking && index.data
           ? (
             <>
-              <p className="dt-soft" aria-live="polite">{found.length === 0 ? 'No word found. Try another English word, or fewer letters.' : `${found.length.toLocaleString()} ${found.length === 1 ? 'word' : 'words'}${found.length > SHOWN ? `, the closest ${SHOWN} shown` : ''}`}</p>
+              <p className="dt-soft" aria-live="polite">{found.length === 0 ? `No word found. Try another English word, or fewer letters${about || mark ? ', or take off a filter' : ''}.` : `${found.length.toLocaleString()} ${found.length === 1 ? 'word' : 'words'}${found.length > listed.length ? `, the first ${SHOWN} shown` : ''}`}</p>
               <ul className="dt-list">
-                {found.slice(0, SHOWN).map((e) => (
+                {listed.map((e) => (
                   <li key={e.id}>
                     <button type="button" onClick={() => go({ word: e.id })}>
                       <Original id={e.id}>{e.word}</Original>
-                      <span className="dt-what"><b>{e.meaning}</b> <span className="dt-soft">{e.sound} · {e.id} · ×{e.uses.toLocaleString()}</span></span>
+                      <span className="dt-what"><b>{e.meaning}</b> <span className="dt-soft">{e.sound} · {e.id} · ×{e.uses.toLocaleString()}</span><Also entry={e} typed={q} /></span>
                     </button>
                   </li>
                 ))}
               </ul>
+              {found.length > listed.length && <button type="button" className="dt-back" onClick={() => setWhole(found)}>Show the other {(found.length - SHOWN).toLocaleString()}</button>}
             </>
           )
           : !asking && <p className="dt-chips"><span className="dt-soft">Start with</span> {START.map(([id, name]) => <button key={id} type="button" className="dt-chip" onClick={() => go({ word: id })}>{name}</button>)}</p>}

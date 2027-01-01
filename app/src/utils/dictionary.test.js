@@ -5,11 +5,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { markIn, parseHash, parseUses, piecesOf, prepare, search, shardOf, toHash, versesOf, wordsIn } from './dictionary.js';
+import { choices, foundBy, markIn, parseHash, parseUses, piecesOf, prepare, search, shardOf, toHash, versesOf, wordsIn } from './dictionary.js';
 
 const ASSETS = new URL('../../../docs/content/assets/', import.meta.url);
 const json = (path) => JSON.parse(readFileSync(new URL(path, ASSETS)));
-const entries = prepare(json('dictionary/index.json'));
+const ubs = json('dictionary/ubs.json');
+const entries = prepare(json('dictionary/index.json'), ubs);
 const first = (typed, language) => search(entries, typed, language)[0]?.id;
 const near = (typed, id) => search(entries, typed).slice(0, 10).some((e) => e.id === id);
 
@@ -36,7 +37,7 @@ test('an English word finds the words that mean it, the commonest first', () => 
 });
 
 test('an address opens the same word and search again', () => {
-  const state = { word: 'H6767', q: 'cymbals', language: 'H', mark: '' };
+  const state = { word: 'H6767', q: 'cymbals', language: 'H', mark: '', about: 'H001001002001' };
   assert.deepEqual(parseHash(toHash(state)), state);
   assert.equal(parseHash('#word=<b>').word, null);
 });
@@ -74,4 +75,24 @@ test('an article is parted into its references, its Hebrew and its text', () => 
 test('a word named in "What stands out" is shown in its own letters', () => {
   const told = json('dictionary/studies/H25.json').H2580['-'].z.find((line) => line.startsWith('Its closest companion'));
   assert.deepEqual(wordsIn(told).slice(0, 2), [{ text: 'Its closest companion is ' }, { id: 'H4672', word: 'מָצָא' }]);
+});
+
+test('everyday English finds a word by a sense its meaning leaves out', () => {
+  assert.ok(near('patient', 'H750'));
+  assert.ok(near('change your mind', 'H5162'));
+  const slow = entries.find((e) => e.id === 'H750');
+  assert.match(foundBy(slow, 'patient'), /patient/);
+  assert.equal(foundBy(slow, slow.meaning), null);
+  // "Also" shares its letters with "nose, anger", which is the word that can mean patience.
+  assert.ok(!search(entries, 'patience').some((e) => e.id === 'H637'));
+});
+
+test('words are chosen by what they are about, and by both the subject and the search', () => {
+  const ids = (typed, about, language) => search(entries, typed, language, '', about).map((e) => e.id);
+  const animals = ids('', 'animals');
+  assert.ok(['H738', 'H7716', 'G721', 'G3023'].every((id) => animals.includes(id)) && !animals.includes('H2617'));
+  assert.ok(ids('lion', 'animals', 'H').includes('H738'));
+  const { subjects, open, fields } = choices(entries, ubs, 'H', 'H001001002001');
+  assert.equal(subjects.find((s) => s.id === 'animals').count, ids('', 'animals', 'H').length);
+  assert.ok(open === 'animals' && fields.every((f) => f.id[0] === 'H' && f.count === ids('', f.id).length));
 });

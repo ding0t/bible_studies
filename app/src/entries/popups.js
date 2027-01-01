@@ -25,7 +25,7 @@ import {
   parseStrongs,
   resolveRelative,
 } from '../utils/scriptureRefs.js';
-import { bareWord, englishSegments, refCode, wordsOf } from '../utils/reader.js';
+import { bareWord, englishSegments, nthUse, refCode, wordsOf } from '../utils/reader.js';
 import { canSpeak, speak } from '../utils/speech.js';
 import { sendVisit } from '../utils/visits.js';
 
@@ -636,7 +636,7 @@ function englishLinked(verseText, original, here) {
       type: 'button',
       class: 'pop-en-w',
       title: `${form} \u00b7 ${translit}`,
-      onclick: () => navigate({ kind: 'word', value: id, form: bareWord(form), morph: morph || undefined, here }),
+      onclick: () => navigate({ kind: 'word', value: id, form: bareWord(form), morph: morph || undefined, here: { ...here, n: nthUse(words, at) } }),
     }, text);
   });
 }
@@ -688,10 +688,13 @@ function renderOriginal(text, shown, chapters, lens, testament, chapterHeading, 
       const found = chapter.v[v];
       const shared = new Set(cited ? chapter.q?.[v]?.at(-1)[3] : []);
       if (!found) missing(`(Not in the ${hebrew ? 'Hebrew text' : 'Greek text'}.)`);
+      const every = wordsOf(found);
       let index = 0;
       for (const [label, words] of Array.isArray(found) ? [[null, found]] : found?.p ?? []) {
         if (label) verse.append(alt(label), ' ');
-        verse.append(...words.flatMap((w) => word(w, shared.has(index++), { book, c, v })));
+        const first = index;
+        verse.append(...words.flatMap((w, i) => word(w, shared.has(first + i), { book, c, v, n: nthUse(every, first + i) })));
+        index += words.length;
         said.push(words.map(([form]) => form).join(' '));
       }
     }
@@ -835,8 +838,21 @@ async function standingHere(word, id, here) {
   return found.length ? found : null;
 }
 
+// The senses possible for this use of the word, numbered from 1 in the order of its card's `s`. Empty where the verse
+// does not settle it. A card opened without a place in the verse has the senses of every use there.
+async function sensesHere(word, id, here) {
+  if (!word?.s || !here) return [];
+  const chapter = await load(`original/${here.book}/${here.c}.json`).catch(() => null);
+  const uses = chapter?.u?.[here.v]?.[id] ?? [];
+  return here.n === undefined ? [...new Set(uses.flat())] : uses[here.n] ?? [];
+}
+
+const sensesNamed = (word, senses) => senses.map((n) => word.s[n - 1][0]).join(' or ');
+
 async function meaningAt(id, here) {
   const word = await lexiconEntry(id);
+  const senses = await sensesHere(word, id, here);
+  if (senses.length) return `here: ${sensesNamed(word, senses)} \u00b7 ${word.g}`;
   const found = await standingHere(word, id, here);
   return found ? found.map(([, , meaning]) => meaning).join('; ') : word?.g;
 }
@@ -866,6 +882,15 @@ function wordsSharing(word, id, found) {
         el('span', { class: 'pop-muted' }, `\u00d7${uses.toLocaleString()}`), ' ',
         el('span', { class: 'pop-chips pop-inline' }, places.map(verseChip)),
         root ? rootOf(root) : null))));
+}
+
+function sensesOf(word, here) {
+  const list = el('div', { class: 'pop-section pop-senses' },
+    el('span', { class: 'pop-label' }, 'Its senses'),
+    el('ol', {}, word.s.map(([name, text], i) =>
+      el('li', here.includes(i + 1) ? { class: 'pop-here', 'aria-current': 'true' } : {}, el('strong', {}, name), text ? `: ${text}` : ''))));
+  scan(list);
+  return list;
 }
 
 const IMAGERY = { sound: 'The sound of it', look: 'The look of it', picture: 'The picture in it', wordplay: 'Wordplay', name: 'The name' };
@@ -910,6 +935,7 @@ async function renderWord(id, form, morph, here) {
   if (word.c.lxx) counts.push(`${word.c.lxx.toLocaleString()} in the Septuagint`);
 
   const found = await standingHere(word, id, here);
+  const senses = await sensesHere(word, id, here);
   const testament = semitic ? 'Old Testament' : 'New Testament';
   const total = semitic ? word.c.ot : word.c.nt;
   const parts = [
@@ -918,8 +944,10 @@ async function renderWord(id, form, morph, here) {
       el('span', { class: 'pop-translit' }, word.t.replace(/\./g, '\u00b7')),
       hearButton(word.l, semitic ? 'he' : 'el', 'Hear it')
     ),
-    el('p', { class: 'pop-gloss' }, found ? found.map(([, , meaning]) => meaning).join('; ') : word.g,
-      found ? el('span', { class: 'pop-muted' }, ` in ${formatRef({ book: here.book, c1: here.c, v1: here.v, c2: here.c, v2: here.v })}`) : null),
+    el('p', { class: 'pop-gloss' }, senses.length ? sensesNamed(word, senses) : found ? found.map(([, , meaning]) => meaning).join('; ') : word.g,
+      senses.length || found ? el('span', { class: 'pop-muted' }, ` in ${formatRef({ book: here.book, c1: here.c, v1: here.v, c2: here.c, v2: here.v })}`) : null),
+    ...(senses.length ? [el('p', { class: 'pop-muted' }, `Everywhere: ${word.g}`)] : []),
+    ...(word.s ? [sensesOf(word, senses)] : []),
     ...(word.y ? [el('details', { class: 'pop-why' }, el('summary', {}, 'Why this meaning'), el('p', {}, word.y))] : []),
     el('p', { class: 'pop-counts' }, counts.join(' \u00b7 ')),
   ];

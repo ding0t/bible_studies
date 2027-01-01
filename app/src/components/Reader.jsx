@@ -6,7 +6,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Witnesses from './Witnesses.jsx';
 import useFile from './useFile.js';
 import { EnglishText, GreekText, OriginalText, Segments, greekParts } from './ReaderWords.jsx';
-import { DEFAULTS, LAYOUTS, TIME, bareWord, chapterCounts, columnsFor, englishSegments, formatRef, isOld, joinedMeaning, layoutBlocks, neighbour, parseHash, refCode, toHash, wordsOf } from '../utils/reader.js';
+import { DEFAULTS, LAYOUTS, TIME, bareWord, chapterCounts, columnsFor, englishSegments, formatRef, isOld, joinedMeaning, layoutBlocks, neighbour, nthUse, parseHash, refCode, toHash, wordsOf } from '../utils/reader.js';
 import { holdAddress } from '../utils/heldAddress.js';
 import { BOOK_ORDER, bookName, typedRef } from '../utils/scriptureRefs.js';
 
@@ -127,10 +127,11 @@ export default function Reader({ files }) {
     const use = node.closest('[data-book]');
     const here = { book: use?.dataset.book ?? book, c: Number(use?.dataset.chapter ?? chapter), v: Number(node.dataset.v) };
     const original = use ? await files(`popups/original/${use.dataset.book}/${use.dataset.chapter}.json`) : data.original;
-    const word = wordsOf(original?.v[node.dataset.v])[node.dataset.w];
+    const words = wordsOf(original?.v[node.dataset.v]);
+    const word = words[node.dataset.w];
     if (!word) return null;
     const [form, id, morph, english, translit] = word;
-    return { form: bareWord(form), id: id || null, morph: morph || undefined, english, translit, here };
+    return { form: bareWord(form), id: id || null, morph: morph || undefined, english, translit, here: { ...here, n: nthUse(words, node.dataset.w) } };
   }, [data.original, files, book, chapter]);
 
   const clear = useCallback(() => {
@@ -383,7 +384,7 @@ export default function Reader({ files }) {
         </details>
       )}
       <p className="rd-source">
-        {data.verses?.t.name} ({data.verses?.t.licence}). Hebrew and Greek: the text it translates, from the Berean Interlinear (public domain). Septuagint: Brenton (public domain). Parsing: MACULA (CC BY 4.0). Word meanings: STEPBible.org (CC BY).
+        {data.verses?.t.name} ({data.verses?.t.licence}). Hebrew and Greek: the text it translates, from the Berean Interlinear (public domain). Septuagint: Brenton (public domain). Parsing: MACULA (CC BY 4.0). Word meanings: STEPBible.org (CC BY). Which sense a verse has: this site’s reading, with the UBS Dictionary of Biblical Hebrew (© United Bible Societies, CC BY-SA 4.0).
         {view === TIME && ' Dead Sea Scrolls: M. G. Abegg Jr., J. E. Bowley and E. M. Cook (CC BY-NC 4.0). Targum: Mikraot Gedolot, via Sefaria; English by C. W. H. Pauli, 1871 (public domain). Early church: the Apostolic Fathers by Kirsopp Lake, digital text by the Perseus Digital Library and the Open Greek and Latin Project (CC BY-SA 4.0); Aristides from Wikisource (CC BY-SA 4.0); the others are public domain.'}
       </p>
     </div>

@@ -7,7 +7,7 @@ draft: false
 hide:
   - toc
 date_created: 2026-12-31
-date_modified: 2026-12-31
+date_modified: 2027-01-01
 ai_provider_models:
   - anthropic/claude-opus-5.6
 ---
@@ -15,7 +15,8 @@ ai_provider_models:
 # Dictionary of Hebrew and Greek
 
 Every word of the Hebrew Bible and the Greek New Testament, with what it means and what that meaning rests on.
-Type an English word, a Hebrew or Greek one, how it sounds, or its Strong's number.
+Type an English word, a Hebrew or Greek one, how it sounds, or its Strong's number. Or choose what the words are
+**about**, such as animals or feelings, and narrow it from there.
 
 <div id="dictionary-root" markdown="0"></div>
 
@@ -25,6 +26,7 @@ Type an English word, a Hebrew or Greek one, how it sounds, or its Strong's numb
 
 - **The meaning** comes first. Where the lexicons, the translations and the Septuagint were weighed against each
   other to settle it, the entry says why.
+- **What it is about** sorts the word's senses by subject. Choose one to see the other words that share it.
 - **What stands out** is worked out from the counts further down the entry, so each line can be checked there.
 - **Where it stands** has every verse. Choose a book, an English translation or a form of the verb, or several
   together, and the list follows, with the word marked in the text.
@@ -49,3 +51,7 @@ Meanings: STEPBible.org (CC BY 4.0), corrected by this site, Brown–Driver–Br
 words, counts, and who does what: MACULA (CC BY 4.0). Its tagging is careful work and can still slip, so read the
 verses. Leading verses are those the cross-references of OpenBible.info (CC BY 4.0) lean on most. Full articles:
 Brown–Driver–Briggs (1906) and Abbott-Smith (1922), with roots from the Open Scriptures Hebrew Lexicon (CC BY 4.0) and Strong's.
+
+What each word is about, and the extra English that finds it: UBS Dictionary of Biblical Hebrew and UBS Dictionary of the
+Greek New Testament, © United Bible Societies (CC BY-SA 4.0). Some of their field names are reworded, and the subjects
+over them are this site's.
