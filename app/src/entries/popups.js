@@ -874,12 +874,12 @@ function rootOf([id, word, sound, meaning]) {
 
 function wordsSharing(word, id, found) {
   return el('div', { class: 'pop-section' },
-    el('span', { class: 'pop-label' }, `${word.m.length} words share the number ${id}`),
-    el('ul', { class: 'pop-studies' }, word.m.map(([, hebrew, meaning, uses, places, root]) =>
+    el('span', { class: 'pop-label' }, `${word.m.length} different words share the number ${id}`),
+    el('ul', { class: 'pop-studies' }, word.m.map(([letters, hebrew, meaning, uses, places, root, sound]) =>
       el('li', {},
         el(found?.some((m) => m[1] === hebrew && m[2] === meaning) ? 'strong' : 'span', {}, meaning), ' ',
         el('span', { lang: 'he', dir: 'rtl' }, hebrew), ' ',
-        el('span', { class: 'pop-muted' }, `\u00d7${uses.toLocaleString()}`), ' ',
+        el('span', { class: 'pop-muted' }, `${sound.replace(/\./g, '\u00b7')} \u00b7 ${id}${letters.replace(/[^a-z]/g, '')} \u00b7 \u00d7${uses.toLocaleString()}`), ' ',
         el('span', { class: 'pop-chips pop-inline' }, places.map(verseChip)),
         root ? rootOf(root) : null))));
 }
@@ -938,11 +938,13 @@ async function renderWord(id, form, morph, here) {
   const senses = await sensesHere(word, id, here);
   const testament = semitic ? 'Old Testament' : 'New Testament';
   const total = semitic ? word.c.ot : word.c.nt;
+  // Where unlike words share the number, the one this verse has: in Isaiah 13:22 it is tan, the jackal.
+  const [written, sound] = found?.length === 1 ? [found[0][1], found[0][6]] : [word.l, word.t];
   const parts = [
     el('div', { class: 'pop-lemma' },
-      el('span', { class: 'pop-script', dir: semitic ? 'rtl' : 'ltr', lang: semitic ? 'he' : 'grc' }, word.l),
-      el('span', { class: 'pop-translit' }, word.t.replace(/\./g, '\u00b7')),
-      hearButton(word.l, semitic ? 'he' : 'el', 'Hear it')
+      el('span', { class: 'pop-script', dir: semitic ? 'rtl' : 'ltr', lang: semitic ? 'he' : 'grc' }, written),
+      el('span', { class: 'pop-translit' }, sound.replace(/\./g, '\u00b7')),
+      hearButton(written, semitic ? 'he' : 'el', 'Hear it')
     ),
     el('p', { class: 'pop-gloss' }, senses.length ? sensesNamed(word, senses) : found ? found.map(([, , meaning]) => meaning).join('; ') : word.g,
       senses.length || found ? el('span', { class: 'pop-muted' }, ` in ${formatRef({ book: here.book, c1: here.c, v1: here.v, c2: here.c, v2: here.v })}`) : null),

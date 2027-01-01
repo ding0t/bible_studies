@@ -55,7 +55,7 @@ test('every word in the index has its card and its evidence', () => {
 
 test('a word’s uses are read back whole, and stand in verses that exist', () => {
   assert.deepEqual(parseUses({ Gen: '1:1a0 1:21-' }), [{ book: 'Gen', c: 1, v: 1, said: 0, form: 0 }, { book: 'Gen', c: 1, v: 21, said: null, form: null }]);
-  const uses = parseUses(json('dictionary/studies/H26.json').H2617['a-'].u);
+  const uses = parseUses(json('dictionary/studies/H26.json').H2617.a.u);
   assert.equal(uses.length, 245);
   assert.equal(versesOf(uses).reduce((sum, line) => sum + line.times, 0), 245);
   for (const { book, c, v } of uses) assert.ok(json(`popups/verses/${book}.json`).v[c][v], `${book} ${c}:${v}`);
@@ -95,4 +95,9 @@ test('words are chosen by what they are about, and by both the subject and the s
   const { subjects, open, fields } = choices(entries, ubs, 'H', 'H001001002001');
   assert.equal(subjects.find((s) => s.id === 'animals').count, ids('', 'animals', 'H').length);
   assert.ok(open === 'animals' && fields.every((f) => f.id[0] === 'H' && f.count === ids('', f.id).length));
+});
+
+test('a word that shares its number with another is found and told apart by itself', () => {
+  const [found] = search(prepare([['H8577', 'תַּנִּין', 'tannin', 'serpent; jackal', 26, '', '', '', [['b', 'תַּנִּין', 'tannin', 'serpent', 14], ['a', 'תַּן', 'tan', 'jackal', 12]]]]), 'תן');
+  assert.deepEqual(found.parts.map((p) => [p.id, p.sound, p.meaning]), [['H8577b', 'tannin', 'serpent'], ['H8577a', 'tan', 'jackal']]);
 });

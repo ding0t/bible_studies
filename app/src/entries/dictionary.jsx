@@ -4,12 +4,13 @@ import ErrorBoundary from '../components/ErrorBoundary';
 import Dictionary from '../components/Dictionary';
 import { createFiles } from '../utils/files.js';
 
+const SITE = new URL('../../', import.meta.url);
 const container = document.getElementById('dictionary-root');
 
 if (container) {
   createRoot(container).render(
     <ErrorBoundary componentName="Dictionary">
-      <Dictionary files={createFiles(new URL('../../', import.meta.url))} />
+      <Dictionary files={createFiles(SITE)} site={SITE} />
     </ErrorBoundary>
   );
 }

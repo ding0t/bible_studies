@@ -1,6 +1,7 @@
 /* global URLSearchParams */
 // Finding a word in the Dictionary page's index (references/build/export_dictionary.py): a line for each word,
-// [id, word, transliteration, meaning, uses, further meanings, imagery, how the BSB says it].
+// [id, word, transliteration, meaning, uses, further meanings, imagery, how the BSB says it, and, where unlike words share the
+// number, each of them as [letters, word, transliteration, meaning, uses]].
 import { bareKey, formKey } from './scriptureRefs.js';
 
 export const SHOWN = 60;
@@ -23,10 +24,14 @@ export function soundKey(text) {
     .replace(/(.)\1/g, '$1');
 }
 
+// Strong's gave some unlike words one number. H8577b is the serpent and H8577a the jackal, as the lexicons letter them.
+export const lettered = (id, letters) => id + letters.replace(/[^a-z]/g, '').split('').join(', ');
+
 const words = (text) => text.toLowerCase().match(/[a-z'’]+/g) ?? [];
 
 // A meaning is found by its first wording: "peace, well-being" is "peace", and "a loaf" is "loaf".
 const LEADING = new Set(['to', 'be', 'a', 'an', 'the']);
+const firstOf = (meaning) => words(meaning.split(/[,;]/)[0]).filter((w) => !LEADING.has(w)).join(' ');
 
 const NO_UBS = { subjects: [], fields: [], words: {} };
 
@@ -37,10 +42,10 @@ export function prepare(index, ubs = NO_UBS) {
     const [code = '', name = '', subject = -1] = ubs.fields[field] ?? [];
     return { code, name, subject: slugs[subject], english, main: Boolean(main), words: english.split('; ').map(words) };
   });
-  return index.map(([id, word, sound, meaning, uses, more = '', marks = '', said = '']) => ({
-    id, word, sound, meaning, uses, more, marks, senses: about(id),
-    key: bareKey(formKey(word)), heard: soundKey(sound),
-    first: words(meaning.split(/[,;]/)[0]).filter((w) => !LEADING.has(w)), all: words(`${meaning} ${more}`), said: words(said),
+  return index.map(([id, word, sound, meaning, uses, more = '', marks = '', said = '', parts = []]) => ({
+    id, word, sound, meaning, uses, more, marks, parts: parts.map(([letters, form, heard, means, times]) => ({ id: lettered(id, letters), word: form, sound: heard, meaning: means, uses: times })), senses: about(id),
+    keys: [word, ...parts.map((p) => p[1])].map((w) => bareKey(formKey(w))), heard: [sound, ...parts.map((p) => p[2])].map(soundKey),
+    first: [meaning, ...parts.map((p) => p[3])].map(firstOf), all: words(`${meaning} ${more}`), said: words(said),
   }));
 }
 
@@ -48,23 +53,23 @@ export function prepare(index, ubs = NO_UBS) {
 function rank(entry, asked) {
   if (asked.id) return entry.id === asked.id ? 0 : undefined;
   if (asked.key) {
-    if (entry.key === asked.key) return 0;
-    return entry.key.startsWith(asked.key) ? 2 : undefined;
+    if (entry.keys.includes(asked.key)) return 0;
+    return entry.keys.some((key) => key.startsWith(asked.key)) ? 2 : undefined;
   }
   if (asked.words.length === 1) {
     const [word] = asked.words;
-    if (entry.first.length === 1 && entry.first[0] === word) return 0;
-    if (asked.heard.length > 2 && entry.heard === asked.heard) return 0;
-    if (entry.first[0] === word) return 1;
+    if (entry.first.includes(word)) return 0;
+    if (asked.heard.length > 2 && entry.heard.includes(asked.heard)) return 0;
+    if (entry.first.some((first) => first.startsWith(`${word} `))) return 1;
     if (entry.all.includes(word)) return 2;
     if (entry.said.includes(word)) return 3;
-    if (asked.heard.length > 2 && entry.heard.startsWith(asked.heard)) return 5;
+    if (asked.heard.length > 2 && entry.heard.some((heard) => heard.startsWith(asked.heard))) return 5;
     if (word.length > 2 && entry.all.some((w) => w.startsWith(word))) return 6;
     return bySense(entry, asked);
   }
   if (asked.words.every((w) => entry.all.includes(w))) return 1;
   if (asked.words.every((w) => entry.said.includes(w))) return 2;
-  return asked.heard.length > 2 && entry.heard === asked.heard ? 0 : bySense(entry, asked);
+  return asked.heard.length > 2 && entry.heard.includes(asked.heard) ? 0 : bySense(entry, asked);
 }
 
 // "Change your mind" is "to change (one's) mind".
@@ -92,6 +97,9 @@ export function foundBy(entry, typed) {
 
 const isAbout = (sense, about) => sense.subject === about || sense.code === about;
 
+export const chosenBy = (e, language, mark, about) => (language === 'all' || e.id[0] === language)
+  && (!mark || e.marks.includes(mark)) && (!about || e.senses.some((s) => isAbout(s, about)));
+
 export function search(entries, typed, language = 'all', mark = '', about = '') {
   const text = typed.trim();
   if (!text && !mark && !about) return [];
@@ -102,7 +110,7 @@ export function search(entries, typed, language = 'all', mark = '', about = '') 
     words: words(text), heard: soundKey(text),
   };
   return entries
-    .filter((e) => (language === 'all' || e.id[0] === language) && (!mark || e.marks.includes(mark)) && (!about || e.senses.some((s) => isAbout(s, about))))
+    .filter((e) => chosenBy(e, language, mark, about))
     // A word mostly about the subject comes before one that touches it in a rarer sense.
     .map((entry) => ({ entry, at: text ? rank(entry, asked) : Number(Boolean(about) && !entry.senses.some((s) => s.main && isAbout(s, about))) }))
     .filter(({ at }) => at !== undefined)

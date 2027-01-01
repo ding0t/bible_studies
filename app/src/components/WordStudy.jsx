@@ -6,7 +6,7 @@ import useFile from './useFile.js';
 import { markIn, parseUses, piecesOf, shardOf, versesOf } from '../utils/dictionary.js';
 import { bookName, formatRef } from '../utils/scriptureRefs.js';
 
-const PARTS = {
+export const PARTS = {
   H: [['Law', 'Gen Exod Lev Num Deut', 'the Law'], ['History', 'Josh Judg Ruth 1Sam 2Sam 1Kgs 2Kgs 1Chr 2Chr Ezra Neh Esth', 'the books of history'], ['Poetry', 'Job Ps Prov Eccl Song', 'the books of poetry'],
     ['Prophets', 'Isa Jer Lam Ezek Dan Hos Joel Amos Obad Jonah Mic Nah Hab Zeph Hag Zech Mal', 'the Prophets']],
   G: [['Gospels', 'Matt Mark Luke John', 'the Gospels'], ['Acts', 'Acts'], ['Paul’s letters', 'Rom 1Cor 2Cor Gal Eph Phil Col 1Thess 2Thess 1Tim 2Tim Titus Phlm', 'Paul’s letters'],

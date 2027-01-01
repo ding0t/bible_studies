@@ -28,13 +28,10 @@ export async function readQuestion(request, ai) {
   }
 }
 
-// `packed` holds each section's numbers two to a byte, each from -7 to 7.
-export function nearest(question, index, packed) {
+// How near each packed row is to the question, from -1 to 1. A row's numbers are two to a byte, each from -7 to 7.
+export function* nearness(question, packed) {
   const size = Math.hypot(...question);
-  const best = new Map();
-  const about = new Map(); // a study's first section is what it says it is about
-  let at = 0;
-  for (const [study, heading, anchor] of index.sections) {
+  for (let at = 0; at < packed.length; ) {
     let dot = 0;
     let own = 0;
     for (let i = 0; i < question.length; i += 2, at += 1) {
@@ -43,7 +40,16 @@ export function nearest(question, index, packed) {
       dot += a * question[i] + b * question[i + 1];
       own += a * a + b * b;
     }
-    const near = dot / (size * Math.sqrt(own));
+    yield dot / (size * Math.sqrt(own));
+  }
+}
+
+export function nearest(question, index, packed) {
+  const best = new Map();
+  const about = new Map(); // a study's first section is what it says it is about
+  const rows = nearness(question, packed);
+  for (const [study, heading, anchor] of index.sections) {
+    const near = rows.next().value;
     if (!about.has(study)) about.set(study, near);
     if (near > (best.get(study)?.near ?? -1)) best.set(study, { near, heading, anchor });
   }
