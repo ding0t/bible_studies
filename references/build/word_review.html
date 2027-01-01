@@ -12,55 +12,122 @@ button:focus-visible, textarea:focus-visible, input:focus-visible { outline:3px 
 .row { display:flex; flex-wrap:wrap; gap:.5rem; align-items:center } .soft { color:var(--soft); font-size:.9rem }
 article { background:var(--card); border:1px solid var(--line); border-radius:.7rem; padding:1rem; margin:0 0 1rem } article.done { opacity:.65 }
 .he { font:1.9rem/1.3 "SBL Hebrew","Ezra SIL","Times New Roman",serif } .was { text-decoration:line-through; color:var(--soft) } .new { font-size:1.2rem; font-weight:700 }
-.tag { border:1px solid var(--line); border-radius:1rem; padding:.05rem .6rem; font-size:.82rem } .strong { color:var(--good); border-color:var(--good) }
+.read { border-left:3px solid var(--accent); padding:.2rem 0 .2rem .9rem; margin:.7rem 0 } .read p { margin:.3rem 0 } .tag { border:1px solid var(--line); border-radius:1rem; padding:.05rem .6rem; font-size:.82rem } .strong { color:var(--good); border-color:var(--good) }
 label { display:block; margin:.6rem 0 0; font-size:.9rem; color:var(--soft) } input, textarea { width:100%; font:inherit; color:var(--ink); background:var(--bg); border:1px solid var(--line); border-radius:.4rem; padding:.4rem .6rem }
 textarea { min-height:5.2rem } dl { display:grid; grid-template-columns:9rem 1fr; gap:.25rem .8rem; margin:.6rem 0; font-size:.93rem } dt { color:var(--soft) } dd { margin:0 }
 summary { cursor:pointer; margin-top:.6rem } @media (max-width:36rem) { dl { grid-template-columns:1fr } dd { margin-bottom:.4rem } }
+@media (max-width: 40rem) { header { position:static } #kinds { flex-wrap:nowrap; overflow-x:auto; padding-bottom:.3rem } #kinds button { white-space:nowrap; flex:none }
+  main { padding:.6rem } article { padding:.8rem } article > .row button { min-height:2.75rem } input, textarea { font-size:16px !important } }
 </style></head><body>
-<header><h1>Word meanings to judge</h1><p class="soft" style="margin:0 0 .4rem">Judge the <a href="/imagery" style="color:inherit">imagery</a> or the <a href="/related" style="color:inherit">related studies</a> instead</p><div class="row" id="kinds"></div><div class="row" style="margin-top:.5rem"><span class="soft" id="count" aria-live="polite"></span><button id="all" hidden></button></div></header>
+<header><h1>Word meanings to judge</h1><p class="soft" style="margin:0 0 .4rem">Judge the <a href="/imagery" style="color:inherit">imagery</a>, the <a href="/related" style="color:inherit">related studies</a> or <a href="/modern" style="color:inherit">Hebrew today</a> instead</p><div class="row" id="kinds"></div><div class="row" style="margin-top:.5rem"><span class="soft" id="count" aria-live="polite"></span><button id="all" hidden></button><button id="backed" hidden></button></div></header>
 <main id="list"></main>
 <script>
-const KINDS = { wrong: 'Wrong word', incomplete: 'Meaning missing', check: 'Unsettled', wording: 'Plainer wording', corrected: 'Already corrected', done: 'Decided' };
-const ABOUT = { wrong: 'Our entry is another word’s meaning.', incomplete: 'Our entry is right and leaves out a common use.', check: 'No translation words it our way, and the evidence gives nothing better.',
+const KINDS = { entry: 'Fuller entries', read: 'Read in context', again: 'Reread', wrong: 'Wrong word', incomplete: 'Meaning missing', check: 'Unsettled', wording: 'Plainer wording', corrected: 'Already corrected', done: 'Decided' };
+const ABOUT = { entry: 'Weighty words, written up in full. Every verse cited has been checked for the word, and every quotation against the BSB. Change any line before you accept.', again: 'Words you have accepted, read again in their verses: the doubtful wordings first, then those whose wording stands and whose reason says more. Yours stays until you accept.', read: 'Meanings reasoned from the verses. A common word says how many of its verses were read. Those that most need you come first: open questions, and words the English versions put differently.', wrong: 'Our entry is another word’s meaning.', incomplete: 'Our entry is right and leaves out a common use.', check: 'No translation words it our way, and the evidence gives nothing better.',
   wording: 'The same meaning, in words the translations use.', corrected: 'Fixed on this Mac already. Accept to record the reason.', done: '' };
 const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids.filter((k) => k != null)); return n; };
 const counts = (list) => list.map(([w, n]) => `${w} ${n}`).join(' · ') || 'nothing recorded';
-let words = [], decided = {}, kind = 'wrong', shown = 25;
+let words = [], entries = [], versions = {}, decided = {}, kind = 'entry', shown = 25;
+// How much of what the English versions say the reading says too. Counted for one wording, so a changed one has none.
+const agree = (w) => versions[w.id]?.for === w.reading?.meaning ? versions[w.id]?.agree ?? 0 : 0;
+const DOUBT = /contested|uncertain|unsettled|not settled|unclear|unknown|disputed|debated|questions|guess|differ|divided|perhaps|weighs|is open|\bsome (read|take|say)|\bmany (keep|read|take)|(^|\. )Open\b/i;
+const doubtful = (w) => DOUBT.test(`${w.reading.meaning}. ${w.reading.inferred}`);
+const backed = (w) => agree(w) >= .5 && !doubtful(w);
 // A decision made on an entry that has since changed is put up again.
-const open = (w) => decided[w.id]?.was !== w.current; const inKind = (k) => words.filter((w) => (k === 'done' ? !open(w) : open(w) && w.kind === k));
+const open = (w) => decided[w.id]?.was !== w.current;
+// An accepted wording is put up again only while it is the one the rereading was written against.
+const again = (w) => !open(w) && w.reading?.replaces === decided[w.id].meaning && decided[w.id].reread !== w.reading.meaning;
+const FAULTS = ['can mislead', 'leaves out a common use', 'a smaller gain', 'the wording stands'];
+// A fuller entry is put up again when its draft has changed since it was judged.
+const judged = (e) => decided[e.id]?.entry === e.version;
+const inKind = (k) => k === 'entry' ? entries.filter((e) => !judged(e)) : k === 'again' ? words.filter(again).sort((a, b) => (a.reading.meaning !== decided[a.id].meaning && backed(a)) - (b.reading.meaning !== decided[b.id].meaning && backed(b)) || FAULTS.indexOf(a.reading.fault) - FAULTS.indexOf(b.reading.fault)) : k === 'done' ? [...entries.filter(judged), ...words.filter((w) => !open(w))] : k === 'read' ? words.filter((w) => open(w) && w.reading).sort((a, b) => backed(a) - backed(b))
+  : words.filter((w) => open(w) && w.kind === k);
 async function send(items) {
   const reply = await fetch('/', { method: 'POST', body: JSON.stringify(items) }).catch(() => null);
   if (!reply?.ok) { alert('That was not saved. Is word_review.py still running?'); return; }
   decided = await reply.json(); draw();
 }
-const item = (w, decision, meaning, reason) => ({ id: w.id, hebrew: w.hebrew, decision, meaning, reason, was: w.current, ids: w.ids });
-function card(w) {
-  const settled = open(w) ? null : decided[w.id];
-  const meaning = el('input', { value: settled?.meaning ?? w.proposal, lang: 'en' }); const reason = el('textarea', { value: settled?.reason ?? w.reason });
+const fuller = (w) => [w.reading.reason, w.reading.context].filter(Boolean).join(' ');
+// A reading may cover more of the words sharing a number than the counted proposal does; its `ids` say which.
+const item = (w, decision, meaning, reason, ids = w.ids) => ({ id: w.id, hebrew: w.hebrew, decision, meaning, reason, was: w.current, ids });
+const readIds = (w) => w.reading?.ids ?? w.ids;
+// A button that names what it saves, kept in step with the box.
+const accepts = (box, onclick) => { const b = el('button', { className: 'go', onclick }), name = () => { b.textContent = `Accept “${box.value.trim()}”`; }; box.addEventListener('input', name); name(); return b; };
+function evidence(w) {
   const facts = el('dl'); const fact = (t, d) => d && facts.append(el('dt', {}, t), el('dd', {}, d));
-  for (const x of w.words) fact(w.words.length > 1 ? `As ${x.id}, ${x.uses} uses` : 'The lexicons', [x.step && `STEPBible “${x.step}”`, x.bdb && `BDB “${x.bdb}”`, w.words.length > 1 && counts(x.english)].filter(Boolean).join(' · '));
+  for (const x of w.words) fact(w.words.length > 1 ? `As ${x.id}, ${x.uses} uses` : 'The lexicons', [x.step && `STEPBible “${x.step}”`, x.bdb && `BDB “${x.bdb}”`, x.abbott && `Abbott-Smith “${x.abbott}”`, w.words.length > 1 && counts(x.english)].filter(Boolean).join(' · '));
   if (w.words.length === 1) fact('BSB', counts(w.words[0].english));
+  fact('21 English versions', versions[w.id]?.said.map(([word, share, n]) => `${word} ${Math.round(share * 100)}% (${n})`).join(' · '));
   fact('unfoldingWord', counts(w.literal)); fact('UBS senses, by verses', w.senses.map(([g, n]) => `${g} ${n}`).join(' · '));
-  fact('Septuagint', w.words.map((x) => x.greek.length ? counts(x.greek) : '').filter(Boolean).join(' / '));
+  fact(w.id[0] === 'G' ? 'Hebrew words it translates in the Septuagint' : 'Septuagint', w.words.map((x) => x.greek.length ? counts(x.greek) : '').filter(Boolean).join(' / '));
   fact('Same root', w.words.flatMap((x) => x.root).slice(0, 6).map(([, h, m]) => `${h} “${m}”`).join(' · '));
   fact('In the text', w.places.map(([b, c, v, e]) => `${b} ${c}:${v} “${e}”`).join(' · '));
-  return el('article', { className: settled ? 'done' : '' },
-    el('div', { className: 'row' }, el('span', { className: 'he', lang: 'he', dir: 'rtl' }, w.hebrew), el('span', { className: 'soft' }, `${w.say} · ${w.part} · ${w.id} · ${w.uses} uses`), el('span', { className: `tag ${w.sure}` }, `${w.sure} evidence`)),
-    el('div', { className: 'row' }, el('span', { className: 'was' }, w.current), ' → ', el('span', { className: 'new' }, settled ? settled.meaning : w.proposal)),
-    w.live !== w.current ? el('div', { className: 'soft' }, `The live site says “${w.live}”.`) : null,
-    el('label', {}, 'Meaning', meaning), el('label', {}, 'Reason, shown to readers', reason),
-    el('details', { open: !settled }, el('summary', {}, 'The evidence'), facts),
-    el('div', { className: 'row' },
-      el('button', { className: 'go', onclick: () => send([item(w, 'accept', meaning.value.trim(), reason.value.trim())]) }, settled ? 'Save changes' : 'Accept'),
-      settled ? el('button', { onclick: () => send([{ id: w.id, decision: 'undo' }]) }, 'Undo') : el('button', { onclick: () => send([item(w, 'keep', w.current, reason.value === w.reason ? '' : reason.value.trim())]) }, `Keep “${w.current}”`)));
+  return facts;
+}
+function entryCard(w) {
+  const e = w.entry, greek = w.id[0] === 'G', before = decided[w.id], done = judged(w), taken = done && before.decision === 'accept';
+  const lines = (n, value) => el('textarea', { rows: n, value, lang: 'en' });
+  const meaning = el('input', { value: taken ? before.meaning : e.meaning, lang: 'en' });
+  const senses = lines(e.senses.length * 2 + 1, (taken ? before.senses : e.senses).join('\n'));
+  const reason = lines(10, taken ? before.reason : [e.definition, e.setting, e.greek ?? e.hebrew].join('\n'));
+  const accept = () => send([{ ...item(w, 'accept', meaning.value.trim(), reason.value.trim()), senses: senses.value.split('\n').map((s) => s.trim()).filter(Boolean), entry: w.version }]);
+  return el('article', { className: done ? 'done' : '' },
+    el('div', { className: 'row' }, el('span', { className: 'he', lang: greek ? 'el' : 'he', dir: greek ? 'ltr' : 'rtl' }, w.hebrew), el('span', { className: 'soft' }, `${w.say} · ${w.part} · ${w.id} · ${w.uses} uses`), done ? el('span', { className: 'tag' }, before.decision === 'keep' ? 'kept as it was' : 'accepted') : null),
+    el('div', { className: 'row' }, el('span', { className: 'was' }, w.current), ' → ', el('span', { className: 'new' }, done ? before.meaning : e.meaning)),
+    el('div', { className: 'read' }, el('p', {}, el('strong', {}, e.definition)),
+      el('ol', {}, ...e.senses.map((s) => { const at = s.indexOf(':'); return el('li', {}, el('strong', {}, s.slice(0, at)), s.slice(at)); })),
+      el('p', {}, el('strong', {}, 'What the setting shows: '), e.setting), el('p', {}, el('strong', {}, greek ? 'The Hebrew behind it: ' : 'Into Greek and the New Testament: '), e.greek ?? e.hebrew),
+      el('p', { className: 'soft' }, `What is reasoned, or stands against it: ${e.inferred}`)),
+    el('details', {}, el('summary', {}, 'Change the wording'), el('label', {}, 'Meaning', meaning), el('label', {}, 'Senses, one on each line', senses), el('label', {}, 'Description, shown to readers', reason)),
+    el('details', {}, el('summary', {}, 'The evidence'), evidence(w)),
+    el('div', { className: 'row' }, el('button', { className: 'go', onclick: accept }, taken ? 'Save changes' : 'Accept this entry'),
+      done ? el('button', { onclick: () => send([{ id: w.id, decision: 'undo' }]) }, 'Undo') : el('button', { onclick: () => send([{ ...item(w, 'keep', w.current, ''), entry: w.version }]) }, `Keep “${w.current}”`)));
+}
+function card(w) {
+  if (w.entry) return entryCard(w);
+  const settled = open(w) ? null : decided[w.id], reread = kind === 'again', reading = w.reading && (reread || !settled) ? w.reading : null;
+  const meaning = el('input', { value: reading?.meaning ?? settled?.meaning ?? w.proposal, lang: 'en' }), reason = el('textarea', { value: reading ? fuller(w) : settled?.reason ?? w.reason });
+  const accept = (ids, extra) => send([{ ...item(w, 'accept', meaning.value.trim(), reason.value.trim(), ids), ...extra }]);
+  const read = reading && el('div', { className: 'read' }, el('div', { className: 'soft' }, reading.sampled ? `Read in context, from a sample: ${reading.sampled}` : 'Read in context, every use'), el('div', { className: 'new' }, reading.meaning),
+    el('p', {}, reading.reason), reading.context && el('p', {}, el('strong', {}, 'What the setting shows: '), reading.context), el('p', { className: 'soft' }, `What is reasoned, or stands against it: ${reading.inferred}`));
+  const tag = reread ? { 'the wording stands': 'same wording, fuller reason', 'a smaller gain': `“${settled.meaning}” could be clearer` }[reading.fault] ?? `“${settled.meaning}” ${reading.fault}`
+    : reading ? `counting gave “${w.proposal}”, ${w.sure} evidence` : `${w.sure} evidence`;
+  const stands = reading && reading.meaning !== settled?.meaning ? el('span', { className: `tag ${backed(w) ? 'strong' : ''}` }, doubtful(w) ? 'open question: yours to judge' : backed(w) ? 'the versions agree' : 'the versions word it differently') : null;
+  const buttons = reread ? [
+    reading.meaning === settled.meaning ? el('button', { className: 'go', onclick: () => accept(readIds(w), { reread: reading.meaning }) }, 'Accept the fuller reason') : accepts(meaning, () => accept(readIds(w), { reread: reading.meaning })),
+    el('button', { onclick: () => send([{ ...item(w, settled.decision, settled.meaning, settled.reason), reread: reading.meaning }]) }, reading.meaning === settled.meaning ? 'Keep my reason' : `Keep “${settled.meaning}”`),
+  ] : settled ? [
+    el('button', { className: 'go', onclick: () => accept(readIds(w).flat().every((id) => settled.words?.[id]) ? readIds(w) : w.ids) }, 'Save changes'),
+    el('button', { onclick: () => send([{ id: w.id, decision: 'undo' }]) }, 'Undo'),
+  ] : [
+    accepts(meaning, () => accept(readIds(w))),
+    reading && w.proposal !== reading.meaning && el('button', { onclick: () => send([item(w, 'accept', w.proposal, w.reason)]) }, `Accept “${w.proposal}”`),
+    w.current !== w.proposal && w.current !== reading?.meaning && el('button', { onclick: () => send([item(w, 'keep', w.current, '')]) }, `Keep “${w.current}”`),
+  ];
+  return el('article', { className: settled && !reread ? 'done' : '' },
+    el('div', { className: 'row' }, el('span', { className: 'he', lang: 'he', dir: 'rtl' }, w.hebrew), el('span', { className: 'soft' }, `${w.say} · ${w.part} · ${w.id} · ${w.uses} uses`), el('span', { className: `tag ${reading ? '' : w.sure}` }, tag), stands ?? ''),
+    el('div', { className: 'row' }, el('span', { className: 'was' }, w.current), ' → ', el('span', { className: 'new' }, settled ? settled.meaning : reading?.meaning ?? w.proposal), reread ? el('span', { className: 'soft' }, 'accepted') : null),
+    read, el('label', {}, 'Meaning', meaning), el('label', {}, 'Reason, shown to readers', reason),
+    el('details', { open: !settled || reread }, el('summary', {}, 'The evidence'), evidence(w)),
+    el('div', { className: 'row' }, ...buttons.filter(Boolean)));
 }
 function draw() {
   document.getElementById('kinds').replaceChildren(...Object.entries(KINDS).map(([k, name]) => { const b = el('button', { onclick: () => { kind = k; shown = 25; scrollTo(0, 0); draw(); } }, `${name} ${inKind(k).length}`); b.setAttribute('aria-pressed', k === kind); return b; }));
-  const list = inKind(kind), strong = list.filter((w) => w.sure === 'strong'), all = document.getElementById('all');
+  // A word with a reading is a choice between two meanings, so it is taken with others only where the versions bear it out.
+  const list = inKind(kind), strong = list.filter((w) => w.sure === 'strong' && !w.reading), all = document.getElementById('all');
   document.getElementById('count').textContent = `${ABOUT[kind]} ${inKind('done').length} decided so far.`;
   all.hidden = kind === 'done' || !strong.length; all.textContent = `Accept the ${strong.length} with strong evidence`;
   all.onclick = () => confirm(`Accept all ${strong.length} as proposed?`) && send(strong.map((w) => item(w, 'accept', w.proposal, w.reason)));
+  const sound = kind === 'read' || kind === 'again' ? list.filter((w) => w.reading.meaning !== decided[w.id]?.meaning && backed(w)) : [], take = document.getElementById('backed');
+  take.hidden = !sound.length; take.textContent = `Accept the ${sound.length} new wordings the versions agree with`;
+  take.onclick = () => confirm(`Accept all ${sound.length}? They are at the end of the list, marked “the versions agree”.`) && send(sound.map((w) => ({ ...item(w, 'accept', w.reading.meaning, fuller(w), readIds(w)), ...(kind === 'again' && { reread: w.reading.meaning }) })));
+  // Where only the reason changes there is no choice of meaning, so those can be taken together.
+  const same = kind === 'again' ? list.filter((w) => w.reading.meaning === decided[w.id].meaning) : [];
+  if (same.length) {
+    all.hidden = false; all.textContent = `Accept the ${same.length} fuller reasons where the wording stands`;
+    all.onclick = () => confirm(`Accept all ${same.length} fuller reasons? No wording changes.`) && send(same.map((w) => ({ ...item(w, 'accept', w.reading.meaning, fuller(w), readIds(w)), reread: w.reading.meaning })));
+  }
   document.getElementById('list').replaceChildren(...list.slice(0, shown).map(card), list.length > shown ? el('button', { onclick: () => { shown += 25; draw(); } }, `Show more (${list.length - shown} left)`) : '', list.length ? '' : 'Nothing here.');
 }
-fetch('/words').then((r) => r.json()).then((d) => { words = d.words; decided = d.decided; draw(); }, () => { document.getElementById('list').textContent = 'Run word_meanings.py first: there are no proposals yet.'; });
+fetch('/words').then((r) => r.json()).then((d) => { words = d.words; entries = d.entries; versions = d.versions; decided = d.decided; kind = Object.keys(KINDS).find((k) => inKind(k).length) ?? kind; draw(); }, () => { document.getElementById('list').textContent = 'Run word_meanings.py first: there are no proposals yet.'; });
 </script></body></html>

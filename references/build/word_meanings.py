@@ -3,6 +3,7 @@ incomplete or worded as no translation words it.
 
     uv run python word_meanings.py            # write the proposals -> out/word-review.json
     uv run python word_meanings.py H2131      # print the evidence for one word
+    uv run python word_meanings.py --readings # put ../word-readings.toml beside the proposals, without the audit
     uv run python word_review.py              # judge them in the browser -> ../word-meanings.toml
 
 Nothing here changes the site. export_popups.py applies what the author has accepted in word-meanings.toml, and a
@@ -20,11 +21,16 @@ The witnesses, and what each is worth:
                           words of one root part company.
 - likeness of meaning     a local embedding model, to tell a synonym from another word. It ranks and it supports; it
                           never carries a proposal alone. Without the model the audit runs on the rest and says so.
+
+A word used three or four times leaves too little to count, and an interlinear can tie a phrase's wording to the wrong
+word of it. For those, word-readings.toml holds a meaning reasoned from every use in its verse, with what is inferred
+said apart. It is shown beside the proposal for the author to take or leave.
 """
 import argparse
 import json
 import re
 import sqlite3
+import tomllib
 import urllib.error
 import urllib.request
 from array import array
@@ -36,6 +42,7 @@ import export_popups as popups
 import query
 
 OUT = Path(__file__).parent / "out" / "word-review.json"
+READINGS = Path(__file__).parent.parent / "word-readings.toml"
 CACHE = Path(__file__).parent / "out" / "word-embeddings.db"
 
 MODEL = "text-embedding-embeddinggemma-300m-qat"
@@ -449,10 +456,22 @@ def texts_of(number: int, w: Witnesses) -> set[str]:
     return out
 
 
+def with_readings(words: list[dict]) -> list[dict]:
+    read = tomllib.loads(READINGS.read_text(encoding="utf-8"))
+    return [{k: v for k, v in w.items() if k != "reading"} | ({"reading": read[w["id"]]} if w["id"] in read else {}) for w in words]
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("word", nargs="?", help="one Strong's number, to print its evidence")
+    parser.add_argument("--readings", action="store_true", help="only refresh the readings in out/word-review.json")
     args = parser.parse_args()
+    if args.readings:
+        data = json.loads(OUT.read_text(encoding="utf-8"))
+        data["words"] = with_readings(data["words"])
+        OUT.write_text(json.dumps(data, ensure_ascii=False, indent=0), encoding="utf-8")
+        print(f"{sum('reading' in w for w in data['words'])} words have a reading beside the proposal")
+        return
     w, like = Witnesses(query.connect()), Likeness()
     numbers = [n for n in sorted(w.now) if len(w.uses.get(n, ())) >= LEAST_USES and w.now[n]["p"] != "name"]
     like.learn(set().union(*(texts_of(n, w) for n in numbers)))
@@ -466,7 +485,7 @@ def main() -> None:
     order = {"wrong": 0, "incomplete": 1, "check": 2, "wording": 3, "corrected": 4}
     found.sort(key=lambda j: (order[j["kind"]], -j["uses"]))
     OUT.write_text(json.dumps({"checked": len(numbers), "likeness": like.available, "close": round(close, 3),
-                               "words": found}, ensure_ascii=False, indent=0), encoding="utf-8")
+                               "words": with_readings(found)}, ensure_ascii=False, indent=0), encoding="utf-8")
     print(f"{len(numbers)} words checked, {len(open_)} to judge {dict(Counter(j['kind'] for j in open_))}, "
           f"{len(found) - len(open_)} already decided; same meaning from {close:.2f}"
           + ("" if like.available else "; the embedding model did not answer, so synonyms are not told apart"))

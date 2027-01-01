@@ -143,7 +143,17 @@ short. `AGENTS.md` keeps the rules that break things if forgotten.
   entries worth judging and proposes a meaning for each; `word_review.py` records the author's choice. Several
   Hebrew words can share one Strong's number, so a proposal names each common one, by its use in the text. The
   embedding model tells a synonym from a different meaning; it decides nothing without a translation or a
-  lexicon beside it. A decision comes up again only if the entry it was made on changes. Hebrew only so far.
+  lexicon beside it. A decision comes up again only if the entry it was made on changes. The counted proposals cover Hebrew only.
+  Beside each proposal the page can show a reading from context (`references/word-readings.toml`; its `ids` say
+  which of the words sharing the number it covers). The weightiest Hebrew and Greek words have a fuller entry in
+  `references/word-entries.toml`, with senses, setting and the word in the other Testament's language;
+  `word_entries.py` checks every verse and quotation in them. Both go to the same file of decisions. `word_versions.py` learns which English word each
+  of 21 versions has for each Hebrew word, and the review page marks the readings that most of them bear out; it writes only to `out/`,
+  because the modern versions stay on this computer.
+- **The sense a verse has** is in `references/word-senses.toml` for the words written up in full and accepted (*ruach*, *nephesh*
+  and *chesed* so far). `word_senses.py` takes the verses from the UBS dictionary and the BSB's English, and from the verses read one
+  by one where those differ. `export_popups.py` writes the senses onto the card (`s`) and each use's senses into its chapter's
+  file (`u`), a list for each use in the verse: two numbers mean either is possible, and a use left out shows the whole meaning.
 - **The master dictionary** is two tables of `bible-text.db`, written by `master_dictionary.py`. `entries` has a row
   for each dictionary word with our meaning, who it is taken from, the author's reason and its root (BDB's families,
   or Strong's derivation in Greek); the sources stay as they are in their own tables. `imagery` has the sounds,

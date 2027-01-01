@@ -135,8 +135,8 @@ def rows(conn) -> list[tuple]:
         root = (f"G{int(source[word_id])}", parent["g"]) if parent and card["p"] != "name" else (None, None)
         uses, septuagint = counts["macula-greek-sblgnt"][word_id], counts["lxx-lemmas"][word_id]
         if uses or septuagint:
-            out.append((word_id, word_id, card["l"], card["t"], card["lang"], card["p"], card["g"], "step", None,
-                        *root, uses, septuagint))
+            out.append((word_id, word_id, card["l"], card["t"], card["lang"], card["p"], card["g"],
+                        *(("author", decided[word_id]["reason"]) if word_id in decided else ("step", None)), *root, uses, septuagint))
     return out
 
 

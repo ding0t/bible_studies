@@ -1,0 +1,301 @@
+# What a Hebrew word of the Bible means today, where its meaning has moved. The lines were drafted by Claude on 2027-01-01
+# for the author to judge in references/build/word_review.py (/modern), which writes `decision` here; one without a
+# `decision` is not judged yet. `wiktionary` is that dictionary's wording for today's sense (CC BY-SA 4.0, by way of
+# kaikki.org). A modern sense is never evidence for what a verse means.
+
+[H249]
+word = "אֶזְרָח"
+sound = "ez.rach"
+uses = 17
+verse = "Exod 12:49"
+today = "a citizen"
+line = "In the Bible it is someone born in the land. One law applies “to both the native and the foreigner” (Exodus 12:49)."
+wiktionary = "a citizen"
+
+[H688]
+word = "אֶקְדָּח"
+sound = "eq.dach"
+uses = 1
+verse = "Isa 54:12"
+today = "a pistol"
+line = "In the Bible it is a precious stone, in God’s promise of “gates of sparkling jewels” (Isaiah 54:12). It is used only there."
+wiktionary = "a handgun, pistol, revolver"
+
+[H727]
+word = "אֲרוֹן"
+sound = "a.ron"
+uses = 202
+verse = "Exod 25:10"
+today = "a cupboard or wardrobe"
+line = "In the Bible it is a chest, above all the “ark of acacia wood” (Exodus 25:10), and once the coffin of Joseph (Genesis 50:26)."
+wiktionary = "cupboard, closet, cabinet, or similar piece of furniture"
+
+[H825]
+word = "אַשָּׁף"
+sound = "ash.shaph"
+uses = 2
+verse = "Dan 1:20"
+today = "a software wizard, the kind that takes you through a set-up"
+line = "In the Bible it is a man who works spells in Babylon. Daniel and his friends are “ten times better than all the magicians and enchanters” (Daniel 1:20)."
+wiktionary = "a computer program or script used to simplify complex operations, often for an inexperienced user"
+
+[H1116]
+word = "בָּמָה"
+sound = "ba.mah"
+uses = 102
+verse = "1Kgs 3:2"
+today = "a stage for performers"
+line = "In the Bible it is a high place of worship: “The people, however, were still sacrificing on the high places” (1 Kings 3:2)."
+wiktionary = "stage (a platform; a surface, generally elevated, upon which show performances or other public events are given)"
+
+[H2830]
+word = "חַשְׁמַל"
+sound = "chash.mal"
+uses = 3
+verse = "Ezek 1:4"
+today = "electricity"
+line = "Ezekiel sees it at the centre of the fire, “a gleam like amber” (Ezekiel 1:4). The word stands only in his book."
+wiktionary = "electricity"
+
+[H2831]
+word = "חַשְׁמַן"
+sound = "chash.man"
+uses = 1
+verse = "Ps 68:31"
+today = "a cardinal of the Roman Catholic Church"
+line = "The Bible uses it once, and its meaning there is uncertain. The BSB has “Envoys will arrive from Egypt” (Psalm 68:31)."
+wiktionary = "cardinal"
+
+[H3591]
+word = "כִּידוֹן"
+sound = "ki.don"
+uses = 9
+verse = "1Sam 17:45"
+today = "the handlebar of a bicycle"
+line = "In the Bible it is a weapon. Goliath comes “with sword and spear and javelin” (1 Samuel 17:45)."
+wiktionary = "handlebar"
+
+[H3730]
+word = "כַּפְתּוֹר"
+sound = "kaph.tor"
+uses = 18
+verse = "Exod 25:31"
+today = "a button"
+line = "In the Bible it is a rounded ornament. The lampstand has them under its petals, and the BSB calls them “buds” (Exodus 25:31)."
+wiktionary = "button (a knob or disc that is passed through a loop or (buttonhole), serving as a fastener)"
+
+[H4170]
+word = "מוֹקֵשׁ"
+sound = "mo.qesh"
+uses = 27
+verse = "Amos 3:5"
+today = "a land mine"
+line = "In the Bible it is a snare for birds: “Does a bird land in a snare where no bait has been set?” (Amos 3:5)."
+wiktionary = "mine (a device intended to explode when stepped upon or touched, or when approached by a ship, vehicle, or person)"
+
+[H4350]
+word = "מְכוֹנָה"
+sound = "me.kho.nah"
+uses = 24
+verse = "1Kgs 7:27"
+today = "a machine"
+line = "In the Bible it is a base for something to stand on. Solomon has “ten movable stands of bronze” made for the temple (1 Kings 7:27)."
+wiktionary = "machine"
+
+[H4397]
+word = "מַלְאָךְ"
+sound = "ma.le.akh"
+uses = 213
+verse = "Gen 32:3"
+today = "an angel"
+line = "In the Bible it is anyone sent with a message, from heaven or from a man: “Jacob sent messengers ahead of him to his brother Esau” (Genesis 32:3)."
+wiktionary = "angel"
+
+[H4522]
+word = "מַס"
+sound = "mas"
+uses = 23
+verse = "Exod 1:11"
+today = "tax"
+line = "In the Bible it is labour that people are made to do. The Egyptians set taskmasters over Israel “to oppress them with forced labor” (Exodus 1:11)."
+wiktionary = "tax"
+
+[H4539]
+word = "מָסָךְ"
+sound = "ma.sakh"
+uses = 25
+verse = "Exod 26:36"
+today = "a screen, as on a phone or computer"
+line = "In the Bible it is the curtain that covers an entrance. The tabernacle has one of “blue, purple, and scarlet yarn” (Exodus 26:36)."
+wiktionary = "screen, display"
+
+[H4546]
+word = "מְסִלָּה"
+sound = "me.sil.lah"
+uses = 27
+verse = "Isa 40:3"
+today = "a railway track"
+line = "In the Bible it is a raised road: “make a straight highway for our God in the desert” (Isaiah 40:3)."
+wiktionary = "track, railway"
+
+[H4583]
+word = "מָעוֹן"
+sound = "ma.on"
+uses = 17
+verse = "Ps 90:1"
+today = "a day-care centre for children"
+line = "In the Bible it is a home: “Lord, You have been our dwelling place through all generations” (Psalm 90:1). Today’s Hebrew still has the older sense too."
+wiktionary = "day care center, crèche"
+
+[H4653]
+word = "מִפְלַגָּה"
+sound = "miph.lag.gah"
+uses = 1
+verse = "2Chr 35:12"
+today = "a political party"
+line = "The Bible uses it once, for “the divisions of the families of the people” at Josiah’s Passover (2 Chronicles 35:12)."
+wiktionary = "political party"
+
+[H4733]
+word = "מִקְלָט"
+sound = "miq.lat"
+uses = 20
+verse = "Num 35:11"
+today = "a bomb shelter"
+line = "In the Bible it is the refuge of the six “cities of refuge”, where someone who had killed unintentionally could flee (Numbers 35:11)."
+wiktionary = "A bomb shelter."
+
+[H4818]
+word = "מֶרְכָּבָה"
+sound = "mer.ka.vah"
+uses = 44
+verse = "Gen 41:43"
+today = "the name of an Israeli army tank"
+line = "In the Bible it is a chariot. Pharaoh has Joseph “ride in his second chariot” (Genesis 41:43)."
+wiktionary = "A Merkava; a battle tank developed and used by the IDF."
+
+[H4941]
+word = "מִשְׁפָּט"
+sound = "mish.pat"
+uses = 422
+verse = "Ps 89:14"
+today = "a sentence, in grammar; also a trial in court"
+line = "In the Bible it is judgement and justice: “Righteousness and justice are the foundation of Your throne” (Psalm 89:14)."
+wiktionary = "sentence (a grammatically complete series of words consisting of a subject and predicate, even if one or the other is implied)"
+
+[H5550]
+word = "סֹלְלָה"
+sound = "so.le.lah"
+uses = 11
+verse = "Jer 32:24"
+today = "a battery"
+line = "In the Bible it is the ramp an army piles up to take a walled city: “See how the siege ramps are mounted against the city” (Jeremiah 32:24)."
+wiktionary = "battery (device used to power electric devices)"
+
+[H5566]
+word = "סֶ֫מֶל"
+sound = "se.mel"
+uses = 5
+verse = "Deut 4:16"
+today = "a symbol or emblem"
+line = "In the Bible it is a carved likeness for worship: “an idol for yourselves of any form or shape” (Deuteronomy 4:16)."
+wiktionary = "symbol"
+
+[H6264]
+word = "עָתִיד"
+sound = "a.tid"
+uses = 5
+verse = "Esth 3:14"
+today = "the future"
+line = "In the Bible it is ready or prepared. Haman’s decree tells the peoples to “be ready on that day” (Esther 3:14)."
+wiktionary = "future (the time ahead; those moments yet to be experienced)"
+
+[H6666]
+word = "צְדָקָה"
+sound = "tse.da.qah"
+uses = 157
+verse = "Gen 15:6"
+today = "charity, money given to the poor"
+line = "In the Bible it is righteousness. Abram believed the LORD, “and it was credited to him as righteousness” (Genesis 15:6)."
+wiktionary = "charity"
+
+[H7393]
+word = "רֶ֫כֶב"
+sound = "re.khev"
+uses = 119
+verse = "Exod 14:7"
+today = "a car or other vehicle"
+line = "In the Bible it is chariots. Pharaoh takes “600 of the best chariots” after Israel (Exodus 14:7)."
+wiktionary = "car"
+
+[H7568]
+word = "רֶ֫שֶׁת"
+sound = "re.shet"
+uses = 22
+verse = "Ps 9:15"
+today = "a network, as of computers"
+line = "In the Bible it is a hunter’s net: “their feet are caught in the net they have hidden” (Psalm 9:15)."
+wiktionary = "network (a computer network: multiple computers and other devices connected together to share information)"
+
+[H7965]
+word = "שָׁלוֹם"
+sound = "sha.lom"
+uses = 237
+verse = "2Kgs 4:26"
+today = "hello, and goodbye"
+line = "In the Bible it is peace and well-being, and already part of a greeting. Elisha’s “Are you all right?” is “Is it shalom with you?” (2 Kings 4:26)."
+wiktionary = "hello (conventional greeting)"
+
+[H8635]
+word = "תַּרְבּוּת"
+sound = "tar.but"
+uses = 1
+verse = "Num 32:14"
+today = "culture"
+line = "The Bible uses it once, and harshly. Moses calls the men of Reuben and Gad “a brood of sinners” (Numbers 32:14)."
+wiktionary = "culture, civilization"
+
+[H2502b]
+word = "חָלַץ"
+sound = "cha.lats"
+uses = 21
+verse = "Josh 6:7"
+today = "a pioneer, especially an early Jewish settler"
+line = "The form chaluts is a man armed for battle in the Bible. At Jericho “the armed troops” go ahead of the ark (Joshua 6:7)."
+wiktionary = "pioneer, halutz, chalutz"
+
+[H441b]
+word = "אַלּוּף"
+sound = "al.luph"
+uses = 60
+verse = "Gen 36:15"
+today = "a major general, or a champion in sport"
+line = "In the Bible it is the head of a clan: “These are the chiefs among the sons of Esau” (Genesis 36:15)."
+wiktionary = "major general"
+
+[H4541a]
+word = "מַסֵּכָה"
+sound = "mas.se.khah"
+uses = 26
+verse = "Exod 32:4"
+today = "a mask"
+line = "In the Bible it is an image of cast metal, as when Aaron makes “a molten calf” (Exodus 32:4)."
+wiktionary = "mask"
+
+[H5633a]
+word = "סֶ֫רֶן"
+sound = "se.ren"
+uses = 21
+verse = "Josh 13:3"
+today = "an army captain"
+line = "In the Bible it is the title of “the five Philistine rulers” (Joshua 13:3)."
+wiktionary = "(military) captain"
+
+[H7673a]
+word = "שָׁבַת"
+sound = "sha.vat"
+uses = 69
+verse = "Gen 2:2"
+today = "to go on strike"
+line = "In the Bible it is to stop. God finished His work, and “on that day He rested from all His work” (Genesis 2:2). Today’s Hebrew still has the older sense too."
+wiktionary = "to go on strike"

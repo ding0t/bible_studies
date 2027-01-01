@@ -369,11 +369,11 @@ def decisions() -> dict[str, dict]:
     return tomllib.loads(DECISIONS.read_text(encoding="utf-8")) if DECISIONS.exists() else {}
 
 
-def settle(hebrew: dict[int, dict]) -> None:
+def settle(cards: dict[int, dict], language: str = "H") -> None:
     """Put the accepted meanings on their entries, each with the reason a reader can open."""
     for word, settled in decisions().items():
-        if settled["decision"] == "accept":
-            hebrew[int(word[1:])].update({"g": settled["meaning"], "y": settled["reason"]})
+        if word[0] == language and settled["decision"] == "accept":
+            cards[int(word[1:])].update({"g": settled["meaning"], "y": settled["reason"]})
 
 
 def lexicons(conn) -> tuple[dict[int, dict], dict[int, dict], dict[str, Counter]]:
@@ -385,9 +385,18 @@ def lexicons(conn) -> tuple[dict[int, dict], dict[int, dict], dict[str, Counter]
         hebrew[number].update(fix)
     hebrew[GOD]["g"] = "God"
     settle(hebrew)
+    settle(greek, "G")
     for number in NOT_THE_GREEK_OF:
         greek[number].pop("e", None)
     return hebrew, greek, english
+
+
+def senses_of(conn) -> dict[str, list]:
+    """[name, where it is so] for each sense of the words written up in full."""
+    import word_senses     # it reads the decisions from here
+    short = {word: senses.card for word, senses in word_senses.load(conn).items()}
+    return {word: short.get(word) or [word_senses.named(sense) for sense in settled["senses"]]
+            for word, settled in decisions().items() if settled["decision"] == "accept" and settled.get("senses")}
 
 
 def words_of(conn) -> dict[str, list]:
@@ -446,7 +455,7 @@ def imagery_of(conn) -> dict[str, list]:
 
 def export_words(conn) -> int:
     hebrew, greek, _ = lexicons(conn)
-    several, marks = words_of(conn), imagery_of(conn)
+    several, marks, senses = words_of(conn), imagery_of(conn), senses_of(conn)
     heads = headwords(conn)
     root = {n: root_of(groups[0], heads) for n, groups in by_meaning(conn).items() if len(groups) == 1}
     ot, ot_glosses, ot_places = usage(conn, "macula-hebrew-wlc")
@@ -492,6 +501,8 @@ def export_words(conn) -> int:
                 entry["q"] = root[f"{prefix}{number}"]
             if f"{prefix}{number}" in marks:
                 entry["i"] = marks[f"{prefix}{number}"]
+            if f"{prefix}{number}" in senses:
+                entry["s"] = senses[f"{prefix}{number}"]
             shards[number // 100][str(number)] = entry
         for shard, data in shards.items():
             dump(OUT / "words" / f"{prefix}{shard:02d}.json", data)
@@ -705,6 +716,18 @@ def septuagint_quoted(conn, book: str, chapter: int, verse: int, words: list[lis
     return entries
 
 
+# The Berean Interlinear gives these two uses of one word each other's English: "from the four winds, O breath".
+MISPLACED = {"Ezek": {("7307", 37, 9): (2, 3)}}
+
+
+def swap_english(rows: list, number: str, i: int, j: int) -> None:
+    uses = [n for n, r in enumerate(rows) if r["strongs_id"] == number]
+    a, b = dict(rows[uses[i]]), dict(rows[uses[j]])
+    for field in ("english", "english_position"):
+        a[field], b[field] = b[field], a[field]
+    rows[uses[i]], rows[uses[j]] = a, b
+
+
 def export_originals(conn, grammar: dict, used: dict) -> int:
     """original/<Book>/<chapter>.json: each verse in the language it was written in, word by word,
     for the verse card's Hebrew, Greek and word-by-word views and for linking the BSB's English to
@@ -719,7 +742,10 @@ def export_originals(conn, grammar: dict, used: dict) -> int:
     Bible numbers differently is split into its Hebrew verses, each labelled with its number.
 
     Where a number covers unlike words, `h` says which of them (a card's `m`) this verse has, unless it is the
-    commonest: "" where the two tagged texts number the word differently, so nothing can be said."""
+    commonest: "" where the two tagged texts number the word differently, so nothing can be said. `u` says which of a
+    word's senses (a card's `s`, counted from 1) each of its uses in the verse has, where word_senses.py settles it."""
+    import word_senses     # it reads the decisions from here
+    senses = word_senses.load(conn)
     aramaic = {n for n, e in read_lexicon(next(LEXICONS.glob("TBESH*.txt")), "H").items()
                if e["lang"] == "Aramaic"}
     several = {n: rows[0][0] for n, rows in words_of(conn).items()}
@@ -740,6 +766,8 @@ def export_originals(conn, grammar: dict, used: dict) -> int:
                               "english, english_position FROM interlinear_words WHERE book=? "
                               "ORDER BY chapter, verse, word_position", (book,)):
             verses[(r["chapter"], r["verse"])].append(r)
+        for (number, c, v), (i, j) in MISPLACED.get(book, {}).items():
+            swap_english(verses[c, v], number, i, j)
         bsb = {(r["chapter"], r["verse"]): r["text"].strip() for r in conn.execute(
             "SELECT chapter, verse, text FROM verses WHERE work_id='berean-bsb' AND book=?", (book,))}
         for (c, v), rows in verses.items():
@@ -782,6 +810,10 @@ def export_originals(conn, grammar: dict, used: dict) -> int:
                     letters = set().union(*(standing[(book, *hv)][number] for hv in segments))
                     if not letters or not letters <= set(several[number]):
                         here[number] = "".join(sorted(letters))
+                for number in {w[1] for w in words if w[1] in senses}:
+                    found = [senses[number].at((book, c, v), i, w[3] or "") for i, w in enumerate(w for w in words if w[1] == number)]
+                    if any(found):
+                        chapters[c].setdefault("u", {}).setdefault(str(v), {})[number] = found
                 if here:
                     chapters[c].setdefault("h", {})[str(v)] = dict(sorted(here.items()))
             for i, span in enumerate(english_spans(bsb.get((c, v), ""), words,

@@ -163,10 +163,16 @@ uv run python export_witnesses.py  # scrolls and Targum for the Read page's Thro
 uv run python word_meanings.py      # weighs every Hebrew meaning on our cards against the translations, lexicons, UBS senses,
                                    # Septuagint, roots and (if LM Studio is running) an embedding model -> out/word-review.json
 uv run python word_meanings.py H2131  # the evidence for one word
-uv run python word_review.py       # judge its proposals at http://127.0.0.1:8770/ -> references/word-meanings.toml (committed);
+uv run python word_versions.py     # how 21 English versions take each word, for the review page; run it after word_meanings.py
+uv run python word_entries.py      # checks the fuller entries in references/word-entries.toml and puts them on the review page
+uv run python word_fields.py       # checks that every UBS field has a subject on the Dictionary page; export_dictionary.py writes them
+uv run python word_senses.py       # checks references/word-senses.toml: which accepted sense each verse of a word has
+uv run python word_review.py       # judge its proposals at http://127.0.0.1:8770/ -> references/word-meanings.toml (committed); --network for a phone;
                                    # then run the three below, which put the accepted ones before readers
 uv run python word_imagery.py      # finds sound, look, picture, wordplay and explained names for the author to judge at
                                    # http://127.0.0.1:8770/imagery -> references/word-imagery.toml (committed)
+uv run python modern_hebrew.py     # checks references/modern-hebrew.toml: what a few Bible words mean in Hebrew today, judged at
+                                   # http://127.0.0.1:8770/modern; none is on the site yet
 uv run python related_studies.py   # finds studies on the same passages with no link between them, to judge at
                                    # http://127.0.0.1:8770/related -> references/related-studies.toml (committed);
                                    # with --write it puts the accepted links into the studies

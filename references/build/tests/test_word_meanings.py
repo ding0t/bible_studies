@@ -1,9 +1,14 @@
 """The audit of the dictionary's meanings: it finds another word's meaning, and what the author settles is kept."""
+import json
 import re
+import threading
+import tomllib
+import urllib.request
 
 import export_popups as popups
 import pytest
 import query
+import versification
 import word_meanings
 import word_review
 
@@ -68,3 +73,60 @@ def test_a_kept_entry_is_not_changed(tmp_path, monkeypatch):
     lexicon = {1: {"g": "father"}}
     popups.settle(lexicon)
     assert lexicon == {1: {"g": "father"}}
+
+
+def test_a_fuller_reason_leaves_each_meaning_with_its_word(tmp_path, monkeypatch):
+    monkeypatch.setattr(popups, "DECISIONS", tmp_path / "word-meanings.toml")
+    server = word_review.ThreadingHTTPServer(("127.0.0.1", 0), word_review.Handler)
+    monkeypatch.setattr(word_review, "PORT", server.server_port)
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+
+    def accept(meaning, ids):
+        url = f"http://127.0.0.1:{server.server_port}"
+        item = {"id": "H6452", "hebrew": "פָּסַח", "decision": "accept", "meaning": meaning, "reason": "", "was": "to pass", "ids": ids}
+        with urllib.request.urlopen(urllib.request.Request(url, json.dumps([item]).encode(), {"Origin": url})) as reply:
+            return json.loads(reply.read())["H6452"]["words"]
+    try:
+        settled = accept("to pass over; to limp", ["H6452a", "H6452b"])
+        # The two are used equally often, so a rebuild may list them the other way round.
+        assert accept("to pass over; to limp", ["H6452b", "H6452a"]) == settled
+        assert accept("to limp; to pass over", ["H6452b", "H6452a"]) == {"H6452b": "to limp", "H6452a": "to pass over"}
+        # The same wording can reach a word it left out before.
+        assert accept("to limp", ["H6452a"]) == {"H6452a": "to limp"}
+        assert accept("to limp", [["H6452a", "H6452b"]]) == {"H6452a": "to limp", "H6452b": "to limp"}
+    finally:
+        server.shutdown()
+        server.server_close()
+
+
+def test_a_reading_has_a_part_for_each_word_of_its_number(judged):
+    # A decision gives each part to a word by its place, so a part too many or too few names the wrong one.
+    for word, reading in tomllib.loads(word_meanings.READINGS.read_text(encoding="utf-8")).items():
+        found = judged(int(word[1:]))
+        parts = reading.get("ids", [[i] for i in found["ids"]])
+        assert len(reading["meaning"].split(";")) == len(parts), word
+        if "ids" in reading:
+            # A reading may add a part for a word the proposal leaves out, and never joins two that it keeps apart.
+            assert [kept for part in parts if (kept := [i for i in part if i in found["ids"]])] == [[i] for i in found["ids"]], word
+            named = [i for part in reading["ids"] for i in part]
+            assert len(set(named)) == len(named) and set(named) <= {w["id"] for w in found["words"]}, word
+
+
+def test_a_reading_accounts_for_every_use_or_says_how_many_it_read():
+    conn = query.connect()
+    english = versification.hebrew_in_english(conn)
+    for word, reading in tomllib.loads(word_meanings.READINGS.read_text(encoding="utf-8")).items():
+        uses = {tuple(r) for r in conn.execute(
+            "SELECT book, chapter, verse FROM word_ids WHERE work_id='macula-hebrew-wlc' AND (word_id=? OR word_id GLOB ?)",
+            (word, f"{word}[a-z]"))}
+        # The BSB's tagging has a use or two the other text files under a variant spelling (Hos 6:10).
+        printed = {"{} {}:{}".format(*r) for r in conn.execute(
+            "SELECT book, chapter, verse FROM interlinear_words WHERE work_id='berean-wlc' AND strongs_id=?", (word[1:],))}
+        every, read = {"{} {}:{}".format(*english.get(use, use)) for use in uses} | printed, set(reading["verses"])
+        # A word too common to read whole says how much was read, so the author is not told every use was.
+        if "sampled" in reading:
+            assert read < every and reading["sampled"] == f"{len(read)} of {len(every)} verses", word
+        else:
+            assert read == every, word
+        for kin in reading["kin"]:
+            assert conn.execute("SELECT 1 FROM dictionary WHERE word_id=?", (kin,)).fetchone(), (word, kin)

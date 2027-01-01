@@ -1,6 +1,6 @@
 # Meanings the author has settled for the pop-up dictionary, each with its reason. Written by
 # references/build/word_review.py; the evidence comes from word_meanings.py. `words` says which of the
-# words sharing a number each meaning belongs to. `was` is the entry the decision was made
+# words sharing a number each meaning belongs to. `senses` are a fuller entry's (word_entries.py). `was` is the entry the decision was made
 # on: if that entry changes, the word is put up again. `keep` leaves the entry as it was.
 
 [H18]
@@ -164,6 +164,17 @@ meaning = "chief; friend"
 was = "chief"
 reason = "More than one Hebrew word shares this spelling and number. Of 69 uses it is “chief” in 60 and “friend” in 9. The BSB translates the first “chief” (18), “clan” (2), “leader” (1). The UBS dictionary puts the first under this meaning in 20 of the 20 verses it lists. The Septuagint's Greek for the first means “ruler” (52), “military officer” (2)."
 date = "2026-12-31"
+
+[H530]
+words = { H530 = "faithfulness, steadiness, trustworthiness" }
+word = "אֱמוּנָה"
+decision = "accept"
+meaning = "faithfulness, steadiness, trustworthiness"
+was = "faithfulness"
+reason = "Firmness that can be leaned on, in God or in a person.\nIts first use in the Bible is a picture of it: a man's tired hands, kept from falling by friends on each side (Exodus 17:12). It comes from the same root as Amen, and as the word for what Abram did when he “believed the LORD” (Genesis 15:6). It is often paired with loving devotion, and Lamentations speaks of it in the ruins of Jerusalem.\nThe Septuagint has πίστις (pistis), “faith”, about as often as ἀλήθεια (alētheia), “truth”. Paul quotes Habakkuk 2:4 with pistis, “The righteous will live by faith” (Romans 1:17 and Galatians 3:11), and Hebrews 10:38 quotes it for people under pressure to turn back."
+date = "2027-01-01"
+senses = ["God's faithfulness: “great is Your faithfulness!” (Lamentations 3:23). It reaches to the clouds (Psalm 36:5), and He will not betray it even when David's sons sin (Psalm 89:33).", "Honest dealing: the men who paid the temple's workmen needed no accounts kept (2 Kings 12:15), and God delights in people like that (Proverbs 12:22).", "Truth that can be relied on: in Jeremiah's day it “has disappeared from their lips” (Jeremiah 7:28).", "A post of trust: the temple gatekeepers held one (1 Chronicles 9:22).", "Steadiness: Moses' hands are held up and stay steady until sunset (Exodus 17:12).", "How the righteous live: “the righteous will live by faith” (Habakkuk 2:4)."]
+entry = "e64c5e268ca9"
 
 [H552]
 words = { H552 = "indeed" }
@@ -354,6 +365,17 @@ was = "to enquire"
 reason = "The BSB translates it “look” (2), “seek guidance” (1), “seek them out” (1). The UBS dictionary puts it under this meaning in 4 of the 7 verses it lists. The Septuagint's Greek for it means “visit care” (3). The BSB says “to enquire”, the lexicon's wording, in fewer than 1 use in 20."
 date = "2026-12-31"
 
+[H1285]
+words = { H1285 = "covenant, treaty" }
+word = "בְּרִית"
+decision = "accept"
+meaning = "covenant, treaty"
+was = "covenant"
+reason = "A solemn agreement that binds two sides to each other, often sealed by an oath, a sign or a sacrifice.\nHebrew says that a covenant is “cut”. Animals were divided, and those who made the promise walked between the pieces (Jeremiah 34:18). When God makes His covenant with Abram, only a smoking firepot and a flaming torch pass through (Genesis 15:17), and Abram is in a deep sleep (Genesis 15:12). God takes the promise on Himself. Israel breaks the covenant, and He says, “I will never break My covenant with you” (Judges 2:1). He also speaks of His covenant with the day and the night, as sure as the fixed order of heaven and earth (Jeremiah 33:25).\nThe Septuagint has διαθήκη (diathēkē), which can also mean a will (Hebrews 9:16). At the last supper Jesus says, “This cup is the new covenant in My blood” (Luke 22:20). His words join Jeremiah's promise to the blood at Sinai (Exodus 24:8)."
+date = "2027-01-01"
+senses = ["God's covenant with people: with Noah and every living creature (Genesis 9:12), with Abraham and his descendants (Genesis 17:7), with Israel at Sinai (Exodus 24:8) and with David's house (2 Samuel 23:5).", "The new covenant: God promises one unlike the covenant Israel broke (Jeremiah 31:31 and Jeremiah 31:32).", "A treaty: Abraham makes one with Abimelech (Genesis 21:27), and Solomon with Hiram (1 Kings 5:12).", "A personal bond: Jonathan makes one with David “because he loved him as himself” (1 Samuel 18:3), and a wife is “your wife by covenant” (Malachi 2:14)."]
+entry = "6a88461b18d0"
+
 [H1295]
 words = { H1295 = "pool" }
 word = "בְּרֵכָה"
@@ -425,6 +447,15 @@ meaning = "exile"
 was = "captivity"
 reason = "The BSB translates it “exile” (34), “captives in all” (1), “taken captive” (1). The UBS dictionary puts it under this meaning in 41 of the 41 verses it lists. The Septuagint's Greek for it means “captivity” (12), “deportation” (3). It shares a root with גָּלוּת, “exile”. The BSB says “captivity”, the lexicon's wording, in fewer than 1 use in 20."
 date = "2026-12-31"
+
+[H1481]
+words = { H1481a = "to live as a stranger, stay for a time", H1481c = "to dread, stand in awe of", H1481b = "to stir up strife, attack" }
+word = "גּוּר"
+decision = "accept"
+meaning = "to live as a stranger, stay for a time; to dread, stand in awe of; to stir up strife, attack"
+was = "to sojourn"
+reason = "The first gives גֵּר (ger), “foreigner”. Abraham does it in Genesis 20:1, Jacob's family in Genesis 47:4, and Israel in Isaiah 52:4. The law protects those who do in Leviticus 19:33. The second is fear: of Israel in Numbers 22:3, of David in 1 Samuel 18:15, and of a false prophet in Deuteronomy 18:22. Before God it is awe, in Psalm 22:23 and Psalm 33:8. The third is hostility, in Psalm 56:6, Psalm 59:3, Psalm 140:2 and Isaiah 54:15. To live this way is to depend on the goodwill of others, as Jacob's sons do when they ask Pharaoh for pasture. So Leviticus adds a reason from memory, “for you were foreigners in the land of Egypt” (Leviticus 19:34). Moab dreads Israel for its numbers, and Saul dreads David for his success."
+date = "2027-01-01"
 
 [H1496]
 words = { H1496 = "dressed stone" }
@@ -552,6 +583,15 @@ was = "brimstone"
 reason = "The BSB translates it “sulfur” (5), “burning sulfur” (2). The UBS dictionary puts it under this meaning in 7 of the 7 verses it lists. The Septuagint's Greek for it means “sulfur” (7). The BSB says “brimstone”, the lexicon's wording, in fewer than 1 use in 20."
 date = "2026-12-31"
 
+[H1633]
+words = { H1633b = "to break or gnaw bones", H1633a = "to leave over" }
+word = "גָּרַם"
+decision = "accept"
+meaning = "to break or gnaw bones; to leave over"
+was = "to reserve"
+reason = "It comes from גֶּרֶם (gerem), “bone”. God breaks the bones of hostile nations in Numbers 24:8, and Ezekiel 23:34 pictures the cup itself crunched. In Zephaniah 3:3 the judges are evening wolves “leaving nothing for the morning”: the picture may be of wolves with no bone left to gnaw. The Septuagint there has “left over”. The animals carry the meaning. In Numbers 24:9 the one who crushes bones lies down like a lion. In Zephaniah the princes are lions and the judges wolves, who finish everything overnight, while the LORD gives justice “morning by morning” (Zephaniah 3:5)."
+date = "2026-12-31"
+
 [H1639]
 words = { H1639 = "to diminish" }
 word = "גָּרַע"
@@ -650,6 +690,15 @@ meaning = "to crush"
 was = "to break up"
 reason = "The BSB translates it “crush” (5), “shatter” (5). The UBS dictionary puts it under this meaning in 8 of the 9 verses it lists. The BSB says “to break up”, the lexicon's wording, in fewer than 1 use in 20."
 date = "2026-12-31"
+
+[H1902]
+words = { H1902 = "a low sound: murmuring, musing, soft music" }
+word = "הִגָּיוֹן"
+decision = "accept"
+meaning = "a low sound: murmuring, musing, soft music"
+was = "meditation"
+reason = "It comes from הָגָה (hagah), used of a lion's growl in Isaiah 31:4 and a dove's moan in Isaiah 38:14. It is enemies muttering in Lamentations 3:62, the heart's musing in Psalm 19:14 and the sound of the lyre in Psalm 92:3. In Psalm 9:16 it stands beside Selah as a note for the musicians. What stands beside it shows how loud it is. In Psalm 19:14 it is the heart's counterpart to “the words of my mouth”. In Lamentations it comes from the lips of enemies who go on to mock in song (Lamentations 3:63). In Psalm 92 it is what the strings do."
+date = "2027-01-01"
 
 [H1922]
 words = { H1922 = "to glorify" }
@@ -921,6 +970,15 @@ was = "alive"
 reason = "More than one Hebrew word shares this spelling and number. Of 499 uses it is “alive” in 243 and “beast” in 106. The BSB translates the first “live” (78), “living” (53), “alive” (34). The UBS dictionary puts the first under this meaning in 199 of the 220 verses it lists. The Septuagint's Greek for the first means “live” (186), “life” (13)."
 date = "2026-12-31"
 
+[H2470]
+words = { H2470a = "to be weak, ill, wounded", H2470b = "to seek someone's favour" }
+word = "חָלָה"
+decision = "accept"
+meaning = "to be weak, ill, wounded; to seek someone's favour"
+was = "be weak"
+reason = "The first is lost strength: Hezekiah's illness in 2 Kings 20:1 and Isaiah 39:1, Ahab's wound in 1 Kings 22:34, and Samson, who would be “as weak as any other man”, in Judges 16:7. The second always has the word “face” with it, to soften someone's face: Exodus 32:11, 1 Samuel 13:12, 1 Kings 13:6, 2 Kings 13:4, 2 Chronicles 33:12, Jeremiah 26:19 and Daniel 9:13. People seek God's favour here when they are in trouble, often by their own fault, and often He answers. Manasseh, the worst of kings, does it in his distress and is heard. Moses does it for Israel after the golden calf. Daniel says Israel's failure was that they had not done it."
+date = "2027-01-01"
+
 [H2471]
 words = { H2471 = "cake" }
 word = "חַלָּה"
@@ -1038,6 +1096,17 @@ was = "profane"
 reason = "The BSB translates it “godless” (10), “ungodly” (1), “godless man” (1). The UBS dictionary puts it under this meaning in 13 of the 13 verses it lists. The Septuagint's Greek for it means “ungodly” (4), “lawless” (2). The BSB says “profane”, the lexicon's wording, in fewer than 1 use in 20."
 date = "2026-12-31"
 
+[H2617]
+words = { H2617a = "loving devotion, loyal kindness", H2617 = "loving devotion, loyal kindness", H2617b = "disgrace" }
+word = "חֶ֫סֶד"
+decision = "accept"
+meaning = "loving devotion, loyal kindness; disgrace"
+was = "kindness"
+reason = "Love that keeps faith with someone, and shows it by what it does for them.\nIt keeps company with faithfulness (Psalm 36:5) and with covenant (Deuteronomy 7:9). In several of its stories the one who shows it could have walked away. David is king when he shows it to Jonathan's lame son, for Jonathan's sake (2 Samuel 9:7).\nThe Septuagint usually has ἔλεος (eleos), “mercy”. Jesus quotes Hosea 6:6 with that word, “I desire mercy, not sacrifice” (Matthew 9:13), so this is the Hebrew behind His saying."
+date = "2027-01-01"
+senses = ["God's love for His people: He is “abounding in loving devotion” (Exodus 34:6). All 26 verses of Psalm 136 say that it “endures forever” (Psalm 136:1), and He promises David that it will never be taken from his son (2 Samuel 7:15).", "Loyalty between people: Rahab asks for it in return for hers (Joshua 2:12). Jonathan asks David for it, for himself and his family (1 Samuel 20:15), and Ruth has shown it to the living and the dead (Ruth 1:8).", "Devotion that God looks for: Israel's is “like a morning mist” and soon gone (Hosea 6:4), and He wants it more than sacrifice (Hosea 6:6).", "Favour from someone with power: Esther finds it with the king (Esther 2:17).", "Disgrace: this is a separate word with the same letters (Leviticus 20:17 and Proverbs 14:34)."]
+entry = "62df052ad99a"
+
 [H2651]
 words = { H2651 = "hand" }
 word = "חֹ֫פֶן"
@@ -1135,6 +1204,15 @@ decision = "accept"
 meaning = "to remain silent; to plow"
 was = "to plow/plot"
 reason = "More than one Hebrew word shares this spelling and number. Of 72 uses it is “to remain silent” in 47 and “to plow” in 25. The BSB translates the first “silent” (9), “remain silent” (6), “say nothing” (6). The UBS dictionary puts the first under this meaning in 42 of the 43 verses it lists. The Septuagint's Greek for the first means “quiet give up” (1), “quiet” (1). The first shares a root with חֶ֫רֶשׁ, “silently”."
+date = "2026-12-31"
+
+[H2791]
+words = { H2791b = "secret arts, sorcery", H2791a = "in secret, silently" }
+word = "חֶ֫רֶשׁ"
+decision = "accept"
+meaning = "secret arts, sorcery; in secret, silently"
+was = "silently"
+reason = "Both senses fit something done quietly, out of sight. In Joshua 2:1 the spies are sent “secretly”, from the root “to be silent”. In Isaiah 3:3 the man skilled in it stands beside the enchanter, whose own word, לַחַשׁ (lachash), means a whispered charm. Aramaic uses the same letters for magic. The Septuagint reads Isaiah 3:3 as a “wise master-builder”, from the like-sounding word for a craftsman, and the Valley of the Craftsmen in Nehemiah 11:35 is that word. The setting of each use supplies the secrecy. Joshua tells nobody, though the king of Jericho soon hears (Joshua 2:2). Isaiah lists the people a nation leans on, and the soothsayer (Isaiah 3:2) and the enchanter stand on either side of this one, which favours magic over a trade."
 date = "2026-12-31"
 
 [H2796]
@@ -1263,6 +1341,15 @@ was = "together"
 reason = "More than one Hebrew word shares this spelling and number. Of 140 uses it is “together” in 97. The BSB translates it “together” (59), “all” (4), “alike” (3). The UBS dictionary puts it under this meaning in 96 of the 96 verses it lists. The Septuagint's Greek for it means “together” (34), “united” (5)."
 date = "2026-12-31"
 
+[H3205]
+words = { H3205 = "to give birth, bear, father a child" }
+word = "יָלַד"
+decision = "accept"
+meaning = "to give birth, bear, father a child"
+was = "to beget"
+reason = "It is said of mothers and fathers alike. Sarah bears a son in Genesis 24:36, and long family lists have men fathering sons, as in Genesis 5:10 and Genesis 11:18. In Exodus 1:19 the midwives are named from it. In Micah 4:10 it is a woman in labour. It carries the whole story of the promise, from the lists in Genesis to “For unto us a child is born” (Isaiah 9:6). The pain in it is used for a nation's distress, and Micah's Zion in labour is to be rescued. In Psalm 2:7 the LORD says to His Son, “today I have become Your Father”."
+date = "2027-01-01"
+
 [H3207]
 words = { H3207 = "girl" }
 word = "יַלְדָּה"
@@ -1334,6 +1421,17 @@ meaning = "extraordinary"
 was = "preeminent"
 reason = "The BSB translates it “extraordinary” (3), “extremely” (2), “surpassing” (1). The UBS dictionary puts it under this meaning in 8 of the 8 verses it lists. The BSB says “preeminent”, the lexicon's wording, in fewer than 1 use in 20."
 date = "2026-12-31"
+
+[H3519]
+words = { H3519 = "glory, honour, splendour" }
+word = "כָּבוֹד"
+decision = "accept"
+meaning = "glory, honour, splendour"
+was = "glory"
+reason = "The weight of someone's worth, seen or given its due.\nThe root is to be heavy. The story of the ark seems to play on it: when the ark is captured old Eli falls, being “heavy” (1 Samuel 4:18), and a child is named Ichabod, for “The glory has departed from Israel” (1 Samuel 4:21). Moses asks, “Please show me Your glory” (Exodus 33:18), and God answers with His goodness and His name (Exodus 33:19). The seraphim say that the whole earth is full of it (Isaiah 6:3).\nThe Septuagint has δόξα (doxa), which in older Greek meant an opinion; this Hebrew word gave it the sense of God's splendour. John says of Jesus, “We have seen His glory” (John 1:14). Paul speaks of “an eternal weight of glory” (2 Corinthians 4:17), and the Hebrew root can be heard behind it."
+date = "2027-01-01"
+senses = ["God's presence made visible: it fills the tabernacle (Exodus 40:34) and the temple, and the priests cannot stand (1 Kings 8:11). Ezekiel sees it leave (Ezekiel 10:18).", "The honour due to God: “Ascribe to the LORD the glory due His name” (Psalm 29:2). He will not give it to another (Isaiah 42:8).", "The honour of people: God crowned man “with glory and honor” (Psalm 8:5), and a father is owed it by his son (Malachi 1:6).", "Wealth: Jacob is said to have built his from Laban's flocks (Genesis 31:1).", "Splendour of a place: Lebanon's forests have it (Isaiah 35:2).", "One's inmost self: “Awake, my glory!” (Psalm 57:8)."]
+entry = "2cacd3620d1d"
 
 [H3526]
 words = { H3526 = "to wash" }
@@ -1434,6 +1532,17 @@ was = "to bend"
 reason = "The BSB translates it “bow” (2), “despondent” (1), “bow down” (1). The UBS dictionary puts it under this meaning in 5 of the 5 verses it lists. The BSB says “to bend”, the lexicon's wording, in fewer than 1 use in 20."
 date = "2026-12-31"
 
+[H3722]
+words = { H3722a = "to atone, make atonement", H3722b = "to coat with pitch" }
+word = "כִּפֶּר"
+decision = "accept"
+meaning = "to atone, make atonement; to coat with pitch"
+was = "to atone"
+reason = "To deal with guilt or uncleanness, so that what stood between a person and God is taken away.\nWhat follows it is most often forgiveness or being clean. The offering is brought to God, and it is also His gift: “I have given it to you to make atonement for your souls” (Leviticus 17:11). The same family gives kopher, a ransom, and kapporet, the mercy seat over the ark, where the blood was sprinkled (Leviticus 16:14).\nThe Septuagint's usual word is ἐξιλάσκομαι (exilaskomai). The New Testament uses its relatives of Jesus: He makes atonement for the sins of the people (Hebrews 2:17), He is “the atoning sacrifice for our sins” (1 John 2:2), and Romans 3:25 uses the Septuagint's word for the mercy seat."
+date = "2027-01-01"
+senses = ["A priest atones with blood: “and they will be forgiven” (Leviticus 4:20). On the Day of Atonement it is done for the whole people, “to cleanse you” (Leviticus 16:30).", "God Himself atones: “You atone for our transgressions” (Psalm 65:3). He promises it to a city that has been unfaithful to Him (Ezekiel 16:63).", "A place or thing is made clean: the altar is one (Ezekiel 43:20).", "Anger is calmed: Jacob hopes to do it to Esau with a gift (Genesis 32:20), and a wise man does it to an angry king (Proverbs 16:14).", "An agreement is cancelled, or a disaster is bought off (Isaiah 28:18 and Isaiah 47:11).", "To coat with pitch: this is used once, of the ark (Genesis 6:14), and is probably a separate word."]
+entry = "96858987647b"
+
 [H3724]
 words = { H3724a = "ransom", H3724c = "henna" }
 word = "כֹּפֶר"
@@ -1469,6 +1578,17 @@ meaning = "pressed"
 was = "beaten"
 reason = "The BSB translates it “pressed” (2), “pressed olive” (2). The UBS dictionary puts it under this meaning in 5 of the 5 verses it lists. The BSB says “beaten”, the lexicon's wording, in fewer than 1 use in 20."
 date = "2026-12-31"
+
+[H3800]
+words = { H3800 = "choice gold, as from Ophir" }
+word = "כֶּ֫תֶם"
+decision = "accept"
+meaning = "choice gold, as from Ophir"
+was = "gold"
+reason = "A poet's word for gold that is prized, often for the place it came from.\nIt usually needs another word to say what kind of gold it is: gold of Ophir, “pure” (Job 28:19) or “good” (Lamentations 4:1). It stands alone in only two of its nine verses, Job 31:24 and Proverbs 25:12. The everyday word for gold, זָהָב (zahav), comes first in those two and in Lamentations 4:1, and this one follows as the richer name. Another word, פַּז (paz), has purity in its own meaning. Job says that trusting in it would be denying God (Job 31:28).\nThe Septuagint has no settled word for it. Four of the nine times it says only χρυσίον (chrysion), “gold”, as in Job 28:16. In Lamentations 4:1 it has “silver”, and in Job 31:24 and Proverbs 25:12 a precious stone. So the difference is lost in Greek."
+date = "2027-01-01"
+senses = ["Gold from a famous source: three times it is the gold of Ophir (Job 28:16, Psalm 45:9 and Isaiah 13:12), and in Daniel it is “fine gold from Uphaz” (Daniel 10:5).", "Gold that is worn: the queen is adorned with it (Psalm 45:9), and a wise rebuke is like “an ornament of fine gold” (Proverbs 25:12).", "Gold as security: Job has never called it that (Job 31:24), and it cannot buy wisdom (Job 28:19).", "A picture of something splendid: the head of the beloved (Song of Solomon 5:11), and the ruined glory of Zion, “the pure gold has become dull” (Lamentations 4:1)."]
+entry = "dce91a1ceee2"
 
 [H3835]
 words = { H3835a = "to whiten", H3835b = "to make brick" }
@@ -1821,6 +1941,15 @@ was = "step"
 reason = "More than one Hebrew word shares this spelling and number. Of 48 uses it is “step” in 45. The BSB translates it “step” (19), “ascent” (15), “stairway” (2). The UBS dictionary puts it under this meaning in 19 of the 36 verses it lists. The Septuagint's Greek for it means “stairs” (21), “standing” (5)."
 date = "2026-12-31"
 
+[H4662]
+words = { H4662 = "a muster, appointment, appointed place" }
+word = "מִפְקָד"
+decision = "accept"
+meaning = "a muster, appointment, appointed place"
+was = "appointment"
+reason = "It comes from פָּקַד (paqad), “to attend to, count, appoint”. It is the count of David's fighting men in 2 Samuel 24:9 and 1 Chronicles 21:5, the king's appointment in 2 Chronicles 31:13, and the set place for burning the sin offering in Ezekiel 43:21. In Nehemiah 3:31 it names a gate of Jerusalem. Apart from the gate in Nehemiah, someone in authority stands behind each use: a king, a chief priest or God. That is what makes David's count serious. Joab calls it guilt before it begins (1 Chronicles 21:3), and David's conscience strikes him after it (2 Samuel 24:10)."
+date = "2027-01-01"
+
 [H4673]
 words = { H4673 = "outpost" }
 word = "מַצָּב"
@@ -1929,6 +2058,15 @@ was = "likeness"
 reason = "More than one Hebrew word shares this spelling and number. Of 3 uses it is “dominion” in 2 and “likeness” in 1. The BSB translates the first “authority” (1), “dominion will extend” (1). The UBS dictionary puts the first under this meaning in 2 of the 2 verses it lists. The first shares a root with מִמְשָׁל, “dominion”. “Likeness” is its meaning in Job 41:33."
 date = "2026-12-31"
 
+[H4924]
+words = { H4924b = "richness, fatness: the best of land, food or strength", H4924a = "richness, fatness: the best of land, food or strength", H4924c = "richness, fatness: the best of land, food or strength" }
+word = "מִשְׁמָן"
+decision = "accept"
+meaning = "richness, fatness: the best of land, food or strength"
+was = "fatness"
+reason = "It comes from שָׁמֵן (shamen), “fat”, the family of שֶׁמֶן (shemen), “oil”. Fat was the sign of plenty and health. So it is the richness of the earth (Genesis 27:28), the richest provinces (Daniel 11:24) and rich food (Nehemiah 8:10). Of people it is a well-fed body (Isaiah 17:4) and the strongest men (Psalm 78:31 and Isaiah 10:16). Its opposite is being lean. In Isaiah 10:16 and Isaiah 17:4 the fatness wastes away, and the spies are to see whether the land is fat or lean (Numbers 13:20, with the related adjective). Both verses in Isaiah set it beside glory, and both are lost under God's judgment. Isaac puts it beside dew, grain and wine. Nehemiah tells the people to eat it and to send some to those who have nothing."
+date = "2027-01-01"
+
 [H4932]
 words = { H4932 = "second" }
 word = "מִשְׁנֶה"
@@ -2001,6 +2139,15 @@ was = "to flow"
 reason = "More than one Hebrew word shares this spelling and number. Of 6 uses it is “to stream” in 4 and “to shine” in 2. The BSB translates the first “stream” (3), “radiant” (1). The UBS dictionary puts the first under this meaning in 3 of the 4 verses it lists. The first shares a root with נָהָר, “stream”."
 date = "2026-12-31"
 
+[H5103]
+words = { H5103 = "a river, above all the Euphrates" }
+word = "נְהַר"
+decision = "accept"
+meaning = "a river, above all the Euphrates"
+was = "river"
+reason = "This is Aramaic. Fourteen of the fifteen are in one phrase in Ezra, “beyond the River”, the Persian name for the lands west of the Euphrates: Ezra 4:10, Ezra 4:11, Ezra 4:16, Ezra 4:17, Ezra 4:20, Ezra 5:3, Ezra 5:6, Ezra 6:6, Ezra 6:8, Ezra 6:13, Ezra 7:21 and Ezra 7:25. In Daniel 7:10 it is a river of fire. The phrase looks from the king's side. To him Jerusalem is a far province across the water, and his officials there report on the Jews. Daniel's river flows from a greater throne, with the court seated and the books opened."
+date = "2027-01-01"
+
 [H5104]
 words = { H5104 = "river" }
 word = "נָהָר"
@@ -2017,6 +2164,15 @@ decision = "accept"
 meaning = "to wave"
 was = "to wave"
 reason = "More than one Hebrew word shares this spelling and number. Of 37 uses it is “to wave” in 35. The BSB translates it “wave” (20), “present” (5), “use” (2). The UBS dictionary puts it under this meaning in 27 of the 33 verses it lists."
+date = "2026-12-31"
+
+[H5132]
+words = { H5132b = "to burst into bloom", H5132a = "to take flight" }
+word = "נָצָה"
+decision = "accept"
+meaning = "to burst into bloom; to take flight"
+was = "to flee"
+reason = "Pomegranates bloom in Song of Songs 6:11 and Song of Songs 7:12. In Lamentations 4:15 the outcasts of Jerusalem fled and wandered. The noun נֵץ (nets) has the same two sides, “blossom” and “hawk”, and נוֹצָה (notsah) is “plumage”, so the exiles may be pictured as birds driven up. In the Song the vine is budding and the lovers go out early to see. In Lamentations people shout “Away, away!” and nobody lets the exiles settle. That is how birds are driven off, and it gives the picture of flight some support."
 date = "2026-12-31"
 
 [H5181]
@@ -2135,6 +2291,26 @@ meaning = "to lock; to furnish with sandals"
 was = "to lock"
 reason = "More than one Hebrew word shares this spelling and number. Of 8 uses it is “to lock” in 6 and “to furnish with sandals” in 2. The BSB translates the first “bolt” (2), “lock” (2), “lock up” (1). The UBS dictionary puts the first under this meaning in 5 of the 5 verses it lists. The Septuagint's Greek for the first means “shut” (1)."
 date = "2026-12-31"
+
+[H5299]
+words = { H5299b = "height or region, in the place name Naphoth-dor", H5299a = "sieve, swung to and fro" }
+word = "נָפָה"
+decision = "accept"
+meaning = "height or region, in the place name Naphoth-dor; sieve, swung to and fro"
+was = "sieve"
+reason = "Two words share this spelling. The sieve of Isaiah 30:28 comes from נוּף (nuph), “to move to and fro”, and stands beside that verb: God comes to swing the nations in the swinging sieve. The other three uses (Joshua 11:2, Joshua 12:23, 1 Kings 4:11) all come before the town name Dor. “Height” rests on נוֹף (noph), the “elevation” of Zion in Psalm 48:2; older translations have “region” or “coast”."
+date = "2026-12-31"
+
+[H5315]
+words = { H5315 = "soul, life, person" }
+word = "נֶ֫פֶשׁ"
+decision = "accept"
+meaning = "soul, life, person"
+was = "soul"
+reason = "A living being, with its breath, its wants and its feelings: the whole self, alive.\nMany of its uses have to do with need: hunger, thirst and breath. God breathes into the man, and he becomes one (Genesis 2:7). To love God with all your soul (Deuteronomy 6:5) is to love Him with everything that makes you alive. The life is in the blood, and so blood is given on the altar for it (Leviticus 17:11).\nThe Septuagint has ψυχή (psychē) in most places. Jesus asks what it profits a man to gain the whole world, “yet forfeit his soul” (Mark 8:36), where life and soul are both meant. He also says that people can kill the body “but cannot kill the soul” (Matthew 10:28)."
+date = "2027-01-01"
+senses = ["A living creature: the word is used of fish (Genesis 1:20) before it is used of man (Genesis 2:7).", "Life, which can be lost or spared: “a life for a life” (Exodus 21:23), and David valued Saul's (1 Samuel 26:24).", "The inner self that longs and praises: “My soul thirsts for God” (Psalm 42:2). “Bless the LORD, O my soul” (Psalm 103:1).", "A person: the law says it for anyone at all (Leviticus 5:2), and seventy of them went down to Egypt (Exodus 1:5).", "Appetite or desire: a big eater has a great one (Proverbs 23:2), and a powerful man's can be evil (Micah 7:3).", "The throat: Sheol opens its own wide (Isaiah 5:14).", "A dead body, which a Nazirite may not go near (Numbers 6:6)."]
+entry = "351916c0f009"
 
 [H5322]
 words = { H5322b = "hawk", H5322a = "flower" }
@@ -2460,6 +2636,15 @@ was = "to surround"
 reason = "More than one Hebrew word shares this spelling and number. Of 7 uses it is “to crown” in 5 and “to surround” in 2. The BSB translates the first “crown” (4), “bestower of crowns” (1). The UBS dictionary puts the first under this meaning in 5 of the 5 verses it lists. The Septuagint's Greek for the first means “crown” (1). The first shares a root with עֲטָרָה, “crown”."
 date = "2026-12-31"
 
+[H5860]
+words = { H5860b = "to swoop down on", H5860 = "to swoop down on", H5860a = "to shriek at" }
+word = "עִיט"
+decision = "accept"
+meaning = "to swoop down on; to shriek at"
+was = "to scream"
+reason = "It goes with עַיִט (ayit), “bird of prey”, a bird named for its scream. Israel's men swoop on the plunder in 1 Samuel 14:32 and 1 Samuel 15:19, and Nabal shrieks at David's messengers in 1 Samuel 25:14. The one bird does both. Hunger drives the first: the men are faint, and eat the meat with its blood. In the second Samuel calls it evil, a grab at what God had forbidden. Nabal's shriek answers men who had been a wall around his flocks (1 Samuel 25:16). Each time someone loses control."
+date = "2027-01-01"
+
 [H5892]
 words = { H5892b = "city" }
 word = "עִיר"
@@ -2468,6 +2653,15 @@ meaning = "city"
 was = "city"
 reason = "More than one Hebrew word shares this spelling and number. Of 1093 uses it is “city” in 1091. The BSB translates it “city” (913), “town” (34), “village” (7). The UBS dictionary puts it under this meaning in 932 of the 932 verses it lists. The Septuagint's Greek for it means “city” (932), “s” (4)."
 date = "2026-12-31"
+
+[H5920]
+words = { H5920 = "height, on high, the Most High" }
+word = "עַל"
+decision = "accept"
+meaning = "height, on high, the Most High"
+was = "height"
+reason = "David is the man raised up on high in 2 Samuel 23:1, and God calls to the heavens above in Psalm 50:4. In Hosea 7:16 Israel turns, and “not upward”; in Hosea 11:7 they are called upward. The BSB takes both in Hosea as a title of God, the Most High. In Hosea 7:16 the next words are “like a faulty bow”, one that will not send an arrow where it is aimed. Israel turns, and the turning never reaches God. In Hosea 11:7 they are bent on turning from Him even while the call is upward."
+date = "2027-01-01"
 
 [H5949]
 words = { H5949 = "deed" }
@@ -2522,6 +2716,15 @@ meaning = "deep"
 was = "unfathomable"
 reason = "The BSB translates it “unfamiliar” (2), “unintelligible” (1), “depth” (1). The UBS dictionary puts it under this meaning in 3 of the 3 verses it lists. It shares a root with עָמֹק, “be deep”. The BSB says “unfathomable”, the lexicon's wording, in fewer than 1 use in 20."
 date = "2026-12-31"
+
+[H6014]
+words = { H6014b = "to lord it over, treat as property", H6014a = "to bind sheaves" }
+word = "עִמֵּר"
+decision = "accept"
+meaning = "to lord it over, treat as property; to bind sheaves"
+was = "to bind"
+reason = "Both laws set it beside selling a person: a captive wife must not be sold or treated this way (Deuteronomy 21:14), and a kidnapper who does either must die (Deuteronomy 24:7). The Septuagint has “overpowering” in the second. In Psalm 129:7 it is a separate word, from עֹמֶר (omer), “sheaf”. The law names the opposite: “let her go wherever she wishes”. In both laws the person is one who could be sold. To do this is to keep hold of someone who should be free."
+date = "2027-01-01"
 
 [H6016]
 words = { H6016a = "sheaf", H6016b = "omer" }
@@ -2585,6 +2788,15 @@ meaning = "sorrow"
 was = "injury"
 reason = "The BSB translates it “sorrow” (2), “suffering” (1), “grief” (1). The UBS dictionary puts it under this meaning in 5 of the 5 verses it lists. The Septuagint's Greek for it means “grief” (1). The BSB says “injury”, the lexicon's wording, in fewer than 1 use in 20."
 date = "2026-12-31"
+
+[H6105]
+words = { H6105a = "to be strong and many", H6105b = "to shut the eyes" }
+word = "עָצֹם"
+decision = "accept"
+meaning = "to be strong and many; to shut the eyes"
+was = "be vast"
+reason = "It belongs with עֶצֶם (etsem), “bone”. Israel grows in Exodus 1:7, Exodus 1:20 and Psalm 105:24, Isaac in Genesis 26:16, and kings in Daniel 8:8, Daniel 8:24 and Daniel 11:23. Horsemen, widows and enemies are many in Isaiah 31:1, Jeremiah 15:8, Psalm 38:19 and Psalm 69:4, and sins in Jeremiah 5:6, Jeremiah 30:14, Jeremiah 30:15 and Psalm 40:12. Also in Psalm 40:5, Psalm 139:17 and Jeremiah 50:17. Eyes are shut in Isaiah 29:10 and Isaiah 33:15. Numbers and strength go together: Israel multiplies under slavery and frightens Egypt. Psalm 40 uses it twice. God's wonders are more than can be told, and the writer's sins are more than the hairs of his head. In Isaiah shut eyes are a judgment on the prophets, and a virtue in one who will not look on evil."
+date = "2027-01-01"
 
 [H6115]
 words = { H6115 = "oppression" }
@@ -2703,6 +2915,17 @@ was = "color"
 reason = "The BSB translates it “antimony” (1), “paint” (1). The UBS dictionary puts it under this meaning in 2 of the 4 verses it lists. The Septuagint's Greek for it means “charcoal” (1). The BSB says “color”, the lexicon's wording, in fewer than 1 use in 20."
 date = "2026-12-31"
 
+[H6337]
+words = { H6337 = "pure gold, the finest" }
+word = "פַּז"
+decision = "accept"
+meaning = "pure gold, the finest"
+was = "pure gold"
+reason = "Gold named for its purity, with nothing mixed in.\nNo verse adds “pure” or “good” to it, because the word already says so. In Song of Solomon 5:11 it stands straight after another word for gold, כֶּתֶם (ketem), and tells how good that gold is: “purest gold”. It often comes as the step up. It follows the everyday word, זָהָב (zahav), in Psalm 19:10 and Psalm 119:127, and חָרוּץ (charuts) in Proverbs 8:19. Then Scripture says that God's word and His wisdom are worth more.\nThe Septuagint is not settled on it. It has “precious stone” in Psalm 19:10 and Psalm 21:3, “topaz” in Psalm 119:127 and “gold” in Lamentations 4:2. The New Testament has the same picture in other words: “gold refined by fire” (Revelation 3:18), and a city of “pure gold, as pure as glass” (Revelation 21:18)."
+date = "2027-01-01"
+senses = ["Gold fit for a king: God sets “a crown of pure gold” on his head (Psalm 21:3).", "A measure of the highest worth: God's judgments are worth more than much of it (Psalm 19:10), and His commandments are loved above it (Psalm 119:127). Wisdom is better (Proverbs 8:19), and jewels made of it cannot buy her (Job 28:17).", "People and their worth: God will make man scarcer than this gold (Isaiah 13:12), and the sons of Zion, once worth their weight in it, are treated as clay jars (Lamentations 4:2).", "Beauty: the head of the beloved (Song of Solomon 5:11), and the bases on which his legs are set (Song of Solomon 5:15)."]
+entry = "a330603bd511"
+
 [H6378]
 words = { H6378 = "flask" }
 word = "פַּךְ"
@@ -2784,6 +3007,15 @@ was = "severity"
 reason = "The BSB translates it “harshly” (3), “ruthlessly” (1), “harsh” (1). The UBS dictionary puts it under this meaning in 6 of the 6 verses it lists. The Septuagint's Greek for it means “toil” (3), “force” (2). The BSB says “severity”, the lexicon's wording, in fewer than 1 use in 20."
 date = "2026-12-31"
 
+[H6537]
+words = { H6537b = "half-mina, a half weight", H6537a = "to divide" }
+word = "פְּרַס"
+decision = "accept"
+meaning = "half-mina, a half weight; to divide"
+was = "to divide"
+reason = "On Belshazzar's wall the words name weights: a mina, a mina, a shekel and halves (Daniel 5:25). Daniel hears the verb in each. In Daniel 5:28 the half, peres, becomes “divided”, and the kingdom goes to the Persians, Paras, a third play on the same letters. The middle word shows how to hear the rest. Tekel is a weight, and Daniel says “you have been weighed on the scales and found deficient” (Daniel 5:27). The kingdom is treated as money on a balance: counted, weighed, and split."
+date = "2027-01-01"
+
 [H6544]
 words = { H6544b = "to let go" }
 word = "פָּרַע"
@@ -2828,6 +3060,26 @@ meaning = "to lie in wait; to lay waste"
 was = "to ambush"
 reason = "More than one Hebrew word shares this spelling and number. Of 3 uses it is “to lie in wait” in 2 and “to lay waste” in 1. The BSB translates the first “hunt me down” (1), “lie in wait” (1). The UBS dictionary puts the first under this meaning in 2 of the 2 verses it lists. The first shares a root with צְדִיָּה, “lying-in-wait”. “To lay waste” is its meaning in Zephaniah 3:6."
 date = "2026-12-31"
+
+[H6666]
+words = { H6666 = "righteousness, what is right" }
+word = "צְדָקָה"
+decision = "accept"
+meaning = "righteousness, what is right"
+was = "righteousness"
+reason = "What is right in God's sight, and the act of doing it or of putting things right.\nIts closest partner is justice, and it is something people can see and hear. Isaiah makes a play on the sound: God looked for tsedaqah and heard tse'aqah, “a cry of distress” (Isaiah 5:7). One letter is changed, and the word for right becomes the cry of those who were wronged. Our own righteous acts are “like filthy rags” (Isaiah 64:6), so the robe has to come from Him.\nThe Septuagint usually has δικαιοσύνη (dikaiosynē). Paul quotes Genesis 15:6 with it to show that God counts a person righteous by faith (Romans 4:3), and he calls it “righteousness from God” (Romans 3:22)."
+date = "2027-01-01"
+senses = ["Doing what is right: David rules with “justice and righteousness for all his people” (1 Chronicles 18:14), and the prophets ask the same of everyone (Amos 5:24).", "Right standing with God: Abram believed the LORD, “and it was credited to him as righteousness” (Genesis 15:6). In Isaiah it is a robe that God puts on someone (Isaiah 61:10).", "God putting things right: His righteousness comes with His salvation (Isaiah 56:1 and Isaiah 51:6), and His saving acts are His “righteous acts” (1 Samuel 12:7).", "Kindness to the poor: a good man gives to them (Psalm 112:9), and a lender returns a poor man's cloak by sunset (Deuteronomy 24:13).", "A right or claim: Mephibosheth says that he has none left before the king (2 Samuel 19:28)."]
+entry = "df97f8bf8b76"
+
+[H6696]
+words = { H6696a = "to besiege, bind up", H6696b = "to treat as an enemy" }
+word = "צוּר"
+decision = "accept"
+meaning = "to besiege, bind up; to treat as an enemy"
+was = "to confine"
+reason = "The first is to shut in. An army closes round a city in 2 Samuel 11:1, 1 Kings 16:17, 2 Kings 6:25, 2 Kings 16:5, 2 Kings 18:9 and Daniel 1:1. Ezekiel ties a few hairs into his robe in Ezekiel 5:3. The second is to be hostile: Exodus 23:22, Deuteronomy 2:9, Deuteronomy 2:19 and Esther 8:11. Being shut in shows in the hunger that follows; in 2 Kings 6:25 a donkey's head sells for silver. In Isaiah 29:3 it is God who camps around Jerusalem. In Ezekiel the same act is mercy, for the hairs tied up are the few who are kept. In Exodus God promises to be “a foe to your foes”."
+date = "2027-01-01"
 
 [H6697]
 words = { H6697 = "rock" }
@@ -2964,6 +3216,15 @@ was = "to distress"
 reason = "More than one Hebrew word shares this spelling and number. Of 53 uses it is “to be hostile to” in 25 and “to bind up” in 22. The BSB translates the first “enemy” (4), “harass” (2), “attack” (2). The UBS dictionary puts the first under this meaning in 25 of the 25 verses it lists. The Septuagint's Greek for the first means “enemy” (6), “jew” (1)."
 date = "2026-12-31"
 
+[H6903]
+words = { H6903 = "in front of, facing, because of" }
+word = "קֳבֵל"
+decision = "accept"
+meaning = "in front of, facing, because of"
+was = "before, because"
+reason = "This is Aramaic. It is a place in Daniel 2:31, Daniel 3:3, Daniel 5:1 and Daniel 5:5: the statue before the king, the crowd before the statue, the hand by the lampstand. Elsewhere it nearly always gives the reason, as “because” or “therefore”: Daniel 2:8, Daniel 2:10, Daniel 2:12, Daniel 2:24, Daniel 2:40, Daniel 2:41, Daniel 2:45, Daniel 3:7, Daniel 3:8, Daniel 3:22, Daniel 3:29, Daniel 4:18, Daniel 5:10, Daniel 5:12, Daniel 5:22, Daniel 6:3, Daniel 6:4, Daniel 6:9, Daniel 6:10, Daniel 6:22, Ezra 4:14, Ezra 4:16, Ezra 6:13, Ezra 7:14 and Ezra 7:17. What stands in front of someone becomes what they act on. In Daniel 6:22 it gives the reason the lions did him no harm, “for I was found innocent in His sight”. In Daniel 5:22 it is turned round, “even though you knew all this”."
+date = "2027-01-01"
+
 [H6924]
 words = { H6924a = "front, east" }
 word = "קֶ֫דֶם"
@@ -2972,6 +3233,15 @@ meaning = "front, east"
 was = "front, east"
 reason = "More than one Hebrew word shares this spelling and number. Of 87 uses it is “front, east” in 61. The BSB translates it “east” (22), “old” (13), “long ago” (4). The UBS dictionary puts it under this meaning in 29 of the 60 verses it lists. The Septuagint's Greek for it means “east” (19), “beginning” (9). It shares a root with קָדִים, “East”."
 date = "2026-12-31"
+
+[H6957]
+words = { H6957b = "line" }
+word = "קַו"
+decision = "accept"
+meaning = "line"
+was = "line"
+reason = "More than one Hebrew word shares this spelling and number. Of 21 uses it is “line” in 10. The BSB translates it “measuring line” (4), “circumference” (1), “voice” (1). The UBS dictionary puts it under this meaning in 9 of the 10 verses it lists."
+date = "2027-01-01"
 
 [H6960]
 words = { H6960a = "to wait for" }
@@ -3090,6 +3360,15 @@ was = "befall"
 reason = "The UBS dictionary puts it under this meaning in 96 of the 98 verses it lists. The Septuagint's Greek for it means “meeting” (54), “hostile” (6). It shares a root with קָרָא, “encounter”."
 date = "2026-12-31"
 
+[H7136]
+words = { H7136a = "to meet, happen to", H7136b = "to lay beams" }
+word = "קָרָה"
+decision = "accept"
+meaning = "to meet, happen to; to lay beams"
+was = "to meet"
+reason = "It is what happens to people: Genesis 42:29, Genesis 44:29, 1 Samuel 28:10, 2 Samuel 1:6, Esther 4:7, Esther 6:13, Ecclesiastes 2:14, Ecclesiastes 2:15, Ecclesiastes 9:11, Isaiah 41:22, Daniel 10:14, Numbers 11:23 and Ruth 2:3. God meets people in Exodus 3:18, Numbers 23:3, Numbers 23:4, Numbers 23:15 and Numbers 23:16, and gives success in Genesis 24:12 and Genesis 27:20. Also in Deuteronomy 25:18 and Numbers 35:11. The second makes a frame of beams: Nehemiah 2:8, Nehemiah 3:3, Nehemiah 3:6, 2 Chronicles 34:11 and Psalm 104:3. It is the word for chance, and the stories look behind it. Ruth “happened” on the field of Boaz, and from that field came David's line. Abraham's servant prays that it will happen, and it does before he has finished. Ecclesiastes looks at the same word and sees one fate for wise and foolish."
+date = "2027-01-01"
+
 [H7149]
 words = { H7149 = "city" }
 word = "קִרְיָה"
@@ -3161,6 +3440,17 @@ meaning = "to find relief"
 was = "be wide"
 reason = "The BSB translates it “find relief” (2), “spacious” (1). The UBS dictionary puts it under this meaning in 2 of the 3 verses it lists. The Septuagint's Greek for it means “refresh” (1). The BSB says “be wide”, the lexicon's wording, in fewer than 1 use in 20."
 date = "2026-12-31"
+
+[H7307]
+words = { H7307 = "spirit, breath, wind" }
+word = "רוּחַ"
+decision = "accept"
+meaning = "spirit, breath, wind"
+was = "spirit"
+reason = "Air that moves, as wind or as breath; the inner life of a person; and the Spirit of God.\nEzekiel's valley of bones uses all three main senses. Breath will enter the bones (Ezekiel 37:5), it is called from the four winds (Ezekiel 37:9), and God says, “I will put My Spirit in you and you will live” (Ezekiel 37:14). It is one Hebrew word each time. Its opposite is flesh, which is weak and dies (Isaiah 31:3).\nThe Septuagint usually has πνεῦμα (pneuma), which has the same range. Jesus uses that in John 3:8: “The wind blows where it wishes”, and so it is with everyone born of the Spirit. When He breathes on the disciples He says, “Receive the Holy Spirit” (John 20:22)."
+date = "2027-01-01"
+senses = ["Wind: God sends one over the flood (Genesis 8:1), and one that carries the locusts away (Exodus 10:19).", "Breath, and so life: every creature has “the breath of life” (Genesis 6:17), and Job has it as long as he lives (Job 27:3).", "A person's spirit: Pharaoh's is troubled by his dream (Genesis 41:8). “Who can survive a broken spirit?” (Proverbs 18:14).", "The Spirit of God: He hovers over the waters at creation (Genesis 1:2), comes upon Israel's judges (Judges 11:29), and is promised to live within God's people (Ezekiel 36:27).", "A spirit being: one stands before the LORD and speaks (1 Kings 22:21).", "A side or direction, as we speak of the four winds (Ezekiel 42:18)."]
+entry = "d16bb8e99b85"
 
 [H7342]
 words = { H7342 = "broad, wide" }
@@ -3342,6 +3632,15 @@ was = "to wander"
 reason = "The BSB translates it “stray” (4), “stray unintentionally” (3), “captivated” (2). The UBS dictionary puts it under this meaning in 19 of the 19 verses it lists. The BSB says “to wander”, the lexicon's wording, in fewer than 1 use in 20."
 date = "2026-12-31"
 
+[H7704]
+words = { H7704b = "open country, a field", H7704a = "open country, a field" }
+word = "שָׂדֶה"
+decision = "accept"
+meaning = "open country, a field"
+was = "land, soil"
+reason = "It is land outside the walls. It is farmed in Deuteronomy 28:38, bought in Genesis 33:19 and Jeremiah 32:44, and passed through in Numbers 21:22. Wild animals live there in Genesis 3:14 and Isaiah 56:9. David hides in it in 1 Samuel 20:5, and an ambush is laid in Judges 9:43. In 1 Chronicles 1:46 it is the country of Moab. Its opposite is the city. Deuteronomy 28:3 blesses both, “in the city and blessed in the country”. It has food and no protection, so it is where crops grow and also where people hide, or are attacked."
+date = "2027-01-01"
+
 [H7728]
 words = { H7728 = "faithless" }
 word = "שׁוֹבֵב"
@@ -3350,6 +3649,15 @@ meaning = "faithless"
 was = "backsliding"
 reason = "The BSB translates it “faithless” (2), “traitor” (1). The UBS dictionary puts it under this meaning in 3 of the 3 verses it lists. The BSB says “backsliding”, the lexicon's wording, in fewer than 1 use in 20."
 date = "2026-12-31"
+
+[H7737]
+words = { H7737a = "to be level, equal, comparable", H7737b = "to set, place" }
+word = "שָׁוָה"
+decision = "accept"
+meaning = "to be level, equal, comparable; to set, place"
+was = "be like"
+reason = "In Isaiah 28:25 a farmer levels his field. So it is to be equal: Isaiah 40:25, Isaiah 46:5, Proverbs 3:15, Proverbs 8:11, Proverbs 26:4, Proverbs 27:15, Lamentations 2:13, Job 33:27, and what is worthwhile in Esther 3:8, Esther 5:13 and Esther 7:4. A soul is stilled in Psalm 131:2. The second is to set in place: Psalm 16:8, Psalm 18:33, 2 Samuel 22:34, Psalm 21:5, Psalm 89:19, Psalm 119:30, Isaiah 38:13 and Hosea 10:1. Job 30:22 is uncertain. The comparisons mostly say that there is none. God asks who is His equal, nothing compares with wisdom, and no sorrow is like Jerusalem's. In Psalm 131 the soul has been smoothed like the field, and lies quiet like a child with its mother."
+date = "2027-01-01"
 
 [H7794]
 words = { H7794 = "ox" }
@@ -3396,6 +3704,17 @@ was = "semen"
 reason = "The BSB translates it “emission” (5), “layer” (2). The UBS dictionary puts it under this meaning in 6 of the 9 verses it lists. The BSB says “semen”, the lexicon's wording, in fewer than 1 use in 20."
 date = "2026-12-31"
 
+[H7965]
+words = { H7965 = "peace, well-being" }
+word = "שָׁלוֹם"
+decision = "accept"
+meaning = "peace, well-being"
+was = "peace"
+reason = "Everything whole and as it should be: in a life, between people, and with God.\nThe root is to be whole or complete, and in another form it is to pay what is owed. Peace is therefore more than quiet. In Psalm 85:10 it kisses righteousness, and in Isaiah 32:17 it is what righteousness produces. False prophets say “Peace, peace” over a wound that has not healed (Jeremiah 6:14), and there is none for the wicked (Isaiah 48:22). Gideon names an altar “The LORD Is Peace” (Judges 6:24), and the promised Son is the “Prince of Peace” (Isaiah 9:6).\nThe Septuagint usually has εἰρήνη (eirēnē), and the New Testament fills that word with this one's meaning. Jesus says, “My peace I give to you” (John 14:27). Through Him “we have peace with God” (Romans 5:1), and “He Himself is our peace” (Ephesians 2:14)."
+date = "2027-01-01"
+senses = ["Being well: Jacob sends Joseph to see how his brothers are (Genesis 37:14), and Elisha's servant asks a mother, “Is your child all right?” (2 Kings 4:26). It is what people wish each other when they meet and part.", "Safety: a king hopes to return safely from battle (1 Kings 22:28), and God promises Israel nights without fear (Leviticus 26:6).", "Peace between peoples: Solomon has it “on all sides” (1 Kings 4:24).", "Peace with God: He gives it in the priests' blessing (Numbers 6:26). It comes through the Servant, for “the punishment that brought us peace was upon Him” (Isaiah 53:5).", "Trust between friends: “my close friend” is, word for word, the man of my peace (Psalm 41:9)."]
+entry = "55990e08322b"
+
 [H7991]
 words = { H7991c = "officer", H7991a = "third" }
 word = "שָׁלִישׁ"
@@ -3404,6 +3723,15 @@ meaning = "officer; third"
 was = "officer"
 reason = "More than one Hebrew word shares this spelling and number. Of 19 uses it is “officer” in 13 and “third” in 2. The BSB translates the first “officer” (4), “captain” (2), “three” (1). The UBS dictionary puts the first under this meaning in 12 of the 12 verses it lists."
 date = "2026-12-31"
+
+[H7999]
+words = { H7999a = "to make whole, repay, fulfil", H7999b = "to be at peace" }
+word = "שָׁלֵם"
+decision = "accept"
+meaning = "to make whole, repay, fulfil; to be at peace"
+was = "to complete"
+reason = "It has the root of שָׁלוֹם (shalom), “peace, wholeness”. A thief or careless man makes restitution in Exodus 22:6 and Leviticus 6:5, vows are fulfilled in Psalm 22:25 and Ecclesiastes 5:5, the temple is completed in 1 Kings 7:51, and good is repaid with evil in Jeremiah 18:20. Kings make peace in 1 Kings 22:44 and 1 Chronicles 19:19, and Job is told to be at peace with God in Job 22:21. Something owed or unfinished is made complete. A loss is made good, a promise kept, a building finished, a quarrel ended. So peace in this word is more than the end of fighting. It is what was broken made whole, and in the law it has a price: the full amount and a fifth more."
+date = "2027-01-01"
 
 [H8052]
 words = { H8052 = "report" }
@@ -3585,6 +3913,17 @@ was = "plait"
 reason = "The BSB translates it “turn” (2), “ornament” (2). The UBS dictionary puts it under this meaning in 2 of the 4 verses it lists. The BSB says “plait”, the lexicon's wording, in fewer than 1 use in 20."
 date = "2026-12-31"
 
+[H8451]
+words = { H8451 = "law, instruction, teaching" }
+word = "תּוֹרָה"
+decision = "accept"
+meaning = "law, instruction, teaching"
+was = "instruction"
+reason = "Teaching that shows the way to go, above all what God taught Israel through Moses.\nIt is linked with a verb for teaching and pointing the way, and it goes with words for a path and for walking on it. That is why people can love it: “Oh, how I love Your law!” (Psalm 119:97). It revives the soul (Psalm 19:7), and the blessed man thinks about it day and night (Psalm 1:2). Under the new covenant God writes it on the heart (Jeremiah 31:33).\nThe Septuagint nearly always has νόμος (nomos), “law”, and so the New Testament does too. Jesus came to fulfil it (Matthew 5:17). Paul says that He is “the end of the law, to bring righteousness to everyone who believes” (Romans 10:4)."
+date = "2027-01-01"
+senses = ["The law given through Moses: he writes it down and gives it to the priests (Deuteronomy 31:9).", "One ruling: the rule for a single offering (Leviticus 7:7), or an answer the priests give when asked (Haggai 2:11).", "God's teaching through a prophet: Isaiah tells the rulers to “listen to the instruction of our God” (Isaiah 1:10), and one day the nations will come to Zion for it (Isaiah 2:3).", "A parent's or a wise person's teaching: a mother's (Proverbs 1:8), or that of the wise, which is “a fountain of life” (Proverbs 13:14)."]
+entry = "97ccd4374bb8"
+
 [H8457]
 words = { H8457 = "promiscuity" }
 word = "תַּזְנוּת"
@@ -3701,3 +4040,14 @@ meaning = "return"
 was = "turn"
 reason = "The BSB translates it “spring” (5), “return” (1), “answer” (1). The UBS dictionary puts it under this meaning in 3 of the 8 verses it lists. The BSB says “turn”, the lexicon's wording, in fewer than 1 use in 20."
 date = "2026-12-31"
+
+[G1656]
+words = { G1656 = "mercy, kindness to someone in need" }
+word = "ἔλεος"
+decision = "accept"
+meaning = "mercy, kindness to someone in need"
+was = "mercy"
+reason = "Kindness that sees someone's need and acts on it.\nIt is something done. In Luke 10:37 the Greek says that the Samaritan “did” mercy, and Jesus answers, “Go and do likewise.” At the throne of grace we receive it together with “grace to help us in our time of need” (Hebrews 4:16).\nIn the Septuagint it is the usual word for חֶסֶד (chesed), loyal love. To do mercy to someone is a Hebrew way of speaking: David uses it when he promises kindness to Jonathan's son “for the sake of your father Jonathan” (2 Samuel 9:7). Jesus quotes Hosea 6:6 with this word, “I desire mercy, not sacrifice” (Matthew 9:13). So behind it there often stands a love that keeps its promises."
+date = "2027-01-01"
+senses = ["God's mercy in saving us: He is “rich in mercy” (Ephesians 2:4). He saved us “according to His mercy” (Titus 3:5), and by it He gives new birth (1 Peter 1:3).", "God keeping His word to Israel: Mary sings that His mercy reaches “from generation to generation” (Luke 1:50), and Zechariah joins it to “His holy covenant” (Luke 1:72).", "Mercy that people show: the Samaritan is “the one who showed him mercy” (Luke 10:37), and Jesus counts it among “the weightier matters of the law” (Matthew 23:23).", "Mercy at the judgment: “Mercy triumphs over judgment” (James 2:13). Believers wait for it (Jude 1:21), and Paul asks it for Onesiphorus (2 Timothy 1:18).", "A greeting: it stands between grace and peace (1 Timothy 1:2 and 2 John 1:3)."]
+entry = "e1ad622623e9"

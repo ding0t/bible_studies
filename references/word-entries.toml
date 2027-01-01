@@ -1,0 +1,360 @@
+# Fuller entries for the words the site's teaching rests on, written for the author to judge at the "Fuller entries" tab
+# of references/build/word_review.py. The review of doubtful meanings never put these up: their one-word meanings were
+# sound, and thin. word_entries.py checks every one against the text; what the author accepts goes to word-meanings.toml.
+#
+# meaning     one part for each group in `ids`, split at ";"
+# ids         the dictionary words each part belongs to; words that share a part stand in one list
+# definition  one sentence
+# senses      "name: note", the commonest or first in thought at the top; the word stands in every Hebrew verse cited
+# setting     what stands beside it, its root, its opposite
+# greek       the Septuagint's word, and where the New Testament takes it up
+# hebrew      in a Greek word's entry, in place of `greek`: the word it stands for in the Septuagint, and what that brings
+# inferred    what is reasoned or disputed, for the author; readers do not see it
+
+[H2617]
+meaning = "loving devotion, loyal kindness; disgrace"
+ids = [["H2617a", "H2617"], ["H2617b"]]
+definition = "Love that keeps faith with someone, and shows it by what it does for them."
+senses = [
+  "God's love for His people: He is “abounding in loving devotion” (Exodus 34:6). All 26 verses of Psalm 136 say that it “endures forever” (Psalm 136:1), and He promises David that it will never be taken from his son (2 Samuel 7:15).",
+  "Loyalty between people: Rahab asks for it in return for hers (Joshua 2:12). Jonathan asks David for it, for himself and his family (1 Samuel 20:15), and Ruth has shown it to the living and the dead (Ruth 1:8).",
+  "Devotion that God looks for: Israel's is “like a morning mist” and soon gone (Hosea 6:4), and He wants it more than sacrifice (Hosea 6:6).",
+  "Favour from someone with power: Esther finds it with the king (Esther 2:17).",
+  "Disgrace: this is a separate word with the same letters (Leviticus 20:17 and Proverbs 14:34).",
+]
+setting = "It keeps company with faithfulness (Psalm 36:5) and with covenant (Deuteronomy 7:9). In several of its stories the one who shows it could have walked away. David is king when he shows it to Jonathan's lame son, for Jonathan's sake (2 Samuel 9:7)."
+greek = "The Septuagint usually has ἔλεος (eleos), “mercy”. Jesus quotes Hosea 6:6 with that word, “I desire mercy, not sacrifice” (Matthew 9:13), so this is the Hebrew behind His saying."
+inferred = "Some scholars tie the word closely to covenant duty. Others see it going past duty, as Ruth's does (Ruth 3:10). In Hosea 6:6 it may be devotion to God, kindness to people, or both."
+
+[H1285]
+meaning = "covenant, treaty"
+ids = [["H1285"]]
+definition = "A solemn agreement that binds two sides to each other, often sealed by an oath, a sign or a sacrifice."
+senses = [
+  "God's covenant with people: with Noah and every living creature (Genesis 9:12), with Abraham and his descendants (Genesis 17:7), with Israel at Sinai (Exodus 24:8) and with David's house (2 Samuel 23:5).",
+  "The new covenant: God promises one unlike the covenant Israel broke (Jeremiah 31:31 and Jeremiah 31:32).",
+  "A treaty: Abraham makes one with Abimelech (Genesis 21:27), and Solomon with Hiram (1 Kings 5:12).",
+  "A personal bond: Jonathan makes one with David “because he loved him as himself” (1 Samuel 18:3), and a wife is “your wife by covenant” (Malachi 2:14).",
+]
+setting = "Hebrew says that a covenant is “cut”. Animals were divided, and those who made the promise walked between the pieces (Jeremiah 34:18). When God makes His covenant with Abram, only a smoking firepot and a flaming torch pass through (Genesis 15:17), and Abram is in a deep sleep (Genesis 15:12). God takes the promise on Himself. Israel breaks the covenant, and He says, “I will never break My covenant with you” (Judges 2:1). He also speaks of His covenant with the day and the night, as sure as the fixed order of heaven and earth (Jeremiah 33:25)."
+greek = "The Septuagint has διαθήκη (diathēkē), which can also mean a will (Hebrews 9:16). At the last supper Jesus says, “This cup is the new covenant in My blood” (Luke 22:20). His words join Jeremiah's promise to the blood at Sinai (Exodus 24:8)."
+inferred = "Where the word came from is not known. Strong's takes it from a root for cutting and compares bara, “to create” (Genesis 1:1), which BDB explains as shaping by cutting. BDB gives no root for this word. “In the beginning”, bereshit, is a different word, from rosh, “head”. That the firepot and torch stand for God alone is the usual reading of Genesis 15:17; the verse does not explain them. Walking between the pieces is often read as calling the same end on oneself for breaking the promise, which fits Jeremiah 34:18."
+
+[H6666]
+meaning = "righteousness, what is right"
+ids = [["H6666"]]
+definition = "What is right in God's sight, and the act of doing it or of putting things right."
+senses = [
+  "Doing what is right: David rules with “justice and righteousness for all his people” (1 Chronicles 18:14), and the prophets ask the same of everyone (Amos 5:24).",
+  "Right standing with God: Abram believed the LORD, “and it was credited to him as righteousness” (Genesis 15:6). In Isaiah it is a robe that God puts on someone (Isaiah 61:10).",
+  "God putting things right: His righteousness comes with His salvation (Isaiah 56:1 and Isaiah 51:6), and His saving acts are His “righteous acts” (1 Samuel 12:7).",
+  "Kindness to the poor: a good man gives to them (Psalm 112:9), and a lender returns a poor man's cloak by sunset (Deuteronomy 24:13).",
+  "A right or claim: Mephibosheth says that he has none left before the king (2 Samuel 19:28).",
+]
+setting = "Its closest partner is justice, and it is something people can see and hear. Isaiah makes a play on the sound: God looked for tsedaqah and heard tse'aqah, “a cry of distress” (Isaiah 5:7). One letter is changed, and the word for right becomes the cry of those who were wronged. Our own righteous acts are “like filthy rags” (Isaiah 64:6), so the robe has to come from Him."
+greek = "The Septuagint usually has δικαιοσύνη (dikaiosynē). Paul quotes Genesis 15:6 with it to show that God counts a person righteous by faith (Romans 4:3), and he calls it “righteousness from God” (Romans 3:22)."
+inferred = "The word is close to H6664, tsedeq, and any difference between them is small and debated. How far God's righteousness in Isaiah means His saving help is also debated; the two stand side by side there."
+
+[H3722]
+meaning = "to atone, make atonement; to coat with pitch"
+ids = [["H3722a"], ["H3722b"]]
+definition = "To deal with guilt or uncleanness, so that what stood between a person and God is taken away."
+senses = [
+  "A priest atones with blood: “and they will be forgiven” (Leviticus 4:20). On the Day of Atonement it is done for the whole people, “to cleanse you” (Leviticus 16:30).",
+  "God Himself atones: “You atone for our transgressions” (Psalm 65:3). He promises it to a city that has been unfaithful to Him (Ezekiel 16:63).",
+  "A place or thing is made clean: the altar is one (Ezekiel 43:20).",
+  "Anger is calmed: Jacob hopes to do it to Esau with a gift (Genesis 32:20), and a wise man does it to an angry king (Proverbs 16:14).",
+  "An agreement is cancelled, or a disaster is bought off (Isaiah 28:18 and Isaiah 47:11).",
+  "To coat with pitch: this is used once, of the ark (Genesis 6:14), and is probably a separate word.",
+]
+setting = "What follows it is most often forgiveness or being clean. The offering is brought to God, and it is also His gift: “I have given it to you to make atonement for your souls” (Leviticus 17:11). The same family gives kopher, a ransom, and kapporet, the mercy seat over the ark, where the blood was sprinkled (Leviticus 16:14)."
+greek = "The Septuagint's usual word is ἐξιλάσκομαι (exilaskomai). The New Testament uses its relatives of Jesus: He makes atonement for the sins of the people (Hebrews 2:17), He is “the atoning sacrifice for our sins” (1 John 2:2), and Romans 3:25 uses the Septuagint's word for the mercy seat."
+inferred = "The picture at the root is debated: to cover, to wipe clean, or to pay a ransom. The verses support more than one, so the entry gives none as certain. A link with the pitch on the ark is often drawn from “cover”; the dictionaries list the two apart."
+
+[H7307]
+meaning = "spirit, breath, wind"
+ids = [["H7307"]]
+definition = "Air that moves, as wind or as breath; the inner life of a person; and the Spirit of God."
+senses = [
+  "Wind: God sends one over the flood (Genesis 8:1), and one that carries the locusts away (Exodus 10:19).",
+  "Breath, and so life: every creature has “the breath of life” (Genesis 6:17), and Job has it as long as he lives (Job 27:3).",
+  "A person's spirit: Pharaoh's is troubled by his dream (Genesis 41:8). “Who can survive a broken spirit?” (Proverbs 18:14).",
+  "The Spirit of God: He hovers over the waters at creation (Genesis 1:2), comes upon Israel's judges (Judges 11:29), and is promised to live within God's people (Ezekiel 36:27).",
+  "A spirit being: one stands before the LORD and speaks (1 Kings 22:21).",
+  "A side or direction, as we speak of the four winds (Ezekiel 42:18).",
+]
+setting = "Ezekiel's valley of bones uses all three main senses. Breath will enter the bones (Ezekiel 37:5), it is called from the four winds (Ezekiel 37:9), and God says, “I will put My Spirit in you and you will live” (Ezekiel 37:14). It is one Hebrew word each time. Its opposite is flesh, which is weak and dies (Isaiah 31:3)."
+greek = "The Septuagint usually has πνεῦμα (pneuma), which has the same range. Jesus uses that in John 3:8: “The wind blows where it wishes”, and so it is with everyone born of the Spirit. When He breathes on the disciples He says, “Receive the Holy Spirit” (John 20:22)."
+inferred = "In some verses the choice between God's Spirit, His breath and a wind is debated, Genesis 1:2 among them. The shared word does not make the Spirit a force: He speaks, teaches and can be grieved (Isaiah 63:10). The soft, breathed end of ruach may echo a breath, but that is only a suggestion."
+
+[H5315]
+meaning = "soul, life, person"
+ids = [["H5315"]]
+definition = "A living being, with its breath, its wants and its feelings: the whole self, alive."
+senses = [
+  "A living creature: the word is used of fish (Genesis 1:20) before it is used of man (Genesis 2:7).",
+  "Life, which can be lost or spared: “a life for a life” (Exodus 21:23), and David valued Saul's (1 Samuel 26:24).",
+  "The inner self that longs and praises: “My soul thirsts for God” (Psalm 42:2). “Bless the LORD, O my soul” (Psalm 103:1).",
+  "A person: the law says it for anyone at all (Leviticus 5:2), and seventy of them went down to Egypt (Exodus 1:5).",
+  "Appetite or desire: a big eater has a great one (Proverbs 23:2), and a powerful man's can be evil (Micah 7:3).",
+  "The throat: Sheol opens its own wide (Isaiah 5:14).",
+  "A dead body, which a Nazirite may not go near (Numbers 6:6).",
+]
+setting = "Many of its uses have to do with need: hunger, thirst and breath. God breathes into the man, and he becomes one (Genesis 2:7). To love God with all your soul (Deuteronomy 6:5) is to love Him with everything that makes you alive. The life is in the blood, and so blood is given on the altar for it (Leviticus 17:11)."
+greek = "The Septuagint has ψυχή (psychē) in most places. Jesus asks what it profits a man to gain the whole world, “yet forfeit his soul” (Mark 8:36), where life and soul are both meant. He also says that people can kill the body “but cannot kill the soul” (Matthew 10:28)."
+inferred = "English “soul” suggests the part of a person that lives on after death. The Hebrew is mostly wider than that. The hope beyond death is there too, as in Psalm 16:10, and Matthew 10:28 states it plainly, so the entry keeps “soul” first."
+
+[H7965]
+meaning = "peace, well-being"
+ids = [["H7965"]]
+definition = "Everything whole and as it should be: in a life, between people, and with God."
+senses = [
+  "Being well: Jacob sends Joseph to see how his brothers are (Genesis 37:14), and Elisha's servant asks a mother, “Is your child all right?” (2 Kings 4:26). It is what people wish each other when they meet and part.",
+  "Safety: a king hopes to return safely from battle (1 Kings 22:28), and God promises Israel nights without fear (Leviticus 26:6).",
+  "Peace between peoples: Solomon has it “on all sides” (1 Kings 4:24).",
+  "Peace with God: He gives it in the priests' blessing (Numbers 6:26). It comes through the Servant, for “the punishment that brought us peace was upon Him” (Isaiah 53:5).",
+  "Trust between friends: “my close friend” is, word for word, the man of my peace (Psalm 41:9).",
+]
+setting = "The root is to be whole or complete, and in another form it is to pay what is owed. Peace is therefore more than quiet. In Psalm 85:10 it kisses righteousness, and in Isaiah 32:17 it is what righteousness produces. False prophets say “Peace, peace” over a wound that has not healed (Jeremiah 6:14), and there is none for the wicked (Isaiah 48:22). Gideon names an altar “The LORD Is Peace” (Judges 6:24), and the promised Son is the “Prince of Peace” (Isaiah 9:6)."
+greek = "The Septuagint usually has εἰρήνη (eirēnē), and the New Testament fills that word with this one's meaning. Jesus says, “My peace I give to you” (John 14:27). Through Him “we have peace with God” (Romans 5:1), and “He Himself is our peace” (Ephesians 2:14)."
+inferred = "How strongly a Hebrew speaker heard “whole” each time the word was used is uncertain, above all in a simple greeting. The link with the root is accepted by the dictionaries."
+
+[H8451]
+meaning = "law, instruction, teaching"
+ids = [["H8451"]]
+definition = "Teaching that shows the way to go, above all what God taught Israel through Moses."
+senses = [
+  "The law given through Moses: he writes it down and gives it to the priests (Deuteronomy 31:9).",
+  "One ruling: the rule for a single offering (Leviticus 7:7), or an answer the priests give when asked (Haggai 2:11).",
+  "God's teaching through a prophet: Isaiah tells the rulers to “listen to the instruction of our God” (Isaiah 1:10), and one day the nations will come to Zion for it (Isaiah 2:3).",
+  "A parent's or a wise person's teaching: a mother's (Proverbs 1:8), or that of the wise, which is “a fountain of life” (Proverbs 13:14).",
+]
+setting = "It is linked with a verb for teaching and pointing the way, and it goes with words for a path and for walking on it. That is why people can love it: “Oh, how I love Your law!” (Psalm 119:97). It revives the soul (Psalm 19:7), and the blessed man thinks about it day and night (Psalm 1:2). Under the new covenant God writes it on the heart (Jeremiah 31:33)."
+greek = "The Septuagint nearly always has νόμος (nomos), “law”, and so the New Testament does too. Jesus came to fulfil it (Matthew 5:17). Paul says that He is “the end of the law, to bring righteousness to everyone who believes” (Romans 10:4)."
+inferred = "Both sides matter. “Law” by itself can sound cold in English, and “instruction” by itself can sound like advice; it has commands, and penalties for breaking them. Most dictionaries take it from a verb meaning teach or point. In Romans 10:4 “end” may be goal, finish, or both."
+
+[H530]
+meaning = "faithfulness, steadiness, trustworthiness"
+ids = [["H530"]]
+definition = "Firmness that can be leaned on, in God or in a person."
+senses = [
+  "God's faithfulness: “great is Your faithfulness!” (Lamentations 3:23). It reaches to the clouds (Psalm 36:5), and He will not betray it even when David's sons sin (Psalm 89:33).",
+  "Honest dealing: the men who paid the temple's workmen needed no accounts kept (2 Kings 12:15), and God delights in people like that (Proverbs 12:22).",
+  "Truth that can be relied on: in Jeremiah's day it “has disappeared from their lips” (Jeremiah 7:28).",
+  "A post of trust: the temple gatekeepers held one (1 Chronicles 9:22).",
+  "Steadiness: Moses' hands are held up and stay steady until sunset (Exodus 17:12).",
+  "How the righteous live: “the righteous will live by faith” (Habakkuk 2:4).",
+]
+setting = "Its first use in the Bible is a picture of it: a man's tired hands, kept from falling by friends on each side (Exodus 17:12). It comes from the same root as Amen, and as the word for what Abram did when he “believed the LORD” (Genesis 15:6). It is often paired with loving devotion, and Lamentations speaks of it in the ruins of Jerusalem."
+greek = "The Septuagint has πίστις (pistis), “faith”, about as often as ἀλήθεια (alētheia), “truth”. Paul quotes Habakkuk 2:4 with pistis, “The righteous will live by faith” (Romans 1:17 and Galatians 3:11), and Hebrews 10:38 quotes it for people under pressure to turn back."
+inferred = "Whether Habakkuk 2:4 means faith or faithfulness is debated. The Hebrew word leans to faithfulness, and the setting is waiting for what God has promised, which is trust. The entry takes them together: a trust that holds firm. The Septuagint there has “My faith”, meaning God's own faithfulness."
+
+[H3519]
+meaning = "glory, honour, splendour"
+ids = [["H3519"]]
+definition = "The weight of someone's worth, seen or given its due."
+senses = [
+  "God's presence made visible: it fills the tabernacle (Exodus 40:34) and the temple, and the priests cannot stand (1 Kings 8:11). Ezekiel sees it leave (Ezekiel 10:18).",
+  "The honour due to God: “Ascribe to the LORD the glory due His name” (Psalm 29:2). He will not give it to another (Isaiah 42:8).",
+  "The honour of people: God crowned man “with glory and honor” (Psalm 8:5), and a father is owed it by his son (Malachi 1:6).",
+  "Wealth: Jacob is said to have built his from Laban's flocks (Genesis 31:1).",
+  "Splendour of a place: Lebanon's forests have it (Isaiah 35:2).",
+  "One's inmost self: “Awake, my glory!” (Psalm 57:8).",
+]
+setting = "The root is to be heavy. The story of the ark seems to play on it: when the ark is captured old Eli falls, being “heavy” (1 Samuel 4:18), and a child is named Ichabod, for “The glory has departed from Israel” (1 Samuel 4:21). Moses asks, “Please show me Your glory” (Exodus 33:18), and God answers with His goodness and His name (Exodus 33:19). The seraphim say that the whole earth is full of it (Isaiah 6:3)."
+greek = "The Septuagint has δόξα (doxa), which in older Greek meant an opinion; this Hebrew word gave it the sense of God's splendour. John says of Jesus, “We have seen His glory” (John 1:14). Paul speaks of “an eternal weight of glory” (2 Corinthians 4:17), and the Hebrew root can be heard behind it."
+inferred = "The play on “heavy” in 1 Samuel 4 is a reading; the story does not point it out. That Paul had the Hebrew root in mind is likely and not certain. In Psalm 57:8 and Psalm 16:9 some take “glory” as the soul or the tongue; the BSB has “tongue” in the second."
+
+[H3800]
+meaning = "choice gold, as from Ophir"
+ids = [["H3800"]]
+definition = "A poet's word for gold that is prized, often for the place it came from."
+senses = [
+  "Gold from a famous source: three times it is the gold of Ophir (Job 28:16, Psalm 45:9 and Isaiah 13:12), and in Daniel it is “fine gold from Uphaz” (Daniel 10:5).",
+  "Gold that is worn: the queen is adorned with it (Psalm 45:9), and a wise rebuke is like “an ornament of fine gold” (Proverbs 25:12).",
+  "Gold as security: Job has never called it that (Job 31:24), and it cannot buy wisdom (Job 28:19).",
+  "A picture of something splendid: the head of the beloved (Song of Solomon 5:11), and the ruined glory of Zion, “the pure gold has become dull” (Lamentations 4:1).",
+]
+setting = "It usually needs another word to say what kind of gold it is: gold of Ophir, “pure” (Job 28:19) or “good” (Lamentations 4:1). It stands alone in only two of its nine verses, Job 31:24 and Proverbs 25:12. The everyday word for gold, זָהָב (zahav), comes first in those two and in Lamentations 4:1, and this one follows as the richer name. Another word, פַּז (paz), has purity in its own meaning. Job says that trusting in it would be denying God (Job 31:28)."
+greek = "The Septuagint has no settled word for it. Four of the nine times it says only χρυσίον (chrysion), “gold”, as in Job 28:16. In Lamentations 4:1 it has “silver”, and in Job 31:24 and Proverbs 25:12 a precious stone. So the difference is lost in Greek."
+inferred = "“Choice” is reasoned from the words beside it. BDB and the UBS dictionary say only that it is a poetic word for gold, and BDB adds that it is late and perhaps borrowed. “Fine gold” is avoided because in English that means pure gold, and the ASV uses it for paz in all eight verses where paz stands without this word beside it. Strong's explains it as something carved out, which BDB does not follow."
+
+[H6337]
+meaning = "pure gold, the finest"
+ids = [["H6337"]]
+definition = "Gold named for its purity, with nothing mixed in."
+senses = [
+  "Gold fit for a king: God sets “a crown of pure gold” on his head (Psalm 21:3).",
+  "A measure of the highest worth: God's judgments are worth more than much of it (Psalm 19:10), and His commandments are loved above it (Psalm 119:127). Wisdom is better (Proverbs 8:19), and jewels made of it cannot buy her (Job 28:17).",
+  "People and their worth: God will make man scarcer than this gold (Isaiah 13:12), and the sons of Zion, once worth their weight in it, are treated as clay jars (Lamentations 4:2).",
+  "Beauty: the head of the beloved (Song of Solomon 5:11), and the bases on which his legs are set (Song of Solomon 5:15).",
+]
+setting = "No verse adds “pure” or “good” to it, because the word already says so. In Song of Solomon 5:11 it stands straight after another word for gold, כֶּתֶם (ketem), and tells how good that gold is: “purest gold”. It often comes as the step up. It follows the everyday word, זָהָב (zahav), in Psalm 19:10 and Psalm 119:127, and חָרוּץ (charuts) in Proverbs 8:19. Then Scripture says that God's word and His wisdom are worth more."
+greek = "The Septuagint is not settled on it. It has “precious stone” in Psalm 19:10 and Psalm 21:3, “topaz” in Psalm 119:127 and “gold” in Lamentations 4:2. The New Testament has the same picture in other words: “gold refined by fire” (Revelation 3:18), and a city of “pure gold, as pure as glass” (Revelation 21:18)."
+inferred = "“Refined” rests on one use of a related verb, in 1 Kings 10:18, and BDB puts a question mark beside it. Its parallel in 2 Chronicles 9:17 has the ordinary word for “pure”. The firmer evidence is that no quality word is ever added to it, and the step up in the poetry. It is not ranked above ketem: Isaiah 13:12 has this word first and the gold of Ophir second. In Song of Solomon 5:11 the two nouns may also simply stand side by side. That the New Testament verses look back to this word is not claimed."
+
+[G1656]
+meaning = "mercy, kindness to someone in need"
+ids = [["G1656"]]
+definition = "Kindness that sees someone's need and acts on it."
+senses = [
+  "God's mercy in saving us: He is “rich in mercy” (Ephesians 2:4). He saved us “according to His mercy” (Titus 3:5), and by it He gives new birth (1 Peter 1:3).",
+  "God keeping His word to Israel: Mary sings that His mercy reaches “from generation to generation” (Luke 1:50), and Zechariah joins it to “His holy covenant” (Luke 1:72).",
+  "Mercy that people show: the Samaritan is “the one who showed him mercy” (Luke 10:37), and Jesus counts it among “the weightier matters of the law” (Matthew 23:23).",
+  "Mercy at the judgment: “Mercy triumphs over judgment” (James 2:13). Believers wait for it (Jude 1:21), and Paul asks it for Onesiphorus (2 Timothy 1:18).",
+  "A greeting: it stands between grace and peace (1 Timothy 1:2 and 2 John 1:3).",
+]
+setting = "It is something done. In Luke 10:37 the Greek says that the Samaritan “did” mercy, and Jesus answers, “Go and do likewise.” At the throne of grace we receive it together with “grace to help us in our time of need” (Hebrews 4:16)."
+hebrew = "In the Septuagint it is the usual word for חֶסֶד (chesed), loyal love. To do mercy to someone is a Hebrew way of speaking: David uses it when he promises kindness to Jonathan's son “for the sake of your father Jonathan” (2 Samuel 9:7). Jesus quotes Hosea 6:6 with this word, “I desire mercy, not sacrifice” (Matthew 9:13). So behind it there often stands a love that keeps its promises."
+inferred = "It stands for chesed in 142 of the 159 places where the Greek for chesed is recorded. How much of that a Greek reader heard is uncertain. Luke 1 is the strongest case, because mercy and covenant stand side by side there."
+
+[G26]
+meaning = "love"
+ids = [["G26"]]
+definition = "Love that sets itself on someone and gives itself for their good."
+senses = [
+  "God's love for us: “While we were still sinners, Christ died for us” (Romans 5:8). Nothing in all creation “will be able to separate us” from it (Romans 8:39).",
+  "What God is: “God is love” (1 John 4:8 and 1 John 4:16).",
+  "The Father's love for the Son: Jesus prays that it may be in His people too (John 17:26).",
+  "Love for one another: by it everyone will know Jesus' disciples (John 13:35). It is patient and kind (1 Corinthians 13:4), and it is “the fulfillment of the law” (Romans 13:10).",
+  "Love that can cool: “the love of most will grow cold” (Matthew 24:12), and the church in Ephesus has left its first love (Revelation 2:4).",
+  "Love feasts: the plural is the name of a meal that believers shared (Jude 1:12).",
+]
+setting = "It begins with God: “not that we loved God, but that He loved us and sent His Son” (1 John 4:10). Its measure is that someone “lay down his life for his friends” (John 15:13). It stands first in the fruit of the Spirit (Galatians 5:22), and of faith, hope and love it is the greatest (1 Corinthians 13:13)."
+hebrew = "In the Septuagint it stands for אַהֲבָה (ahavah), the everyday Hebrew word for love, most often in the Song of Solomon: “love is as strong as death” (Song of Solomon 8:6). The verb beside it, ἀγαπάω (agapaō), is in the command to love the LORD with all your heart (Deuteronomy 6:5)."
+inferred = "The meaning stays “love”; the short word is right. It is often said that this word by itself means a divine, unselfish love. The Septuagint uses it of Amnon's desire for Tamar (2 Samuel 13:15), and people “loved the darkness” with its verb (John 3:19). The Father loves the Son with agapaō in John 3:35 and with phileō in John 5:20. So what is special comes from what God has done, and the definition describes how the New Testament uses the word. Whether John 21:15 means a difference between the two verbs is debated."
+
+[G1242]
+meaning = "covenant, will"
+ids = [["G1242"]]
+definition = "A solemn promise that God makes and binds Himself to; in everyday Greek, a person's will."
+senses = [
+  "The new covenant: “This cup is the new covenant in My blood” (Luke 22:20 and 1 Corinthians 11:25). Jesus is its mediator (Hebrews 9:15), and Paul is its minister (2 Corinthians 3:6).",
+  "God's covenants with Israel: with Abraham (Acts 3:25), whose sign was circumcision (Acts 7:8). Paul counts “the covenants” among Israel's gifts (Romans 9:4).",
+  "The covenant at Sinai: Paul calls its writings “the old covenant” (2 Corinthians 3:14), and sets Sinai beside the promise (Galatians 4:24).",
+  "A will: it “does not take effect until the one who made it has died” (Hebrews 9:17).",
+  "A human agreement: once it is ratified it “cannot be canceled or amended” (Galatians 3:15).",
+]
+setting = "It is joined to blood: “This is My blood of the covenant” (Matthew 26:28) takes up what Moses said at Sinai, “This is the blood of the covenant” (Exodus 24:8). In Hebrews 9:15 and Hebrews 9:16 the two meanings meet. God's people receive an inheritance, and the One who promised it has died."
+hebrew = "In the Septuagint it stands for בְּרִית (berit), “covenant”, nearly every time. Jeremiah's promise of a new one (Jeremiah 31:31) is quoted at length from Hebrews 8:8 on. Greek had another word for a treaty, συνθήκη (synthēkē), which could suggest two equal sides. The translators chose this one, which suits a covenant that God Himself sets up."
+inferred = "It stands for berit in 253 of the 260 places where the Greek is recorded. The reason for choosing it over synthēkē is the suggestion of Moulton and Milligan, as Abbott-Smith reports it. Whether Hebrews 9:16 and Hebrews 9:17 mean a will, or a covenant throughout, is debated; the BSB has “will”. In Galatians 3:15 some also read “will”."
+
+[G1343]
+meaning = "righteousness, right standing, right living"
+ids = [["G1343"]]
+definition = "Being right in God's sight, and the life that goes with it."
+senses = [
+  "Righteousness that God gives: it comes “through faith in Jesus Christ to all who believe” (Romans 3:22). It is a gift (Romans 5:17), “from God on the basis of faith” (Philippians 3:9).",
+  "Righteousness credited: “Abraham believed God, and it was credited to him as righteousness” (Romans 4:3).",
+  "God's own righteousness: at the cross He shows it, “so as to be just and to justify the one who has faith in Jesus” (Romans 3:26).",
+  "Right living: those who hunger and thirst for it are blessed (Matthew 5:6), and whoever practises it is righteous, “just as Christ is righteous” (1 John 3:7).",
+  "Good done for others: Jesus warns against doing it to be seen (Matthew 6:1), and Paul uses it of gifts to the poor (2 Corinthians 9:9).",
+  "The world to come: a new heaven and a new earth, “where righteousness dwells” (2 Peter 3:13).",
+]
+setting = "It belongs with δίκαιος (dikaios), “just, righteous”, and δικαιόω (dikaioō), “to justify”, and Romans 3:26 has all three. To be justified is to be declared righteous. The gift comes first and the life follows: people set free from sin “have become slaves to righteousness” (Romans 6:18)."
+hebrew = "In the Septuagint it is the usual word for צְדָקָה (tsedaqah). Paul takes “credited to him as righteousness” from Genesis 15:6. In 2 Corinthians 9:9 he quotes Psalm 112:9, where the word covers a good man's gifts to the poor."
+inferred = "It stands for tsedaqah in 123 of the 139 places where the Greek is recorded. “The righteousness of God” in Romans 1:17 is debated: what God is, what He gives, or His saving action. Philippians 3:9 speaks plainly of a righteousness from God. In Matthew 5:6 and Matthew 6:33 it may mean a right life, God putting things right, or both."
+
+[G2434]
+meaning = "atoning sacrifice, propitiation"
+ids = [["G2434"]]
+definition = "What takes away sin and turns away God's judgment."
+senses = [
+  "Who Jesus is: “He Himself is the atoning sacrifice for our sins”, and for “the sins of the whole world” (1 John 2:2).",
+  "What God's love did: He “sent His Son as the atoning sacrifice for our sins” (1 John 4:10).",
+]
+setting = "John alone uses it in the New Testament, and only these two times. Just before, he calls Jesus “an advocate before the Father” (1 John 2:1), and says that His blood “cleanses us from all sin” (1 John 1:7). So the sin is cleansed, and the sinner has someone to speak for them to the Father. God Himself provides the sacrifice, because He loved us (1 John 4:10)."
+hebrew = "In the Septuagint the Day of Atonement is the day of hilasmos (Leviticus 25:9), for the Hebrew כִּפֻּרִים (kippurim), and in Psalm 130:4 the word stands for “forgiveness”. Its relatives are in the New Testament too. Jesus makes atonement for the sins of the people (Hebrews 2:17). A tax collector prays with the same verb, “have mercy on me, a sinner” (Luke 18:13). The mercy seat, where the blood was sprinkled (Leviticus 16:15), is ἱλαστήριον (hilastērion) in Hebrews 9:5, and Paul uses that word of Christ in Romans 3:25."
+inferred = "Translators divide over the word. “Propitiation” says that God's anger is turned away, and “expiation” that sin is removed. In wider Greek it meant a way of appeasing. In the Septuagint it also covers forgiveness. John's setting has both the advocate and the cleansing, so the definition says both. How “the whole world” is meant in 1 John 2:2, every person or people of every nation, is debated too."
+
+[G4151]
+meaning = "spirit, breath, wind"
+ids = [["G4151"]]
+definition = "Spirit: above all the Spirit of God; also a person's own spirit, an unseen being, breath or wind."
+senses = [
+  "The Holy Spirit: He teaches and reminds (John 14:26), speaks (Acts 13:2), and “intercedes for us” (Romans 8:26). He gives gifts to each “as He determines” (1 Corinthians 12:11), and He can be grieved (Ephesians 4:30).",
+  "A person's own spirit: the Spirit Himself “testifies with our spirit that we are God's children” (Romans 8:16). Stephen gives his into Jesus' hands as he dies (Acts 7:59).",
+  "Unseen beings: angels are “ministering spirits” (Hebrews 1:14), and unclean spirits obey Jesus (Mark 1:27).",
+  "An attitude: “a spirit of gentleness” (Galatians 6:1).",
+  "Breath: “the breath of life from God” (Revelation 11:11).",
+  "Wind: “The wind blows where it wishes” (John 3:8).",
+]
+setting = "In John 3:8 one Greek word is both the wind at the start of the verse and the Spirit at the end, and “blows” is the verb it comes from, πνέω (pneō). You hear the wind and cannot see it, and “So it is with everyone born of the Spirit.” It is often set against the flesh, human nature without God (Galatians 5:17)."
+hebrew = "In the Septuagint it is the usual word for רוּחַ (ruach), which has the same range. In Ezekiel 37:9 the breath that raises the slain and “the four winds” are one word, in Hebrew and in Greek."
+inferred = "It stands for ruach in 259 of the 321 places where the Greek is recorded. The noun is neuter in Greek, and that says nothing about whether the Spirit is a person: He speaks, decides and is grieved. At Pentecost the rushing wind is a related word, pnoē (Acts 2:2). In some verses it is open whether God's Spirit or the human spirit is meant, Romans 8:15 and John 4:24 among them."
+
+[G5590]
+meaning = "soul, life, person"
+ids = [["G5590"]]
+definition = "A person's life and inner self."
+senses = [
+  "Life: Jesus came “to give His life as a ransom for many” (Mark 10:45), and the good shepherd lays His down for the sheep (John 10:11).",
+  "The inner self: “My soul is consumed with sorrow” (Mark 14:34), and “My soul magnifies the Lord” (Luke 1:46).",
+  "The soul that people cannot kill: they “kill the body but cannot kill the soul” (Matthew 10:28). John sees “the souls of those who had been slain” (Revelation 6:9).",
+  "A person: about three thousand were added to the church (Acts 2:41), and “only eight souls” were saved in the ark (1 Peter 3:20).",
+  "A living creature: “every living thing in the sea” (Revelation 16:3).",
+]
+setting = "English has to choose between “life” and “soul”, and Jesus uses the one word for both. Whoever loses his life for Him will save it (Mark 8:35), and then, with the same word, “What does it profit a man to gain the whole world, yet forfeit his soul?” (Mark 8:36). The soul can find rest (Matthew 11:29), and it has a Shepherd (1 Peter 2:25)."
+hebrew = "In the Septuagint it stands for נֶפֶשׁ (nephesh) nearly every time, so it carries that word's wide sense of a whole living person. Paul quotes Genesis 2:7 with it: “The first man Adam became a living being” (1 Corinthians 15:45). Peter finds the resurrection in Psalm 16:10, “You will not abandon my soul to Hades” (Acts 2:27)."
+inferred = "It stands for nephesh in 644 of the 669 places where the Greek is recorded. Whether soul and spirit are two parts of a person, or two ways of speaking of the inner person, is debated; 1 Thessalonians 5:23 and Hebrews 4:12 name both. Some Greek thinkers held that the soul cannot die by its nature. In Matthew 10:28 its future is in God's hands."
+
+[G1515]
+meaning = "peace, harmony, well-being"
+ids = [["G1515"]]
+definition = "Things put right between God and people, and between one person and another, and the rest of heart that comes with it."
+senses = [
+  "Peace with God: “we have peace with God through our Lord Jesus Christ” (Romans 5:1).",
+  "Peace between people: Christ “is our peace, who has made the two one” (Ephesians 2:14), Jew and Gentile. We are to “Pursue peace with everyone” (Hebrews 12:14).",
+  "Peace of heart: “My peace I give to you” (John 14:27). God's peace “surpasses all understanding” (Philippians 4:7).",
+  "A greeting or a blessing: “Peace be with you” (John 20:19), and “go in peace” (Luke 7:50). Eighteen New Testament books have it in their opening greeting, as in Romans 1:7.",
+  "The end of war, or safety: a king asks for “terms of peace” (Luke 14:32), and a strong man's goods are secure (Luke 11:21).",
+]
+setting = "Jesus made this peace “through the blood of His cross” (Colossians 1:20). When He greets the disciples with it after He has risen, He shows them His hands and His side (John 20:20). God is “the God of peace” (Romans 15:33), and as the God of peace He “will soon crush Satan under your feet” (Romans 16:20)."
+hebrew = "In the Septuagint it is the usual word for שָׁלוֹם (shalom). In older Greek it was mostly the opposite of war; from shalom it takes in being whole and well. “Go in peace” is how Eli sends Hannah home (1 Samuel 1:17). “Peace to you who were far away and peace to those who were near” (Ephesians 2:17) takes up Isaiah 57:19."
+inferred = "It stands for shalom in 176 of the 193 places where the Greek is recorded. How much of shalom is heard in a simple greeting is uncertain. In Romans 5:1 some manuscripts have it as a call, let us have peace. The BSB and the SBL Greek text have the plain statement."
+
+[G3551]
+meaning = "law, the Law of Moses, a principle"
+ids = [["G3551"]]
+definition = "Law: most often the one God gave through Moses; also the Scriptures that hold it, and a rule or power that governs someone."
+senses = [
+  "The Law of Moses: “the law was given through Moses” (John 1:17), and it is holy (Romans 7:12).",
+  "The Scriptures: “the Law and the Prophets” (Matthew 7:12). Jesus can call a psalm “your Law” (John 10:34).",
+  "Law as a way to be right with God: no one “will be justified in His sight by works of the law” (Romans 3:20).",
+  "A principle or a power at work: “this is the principle I have discovered” (Romans 7:21), and “the law of sin and death” (Romans 8:2).",
+  "The law of Christ: believers fulfil it as they “Carry one another's burdens” (Galatians 6:2). James calls it “the perfect law of freedom” (James 1:25).",
+]
+setting = "Paul says two things about the Law of Moses, and both are true. It is good (1 Timothy 1:8), and it could not give life (Galatians 3:21). It was a guardian “to lead us to Christ” (Galatians 3:24), and He “redeemed us from the curse of the law” (Galatians 3:13). What it asks for is love (Romans 13:10), and God promises to write it on His people's hearts (Hebrews 8:10)."
+hebrew = "In the Septuagint it stands for תּוֹרָה (torah) nearly every time. Torah is also instruction, a father's teaching as well as a judge's rule, and the Greek word brings out the rule. When the New Testament says “law”, the wider Hebrew word is often behind it. The psalm in John 10:34 is Psalm 82:6."
+inferred = "It stands for torah in 188 of the 192 places where the Greek is recorded. In Romans 3:27, Romans 7:21 and Romans 8:2 it is debated whether Paul means a principle or still the Law of Moses; the BSB has “principle” in the first two. “Works of the law” is debated as well: everything the law commands, or the things that marked Jews out, such as circumcision and food. Galatians 3:10 speaks of “everything written in the Book of the Law”."
+
+[G4102]
+meaning = "faith, trust, faithfulness"
+ids = [["G4102"]]
+definition = "Trust that takes God at His word and relies on Him; also the faithfulness of someone who can be trusted."
+senses = [
+  "Trust in God and in Jesus: “Have faith in God” (Mark 11:22). By it a person is justified (Romans 3:28), and by grace we are saved “through faith” (Ephesians 2:8).",
+  "Trust that comes to Jesus for help: “your faith has healed you” (Matthew 9:22), and “Your faith has saved you” (Luke 7:50).",
+  "The faith, what Christians believe: Paul preaches “the faith he once tried to destroy” (Galatians 1:23). It was “entrusted once for all to the saints” (Jude 1:3).",
+  "Faithfulness: God's own, which people's lack of faith cannot cancel (Romans 3:3), and the faithfulness that the Spirit grows in us (Galatians 5:22).",
+  "A pledge or a proof: a promise once made (1 Timothy 5:12), and the proof God gave “by raising Him from the dead” (Acts 17:31).",
+]
+setting = "It comes from hearing the word of Christ (Romans 10:17). Its strength is in the One it trusts: Abraham “was strengthened in his faith and gave glory to God” (Romans 4:20). It shows itself “through love” (Galatians 5:6), and without deeds it is dead (James 2:26). Hebrews calls it “the assurance of what we hope for” (Hebrews 11:1). It belongs with the verb πείθω (peithō), “to persuade”."
+hebrew = "In the Septuagint it stands most often for אֱמוּנָה (emunah), which leans towards faithfulness, a trust that holds firm. Paul quotes Habakkuk 2:4 with it, “The righteous will live by faith” (Romans 1:17). When Abram “believed the LORD” (Genesis 15:6), the Hebrew verb comes from the same root as emunah."
+inferred = "“Faith in Jesus Christ” in Romans 3:22 and Galatians 2:16 can also be read as the faithfulness of Jesus Christ, since the Greek allows both. Galatians 2:16 goes on, “we, too, have believed in Christ Jesus”, which favours the BSB. The Septuagint uses this word for emunah 16 times, and alētheia, “truth”, as often."
+
+[G1391]
+meaning = "glory, splendour, honour, praise"
+ids = [["G1391"]]
+definition = "The splendour of God made visible, and the honour and praise that belong to Him."
+senses = [
+  "God's splendour, seen: “the glory of the Lord shone around them” (Luke 2:9). The Son is “the radiance of God's glory” (Hebrews 1:3).",
+  "The glory of Jesus: “We have seen His glory” (John 1:14). He had it with the Father “before the world existed” (John 17:5), and He will come with it (Matthew 24:30).",
+  "Honour given to God: “do it all to the glory of God” (1 Corinthians 10:31). Herod would not give it, and died (Acts 12:23).",
+  "Honour from people: “they loved praise from men more than praise from God” (John 12:43).",
+  "What waits for God's people: the glory “that will be revealed in us” (Romans 8:18), and a body “raised in glory” (1 Corinthians 15:43).",
+  "Brightness and beauty: the sun, the moon and the stars (1 Corinthians 15:41), and Solomon in his robes (Matthew 6:29).",
+]
+setting = "All have sinned and “fall short of the glory of God” (Romans 3:23), and those who are justified “rejoice in the hope of the glory of God” (Romans 5:2). God gives us its light “in the face of Jesus Christ” (2 Corinthians 4:6), and as we look to Him we “are being transformed into His image” (2 Corinthians 3:18)."
+hebrew = "In the Septuagint it is the usual word for כָּבוֹד (kavod), which comes from weight. The Greek word comes from a verb meaning to think or seem, and in older Greek it was an opinion or a reputation. The Septuagint filled it with the splendour of God. In Isaiah 6:1, where the Hebrew has the train of the Lord's robe filling the temple, the Greek says that the house was full of His glory. John writes that Isaiah “saw Jesus' glory” (John 12:41)."
+inferred = "It stands for kavod in 168 of the 175 places where the Greek is recorded. That John 12:41 points to Isaiah 6 is likely, because John 12:40 has just quoted that chapter; John 12:38 quotes Isaiah 53, so the suffering Servant may be in view as well. In 2 Corinthians 3:18 the verb can mean to look at, or to reflect; the BSB has “reflect”."

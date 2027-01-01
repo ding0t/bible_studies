@@ -98,13 +98,13 @@ class Text:
             form = _verb_form(self.work, word["code"], self.entries[word["id"]]["language"])
             if form in DONE_TO:
                 roles["A0"] = set()
-            for doer in roles["A0"]:
+            for doer in sorted(roles["A0"]):     # a set's own order changes each run, and with it the order of a tie
                 found[word["id"]]["by"][doer] += 1
                 if (doer, word["id"]) not in NOT_ITS_DEED:
                     found[doer]["does"][word["id"]] += 1
             if roles["A0"]:
                 found[word["id"]]["named", form][bool(roles["A0"] & GOD)] += 1
-            for thing in roles["A1"]:
+            for thing in sorted(roles["A1"]):
                 found[word["id"]]["to"][thing] += 1
                 found[thing]["had"][word["id"]] += 1
         return found
@@ -187,7 +187,7 @@ def quoted(conn, hebrew: Text, greek: Text) -> dict[str, list]:
         for q in quotations:
             nearest.setdefault((q[1], q[2]), q)
         found[word] = list(nearest.values())
-    return {w: sorted(set(q), key=lambda q: (_order(q[1]), _order(q[0]))) for w, q in found.items()}
+    return {w: sorted(set(q), key=lambda q: (_order(q[1]), _order(q[0]), q[2])) for w, q in found.items()}
 
 
 def _order(place: tuple) -> tuple:

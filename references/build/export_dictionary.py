@@ -5,7 +5,8 @@
 assets/dictionary/index.json is a line for each word, for searching. assets/dictionary/<H67>.json holds what stands
 behind each entry: how the BSB translates it and where, what the lexicons say, the Greek or Hebrew that answers to it in
 the Septuagint, and its relations. The rest of an entry is its word card's own file (assets/popups/words). UBS and
-unfoldingWord wording is CC BY-SA and stays out of both.
+unfoldingWord wording is CC BY-SA and stays out of both: ubs.json (word_fields.py) has UBS's, for searching by more English and
+by subject.
 
 assets/dictionary/studies/<H26>.json is what the text shows about each word (word_studies.py), by the same groups:
     u  every use: {book: "1:1b0 1:21b0"}, chapter:verse, then its place in `e` as a letter ("-" for none), then in `s`
@@ -23,6 +24,7 @@ from collections import Counter, defaultdict
 import export_popups as popups
 import query
 import versification
+import word_fields
 import word_meanings
 import word_studies
 
@@ -266,6 +268,7 @@ def main() -> None:
         popups.dump(OUT / "studies" / f"{name}.json", data)
     for name, data in articles.items():
         popups.dump(OUT / "articles" / f"{name}.json", data)
+    popups.dump(OUT / "ubs.json", word_fields.export(conn, set(by_number)))
     # How long each book is, so that a word's share of one can be weighed.
     popups.dump(OUT / "books.json", {"H": studies.size[studies.hebrew], "G": studies.size[studies.greek]})
     size = sum(p.stat().st_size for p in OUT.rglob("*.json"))
