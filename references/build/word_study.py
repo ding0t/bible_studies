@@ -13,6 +13,7 @@ import sqlite3
 import string
 from collections import Counter
 
+import dictionary_lookup
 import phrase as phrase_lib
 import query
 from bible_refs import takes_book
@@ -163,11 +164,19 @@ def _senses_at(conn: sqlite3.Connection, place: tuple[str, int, int], senses: di
     return [letter for letter, sense in senses.items() if sense["sense_id"] in here]
 
 
+def _ours(conn: sqlite3.Connection, word_id: str) -> sqlite3.Row | None:
+    """The word in this project's own dictionary. The open edition people can download had none up to 0.22.0."""
+    if not conn.execute("SELECT 1 FROM sqlite_master WHERE name='entries'").fetchone():
+        return None
+    return conn.execute("SELECT meaning, meaning_from, reason FROM entries WHERE word_id=?", (word_id,)).fetchone()
+
+
 def _summary(conn: sqlite3.Connection, word: sqlite3.Row, places: list[tuple[str, int, int]],
              senses_here: list[sqlite3.Row], asked_for: bool) -> dict[str, object]:
     word_id, testament = word["word_id"], word["work_id"]
-    entry = conn.execute("SELECT headword, transliteration, gloss FROM dictionary "
+    entry = conn.execute("SELECT headword, transliteration, gloss, title FROM dictionary JOIN works USING (work_id) "
                          "WHERE word_id=? AND gloss IS NOT NULL", (word_id,)).fetchone()
+    ours = _ours(conn, word_id)
     by_book = dict(conn.execute("SELECT book, COUNT(*) FROM word_ids WHERE word_id=? AND work_id=? GROUP BY 1",
                                 (word_id, testament)))
     total = sum(by_book.values())
@@ -176,7 +185,10 @@ def _summary(conn: sqlite3.Connection, word: sqlite3.Row, places: list[tuple[str
         "word": word["surface_form"], "word_id": word_id,
         "headword": entry["headword"] if entry else word["lemma"],
         "transliteration": entry["transliteration"] if entry else None,
+        **({"meaning": ours["meaning"], "meaning_from": dictionary_lookup.FROM[ours["meaning_from"]]} if ours else {}),
+        **({"why_this_meaning": ours["reason"]} if ours and ours["reason"] and asked_for else {}),
         "dictionary_gloss": entry["gloss"] if entry else None,
+        "dictionary_gloss_from": entry["title"] if entry else None,
         "english_here": _english_of(conn, places, word_id),
         "sense_here": {sense["glosses"] or sense["definition"]: sense["definition"] for sense in senses_here},
         "uses": total,
@@ -274,7 +286,7 @@ def _is_wanted(wanted: str, word: sqlite3.Row, summary: dict) -> bool:
     letters = phrase_lib.letters(wanted)
     if any(letters == phrase_lib.letters(form) for form in (word["surface_form"], word["lemma"], summary["headword"])):
         return True
-    english = " ".join([word["gloss"] or "", summary["dictionary_gloss"] or "",
+    english = " ".join([word["gloss"] or "", summary.get("meaning") or "", summary["dictionary_gloss"] or "",
                         *(e for words in summary["english_here"].values() for e in words)])
     return f" {phrase_lib.words(wanted).strip()} " in phrase_lib.words(english.replace(".", " "))
 

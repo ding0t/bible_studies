@@ -107,7 +107,8 @@ mcp = Server(
         "2. Several lookups that passage_brief does not cover -> research_batch_run (see "
         "research_batch_tools for what it dispatches). One connection per database instead of one "
         "per call: a measured 9x on study-notes.db across twelve lookups.\n"
-        "3. One specific fact -> the individual tool. Which individual a name means, and their "
+        "3. A Hebrew or Greek word on its own, or the words for an English one -> bible_dictionary; "
+        "what it means in a verse -> bible_word_study. Any other fact -> the individual tool. Which individual a name means, and their "
         "family -> bible_names. Where a passage sits and what tells the same story -> "
         "bible_section.\n"
         "4. How often a word occurs -> bible_concordance with count_only=True, one count per "
@@ -212,6 +213,21 @@ def bible_word_study(book: str, chapter: int, verse: int, verse_end: int | None 
     the context; a verse under two senses is one they found open. `counted_apart_from` names words a
     count by lemma would have mixed in."""
     return _lookup("bible_word_study", locals())
+
+
+@mcp.tool()
+def bible_dictionary(word: str, limit: int = 30) -> dict:
+    """A word's whole entry in this site's own dictionary, with no verse needed.
+
+    Gives its meaning and the reason for it, its senses, its verses under the English the BSB has in each, its
+    root and relations, the Greek or Hebrew that answers to it in the Septuagint, where the New Testament quotes it,
+    close words, opposites, and what is still open. Where unlike words share a Strong's number (H8577 is both
+    jackal and sea monster) each is given apart.
+
+    `word` is a Strong's number (H8577, or H8577a for one of them), Hebrew or Greek, how it sounds (chesed), or its
+    English (widow). Several words found are listed in brief: ask again with the number. `limit` is the verses
+    shown under each English. For what the word means in one verse, go on to bible_word_study."""
+    return _lookup("bible_dictionary", locals())
 
 
 @mcp.tool()

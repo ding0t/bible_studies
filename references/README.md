@@ -832,6 +832,7 @@ restart it after a change here.
 | `bible_verse` | One verse: text, word-by-word morphology, translators' notes |
 | `bible_passage` | A range or a whole chapter, text only |
 | `bible_word_study` | The word study behind a verse: senses, counts by writer, the Septuagint link, every use |
+| `bible_dictionary` | A word's whole entry in this site's own dictionary, by number, Hebrew, Greek, sound or English |
 | `bible_search` | Where, and how often, a wording occurs in an open translation |
 | `bible_word` | Every occurrence of a Strong's number or lemma, with form, gloss and domain |
 | `bible_concordance` | References for a Strong's number, or its count in each source |
@@ -889,7 +890,7 @@ schemas.** LM Studio reads `~/.lmstudio/mcp.json` (an `mcpServers` object, same 
 
 **`passage_brief` is the entry point for starting on a passage.** It composes registered batch lookups — a test asserts every request it builds is a tool in `research_batch.REGISTRY`, so it cannot become a second implementation — and returns them in the develop skill's exegesis order. Two things it does that a hand-assembled set of calls reliably does not: it computes **versification unconditionally and puts it first**, flagging a reference whose numbering differs across traditions (the Joel 2:28 / Joel 3:1 class, which raises no error and so goes unnoticed); and it routes a translation name to whichever database actually holds it, so asking for the ESV returns the ESV rather than an empty result from the open database. Per-verse detail is capped at 12 verses and says when it truncated.
 
-**`export_open_edition.py` makes the copy anyone may download.** It takes the works in the `open` tier, less three whose label is not enough (`LEFT_OUT`) and with two whose publishers say more than the label does (`VERIFIED`), each with its reason. It also clears MACULA's `domain_code`: MACULA is CC BY, but those codes are the United Bible Societies', "used with permission". Before packing it checks that no other tier, no unaccounted table and no broken reference is left, and stops if one is. It writes `out/open/` and publishes nothing. To release one: bump the version, run it, put the file's checksum and address in `sources.toml` `[databases.bible-text.open_edition]`, and attach the file, its `.sha256` and `CREDITS.md` to a GitHub release named for the version. For anything else copied out of the full database, check the work's tier with `bible_works` first.
+**`export_open_edition.py` makes the copy anyone may download.** It takes the works in the `open` tier, less three whose label is not enough (`LEFT_OUT`) and with two whose publishers say more than the label does (`VERIFIED`), each with its reason. It also clears MACULA's `domain_code`: MACULA is CC BY, but those codes are the United Bible Societies', "used with permission". Before packing it checks that no other tier, no unaccounted table and no broken reference is left, and stops if one is. It writes `out/open/` and publishes nothing. To release one: bump the version, run it, put the file's checksum and address in `sources.toml` `[databases.bible-text.open_edition]`, and attach the file, its `.sha256`, `CREDITS.md` and the dictionary's own file (`the-way-dictionary-<version>.json`) to a GitHub release named for the version. For anything else copied out of the full database, check the work's tier with `bible_works` first.
 
 ## study-notes.db — commercial study-Bible commentary (external, not in this repo at all)
 
@@ -1175,6 +1176,11 @@ worked until you read the file — check for `<!DOCTYPE` before trusting it. `cc
 primary text.
 
 ## Word study & original-language tools
+
+**For a word on its own, `bible_dictionary`** (`references/build/dictionary_lookup.py`) gives what the site's Dictionary page
+shows, with no verse needed. The meanings, reasons and roots come from `entries` in `bible-text.db` and the rest from the files the page is
+served, so after words are accepted it is up to date once the rebuild in [commands.md](../docs/dev/commands.md) has run. The public
+connector's `word_study` gives the same entry (`app/src/connector/dictionary.js`).
 
 **Start with `bible_word_study`** (`references/build/word_study.py`). It needs no private file: with
 `$BIBLE_MEDIA_ROOT` absent it answers in full. What it rests on:

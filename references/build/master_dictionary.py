@@ -26,7 +26,7 @@ LEXICAL_INDEX = popups.LEXICONS.parents[1] / "hebrew-lexicon" / "LexicalIndex.xm
 # Where BDB's family is that of another reading of the word, and why.
 NOT_THE_ROOT_OF = {"H1222": "BDB reads Job 36:19 as “in distress”; our entry is the other reading, gold"}
 LONGEST_ROOT = 5      # a longer "gloss" is a phrase of a verse
-# Neither table names a work, so export_open_edition.py stops until its WITHOUT_A_WORK says on what terms they go out.
+# Neither table names a work: export_open_edition.py's WITHOUT_A_WORK says on what terms they go out.
 TABLES = """
 DROP TABLE IF EXISTS entries;
 CREATE TABLE entries (              -- this project's own dictionary, a row for each dictionary word

@@ -8,6 +8,7 @@ does. The copy is checked before it is packed, so a new table or a new licence s
 Usage: uv run python export_open_edition.py     # writes out/open/, publishes nothing
 """
 import hashlib
+import json
 import lzma
 import re
 import shutil
@@ -16,6 +17,8 @@ import subprocess
 import tomllib
 from datetime import date
 from pathlib import Path
+
+import export_popups
 
 HERE = Path(__file__).resolve().parent
 FULL = HERE / "out" / "bible-text.db"
@@ -56,7 +59,15 @@ WITHOUT_A_WORK = {
     "dss_lines": "the scrolls, CC BY-NC: emptied",
     "scripture_links": "found by this project, and named by from_work and to_work",
     "sense_uses": "the UBS dictionaries' verse lists, CC BY-SA",
+    "entries": "this project's own dictionary: the author's wording, CC BY 4.0, over STEPBible's (CC BY 4.0) and Brown-Driver-Briggs' (CC0)",
+    "imagery": "the author's own lines, CC BY 4.0",
 }
+
+DICTIONARY_CREDIT = ("The Way's dictionary of biblical Hebrew and Greek, David Ingot, https://the-way.lewy.au, CC BY 4.0. Meanings marked `step` are "
+                     "STEPBible's (Tyndale House Cambridge, STEPBible.org, CC BY 4.0), some with their wording tidied; those marked `bdb` are from "
+                     "Brown-Driver-Briggs (BibleAquifer, CC0). Hebrew roots follow the Open Scriptures Hebrew lexicon (CC BY 4.0) and Greek ones "
+                     "Strong's. Counts are worked out from MACULA Hebrew and Greek (Clear Bible, CC BY 4.0). Verses are quoted from the Berean "
+                     "Standard Bible (public domain). Say so if you change anything.")
 
 _NOT_OPEN = re.compile(r"\b(?:NC|ND|unknown|null|non-?commercial)\b", re.I)
 
@@ -124,10 +135,31 @@ def credits(conn: sqlite3.Connection) -> str:
         "is a trademark of eBible.org.", "",
         "**What is left out.** The Dead Sea Scrolls and other non-commercial texts, texts with no clear terms, and the "
         "semantic-domain codes in MACULA, which the United Bible Societies gave MACULA permission to use.", "",
+        f"**The dictionary** (`entries` and `imagery`, and the file of its own). {DICTIONARY_CREDIT}", "",
         "| Text | Name in the database | Licence | Credit |", "|---|---|---|---|"]
     lines += ["| " + " | ".join(str(v or "").replace("|", "/") for v in (title, f"`{work}`", terms, credit)) + " |"
               for work, title, terms, credit in rows]
     return "\n".join(lines) + "\n"
+
+
+def dictionary(conn: sqlite3.Connection) -> dict:
+    """Our own dictionary by itself, for anyone who wants no more than that."""
+    doubts = export_popups.doubts()
+    senses = {word: d["senses"] for word, d in export_popups.decisions().items() if d["decision"] == "accept" and d.get("senses")}
+    rows = conn.execute("SELECT * FROM entries ORDER BY substr(number, 1, 1) DESC, CAST(substr(number, 2) AS INTEGER), word_id")
+    names = [c[0] for c in rows.description]
+    words = [{k: v for k, v in zip(names, row) if v is not None} for row in rows]
+    for w in words:
+        # Both are of the whole number, as the reason is.
+        w |= {k: of[w["number"]] for k, of in (("senses", senses), ("still_open", doubts)) if w["meaning_from"] == "author" and w["number"] in of}
+    return {"title": "Dictionary of biblical Hebrew and Greek", "version": VERSION, "made": date.today().isoformat(), "licence": "CC BY 4.0",
+            "credit": DICTIONARY_CREDIT,
+            "fields": {"word_id": "a Strong's number, with a letter where unlike words share it", "number": "the Strong's number alone",
+                       "meaning_from": "author: weighed for The Way; step: STEPBible; bdb: Brown-Driver-Briggs",
+                       "reason": "why the author settled on it, for every word that shares the number", "senses": "for the number, each with its verses",
+                       "still_open": "what is not certain", "root": "the word it grew from", "root_meaning": "what the lexicon says that root means",
+                       "uses": "in the Hebrew Bible or the Greek New Testament", "septuagint_uses": "Greek words only"},
+            "words": words}
 
 
 def main() -> None:
@@ -141,6 +173,7 @@ def main() -> None:
         raise SystemExit("not fit to publish:\n  " + "\n  ".join(found))
     conn.execute("VACUUM")  # deleted rows stay in the file until this runs
     (OUT / "CREDITS.md").write_text(credits(conn), encoding="utf-8")
+    (OUT / f"the-way-dictionary-{VERSION}.json").write_text(json.dumps(dictionary(conn), ensure_ascii=False, indent=1), encoding="utf-8")
     texts = conn.execute("SELECT COUNT(*) FROM works").fetchone()[0]
     conn.close()
 

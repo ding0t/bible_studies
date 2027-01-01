@@ -4,7 +4,8 @@ An operationalized version of the diachronic → synchronic → conclusion metho
 
 Phase 4 of [SKILL.md](SKILL.md) links here. Use the full method below for words that are load-bearing or ambiguous in context (Paul's "righteousness" in Rom. 1:17, "flesh" in Rom. 8, etc.) — not for every noun that happens to have a Strong's number. For a routine term, the lighter treatment already in Phase 4 (Strong's number, gloss, pronunciation) is sufficient; reaching for the full apparatus below on a word whose meaning isn't actually in question is padding, not rigor.
 
-**Start from `bible_word_study`**, with `word` set to the term. One call gives Step 1 its Septuagint link
+**Start from `bible_word_study`**, with `word` set to the term. (`bible_dictionary` gives the word's entry in
+this site's own dictionary with no verse needed: its meaning and why, close words, opposites, and what is still open.) One call gives Step 1 its Septuagint link
 and Step 2 its uses by writer, each marked with the sense the UBS dictionary gives it, so the same
 question gets the same evidence every time. The judgment is still yours: test the sense listed for the
 passage against the context, and where two are listed, say why you took one or kept both.

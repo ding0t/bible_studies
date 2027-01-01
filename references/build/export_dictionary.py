@@ -214,6 +214,8 @@ def main() -> None:
     written = {(r["work_id"], r["word_id"]): r["entry"] for r in conn.execute(
         "SELECT work_id, word_id, entry FROM dictionary WHERE work_id IN ('bdb', 'abbott-smith') AND entry IS NOT NULL")}
     studies = Studies(conn, brief)
+    # The cards have the author's meanings on them by now; this is what STEPBible itself says.
+    step_greek = popups.read_lexicon(next(popups.LEXICONS.glob("TBESG*.txt")), "G", english=popups.translated_as(conn))
     shards: dict[str, dict] = defaultdict(dict)
     articles: dict[str, dict] = defaultdict(dict)
     waiting = []      # what the word studies need, once every word's English is known
@@ -241,7 +243,7 @@ def main() -> None:
                     articles[shard(number)].setdefault(number, {})[letters] = ["BDB", article(text, True, english)]
         else:
             hebrew = worth_showing(hebrew_behind[number], kind, cards)
-            found["-"], given = entry(greek_uses[number], cards[number]["g"], [("Abbott-Smith", w.greek.get(number))], hebrew,
+            found["-"], given = entry(greek_uses[number], step_greek[int(number[1:])]["g"], [("Abbott-Smith", w.greek.get(number))], hebrew,
                                       [k for k in kin[number] if k != number], brief, w.known, kind == "verb", new)
             if number in sources:
                 found["-"]["h"] = 1

@@ -393,7 +393,9 @@ def settle(cards: dict[int, dict], language: str = "H") -> None:
     doubt = doubts()
     for word, settled in decisions().items():
         if word[0] == language and settled["decision"] == "accept":
-            cards[int(word[1:])].update({"g": settled["meaning"], "y": settled["reason"]} | ({"d": doubt[word]} if word in doubt else {}))
+            # Words sharing a number can mean the same, and a reader needs it said once.
+            meaning = "; ".join(dict.fromkeys(settled["meaning"].split("; ")))
+            cards[int(word[1:])].update({"g": meaning, "y": settled["reason"]} | ({"d": doubt[word]} if word in doubt else {}))
 
 
 def lexicons(conn) -> tuple[dict[int, dict], dict[int, dict], dict[str, Counter]]:
@@ -850,7 +852,7 @@ def export_originals(conn, grammar: dict, used: dict) -> int:
                     letters = set().union(*(standing[(book, *hv)][number] for hv in segments)) or set(placed.get((book, c, v, number), ""))
                     if not letters or not letters <= set(several[number]):
                         here[number] = "".join(sorted(letters))
-                for number in {w[1] for w in words if w[1] in senses}:
+                for number in dict.fromkeys(w[1] for w in words if w[1] in senses):
                     found = [senses[number].at((book, c, v), i, w[3] or "") for i, w in enumerate(w for w in words if w[1] == number)]
                     if any(found):
                         chapters[c].setdefault("u", {}).setdefault(str(v), {})[number] = found

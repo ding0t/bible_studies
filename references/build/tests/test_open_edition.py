@@ -36,6 +36,16 @@ def test_only_what_may_be_passed_on_is_left(conn):
     assert "Wayne A. Mitchell" in export.credits(conn)
 
 
+def test_the_dictionary_goes_out_with_whose_each_meaning_is():
+    if not lookup.query.DB_PATH.exists():
+        pytest.skip("out/bible-text.db not built")
+    made = export.dictionary(lookup.query.connect())
+    of = {w["word_id"]: w for w in made["words"]}
+    assert of["H2617a"]["meaning_from"] == "author" and of["H2617a"]["reason"] and of["H2617a"]["senses"]
+    assert of["H1"]["meaning_from"] == "step" and "reason" not in of["H1"]
+    assert "STEPBible" in made["credit"]
+
+
 def test_a_work_numbered_by_one_that_is_gone_stops_the_export(conn):
     """The first trial left two Bibles numbered as a third it had removed, and most lookups failed."""
     conn.execute("UPDATE works SET numbered_as='scrollmapper-LEB' WHERE work_id='berean-bsb'")

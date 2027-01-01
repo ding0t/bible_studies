@@ -70,7 +70,9 @@ short. `AGENTS.md` keeps the rules that break things if forgotten.
   than the deploy, except the language data, which changes only when re-exported and published.
   Which translations it serves is `TRANSLATIONS` in `export_connector.py`, written to
   `assets/lang/translations.json`; the tools read that. `check_quotations` (`quotations.js`) follows
-  the rules of `references/build/quotation_check.py`. MACULA's semantic-domain codes are left out:
+  the rules of `references/build/quotation_check.py`. `word_study` (`dictionary.js`) gives a word's entry from the files the
+  Dictionary page is served, under the names `bible_dictionary` uses (`references/build/dictionary_lookup.py`): a field added to one
+  belongs in the other. MACULA's semantic-domain codes are left out:
   they are the United Bible Societies', used by permission given to MACULA alone.
   The early church writings are `assets/lang/fathers/`, from `export_fathers.py`, read by `fathers.js`. A citation
   is read there and in `references/build/fathers.py` by the same rules, and both are tested on `fathers_citations.json`.
@@ -160,8 +162,8 @@ short. `AGENTS.md` keeps the rules that break things if forgotten.
   looks, pictures and wordplays the author accepted from
   `word_imagery.py`'s suggestions. Unlike words can share a Strong's number, so a card lists each (`m`), and
   a chapter's original file says which one a verse has (`h`) unless it is the commonest. A card opened from
-  Job 41:7 then says "fishing spear" and from Psalm 150:5 "cymbals". Neither table names a work, so
-  `export_open_edition.py` stops until `WITHOUT_A_WORK` says on what terms they are published.
+  Job 41:7 then says "fishing spear" and from Psalm 150:5 "cymbals". Both go out with the open
+  edition under CC BY 4.0, and the dictionary also as a JSON file of its own (`export_open_edition.py`).
 - **The question box on the home page (`app/src/entries/ask.js`)** finds the studies nearest a reader's question by
   meaning. It writes no answer. Three pieces share one settings file, `app/src/utils/questionSearch.json`:
   - `question_search.py --export` reads every section of every published study into the embedding model on this
