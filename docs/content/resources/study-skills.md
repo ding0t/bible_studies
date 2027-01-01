@@ -5,7 +5,7 @@ description: "The written instructions the AI behind this site follows to build,
 tags: ["ai", "study-method", "getting-started"]
 draft: false
 date_created: 2026-11-24
-date_modified: 2027-01-01
+date_modified: 2027-01-02
 ai_provider_models:
   - anthropic/claude-opus-5.5
   - anthropic/claude-opus-5.6

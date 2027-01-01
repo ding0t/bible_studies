@@ -82,8 +82,8 @@ connect = "ro"
 # The open texts alone, for anyone who would rather not build: made by export_open_edition.py and downloaded by
 # fetch_open_edition.py, which refuses a file that does not match this checksum.
 [databases.bible-text.open_edition]
-url = "https://github.com/ding0t/bible_studies/releases/download/bible-text-0.22.0/bible-text-open-0.22.0.db.xz"
-sha256 = "d6578eecd8e98e828723c2ef85bce04ca93c9c7e7c1ff10939dab49d6210c663"
+url = "https://github.com/ding0t/bible_studies/releases/download/bible-text-0.26.0/bible-text-open-0.26.0.db.xz"
+sha256 = "f46328d1108307106a614891ff0ccbc302fdb63553b74ff935152278501e6301"
 
 [databases.study-notes]
 path = "${media.local_only_build}/study-notes.db"

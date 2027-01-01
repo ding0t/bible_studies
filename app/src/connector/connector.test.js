@@ -84,9 +84,35 @@ test('John 21:15-17 shows two Greek words behind "love"', async () => {
 });
 
 test('a word study counts and lists occurrences', async () => {
-  const word = await call('word_study', { strongs: 'G2894' });
-  assert.equal(word.lemma.normalize('NFC'), 'κόφινος'.normalize('NFC'));
-  assert.ok(word.verses_in_the_hebrew_or_greek_text >= 6);
+  const { words } = await call('word_study', { strongs: 'G2894' });
+  assert.equal(words[0].headword.normalize('NFC'), 'κόφινος'.normalize('NFC'));
+  assert.ok(words[0].uses >= 6);
+  assert.match(Object.values(words[0].verses_by_english).join(), /Matthew 14:20/);
+});
+
+test('words that share a number are told apart, each with its own verses', async () => {
+  const { words, why_this_meaning: why } = await call('word_study', { strongs: 'H8577' });
+  const [monster, jackal] = words;
+  assert.match(jackal.meaning, /^jackal/);
+  assert.match(Object.values(jackal.verses_by_english).join(), /Micah 1:8/);
+  assert.match(Object.values(monster.verses_by_english).join(), /Genesis 1:21/);
+  assert.match(monster.meaning_from, /^this site/);
+  assert.ok(why);
+  const alone = await call('word_study', { strongs: 'H8577a' });
+  assert.deepEqual(alone.words.map((w) => w.word_id), ['H8577a']);
+});
+
+test('a verse names the word it has, where unlike words share the number', async () => {
+  const chesed = async (reference) =>
+    (await call('beneath_the_english', { reference })).verses[0].words.find((w) => w.strongs === 'H2617');
+  assert.equal((await chesed('Proverbs 14:34')).gloss, 'disgrace');
+  assert.match((await chesed('Psalm 136:1')).gloss, /^loving devotion/);
+  assert.doesNotMatch((await chesed('Psalm 136:1')).gloss, /disgrace/);
+});
+
+test('a meaning nobody has weighed is credited to its lexicon', async () => {
+  const { words } = await call('word_study', { strongs: 'H1' });
+  assert.match(words[0].meaning_from, /^STEPBible/);
 });
 
 test('Hebrews 10:5 traces to Psalm 40', async () => {

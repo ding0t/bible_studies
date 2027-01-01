@@ -56,6 +56,9 @@ If no word says it, describe it in your own words and ask for the **closest in m
 
 ## Sources
 
+You can [download the dictionary](https://github.com/ding0t/bible_studies/releases/tag/bible-text-0.26.0) as one file, or the
+whole Bible database with the dictionary in it. Both are free to use and share, with credit.
+
 Meanings: STEPBible.org (CC BY 4.0), corrected by this site, Brown–Driver–Briggs (public domain) and Abbott-Smith
 (CC BY 4.0). English renderings: the Berean Interlinear and the Berean Standard Bible (public domain). Hebrew and Greek
 words, counts, and who does what: MACULA (CC BY 4.0). Its tagging is careful work and can still slip, so read the

@@ -1,6 +1,7 @@
 // Where the connector's data comes from. Everything is a static file the site already serves:
 // the original-language shards (references/build/export_connector.py, assets/lang/), the pop-up
-// verse and lexicon files (export_popups.py, assets/popups/), the study index and markdown copies
+// verse and lexicon files (export_popups.py, assets/popups/), the Dictionary's word files
+// (assets/dictionary/ and assets/close/), the study index and markdown copies
 // (hooks/llms.py), and the page-scan study index (hooks/popups.py). The Worker reads them through
 // its ASSETS binding and the tests read them from a built site directory, so one loader function
 // is all that differs.
@@ -26,6 +27,12 @@ export function createData(fetchText) {
     chapter: (book, chapter) => json(`assets/lang/chapters/${book}/${chapter}.json`),
     lexicon: (id) =>
       json(`assets/popups/words/${bucket(id)}.json`).then((d) => d?.[id.slice(1)] ?? null),
+    // The Dictionary page's files (export_dictionary.py, close_words.py)
+    evidence: (id) => json(`assets/dictionary/${bucket(id)}.json`).then((d) => d?.[id] ?? null),
+    wordStudies: (id) =>
+      json(`assets/dictionary/studies/${bucket(id)}.json`).then((d) => d?.[id] ?? null),
+    closeWords: (id) => json(`assets/close/${bucket(id)}.json`).then((d) => d?.[id] ?? null),
+    cardChapter: (book, chapter) => json(`assets/popups/original/${book}/${chapter}.json`),
     usage: (id) =>
       json(`assets/lang/words/${bucket(id)}.json`).then((d) => d?.[id.slice(1)] ?? null),
     // The site's reading translation, as export_popups.py wrote it; `t` names which.

@@ -141,7 +141,7 @@ export const TOOLS = [
     name: 'beneath_the_english',
     title: 'Beneath the English',
     description:
-      'For each English phrase of a verse, the Hebrew or Greek word it translates, with lemma, Strong\'s number, transliteration and gloss. Answers "what is the Greek word for love in John 21:15?". Up to 12 verses.',
+      'For each English phrase of a verse, the Hebrew or Greek word it translates, with lemma, Strong\'s number, transliteration and its meaning in this site\'s dictionary. Answers "what is the Greek word for love in John 21:15?". Up to 12 verses.',
     inputSchema: { type: 'object', properties: { reference: ref }, required: ['reference'] },
     run: scripture.beneathTheEnglish,
   },
@@ -157,7 +157,7 @@ export const TOOLS = [
     name: 'word_study',
     title: 'Word study',
     description:
-      'A Hebrew or Greek word by Strong\'s number (e.g. "G25", "H2617"), or by a reference and the English word there: lemma, transliteration, gloss, counts in the Old Testament, Septuagint and New Testament, every occurrence, the books it clusters in, how the ULT translates it, and the studies on this site that discuss it.',
+      'A Hebrew or Greek word\'s entry in this site\'s own dictionary, by Strong\'s number (e.g. "G25", "H2617") or by a reference and the English word there: its meaning and the reason for it, its senses, its verses under the English each has, its root, the words it keeps company with, the Greek or Hebrew that answers to it in the Septuagint, where the New Testament quotes it, close words and opposites, what is still open, and the studies on this site that discuss it. Where unlike words share a number (H8577 is jackal and sea monster) each is given apart.',
     inputSchema: {
       type: 'object',
       properties: {

@@ -2,6 +2,7 @@
 // what a translation hides, who is acting, what a verse quotes, and what the manuscripts say.
 // Every answer is looked up in the data, and carries the sources it came from.
 
+import { entryOf, wordHere } from './dictionary.js';
 import { readRef, refLabel, splitLabel, versesOf } from './data.js';
 
 const MAX_VERSES = 12;
@@ -17,6 +18,11 @@ export const SOURCES = {
   uwNotes: 'unfoldingWord Hebrew Bible and Greek NT notes (CC BY-SA 4.0)',
   dss: 'Dead Sea Scrolls biblical texts (CC BY-NC 4.0), compared at lemma level',
   openbible: 'OpenBible.info cross-references (CC BY)',
+  dictionary:
+    "The Way's own dictionary, David Ingot (CC BY 4.0): meanings this site has weighed, and STEPBible's or Brown-Driver-Briggs' for the rest",
+  lexicons: 'Brown-Driver-Briggs and Abbott-Smith (public domain)',
+  bsb: 'Berean Standard Bible and its interlinear (public domain)',
+  ubs: 'United Bible Societies dictionary of Biblical Hebrew, for synonyms and opposites (CC BY-SA 4.0)',
   links: "The Way's scripture links, derived from the texts (CC BY 4.0)",
   grammar: 'unfoldingWord Hebrew Grammar (CC BY-SA 4.0)',
 };
@@ -71,6 +77,16 @@ async function withLexicon(data, ids) {
   return out;
 }
 
+async function cardChapters(data, verses) {
+  // Only Hebrew numbers cover unlike words, or have their senses settled verse by verse.
+  const wanted = new Map(verses.filter((v) => v.data.words?.some((w) => w[1]?.[0] === 'H')).map((v) => [`${v.book} ${v.chapter}`, v]));
+  return Object.fromEntries(
+    await Promise.all(
+      [...wanted].map(async ([key, v]) => [key, await data.cardChapter(v.book, v.chapter)])
+    )
+  );
+}
+
 export async function readPassage(data, { reference, translations, include_original = true }) {
   const [{ verses, note }, held] = await Promise.all([
     passage(data, reference, 40),
@@ -117,6 +133,7 @@ export async function beneathTheEnglish(data, { reference }) {
     data,
     verses.flatMap((v) => (v.data.align ?? []).map((a) => a[2]))
   );
+  const chapters = await cardChapters(data, verses);
   return {
     reference,
     note,
@@ -133,13 +150,12 @@ export async function beneathTheEnglish(data, { reference }) {
           original,
           lemma,
           strongs,
-          transliteration: lex?.t,
-          gloss: lex?.g,
+          ...wordHere(lex, chapters[`${book} ${chapter}`], verse, strongs),
           part_of_speech: lex?.p,
         };
       }),
     })),
-    sources: [SOURCES.ult, SOURCES.stepbible],
+    sources: [SOURCES.ult, SOURCES.dictionary, SOURCES.stepbible],
   };
 }
 
@@ -161,35 +177,18 @@ export async function wordStudy(data, { strongs, reference, english }) {
     throw new Error(
       'Give a Strong\'s number ("G25", "H2617"), or a reference and the English word to look up.'
     );
-  const [lex, usage, studies] = await Promise.all([
-    data.lexicon(id),
+  const letter = /\d([a-z])\s*$/.exec(String(strongs ?? ''))?.[1];
+  const [entry, usage, studies] = await Promise.all([
+    entryOf(data, id, letter),
     data.usage(id),
     data.studiesByPassage(),
   ]);
-  if (!lex && !usage) throw new Error(`No entry for ${id}.`);
-  const occurrences = usage?.occurrences ?? [];
-  const byBook = {};
-  for (const label of occurrences) {
-    const r = splitLabel(label);
-    if (r) byBook[r.book] = (byBook[r.book] ?? 0) + 1;
-  }
+  if (!entry) throw new Error(`No entry for ${id}.`);
   const discussing = (studies?.words?.[id] ?? []).map((i) => studies.studies[i]).filter(Boolean);
   return {
-    strongs: id,
-    lemma: lex?.l,
-    transliteration: lex?.t,
-    language: lex?.lang,
-    part_of_speech: lex?.p,
-    gloss: lex?.g,
-    counts: lex?.c,
-    verses_in_the_hebrew_or_greek_text: occurrences.length,
-    books: Object.entries(byBook)
-      .sort((a, b) => b[1] - a[1])
-      .map(([book, n]) => ({ book: refLabel(book, '').trim(), verses: n })),
-    occurrences:
-      occurrences.length <= 60
-        ? occurrences.map(pretty)
-        : { first_60: occurrences.slice(0, 60).map(pretty), total: occurrences.length },
+    ...entry,
+    renderings_in_the_ult_cover:
+      letter || entry.words.length > 1 ? 'every word that has this number' : undefined,
     renderings_in_the_ult: (usage?.renderings ?? []).map(([english, n]) => ({ english, times: n })),
     studies_on_this_site_that_discuss_it: discussing.map((s) => ({
       title: s.t,
@@ -197,7 +196,15 @@ export async function wordStudy(data, { strongs, reference, english }) {
     })),
     caution:
       'A gloss is a starting point. What a word means in a passage is decided by how it is used there and elsewhere, never by its root or etymology alone.',
-    sources: [SOURCES.stepbible, SOURCES.macula, SOURCES.ult],
+    sources: [
+      SOURCES.dictionary,
+      SOURCES.stepbible,
+      SOURCES.lexicons,
+      SOURCES.bsb,
+      SOURCES.macula,
+      SOURCES.ubs,
+      SOURCES.ult,
+    ],
   };
 }
 
@@ -261,7 +268,7 @@ export async function hiddenDistinctions(data, { reference }) {
       'Places in this passage where English hides what the original shows: one English word standing for different Hebrew or Greek words, and one original word translated several ways. Each is a question to investigate, not a conclusion; a different word can be stylistic variation, so read the context before resting anything on it.',
     one_english_word_for_several_original_words: oneEnglishSeveralWords,
     one_original_word_translated_several_ways: oneWordSeveralEnglish,
-    sources: [SOURCES.ult, SOURCES.stepbible],
+    sources: [SOURCES.ult, SOURCES.dictionary, SOURCES.stepbible],
   };
 }
 
@@ -328,6 +335,7 @@ export async function originalWords(data, { reference }) {
     data,
     verses.flatMap((v) => (v.data.words ?? []).map((w) => w[1]))
   );
+  const chapters = await cardChapters(data, verses);
   return {
     reference,
     note,
@@ -338,14 +346,16 @@ export async function originalWords(data, { reference }) {
         const o = wordObject(w);
         delete o.subject;
         delete o.referent;
+        const here = wordHere(lexicon[o.strongs], chapters[`${book} ${chapter}`], verse, o.strongs);
         return {
           ...o,
-          transliteration: lexicon[o.strongs]?.t,
-          lexicon_gloss: lexicon[o.strongs]?.g,
+          transliteration: here.transliteration,
+          lexicon_gloss: here.gloss,
+          sense_here: here.sense_here,
         };
       }),
     })),
-    sources: [SOURCES.macula, SOURCES.stepbible],
+    sources: [SOURCES.macula, SOURCES.dictionary, SOURCES.stepbible],
   };
 }
 

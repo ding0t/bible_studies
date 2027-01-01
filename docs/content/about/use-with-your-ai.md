@@ -5,7 +5,7 @@ description: "How to connect Claude, ChatGPT, GitHub Copilot or another AI assis
 tags: ["reference", "data"]
 draft: false
 date_created: 2026-12-30
-date_modified: 2026-12-30
+date_modified: 2027-01-02
 ai_provider_models:
   - anthropic/claude-opus-5.6
 ---
@@ -155,5 +155,6 @@ a log of requests, which is how faults are found.
 ## Work with the whole database
 
 The Bible database behind this site can be
-[downloaded](https://github.com/ding0t/bible_studies/releases/tag/bible-text-0.20.0) and used offline.
+[downloaded](https://github.com/ding0t/bible_studies/releases/tag/bible-text-0.26.0) and used offline. It
+includes this site's own [dictionary of Hebrew and Greek](../dictionary.md), which is also there as a small file by itself.
 [Getting Started](../resources/getting-started.md) is for people who want to run the tools themselves.
