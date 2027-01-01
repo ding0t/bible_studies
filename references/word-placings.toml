@@ -1,0 +1,338 @@
+# Which of the words sharing a Strong's number a verse has, where the two tagged Hebrew texts number the word
+# differently and so neither can say. export_popups.py reads this for the pop-ups; letters are STEPBible's.
+# A verse here and in the tagged texts follows the tagged texts. Where the Hebrew is written one way and read another,
+# the placing is for the word as written, which is the one the page shows.
+
+[[placed]]
+word = "H352"
+at = { b = ["Ezek 40:9", "Ezek 40:21", "Ezek 40:24", "Ezek 40:26", "Ezek 40:29", "Ezek 40:31", "Ezek 40:33", "Ezek 40:37"], c = ["Ezek 32:21"], d = ["Isa 57:5"] }
+why = "Ezekiel 40 measures a gateway; the chiefs of Ezekiel 32:21 speak; Isaiah 57:5 sets it beside “every luxuriant tree”."
+
+[[placed]]
+word = "H2896"
+at = { a = ["1Sam 16:16", "1Sam 16:23", "1Chr 13:2", "Neh 2:5", "Neh 2:7", "Esth 3:9", "Esth 5:4", "Esth 5:8", "Esth 7:3"] }
+why = "“If it is good to the king”: the everyday word for good."
+
+[[placed]]
+word = "H859"
+at = { c = ["Judg 17:2", "1Kgs 14:2", "2Kgs 4:16", "2Kgs 4:23", "2Kgs 8:1", "Jer 4:30", "Ezek 36:13"] }
+why = "The older spelling of “you” to one woman, or to a city or land spoken to as a woman."
+
+[[placed]]
+word = "H7462"
+at = { b = ["Gen 13:7", "Gen 13:8", "Gen 26:20", "1Sam 21:7", "Isa 38:12", "Isa 44:28", "Zech 11:17"] }
+why = "Herdsmen and shepherds."
+
+[[placed]]
+word = "H7203"
+at = { a = ["1Chr 9:22", "1Chr 26:28", "1Chr 29:29", "2Chr 16:7", "2Chr 16:10", "Isa 30:10"] }
+why = "People who see: Samuel, Hanani, and the seers told to stop."
+
+[[placed]]
+word = "H2532"
+at = { b = ["2Chr 20:25", "Dan 10:3", "Dan 10:11", "Dan 10:19", "Dan 11:38", "Dan 11:43"] }
+why = "The feminine plural, “precious things”."
+
+[[placed]]
+word = "H2530"
+at = { b = ["Ezra 8:27"] }
+why = "The same feminine plural as H2532b."
+
+[[placed]]
+word = "H1004"
+at = { b = ["2Sam 15:17", "2Chr 34:6", "Isa 10:32", "Isa 15:2"] }
+why = "A house: the last house, and a temple in Isaiah 15:2. Isaiah 10:32 is written “house of Zion” and read “daughter of Zion”; 2 Chronicles 34:6 is written “their houses” and read otherwise."
+
+[[placed]]
+word = "H6030"
+at = { b = ["Ps 60:5", "Prov 29:19"] }
+why = "“Answer us”, and a servant who gives no answer."
+
+[[placed]]
+word = "H5892"
+at = { b = ["Judg 10:4", "2Kgs 20:4", "1Chr 4:12"] }
+why = "Towns; Ir-nahash, “city of Nahash”. 2 Kings 20:4 is written “the city” and read “the courtyard”."
+
+[[placed]]
+word = "H6696"
+at = { a = ["Deut 14:25", "2Kgs 5:23"], c = ["Exod 32:4"] }
+why = "Silver is tied up to carry; the calf is given its form, as the pillars are in 1 Kings 7:15."
+
+[[placed]]
+word = "H5921"
+at = { a = ["1Sam 20:24", "Ezek 9:5"] }
+why = "The single word, where the other meaning belongs to a phrase of three. Both are written “upon” and read as another word."
+
+[[placed]]
+word = "H7628"
+at = { a = ["Deut 21:13", "2Chr 6:37", "2Chr 6:38"] }
+why = "The clothes and the land of their captivity."
+
+[[placed]]
+word = "H6887"
+at = { b = ["2Chr 28:20", "Ps 59:16", "Ps 102:2"] }
+why = "The word for being tight or in straits, as in 1 Samuel 28:15 and, of the same king, 2 Chronicles 28:22."
+
+[[placed]]
+word = "H6862"
+at = { b = ["Job 36:19", "Lam 1:20"] }
+why = "Distress."
+
+[[placed]]
+word = "H2416"
+at = { a = ["1Sam 20:31", "2Sam 23:20"] }
+why = "The son of Jesse is alive. 2 Samuel 23:20 is written “a living man” and read “a man of valour”."
+
+[[placed]]
+word = "H834"
+at = { a = ["2Sam 23:21", "Ezek 3:15"] }
+why = "Both are written “who, which” and read as another word: “a man”, and “I sat”."
+
+[[placed]]
+word = "H3559"
+at = { a = ["2Chr 33:16", "Prov 21:29"] }
+why = "He set the altar in place; he makes his way sure."
+
+[[placed]]
+word = "H2342"
+at = { a = ["Jer 4:19", "Ps 87:7"] }
+why = "He writhes in pain. In Psalm 87:7 they whirl, and so dance; the pipers of 1 Kings 1:40 are spelled from another word."
+
+[[placed]]
+word = "H518"
+at = { b = ["Ruth 3:12", "Jer 39:12"] }
+why = "It follows ki, as the two-word phrase. Written in both verses and passed over in reading."
+
+[[placed]]
+word = "H3588"
+at = { a = ["Judg 16:25", "Lam 4:3"] }
+why = "The single word, where the other meanings belong to phrases. Each is the first part of one word as it is read."
+
+[[placed]]
+word = "H2720"
+at = { b = ["Neh 2:3", "Neh 2:17"] }
+why = "Jerusalem lies in ruins."
+
+[[placed]]
+word = "H3543"
+at = { a = ["Lev 13:6", "Lev 13:56"] }
+why = "The mark has faded."
+
+[[placed]]
+word = "H5116"
+at = { a = ["Ps 74:20", "Lam 2:2"] }
+why = "The noun, an abode of flocks or people. The other word describes a person, and stands only in Psalm 68:12."
+
+[[placed]]
+word = "H3739"
+at = { a = ["Job 6:27", "Job 41:6"] }
+why = "Traders bargaining, over a friend and over Leviathan."
+
+[[placed]]
+word = "H1121"
+at = { a = ["1Kgs 4:10"] }
+why = "Ben-hesed, “son of Hesed”."
+
+[[placed]]
+word = "H2490"
+at = { a = ["Prov 26:10"] }
+why = "An archer who wounds."
+
+[[placed]]
+word = "H3162"
+at = { a = ["Jer 48:7"] }
+why = "Written yachad and read yachdav; both are “together”."
+
+[[placed]]
+word = "H5483"
+at = { a = ["Jer 8:7"] }
+why = "A bird, between the turtledove and the thrush."
+
+[[placed]]
+word = "H7760"
+at = { a = ["Ezek 14:8"] }
+why = "I will make him a sign."
+
+[[placed]]
+word = "H4759"
+at = { a = ["Ezek 43:3"] }
+why = "The visions Ezekiel saw."
+
+[[placed]]
+word = "H520"
+at = { a = ["Ezek 42:16"] }
+why = "A measurement: written “cubits” and read “hundred”."
+
+[[placed]]
+word = "H6031"
+at = { b = ["Isa 25:5"] }
+why = "The song of the ruthless is brought low."
+
+[[placed]]
+word = "H2742"
+at = { a = ["Lev 22:22"] }
+why = "An animal that is cut."
+
+[[placed]]
+word = "H7287"
+at = { a = ["Joel 3:13"] }
+why = "Treading the winepress, from the word for treading down and so ruling. Others read “go down”, from another word."
+
+[[placed]]
+word = "H2691"
+at = { b = ["Deut 2:23"] }
+why = "The Avvim lived in villages."
+
+[[placed]]
+word = "H4853"
+at = { b = ["Lam 2:14"] }
+why = "Prophets envisioned these, so they are oracles. The BSB has “burden” for this word at Isaiah 13:1 too."
+
+[[placed]]
+word = "H7311"
+at = { a = ["Num 15:30"] }
+why = "“With a raised hand.”"
+
+[[placed]]
+word = "H4135"
+at = { a = ["Gen 17:11"] }
+why = "The command of the verses around it. The two words mean the same."
+
+[[placed]]
+word = "H2603"
+at = { a = ["Ps 77:9"] }
+why = "Has God forgotten to be gracious?"
+
+[[placed]]
+word = "H8138"
+at = { a = ["Ps 77:10"] }
+why = "The right hand of the Most High has changed. Others read “the years of”, from another word."
+
+[[placed]]
+word = "H4116"
+at = { a = ["Ps 69:17"] }
+why = "Answer me quickly."
+
+[[placed]]
+word = "H4911"
+at = { b = ["Job 17:6"] }
+why = "He is made a byword, a proverb."
+
+[[placed]]
+word = "H4685"
+at = { b = ["Job 19:6"] }
+why = "A net drawn round him."
+
+[[placed]]
+word = "H5433"
+at = { a = ["Deut 21:20"] }
+why = "A drunkard, one who keeps drinking."
+
+[[placed]]
+word = "H5869"
+at = { a = ["Hos 10:10"] }
+why = "Written “their eyes” and read “their iniquities”. The other word is a gate's name."
+
+[[placed]]
+word = "H6677"
+at = { a = ["Hos 10:11"] }
+why = "The heifer's neck."
+
+[[placed]]
+word = "H5737"
+at = { a = ["1Chr 12:38"] }
+why = "Men who come to help in the battle line, as in 1 Chronicles 12:33."
+
+[[placed]]
+word = "H3820"
+at = { a = ["1Sam 25:3"] }
+why = "Written “as his heart” and read “a Calebite”. The other word is part of a place name."
+
+[[placed]]
+word = "H6213"
+at = { a = ["1Sam 14:32"] }
+why = "Written “they did” and read “they swooped”."
+
+[[placed]]
+word = "H6718"
+at = { b = ["Josh 9:5"] }
+why = "Provisions for a journey."
+
+[[placed]]
+word = "H8577"
+at = { a = ["Lam 4:3"], b = ["Ezek 32:2"] }
+why = "Spelled as each other. Pharaoh's monster is one creature in the seas; the jackals nurse their young."
+
+# The BSB's tables give the number of a word that looks the same. The other tagged text and the BSB's own English agree
+# on the word it is.
+[[refiled]]
+word = "H1254"
+at = "2Sam 12:17"
+to = "H1262"
+why = "David would not eat: barah, spelled here as bara, “create”."
+
+[[refiled]]
+word = "H5921"
+at = "Job 24:9"
+to = "H5764"
+why = "The nursing child, ul, spelled here as al, “upon”."
+
+[[refiled]]
+word = "H1121"
+at = "Hos 13:15"
+to = "H996"
+why = "“Among brothers”: beyn, spelled here as ben, “son”."
+
+[[refiled]]
+word = "H5327"
+at = "Jer 2:15"
+to = "H3341"
+why = "Burned. The form is that of Jeremiah 9:12, where the BSB has “scorched”."
+
+[[refiled]]
+word = "H5327"
+at = "Jer 9:12"
+to = "H3341"
+why = "“Scorched like a desert.”"
+
+[[refiled]]
+word = "H5327"
+at = "Jer 46:19"
+to = "H3341"
+why = "Burned, as at Jeremiah 9:12. The ASV has “burnt up”."
+
+[[refiled]]
+word = "H2151"
+at = "Jer 2:36"
+to = "H235"
+why = "“Why gaddest thou about” (ASV), from azal, to go about. The BSB has “impulsive”, from a word for being light."
+
+[[refiled]]
+word = "H1481"
+at = "Jer 30:23"
+to = "H1641"
+why = "“A sweeping tempest” (ASV), from garar, to drag."
+
+[[refiled]]
+word = "H6030"
+at = "Ps 88:1"
+to = "H6031"
+why = "The verb of verse 7, “all Your waves have submerged me”. Others read “to sing”."
+
+[[refiled]]
+word = "H6957"
+at = "Isa 18:2"
+to = "H6978"
+why = "Qav-qav as one word, might: “a powerful nation”. Others hear a measuring line, or strange speech."
+
+[[refiled]]
+word = "H6957"
+at = "Isa 18:7"
+to = "H6978"
+why = "As at Isaiah 18:2."
+
+[[refiled]]
+word = "H7737"
+at = "Job 30:22"
+to = "H7738"
+why = "Storm, as the BSB and the ASV have it. Written otherwise than it is read, and uncertain."

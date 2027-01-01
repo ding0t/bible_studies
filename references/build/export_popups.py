@@ -369,11 +369,31 @@ def decisions() -> dict[str, dict]:
     return tomllib.loads(DECISIONS.read_text(encoding="utf-8")) if DECISIONS.exists() else {}
 
 
+READINGS = Path(__file__).resolve().parents[1] / "word-readings.toml"
+_OPEN = re.compile(r"contested|uncertain|unsettled|not settled|not certain|unclear|unknown|not known|not described|disputed|debated|questions|guess|differ"
+                   r"|divided?\b|perhaps|weighs|is open|\bsome (read|take|say)|\bmany (keep|read|take)|may be (one|a different) word|(^|\. )(Open|Contested)\b", re.I)
+# What a note says to the author about the wording itself.
+_OF_THE_WORDING = re.compile(r"draft|counted|wording|stronger than|TWOT|fits all|belongs? in the meaning|by itself|on its own|alone|too light|left out|sentence is|proposal|entry|\bours?\b|\bwe\b", re.I)
+
+
+def doubts() -> dict[str, str]:
+    """What is not certain about a word, from the note the author read beside the meaning they accepted."""
+    readings, found = tomllib.loads(READINGS.read_text(encoding="utf-8")), {}
+    for word, settled in decisions().items():
+        reading = readings.get(word, {})
+        if settled["decision"] == "accept" and reading.get("meaning") == settled["meaning"] and reading.get("inferred"):
+            kept = " ".join(s for s in re.split(r"(?<=[.”]) (?=[“A-Z])", reading["inferred"]) if not _OF_THE_WORDING.search(s))
+            if _OPEN.search(kept):
+                found[word] = kept
+    return found
+
+
 def settle(cards: dict[int, dict], language: str = "H") -> None:
     """Put the accepted meanings on their entries, each with the reason a reader can open."""
+    doubt = doubts()
     for word, settled in decisions().items():
         if word[0] == language and settled["decision"] == "accept":
-            cards[int(word[1:])].update({"g": settled["meaning"], "y": settled["reason"]})
+            cards[int(word[1:])].update({"g": settled["meaning"], "y": settled["reason"]} | ({"d": doubt[word]} if word in doubt else {}))
 
 
 def lexicons(conn) -> tuple[dict[int, dict], dict[int, dict], dict[str, Counter]]:
@@ -412,7 +432,7 @@ def words_of(conn) -> dict[str, list]:
             at = (r["book"], r["chapter"], r["verse"])
             places[group_of[r["word_id"]]][moved.get(at, at)] = None
     return {n: [[letters_of(rows), rows[0]["headword"], rows[0]["meaning"], sum(r["uses"] for r in rows),
-                 [list(p) for p in places[n, i]] if len(places[n, i]) <= VERSES_OF_A_WORD else [], root_of(rows, heads)]
+                 [list(p) for p in places[n, i]] if len(places[n, i]) <= VERSES_OF_A_WORD else [], root_of(rows, heads), rows[0]["transliteration"]]
                 for i, rows in enumerate(groups)] for n, groups in several.items()}
 
 
@@ -720,6 +740,22 @@ def septuagint_quoted(conn, book: str, chapter: int, verse: int, words: list[lis
 MISPLACED = {"Ezek": {("7307", 37, 9): (2, 3)}}
 
 
+PLACINGS = REPO / "references" / "word-placings.toml"
+
+
+def placings() -> tuple[dict, dict]:
+    """word-placings.toml, by (book, chapter, verse, number): the letter of the word each verse has, and the number of
+    the word it has instead."""
+    def place(reference: str, number: str) -> tuple:
+        book, at = reference.split()
+        chapter, verse = at.split(":")
+        return book, int(chapter), int(verse), number
+
+    data = tomllib.loads(PLACINGS.read_text(encoding="utf-8"))
+    placed = {place(ref, row["word"]): letter for row in data["placed"] for letter, refs in row["at"].items() for ref in refs}
+    return placed, {place(row["at"], row["word"]): row["to"] for row in data["refiled"]}
+
+
 def swap_english(rows: list, number: str, i: int, j: int) -> None:
     uses = [n for n, r in enumerate(rows) if r["strongs_id"] == number]
     a, b = dict(rows[uses[i]]), dict(rows[uses[j]])
@@ -754,6 +790,7 @@ def export_originals(conn, grammar: dict, used: dict) -> int:
         number = re.match(r"H\d+", r["word_id"])[0]
         if number in several:
             standing[r["book"], r["chapter"], r["verse"]][number].add(letter_of(r["word_id"]))
+    placed, refiled = placings()
     files = 0
     books = [r[0] for r in conn.execute("SELECT DISTINCT book FROM interlinear_words")]
     for book in books:
@@ -768,6 +805,9 @@ def export_originals(conn, grammar: dict, used: dict) -> int:
             verses[(r["chapter"], r["verse"])].append(r)
         for (number, c, v), (i, j) in MISPLACED.get(book, {}).items():
             swap_english(verses[c, v], number, i, j)
+        for (b, c, v, number), to in refiled.items():
+            if b == book:
+                verses[c, v] = [{**dict(r), "strongs_id": to[1:]} if r["strongs_id"] == number[1:] else r for r in verses[c, v]]
         bsb = {(r["chapter"], r["verse"]): r["text"].strip() for r in conn.execute(
             "SELECT chapter, verse, text FROM verses WHERE work_id='berean-bsb' AND book=?", (book,))}
         for (c, v), rows in verses.items():
@@ -807,7 +847,7 @@ def export_originals(conn, grammar: dict, used: dict) -> int:
                 labels = [lab or first for lab in labels]
                 here = {}
                 for number in {w[1] for w in words if w[1] in several}:
-                    letters = set().union(*(standing[(book, *hv)][number] for hv in segments))
+                    letters = set().union(*(standing[(book, *hv)][number] for hv in segments)) or set(placed.get((book, c, v, number), ""))
                     if not letters or not letters <= set(several[number]):
                         here[number] = "".join(sorted(letters))
                 for number in {w[1] for w in words if w[1] in senses}:

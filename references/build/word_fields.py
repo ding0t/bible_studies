@@ -105,7 +105,7 @@ def senses(conn) -> dict[str, list[dict]]:
             if len(numbers) == 1 or here * 2 >= len(used):
                 # The codes of one block are the three headings themselves, and carry another list's names.
                 code = r["field_code"] if r["field_code"] and (number[0] == "G" or len(r["field_code"]) > 3) else None
-                found[number].append({"english": r["glosses"], "field": r["field"], "code": code, "uses": here if len(numbers) > 1 else len(used)})
+                found[number].append({"id": r["sense_id"], "english": r["glosses"], "field": r["field"], "code": code, "uses": here if len(numbers) > 1 else len(used)})
     for each in found.values():
         each.sort(key=lambda s: -s["uses"])
     return found

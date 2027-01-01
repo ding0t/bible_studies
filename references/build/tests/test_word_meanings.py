@@ -103,13 +103,15 @@ def test_a_reading_has_a_part_for_each_word_of_its_number(judged):
     # A decision gives each part to a word by its place, so a part too many or too few names the wrong one.
     for word, reading in tomllib.loads(word_meanings.READINGS.read_text(encoding="utf-8")).items():
         found = judged(int(word[1:]))
+        if not found:      # the entry already says what the verses do, so there is no proposal to match
+            continue
         parts = reading.get("ids", [[i] for i in found["ids"]])
         assert len(reading["meaning"].split(";")) == len(parts), word
         if "ids" in reading:
             # A reading may add a part for a word the proposal leaves out, and never joins two that it keeps apart.
             assert [kept for part in parts if (kept := [i for i in part if i in found["ids"]])] == [[i] for i in found["ids"]], word
             named = [i for part in reading["ids"] for i in part]
-            assert len(set(named)) == len(named) and set(named) <= {w["id"] for w in found["words"]}, word
+            assert len(set(named)) == len(named) and set(named) - {word} <= {w["id"] for w in found["words"]}, word      # its unlettered uses may all have found their letter
 
 
 def test_a_reading_accounts_for_every_use_or_says_how_many_it_read():

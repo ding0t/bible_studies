@@ -3034,11 +3034,22 @@ def derive_word_ids(conn: sqlite3.Connection) -> None:
         left = [(_hebrew_letters(part), number.replace(" ", ""))
                 for form, numbers in oshb.get(place, []) if numbers
                 for part, number in zip(form.split("/"), numbers.split("/")) if number[:1].isdigit()]
-        for position, form, number, node, _ in words:
-            letters = _hebrew_letters(form or "")
-            same = next((pair for pair in left if pair[0] == letters), None)
+        matched = {}
+        for position, form, *_ in words:
+            same = next((pair for pair in left if pair[0] == _hebrew_letters(form or "")), None)
             if same:
                 left.remove(same)
+                matched[position] = same
+        # OSHB has the word as written and MACULA as read, so the spelling can differ where the word is one
+        for position, _, number, *_ in words:
+            digits = re.match(r"0*(\d+)", number or "")
+            if position not in matched and digits:
+                alike = [pair for pair in left if re.match(r"\d+", pair[1])[0] == digits[1] and not pair[1].endswith("+")]
+                if len({pair[1] for pair in alike}) == 1:
+                    left.remove(alike[0])
+                    matched[position] = alike[0]
+        for position, form, number, node, _ in words:
+            same = matched.get(position)
             # MACULA's lettered numbers are its own, for prefixes and suffixes
             own = f"H{int(number)}" if number and number.isdigit() else None
             word_id = own if not same else None if same[1].endswith("+") else f"H{same[1]}"

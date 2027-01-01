@@ -165,6 +165,8 @@ uv run python word_meanings.py      # weighs every Hebrew meaning on our cards a
 uv run python word_meanings.py H2131  # the evidence for one word
 uv run python word_versions.py     # how 21 English versions take each word, for the review page; run it after word_meanings.py
 uv run python word_entries.py      # checks the fuller entries in references/word-entries.toml and puts them on the review page
+uv run python meaning_search.py --export  # the Dictionary's search by meaning -> assets/ask/words.* and the close words in assets/close/ (close_words.py), with LM Studio running;
+                                   # --measure tries it on references/meaning-tests.toml
 uv run python word_fields.py       # checks that every UBS field has a subject on the Dictionary page; export_dictionary.py writes them
 uv run python word_senses.py       # checks references/word-senses.toml: which accepted sense each verse of a word has
 uv run python word_review.py       # judge its proposals at http://127.0.0.1:8770/ -> references/word-meanings.toml (committed); --network for a phone;

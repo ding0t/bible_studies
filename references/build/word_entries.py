@@ -47,7 +47,8 @@ def faults(conn, word: str, entry: dict) -> list[str]:
         out.append("the meaning has not one part for each group of ids")
     every = {r["word_id"] for r in conn.execute(
         "SELECT DISTINCT word_id FROM word_ids WHERE work_id=? AND (word_id=? OR word_id GLOB ?)", (text_of, word, f"{word}[a-z]"))}
-    if every != {w for group in entry["ids"] for w in group}:
+    # The plain number is for uses the text leaves without a letter, and a number may have none left.
+    if every - {word} != {w for group in entry["ids"] for w in group} - {word}:
         out.append(f"the text has {sorted(every)}")
     uses = {english.get(at, at) for at in (tuple(r) for r in conn.execute(
         "SELECT book, chapter, verse FROM word_ids WHERE work_id=? AND (word_id=? OR word_id GLOB ?)", (text_of, word, f"{word}[a-z]")))}

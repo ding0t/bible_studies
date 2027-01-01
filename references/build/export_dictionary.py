@@ -8,6 +8,9 @@ the Septuagint, and its relations. The rest of an entry is its word card's own f
 unfoldingWord wording is CC BY-SA and stays out of both: ubs.json (word_fields.py) has UBS's, for searching by more English and
 by subject.
 
+In each group: e the English, d the lexicons, x the words of the other Bible with the times matched (and, for Greek, the times
+in the New Testament), f its relations, h 1 where other words grew from it.
+
 assets/dictionary/studies/<H26>.json is what the text shows about each word (word_studies.py), by the same groups:
     u  every use: {book: "1:1b0 1:21b0"}, chapter:verse, then its place in `e` as a letter ("-" for none), then in `s`
     s  verb stems or voices; k  the verses the cross-references lean on most; z  what stands out, in sentences
@@ -58,13 +61,13 @@ def renderings(uses: list[tuple], known: set[str], verb: bool, names: set[str]) 
 
 
 def entry(uses: list[tuple], step: str | None, others: list[tuple[str, str | None]], answering: Counter, related: list[str],
-          brief: dict[str, list], known: set[str], verb: bool) -> tuple[dict, list[int | None]]:
+          brief: dict[str, list], known: set[str], verb: bool, new: dict[str, int]) -> tuple[dict, list[int | None]]:
     names = word_meanings._names([(None, english) for english, _ in uses])
     said, given = renderings(uses, known, verb, names)
     found = {
         "e": said,
         "d": [[who, says] for who, says in [("STEPBible", step), *others] if says],
-        "x": [[n, *brief[n], times] for n, times in answering.most_common(ANSWERING) if n in brief],
+        "x": [[n, *brief[n], times, *([new[n]] if new.get(n) else [])] for n, times in answering.most_common(ANSWERING) if n in brief],
         "f": [[n, *brief[n]] for n in dict.fromkeys(related) if n in brief][:RELATED],
     }
     return {k: v for k, v in found.items() if v}, given
@@ -185,6 +188,8 @@ def main() -> None:
     for path in (popups.OUT / "words").glob("*.json"):
         cards |= {path.name[0] + n: card for n, card in popups.json.loads(path.read_text(encoding="utf-8")).items()}
     brief = {n: [cards[n]["l"], cards[n]["g"]] for n in by_number}
+    sources = {e["root"] for groups in by_number.values() for rows in groups for e in rows if e["root"]}
+    new = {n: card["c"]["nt"] for n, card in cards.items() if card["c"].get("nt")}      # times in the New Testament
 
     greek_uses, hebrew_behind = defaultdict(list), defaultdict(Counter)
     for r in conn.execute("SELECT strongs_id, english, book, chapter, verse FROM interlinear_words WHERE work_id='berean-greek'"
@@ -228,14 +233,18 @@ def main() -> None:
                 found[letters], given = entry(
                     [(u[1] or "", place) for u, (place, _, _) in zip(own, placed)], step,
                     [("BDB", next(filter(None, map(w.bdb.get, ids)), None))], greek,
-                    [r for r in related if r != number], brief, w.known, any(i in w.verbs for i in ids))
+                    [r for r in related if r != number], brief, w.known, any(i in w.verbs for i in ids), new)
+                if ids.keys() & sources:
+                    found[letters]["h"] = 1
                 waiting.append((number, letters, list(ids), placed, given, found[letters], greek))
                 if text := next(filter(None, (written.get(("bdb", i)) for i in ids)), None):
                     articles[shard(number)].setdefault(number, {})[letters] = ["BDB", article(text, True, english)]
         else:
             hebrew = worth_showing(hebrew_behind[number], kind, cards)
             found["-"], given = entry(greek_uses[number], cards[number]["g"], [("Abbott-Smith", w.greek.get(number))], hebrew,
-                                      [k for k in kin[number] if k != number], brief, w.known, kind == "verb")
+                                      [k for k in kin[number] if k != number], brief, w.known, kind == "verb", new)
+            if number in sources:
+                found["-"]["h"] = 1
             waiting.append((number, "-", [number], [(p, p, number) for _, p in greek_uses[number]], given, found["-"], hebrew))
             if text := written.get(("abbott-smith", number)):
                 articles[shard(number)][number] = {"-": ["Abbott-Smith", article(text, False, {})]}
@@ -258,7 +267,8 @@ def main() -> None:
                       sum(e["uses"] for e in words) or words[0]["septuagint_uses"], extra,
                       "".join(sorted({kind[0] for kind, *_ in imagery.get(number, [])})), "; ".join(dict.fromkeys(
                           english for found in shards[shard(number)][number].values()
-                          for english, times, _ in found.get("e", [])[:SEARCHED] if times > 1 and english not in card["g"]))])
+                          for english, times, _ in found.get("e", [])[:SEARCHED] if times > 1 and english not in card["g"])),
+                      *([[[m[0], m[1], m[6].replace(".", ""), m[2], m[3]] for m in card["m"]]] if card.get("m") else [])])
 
     shutil.rmtree(OUT, ignore_errors=True)
     popups.dump(OUT / "index.json", index)

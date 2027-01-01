@@ -16,6 +16,7 @@
 # replaces  on a word already settled: the wording accepted on the script's count, put up again under "Reread"
 # fault     what is wrong with that wording: "can mislead", "leaves out a common use", "a smaller gain", or "the wording
 #           stands" where only the reason is fuller
+# ask       on a word already settled: the question that only the author can answer. These few are put first, under "Hardest"
 # sampled   on a word too common to read whole: how many of its verses are in `verses`, which then holds those read
 # kin       the related words the reason leans on
 
@@ -268,12 +269,12 @@ verses = ["1Chr 1:51", "1Chr 1:52", "Gen 36:30", "Jer 3:4", "Jer 11:19", "Jer 13
 kin = ["H505", "H502"]
 
 [H492]
-meaning = "so-and-so, a name kept back"
-reason = "It always follows פְּלֹנִי (peloni), “a certain one”, making the rhyming pair peloni almoni. David will not tell the priest the place in 1 Samuel 21:2, and 2 Kings 6:8 leaves out where the king of Aram will camp. In Ruth 4:1 Boaz calls the nearer kinsman this, and the man who would not redeem is never named. The Septuagint there has “hidden one”."
-context = "Each time the name is kept back for a reason. David says “no one is to know” about his errand. The king of Aram's camp is a military secret, which Elisha then gives away (2 Kings 6:9). The kinsman loses his place in the story he declined to join."
-inferred = "BDB explains the word as “one not mentioned”. “Kept back” is drawn from the three settings. That the book of Ruth withholds the name on purpose is an inference, from his refusal to preserve the dead man's name."
+meaning = "unnamed, so-and-so"
+reason = "It always follows פְּלֹנִי (peloni), “a certain one”, in a rhyming pair, peloni almoni. Peloni points to a specific one, and almoni leaves it unnamed, so together they mean a specific person or place whose name is not given. Of a place it is “such and such”: where David's men will meet him (1 Samuel 21:2), and where the king of Aram will camp (2 Kings 6:8). Of a person it is “so-and-so”: what Boaz calls the nearer kinsman (Ruth 4:1), where the BSB has “my friend”. The Septuagint there has κρύφιε (kryphie), “hidden one”. Daniel 8:13 has a word that seems to run the two together, פַּלְמוֹנִי (palmoni), for a holy one who is not named."
+context = "David hides the place from the priest, having just said that “no one is to know” his errand. In the other two it is the storyteller who leaves the name out. The king's officers must have been told the place, and Boaz would have known his own kinsman. In Ruth 4 that is striking, because the chapter is about names. The kinsman fears for his own inheritance and will not redeem (Ruth 4:6), and he is never named. Boaz acts so that the dead man's name “will not disappear” (Ruth 4:10), and of the child who is born the women say, “May his name become famous in Israel” (Ruth 4:14)."
+inferred = "“Unnamed” fits all three. The earlier draft said “a name kept back”, which fits David best. That Ruth leaves the man nameless on purpose is an inference from the chapter, and the text does not say so. The root is uncertain. BDB explains the word as “one not mentioned”, and it sounds like אָלַם (alam), “to be silent”; Strong's goes by way of a word for widowhood; TWOT gives it a root of its own."
 verses = ["1Sam 21:2", "2Kgs 6:8", "Ruth 4:1"]
-kin = ["H6423"]
+kin = ["H6423", "H6422"]
 
 [H552]
 meaning = "indeed"
@@ -1263,6 +1264,7 @@ replaces = "to prostitute"
 fault = "can mislead"
 reason = "It covers more than selling sex. It is promiscuity in Deuteronomy 22:21, immorality in Numbers 25:1, a wife leaving her husband in Judges 19:2, and a prostitute's trade in Isaiah 23:15. Often it is Israel leaving the LORD for other gods, as in Exodus 34:16 and Ezekiel 16:15."
 context = "What makes it so grave is the promise that was broken. Israel belongs to the LORD as a wife does, so other gods are other lovers. Hosea is told to live with such a wife and love her, as the LORD loves Israel (Hosea 3:1)."
+ask = "Should readers see the wide sense first, unfaithfulness, or the trade? It decides how they read Hosea and Ezekiel 16. H2183 and H2184, next, go with it."
 inferred = "“To prostitute” needs an object in English and narrows the word to one trade. BDB has “commit fornication, be a harlot”."
 sampled = "16 of 83 verses"
 verses = ["1Chr 5:25", "2Chr 21:13", "Deut 22:21", "Ezek 6:9", "Ezek 16:15", "Ezek 16:28", "Ezek 16:34", "Ezek 23:44", "Isa 1:21", "Judg 19:2", "Num 25:1", "2Chr 21:11", "Exod 34:16", "Ezek 23:3", "Hos 3:3", "Isa 23:15"]
@@ -1274,6 +1276,7 @@ replaces = "prostitution"
 fault = "can mislead"
 reason = "In Hosea it is a wife's unfaithfulness, and through her Israel's: Hosea 1:2, Hosea 2:2 and Hosea 2:4, and a spirit that leads the people astray in Hosea 4:12 and Hosea 5:4. In Genesis 38:24 it is said of Tamar, and in 2 Kings 9:22 of Jezebel's idolatry."
 context = "Hosea's marriage is the message. His wife's unfaithfulness shows the land's “departing from the LORD”. Twice he calls it a spirit, something that has hold of the people so that they cannot return."
+ask = "The same choice as H2181, to prostitute: unfaithfulness first, or the trade?"
 inferred = "The BSB has “adultery” in Hosea 2. Prostitution is only part of it."
 verses = ["2Kgs 9:22", "Ezek 23:11", "Ezek 23:29", "Gen 38:24", "Hos 1:2", "Hos 2:2", "Hos 2:4", "Hos 4:12", "Hos 5:4", "Nah 3:4"]
 kin = ["H2181"]
@@ -1284,6 +1287,7 @@ replaces = "prostitution"
 fault = "can mislead"
 reason = "It is nearly always Israel's unfaithfulness to God, as in Jeremiah 3:2, Jeremiah 3:9 and Ezekiel 43:7. In Numbers 14:33 it is the refusal to enter the land, for which the children suffer. In Hosea 4:11 it is literal, beside wine."
 context = "In Jeremiah it defiles the land, and Israel hardly cares. Numbers uses it of a people who were told to go in and would not trust God. Their children carry it for forty years, and then receive the land."
+ask = "The same choice as H2181, to prostitute: unfaithfulness first, or the trade?"
 inferred = "In Numbers 14:33 there is no prostitution at all, only broken trust."
 verses = ["Ezek 23:27", "Ezek 43:7", "Ezek 43:9", "Hos 4:11", "Hos 6:10", "Jer 3:2", "Jer 3:9", "Jer 13:27", "Num 14:33"]
 kin = ["H2181"]
@@ -1560,12 +1564,12 @@ verses = ["Exod 12:34", "Exod 12:39", "Hos 7:4", "Isa 63:1", "Ps 71:4", "Ps 73:2
 kin = ["H2557a", "H2558", "H2541"]
 
 [H2560]
-meaning = "to churn; to coat with tar"
+meaning = "to churn; to coat with tar; to be red"
 replaces = "to churn; to coat with tar"
 fault = "the wording stands"
-reason = "The first word is water or wine that foams (Psalm 46:3 and Psalm 75:8). The second is to cover with tar (Exodus 2:3)."
+reason = "The first word is water or wine that foams (Psalm 46:3 and Psalm 75:8). The second is to cover with tar (Exodus 2:3). The third is a face red from weeping (Job 16:16)."
 context = "Jerusalem's grief is in the stomach, which churns like the sea (Lamentations 1:20). In Psalm 46:3 the waters do the same and the singer is not afraid, since God is his refuge. The basket is tarred by a mother who can do nothing more for her son, and it floats."
-inferred = "In Job 16:16 it is a face red from weeping. The two may be one root, with tar named for bubbling up."
+inferred = "The first two may be one root, with tar named for bubbling up. The lexicons list “be red” as a word of its own, for its one use."
 verses = ["Exod 2:3", "Lam 1:20", "Lam 2:11", "Ps 46:3", "Ps 75:8", "Job 16:16"]
 kin = ["H2564", "H2561"]
 
@@ -1720,6 +1724,7 @@ replaces = "devoted thing; net"
 fault = "a smaller gain"
 reason = "The first word is what nobody may keep, because it has been handed to God (Leviticus 27:29 and 1 Kings 20:42). The second is a fishing net (Ezekiel 47:10)."
 context = "Achan keeps some for himself and brings trouble on everyone (1 Chronicles 2:7). It is God's judgment, so nobody was to grow rich by it. In Ezekiel 26:5 the great city of Tyre ends as a rock for drying nets, and in Ezekiel 47:10 nets are spread where the Dead Sea used to be dead."
+ask = "Which would you want a reader to see at Jericho: “devoted thing”, which is short and needs explaining, or the longer wording, which explains itself?"
 inferred = "“Devoted thing” is the older English term, and few readers would know it. Zechariah 14:11 promises a day when there is no more of it."
 sampled = "8 of 31 verses"
 verses = ["1Chr 2:7", "1Kgs 20:42", "Lev 27:29", "Eccl 7:26", "Ezek 26:5", "Ezek 26:14", "Ezek 47:10", "Hab 1:15"]
@@ -2860,12 +2865,13 @@ verses = ["Lam 1:3", "Ps 116:3", "Ps 118:5"]
 kin = ["H6887a"]
 
 [H4745]
-meaning = "what happens, chance, fate"
+meaning = "what happens to someone, chance"
 replaces = "fate"
 fault = "can mislead"
-reason = "It comes from קָרָה (qarah), “to happen”. It is chance in 1 Samuel 6:9, something that has happened to David in 1 Samuel 20:26, and Ruth's coming upon the field of Boaz in Ruth 2:3. In Ecclesiastes 2:14, Ecclesiastes 3:19 and Ecclesiastes 9:2 it is death, the one thing that happens to everyone."
-context = "The Philistines use it for what happens without God, and the cows then walk straight to Israel. Ruth's coming to the right field is told as chance, by a book in which God is at work. Ecclesiastes says death happens to all, and asks what then is worth doing."
-inferred = "“Fate” suggests a power that rules people, which the Hebrew does not say."
+reason = "It comes from קָרָה (qarah), “to meet, happen to”, so it is what meets a person, seen from that person's side. They did not plan it or see it coming. It is chance in 1 Samuel 6:9. In 1 Samuel 20:26 Saul supposes that something has happened to David and made him unclean. In Ruth 2:3 the noun and its verb stand together: her chance chanced on the field of Boaz. In Ecclesiastes 2:14, Ecclesiastes 2:15, Ecclesiastes 3:19, Ecclesiastes 9:2 and Ecclesiastes 9:3 it is death, the one thing that happens to everyone, and there the BSB has “fate”. The Septuagint has συνάντημα (synantēma), “a meeting”, in Ecclesiastes, and σύμπτωμα (symptōma), “a thing that befalls”, in 1 Samuel."
+context = "The word leaves the cause unsaid. Only the Philistines set it against God's hand, and the cows then go straight up the road to Beth-shemesh (1 Samuel 6:12), which by their own test means that it was the LORD. Ruth comes to the field by chance as far as she knows, and Naomi blesses the LORD for it (Ruth 2:20). Ecclesiastes uses it of death, the surest thing there is, just after saying that the righteous and the wise “are in God’s hands” (Ecclesiastes 9:1)."
+ask = "“Fate” is the BSB's word in Ecclesiastes. Is it better to say what happens to a person, and leave the cause unsaid?"
+inferred = "“Fate” suggests a power that has settled things beforehand, which the Hebrew does not say. “Without a cause” says too much the other way: the UBS dictionary has “without apparent cause or reason”, and “apparent” matters, because death in Ecclesiastes is certain. That God stands behind the chance in Ruth 2:3 is the drift of the book; that verse does not say so."
 verses = ["1Sam 6:9", "1Sam 20:26", "Eccl 2:14", "Eccl 2:15", "Eccl 3:19", "Eccl 9:2", "Eccl 9:3", "Ruth 2:3"]
 kin = ["H7136a"]
 
@@ -4142,6 +4148,7 @@ replaces = "prudence"
 fault = "leaves out a common use"
 reason = "In Proverbs 1:4, Proverbs 8:5 and Proverbs 8:12 wisdom teaches it. In Exodus 21:14 a man plans a murder with it, and in Joshua 9:4 the Gibeonites use it to trick Israel."
 context = "It is the skill of seeing how to get what one wants, and the end decides if it is good. The murderer has it, and wisdom offers it to the simple so that they are not fooled."
+ask = "Is this prudence, which is always good, or shrewdness, which can go either way? It has the root of the serpent's craftiness in Genesis 3:1."
 inferred = "“Prudence” is always good in English, and two of the five are not. The root is that of the serpent in Genesis 3:1."
 verses = ["Exod 21:14", "Josh 9:4", "Prov 1:4", "Prov 8:5", "Prov 8:12"]
 kin = ["H6191", "H6175"]
@@ -4152,6 +4159,7 @@ replaces = "to terrify"
 fault = "leaves out a common use"
 reason = "Mostly it is what God's people are told not to do: Deuteronomy 1:29, Deuteronomy 7:21, Deuteronomy 20:3 and Joshua 1:9. In Isaiah 8:13 and Isaiah 29:23 it is the awe due to God. In Isaiah 2:19 He makes the earth shake, and in Psalm 10:18 man will terrify no more."
 context = "The command not to dread comes with a reason each time, that the LORD is with you. In Isaiah it is moved from one object to another. The people fear a conspiracy, and are told to dread God alone and so be free of the rest."
+ask = "Your wording has the one who frightens. In most of the verses it is the one who is afraid. Should dread come first?"
 inferred = "UBS files 9 of the 15 under being terrified. “To terrify” gives only the other side."
 sampled = "14 of 15 verses"
 verses = ["Deut 1:29", "Isa 2:19", "Isa 8:12", "Isa 29:23", "Isa 47:12", "Job 13:25", "Job 31:34", "Josh 1:9", "Ps 10:18", "Deut 7:21", "Isa 2:21", "Isa 8:13", "Ps 89:7", "Deut 20:3"]
@@ -4297,6 +4305,7 @@ replaces = "to pass over; to limp"
 fault = "the wording stands"
 reason = "The first word is what the LORD does at the marked houses in Egypt (Exodus 12:13 and Exodus 12:27). The second is to be lame or to hop (2 Samuel 4:4 and 1 Kings 18:21)."
 context = "Isaiah 31:5 uses it of God over Jerusalem beside birds hovering over a nest, so it is guarding as well as going by. On Carmel Israel hops between two sides, and then Baal's prophets hop round their altar (1 Kings 18:26). Elijah's word for the people's doubt is the storyteller's word for their dance."
+ask = "At Passover does the LORD pass by the houses, or stand guard over them? The wording stays “to pass over”, and the explanation leans on Isaiah 31:5 to say both."
 inferred = "The two may be one word. Whether Passover means “skip over” or “protect” is debated."
 verses = ["1Kgs 18:21", "1Kgs 18:26", "2Sam 4:4", "2Sam 5:6", "Exod 12:13", "Exod 12:23", "Exod 12:27", "Isa 31:5"]
 kin = ["H6453", "H6455"]
@@ -4731,6 +4740,7 @@ replaces = "to wait for"
 fault = "a smaller gain"
 reason = "Those who wait on the LORD renew their strength in Isaiah 40:31, and Psalm 27:14 says it twice. Jacob waits for God's salvation in Genesis 49:18. God Himself looked for good grapes and for justice in Isaiah 5:2 and Isaiah 5:7. It shares a root with קַו (qav), “cord”."
 context = "What is hoped for decides the waiting. In Isaiah 40 the weary wait for the LORD and are given strength. In Isaiah 5 it is God who waits, over a vineyard He has done everything for, and gets sour fruit and a cry of distress."
+ask = "Does this word for waiting carry hope in it, enough to say so in the meaning? It is the word in Isaiah 40:31."
 inferred = "The waiting expects something, and “wait for” can sound idle. BDB suggests the tension of a stretched cord. In Genesis 1:9 a second verb means “to be gathered”."
 sampled = "16 of 45 verses"
 verses = ["Gen 1:9", "Gen 49:18", "Hos 12:6", "Isa 5:2", "Isa 5:4", "Isa 5:7", "Isa 8:17", "Isa 25:9", "Isa 40:31", "Isa 49:23", "Isa 51:5", "Jer 8:15", "Job 7:2", "Job 17:13", "Ps 27:14", "Ps 56:6"]
@@ -5182,6 +5192,7 @@ replaces = "swelling"
 fault = "leaves out a common use"
 reason = "It comes from נָשָׂא (nasa), “to lift up”. In Leviticus 13:2, Leviticus 13:10 and Leviticus 13:19 it is a swelling on the skin. Elsewhere it is a person raised up: Reuben in Genesis 49:3, and God's majesty in Job 13:11 and Job 31:23. In Genesis 4:7 God tells Cain there would be a lifting up."
 context = "To be raised up is honour on a person and disease on the skin. Reuben had it as firstborn, and lost it in the next verse. Cain's face had fallen, and God offers him this if he does what is right."
+ask = "What does God offer Cain in Genesis 4:7: a lifted face, or acceptance? The explanation now says only “a lifting up”."
 inferred = "The uses divide about equally. In Genesis 4:7 it may be the lifting of Cain's fallen face, or acceptance."
 verses = ["Gen 4:7", "Gen 49:3", "Hab 1:7", "Job 13:11", "Job 31:23", "Job 41:25", "Lev 13:2", "Lev 13:10", "Lev 13:19", "Lev 13:28", "Lev 13:43", "Lev 14:56", "Ps 62:4"]
 kin = ["H5375"]
@@ -5192,6 +5203,7 @@ replaces = "week"
 fault = "the wording stands"
 reason = "It is a set of seven: days in Genesis 29:27, and years in Daniel 9:24."
 context = "The word is built on “seven”. Seven weeks are counted from the first sheaf to the Feast of Weeks, which the New Testament calls Pentecost (Leviticus 23:15 and Acts 2:1). Daniel asks about seventy years and is told of seventy sevens, for the end of sin as well as of exile."
+ask = "The wording stays “week”. The explanation says plainly that Daniel 9:24 means sevens of years. Are you content with that?"
 inferred = "In Daniel most readers take each as seven years. Where to start and end them is debated."
 sampled = "7 of 17 verses"
 verses = ["2Chr 8:13", "Dan 9:27", "Ezek 45:21", "Gen 29:27", "Num 28:26", "Dan 9:24", "Gen 29:28"]
@@ -5592,6 +5604,7 @@ replaces = "commander"
 fault = "leaves out a common use"
 reason = "It is anyone in charge. It is a general in 1 Samuel 26:5, a prince in 1 Chronicles 19:3, the head of the musicians in 1 Chronicles 15:27, foremen in 1 Kings 5:16, and the taskmasters in Exodus 1:11."
 context = "It always means authority held under someone. The general serves Saul, the taskmasters Pharaoh, the music leader the king who brings home the ark. Isaiah's child has the government on His own shoulders."
+ask = "One word has to serve generals, taskmasters and the Prince of Peace (Isaiah 9:6). Is “leader” the right one to put first, or “prince”?"
 inferred = "The BSB has “commander” in 113 of 421 uses, then “prince”, “official” and “leader”. In Isaiah 9:6 it is the “Prince of Peace”, where “commander” would jar."
 sampled = "16 of 368 verses"
 verses = ["1Chr 11:6", "1Chr 11:21", "1Chr 12:34", "1Chr 15:16", "1Chr 15:22", "1Chr 15:27", "1Chr 19:3", "1Chr 24:5", "1Kgs 5:16", "1Kgs 14:27", "1Kgs 20:14", "1Sam 26:5", "2Chr 22:8", "Dan 1:10", "Exod 1:11", "Ezra 8:24"]
@@ -5646,6 +5659,7 @@ replaces = "serpent; seraphim"
 fault = "the wording stands"
 reason = "The first word is a snake whose bite burns (Numbers 21:6 and Deuteronomy 8:15). The second is a six-winged being before God's throne (Isaiah 6:2)."
 context = "The root is “burn”. The bite burns, and the healing comes by looking at a bronze one on a pole (Numbers 21:8). In Isaiah the burning one brings a hot coal that takes away the prophet's guilt (Isaiah 6:6). In both stories what burns is also how God makes people well."
+ask = "The explanation joins the burning snakes to the seraphim: in both, what burns is how God heals. That link is my own. Does it stand?"
 inferred = "How the beings in Isaiah are related to the snakes is debated. The last sentence is drawn here."
 verses = ["Deut 8:15", "Isa 6:2", "Isa 6:6", "Isa 14:29", "Isa 30:6", "Num 21:6", "Num 21:8"]
 kin = ["H8313"]
@@ -5781,15 +5795,15 @@ verses = ["Exod 8:3", "Gen 15:17", "Hos 7:4", "Hos 7:6", "Isa 31:9", "Hos 7:7", 
 kin = []
 
 [H8577]
-meaning = "sea monster, serpent; jackal"
+meaning = "a fearsome creature, sea monster or serpent; jackal"
 replaces = "serpent, snake; jackal"
 fault = "leaves out a common use"
-reason = "The first word is a huge creature of the water (Genesis 1:21 and Ezekiel 29:3) or a snake (Deuteronomy 32:33). The second is a wild dog that lives in ruins (Isaiah 34:13)."
-context = "Other nations told of gods who fought the sea monster. In Genesis God makes it on the fifth day and calls it good. Pharaoh is one, and is pulled out with hooks. In Isaiah 27:1 the LORD will kill it at the end. Jackals move in where people have gone, and still feed their young, as Jerusalem no longer can (Lamentations 4:3)."
-inferred = "The two look the same in the plural, and older versions have “dragons” for both."
-sampled = "8 of 28 verses"
-verses = ["Deut 32:33", "Ezek 29:3", "Gen 1:21", "Isa 13:22", "Isa 34:13", "Isa 35:7", "Isa 27:1", "Lam 4:3"]
-kin = ["H8565", "H8568"]
+reason = "The first word names a creature by what it is like as much as by its kind: strong, deadly, one that swallows. It is a monster of the sea (Job 7:12 and Isaiah 27:1) or a snake (Deuteronomy 32:33 and Psalm 91:13), and a king who behaves like one: Pharaoh in Ezekiel 29:3, and Nebuchadnezzar, who “swallowed me like a monster”, in Jeremiah 51:34. The second is a different word, תַּן (tan), “jackal”, the wild dog that howls in ruins (Isaiah 34:13 and Micah 1:8). Strong's gives both the one number, because tan stands here only in the plural, תַּנִּים (tannim), which looks like tannin. The ending tells them apart: tannim is jackals, and tannin, with its plural tanninim, is the creature. Three verses cross over, and there the setting decides. Ezekiel 29:3 and Ezekiel 32:2 spell Pharaoh's monster tannim, and Lamentations 4:3 is written tannin where jackals nurse their young."
+context = "However fearsome it is, God is over it. He made the great ones of the sea and saw that it was good (Genesis 1:21), and they are called to praise Him (Psalm 148:7). He breaks them at the sea (Psalm 74:13 and Isaiah 51:9), and will slay the last one (Isaiah 27:1). Moses' staff had become an ordinary snake, נָחָשׁ (nachash), in Exodus 4:3. Before Pharaoh, Aaron's becomes this creature, and it swallows the others (Exodus 7:12). In Jeremiah 51 the two words come close together: Babylon swallowed like a tannin (Jeremiah 51:34), and will be a home for tannim, jackals (Jeremiah 51:37)."
+ask = "Should the meaning name its nature, a fearsome creature, as well as its kinds?"
+inferred = "That the nature joins the kinds is drawn from the verses; the lexicons list only the kinds. In Genesis 1:21 and Psalm 148:7 it is great, and nothing is said of its being dangerous. Exodus 7:15 calls the same staff nachash, so the two words overlap. The echo in Jeremiah 51 is heard in the Hebrew, and no lexicon was found to mention it. Jackals share ruins and mourning with each other, and no nature with the serpent. BDB calls the spelling in Ezekiel a confusion with the plural of tan; “the great monster” there is singular, which settles it."
+verses = ["Deut 32:33", "Exod 7:10", "Exod 7:12", "Exod 7:9", "Ezek 29:3", "Ezek 32:2", "Gen 1:21", "Isa 13:22", "Isa 27:1", "Isa 34:13", "Isa 35:7", "Isa 43:20", "Isa 51:9", "Jer 10:22", "Jer 14:6", "Jer 49:33", "Jer 51:34", "Jer 51:37", "Jer 9:11", "Job 30:29", "Job 7:12", "Lam 4:3", "Mic 1:8", "Neh 2:13", "Ps 148:7", "Ps 44:19", "Ps 74:13", "Ps 91:13"]
+kin = ["H8565", "H8568", "H5175"]
 
 [H8585]
 meaning = "conduit; healing"

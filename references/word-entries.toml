@@ -193,6 +193,38 @@ setting = "No verse adds “pure” or “good” to it, because the word alread
 greek = "The Septuagint is not settled on it. It has “precious stone” in Psalm 19:10 and Psalm 21:3, “topaz” in Psalm 119:127 and “gold” in Lamentations 4:2. The New Testament has the same picture in other words: “gold refined by fire” (Revelation 3:18), and a city of “pure gold, as pure as glass” (Revelation 21:18)."
 inferred = "“Refined” rests on one use of a related verb, in 1 Kings 10:18, and BDB puts a question mark beside it. Its parallel in 2 Chronicles 9:17 has the ordinary word for “pure”. The firmer evidence is that no quality word is ever added to it, and the step up in the poetry. It is not ranked above ketem: Isaiah 13:12 has this word first and the gold of Ophir second. In Song of Solomon 5:11 the two nouns may also simply stand side by side. That the New Testament verses look back to this word is not claimed."
 
+[H160]
+meaning = "love"
+ids = [["H160"]]
+definition = "Love of every kind, from a man's for a woman to God's for His people."
+senses = [
+  "God's love for His people: He chose Israel “because the LORD loved you” (Deuteronomy 7:8). “I have loved you with an everlasting love” (Jeremiah 31:3). He drew them “with ropes of love” (Hosea 11:4).",
+  "Love between a man and a woman: “love is as strong as death” (Song of Solomon 8:6), and “mighty waters cannot quench love” (Song of Solomon 8:7).",
+  "Love between friends: David says that Jonathan's was extraordinary, “surpassing the love of women” (2 Samuel 1:26).",
+  "Love that forgives: “love covers all transgressions” (Proverbs 10:12).",
+  "Israel's first love for the LORD, as a bride (Jeremiah 2:2).",
+  "Desire: what Amnon had felt for Tamar, which turned to hatred (2 Samuel 13:15).",
+]
+setting = "When God is the one who loves, He begins it. Israel had nothing to draw Him, being “the fewest of all peoples” (Deuteronomy 7:7). He redeemed them “in His love and compassion” (Isaiah 63:9). Jeremiah 31:3 sets it beside חֶסֶד (chesed), the love that keeps faith: one begins, and the other does not let go."
+greek = "The Septuagint mostly has ἀγάπη (agapē) or its verb ἀγαπάω (agapaō), and so the New Testament's word for God's love already had this Hebrew behind it."
+inferred = "That ahavah begins and chesed keeps faith is a reading of verses such as Jeremiah 31:3. Each word can be used more widely. BDB takes the love in 2 Samuel 13:15 as desire alone."
+
+[H157]
+meaning = "to love, lover"
+ids = [["H157"]]
+definition = "To love: to set your heart on someone or something, and to act on it."
+senses = [
+  "God loves: He loved Israel as a child and “out of Egypt I called My son” (Hosea 11:1). “I will freely love them” (Hosea 14:4). He loves the foreigner too, “giving him food and clothing” (Deuteronomy 10:18).",
+  "People love God: “with all your heart and with all your soul and with all your strength” (Deuteronomy 6:5).",
+  "To love a neighbour: “love your neighbor as yourself” (Leviticus 19:18), and the foreigner in the same way (Leviticus 19:34).",
+  "Love in a family or a marriage: Abraham loves Isaac (Genesis 22:2), and Jacob's seven years for Rachel “seemed but a few days because of his love for her” (Genesis 29:20).",
+  "To be fond of a thing: Isaac asks for the dish he loves (Genesis 27:4), and some love money (Ecclesiastes 5:10).",
+  "A lover or a friend: Jerusalem's lovers give her no comfort (Lamentations 1:2), and Abraham is God's friend (Isaiah 41:8).",
+]
+setting = "In Hosea 3:1 God's love is shown by what it does. The prophet is to love a wife who is an adulteress, “as the LORD loves the Israelites, though they turn to other gods”. In Hosea 14:4 the word for “freely” is the word for a freewill offering, a gift that nobody was owed."
+greek = "The Septuagint usually has ἀγαπάω (agapaō), for every kind of love, and now and then φιλέω (phileō). The two greatest commandments (Mark 12:30 and Mark 12:31) are this Hebrew verb, in Greek agapaō."
+inferred = "A command to love shows that the word reaches past feeling to what someone does. In treaties of the ancient Near East a king could call for love in the sense of loyalty, and W. L. Moran (Catholic Biblical Quarterly, 1963) heard that in Deuteronomy. The word is as warm in Hosea 11:1 as it is binding in Deuteronomy 6:5."
+
 [G1656]
 meaning = "mercy, kindness to someone in need"
 ids = [["G1656"]]
@@ -211,18 +243,18 @@ inferred = "It stands for chesed in 142 of the 159 places where the Greek for ch
 [G26]
 meaning = "love"
 ids = [["G26"]]
-definition = "Love that sets itself on someone and gives itself for their good."
+definition = "Love that acts first and gives itself for the good of another."
 senses = [
-  "God's love for us: “While we were still sinners, Christ died for us” (Romans 5:8). Nothing in all creation “will be able to separate us” from it (Romans 8:39).",
+  "God's love for us, before we had any for Him: “While we were still sinners, Christ died for us” (Romans 5:8). Nothing in all creation “will be able to separate us” from it (Romans 8:39).",
   "What God is: “God is love” (1 John 4:8 and 1 John 4:16).",
   "The Father's love for the Son: Jesus prays that it may be in His people too (John 17:26).",
   "Love for one another: by it everyone will know Jesus' disciples (John 13:35). It is patient and kind (1 Corinthians 13:4), and it is “the fulfillment of the law” (Romans 13:10).",
   "Love that can cool: “the love of most will grow cold” (Matthew 24:12), and the church in Ephesus has left its first love (Revelation 2:4).",
   "Love feasts: the plural is the name of a meal that believers shared (Jude 1:12).",
 ]
-setting = "It begins with God: “not that we loved God, but that He loved us and sent His Son” (1 John 4:10). Its measure is that someone “lay down his life for his friends” (John 15:13). It stands first in the fruit of the Spirit (Galatians 5:22), and of faith, hope and love it is the greatest (1 Corinthians 13:13)."
-hebrew = "In the Septuagint it stands for אַהֲבָה (ahavah), the everyday Hebrew word for love, most often in the Song of Solomon: “love is as strong as death” (Song of Solomon 8:6). The verb beside it, ἀγαπάω (agapaō), is in the command to love the LORD with all your heart (Deuteronomy 6:5)."
-inferred = "The meaning stays “love”; the short word is right. It is often said that this word by itself means a divine, unselfish love. The Septuagint uses it of Amnon's desire for Tamar (2 Samuel 13:15), and people “loved the darkness” with its verb (John 3:19). The Father loves the Son with agapaō in John 3:35 and with phileō in John 5:20. So what is special comes from what God has done, and the definition describes how the New Testament uses the word. Whether John 21:15 means a difference between the two verbs is debated."
+setting = "It begins with God: “not that we loved God, but that He loved us and sent His Son” (1 John 4:10), and “We love because He first loved us” (1 John 4:19). It gives without waiting to be repaid. With its verb Jesus says, “love your enemies, do good to them, and lend to them, expecting nothing in return” (Luke 6:35). Its measure is that someone “lay down his life for his friends” (John 15:13). It stands first in the fruit of the Spirit (Galatians 5:22), and of faith, hope and love it is the greatest (1 Corinthians 13:13). The word can also be used of wrong or lesser loves: Amnon's desire for Tamar (2 Samuel 13:15, in the Septuagint), and with its verb, people who “loved the darkness” (John 3:19)."
+hebrew = "In the Septuagint it stands for אַהֲבָה (ahavah), the everyday Hebrew word for love, most often in the Song of Solomon: “love is as strong as death” (Song of Solomon 8:6). The verb beside it, ἀγαπάω (agapaō), is in the command to love the LORD with all your heart (Deuteronomy 6:5). The Hebrew can tell of this same love. The LORD loved Israel when they were “the fewest of all peoples” (Deuteronomy 7:7), and He promises, “I will freely love them” (Hosea 14:4), with the word for a freewill offering."
+inferred = "The meaning stays “love”; the short word is right. It is often said that this word by itself means a divine, unselfish love. The Septuagint uses it of Amnon's desire for Tamar (2 Samuel 13:15), and people “loved the darkness” with its verb (John 3:19). The Father loves the Son with agapaō in John 3:35 and with phileō in John 5:20. Jesus even says that sinners love those who love them, with the same verb (Luke 6:32). So what is special comes from what God has done, and the definition describes how the New Testament uses the word. God's love asks nothing first, and it still looks for love in answer (Deuteronomy 6:5 and Revelation 2:4). Whether John 21:15 means a difference between the two verbs is debated."
 
 [G1242]
 meaning = "covenant, will"
@@ -358,3 +390,39 @@ senses = [
 setting = "All have sinned and “fall short of the glory of God” (Romans 3:23), and those who are justified “rejoice in the hope of the glory of God” (Romans 5:2). God gives us its light “in the face of Jesus Christ” (2 Corinthians 4:6), and as we look to Him we “are being transformed into His image” (2 Corinthians 3:18)."
 hebrew = "In the Septuagint it is the usual word for כָּבוֹד (kavod), which comes from weight. The Greek word comes from a verb meaning to think or seem, and in older Greek it was an opinion or a reputation. The Septuagint filled it with the splendour of God. In Isaiah 6:1, where the Hebrew has the train of the Lord's robe filling the temple, the Greek says that the house was full of His glory. John writes that Isaiah “saw Jesus' glory” (John 12:41)."
 inferred = "It stands for kavod in 168 of the 175 places where the Greek is recorded. That John 12:41 points to Isaiah 6 is likely, because John 12:40 has just quoted that chapter; John 12:38 quotes Isaiah 53, so the suffering Servant may be in view as well. In 2 Corinthians 3:18 the verb can mean to look at, or to reflect; the BSB has “reflect”."
+
+[H6363]
+meaning = "the first to open the womb, firstborn; the first to open the womb, firstborn"
+ids = [["H6363a"], ["H6363b"]]
+definition = "The first child or animal to be born to its mother, the one that opens the womb."
+senses = [
+  "What belongs to the LORD: “The firstborn from every womb among the Israelites belongs to Me” (Exodus 13:2).",
+  "What is bought back: a donkey with a lamb, and every firstborn son (Exodus 13:13).",
+  "Those the Levites stand in for: “in place of all who come first from the womb” (Numbers 8:16).",
+]
+setting = "It marks a claim. The LORD spared Israel's firstborn when He struck Egypt's, and so the first from every womb is His, to be given or bought back (Exodus 13:15)."
+greek = "The Septuagint puts the picture into words, διανοῖγον (dianoigon), “opening” the womb."
+inferred = "The two are one word in two forms, peter and pitrah. The second had “fissure”, which is BDB's sense of it and does not fit Numbers 8:16, its only verse."
+
+[H8565]
+meaning = "jackal, and in Ezekiel 32:2 a sea monster"
+ids = [["H8565"]]
+definition = "A jackal. In one verse the spelling stands for another word, תַּנִּין (tannin), a sea monster."
+senses = [
+  "Jackals: even they “offer their breasts to nurse their young” (Lamentations 4:3).",
+  "A monster, by its spelling only: Pharaoh is “like a monster in the seas” (Ezekiel 32:2).",
+]
+setting = "תַּן (tan) is the jackal. Strong's put two verses here whose spellings have crossed over. Lamentations 4:3 is written תנין (tannin), and these animals nurse their young. Ezekiel 32:2 has תַּנִּים (tannim), which would be “jackals”, and it is one creature in the seas."
+greek = "The Septuagint has δράκων (drakōn), “dragon”, in both."
+inferred = "It had “dragon” for both. The BSB's own tagging puts both under H8577, whose two words are told apart by letter: Lamentations 4:3 is H8577a, tan, and Ezekiel 32:2 is H8577b, tannin."
+
+[H8568]
+meaning = "jackal"
+ids = [["H8568"]]
+definition = "A jackal, the wild dog that lives in ruins and deserts."
+senses = [
+  "What is left of Edom: the LORD has left Esau's inheritance “to the desert jackals” (Malachi 1:3).",
+]
+setting = "It is a second plural of תַּן (tan), “jackal”, תַּנּוֹת (tannot), with the ending that is often feminine. The same animals take over ruined cities in Isaiah 34:13, which is also about Edom."
+greek = "The Septuagint has δώματα (dōmata), “houses”, and so read the Hebrew as another word."
+inferred = "It had “dragon”. BDB has jackal, and notes that some have proposed changing the text to “dwellings”."

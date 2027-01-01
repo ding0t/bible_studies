@@ -24,9 +24,9 @@ def test_in_the_qal_god_is_the_one_who_creates():
 
 
 def test_the_company_and_the_poets_partners_are_the_known_ones():
-    assert names(study("H2617", "a-")["c"][:3]) >= {"H571", "H5769"}      # "loving devotion and truth", "endures forever"
+    assert names(study("H2617", "a")["c"][:3]) >= {"H571", "H5769"}      # "loving devotion and truth", "endures forever"
     assert study("H4941", "-")["a"][0][0] == "H6666"                        # justice and righteousness, Amos 5:24
-    assert "H3034" not in names(study("H2617", "a-")["does"])              # it is people who give thanks
+    assert "H3034" not in names(study("H2617", "a")["does"])              # it is people who give thanks
 
 
 def test_the_new_testament_is_joined_by_the_septuagints_own_word():

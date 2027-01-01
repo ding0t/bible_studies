@@ -174,8 +174,18 @@ short. `AGENTS.md` keeps the rules that break things if forgotten.
     and a right study is among the first three equally often. Cloudflare retires models with
     about two weeks' notice (`embeddinggemma-300m` went on 2026-11-20); the box then says it is not answering.
   - The browser does the comparing, which keeps the Worker under the free plan's 10 ms.
+  The Dictionary's **Closest in meaning** (`app/src/utils/meaningSearch.js`) asks the same `/ask` and compares the answer with
+  `assets/ask/words.bin`, 256 numbers for each sense of each word, which `meaning_search.py --export` writes. It is fetched
+  only when a reader asks for it, and changing the model means exporting both again.
   A question travels in the request's body and is never logged or stored. Workers AI gives 10,000 neurons a day
   free, and a question costs a few thousandths of one, so the 100,000 requests a day are the nearer limit.
+- **Close words, journeys and families** (`WordPictures.jsx`) are drawn from files the page already has, except for
+  `assets/close/<shard>.json`. `close_words.py` writes that from the UBS synonyms and opposites and from the same numbers
+  the search by meaning uses, kept to one UBS subject, part of speech and language. Words for God and for spirits get no
+  computed neighbours. How sure a meaning is (`sureness` in `wordPictures.js`) reads the card: `y` is the author's reason and
+  `d` what is open, from the note in `word-readings.toml`.
+- **Which word a verse has**, where several share a number, comes from the two tagged texts. `references/word-placings.toml`
+  settles the verses where they number it differently.
 - **The Dictionary page (`docs/content/dictionary.md`, `Dictionary.jsx`)** searches `assets/dictionary/index.json` and
   shows a word's own card file with the evidence from `assets/dictionary/<shard>.json` (`export_dictionary.py`). Its
   address holds the word and the search (`#word=H6767&q=cymbals`). The UBS and unfoldingWord wordings are

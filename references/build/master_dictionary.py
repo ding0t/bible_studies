@@ -96,12 +96,31 @@ def grew_from(word: str, root: str) -> bool:
     return all(letter in left for letter in re.sub(r"(.)\1", r"\1", re.sub("[אהוינ]", "", root)))
 
 
+def sounds() -> dict[str, list[tuple[str, str]]]:
+    """word id, or its number alone -> each [headword, transliteration] STEPBible has for it."""
+    found = defaultdict(list)
+    for line in next(popups.LEXICONS.glob("TBESH*.txt")).read_text(encoding="utf-8").splitlines():
+        cols = line.split("\t")
+        if len(cols) >= 7 and (m := re.fullmatch(r"H0*(\d+)([a-z]?)", cols[0])):
+            for key in {f"H{m[1]}{m[2]}", f"H{m[1]}"}:
+                found[key].append((cols[3].strip(), cols[4].strip()))
+    return found
+
+
+def sound_of(word_id: str, number: str, headword: str, card: dict, known: dict) -> str:
+    """How this word sounds. Words that share a number need not sound alike: תַּן is tan, and תַּנִּין tannin."""
+    def spelling(word: str) -> str:
+        return re.sub("[^\u05b0-\u05bc\u05c1\u05c2א-ת]", "", word)
+    said = [(card["l"], card["t"]), *known[word_id], *known[number]]
+    return next((t for form, t in said if spelling(form) == spelling(headword)), (known[word_id] or said)[0][1])
+
+
 def rows(conn) -> list[tuple]:
     hebrew, greek, _ = popups.lexicons(conn)
     w = word_meanings.Witnesses(conn)
     named = {r["word_id"]: r for r in conn.execute("SELECT * FROM dictionary WHERE work_id='bdb'")}
     decided = {word: d for word, d in popups.decisions().items() if d["decision"] == "accept"}
-    root_of = roots(conn)
+    root_of, known = roots(conn), sounds()
     counts = {work: Counter(dict(conn.execute("SELECT word_id, count(*) FROM word_ids WHERE work_id=? AND word_id IS"
                                               " NOT NULL GROUP BY word_id", (work,)).fetchall()))
               for work in ("macula-hebrew-wlc", "macula-greek-sblgnt", "lxx-lemmas")}
@@ -122,7 +141,8 @@ def rows(conn) -> list[tuple]:
             elif len(words) > 1 and card["p"] != "name":
                 step, bdb = w.step.get(word_id), w.bdb.get(word_id)
                 meaning, source = (step, "step") if step else (bdb, "bdb") if bdb else (card["g"], "step")
-            out.append((word_id, f"H{number}", own["headword"] if own else card["l"], card["t"], card["lang"], card["p"],
+            headword = own["headword"] if own else card["l"]
+            out.append((word_id, f"H{number}", headword, sound_of(word_id, f"H{number}", headword, card, known), card["lang"], card["p"],
                         meaning, source, settled["reason"] if source == "author" else None, *root_of.get(word_id, (None, None)),
                         counts["macula-hebrew-wlc"][word_id], None))
     # Strong's derives a Greek word from one other, or from the parts of a compound; only the first is a root to show.

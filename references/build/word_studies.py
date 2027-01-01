@@ -37,6 +37,7 @@ DULL = {"H3605"}          # "all" keeps company with everything
 SHOWN = 8
 LIFT = 3                   # how many times oftener than chance two words must meet
 MEET = 3                   # and in how many verses at least
+QUOTED_AT_ONCE = 3      # verses: a longer passage set against another would pair verses that do not answer
 ATNAH = "\u0591"          # the accent that halves a verse
 QUOTED = "('quotation-greek', 'quotation-crosslang', 'quotation-hebrew')"
 
@@ -173,9 +174,16 @@ def quoted(conn, hebrew: Text, greek: Text) -> dict[str, list]:
             old[w["place"]].add((w["id"], w["lxx"]))
     for w in greek.words:
         new[w["place"]].add(w["id"])
+    # "I desire mercy, not sacrifice" is too few words for scripture_links' rule, and stands in STEPBible's list of quotations.
+    listed = conn.execute(
+        "SELECT n.book, n.chapter, n.verse, n.end_verse, o.book, o.chapter, o.verse, o.end_verse FROM reference_lists n JOIN reference_lists o"
+        " USING (list_id, entry) WHERE list_id='ot-quotations' AND n.role='quoting' AND o.role='quoted' AND n.chapter=n.end_chapter"
+        " AND o.chapter=o.end_chapter AND n.end_verse - n.verse < ? AND o.end_verse - o.verse < ? ORDER BY entry", (QUOTED_AT_ONCE, QUOTED_AT_ONCE))
     found = defaultdict(list)
-    for r in conn.execute("SELECT from_book, from_chapter, from_verse, to_book, to_english_chapter, to_english_verse FROM"
-                          f" scripture_links WHERE strong=1 AND link_type IN {QUOTED} ORDER BY longest_run DESC, alignment DESC, rowid"):
+    links = list(conn.execute("SELECT from_book, from_chapter, from_verse, to_book, to_english_chapter, to_english_verse FROM"
+                          f" scripture_links WHERE strong=1 AND link_type IN {QUOTED} ORDER BY longest_run DESC, alignment DESC, rowid"))
+    links += [(a, b, v, c, d, w) for a, b, v1, v2, c, d, w1, w2 in listed for v in range(v1, v2 + 1) for w in range(w1, w2 + 1)]
+    for r in links:
         there, here = (r[3], r[4], r[5]), (r[0], r[1], r[2])
         for h, g in sorted(old[there]):
             if g in new[here] and all(e[i]["part_of_speech"] in CONTENT for e, i in ((hebrew.entries, h), (greek.entries, g))):
