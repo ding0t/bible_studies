@@ -10,7 +10,9 @@ export_popups.py use the first two; `related_studies.py --write` puts the third 
 """
 import argparse
 import json
+import re
 import socket
+import tomllib
 from datetime import date
 from functools import lru_cache
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -20,6 +22,7 @@ from threading import Lock, Thread
 import export_popups as popups
 import master_dictionary
 import modern_hebrew
+import query
 import question_search
 import related_studies
 import word_entries
@@ -44,7 +47,8 @@ RELATED_HEADER = """# Links between studies that treat the same passages, judged
 MODERN_PAGE = Path(__file__).with_name("modern_review.html")
 HEADER = """# Meanings the author has settled for the pop-up dictionary, each with its reason. Written by
 # references/build/word_review.py; the evidence comes from word_meanings.py. `words` says which of the
-# words sharing a number each meaning belongs to. `senses` are a fuller entry's (word_entries.py). `was` is the entry the decision was made
+# words sharing a number each meaning belongs to, and `reasons` has a description for each of them in place of `reason`, with `between`
+# saying how the words are related. `senses` are a fuller entry's (word_entries.py). `was` is the entry the decision was made
 # on: if that entry changes, the word is put up again. `keep` leaves the entry as it was.
 """
 DECISIONS = {"accept", "keep"}
@@ -64,6 +68,61 @@ def save(decided: dict, path: Path | None = None, header: str = HEADER) -> None:
     part = path.with_suffix(".part")
     part.write_text(header + "\n" + "\n".join(blocks), encoding="utf-8")
     part.replace(path)
+
+
+SPLITS = popups.DECISIONS.with_name("word-splits.toml")
+
+
+def splits() -> dict[str, dict]:
+    """Descriptions written for several words at once, sorted under each: {number: before, reasons, between}."""
+    return tomllib.loads(SPLITS.read_text(encoding="utf-8")) if SPLITS.exists() else {}
+
+
+@lru_cache
+def headwords() -> dict[str, tuple[str, str]]:
+    return popups.headwords(query.connect())
+
+
+def letters_apart(words: list[dict], decided: dict) -> tuple[list[dict], dict]:
+    """The cards and decisions of the page, with a card for each word wherever the words sharing a number have a description each."""
+    cards, each = [], dict(decided)
+    for w in words:
+        settled, reading = decided.get(w["id"], {}), w.get("reading") or {}
+        if settled.get("reasons"):
+            meaning, reasons = settled["words"], settled["reasons"]
+        elif not settled and reading.get("reasons"):
+            groups = [[ids] if isinstance(ids, str) else ids for ids in reading["ids"]]
+            meaning, reasons = {i: m.strip() for ids, m in zip(groups, reading["meaning"].split(";")) for i in ids}, reading["reasons"]
+        else:
+            cards.append(w)
+            continue
+        for said in dict.fromkeys(meaning.values()):
+            ids = [i for i, m in meaning.items() if m == said]
+            own = [x for x in w["words"] if x["id"] in ids]
+            form, sound = headwords().get(ids[0], (w["hebrew"], w["say"]))
+            card = {**w, "id": ids[0] if ids[0] != w["id"] else f"{ids[0]}-", "number": w["id"], "hebrew": form, "say": sound, "ids": ids,
+                    "words": own, "uses": sum(x["uses"] for x in own), "proposal": said}
+            card.pop("reading", None)
+            if settled:
+                each[card["id"]] = {**settled, "meaning": said, "reason": reasons.get(ids[0], "")}
+            else:
+                card["reading"] = {**reading, "meaning": said, "reason": reasons.get(ids[0], ""), "context": "", "ids": [ids]}
+            cards.append(card)
+    return cards, each
+
+
+def judge_one(decided: dict, number: str, item: dict) -> None:
+    """One of the words sharing a number: the others under it stay as they are."""
+    ids = [i for group in item.get("ids", []) for i in ([group] if isinstance(group, str) else group)]
+    block = decided.setdefault(number, {"words": {}, "word": item.get("hebrew", ""), "decision": "accept", "meaning": "", "was": item.get("was", ""), "reasons": {}})
+    for i in ids:
+        block["words"].pop(i, None)
+        block["reasons"].pop(i, None)
+        if item["decision"] == "accept":
+            block["words"][i], block["reasons"][i] = item["meaning"], item["reason"]
+    block["meaning"], block["date"] = "; ".join(dict.fromkeys(block["words"].values())), date.today().isoformat()
+    if not block["words"]:
+        decided.pop(number)
 
 
 @lru_cache
@@ -102,7 +161,10 @@ class Handler(BaseHTTPRequestHandler):
             data = json.loads(word_meanings.OUT.read_text(encoding="utf-8"))
             entries = json.loads(word_entries.OUT.read_text(encoding="utf-8")) if word_entries.OUT.exists() else []
             versions = json.loads(word_versions.OUT.read_text(encoding="utf-8")) if word_versions.OUT.exists() else {}
-            self.reply(json.dumps(data | {"entries": entries, "versions": versions, "decided": popups.decisions()}, ensure_ascii=False).encode(), "application/json")
+            decided = popups.decisions()
+            waiting = {n: s for n, s in splits().items() if decided.get(n, {}).get("reason") == s["before"] or decided.get(n, {}).get("reasons")}
+            data["words"], decided = letters_apart(data["words"], decided)
+            self.reply(json.dumps(data | {"entries": entries, "versions": versions, "decided": decided, "splits": waiting}, ensure_ascii=False).encode(), "application/json")
         else:
             self.reply(b"", "text/plain", 404)
 
@@ -154,8 +216,19 @@ class Handler(BaseHTTPRequestHandler):
         with WRITING:
             decided = popups.decisions()
             for item in asked:
-                if item["decision"] == "undo":
+                one = re.fullmatch(r"([HG]\d+)[a-z-]", item["id"])
+                if one:
+                    judge_one(decided, one[1], item)
+                elif item["decision"] == "undo":
                     decided.pop(item["id"], None)
+                elif item["decision"] == "split":
+                    block = decided[item["id"]]
+                    block.pop("reason", None)
+                    block |= {"reasons": {i: r for i, r in item["reasons"].items() if i in block["words"]}, "between": item["between"], "date": date.today().isoformat()}
+                elif item["decision"] == "join":
+                    decided[item["id"]].pop("reasons", None)
+                    decided[item["id"]].pop("between", None)
+                    decided[item["id"]]["reason"] = splits()[item["id"]]["before"]
                 elif item["decision"] in DECISIONS:
                     before = decided.get(item["id"], {})
                     seen = item.get("reread") or before.get("reread")
@@ -173,12 +246,17 @@ class Handler(BaseHTTPRequestHandler):
                     # The rereading already judged, taken or not, so that only a different one is put up again.
                     if seen:
                         decided[item["id"]]["reread"] = seen
+                    if before.get("reasons") and words:
+                        # Written for the first of the words; the others keep their own.
+                        decided[item["id"]]["reasons"] = before["reasons"] | dict.fromkeys((w for w in words if words[w] == meanings[0]), decided[item["id"]].pop("reason"))
+                        decided[item["id"]]["between"] = before.get("between", "")
                     # A fuller entry's senses, and which draft was judged; a later change to the meaning alone keeps them.
                     for kept in ("senses", "entry"):
                         if item.get(kept) or before.get(kept):
                             decided[item["id"]][kept] = item.get(kept) or before[kept]
             save(decided)
-        self.reply(json.dumps(decided, ensure_ascii=False).encode(), "application/json")
+        _, each = letters_apart(json.loads(word_meanings.OUT.read_text(encoding="utf-8"))["words"], decided)
+        self.reply(json.dumps(each, ensure_ascii=False).encode(), "application/json")
 
     def log_message(self, *args) -> None:
         pass

@@ -6,7 +6,7 @@ import { Around, Article, Explorer, TakenUp } from './WordStudy.jsx';
 import { Close, Family, Journey } from './WordPictures.jsx';
 import { Original, Section, Verses } from './DictionaryParts.jsx';
 import useFile from './useFile.js';
-import { choices, chosenBy, foundBy, lettered, IMAGERY, LANGUAGES, parseHash, prepare, search, shardOf, SHOWN, toHash, wordsIn } from '../utils/dictionary.js';
+import { byIds, choices, chosenBy, foundBy, IMAGERY, LANGUAGES, numberOf, parseHash, prepare, search, shardOf, SHOWN, toHash, wordId, wordsIn } from '../utils/dictionary.js';
 import { byMeaning, LONGEST } from '../utils/meaningSearch.js';
 import { sureness } from '../utils/wordPictures.js';
 import { holdAddress } from '../utils/heldAddress.js';
@@ -88,27 +88,79 @@ function Evidence({ id, letters, word, meaning, uses, root, found, files, byId, 
   );
 }
 
-function Entry({ id, senses = [], files, byId, go }) {
+// The words that share a number, each opening its own entry. `here` is the one being read.
+function Sharing({ word, number, here, byId, go }) {
+  const others = word.m.filter((m) => m !== here).map((m) => byId.get(wordId(number, m[0]))).filter(Boolean);
+  return (
+    <>
+      {here && (
+        <Section title={`It shares the number ${number}`}>
+          <p className="dt-soft">Strong’s gave one number to unlike words. {others.length > 1 ? 'The others are' : 'The other is'}:</p>
+          <ul className="dt-list">{others.map((e) => <Found key={e.id} entry={e} go={go} />)}</ul>
+          {word.j && <p>{word.j}</p>}
+        </Section>
+      )}
+      {!here && word.j && <Section title="How they are related"><p>{word.j}</p></Section>}
+      {word.y && <Section title={`About all ${word.m.length} words`}><p>{word.y}</p></Section>}
+    </>
+  );
+}
+
+function Several({ word, number, heading, byId, go }) {
+  return (
+    <article className="dt-entry">
+      <h2 ref={heading} tabIndex={-1}>{word.m.length} words share the number {number}</h2>
+      <p className="dt-soft">Strong’s numbered words by their spelling, so unlike words can have one number. Each has an entry of its own.</p>
+      <ul className="dt-list">{word.m.map((m) => byId.get(wordId(number, m[0]))).filter(Boolean).map((e) => <Found key={e.id} entry={e} go={go} />)}</ul>
+      {(word.j || word.y) && <Sharing word={word} number={number} byId={byId} go={go} />}
+      {word.d && <p className="dt-sure"><b>Partly open.</b> {word.d}</p>}
+    </article>
+  );
+}
+
+// The card of one of the words sharing a number, in the shape a word with a number to itself has.
+function alone(word, part) {
+  const [letters, form, meaning, uses, , root, sound, why] = part;
+  const weighed = word.m.filter((m) => m[7]);
+  return {
+    ...word, l: form, t: sound, g: meaning, c: { ot: uses }, q: root, x: [],
+    y: why || null,
+    // A note on the whole number stands with it, unless this is the only one of the words that has been weighed.
+    d: weighed.length === 1 && why ? word.d : null,
+    weighed: Boolean(why || (word.y && word.g.split('; ').includes(meaning))),
+    s: part === word.m[0] ? word.s : null,
+    i: word.i?.filter(([, , , , , of]) => !of || [...of].some((letter) => letters.includes(letter))),
+  };
+}
+
+function Entry({ id, files, byId, go }) {
   const card = useFile(files, `popups/words/${shardOf(id)}.json`);
   const behind = useFile(files, `dictionary/${shardOf(id)}.json`);
   const [studies, setStudies] = useState([]);
   const heading = useRef(null);
-  const word = card.data?.[id.slice(1)];
+  const number = numberOf(id);
+  const whole = card.data?.[number.slice(1)];
+  const part = whole?.m?.find(([letters]) => letters.includes(id.slice(number.length) || '?'));
+  const word = part ? alone(whole, part) : whole;
   useEffect(() => {
     let current = true;
     setStudies([]);
-    popups()?.studiesUsing(id).then((found) => current && setStudies(found));
+    popups()?.studiesUsing(number).then((found) => current && setStudies(found));
     return () => { current = false; };
-  }, [id]);
-  useEffect(() => { if (word) heading.current?.focus({ preventScroll: true }); }, [word]);
+  }, [number]);
+  useEffect(() => { if (whole) heading.current?.focus({ preventScroll: true }); }, [whole]);
 
   if (card.failed) return <p role="alert">This entry could not be loaded. Try reloading the page.</p>;
   if (!card.data) return <p className="dt-soft">Loading…</p>;
   if (!word) return <p>{id} is not in the dictionary.</p>;
+  if (!byId.size) return <p className="dt-soft">Loading…</p>;
+  if (word.m && !part) return <Several word={word} number={number} heading={heading} byId={byId} go={go} />;
   const hebrew = id[0] === 'H';
   const sure = sureness(word);
-  const evidence = behind.data?.[id] ?? {};
-  const groups = Object.entries(evidence);
+  const evidence = behind.data?.[number] ?? {};
+  const own = byId.get(part ? wordId(number, part[0]) : number);
+  const senses = own.senses;
+  const groups = part ? [[part[0], evidence[part[0]]]] : Object.entries(evidence);
   const counts = [
     word.c.ot && `${times(word.c.ot)} in the Old Testament`,
     word.c.nt && `${times(word.c.nt)} in the New Testament`,
@@ -117,14 +169,12 @@ function Entry({ id, senses = [], files, byId, go }) {
   return (
     <article className="dt-entry">
       <h2 ref={heading} tabIndex={-1}><Original id={id} big>{word.l}</Original> <span className="dt-sound">{dotted(word.t)}</span></h2>
-      <p className="dt-soft">{[word.lang !== 'name' && word.lang, word.p, id].filter(Boolean).join(' · ')}</p>
-      {word.m
-        ? word.m.map(([letters, form, meaning, , , , sound]) => <p key={letters} className="dt-meaning"><Original id={id}>{form}</Original> {meaning} <span className="dt-soft">{dotted(sound)} · {lettered(id, letters)}</span></p>)
-        : <p className="dt-meaning">{word.g}</p>}
+      <p className="dt-soft">{[word.lang !== 'name' && word.lang, word.p, own.label].filter(Boolean).join(' · ')}</p>
+      <p className="dt-meaning">{word.g}</p>
       {word.y && <p className="dt-why"><b>Why this meaning.</b> {word.y}</p>}
       {sure && <p className="dt-sure"><b>{sure[0]}.</b> {sure[1]}</p>}
       {word.s && <Section title="Its senses"><Senses key={id} list={word.s} /></Section>}
-      {word.q && <Root root={word.q} go={go} />}
+      {Boolean(word.q) && <Root root={word.q} go={go} />}
       {word.i?.map(([kind, line, certainty, who, places]) => (
         <Section key={line} title={HEADS[kind]}>
           <p>{line} <span className="dt-soft">{who === 'the author' ? 'This site' : who}{certainty === 'certain' ? '' : `, ${certainty}`}.</span></p>
@@ -133,24 +183,12 @@ function Entry({ id, senses = [], files, byId, go }) {
       ))}
       <p>{counts.join(' · ')}</p>
       {senses.some((s) => s.name) && <About senses={senses} go={go} />}
-      <Close id={id} byId={byId} files={files} go={go} />
+      <Close id={own.id} byId={byId} files={files} go={go} />
       {behind.failed && <p role="alert">What stands behind this entry could not be loaded.</p>}
-      {word.m
-        ? (
-          <>
-            <p className="dt-several">{word.m.length} different words share the number {id}.</p>
-            {word.m.map(([letters, form, meaning, uses, , root, sound]) => (
-              <section key={letters} className="dt-word">
-                <h3><Original id={id}>{form}</Original> {meaning} <span className="dt-soft">{dotted(sound)} · {lettered(id, letters)} · ×{uses.toLocaleString()}</span></h3>
-                {root ? <Root root={root} go={go} /> : null}
-                <Evidence id={id} letters={letters} word={form} meaning={meaning} uses={uses} root={root} found={evidence[letters]} files={files} byId={byId} go={go} />
-              </section>
-            ))}
-          </>
-        )
-        : groups.map(([letters, found]) => <Evidence key={letters} id={id} letters={letters} word={word.l} meaning={word.g} uses={byId.get(id)?.uses} root={word.q} found={found} files={files} byId={byId} go={go} />)}
+      {groups.map(([letters, found]) => <Evidence key={letters} id={number} letters={letters} word={word.l} meaning={word.g} uses={own.uses} root={word.q} found={found} files={files} byId={byId} go={go} />)}
+      {part && <Sharing word={whole} number={number} here={part} byId={byId} go={go} />}
       {word.x?.length > 0 && <Section title={hebrew ? 'The same name in Greek' : 'The same name in Hebrew'}><div className="dt-chips">{word.x.map((x) => <button key={x.id} type="button" className="dt-chip" onClick={() => go({ word: x.id })}>{x.id} <span className="dt-soft">×{x.ot ?? x.nt}</span></button>)}</div></Section>}
-      {studies.length > 0 && <Section title="Studies that discuss it"><ul>{studies.map((s) => <li key={s.href}><a href={s.href}>{s.t}</a></li>)}</ul></Section>}
+      {studies.length > 0 && <Section title={part ? `Studies that discuss a word numbered ${number}` : 'Studies that discuss it'}><ul>{studies.map((s) => <li key={s.href}><a href={s.href}>{s.t}</a></li>)}</ul></Section>}
     </article>
   );
 }
@@ -161,12 +199,8 @@ function Found({ entry, go, children }) {
   return (
     <li>
       <button type="button" onClick={() => go({ word: entry.id })}>
-        {(entry.parts.length ? entry.parts : [entry]).map((w, i, all) => (
-          <Fragment key={w.id + w.word + w.meaning}>
-            <Original id={entry.id}>{w.word}</Original>
-            <span className="dt-what"><b>{w.meaning}</b> <span className="dt-soft">{w.sound} · {w.id} · ×{w.uses.toLocaleString()}</span>{i === all.length - 1 && children}</span>
-          </Fragment>
-        ))}
+        <Original id={entry.id}>{entry.word}</Original>
+        <span className="dt-what"><b>{entry.meaning}</b> <span className="dt-soft">{entry.sound} · {entry.label} · ×{entry.uses.toLocaleString()}</span>{children}</span>
       </button>
     </li>
   );
@@ -175,7 +209,7 @@ function Found({ entry, go, children }) {
 // Words near the phrase in meaning, whatever English they are given. It is asked for, because the phrase leaves the page.
 function Closest({ phrase, near, ask, entries, shown, chosen, go }) {
   const answer = near.phrase === phrase ? near : {};
-  const byId = useMemo(() => new Map(entries.map((e) => [e.id, e])), [entries]);
+  const byId = useMemo(() => byIds(entries), [entries]);
   const listed = answer.hits?.filter(({ id }) => byId.has(id) && chosen(byId.get(id)) && !shown.has(id)).slice(0, CLOSEST);
   return (
     <section className="dt-closest" aria-live="polite">
@@ -203,7 +237,7 @@ export default function Dictionary({ files, site }) {
   const index = useFile(files, 'dictionary/index.json');
   const ubs = useFile(files, 'dictionary/ubs.json');
   const entries = useMemo(() => prepare(index.data ?? [], ubs.data), [index.data, ubs.data]);
-  const byId = useMemo(() => new Map(entries.map((e) => [e.id, e])), [entries]);
+  const byId = useMemo(() => byIds(entries), [entries]);
   const found = useMemo(() => search(entries, q, language, mark, about), [entries, q, language, mark, about]);
   const offered = useMemo(() => (ubs.data ? choices(entries, ubs.data, language, about) : null), [entries, ubs.data, language, about]);
   const chosen = offered && (offered.fields.find((f) => f.id === about) ?? offered.subjects.find((s) => s.id === about))?.name;
@@ -286,7 +320,7 @@ export default function Dictionary({ files, site }) {
         ? (
           <>
             {asking && <button type="button" className="dt-back" onClick={() => go({ word: null })}>← Results for {[q.trim() && `“${q.trim()}”`, IMAGERY[mark], chosen].filter(Boolean).join(', ')}</button>}
-            <Entry key={word} id={word} senses={byId.get(word)?.senses} files={files} byId={byId} go={go} />
+            <Entry key={word} id={word} files={files} byId={byId} go={go} />
           </>
         )
         : asking && index.data

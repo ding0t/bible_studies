@@ -4,6 +4,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { prepare } from './dictionary.js';
 import { closest } from './meaningSearch.js';
 
 const ASSETS = new URL('../../../docs/content/assets/', import.meta.url);
@@ -13,7 +14,7 @@ const packed = new Uint8Array(read('ask/words.bin'));
 
 test('every sense has its numbers, and its word is in the dictionary', () => {
   assert.equal(packed.length, (index.senses.length * index.size) / 2);
-  const words = new Set(JSON.parse(read('dictionary/index.json')).map(([id]) => id));
+  const words = new Set(prepare(JSON.parse(read('dictionary/index.json'))).map(({ id }) => id));
   assert.deepEqual(index.senses.filter(([id]) => !words.has(id)), []);
 });
 

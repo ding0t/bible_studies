@@ -1,6 +1,7 @@
 """The words that lie closest to each word, and its opposites, for the Dictionary page's "Close words compared".
 
-Run by meaning_search.py --export, which has the numbers the model gave each sense. Writes assets/close/<H26>.json:
+Run by meaning_search.py --export, which has the numbers the model gave each sense. Writes assets/close/<H26>.json,
+by the ids of popups.apart, so unlike words that share a number each have their own:
     c  close words, the closest first: [number, verses they share, the first of them or 0, 1 where UBS lists it, its part]
     o  opposites, from UBS
     p  the part of the Bible where the word is most at home, as an index into PARTS, or -1
@@ -49,13 +50,14 @@ def listed(conn) -> dict[str, dict[str, list[tuple[str, list[str]]]]]:
             for entry in entries for form in entry["BaseForms"] or [] for meaning in form["LEXMeanings"] or []}
 
 
-def verses(conn) -> dict[str, dict[tuple, int]]:
-    """number -> {verse: times}, by the English numbering, in the order of the books."""
+def verses(conn, entry_of: dict[str, str]) -> dict[str, dict[tuple, int]]:
+    """entry -> {verse: times}, by the English numbering, in the order of the books."""
     english, found = versification.hebrew_in_english(conn), defaultdict(lambda: defaultdict(int))
     for r in conn.execute("SELECT word_id, book, chapter, verse FROM word_ids WHERE work_id IN (?, 'macula-greek-sblgnt') AND word_id IS NOT NULL",
                           (popups.HEBREW,)):
         place = (r["book"], r["chapter"], r["verse"])
-        found[re.match(r"[HG]\d+", r["word_id"])[0]][english.get(place, place) if r["word_id"][0] == "H" else place] += 1
+        if r["word_id"] in entry_of:
+            found[entry_of[r["word_id"]]][english.get(place, place) if r["word_id"][0] == "H" else place] += 1
     return found
 
 
@@ -68,12 +70,16 @@ def at_home(places: dict[tuple, int], initial: str, size: list[float]) -> int:
 
 
 def export(conn, words) -> None:
-    kind = {r["number"]: (r["language"], r["part_of_speech"]) for r in conn.execute("SELECT * FROM entries ORDER BY uses")}
-    spirits, ubs, stands = list(word_fields.SUBJECTS).index("God, angels and spirits"), listed(conn), verses(conn)
+    entries = popups.apart(conn)
+    kind = {n: (rows[0]["language"], rows[0]["part_of_speech"]) for n, rows in entries.items()}
+    of_number = defaultdict(list)
+    for n in entries:
+        of_number[re.match(r"[HG]\d+", n)[0]].append(n)
+    spirits, ubs, stands = list(word_fields.SUBJECTS).index("God, angels and spirits"), listed(conn), verses(conn, {r["word_id"]: n for n, rows in entries.items() for r in rows})
     senses = {n: [s for s in each if s["code"] and s["english"] and s["uses"] * word_fields.MAIN >= each[0]["uses"]
                   and word_fields.subject(n[0], s["code"]) != spirits
                   and not list(word_fields.SUBJECTS)[word_fields.subject(n[0], s["code"])].startswith("Names")]
-              for n, each in word_fields.senses(conn).items() if n in words.meaning}
+              for n, each in word_fields.senses(conn).items() if n in entries}
     fields = defaultdict(list)
     for number, each in senses.items():
         for sense in each:
@@ -85,10 +91,15 @@ def export(conn, words) -> None:
         lengths[initial] = [n / sum(size) for n in size]
     home = {n: at_home(stands[n], n[0], lengths[n[0]]) for n in senses}
 
+    def meant(number: str, code: str) -> str | None:
+        """UBS names a number. Of unlike words sharing it, the one meant has a sense under the same subject."""
+        those = of_number.get(number, [])
+        return next((n for n in those if any(s["code"] == code for s in senses.get(n, []))), those[0] if those else None)
+
     def chosen(number: str, which: str) -> list[str]:
         # UBS gives a word's letters alone, so one shared by several words ("head" and "poison") cannot be followed.
-        alike = [those[0] for s in senses[number] for those in ubs.get(s["id"], {}).get(which, []) if len(set(those)) == 1]
-        return [n for n in dict.fromkeys(alike) if n != number and n in words.meaning and kind[n][0] == kind[number][0]]
+        alike = [meant(those[0], s["code"]) for s in senses[number] for those in ubs.get(s["id"], {}).get(which, []) if len(set(those)) == 1]
+        return [n for n in dict.fromkeys(alike) if n and n != number and kind[n][0] == kind[number][0]]
 
     def nearness(number: str, other: str) -> float:
         rows = [[words.at[n, sense["id"]] for sense in senses.get(n, [])] for n in (number, other)]
@@ -117,7 +128,7 @@ def export(conn, words) -> None:
         if against:
             found["o"] = against[:OPPOSITES]
         if len(found) > 1:
-            shards[f"{number[0]}{int(number[1:]) // 100:02d}"][number] = found
+            shards[f"{number[0]}{int(re.search(r"\d+", number)[0]) // 100:02d}"][number] = found
     shutil.rmtree(OUT, ignore_errors=True)
     popups.dump(OUT / "from.json", word_fields.CREDIT)
     for name, data in shards.items():

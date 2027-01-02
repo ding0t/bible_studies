@@ -34,8 +34,9 @@ def test_unlike_words_under_one_number_keep_their_own_verses():
     assert [w["word_id"] for w in ask("H8577a")["words"]] == ["H8577a"]
 
 
-def test_the_close_words_of_the_commonest_word_are_not_given_for_another():
-    assert "close_words" in ask("H2617a") and "close_words" not in ask("H2617b")
+def test_each_word_under_one_number_has_its_own_close_words():
+    churn, _, red = ask("H2560")["words"]
+    assert "H119" in str(red["close_words"]) and "H119" not in str(churn.get("close_words"))
 
 
 def test_a_meaning_says_whose_it_is():

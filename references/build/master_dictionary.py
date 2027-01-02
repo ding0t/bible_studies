@@ -36,6 +36,7 @@ CREATE TABLE entries (              -- this project's own dictionary, a row for 
     meaning TEXT NOT NULL,
     meaning_from TEXT NOT NULL,     -- 'author' | 'step' | 'bdb': who the meaning is taken from
     reason TEXT,                    -- why the author settled on it, in plain English
+    sharing TEXT,                   -- how the unlike words that share its number are related, where the author has said
     root TEXT,                      -- the word it comes from, as BDB arranges its families ('H5130b' for the sieve)
                                     -- or Strong's derives a Greek word; NULL where that is no word of the Bible
     root_meaning TEXT,              -- what BDB says that root means: "to move to and fro"
@@ -115,6 +116,11 @@ def sound_of(word_id: str, number: str, headword: str, card: dict, known: dict) 
     return next((t for form, t in said if spelling(form) == spelling(headword)), (known[word_id] or said)[0][1])
 
 
+def described(settled: dict, word_id: str) -> tuple[str, str | None]:
+    """A word's own description, or the one written for all that share its number, and how they are related."""
+    return settled.get("reasons", {}).get(word_id) or settled["reason"], settled.get("between")
+
+
 def rows(conn) -> list[tuple]:
     hebrew, greek, _ = popups.lexicons(conn)
     w = word_meanings.Witnesses(conn)
@@ -143,7 +149,7 @@ def rows(conn) -> list[tuple]:
                 meaning, source = (step, "step") if step else (bdb, "bdb") if bdb else (card["g"], "step")
             headword = own["headword"] if own else card["l"]
             out.append((word_id, f"H{number}", headword, sound_of(word_id, f"H{number}", headword, card, known), card["lang"], card["p"],
-                        meaning, source, settled["reason"] if source == "author" else None, *root_of.get(word_id, (None, None)),
+                        meaning, source, *(described(settled, word_id) if source == "author" else (None, None)), *root_of.get(word_id, (None, None)),
                         counts["macula-hebrew-wlc"][word_id], None))
     # Strong's derives a Greek word from one other, or from the parts of a compound; only the first is a root to show.
     source = {r["word_id"]: m[1] for r in conn.execute("SELECT word_id, entry FROM dictionary WHERE work_id='strongs-greek'"
@@ -156,7 +162,7 @@ def rows(conn) -> list[tuple]:
         uses, septuagint = counts["macula-greek-sblgnt"][word_id], counts["lxx-lemmas"][word_id]
         if uses or septuagint:
             out.append((word_id, word_id, card["l"], card["t"], card["lang"], card["p"], card["g"],
-                        *(("author", decided[word_id]["reason"]) if word_id in decided else ("step", None)), *root, uses, septuagint))
+                        *(("author", decided[word_id]["reason"], None) if word_id in decided else ("step", None, None)), *root, uses, septuagint))
     return out
 
 
@@ -167,7 +173,7 @@ def write(conn) -> tuple[int, int]:
               "|" + "|".join(m["places"]) + "|" if m.get("places") else None)
              for mark, m in imagery().items() if m["decision"] == "accept"]
     conn.executescript("BEGIN;" + TABLES)
-    conn.executemany("INSERT INTO entries VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)", made)
+    conn.executemany("INSERT INTO entries VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)", made)
     conn.executemany("INSERT INTO imagery VALUES (?,?,?,?,?,?,?)", marks)
     conn.commit()
     return len(made), len(marks)

@@ -78,13 +78,13 @@ export function Family({ id, word, meaning, uses: own, root, source, list, byId,
 
 // The word itself stands first, so the eye can run down each column.
 export function Close({ id, byId, files, go }) {
+  const own = byId.get(id);
   const file = useFile(files, `close/${shardOf(id)}.json`);
   const found = file.data?.[id];
-  const own = byId.get(id);
   if (!found || !own) return null;
   const home = (part) => (part < 0 ? <span className="dt-soft">–</span> : PARTS[id[0]][part][0]);
   const line = (other, met, here) => {
-    const word = byId.get(other[0]);
+    const word = here ? own : byId.get(other[0]);
     return word && (
       <tr key={other[0]} className={here ? 'dt-here' : undefined}>
         <th scope="row"><Word id={word.id} word={word.word} go={go} here={here} /> <span>{word.meaning}</span></th>

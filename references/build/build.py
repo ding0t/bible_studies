@@ -2929,6 +2929,10 @@ def _other_greek_numberings() -> list[dict[tuple, list[tuple[str, int]]]]:
     return [step, unfolding]
 
 
+# OSHB's letter for a word its own verse shows to be the other: in Isaiah 41:25 the potter treads clay, and OSHB has the measure.
+MISLETTERED = {("Isa", 41, 25, "H2563c"): "H2563a"}
+
+
 def derive_word_ids(conn: sqlite3.Connection) -> None:
     """Which dictionary word each MACULA and Septuagint word is (schema.sql, word_ids).
 
@@ -3053,6 +3057,7 @@ def derive_word_ids(conn: sqlite3.Connection) -> None:
             # MACULA's lettered numbers are its own, for prefixes and suffixes
             own = f"H{int(number)}" if number and number.isdigit() else None
             word_id = own if not same else None if same[1].endswith("+") else f"H{same[1]}"
+            word_id = MISLETTERED.get((*place, word_id), word_id)
             out.append(("macula-hebrew-wlc", *place, position, word_id, *greek.get(node, (None, None))))
     conn.executemany("INSERT INTO word_ids VALUES (?,?,?,?,?,?,?,?)", out)
     conn.commit()

@@ -72,7 +72,7 @@ short. `AGENTS.md` keeps the rules that break things if forgotten.
   `assets/lang/translations.json`; the tools read that. `check_quotations` (`quotations.js`) follows
   the rules of `references/build/quotation_check.py`. `word_study` (`dictionary.js`) gives a word's entry from the files the
   Dictionary page is served, under the names `bible_dictionary` uses (`references/build/dictionary_lookup.py`): a field added to one
-  belongs in the other. `words_by_meaning` compares a phrase with the Dictionary's 21,587 senses inside the Worker. It looks each byte's share up
+  belongs in the other. `words_by_meaning` compares a phrase with the Dictionary's 21,794 senses inside the Worker. It looks each byte's share up
   in a table and reads only the lines it shows (`words-rows.bin` and `words-lines.txt` from `meaning_search.py --export`), and the Worker keeps
   those files in memory between requests. On a Mac that takes 2.5 ms where the page's own way takes 10, and the first search after a Worker starts takes about 8. The phrase goes to Cloudflare's model, and like every tool's arguments into the connector's log. MACULA's semantic-domain codes are left out:
   they are the United Bible Societies', used by permission given to MACULA alone.
@@ -154,6 +154,9 @@ short. `AGENTS.md` keeps the rules that break things if forgotten.
   `word_entries.py` checks every verse and quotation in them. Both go to the same file of decisions. `word_versions.py` learns which English word each
   of 21 versions has for each Hebrew word, and the review page marks the readings that most of them bear out; it writes only to `out/`,
   because the modern versions stay on this computer.
+  Unlike words under one number are described apart: a split decision has `reasons`, one for each word, and `between`, how they are
+  related. `references/word-splits.toml` holds drafts that sort the older shared descriptions this way, under the review page's
+  "Told apart" tabs (those with `look` need the author; the rest can be taken together); once one is accepted each word has a card of its own there.
 - **The sense a verse has** is in `references/word-senses.toml` for the words written up in full and accepted (*ruach*, *nephesh*
   and *chesed* so far). `word_senses.py` takes the verses from the UBS dictionary and the BSB's English, and from the verses read one
   by one where those differ. `export_popups.py` writes the senses onto the card (`s`) and each use's senses into its chapter's
@@ -186,11 +189,12 @@ short. `AGENTS.md` keeps the rules that break things if forgotten.
 - **Close words, journeys and families** (`WordPictures.jsx`) are drawn from files the page already has, except for
   `assets/close/<shard>.json`. `close_words.py` writes that from the UBS synonyms and opposites and from the same numbers
   the search by meaning uses, kept to one UBS subject, part of speech and language. Words for God and for spirits get no
-  computed neighbours. How sure a meaning is (`sureness` in `wordPictures.js`) reads the card: `y` is the author's reason and
+  computed neighbours. How sure a meaning is (`sureness` in `wordPictures.js`) reads the card: `y` is the author's reason (a split number has one in each row of `m`, and how they are related in `j`) and
   `d` what is open, from the note in `word-readings.toml`.
 - **Which word a verse has**, where several share a number, comes from the two tagged texts. `references/word-placings.toml`
   settles the verses where they number it differently.
 - **The Dictionary page (`docs/content/dictionary.md`, `Dictionary.jsx`)** searches `assets/dictionary/index.json` and
+  gives unlike words under one number an entry each (`H2560a`, by `popups.apart` and `wordId`), and the bare number a list of them. It
   shows a word's own card file with the evidence from `assets/dictionary/<shard>.json` (`export_dictionary.py`). Its
   address holds the word and the search (`#word=H6767&q=cymbals`). The UBS and unfoldingWord wordings are
   CC BY-SA and stay out of it.

@@ -1565,11 +1565,12 @@ kin = ["H2557a", "H2558", "H2541"]
 
 [H2560]
 meaning = "to churn; to coat with tar; to be red"
+ids = [["H2560a"], ["H2560b"], ["H2560c"]]
 replaces = "to churn; to coat with tar"
 fault = "the wording stands"
 reason = "The first word is water or wine that foams (Psalm 46:3 and Psalm 75:8). The second is to cover with tar (Exodus 2:3). The third is a face red from weeping (Job 16:16)."
 context = "Jerusalem's grief is in the stomach, which churns like the sea (Lamentations 1:20). In Psalm 46:3 the waters do the same and the singer is not afraid, since God is his refuge. The basket is tarred by a mother who can do nothing more for her son, and it floats."
-inferred = "The first two may be one root, with tar named for bubbling up. The lexicons list “be red” as a word of its own, for its one use."
+inferred = "The first and third look alike because Hebrew writes two old sounds with one letter. Arabic keeps them apart, with one root for fermenting and another for red. Tar could belong to either: it bubbles up from the ground, and it is red-brown. Job 16:16 and Lamentations 1:20 use the same doubled form, chamarmar, for the body in grief, so Job's face may also be heard as churned up with weeping."
 verses = ["Exod 2:3", "Lam 1:20", "Lam 2:11", "Ps 46:3", "Ps 75:8", "Job 16:16"]
 kin = ["H2564", "H2561"]
 

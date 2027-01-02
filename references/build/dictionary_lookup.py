@@ -44,9 +44,9 @@ def _read(path: Path, written: int) -> dict | list:      # `written`, because a 
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def _of(folder: str, number: str) -> dict:
+def _of(folder: str, number: str, word: str | None = None) -> dict:
     found = _file(f"{folder}/{number[0]}{int(number[1:]) // 100:02d}.json")
-    return found.get(number) or found.get(number[1:]) or {}
+    return found.get(word or number) or found.get(number[1:]) or {}
 
 
 def _at(place: list) -> str:
@@ -105,7 +105,7 @@ def _verses(uses: dict[str, str], english: list[list], limit: int) -> dict[str, 
             for name in sorted(under, key=lambda n: -times[n])}
 
 
-def _one(number: str, rows: list[sqlite3.Row], evidence: dict, study: dict, limit: int) -> dict:
+def _one(number: str, rows: list[sqlite3.Row], evidence: dict, study: dict, near: dict, brief: dict[str, str], limit: int) -> dict:
     """One of the words a number covers: most numbers have only one."""
     lead, other = rows[0], "greek_for_it" if number[0] == "H" else "hebrew_behind_it"
     uses = sum(r["uses"] for r in rows)
@@ -113,6 +113,7 @@ def _one(number: str, rows: list[sqlite3.Row], evidence: dict, study: dict, limi
     found = {
         "word_id": ", ".join(r["word_id"] for r in rows), "headword": lead["headword"], "transliteration": lead["transliteration"],
         "meaning": lead["meaning"], "meaning_from": FROM[lead["meaning_from"]], "uses": uses, "septuagint_uses": lead["septuagint_uses"],
+        "why_this_meaning": next((r["reason"] for r in rows if r["reason"]), None),
         "rare": f"{_times(uses, 'use')}, so there is little to learn it from" if 0 < uses <= RARE else None,
         "root": root and {"word_id": root["root"], "means": root["root_meaning"]},
         "lexicons_say": {who: says for who, says in evidence.get("d", [])},
@@ -129,8 +130,25 @@ def _one(number: str, rows: list[sqlite3.Row], evidence: dict, study: dict, limi
         "what_it_does": {_word(*row[:3]): row[3] for row in study.get("does", [])},
         "others_with_the_same_english": {english: [_word(*row[:3]) for row in words] for english, words in study.get("w", [])},
         "related_words": [_word(*row) for row in evidence.get("f", [])],
+        "most_at_home_in": PARTS[number[0]][near["p"]] if near.get("p", -1) >= 0 else None,
+        "close_words": [{"word": brief[n], "verses_they_share": shared, **({"first": _at(at)} if at else {}),
+                         "from": "the UBS dictionary" if listed else "nearness in meaning, by a language model",
+                         **({"most_at_home_in": PARTS[number[0]][part]} if part >= 0 else {})}
+                        for n, shared, at, listed, part in near.get("c", []) if n in brief],
+        "opposites": [brief[n] for n in near.get("o", []) if n in brief],
     }
     return {k: v for k, v in found.items() if v}
+
+
+def _named(conn: sqlite3.Connection, ids: list[str]) -> dict[str, str]:
+    """Each id as the Dictionary page lists it, with its word and meaning."""
+    found = {}
+    for word in ids:
+        number = re.match(r"[HG]\d+", word)[0]
+        rows = conn.execute("SELECT * FROM entries WHERE number=? ORDER BY uses DESC, word_id", (number,)).fetchall()
+        lead = next((r for r in rows if r["word_id"] == word), rows[0])
+        found[word] = _word(word.rstrip("-"), lead["headword"], lead["meaning"])
+    return found
 
 
 def _entry(conn: sqlite3.Connection, number: str, letter: str, limit: int) -> dict:
@@ -138,32 +156,28 @@ def _entry(conn: sqlite3.Connection, number: str, letter: str, limit: int) -> di
     if letter and f"{number}{letter}" not in rows:
         raise ValueError(f"no word {number}{letter}; the number has {', '.join(rows)}")
     groups = _of("dictionary", number)
-    card, close, studies = _of("popups/words", number), _of("close", number), _of("dictionary/studies", number)
-    if letter and letter not in next(iter(groups), ""):
-        close = {}      # worked out for the number, so for the commonest of its words
+    card, studies = _of("popups/words", number), _of("dictionary/studies", number)
     words = []
     for letters, evidence in groups.items():
         own = [rows[w] for w in (number + (x if x != "-" else "") for x in letters) if w in rows]
         if own and (not letter or letter in letters):
-            words.append(_one(number, own, evidence, studies.get(letters, {}), limit))
-    brief = {r["number"]: _word(r["number"], r["headword"], r["meaning"]) for r in conn.execute(
-        f"SELECT number, headword, group_concat(DISTINCT meaning) AS meaning FROM entries WHERE number IN ({','.join('?' * 20)}) GROUP BY number",
-        ([c[0] for c in close.get("c", [])] + close.get("o", []) + [None] * 20)[:20])}
-    home = close.get("p", -1)
+            near = _of("close", number, number + ((letters.replace("-", "")[:1] or "-") if len(groups) > 1 else ""))
+            words.append(_one(number, own, evidence, studies.get(letters, {}), near,
+                              _named(conn, [c[0] for c in near.get("c", [])] + near.get("o", [])), limit))
+    # A word with a number to itself, and a description written for several words at once, have it said of the number.
+    whys = [w.get("why_this_meaning") for w in words if w.get("why_this_meaning")]
+    shared = whys[0] if whys and (len(groups) == 1 or len(whys) > 1 and len(set(whys)) == 1) else None
+    if shared:
+        for w in words:
+            w.pop("why_this_meaning", None)
     first = next(iter(rows.values()))
     found = {
         "strongs": number, "language": first["language"], "part_of_speech": first["part_of_speech"],
         "sharing": f"{len(words)} unlike words share this number. Say which one a verse has." if len(words) > 1 else None,
-        "why_this_meaning": next((r["reason"] for r in rows.values() if r["reason"]), None),
+        "how_they_are_related": next((r["sharing"] for r in rows.values() if r["sharing"]), None), "why_this_meaning": shared,
         "still_open": card.get("d"),
         "senses": {name: where for name, where in card.get("s", [])},
         "words": words,
-        "most_at_home_in": PARTS[number[0]][home] if home >= 0 else None,
-        "close_words": [{"word": brief[n], "verses_they_share": shared, **({"first": _at(at)} if at else {}),
-                         "from": "the UBS dictionary" if listed else "nearness in meaning, by a language model",
-                         **({"most_at_home_in": PARTS[number[0]][part]} if part >= 0 else {})}
-                        for n, shared, at, listed, part in close.get("c", []) if n in brief],
-        "opposites": [brief[n] for n in close.get("o", []) if n in brief],
         "only_the_original_shows": [{"kind": r["kind"], "note": r["note"], "certainty": r["certainty"], "who_says": r["who_says"]}
                                     for r in conn.execute("SELECT * FROM imagery WHERE words LIKE ? OR words GLOB ?", (f"%|{number}|%", f"*|{number}[a-z]|*"))],
     }
@@ -204,7 +218,7 @@ def lookup_words_by_meaning(conn: sqlite3.Connection, meaning: str, language: st
     """Hebrew and Greek words for a meaning said in your own words ("someone who has lost their husband"), the nearest first.
 
     `language` is Hebrew or Greek, for one of them. A language model running on this machine judges the nearness, so each word is a lead:
-    open it with bible_dictionary. On 40 test phrases a right word was among the first five for 28 and the first ten for 33.
+    open it with bible_dictionary. On 40 test phrases a right word was among the first five for 28 and the first ten for 32.
     """
     meaning, initial = meaning.strip(), {"hebrew": "H", "h": "H", "greek": "G", "g": "G", "": ""}.get((language or "").strip().lower())
     if initial is None:
@@ -227,7 +241,10 @@ def lookup_words_by_meaning(conn: sqlite3.Connection, meaning: str, language: st
             found.setdefault(number, english)
     words = []
     for number, english in found.items():
-        rows = conn.execute("SELECT * FROM entries WHERE number=? ORDER BY uses DESC, word_id", (number,)).fetchall()
+        rows = conn.execute("SELECT * FROM entries WHERE number=? ORDER BY uses DESC, word_id", (number.rstrip("-abcdefghijklmnopqrstuvwxyz"),)).fetchall()
+        # One of the words that share a number: it and any other that means the same.
+        own = next((r["meaning"] for r in rows if r["word_id"] == number), None)
+        rows = [r for r in rows if own is None or r["meaning"] == own]
         says = "; ".join(dict.fromkeys(r["meaning"] for r in rows))
         words.append({"strongs": number, "headword": rows[0]["headword"], "transliteration": rows[0]["transliteration"], "meaning": says,
                       "uses": sum(r["uses"] for r in rows), **({"nearest_sense": english} if english and english != says else {})})

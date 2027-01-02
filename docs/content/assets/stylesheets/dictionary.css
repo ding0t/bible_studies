@@ -41,10 +41,7 @@
 .dt-entry .dt-meaning { font-size: 1.15rem; font-weight: 700; }
 .dt-why { padding: 0.5rem 0.9rem; border-left: 3px solid var(--md-accent-fg-color); background: var(--md-code-bg-color); }
 .dt-section { margin: 0.9rem 0; }
-.dt-several { font-weight: 700; }
-.dt-word { margin: 0.9rem 0; padding: 0.7rem 1rem; border: 1px solid var(--md-default-fg-color--lightest); border-radius: 0.5rem; }
-#dictionary-root .dt-word > h3 { font-size: 1rem; }
-@media (max-width: 600px) { .dt-list button { grid-template-columns: 5.5rem 1fr; } .dt-word { padding: 0.6rem 0.7rem; } }
+@media (max-width: 600px) { .dt-list button { grid-template-columns: 5.5rem 1fr; } }
 
 /* The word study (app/src/components/WordStudy.jsx). */
 .dt-chip[aria-pressed="true"], .dt-forms button[aria-pressed="true"] { background: var(--md-code-bg-color); border-color: var(--md-accent-fg-color); font-weight: 700; }

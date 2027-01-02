@@ -395,7 +395,7 @@ def settle(cards: dict[int, dict], language: str = "H") -> None:
         if word[0] == language and settled["decision"] == "accept":
             # Words sharing a number can mean the same, and a reader needs it said once.
             meaning = "; ".join(dict.fromkeys(settled["meaning"].split("; ")))
-            cards[int(word[1:])].update({"g": meaning, "y": settled["reason"]} | ({"d": doubt[word]} if word in doubt else {}))
+            cards[int(word[1:])].update({"g": meaning} | ({"y": settled["reason"]} if "reason" in settled else {}) | ({"d": doubt[word]} if word in doubt else {}))
 
 
 def lexicons(conn) -> tuple[dict[int, dict], dict[int, dict], dict[str, Counter]]:
@@ -423,7 +423,7 @@ def senses_of(conn) -> dict[str, list]:
 
 def words_of(conn) -> dict[str, list]:
     """Where unlike words share a number, each one from the master dictionary, the commonest first, as
-    [letters, Hebrew, meaning, uses, verses if few, root]: a card opened at Psalm 150:5 can then say "cymbals" for H6767
+    [letters, Hebrew, meaning, uses, verses if few, root, sound, why it has that meaning]: a card opened at Psalm 150:5 can then say "cymbals" for H6767
     and at Job 41:7 "fishing spear"."""
     heads = headwords(conn)
     several = {n: groups for n, groups in by_meaning(conn).items() if len(groups) > 1}
@@ -434,8 +434,15 @@ def words_of(conn) -> dict[str, list]:
             at = (r["book"], r["chapter"], r["verse"])
             places[group_of[r["word_id"]]][moved.get(at, at)] = None
     return {n: [[letters_of(rows), rows[0]["headword"], rows[0]["meaning"], sum(r["uses"] for r in rows),
-                 [list(p) for p in places[n, i]] if len(places[n, i]) <= VERSES_OF_A_WORD else [], root_of(rows, heads), rows[0]["transliteration"]]
+                 [list(p) for p in places[n, i]] if len(places[n, i]) <= VERSES_OF_A_WORD else [], root_of(rows, heads), rows[0]["transliteration"], next((r["reason"] for r in rows if r["reason"]), 0)]
                 for i, rows in enumerate(groups)] for n, groups in several.items()}
+
+
+def apart(conn) -> dict[str, list]:
+    """The Dictionary's entries: id -> its rows. Words that share a number and mean different things each have their own,
+    named by its first letter: H6767d is cymbals."""
+    return {number if len(groups) == 1 else number + (letters_of(rows).replace("-", "")[:1] or "-"): rows
+            for number, groups in by_meaning(conn).items() for rows in groups}
 
 
 def by_meaning(conn) -> dict[str, list[list]]:
@@ -466,12 +473,15 @@ def letter_of(word_id: str) -> str:
 
 
 def imagery_of(conn) -> dict[str, list]:
-    """Strong's number -> what the word does that English cannot show, as [kind, line, certainty, who says so, verses]."""
+    """Strong's number -> what the word does that English cannot show, as [kind, line, certainty, who says so, verses, the
+    letters of the words under the number it is about, or none for all of them]."""
     found = defaultdict(list)
     for r in conn.execute("SELECT * FROM imagery ORDER BY mark_id"):
-        for number in dict.fromkeys(re.match(r"[HG]\d+", w)[0] for w in r["words"].strip("|").split("|")):
+        words = r["words"].strip("|").split("|")
+        for number in dict.fromkeys(re.match(r"[HG]\d+", w)[0] for w in words):
             found[number].append([r["kind"], r["note"], r["certainty"], r["who_says"],
-                                  r["places"].strip("|").split("|") if r["places"] else []])
+                                  r["places"].strip("|").split("|") if r["places"] else [],
+                                  "" if number in words else "".join(letter_of(w) for w in words if re.match(r"[HG]\d+", w)[0] == number)])
     return found
 
 
@@ -479,6 +489,7 @@ def export_words(conn) -> int:
     hebrew, greek, _ = lexicons(conn)
     several, marks, senses = words_of(conn), imagery_of(conn), senses_of(conn)
     heads = headwords(conn)
+    sharing = {r["number"]: r["sharing"] for r in conn.execute("SELECT number, sharing FROM entries WHERE sharing IS NOT NULL")}
     root = {n: root_of(groups[0], heads) for n, groups in by_meaning(conn).items() if len(groups) == 1}
     ot, ot_glosses, ot_places = usage(conn, "macula-hebrew-wlc")
     nt, nt_glosses, nt_places = usage(conn, "macula-greek-sblgnt")
@@ -519,6 +530,15 @@ def export_words(conn) -> int:
             entry["r"] = [[g, n] for g, n in list(useful)[:RENDERINGS]]
             if f"{prefix}{number}" in several:
                 entry["m"] = several[f"{prefix}{number}"]
+                # One description for two or more of them stays the number's until the author has it sorted by word.
+                whys = [m[7] for m in entry["m"] if m[7]]
+                if len(whys) > 1 and len(set(whys)) == 1:
+                    for m in entry["m"]:
+                        m[7] = 0
+                else:
+                    entry.pop("y", None)
+                if f"{prefix}{number}" in sharing:
+                    entry["j"] = sharing[f"{prefix}{number}"]
             if root.get(f"{prefix}{number}"):
                 entry["q"] = root[f"{prefix}{number}"]
             if f"{prefix}{number}" in marks:

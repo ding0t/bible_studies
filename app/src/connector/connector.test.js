@@ -109,7 +109,7 @@ test('words that share a number are told apart, each with its own verses', async
   assert.match(Object.values(jackal.verses_by_english).join(), /Micah 1:8/);
   assert.match(Object.values(monster.verses_by_english).join(), /Genesis 1:21/);
   assert.match(monster.meaning_from, /^this site/);
-  assert.ok(why);
+  assert.ok(why ?? monster.why_this_meaning);
   const alone = await call('word_study', { strongs: 'H8577a' });
   assert.deepEqual(alone.words.map((w) => w.word_id), ['H8577a']);
 });

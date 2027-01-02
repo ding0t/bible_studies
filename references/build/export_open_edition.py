@@ -145,18 +145,25 @@ def credits(conn: sqlite3.Connection) -> str:
 def dictionary(conn: sqlite3.Connection) -> dict:
     """Our own dictionary by itself, for anyone who wants no more than that."""
     doubts = export_popups.doubts()
-    senses = {word: d["senses"] for word, d in export_popups.decisions().items() if d["decision"] == "accept" and d.get("senses")}
+    senses = {}
+    for number, d in export_popups.decisions().items():
+        if d["decision"] == "accept" and d.get("senses"):      # of the first of the words, where unlike ones share the number
+            words_settled = d.get("words") or {number: d["meaning"]}
+            senses |= {word: d["senses"] for word, meaning in words_settled.items() if meaning == next(iter(words_settled.values()))}
     rows = conn.execute("SELECT * FROM entries ORDER BY substr(number, 1, 1) DESC, CAST(substr(number, 2) AS INTEGER), word_id")
     names = [c[0] for c in rows.description]
     words = [{k: v for k, v in zip(names, row) if v is not None} for row in rows]
     for w in words:
-        # Both are of the whole number, as the reason is.
-        w |= {k: of[w["number"]] for k, of in (("senses", senses), ("still_open", doubts)) if w["meaning_from"] == "author" and w["number"] in of}
+        if w["word_id"] in senses:
+            w["senses"] = senses[w["word_id"]]
+        if w["meaning_from"] == "author" and w["number"] in doubts:      # a note on the whole number
+            w["still_open"] = doubts[w["number"]]
     return {"title": "Dictionary of biblical Hebrew and Greek", "version": VERSION, "made": date.today().isoformat(), "licence": "CC BY 4.0",
             "credit": DICTIONARY_CREDIT,
             "fields": {"word_id": "a Strong's number, with a letter where unlike words share it", "number": "the Strong's number alone",
                        "meaning_from": "author: weighed for The Way; step: STEPBible; bdb: Brown-Driver-Briggs",
-                       "reason": "why the author settled on it, for every word that shares the number", "senses": "for the number, each with its verses",
+                       "reason": "why the author settled on it", "sharing": "how the unlike words that share the number are related",
+                       "senses": "each with its verses",
                        "still_open": "what is not certain", "root": "the word it grew from", "root_meaning": "what the lexicon says that root means",
                        "uses": "in the Hebrew Bible or the Greek New Testament", "septuagint_uses": "Greek words only"},
             "words": words}

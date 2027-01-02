@@ -6,8 +6,8 @@ import export_dictionary
 import export_popups as popups
 
 
-def found(number: str) -> dict:
-    return json.loads((close_words.OUT / f"{export_dictionary.shard(number)}.json").read_text(encoding="utf-8")).get(number, {})
+def found(word: str) -> dict:
+    return json.loads((close_words.OUT / f"{export_dictionary.shard(word.rstrip('abcdefghij'))}.json").read_text(encoding="utf-8")).get(word, {})
 
 
 def close(number: str) -> set[str]:
@@ -17,6 +17,12 @@ def close(number: str) -> set[str]:
 def test_the_words_for_gold_are_set_side_by_side():
     assert {"H3800", "H6337"} <= close("H2091")
     assert next(row for row in found("H3800")["c"] if row[0] == "H6337")[1:3] == [2, ["Song", 5, 11]]
+
+
+def test_each_word_under_one_number_has_its_own_close_words():
+    churn, red = close("H2560a"), close("H2560c")
+    assert "H119" in red and "H119" not in churn
+    assert not found("H2560")
 
 
 def test_an_aramaic_word_is_not_offered_for_a_hebrew_one():

@@ -18,7 +18,6 @@ import json
 import math
 import re
 import tomllib
-from collections import Counter
 from pathlib import Path
 
 import numpy as np
@@ -44,19 +43,20 @@ class Words:
     def __init__(self, conn):
         self.meaning = {n: "; ".join(e["meaning"] for e in {e["meaning"]: e for rows in groups for e in rows}.values())
                         for n, groups in popups.by_meaning(conn).items()}
+        # A line of the search is for one dictionary word; word_meanings.py asks by number, so `at` and `meaning` know both.
+        entries = popups.apart(conn)
+        self.meaning |= {word: rows[0]["meaning"] for word, rows in entries.items()}
         explained = {r["sense_id"]: r["definition"] or "" for r in conn.execute("SELECT sense_id, definition FROM word_senses")}
         spirits = list(word_fields.SUBJECTS).index("God, angels and spirits")
-        uses = Counter()
-        for r in conn.execute("SELECT word_id, uses FROM entries"):
-            uses[re.match(r"[HG]\d+", r["word_id"])[0]] += r["uses"] or 0
-        self.weight = {n: COMMON * math.log10(1 + uses[n]) for n in self.meaning}
+        uses = {word: sum(r["uses"] or 0 for r in rows) for word, rows in entries.items()}
+        self.weight = {n: COMMON * math.log10(1 + uses[n]) for n in entries}
         # (word, the English to show for it, what its place in the order gains, what the model reads: one text, or two whose
         # numbers are added)
         self.rows: list[tuple[str, str, float, list[str]]] = []
         self.at: dict[tuple[str, str], int] = {}      # (word, UBS sense) -> its row
         names = {i for i, name in enumerate(word_fields.SUBJECTS) if name.startswith("Names")}
         known = word_fields.senses(conn)
-        for number in self.meaning:
+        for number in entries:
             for sense in known.get(number, []):
                 about = word_fields.subject(number[0], sense["code"]) if sense["code"] else None
                 if not sense["english"] or about in names:
@@ -67,14 +67,20 @@ class Words:
                     read.append(f"title: {english} | text: {explained[sense['id']]} {field}")
                 rare = sense["uses"] * word_fields.MAIN < known[number][0]["uses"]
                 self.at[number, sense["id"]] = len(self.rows)
+                self.at.setdefault((re.match(r"[HG]\d+", number)[0], sense["id"]), len(self.rows))
                 self.rows.append((number, english.replace(" > ", " → "), round(self.weight[number] - RARE * rare, 3), read))
-        for number, settled in popups.decisions().items():
-            if settled["decision"] == "accept" and number in self.meaning:
+        settled_on = popups.decisions()
+        told = set()
+        for number, rows in entries.items():
+            settled = settled_on.get(re.match(r"[HG]\d+", number)[0], {})
+            reason = next((r["reason"] for r in rows if r["reason"]), None)
+            if settled.get("decision") == "accept" and reason and reason not in told:      # a description two words share is the commoner's
+                told.add(reason)
                 gain = round(self.weight[number], 3)
-                parts = [settled["reason"][:600]]
+                parts = [reason[:600]]
                 if settled.get("senses"):     # a fuller entry is read a part at a time too, or its long parts drown the definition
-                    parts += [*settled["reason"].split("\n"), *settled["senses"]]
-                self.rows += [(number, "", gain, [f"title: {settled['meaning']} | text: {part}"]) for part in parts]
+                    parts += [*reason.split("\n"), *settled["senses"]]
+                self.rows += [(number, "", gain, [f"title: {self.meaning[number]} | text: {part}"]) for part in parts]
         like = word_meanings.Likeness(prefix="", model=question_search.MODEL)
         like.learn({text for *_, texts in self.rows for text in texts})
         if not like.available:
@@ -100,7 +106,11 @@ def export(words: Words) -> None:
     (OUT / "words.bin").write_bytes(words.packed.tobytes())
     # For the connector, which has 10 ms to answer in: what it would else work out for every sense, and a line to read for each
     # of the few it shows. A row is 1 / the length of its numbers, its gain, and where its line ends. The credit stands before the first line.
-    cards = {e[0]: e for e in json.loads((export_dictionary.OUT / "index.json").read_text(encoding="utf-8"))}
+    cards = {}
+    for number, *card in json.loads((export_dictionary.OUT / "index.json").read_text(encoding="utf-8")):
+        cards[number] = [number, *card]
+        for letters, *word in card[7] if len(card) > 7 else []:
+            cards[number + (letters.replace("-", "")[:1] or "-")] = [number, *word]
     lines = [json.dumps([number, *cards[number][1:5], english], ensure_ascii=False, separators=(",", ":")).encode() for number, english, *_ in words.rows]
     lines[0] = f"{word_fields.CREDIT}\n".encode() + lines[0]
     steps = np.stack([words.packed >> 4, words.packed & 15]).astype(float) - 8
@@ -117,7 +127,7 @@ def measure(words: Words) -> None:
     tests, ranks = tomllib.loads(TESTS.read_text(encoding="utf-8")), []
     for phrase, right in tests["phrases"].items():
         found = words.ranked(phrase)
-        ranks.append(next(i for i, (_, number, _) in enumerate(found, 1) if number in right))
+        ranks.append(next(i for i, (_, number, _) in enumerate(found, 1) if re.match(r"[HG]\d+", number)[0] in right))
         if ranks[-1] > SHOWN:
             print(f"  {phrase}: came {ranks[-1]}, after {', '.join(words.meaning[n] for _, n, _ in found[:3])}")
     print(f"{len(ranks)} phrases: " + ", ".join(f"{sum(r <= n for r in ranks)} in the first {n}" for n in (1, 5, 10)))

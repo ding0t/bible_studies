@@ -88,10 +88,16 @@ def subject(language: str, code: str) -> int | None:
 
 def senses(conn) -> dict[str, list[dict]]:
     """number -> its senses, the commonest first. UBS keeps words with the same letters in one entry under all their
-    numbers, so there a sense goes to the numbers that stand in at least half of its verses."""
+    numbers, so there a sense goes to the numbers that stand in at least half of its verses. Words sharing a number are
+    told apart in the same way, each under its own id as well (popups.apart)."""
+    alone = {r["word_id"]: word for word, rows in popups.apart(conn).items() if not word[1:].isdigit() for r in rows}
     stands, verses = defaultdict(set), defaultdict(set)
     for r in conn.execute("SELECT DISTINCT word_id, book, chapter, verse FROM word_ids WHERE work_id = ? AND word_id IS NOT NULL", (popups.HEBREW,)):
-        stands[re.match(r"H\d+", r["word_id"])[0]].add((r["book"], r["chapter"], r["verse"]))
+        for word in {re.match(r"H\d+", r["word_id"])[0], alone.get(r["word_id"])} - {None}:
+            stands[word].add((r["book"], r["chapter"], r["verse"]))
+    sharing = defaultdict(list)
+    for word in dict.fromkeys(alone.values()):
+        sharing[word[:-1]].append(word)
     for r in conn.execute("SELECT DISTINCT strongs_id, book, chapter, verse FROM interlinear_words WHERE work_id = 'berean-greek'"):
         if parsed := query.parse_strongs_id(r["strongs_id"]):
             stands[f"G{parsed[0]}"].add((r["book"], r["chapter"], r["verse"]))
@@ -105,7 +111,11 @@ def senses(conn) -> dict[str, list[dict]]:
             if len(numbers) == 1 or here * 2 >= len(used):
                 # The codes of one block are the three headings themselves, and carry another list's names.
                 code = r["field_code"] if r["field_code"] and (number[0] == "G" or len(r["field_code"]) > 3) else None
-                found[number].append({"id": r["sense_id"], "english": r["glosses"], "field": r["field"], "code": code, "uses": here if len(numbers) > 1 else len(used)})
+                sense = {"id": r["sense_id"], "english": r["glosses"], "field": r["field"], "code": code, "uses": here if len(numbers) > 1 else len(used)}
+                found[number].append(sense)
+                own = {word: len(used & stands[word]) for word in sharing[number]}
+                for word in [w for w, n in own.items() if n and n * 2 >= here] or [max(own, key=own.get)] if own else []:
+                    found[word].append(sense | {"uses": own[word]})
     for each in found.values():
         each.sort(key=lambda s: -s["uses"])
     return found

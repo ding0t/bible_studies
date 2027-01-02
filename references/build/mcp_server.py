@@ -238,7 +238,7 @@ def bible_words_by_meaning(meaning: str, language: str | None = None, limit: int
 
     `language` is Hebrew or Greek, for one of them. A language model on this machine (LM Studio) judges the nearness, so
     each word is a lead: open it with bible_dictionary before relying on it. On 40 test phrases a right word was
-    among the first ten for 33."""
+    among the first ten for 32."""
     return _lookup("bible_words_by_meaning", locals())
 
 

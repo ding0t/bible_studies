@@ -23,6 +23,7 @@ export function sureness(card) {
   const uses = (card.c.ot ?? 0) + (card.c.nt ?? 0);
   const few = uses === 1 ? 'It stands once, so its meaning rests on that verse and on words like it.'
     : uses === 2 || uses === 3 ? `It stands only ${uses === 2 ? 'twice' : 'three times'}, so there is little to learn it from.` : '';
-  const weighed = card.y ? 'Checked for this site against its verses and the lexicons.' : 'The meaning is STEPBible’s, and this site has not weighed it yet.';
-  return [card.d ? 'Partly open' : few ? 'Rare' : card.y ? 'Weighed' : 'From the lexicon', [card.d, few, weighed].filter(Boolean).join(' ')];
+  const ours = card.weighed ?? Boolean(card.y);
+  const weighed = ours ? 'Checked for this site against its verses and the lexicons.' : 'The meaning is STEPBible’s, and this site has not weighed it yet.';
+  return [card.d ? 'Partly open' : few ? 'Rare' : ours ? 'Weighed' : 'From the lexicon', [card.d, few, weighed].filter(Boolean).join(' ')];
 }

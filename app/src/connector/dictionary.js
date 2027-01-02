@@ -1,7 +1,7 @@
 /* global TextDecoder */
 // A word's entry in the site's own dictionary, from the files its Dictionary page is served. references/build/dictionary_lookup.py gives
 // the local tools the same entry under the same names.
-import { parseUses } from '../utils/dictionary.js';
+import { numberOf, parseUses, wordId } from '../utils/dictionary.js';
 import { bookName } from '../utils/scriptureRefs.js';
 import { nearnessFast } from '../utils/questionSearch.js';
 import settings from '../utils/questionSearch.json' with { type: 'json' };
@@ -65,20 +65,21 @@ function byBook(uses) {
   return Object.fromEntries(Object.entries(count).sort((a, b) => b[1] - a[1]).map(([book, n]) => [bookName(book), n]));
 }
 
-function one(id, letters, lex, evidence, study) {
-  const own = lex.m?.find((m) => m[0] === letters) ?? [letters, lex.l, lex.g, (lex.c?.ot ?? 0) + (lex.c?.nt ?? 0), [], lex.q, lex.t];
-  const [, headword, meaning, count, , root, transliteration] = own;
+function one(id, letters, lex, evidence, study, near, named) {
+  const own = lex.m?.find((m) => m[0] === letters) ?? [letters, lex.l, lex.g, (lex.c?.ot ?? 0) + (lex.c?.nt ?? 0), [], lex.q, lex.t, lex.y];
+  const [, headword, meaning, count, , root, transliteration, why] = own;
   const uses = parseUses(study.u);
   const says = Object.fromEntries(evidence.d ?? []);
   // A number's only word has STEPBible's meaning until the author settles it; Brown-Driver-Briggs fills in where several share it.
   // An accepted meaning has a part for each word it settles.
-  const weighed = lex.y && (!lex.m || lex.g.split('; ').includes(meaning));
+  const weighed = why || lex.y && (!lex.m || lex.g.split('; ').includes(meaning));
   return filled({
     word_id: letters === '-' ? id : [...letters].map((x) => (x === '-' ? id : id + x)).join(', '),
     headword,
     transliteration,
     meaning,
     meaning_from: weighed ? WEIGHED : `${lex.m && says.BDB === meaning && says.STEPBible !== meaning ? 'Brown-Driver-Briggs' : "STEPBible's lexicon"}; ${NOT_YET}`,
+    why_this_meaning: lex.m ? why : null,
     uses: count,
     septuagint_uses: lex.c?.lxx,
     rare: count > 0 && count <= RARE ? `${times(count, 'use')}, so there is little to learn it from` : null,
@@ -97,6 +98,15 @@ function one(id, letters, lex, evidence, study) {
     what_it_does: mapped(study.does, (row) => row[3]),
     others_with_the_same_english: Object.fromEntries((study.w ?? []).map(([english, words]) => [english, words.map(word)])),
     related_words: (evidence.f ?? []).map(word),
+    most_at_home_in: PARTS[id[0]][near.p],
+    close_words: (near.c ?? []).filter(([n]) => named[n]).map(([n, shared, first, listed, part]) => filled({
+      word: named[n],
+      verses_they_share: shared,
+      first: first ? at(first) : null,
+      from: listed ? 'the UBS dictionary' : 'nearness in meaning, by a language model',
+      most_at_home_in: PARTS[id[0]][part],
+    })),
+    opposites: (near.o ?? []).map((n) => named[n]).filter(Boolean),
   });
 }
 
@@ -106,34 +116,26 @@ export async function entryOf(data, id, letter = '') {
   const letters = Object.keys(groups);
   if (letter && !letters.some((own) => own.includes(letter)))
     throw new Error(`No word ${id}${letter}. ${id} has ${letters.map((own) => (own === '-' ? id : `${id}${own}`)).join(', ')}.`);
-  const words = letters.filter((own) => !letter || own.includes(letter)).map((own) => one(id, own, lex, groups[own], studies?.[own] ?? {}));
-  // Worked out for the number, so for the commonest of its words.
-  const near = letter && !letters[0].includes(letter) ? {} : (close ?? {});
-  const named = Object.fromEntries(
-    await Promise.all([...(near.c ?? []).map(([n]) => n), ...(near.o ?? [])].map(async (n) => {
-      const other = await data.lexicon(n);
-      return [n, other && word([n, other.l, other.g])];
-    }))
-  );
-  const home = (part) => PARTS[id[0]][part];
+  const words = await Promise.all(letters.filter((own) => !letter || own.includes(letter)).map(async (own) => {
+    const near = close?.[lex.m ? wordId(id, own) : id] ?? {};
+    const named = Object.fromEntries(await Promise.all([...(near.c ?? []).map(([n]) => n), ...(near.o ?? [])].map(async (n) => {
+      const number = numberOf(n);
+      const other = await data.lexicon(number);
+      const [, form, meaning] = other?.m?.find(([of]) => of.includes(n.slice(number.length))) ?? [null, other?.l, other?.g];
+      return [n, other && word([n.replace('-', ''), form, meaning])];
+    })));
+    return one(id, own, lex, groups[own], studies?.[own] ?? {}, near, named);
+  }));
   return filled({
     strongs: id,
     language: lex.lang,
     part_of_speech: lex.p,
     sharing: words.length > 1 ? `${words.length} unlike words share this number. Say which one a verse has.` : null,
+    how_they_are_related: lex.j,
     why_this_meaning: lex.y,
     still_open: lex.d,
     senses: Object.fromEntries(lex.s ?? []),
     words,
-    most_at_home_in: home(near.p),
-    close_words: (near.c ?? []).filter(([n]) => named[n]).map(([n, shared, first, listed, part]) => filled({
-      word: named[n],
-      verses_they_share: shared,
-      first: first ? at(first) : null,
-      from: listed ? 'the UBS dictionary' : 'nearness in meaning, by a language model',
-      most_at_home_in: home(part),
-    })),
-    opposites: (near.o ?? []).map((n) => named[n]).filter(Boolean),
     only_the_original_shows: (lex.i ?? []).map(([kind, note, certainty, who]) => ({ kind, note, certainty, who_says: who })),
   });
 }

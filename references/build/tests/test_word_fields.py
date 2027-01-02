@@ -10,7 +10,7 @@ import word_fields
 @pytest.fixture(scope="module")
 def data():
     conn = query.connect()
-    return word_fields.export(conn, set(export_popups.by_meaning(conn)))
+    return word_fields.export(conn, set(export_popups.apart(conn)))
 
 
 def test_every_field_has_a_subject(data):
@@ -21,6 +21,13 @@ def test_words_with_the_same_letters_keep_their_own_senses(data):
     said = {n: " ".join(line[1] for line in data["words"][n]) for n in ("H637", "H639")}
     assert "also" in said["H637"] and "patience" not in said["H637"]
     assert "patience" in said["H639"] and "also" not in said["H639"]
+
+
+def test_unlike_words_under_one_number_keep_their_own_senses(data):
+    said = {n: " ".join(line[1] for line in data["words"][n]) for n in ("H8577b", "H6643a", "H6643b")}
+    assert "serpent" in said["H8577b"]
+    assert "gazelle" in said["H6643b"] and "gazelle" not in said["H6643a"]
+    assert "H8577" not in data["words"]
 
 
 def test_the_explanations_stay_out(data):

@@ -27,6 +27,7 @@ import {
 } from '../utils/scriptureRefs.js';
 import { bareWord, englishSegments, nthUse, refCode, wordsOf } from '../utils/reader.js';
 import { canSpeak, speak } from '../utils/speech.js';
+import { wordId } from '../utils/dictionary.js';
 import { sendVisit } from '../utils/visits.js';
 
 const SITE = new URL('../../', import.meta.url);
@@ -872,16 +873,21 @@ function rootOf([id, word, sound, meaning]) {
     `, \u201c${meaning}\u201d`);
 }
 
+const whyOf = (why) => el('details', { class: 'pop-why' }, el('summary', {}, 'Why this meaning'), el('p', {}, why));
+
 function wordsSharing(word, id, found) {
   return el('div', { class: 'pop-section' },
     el('span', { class: 'pop-label' }, `${word.m.length} different words share the number ${id}`),
-    el('ul', { class: 'pop-studies' }, word.m.map(([letters, hebrew, meaning, uses, places, root, sound]) =>
+    el('ul', { class: 'pop-studies' }, word.m.map(([letters, hebrew, meaning, uses, places, root, sound, why]) =>
       el('li', {},
         el(found?.some((m) => m[1] === hebrew && m[2] === meaning) ? 'strong' : 'span', {}, meaning), ' ',
         el('span', { lang: 'he', dir: 'rtl' }, hebrew), ' ',
         el('span', { class: 'pop-muted' }, `${sound.replace(/\./g, '\u00b7')} \u00b7 ${id}${letters.replace(/[^a-z]/g, '')} \u00b7 \u00d7${uses.toLocaleString()}`), ' ',
         el('span', { class: 'pop-chips pop-inline' }, places.map(verseChip)),
-        root ? rootOf(root) : null))));
+        root ? rootOf(root) : null,
+        // The word this verse has gives its reason at the top of the card.
+        why && !found ? whyOf(why) : null))),
+    word.j ? el('p', {}, word.j) : null);
 }
 
 function sensesOf(word, here) {
@@ -940,6 +946,7 @@ async function renderWord(id, form, morph, here) {
   const total = semitic ? word.c.ot : word.c.nt;
   // Where unlike words share the number, the one this verse has: in Isaiah 13:22 it is tan, the jackal.
   const [written, sound] = found?.length === 1 ? [found[0][1], found[0][6]] : [word.l, word.t];
+  const why = (found?.length === 1 && found[0][7]) || word.y;
   const parts = [
     el('div', { class: 'pop-lemma' },
       el('span', { class: 'pop-script', dir: semitic ? 'rtl' : 'ltr', lang: semitic ? 'he' : 'grc' }, written),
@@ -950,7 +957,7 @@ async function renderWord(id, form, morph, here) {
       senses.length || found ? el('span', { class: 'pop-muted' }, ` in ${formatRef({ book: here.book, c1: here.c, v1: here.v, c2: here.c, v2: here.v })}`) : null),
     ...(senses.length ? [el('p', { class: 'pop-muted' }, `Everywhere: ${word.g}`)] : []),
     ...(word.s ? [sensesOf(word, senses)] : []),
-    ...(word.y ? [el('details', { class: 'pop-why' }, el('summary', {}, 'Why this meaning'), el('p', {}, word.y))] : []),
+    ...(why ? [whyOf(why)] : []),
     el('p', { class: 'pop-counts' }, counts.join(' \u00b7 ')),
   ];
 
@@ -1017,7 +1024,7 @@ async function renderWord(id, form, morph, here) {
   }
 
   parts.push(
-    el('p', {}, el('a', { href: new URL(`dictionary/#word=${id}`, SITE).href }, 'Full entry in the dictionary \u2192')),
+    el('p', {}, el('a', { href: new URL(`dictionary/#word=${found?.length === 1 ? wordId(id, found[0][0]) : id}`, SITE).href }, 'Full entry in the dictionary \u2192')),
     el('p', { class: 'pop-source' }, semitic
       ? 'Lexicon, grammar and names: STEPBible.org (CC BY). Counts, places and renderings: MACULA Hebrew (CC BY 4.0); parsing: OSHB.'
       : 'Lexicon, grammar and names: STEPBible.org (CC BY). Counts, places, renderings and parsing: MACULA Greek (CC BY 4.0); Septuagint count: Open Scriptures.')

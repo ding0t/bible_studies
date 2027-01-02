@@ -66,7 +66,7 @@ def test_a_word_carries_the_root_of_its_own_family(conn):
     assert root["H5299b"] == (None, None)                         # the height: BDB's root for it is no word of the Bible
     assert root["H2258a"][1] == "to bind"                         # a pledge: "travail" is a later sense of the same article
     assert root["H2282"][1] == "to make a pilgrimage"             # chag from chagag: the doubled letter drops out
-    held = {letters: root for letters, _, _, _, _, root, _ in card("H5299")["m"]}
+    held = {letters: root for letters, _, _, _, _, root, *_ in card("H5299")["m"]}
     assert held["a"][0] == "H5130" and held["b"] == 0
 
 

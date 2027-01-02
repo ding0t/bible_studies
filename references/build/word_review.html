@@ -23,12 +23,12 @@ summary { cursor:pointer; margin-top:.6rem } @media (max-width:36rem) { dl { gri
 <header><h1>Word meanings to judge</h1><p class="soft" style="margin:0 0 .4rem">Judge the <a href="/imagery" style="color:inherit">imagery</a>, the <a href="/related" style="color:inherit">related studies</a> or <a href="/modern" style="color:inherit">Hebrew today</a> instead</p><div class="row" id="kinds"></div><div class="row" style="margin-top:.5rem"><span class="soft" id="count" aria-live="polite"></span><button id="all" hidden></button><button id="backed" hidden></button></div></header>
 <main id="list"></main>
 <script>
-const KINDS = { entry: 'Fuller entries', read: 'Read in context', hard: 'Hardest', again: 'Reread, the rest', wrong: 'Wrong word', incomplete: 'Meaning missing', check: 'Unsettled', wording: 'Plainer wording', corrected: 'Already corrected', done: 'Decided' };
-const ABOUT = { entry: 'Weighty words, written up in full. Every verse cited has been checked for the word, and every quotation against the BSB. Change any line before you accept.', hard: 'Words you have accepted where the rereading turns on a question only you can answer. Yours stays until you accept.', again: 'Words you have accepted, read again in their verses, with nothing hard to decide. Skim the lines and open any that looks wrong; then take the rest together, or leave them, and yours stay. New wordings come first.', read: 'Meanings reasoned from the verses. A common word says how many of its verses were read. Those that most need you come first: open questions, and words the English versions put differently.', wrong: 'Our entry is another word’s meaning.', incomplete: 'Our entry is right and leaves out a common use.', check: 'No translation words it our way, and the evidence gives nothing better.',
+const KINDS = { split: 'Told apart: look at these', sorted: 'Told apart, the rest', entry: 'Fuller entries', read: 'Read in context', hard: 'Hardest', again: 'Reread, the rest', wrong: 'Wrong word', incomplete: 'Meaning missing', check: 'Unsettled', wording: 'Plainer wording', corrected: 'Already corrected', done: 'Decided' };
+const ABOUT = { split: 'Descriptions you accepted for several words at once, now sorted under each word. In these the lexicon disagrees with the wording, or the point is debated. Your meanings are unchanged, and what is new or reworded is marked.', sorted: 'Your own sentences, each put under the word it is about. The lines on how the words are related were checked against Brown-Driver-Briggs. You can take these together; what is new or reworded is marked.', entry: 'Weighty words, written up in full. Every verse cited has been checked for the word, and every quotation against the BSB. Change any line before you accept.', hard: 'Words you have accepted where the rereading turns on a question only you can answer. Yours stays until you accept.', again: 'Words you have accepted, read again in their verses, with nothing hard to decide. Skim the lines and open any that looks wrong; then take the rest together, or leave them, and yours stay. New wordings come first.', read: 'Meanings reasoned from the verses. A common word says how many of its verses were read. Those that most need you come first: open questions, and words the English versions put differently.', wrong: 'Our entry is another word’s meaning.', incomplete: 'Our entry is right and leaves out a common use.', check: 'No translation words it our way, and the evidence gives nothing better.',
   wording: 'The same meaning, in words the translations use.', corrected: 'Fixed on this Mac already. Accept to record the reason.', done: '' };
 const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids.filter((k) => k != null)); return n; };
 const counts = (list) => list.map(([w, n]) => `${w} ${n}`).join(' · ') || 'nothing recorded';
-let words = [], entries = [], versions = {}, decided = {}, kind = 'entry', shown = 25;
+let splits = [], words = [], entries = [], versions = {}, decided = {}, kind = 'entry', shown = 25;
 // How much of what the English versions say the reading says too. Counted for one wording, so a changed one has none.
 const agree = (w) => versions[w.id]?.for === w.reading?.meaning ? versions[w.id]?.agree ?? 0 : 0;
 const DOUBT = /contested|uncertain|unsettled|not settled|unclear|unknown|disputed|debated|questions|guess|differ|divided|perhaps|weighs|is open|\bsome (read|take|say)|\bmany (keep|read|take)|(^|\. )Open\b/i;
@@ -42,12 +42,14 @@ const changes = (w) => w.reading.meaning !== decided[w.id].meaning;
 const FAULTS = ['can mislead', 'leaves out a common use', 'a smaller gain', 'the wording stands'];
 // A fuller entry is put up again when its draft has changed since it was judged.
 const judged = (e) => decided[e.id]?.entry === e.version;
-const inKind = (k) => k === 'entry' ? entries.filter((e) => !judged(e)) : k === 'hard' ? words.filter((w) => again(w) && w.reading.ask) : k === 'again' ? words.filter((w) => again(w) && !w.reading.ask).sort((a, b) => changes(b) - changes(a) || FAULTS.indexOf(a.reading.fault) - FAULTS.indexOf(b.reading.fault)) : k === 'done' ? [...entries.filter(judged), ...words.filter((w) => !open(w))] : k === 'read' ? words.filter((w) => open(w) && w.reading).sort((a, b) => backed(a) - backed(b))
+const inKind = (k) => k === 'split' || k === 'sorted' ? splits.filter((s) => !decided[s.id]?.reasons && Boolean(s.look) === (k === 'split')) : k === 'entry' ? entries.filter((e) => !judged(e)) : k === 'hard' ? words.filter((w) => again(w) && w.reading.ask) : k === 'again' ? words.filter((w) => again(w) && !w.reading.ask).sort((a, b) => changes(b) - changes(a) || FAULTS.indexOf(a.reading.fault) - FAULTS.indexOf(b.reading.fault)) : k === 'done' ? [...splits.filter((s) => decided[s.id]?.reasons), ...entries.filter(judged), ...words.filter((w) => !open(w))] : k === 'read' ? words.filter((w) => open(w) && w.reading).sort((a, b) => backed(a) - backed(b))
   : words.filter((w) => open(w) && w.kind === k);
 async function send(items) {
   const reply = await fetch('/', { method: 'POST', body: JSON.stringify(items) }).catch(() => null);
   if (!reply?.ok) { alert('That was not saved. Is word_review.py still running?'); return; }
-  decided = await reply.json(); draw();
+  decided = await reply.json();
+  if (items.some((i) => i.decision === 'split' || i.decision === 'join')) await load();
+  draw();
 }
 const fuller = (w) => [w.reading.reason, w.reading.context].filter(Boolean).join(' ');
 // A reading may cover more of the words sharing a number than the counted proposal does; its `ids` say which.
@@ -66,8 +68,31 @@ function evidence(w) {
   fact('In the text', w.places.map(([b, c, v, e]) => `${b} ${c}:${v} “${e}”`).join(' · '));
   return facts;
 }
+// A description in sentences, each marked where the accepted text does not have it.
+function sorted(text, before) {
+  const p = el('p');
+  for (const s of text.split(/(?<=[.?!][”)]?)\s+(?=[A-Z“\u0590-\u05ff])/)) p.append(before.includes(s) ? s : el('mark', {}, s), ' ');
+  return p;
+}
+function splitCard(s) {
+  const done = Boolean(decided[s.id]?.reasons), now = done ? decided[s.id] : s, meaning = decided[s.id].words, groups = new Map();
+  // Uses the text leaves without a letter go with the word they mean the same as.
+  for (const [id, m] of Object.entries(meaning)) groups.set(m, [...(groups.get(m) ?? []), id]);
+  const boxes = [...groups].map(([m, ids]) => ({ m, ids, box: el('textarea', { rows: 5, lang: 'en', value: now.reasons[ids[0]] ?? '' }) }));
+  const between = el('textarea', { rows: 2, lang: 'en', value: now.between });
+  const accept = () => send([{ id: s.id, decision: 'split', between: between.value.trim(), reasons: Object.fromEntries(boxes.flatMap(({ ids, box }) => ids.map((id) => [id, box.value.trim()]))) }]);
+  const shown = (text) => sorted(text, s.before);
+  return el('article', { className: done ? 'done' : '' },
+    el('div', { className: 'row' }, el('span', { className: 'he', lang: 'he', dir: 'rtl' }, decided[s.id].word), el('span', { className: 'soft' }, s.id), done ? el('span', { className: 'tag' }, 'told apart') : null),
+    s.look ? el('p', {}, el('strong', {}, 'Why look: '), s.look) : null,
+    ...boxes.map(({ m, ids, box }) => el('div', { className: 'read' }, el('div', { className: 'new' }, m, ' ', el('span', { className: 'soft' }, ids.filter((id) => id !== s.id).join(', '))), shown(box.value))),
+    el('div', { className: 'read' }, el('strong', {}, 'How they are related'), shown(between.value)),
+    el('details', {}, el('summary', {}, 'The description as you accepted it'), el('p', { className: 'soft' }, s.before)),
+    el('details', {}, el('summary', {}, 'Change the wording'), ...boxes.map(({ m, box }) => el('label', {}, m, box)), el('label', {}, 'How they are related', between)),
+    el('div', { className: 'row' }, el('button', { className: 'go', onclick: accept }, done ? 'Save changes' : 'Accept'), done ? el('button', { onclick: () => send([{ id: s.id, decision: 'join' }]) }, 'Undo') : null));
+}
 function entryCard(w) {
-  const e = w.entry, greek = w.id[0] === 'G', before = decided[w.id], done = judged(w), taken = done && before.decision === 'accept';
+  const e = w.entry, greek = w.id[0] === 'G', stored = decided[w.id], before = stored?.reasons ? { ...stored, reason: Object.values(stored.reasons)[0] } : stored, done = judged(w), taken = done && before.decision === 'accept';
   const lines = (n, value) => el('textarea', { rows: n, value, lang: 'en' });
   const meaning = el('input', { value: taken ? before.meaning : e.meaning, lang: 'en' });
   const senses = lines(e.senses.length * 2 + 1, (taken ? before.senses : e.senses).join('\n'));
@@ -86,6 +111,7 @@ function entryCard(w) {
       done ? el('button', { onclick: () => send([{ id: w.id, decision: 'undo' }]) }, 'Undo') : el('button', { onclick: () => send([{ ...item(w, 'keep', w.current, ''), entry: w.version }]) }, `Keep “${w.current}”`)));
 }
 function card(w) {
+  if (w.before) return splitCard(w);
   if (w.entry) return entryCard(w);
   const settled = open(w) ? null : decided[w.id], reread = kind === 'again' || kind === 'hard', reading = w.reading && (reread || !settled) ? w.reading : null;
   const meaning = el('input', { value: reading?.meaning ?? settled?.meaning ?? w.proposal, lang: 'en' }), reason = el('textarea', { value: reading ? fuller(w) : settled?.reason ?? w.reason });
@@ -100,11 +126,11 @@ function card(w) {
     el('button', { onclick: () => send([{ ...item(w, settled.decision, settled.meaning, settled.reason), reread: reading.meaning }]) }, reading.meaning === settled.meaning ? 'Keep my reason' : `Keep “${settled.meaning}”`),
   ] : settled ? [
     el('button', { className: 'go', onclick: () => accept(readIds(w).flat().every((id) => settled.words?.[id]) ? readIds(w) : w.ids) }, 'Save changes'),
-    el('button', { onclick: () => send([{ id: w.id, decision: 'undo' }]) }, 'Undo'),
+    el('button', { onclick: () => send([{ id: w.id, ids: w.ids, decision: 'undo' }]) }, 'Undo'),
   ] : [
     accepts(meaning, () => accept(readIds(w))),
     reading && w.proposal !== reading.meaning && el('button', { onclick: () => send([item(w, 'accept', w.proposal, w.reason)]) }, `Accept “${w.proposal}”`),
-    w.current !== w.proposal && w.current !== reading?.meaning && el('button', { onclick: () => send([item(w, 'keep', w.current, '')]) }, `Keep “${w.current}”`),
+    !w.number && w.current !== w.proposal && w.current !== reading?.meaning && el('button', { onclick: () => send([item(w, 'keep', w.current, '')]) }, `Keep “${w.current}”`),
   ];
   return el('article', { className: settled && !reread ? 'done' : '' },
     el('div', { className: 'row' }, el('span', { className: 'he', lang: 'he', dir: 'rtl' }, w.hebrew), el('span', { className: 'soft' }, `${w.say} · ${w.part} · ${w.id} · ${w.uses} uses`), el('span', { className: `tag ${reading ? '' : w.sure}` }, tag), stands ?? ''),
@@ -129,6 +155,10 @@ function draw() {
   const sound = kind === 'read' ? list.filter(backed) : [], take = document.getElementById('backed');
   take.hidden = !sound.length; take.textContent = `Accept the ${sound.length} new wordings the versions agree with`;
   take.onclick = () => confirm(`Accept all ${sound.length}? They are at the end of the list, marked “the versions agree”.`) && send(sound.map((w) => item(w, 'accept', w.reading.meaning, fuller(w), readIds(w))));
+  if (kind === 'sorted' && list.length) {
+    all.hidden = false; all.textContent = `Accept all ${list.length} as sorted here`;
+    all.onclick = () => confirm(`Accept all ${list.length}? The meanings stay as they are.`) && send(list.map((s) => ({ id: s.id, decision: 'split', reasons: s.reasons, between: s.between })));
+  }
   if (kind === 'again' && list.length) {
     const n = list.filter(changes).length;
     all.hidden = false; all.textContent = `Accept all ${list.length}: ${n} new wordings, ${list.length - n} fuller reasons`;
@@ -136,5 +166,10 @@ function draw() {
   }
   document.getElementById('list').replaceChildren(...(kind === 'again' ? list.map(line) : list.slice(0, shown).map(card)), kind !== 'again' && list.length > shown ? el('button', { onclick: () => { shown += 25; draw(); } }, `Show more (${list.length - shown} left)`) : '', list.length ? '' : 'Nothing here.');
 }
-fetch('/words').then((r) => r.json()).then((d) => { words = d.words; entries = d.entries; versions = d.versions; decided = d.decided; kind = Object.keys(KINDS).find((k) => inKind(k).length) ?? kind; draw(); }, () => { document.getElementById('list').textContent = 'Run word_meanings.py first: there are no proposals yet.'; });
+async function load() {
+  const d = await fetch('/words').then((r) => r.json());
+  words = d.words; entries = d.entries; versions = d.versions; decided = d.decided;
+  splits = Object.entries(d.splits).map(([id, s]) => ({ id, ...s }));
+}
+load().then(() => { kind = Object.keys(KINDS).find((k) => inKind(k).length) ?? kind; draw(); }, () => { document.getElementById('list').textContent = 'Run word_meanings.py first: there are no proposals yet.'; });
 </script></body></html>

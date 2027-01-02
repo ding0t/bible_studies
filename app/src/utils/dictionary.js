@@ -1,7 +1,7 @@
 /* global URLSearchParams */
 // Finding a word in the Dictionary page's index (references/build/export_dictionary.py): a line for each word,
 // [id, word, transliteration, meaning, uses, further meanings, imagery, how the BSB says it, and, where unlike words share the
-// number, each of them as [letters, word, transliteration, meaning, uses]].
+// number, each of them as [letters, word, transliteration, meaning, uses, how the BSB says it, imagery]].
 import { bareKey, formKey } from './scriptureRefs.js';
 
 export const SHOWN = 60;
@@ -15,7 +15,7 @@ export const IMAGERY = { s: 'Sound', l: 'Look', p: 'Picture', w: 'Wordplay', n: 
 // What is chosen under "About": a subject by its name in the address, or one field of it by its code.
 export const slugOf = (subject) => subject.toLowerCase().replace(/,/g, '').replace(/ /g, '-');
 
-export const shardOf = (id) => `${id[0]}${String(Math.floor(Number(id.slice(1)) / 100)).padStart(2, '0')}`;
+export const shardOf = (id) => `${id[0]}${String(Math.floor(parseInt(id.slice(1), 10) / 100)).padStart(2, '0')}`;
 
 // "chesed", "ḥesed" and "hesed" are one search: marks go, and the spellings of one sound meet.
 export function soundKey(text) {
@@ -26,6 +26,10 @@ export function soundKey(text) {
 
 // Strong's gave some unlike words one number. H8577b is the serpent and H8577a the jackal, as the lexicons letter them.
 export const lettered = (id, letters) => id + letters.replace(/[^a-z]/g, '').split('').join(', ');
+
+// Each of them has an entry of its own, named by its first letter. One number has uses whose letter is not known: "H6887-".
+export const wordId = (id, letters) => id + (letters.replace(/-/g, '')[0] ?? '-');
+export const numberOf = (id) => /^[HG]\d+/.exec(id)[0];
 
 const words = (text) => text.toLowerCase().match(/[a-z'’]+/g) ?? [];
 
@@ -42,16 +46,34 @@ export function prepare(index, ubs = NO_UBS) {
     const [code = '', name = '', subject = -1] = ubs.fields[field] ?? [];
     return { code, name, subject: slugs[subject], english, main: Boolean(main), words: english.split('; ').map(words) };
   });
-  return index.map(([id, word, sound, meaning, uses, more = '', marks = '', said = '', parts = []]) => ({
-    id, word, sound, meaning, uses, more, marks, parts: parts.map(([letters, form, heard, means, times]) => ({ id: lettered(id, letters), word: form, sound: heard, meaning: means, uses: times })), senses: about(id),
-    keys: [word, ...parts.map((p) => p[1])].map((w) => bareKey(formKey(w))), heard: [sound, ...parts.map((p) => p[2])].map(soundKey),
-    first: [meaning, ...parts.map((p) => p[3])].map(firstOf), all: words(`${meaning} ${more}`), said: words(said),
-  }));
+  const entry = (number, id, label, letters, [word, sound, meaning, uses, more = '', marks = '', said = '']) => ({
+    id, number, label, letters, word, sound, meaning, uses, more, marks, senses: about(id),
+    keys: [bareKey(formKey(word))], heard: [soundKey(sound)], first: [firstOf(meaning)], all: words(`${meaning} ${more}`), said: words(said),
+  });
+  return index.flatMap(([number, ...row]) => {
+    const parts = row[7] ?? [];
+    if (!parts.length) return [entry(number, number, number, '', row)];
+    return parts.map(([letters, word, sound, meaning, uses, said, marks]) => entry(number, wordId(number, letters), lettered(number, letters), letters, [word, sound, meaning, uses, '', marks, said]));
+  });
+}
+
+// Every word by its id, and a number that unlike words share by itself, for the lists that name a word by its number alone.
+export function byIds(entries) {
+  const found = new Map(entries.map((e) => [e.id, e]));
+  for (const e of entries) {
+    if (e.id === e.number) continue;
+    const whole = found.get(e.number) ?? { id: e.number, number: e.number, word: e.word, sound: e.sound, meaning: '', uses: 0, parts: [] };
+    whole.parts.push(e);
+    whole.meaning = whole.parts.map((p) => p.meaning).join('; ');
+    whole.uses += e.uses;
+    found.set(e.number, whole);
+  }
+  return found;
 }
 
 // Lower is better; undefined is no match. A meaning that is the word asked for comes before one that contains it.
 function rank(entry, asked) {
-  if (asked.id) return entry.id === asked.id ? 0 : undefined;
+  if (asked.id) return entry.number === asked.id && (!asked.letter || !entry.letters || entry.letters.includes(asked.letter)) ? 0 : undefined;
   if (asked.key) {
     if (entry.keys.includes(asked.key)) return 0;
     return entry.keys.some((key) => key.startsWith(asked.key)) ? 2 : undefined;
@@ -103,9 +125,9 @@ export const chosenBy = (e, language, mark, about) => (language === 'all' || e.i
 export function search(entries, typed, language = 'all', mark = '', about = '') {
   const text = typed.trim();
   if (!text && !mark && !about) return [];
-  const id = /^[hg]\s?0*(\d{1,4})[a-z]?$/i.exec(text);
+  const id = /^[hg]\s?0*(\d{1,4})([a-z]?)$/i.exec(text);
   const asked = {
-    id: id && `${text[0].toUpperCase()}${id[1]}`,
+    id: id && `${text[0].toUpperCase()}${id[1]}`, letter: id?.[2].toLowerCase(),
     key: /[\u0370-\u03ff\u1f00-\u1fff\u0590-\u05ff]/.test(text) ? bareKey(formKey(text)) : '',
     words: words(text), heard: soundKey(text),
   };
@@ -176,7 +198,7 @@ export function wordsIn(line) {
 
 export function parseHash(hash) {
   const asked = new URLSearchParams(hash.replace(/^#/, ''));
-  const word = /^[HG][1-9]\d{0,3}$/.exec(asked.get('word') ?? '')?.[0] ?? null;
+  const word = /^[HG][1-9]\d{0,3}[a-z-]?$/.exec(asked.get('word') ?? '')?.[0] ?? null;
   const language = LANGUAGES.some((l) => l.id === asked.get('in')) ? asked.get('in') : 'all';
   const mark = asked.get('mark') in IMAGERY ? asked.get('mark') : '';
   const about = /^([HG]\d{3,15}|[a-z][a-z-]+)$/.exec(asked.get('about') ?? '')?.[0] ?? '';

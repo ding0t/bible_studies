@@ -34,7 +34,7 @@ export function createData(fetchText, { fetchBytes, numbersOf } = {}) {
     evidence: (id) => json(`assets/dictionary/${bucket(id)}.json`).then((d) => d?.[id] ?? null),
     wordStudies: (id) =>
       json(`assets/dictionary/studies/${bucket(id)}.json`).then((d) => d?.[id] ?? null),
-    closeWords: (id) => json(`assets/close/${bucket(id)}.json`).then((d) => d?.[id] ?? null),
+    closeWords: (id) => json(`assets/close/${bucket(id)}.json`),
     cardChapter: (book, chapter) => json(`assets/popups/original/${book}/${chapter}.json`),
     usage: (id) =>
       json(`assets/lang/words/${bucket(id)}.json`).then((d) => d?.[id.slice(1)] ?? null),

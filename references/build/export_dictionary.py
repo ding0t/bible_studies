@@ -2,7 +2,7 @@
 
     uv run python export_dictionary.py     # after master_dictionary.py and export_popups.py
 
-assets/dictionary/index.json is a line for each word, for searching. assets/dictionary/<H67>.json holds what stands
+assets/dictionary/index.json is a line for each number, for searching, with a part for each unlike word that shares it. assets/dictionary/<H67>.json holds what stands
 behind each entry: how the BSB translates it and where, what the lexicons say, the Greek or Hebrew that answers to it in
 the Septuagint, and its relations. The rest of an entry is its word card's own file (assets/popups/words). UBS and
 unfoldingWord wording is CC BY-SA and stays out of both: ubs.json (word_fields.py) has UBS's, for searching by more English and
@@ -270,7 +270,11 @@ def main() -> None:
                       "".join(sorted({kind[0] for kind, *_ in imagery.get(number, [])})), "; ".join(dict.fromkeys(
                           english for found in shards[shard(number)][number].values()
                           for english, times, _ in found.get("e", [])[:SEARCHED] if times > 1 and english not in card["g"])),
-                      *([[[m[0], m[1], m[6].replace(".", ""), m[2], m[3]] for m in card["m"]]] if card.get("m") else [])])
+                      *([[[m[0], m[1], m[6].replace(".", ""), m[2], m[3],
+                          "; ".join(english for english, times, _ in shards[shard(number)][number].get(m[0], {}).get("e", [])[:SEARCHED]
+                                    if times > 1 and english not in m[2]),
+                          "".join(sorted({kind[0] for kind, *_, letters in imagery.get(number, []) if not letters or set(letters) & set(m[0])}))]
+                         for m in card["m"]]] if card.get("m") else [])])
 
     shutil.rmtree(OUT, ignore_errors=True)
     popups.dump(OUT / "index.json", index)
@@ -280,7 +284,7 @@ def main() -> None:
         popups.dump(OUT / "studies" / f"{name}.json", data)
     for name, data in articles.items():
         popups.dump(OUT / "articles" / f"{name}.json", data)
-    popups.dump(OUT / "ubs.json", word_fields.export(conn, set(by_number)))
+    popups.dump(OUT / "ubs.json", word_fields.export(conn, set(popups.apart(conn))))
     # How long each book is, so that a word's share of one can be weighed.
     popups.dump(OUT / "books.json", {"H": studies.size[studies.hebrew], "G": studies.size[studies.greek]})
     size = sum(p.stat().st_size for p in OUT.rglob("*.json"))
