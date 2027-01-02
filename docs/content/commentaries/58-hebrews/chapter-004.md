@@ -16,6 +16,7 @@ draft: false
 - [A New Heaven and a New Earth](../../last-things/new-heaven-and-new-earth.md) — 4:9
 - [As the Snake Was Lifted Up: The Bronze Serpent and the Son of Man](../../jesus/as-the-snake-was-lifted.md) — 4:15
 - [Charting End Times](../../last-things/prophecy-chart.md) — 4:9
+- [Even If He Does Not: Trusting the Goodness of God](../../christian-life/even-if-he-does-not.md) — 4:15
 - [Faith](../../salvation/faith.md) — 4:9-10
 - [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 4:15-16
 - [Hurt by the Church: Wolves, Weeds and the Good Shepherd](../../christian-life/hurt-by-the-church.md) — 4:15

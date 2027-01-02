@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [Before Aaron: Who Offered Sacrifice?](../../jesus/priesthood-before-sinai.md) — 5:4-5
+- [Even If He Does Not: Trusting the Goodness of God](../../christian-life/even-if-he-does-not.md) — 5:7
 - [How God Answers Prayer](../../christian-life/how-god-answers-prayer.md) — 5:7
 - [Jesus, Priest in the Order of Melchizedek](../../jesus/melchizedek-priesthood.md) — 5:1-10
 - [Melchizedek in Second Temple Judaism](../../scripture/melchizedek-in-second-temple-judaism.md) — 5:11-14

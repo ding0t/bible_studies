@@ -20,6 +20,7 @@ draft: false
 - [As the Snake Was Lifted Up: The Bronze Serpent and the Son of Man](../../jesus/as-the-snake-was-lifted.md) — 8:3
 - [Assurance of Salvation](../../salvation/assurance-of-salvation.md) — 8:1
 - [Be Prepared: A Reason for the Hope That Is in You](../../christian-life/be-prepared.md) — 8:31
+- [Even If He Does Not: Trusting the Goodness of God](../../christian-life/even-if-he-does-not.md) — 8:28-32
 - [First Take the Log Out](../../christian-life/first-take-the-log-out.md) — 8:1
 - [Firstfruits: The Sheaf Waved on the Third Day](../../feasts/firstfruits.md) — 8:23
 - [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 8:3

@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Even If He Does Not: Trusting the Goodness of God](../../christian-life/even-if-he-does-not.md) — 1:5-7
 - [First Take the Log Out](../../christian-life/first-take-the-log-out.md) — 1:5
 - [Firstfruits: The Sheaf Waved on the Third Day](../../feasts/firstfruits.md) — 1:1
 - [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 1:13-14

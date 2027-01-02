@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Even If He Does Not: Trusting the Goodness of God](../../christian-life/even-if-he-does-not.md) — 33:18-20
 - [Grace](../../salvation/grace.md) — 33:12-19
 - [The Angel of the LORD: God the Son Before Bethlehem](../../jesus/the-angel-of-the-lord.md) — 33:2-3
 - [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 33:11

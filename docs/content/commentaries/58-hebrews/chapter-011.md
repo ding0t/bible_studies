@@ -17,6 +17,7 @@ draft: false
 - [Weighing the Prophecies: The Ledger of the Prophecies of Christ in Depth](../../jesus/weighing-the-prophecies.md) — 11:19 (primary passage)
 - [Adopted](../../salvation/adopted.md) — 11:9
 - [Before Aaron: Who Offered Sacrifice?](../../jesus/priesthood-before-sinai.md) — 11:5
+- [Even If He Does Not: Trusting the Goodness of God](../../christian-life/even-if-he-does-not.md) — 11:35-39
 - [Justified](../../salvation/justified.md) — 11:31
 - [Passover: When I See the Blood](../../feasts/passover.md) — 11:28
 - [Run the Race: Come to Me, All Who Are Weary](../../christian-life/run-the-race.md) — 11:39-40

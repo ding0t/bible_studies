@@ -36,6 +36,8 @@ Each is reserved once, in `FIGURES` in `utils/lib/comic.py`, and drawn the same 
 | `zacchaeus` | Zacchaeus | Terracotta-rose tunic, dark green stole, a gold belt since he "was rich" (Luke 19:2); draw him smaller than anyone beside him, "small in stature" (Luke 19:3) | justified |
 | `isaiah` | Isaiah son of Amoz | Pale sea-green tunic, dark umber stole, a coarse sackcloth belt (Isaiah 20:2), dark hair and short beard | made-holy |
 | `jeremiah` | Jeremiah son of Hilkiah | Dusty mauve tunic, slate stole, a pale linen belt (the linen waistcloth of Jeremiah 13:1), dark hair and full beard, bare-headed so he never reads as Ezekiel | the-potter-and-the-clay |
+| `habakkuk` | Habakkuk | Emerald tunic, sand stole, dark hair and full beard (a fixed choice; Scripture gives no detail of him) | even-if-he-does-not |
+| `shadrach`, `meshach`, `abednego` | Daniel's three friends | White turbans ("robes, trousers, turbans", Daniel 3:21) over courtiers' bright robes: lilac, turquoise, vermilion. They answer the king together (3:16), so one bubble speaks for all three | even-if-he-does-not |
 | `jehoshaphat` | Jehoshaphat, king of Judah | Crimson robe, pale gold stole, plain gold circlet, full beard: "arrayed" in royal robes (2 Chronicles 18:9), the colours a fixed choice | faith |
 
 ## Generic roles
@@ -150,6 +152,7 @@ The roles anyone may fill, varied by `tone` so a crowd is not clones:
   risen loaf for the Feast of Weeks' "two loaves… baked with leaven" (Leviticus 23:17); give it a `y`
   to set it in a priest's raised hands. Also
   `wheel_marred`, `wheel_made` and `wheel_light` (clay on a potter's wheel of two stones, the Hebrew dual of Jeremiah 18:3: slumped and torn, formed again, and in light with no potter, for God as the Potter; `front = true` over a `potter` kneeling at 0.113 of a 660px panel to its left for `s = 1.2`), `flask` and `flask_smashed` (the narrow-necked baqbuq of Jeremiah 19:1, whole and shattered) and `pot_shelf` (finished pots on two shelves; atmosphere, `back = true`). Also
+  `furnace` (the blazing furnace of Daniel 3, a brick kiln; the text gives it a door, 3:26, and no other form, so the `note` says so), `bare_tree` (the fig tree that does not bud, Habakkuk 3:17) and `stall` (three cattle stalls with empty mangers, Habakkuk 3:17). Also
   `prison`, a barred window in a stone wall (Matthew 18:30): give it `front = true` and stand a figure at its `x` so he shows between the bars. Also
   `refined`, the counterpart of `burning`: gold, silver and precious stones standing whole in the
   fire on the same foundation (1 Corinthians 3:12-14). Also `beam` (the timber of Matthew 7:5, laid down), `figleaves` (the sewn loincloths of

@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Even If He Does Not: Trusting the Goodness of God](../../christian-life/even-if-he-does-not.md) — 4:20-21
 - [Faith](../../salvation/faith.md) — 4:16-21
 - [Grace](../../salvation/grace.md) — 4:4-5
 - [Justified](../../salvation/justified.md) — 4:1-25

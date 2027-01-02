@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - ["I Will Not Drink Again": The Last Supper and the Cups of Passover](../../feasts/last-supper-four-cups.md) — 14:22-26 (primary passage)
+- [Even If He Does Not: Trusting the Goodness of God](../../christian-life/even-if-he-does-not.md) — 14:32-36 (primary passage)
 - [Adopted](../../salvation/adopted.md) — 14:36
 - [Bread of Life: The Feeding of the 5,000 and the 4,000](../../jesus/bread-of-life-feeding-the-multitudes.md) — 14:22
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 14:58

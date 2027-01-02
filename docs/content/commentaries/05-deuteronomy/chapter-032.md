@@ -14,6 +14,7 @@ draft: false
 
 - [Those Called Gods: Judges, Angels and the Powers Over the Nations](../../spiritual-beings/those-called-gods.md) — 32:8-9 (primary passage)
 - ["You Are Gods": Psalm 82, John 10 and the Authority God Lends](../../jesus/you-are-gods.md) — 32:8-9
+- [Even If He Does Not: Trusting the Goodness of God](../../christian-life/even-if-he-does-not.md) — 32:3-4
 - [Faith](../../salvation/faith.md) — 32:4
 - [Idolatry](../../sin/idolatry.md) — 32:15-21
 - [Psalms, Hymns and Spiritual Songs](../../christian-life/psalms-hymns-and-spiritual-songs.md) — 32:1-43

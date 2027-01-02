@@ -25,6 +25,14 @@ Prayer, fasting, and the disciplines of walking with Christ.
 
     [:octicons-arrow-right-24: Read](be-prepared.md)
 
+-   __Even If He Does Not: Trusting the Goodness of God__
+
+    ---
+
+    What faith is when God does not give what you asked for. Daniel's friends, David, Habakkuk and Moses trusted that God is good before they knew how He would answer, and Jesus prayed the same way in Gethsemane. With a close look at Mark 11:24, 'believe that you have received it'.
+
+    [:octicons-arrow-right-24: Read](even-if-he-does-not.md)
+
 -   __Fasting__
 
     ---

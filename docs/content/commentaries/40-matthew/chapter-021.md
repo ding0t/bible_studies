@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [The King on a Donkey: The Humble Beast from Abraham to the Triumphal Entry](../../jesus/the-king-on-a-donkey.md) — 21:1-11 (primary passage)
+- [Even If He Does Not: Trusting the Goodness of God](../../christian-life/even-if-he-does-not.md) — 21:21-22
 - [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 21:4-5
 - [In Humility](../../christian-life/humility.md) — 21:5
 - [Justified](../../salvation/justified.md) — 21:31-32

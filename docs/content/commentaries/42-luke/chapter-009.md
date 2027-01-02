@@ -15,6 +15,7 @@ draft: false
 - [Bread of Life: The Feeding of the 5,000 and the 4,000](../../jesus/bread-of-life-feeding-the-multitudes.md) — 9:10-17 (primary passage)
 - [Take Up Your Cross](../../christian-life/take-up-your-cross.md) — 9:22-27 (primary passage)
 - [Dating the Nativity: 3/2 BC](../../chronology/dating-the-nativity.md) — 9:28
+- [Even If He Does Not: Trusting the Goodness of God](../../christian-life/even-if-he-does-not.md) — 9:30-31
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 9:22
 - [James son of Zebedee](../../biblical-figures/james-son-of-zebedee.md) — 9:51-56
 - [John son of Zebedee](../../biblical-figures/john.md) — 9:54

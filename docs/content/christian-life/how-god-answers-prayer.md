@@ -8,7 +8,7 @@ draft: false
 primary_passage: "Daniel 10:12-13"
 bible_references: ["John 11:41-42", "Isaiah 65:17-24", "Genesis 24:15", "Genesis 24:45", "Daniel 9:20-23", "Daniel 10:2-3", "Daniel 10:12-13", "Daniel 10:20-21", "2 Corinthians 12:8-9", "Acts 16:6-10", "Matthew 26:39", "Hebrews 5:7", "John 12:28-30", "Psalm 29:3", "Job 37:4", "2 Samuel 22:14", "Acts 12:5", "Acts 12:13-16", "Psalm 141:2", "Revelation 5:8", "Revelation 8:3-5", "Revelation 6:9-11"]
 date_created: 2026-09-26
-date_modified: 2026-10-21
+date_modified: 2027-01-02
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -157,7 +157,8 @@ Hebrews still says He "was heard because of his reverence" (Hebrews 5:7, ESV). H
 Father as the one "able to save him from death," and the preposition is ἐκ (*ek*, EK, G1537), "out
 of": He was saved out of death, by resurrection, which is how the *ESV Study Bible* reads it (note on
 Hebrews 5:7). "In the days of his flesh" covers His whole earthly life, so Gethsemane is the likeliest
-prayer in view without being the only one.
+prayer in view without being the only one. [Even If He Does Not](even-if-he-does-not.md) is about
+trusting the Father's goodness when He does not give what you asked for.
 
 ### The answer can be missed while it is happening
 

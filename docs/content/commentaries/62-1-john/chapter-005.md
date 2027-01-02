@@ -14,6 +14,7 @@ draft: false
 
 - [Assurance of Salvation](../../salvation/assurance-of-salvation.md) — 5:11-13 (primary passage)
 - [Christians and Deliverance Ministry](../../spiritual-beings/deliverance/christians-and-deliverance.md) — 5:18
+- [Even If He Does Not: Trusting the Goodness of God](../../christian-life/even-if-he-does-not.md) — 5:14-15
 - [Idolatry](../../sin/idolatry.md) — 5:20-21
 - [Know the Truth](../../christian-life/know-the-truth.md) — 5:20
 - [Partakers of the Divine Nature](../../christian-life/partakers-of-the-divine-nature.md) — 5:3

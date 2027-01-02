@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Even If He Does Not: Trusting the Goodness of God](../../christian-life/even-if-he-does-not.md) — 11:20-25
 - [Forgive Us Our Debts](../../christian-life/forgiveness.md) — 11:25
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 11:15-17
 - [The Day No One Knows](../../jesus/the-day-no-one-knows.md) — 11:13

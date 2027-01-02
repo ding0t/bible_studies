@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Even If He Does Not: Trusting the Goodness of God](../../christian-life/even-if-he-does-not.md) — 18:1
 - [Faith](../../salvation/faith.md) — 18:13-14
 - [Fasting](../../christian-life/fasting.md) — 18:9-14
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 18:33

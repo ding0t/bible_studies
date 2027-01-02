@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [A Thousand Years in Your Sight](../../last-things/a-thousand-years-in-your-sight.md) — 34:6
+- [Even If He Does Not: Trusting the Goodness of God](../../christian-life/even-if-he-does-not.md) — 34:6-7
 - [Fasting](../../christian-life/fasting.md) — 34:28
 - [Firstfruits: The Sheaf Waved on the Third Day](../../feasts/firstfruits.md) — 34:22
 - [Forgive Us Our Debts](../../christian-life/forgiveness.md) — 34:6-7

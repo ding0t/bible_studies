@@ -1,0 +1,125 @@
+# Author's brief, 2027-01-02: "look at what we have on Faith. To trust in the goodness of God when we
+# do not get our will. It is not to believe something will happen we want. It is to trust God despite
+# what we want to happen and see happen."
+
+slug: "even-if-he-does-not"
+title: "Even If He Does Not: Trusting the Goodness of God" # working title; Daniel 3:18 BSB
+status: published # 2027-01-02, on the author's word
+target_path: "docs/content/christian-life/even-if-he-does-not.md"
+
+primary_passage: "Habakkuk 3:16-19; Psalm 27:13-14; Mark 14:32-36"
+supporting_passages: ["Habakkuk 1:2-2:4", "Psalm 13:1-6", "Psalm 31:5-19", "Psalm 73:1-28", "Daniel 3:15-18",
+  "Exodus 33:18-34:7", "Numbers 20:7-13", "Deuteronomy 3:23-28", "Deuteronomy 32:3-4", "Deuteronomy 32:48-52",
+  "Mark 9:21-24", "Mark 10:27", "Mark 11:20-25", "Luke 23:46", "Romans 8:26-32", "Romans 4:19-21",
+  "2 Corinthians 12:7-10", "Hebrews 5:7-9", "Hebrews 11:32-40", "James 1:5-8", "1 John 5:14-15",
+  "1 Peter 4:19", "Matthew 7:7-11", "Genesis 3:5"]
+
+sibling_studies:
+  - {slug: "faith", role: primary, use: build-on, note: "salvation/faith.md, 6,549 words against a 4,600 budget, so this is a new study and not an addition. Its section 'Daniel and his friends: able, and good' argues able (Dan 3:17) and leaves good unargued; it reads Hab 2:4 and stops before Hab 3; aman is its root word. Never cites Ps 27:13. Link back both ways on publishing."}
+  - {slug: "how-god-answers-prayer", role: cited, use: link, note: "How answers come: delay, route, refusal (2 Cor 12:9), Gethsemane heard by resurrection (Heb 5:7). This study takes up what faith is while the answer is no."}
+  - {slug: "prayer-as-communion", role: cited, use: link, note: "'Your will handed over': 1 John 5:14, James 4:3, Ps 37:4. Link for the conditions of asking."}
+  - {slug: "walking-in-his-will", role: cited, use: link, note: "'Not my will' (Matt 26:39, 42)."}
+  - {slug: "to-live-is-christ", role: primary, use: link, note: "Romans 8:17-39 and suffering; link for 8:28-29."}
+  - {slug: "verses-quoted-well", role: cited, use: link, note: "Hebrews 11:1 and 11:39-40 worked."}
+  - {slug: "why-we-need-saving", role: cited, use: link, note: "The serpent's lie about God's goodness (Gen 3:5); also the-pattern-of-the-first-sin."}
+  - {slug: "lords-prayer", role: cited, use: link, note: "Quotes Hab 3:17-18 in one sentence under daily bread."}
+genre: [topical, prophets, psalm, gospel, ot-narrative]
+
+thesis: >-
+  Faith is trusting that God is good and will keep what He has promised, so you can ask Him plainly for
+  what you want, hear Him say no, and still put your weight on Him, as Jesus did in Gethsemane.
+outline:
+  - {section: "Opening: even if He does not", says: "Three men who did not know how their day would end (Dan 3:17-18). Sure that God is able; the outcome left with Him."}
+  - {section: "I believed to see the goodness of the LORD", says: "Ps 27:13: aman with the goodness (tuv) of the LORD as what it looks for. God's own account of His goodness is His name, given to Moses (Exod 33:19; 34:6-7). The first lie was against it (Gen 3:5)."}
+  - {section: "Habakkuk: but as for me", says: "He asks for justice and is told Babylon is coming (1:2-6). 2:4 says the righteous live by faith; 3:17-18 shows it. Six losses, then va'ani, 'yet I'. The same turn in Ps 13:5 and 31:14. He still trembles (3:16)."}
+  - {section: "Moses: the land he did not enter", says: "He pleaded and was refused (Deut 3:23-26), then sang 'a God of faithfulness' (32:4, emunah) and was sent up Nebo that same day (32:48-52). His refusal was discipline (Num 20:12); Paul's thorn and Jesus' cup were not."}
+  - {section: "Whatever you ask in prayer", says: "Mark 11:22-24 at full strength, then Mark's own line of 'all things are possible' (9:23; 10:27; 14:36). The One who said it prayed 'yet not what I will'. Faith in God (11:22); what He has promised may be believed as done (Rom 4:21)."}
+  - {section: "Jesus: into Your hands", says: "Luke 23:46 prays Ps 31:5, the psalm of 'But I trust in You', 'My times are in Your hands' and 'How great is Your goodness' (31:14, 15, 19). The Father raised Him. Rom 8:32 is the proof of goodness. 1 Pet 4:19 gives you the same verb."}
+  - {section: "When the answer is no", says: "Ask, grieve, and trust (Ps 13; 2 Cor 12:8-10). Your faith was not too small. Second person, and close."}
+word_budget: 4300
+word_budget_reason: "Planned at 3,000. The review added the verses a grieving reader would raise against the study (James 1:7; Matthew 17:20; Luke 18:1) and the promise Habakkuk stood on (2:8, 14)."
+
+stages:
+  scoping:
+    done: true
+    notes: "New study recommended over a revision of faith.md (length, and a different question). Placement christian-life/: the subject is trusting God in refused prayer, beside how-god-answers-prayer; salvation/ holds the doctrine of faith. Would suit the When Faith Is Hard series after how-god-answers-prayer. cross_study_claims run for Hab 3, Ps 27, Mark 11, Mark 14, Dan 3, Deut 3, Deut 32, 2 Cor 12, Rom 8."
+  exegesis:
+    historical_context:
+      done: true
+      notes: "Habakkuk: Judah as Babylon rises (1:6). Ps 27 and 31: David beset by enemies and false witnesses. Mark 11: the week of the cross, on the road by the withered fig tree. Deut 3, 32: plains of Moab, Moses at 120 (31:2)."
+    literary_context:
+      done: true
+      notes: "Hab 3:14-19 is one Hebrew paragraph. The book moves from 'How long' (1:2) to 'yet I will exult' (3:18) with the circumstances unchanged. Mark 11:22-25 answers Peter about the fig tree, follows the temple, and ends in forgiving. Deut 32:48 'that same day' ties Nebo to the song."
+    content_word_studies:
+      done: true
+      notes: "Queried from bible-text.db 2027-01-02. aman H539 and tuv H2898 share two verses only, Ps 27:13 and 119:66 (there tuv is 'good judgment'). va'ani with batach in the Psalms: Heb 13:6; 31:7; 31:15; 52:10; 55:24. Num 20:12 is aman negated, so Moses was refused the land for not believing. dynatos G1415 in Mark: 9:23; 10:27; 13:22; 14:35; 14:36. paratithemi G3908: Luke 23:46 and 1 Pet 4:19."
+      terms:
+        - {word: "אָמַן", language: hebrew, transliteration: "ʾaman", strongs_id: "H539", gloss: "be firm; hiphil believe", notes: "Ps 27:13 he'emanti. Worked in faith.md; link."}
+        - {word: "טוּב", language: hebrew, transliteration: "tuv", strongs_id: "H2898", gloss: "goodness", notes: "Exod 33:19; Ps 27:13; Ps 31:19 (Heb 31:20)."}
+        - {word: "בָּטַח", language: hebrew, transliteration: "batach", strongs_id: "H982", gloss: "trust", notes: "Ps 13:5; 31:6, 14."}
+        - {word: "וַאֲנִי", language: hebrew, transliteration: "va'ani", strongs_id: "H589", gloss: "but I, as for me", notes: "Hab 3:18; Ps 13:5; 31:14; 73:23, 28."}
+        - {word: "παρατίθημι", language: greek, transliteration: "paratithēmi", strongs_id: "G3908", gloss: "entrust", notes: "Luke 23:46; 1 Pet 4:19."}
+  hermeneutics:
+    cultural_vs_transcultural:
+      done: true
+      notes: "Babylon, the furnace and Canaan are particular. Trust in God's character when a request is refused is taught directly: Ps 27:13-14; 1 Pet 4:19; Rom 8:28-32."
+    theological_principle:
+      done: true
+      notes: "Faith does expect things to happen: what God has promised (Rom 4:21; Heb 11:11). The brief's contrast is between His promise and our wish, and the study must say so. Statement of faith: no conflict found in its lines on faith."
+    application_draft:
+      done: true
+      notes: "Do: pray Mark 14:36 daily over one thing not received. Closing section: keep asking, grieve, do not conclude your faith was too small, lean on what He has promised."
+  cross_reference:
+    done: true
+    cross_refs:
+      - {ref: "Luke 1:47", relation: "Mary's 'God my Savior' shares the LXX wording of Hab 3:18"}
+      - {ref: "Martyrdom of Polycarp 7.1; 14.2", relation: "'the will of God be done'; 'the cup of thy Christ', c. AD 155-170"}
+    translations_compared: ["BSB", "WEB", "ASV", "ESV"]
+    divergences_noted: "Ps 27:13: the Hebrew opens with lule, 'unless', and leaves the sentence unfinished; ASV 'I had fainted, unless I had believed to see the goodness of Jehovah' keeps the verb. Dan 3:17: BSB 'If the God whom we serve exists'; WEB 'If it happens'; CSB and LSB footnotes differ again. 3:18 'if not' is clear in all. Job 13:15: 'I will hope in Him' (BSB) or 'I have no hope' (WEB), two Hebrew readings."
+  drafting:
+    done: true
+    file: "docs/content/christian-life/even-if-he-does-not.md"
+  review:
+    done: true
+    validated: true
+
+prophecy_ledger: []
+open_questions:
+  - "Thesis, outline and a new study: author said continue, 2027-01-02. Title and placement are still open to change."
+  - "Ps 27:13 expects goodness 'in the land of the living', in this life. Hebrews 11:39 has the faithful die without what was promised. Hold both; do not turn Ps 27:13 into a promise about one request."
+  - "Mark 11:23 says the one praying 'believes that it will happen'. Meet it openly. Textual note at 11:24: 'you receive' and 'you will receive' are variants (CSB footnote)."
+  - "Moses was refused for unbelief (Num 20:12; Deut 32:51). Say that a refusal is not always discipline (2 Cor 12:7-9; Mark 14:36)."
+  - "Job 13:15 left out as a proof text: its Hebrew reading is contested. Job 1:21 and 2:10 are safe."
+  - "Phase 6 run 2027-01-02: no Dead Sea Scroll reading bears on a verse used; review_gaps added Matthew 21:21 and Mark 15:34."
+  - "Review and read passes both run 2027-01-02 (see review_2027-01-02). Published 2027-01-02 on the author's word."
+  - "Linked from faith.md and how-god-answers-prayer.md on publishing. Adding it to series/when-faith-is-hard.md is still the author's choice."
+evidence:
+  - {id: ps27-13-aman-tuv, what: "Ps 27:13 he'emanti with tuv YHWH", tool: bible_interlinear, args: {book: Ps, chapter: 27, verse: 13}, expect_contains: "I had believed", checked: 2027-01-02}
+  - {id: num20-12-aman, what: "Num 20:12 is aman negated", tool: bible_interlinear, args: {book: Num, chapter: 20, verse: 12}, expect_contains: "you did not believe in me", checked: 2027-01-02}
+  - {id: hab3-17-kachash, what: "kachash H3584 at Hab 3:17, 'lie' at Lev 19:11", tool: bible_dictionary, args: {word: H3584}, expect_contains: "Lev 19:11", checked: 2027-01-02}
+  - {id: rom4-20-diakrino, what: "diakrino G1252 at Mark 11:23, Matt 21:21, Jas 1:6 and Rom 4:20", tool: bible_concordance, args: {strongs: G1252, work_id: macula-greek-sblgnt}, expect_contains: "he did waver", checked: 2027-01-02}
+  - {id: mark-dynatos, what: "'all things are possible' in Mark 9:23; 10:27; 14:36", tool: bible_concordance, args: {strongs: G1415, book: Mark, work_id: macula-greek-sblgnt}, expect_contains: "possible", checked: 2027-01-02}
+  - {id: paratithemi, what: "paratithemi G3908 at Luke 23:46 and 1 Pet 4:19", tool: bible_concordance, args: {strongs: G3908, work_id: macula-greek-sblgnt}, expect_contains: "let them commit", checked: 2027-01-02}
+  - {id: hab2-3-kazav, what: "Hab 2:3 'will not lie' is kazav H3576, a different verb from kachash at 3:17", tool: bible_interlinear, args: {book: Hab, chapter: 2, verse: 3}, expect_contains: "H3576", checked: 2027-01-02}
+  - {id: hab3-17-lxx, what: "LXX Hab 3:17 has pseusetai, 'will lie', of the olive", tool: bible_parallel, args: {book: Habakkuk, chapter: 3, verse: 17, target: ebible-grcbrent}, expect_contains: "ψεύσεται ἔργον ἐλαίας", checked: 2027-01-02}
+  - {id: mark11-23-happening, what: "Mark 11:23 is believing that what he says is happening; the promise comes from Rom 4:20", tool: bible_interlinear, args: {book: Mark, chapter: 11, verse: 23}, expect_contains: "what he says is happening", checked: 2027-01-02}
+graphics:
+  - {file: "docs/data/comics/even-if-he-does-not.toml", kind: comic, note: "Five panels, BSB. Author approved the plan 2027-01-02. New reserved figures: Habakkuk, Shadrach, Meshach, Abednego; new props: furnace, bare_tree, stall."}
+  - {file: "utils/build_christian_life_graphics.py", kind: imagery, note: "though-the-fig-tree.svg: the six losses of Hab 3:17 numbered in order. Arrangement is the plate's, and the plate says so."}
+review_2027-01-02:
+  method: "review-bible-study and read-bible-study, each in its own subagent, report only; findings re-queried before they were applied."
+  fixed:
+    - "Mark 11:23: 'doubt about God's word' was imported from Romans 4:20. The study now says the limit comes from Romans 4, James 1 and 1 John 5."
+    - "Habakkuk 3:17 and 2:3 use two verbs for lying; the study now says so, and shows the crop sense from Hosea 9:2."
+    - "Daniel 3:17: the men said God would deliver them; the draft had only 'could', and claimed they said they wanted to live."
+    - "James 1:6-7 and Matthew 17:20 are now met under 'Do not conclude that your faith was too small'."
+    - "'Keep asking' no longer suggests a reader should stop without a word from God (Luke 18:1)."
+    - "Moses: Psalm 106:32-33 joins 'on account of you' to his own failure."
+    - "Surgeon image removed; 1 Peter 2:23 put in its place."
+    - "Structure: David, Mark 11:24 and Jesus named in the headings; 'Grieve' placed before 'Keep asking'; question 1 rebuilt on Psalm 27:13."
+  not_taken: []
+resources_consulted:
+  - {type: other, title: "bible-text.db (BSB, WEB, ASV, WLC, SBLGNT, Brenton LXX, MACULA)", author: "", note: "Texts, counts and morphology"}
+  - {type: commentary, title: "ESV Study Bible", author: "Crossway", note: "Ps 27:13 (goodness = gracious character, Exod 33:19); Mark 11:24-25; checked after the reading"}
+  - {type: commentary, title: "unfoldingWord Translation Notes", author: "", note: "Ps 27:13 ellipsis; Dan 3:17-18"}
+last_updated: "2027-01-02"

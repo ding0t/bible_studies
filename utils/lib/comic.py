@@ -284,6 +284,23 @@ FIGURES = {
                        "goat-hair belt. He saw the Lord in the year Uzziah died and prophesied on into Hezekiah's reign "
                        "(Isaiah 1:1; 6:1), so he is drawn dark-haired, a younger man. A pale sea-green tunic and a dark umber "
                        "stole are a fixed choice, kept apart from every other tunic colour."),
+    "habakkuk": dict(name="Habakkuk", study="christian-life/even-if-he-does-not.md", robes=["#2f7a4a"], mantle="stole",
+                     mantle_fill="#dcc48c", hair="short", beard="full", belt="#6b4a2a",
+                     why="Habakkuk the prophet (Habakkuk 1:1; 3:1). Scripture gives no family, age or dress. An emerald tunic, a "
+                         "sand stole, dark hair and a full beard are a fixed choice, kept apart from every other tunic colour."),
+    "shadrach": dict(name="Shadrach", study="christian-life/even-if-he-does-not.md", robes=["#8a5fb0"], mantle="turban",
+                     mantle_fill="#f1ead8", beard=True, belt="#e6d6a8",
+                     why="Hananiah, set over the affairs of the province of Babylon (Daniel 1:7; 2:49). The three went into the "
+                         "furnace in \"robes, trousers, turbans, and other clothes\" (Daniel 3:21, BSB), so each has a turban and a "
+                         "courtier's bright robe. The colours, lilac for him, are a fixed choice."),
+    "meshach": dict(name="Meshach", study="christian-life/even-if-he-does-not.md", robes=["#2c86a0"], mantle="turban",
+                    mantle_fill="#f1ead8", beard=True, belt="#e6d6a8",
+                    why="Mishael (Daniel 1:7), with Shadrach and Abednego in all he does. Turbaned like them (Daniel 3:21); his "
+                        "turquoise robe is a fixed choice."),
+    "abednego": dict(name="Abednego", study="christian-life/even-if-he-does-not.md", robes=["#c8553d"], mantle="turban",
+                     mantle_fill="#f1ead8", beard=True, belt="#e6d6a8",
+                     why="Azariah (Daniel 1:7), with Shadrach and Meshach in all he does. Turbaned like them (Daniel 3:21); his "
+                         "vermilion robe is a fixed choice."),
 }
 CAST.update(FIGURES)
 
@@ -563,6 +580,11 @@ def figure(who, x, y, s=1.0, face=1, pose="stand", stance="stand", holds=None, t
         top.append(f'<path d="M13 -98 Q2 -112 -12 -98 Q-16 -86 -18 -70 L-8 -70 Q-4 -82 9 -92 Z" '
                    f'fill="{c["mantle_fill"]}" stroke="{edge}" stroke-width="0.9"/>'
                    f'<path d="M-11 -100 Q2 -108 13 -99" fill="none" stroke="{c["band"]}" stroke-width="3"/>')
+    elif m == "turban":
+        # A wound cloth, for the three men bound "in their... turbans" (Daniel 3:21).
+        top.append(f'<path d="M-12 -94 Q-17 -108 -4 -112 Q8 -116 16 -107 Q20 -99 15 -95 Q2 -101 -12 -94 Z" '
+                   f'fill="{c["mantle_fill"]}" stroke="{edge}" stroke-width="0.9"/>'
+                   f'<path d="M-13 -99 Q2 -108 17 -101 M-11 -105 Q2 -113 13 -109 M-8 -96 Q4 -112 6 -113" fill="none" stroke="{FOLD}" stroke-width="1.2"/>')
     elif m == "veil" and up:
         # Kneeling or seated, the upper body is lowered by `up`; a full-length veil would hang below the floor.
         b = -6 - up
@@ -2174,7 +2196,79 @@ def prop_pot_shelf(x, y, s):
     return "".join(out) + '</g>'
 
 
-PROPS = {"wheel_marred": prop_wheel_marred, "wheel_made": prop_wheel_made, "wheel_light": prop_wheel_light,
+BRICK = "#a9623f"
+BRICK_EDGE = "#5b2f1c"
+BARK = "#7b6a58"
+BARK_EDGE = "#3f342a"
+
+
+def prop_furnace(x, y, s):
+    """The blazing furnace of Daniel 3, a brick kiln alight. The text gives it a door (3:26) and no other form."""
+    dome = "M-70 0 V-74 Q-66 -128 -26 -142 H26 Q66 -128 70 -74 V0 Z"
+    out = [f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})">',
+           '<ellipse cx="0" cy="-90" rx="130" ry="120" fill="url(#comic-fire)"/>',
+           '<path d="M-22 -138 Q-34 -172 -14 -190 Q-12 -170 -2 -178 Q-4 -204 12 -218 Q12 -190 22 -186 Q34 -166 22 -138 Z" fill="#e8873a"/>'
+           '<path d="M-12 -138 Q-16 -160 -4 -168 Q2 -156 6 -176 Q18 -158 12 -138 Z" fill="#f6d36a"/>',
+           f'<path d="{dome}" fill="{BRICK}" stroke="{BRICK_EDGE}" stroke-width="1.6"/>']
+    for row in range(10):
+        yy = -12 - 13 * row
+        half = 70 if yy > -74 else 70 - (-74 - yy) ** 2 / 110
+        out.append(f'<path d="M{-half:.1f} {yy} H{half:.1f}" stroke="{BRICK_EDGE}" stroke-width="0.8" opacity="0.55"/>')
+        for k in range(-3, 4):
+            bx = k * 22 + (row % 2) * 11
+            if abs(bx) < half - 3:
+                out.append(f'<path d="M{bx} {yy} v13" stroke="{BRICK_EDGE}" stroke-width="0.8" opacity="0.55"/>')
+    out.append(f'<path d="M-32 0 V-46 Q-30 -78 0 -80 Q30 -78 32 -46 V0 Z" fill="#2a1208" stroke="{BRICK_EDGE}" stroke-width="5"/>'
+               '<path d="M-28 0 Q-32 -36 -18 -56 Q-14 -38 -6 -48 Q-4 -70 6 -72 Q8 -50 16 -54 Q32 -34 28 0 Z" fill="#e8873a"/>'
+               '<path d="M-18 0 Q-20 -24 -10 -36 Q-4 -24 2 -44 Q14 -34 18 0 Z" fill="#f6d36a"/>'
+               '<path d="M-8 0 Q-8 -14 0 -22 Q9 -14 8 0 Z" fill="#fff3c4"/>')
+    return "".join(out) + '</g>'
+
+
+def _limb(x, y, angle, length, width, depth, out, turn):
+    """One limb and its forks, for a bare tree. `turn` varies the forks without a random number."""
+    x2, y2 = x + length * math.cos(angle), y - length * math.sin(angle)
+    bend = 0.14 * length * (1 if turn % 2 else -1)
+    mx, my = (x + x2) / 2 + bend * math.sin(angle), (y + y2) / 2 + bend * math.cos(angle)
+    out.append((depth, f"M{x:.1f} {y:.1f} Q{mx:.1f} {my:.1f} {x2:.1f} {y2:.1f}", width))
+    if depth == 0:
+        return
+    for k, spread in enumerate((0.52, -0.46) if depth % 2 else (0.40, -0.58, 0.02)):
+        _limb(x2, y2, angle + spread + 0.07 * ((turn + k) % 3 - 1), length * (0.74 - 0.05 * ((turn + k) % 3)),
+              width * 0.62, depth - 1, out, turn * 2 + k + 1)
+
+
+def prop_bare_tree(x, y, s):
+    """A fig tree with no bud on it (Habakkuk 3:17): bare, low and wide-branched."""
+    limbs = []
+    for k, a in enumerate((2.25, 1.62, 0.95)):
+        _limb(0, -30, a, 34, 9, 4, limbs, k + 1)
+    out = [f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})" fill="none" stroke-linecap="round">',
+           '<ellipse cx="0" cy="0" rx="40" ry="5" fill="#00000022"/>']
+    for colour, grow in ((BARK_EDGE, 1.8), (BARK, 0)):
+        out.append(f'<path d="M-13 2 Q-6 -10 -8 -34 L8 -34 Q7 -10 14 2 Z" fill="{colour}" stroke="{colour}" stroke-width="{grow}"/>')
+        out += [f'<path d="{d}" stroke="{colour}" stroke-width="{w + grow:.1f}"/>' for _, d, w in limbs]
+    return "".join(out) + '</g>'
+
+
+def prop_stall(x, y, s):
+    """Cattle stalls with nothing in them (Habakkuk 3:17): a roofed shed of three bays, each manger empty."""
+    out = [f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})">',
+           '<rect x="-84" y="-78" width="168" height="78" fill="#3c2c1e"/>',
+           '<path d="M-84 -6 H84 V0 H-84 Z" fill="#6b543a"/>']
+    for bx in (-56, 0, 56):
+        out.append(f'<path d="M{bx - 19} -26 H{bx + 19} L{bx + 14} -9 H{bx - 14} Z" fill="{WOOD}" stroke="{WOOD_EDGE}" stroke-width="1"/>'
+                   f'<path d="M{bx - 15} -24 H{bx + 15} L{bx + 12} -19 H{bx - 12} Z" fill="#2b1f15"/>'
+                   f'<path d="M{bx - 11} -9 V0 M{bx + 11} -9 V0" stroke="{WOOD_EDGE}" stroke-width="2.6"/>')
+    for px in (-84, -28, 28, 84):
+        out.append(f'<rect x="{px - 4}" y="-82" width="8" height="82" fill="{WOOD}" stroke="{WOOD_EDGE}" stroke-width="1"/>')
+    out.append(f'<path d="M-98 -80 L-80 -106 H80 L98 -80 Z" fill="#b79a5e" stroke="{WOOD_EDGE}" stroke-width="1.2"/>'
+               f'<path d="M-64 -104 L-76 -82 M-38 -104 L-45 -82 M-12 -104 L-14 -82 M14 -104 L16 -82 M40 -104 L47 -82 M66 -104 L78 -82" '
+               f'stroke="{WOOD_EDGE}" stroke-width="0.9" opacity="0.6"/>')
+    return "".join(out) + '</g>'
+
+
+PROPS = {"furnace": prop_furnace, "bare_tree": prop_bare_tree, "stall": prop_stall, "wheel_marred": prop_wheel_marred, "wheel_made": prop_wheel_made, "wheel_light": prop_wheel_light,
          "flask": prop_flask, "flask_smashed": prop_flask_smashed, "pot_shelf": prop_pot_shelf,
          "prison": prop_prison, "beam": prop_beam, "fruit_tree": prop_fruit_tree, "thicket": prop_thicket, "serpent": prop_serpent, "vine": prop_vine, "sheep": prop_sheep, "load": prop_load, "shaft": prop_shaft, "spring": prop_spring, "yoke": prop_yoke, "well": prop_well, "tomb_sealed": prop_tomb_sealed, "jar": prop_jar, "lampstand": prop_lampstand, "golden_lampstand": prop_golden_lampstand, "gift": prop_gift, "crosses": prop_crosses, "tomb": prop_tomb, "cloud": prop_cloud,
          "ruin": prop_ruin, "breath": prop_breath, "fire": prop_fire, "burning": prop_burning, "rooster": prop_rooster, "kophinos": prop_kophinos, "spyris": prop_spyris,

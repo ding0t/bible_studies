@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [At Home with the Lord](../../last-things/at-home-with-the-lord.md) — 23:43
+- [Even If He Does Not: Trusting the Goodness of God](../../christian-life/even-if-he-does-not.md) — 23:46
 - [Forgive Us Our Debts](../../christian-life/forgiveness.md) — 23:34
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 23:54
 - [Is Christ Divided?](../../christian-life/is-christ-divided.md) — 23:11

@@ -17,6 +17,7 @@ draft: false
 - [Before Aaron: Who Offered Sacrifice?](../../jesus/priesthood-before-sinai.md) — 2:5
 - [Bible Prophecy Essentials](../../last-things/prophecy-essentials.md) — 2:24
 - [Christians and Deliverance Ministry](../../spiritual-beings/deliverance/christians-and-deliverance.md) — 2:9
+- [Even If He Does Not: Trusting the Goodness of God](../../christian-life/even-if-he-does-not.md) — 2:22-24
 - [Forgive Us Our Debts](../../christian-life/forgiveness.md) — 2:23
 - [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 2:22-24
 - [Is Christ Divided?](../../christian-life/is-christ-divided.md) — 2:23

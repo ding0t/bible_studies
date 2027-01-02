@@ -1,0 +1,114 @@
+# One-minute comic for docs/content/christian-life/even-if-he-does-not.md.
+# Drawn by: python3 utils/build_comics.py even-if-he-does-not
+# BSB wording, checked by --verify, 2027-01-02. Panel 4 is marked condensed only because the BSB breaks the
+# line with "He said"; every other word of Mark 14:36 is there.
+#
+# The study's sentence in five beats: people who asked or hoped, did not know the answer, and trusted God.
+# Daniel 3:15, the king at the furnace, on the plain of Dura (3:1); Daniel 3:16-18, the three men's answer,
+# in the turbans of 3:21; Habakkuk 3:16-18, the bare fig tree and the empty stalls, with "I trembled where I
+# stood" (3:16) as the mark beside him; Mark 14:35-36, Jesus on the ground in Gethsemane; and the reader at
+# the cross, with God's proof (Romans 8:32) and David's words to pray (Psalm 31:15).
+# The furnace has the door of 3:26; its shape is not given. Gethsemane has one panel here because the comic
+# not-my-will (prayer-as-communion.md) tells that night in full, from Luke and Matthew.
+
+title = "Even If He Does Not"
+subtitle = "Trusting God before you know His answer"
+layout = [[340, 1, 1], [350, 1, 1], [300, 1]]
+phone = true
+share = { panel = 2 }
+phone_layout = [[340, 1], [340, 1], [350, 1], [350, 1], [380, 1]]
+note = "BSB. The furnace’s shape and the king’s dress are background; Daniel 3 gives the door (3:26) and the turbans (3:21)."
+point = "God is good, and He gave up His own Son for you. So you can ask Him for what you want, and trust Him even if He says no (Romans 8:32)."
+
+[[panel]]
+ref = "Daniel 3:15"
+scene = "plain"
+sky = "dusk"
+caption = "Bow to the king’s image, or burn."
+caption_w = 230
+shows = "King Nebuchadnezzar pointing at a brick furnace, its door and top full of fire"
+props = [
+  { what = "furnace", x = 0.77, s = 0.66 },
+]
+cast = [
+  { who = "nebuchadnezzar", x = 0.26, face = "right", pose = "point", s = 0.86, tag = "Nebuchadnezzar" },
+]
+say = [
+  { by = "nebuchadnezzar", text = "Then *what god* will be able to deliver you from my hands?", source = "bsb", at = [0.36, 0.19], w = 190 },
+]
+
+[[panel]]
+ref = "Daniel 3:16-18"
+scene = "plain"
+sky = "dusk"
+caption = "Shadrach, Meshach and Abednego: God “is able to deliver us.” Then:"
+caption_w = 265
+shows = "Shadrach, Meshach and Abednego, in turbans, standing side by side and facing the king"
+cast = [
+  { who = "shadrach", x = 0.24, face = "left", s = 0.84 },
+  { who = "meshach", x = 0.50, face = "left", pose = "fold", s = 0.84 },
+  { who = "abednego", x = 0.76, face = "left", s = 0.84 },
+]
+say = [
+  { by = "meshach", name = "Shadrach, Meshach and Abednego", text = "But *even if He does not*, let it be known to you, O king, that we will not serve your gods", source = "bsb", at = [0.5, 0.18], w = 280 },
+]
+
+[[panel]]
+ref = "Habakkuk 3:16-18"
+scene = "plain"
+sky = "winter"
+caption = "No figs, no grapes, no olives, no grain, no sheep, no cattle."
+caption_w = 250
+shows = "the prophet Habakkuk with his arms raised between a bare fig tree and a cattle shed with three empty stalls"
+props = [
+  { what = "bare_tree", x = 0.17, s = 0.82, back = true },
+  { what = "stall", x = 0.77, s = 0.62, back = true },
+]
+cast = [
+  { who = "habakkuk", x = 0.45, face = "right", pose = "praise", s = 0.8, marks = ["sweat"], tag = "Habakkuk" },
+]
+say = [
+  { by = "habakkuk", text = "*yet I will exult in the LORD*; I will rejoice in the God of my salvation!", source = "bsb", at = [0.5, 0.19], w = 260 },
+]
+
+[[panel]]
+ref = "Mark 14:35-36"
+scene = "hills"
+sky = "night"
+caption = "Jesus asks too. The cup is not taken away."
+caption_w = 250
+shows = "Jesus kneeling alone at night in Gethsemane, His hands open"
+cast = [
+  { who = "jesus", x = 0.34, face = "left", stance = "kneel", pose = "open", tag = "Jesus" },
+]
+say = [
+  { by = "jesus", text = "Abba, Father, all things are possible for You. Take this cup from Me. Yet *not what I will, but what You will*.", source = "condensed", at = [0.5, 0.19], w = 270 },
+]
+
+[[panel]]
+ref = "Romans 8:32; Psalm 31:15"
+scene = "hills"
+sky = "dawn"
+caption = "And you? God “did not spare His own Son but gave Him up for us all.”"
+caption_w = 330
+shows = "a woman kneeling at dawn with open hands, and three empty crosses on the rise in front of her"
+props = [
+  { what = "crosses", x = 0.76, s = 1.0 },
+]
+cast = [
+  { who = "woman", name = "a woman praying", x = 0.20, face = "right", stance = "kneel", pose = "open" },
+]
+say = [
+  { by = "david", name = "David", from = [1.05, 1.0], style = "text", text = "*My times are in Your hands*", source = "bsb", at = [0.46, 0.36], w = 220 },
+]
+[panel.phone]
+caption_w = 290
+props = [
+  { x = 0.72, s = 0.8 },
+]
+cast = [
+  { x = 0.18, s = 0.95 },
+]
+say = [
+  { at = [0.34, 0.33], w = 170 },
+]

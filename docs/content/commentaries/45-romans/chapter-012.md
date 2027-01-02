@@ -14,6 +14,7 @@ draft: false
 
 - [Walking in His Will](../../christian-life/walking-in-his-will.md) — 12:1-2 (primary passage)
 - [Christians and Deliverance Ministry](../../spiritual-beings/deliverance/christians-and-deliverance.md) — 12:19
+- [Even If He Does Not: Trusting the Goodness of God](../../christian-life/even-if-he-does-not.md) — 12:15
 - [Forgive Us Our Debts](../../christian-life/forgiveness.md) — 12:17-21
 - [In Humility](../../christian-life/humility.md) — 12:3
 - [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 12:1-2

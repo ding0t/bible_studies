@@ -14,6 +14,7 @@ draft: false
 
 - [Christians and Deliverance Ministry](../../spiritual-beings/deliverance/christians-and-deliverance.md) — 4:7
 - [Deliverance and the Edge of Sorcery](../../spiritual-beings/deliverance/deliverance-and-the-edge-of-sorcery.md) — 4:7
+- [Even If He Does Not: Trusting the Goodness of God](../../christian-life/even-if-he-does-not.md) — 4:3
 - [Fasting](../../christian-life/fasting.md) — 4:7-10
 - [First Take the Log Out](../../christian-life/first-take-the-log-out.md) — 4:11-12
 - [Idolatry](../../sin/idolatry.md) — 4:1-7

@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Even If He Does Not: Trusting the Goodness of God](../../christian-life/even-if-he-does-not.md) — 15:6
 - [Faith](../../salvation/faith.md) — 15:6
 - [Justified](../../salvation/justified.md) — 15:5-6
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 15:6

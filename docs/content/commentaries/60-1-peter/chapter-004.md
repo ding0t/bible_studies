@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [Be Prepared: A Reason for the Hope That Is in You](../../christian-life/be-prepared.md) — 4:3-4
+- [Even If He Does Not: Trusting the Goodness of God](../../christian-life/even-if-he-does-not.md) — 4:19
 - [Forgive Us Our Debts](../../christian-life/forgiveness.md) — 4:3-5
 - [Partakers of the Divine Nature](../../christian-life/partakers-of-the-divine-nature.md) — 4:11
 - [Take Up Your Cross](../../christian-life/take-up-your-cross.md) — 4:1

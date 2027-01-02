@@ -14,6 +14,7 @@ draft: false
 
 - [James son of Zebedee](../../biblical-figures/james-son-of-zebedee.md) — 10:35-45 (primary passage)
 - [A New Heaven and a New Earth](../../last-things/new-heaven-and-new-earth.md) — 10:30
+- [Even If He Does Not: Trusting the Goodness of God](../../christian-life/even-if-he-does-not.md) — 10:27
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 10:34
 - [In Humility](../../christian-life/humility.md) — 10:42-45
 - [Jesus and Women](../../jesus/jesus-and-women.md) — 10:42-45

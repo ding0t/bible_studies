@@ -15,6 +15,7 @@ draft: false
 - [Verses Often Misquoted](../../scripture/verses-often-misquoted.md) — 9:29 (primary passage)
 - [Dating the Nativity: 3/2 BC](../../chronology/dating-the-nativity.md) — 9:2
 - [Deliverance and the Edge of Sorcery](../../spiritual-beings/deliverance/deliverance-and-the-edge-of-sorcery.md) — 9:17-27
+- [Even If He Does Not: Trusting the Goodness of God](../../christian-life/even-if-he-does-not.md) — 9:21-24
 - [Faith](../../salvation/faith.md) — 9:22-24
 - [Fasting](../../christian-life/fasting.md) — 9:14-29
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 9:31
