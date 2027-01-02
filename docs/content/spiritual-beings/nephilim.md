@@ -8,7 +8,7 @@ draft: false
 primary_passage: "Genesis 6:1-4"
 bible_references: ["Genesis 1:24-25", "Genesis 3:15", "Genesis 6:1-13", "Genesis 7:1", "Genesis 17:1", "Exodus 12:5", "Luke 3:36-38", "Hebrews 2:14", "Genesis 9:19", "Genesis 14:5", "Numbers 13:22", "Numbers 13:25-33", "Deuteronomy 1:28", "Numbers 14:36-37", "Deuteronomy 2:10-11", "Deuteronomy 2:20-21", "Deuteronomy 3:11", "Deuteronomy 9:2", "Joshua 11:21-22", "Joshua 15:13-14", "Amos 2:9", "1 Samuel 17:4", "2 Samuel 21:15-22", "1 Chronicles 20:4-8", "Psalm 29:1", "Psalm 89:6", "Daniel 3:25-28", "Matthew 22:30", "Luke 17:26-27", "Job 1:6", "Job 2:1", "Job 38:7", "2 Peter 2:4-5", "Jude 1:6-7", "Matthew 24:37-39"]
 date_created: 2026-08-04
-date_modified: 2026-12-29
+date_modified: 2027-01-02
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -152,6 +152,8 @@ ruin". It comes three times in Genesis 6:11-12, and then God uses it of His own 
   Of Noah He says, "you are righteous before me" (Genesis 7:1, ESV).
 
 The book of 1 Enoch adds that the giants "began to sin against birds, and beasts" (1 Enoch 7:5, trans. Charles). It is not Scripture, and it does not describe the breeding of new creatures.
+
+The corruption that every one of us is born with is a different matter, and it came through Adam. [The Knowledge of Good and Evil](../sin/the-knowledge-of-good-and-evil.md#a-different-matter-from-the-nephilim) follows it.
 
 **God kept the line.** Whatever the enemy meant to do, the promise came through. Luke traces Jesus back through Noah to Adam (Luke 3:36-38). He truly shared our "flesh and blood", "that through death he
 might destroy the one who has the power of death, that is, the devil" (Hebrews 2:14, ESV). This shows that God guards what He has promised, and no power in heaven or on earth can spoil it. You can trust Him with what He has promised you.

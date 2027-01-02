@@ -17,6 +17,7 @@ draft: false
 - [Assurance of Salvation](../../salvation/assurance-of-salvation.md) — 5:24
 - [First Take the Log Out](../../christian-life/first-take-the-log-out.md) — 5:22-30
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 5:1
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 5:19
 - [Precious Stones in Scripture](../../god/precious-stones.md) — 5:35
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 5:22-29
 - [The Thousand Years: What the Saints Do When Christ Reigns](../../last-things/the-thousand-years.md) — 5:25-29

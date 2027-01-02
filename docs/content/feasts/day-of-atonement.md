@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Leviticus 16:1-34; Leviticus 23:26-32; Hebrews 9:6-28"
 bible_references: ["Leviticus 16:1-34", "Leviticus 23:26-32", "Leviticus 25:9", "Leviticus 10:1-2", "Acts 27:9", "Psalm 103:12", "Isaiah 53:6", "Hebrews 4:16", "Hebrews 7:26-27", "Hebrews 9:5", "Hebrews 9:6-14", "Hebrews 9:24-28", "Hebrews 10:11-22", "Hebrews 13:11-13", "Matthew 27:51", "Romans 3:23-26", "1 John 2:2", "Zechariah 12:10", "Zechariah 13:1", "Romans 11:25-27", "John 19:37", "Revelation 1:7", "Jeremiah 31:34"]
 date_created: 2026-10-02
-date_modified: 2026-12-29
+date_modified: 2027-01-02
 ai_provider_models:
   - anthropic/claude-opus-5.5
   - anthropic/claude-opus-5.6
@@ -287,3 +287,5 @@ For where this day sits among the feasts, see [The Appointed Times](feasts.md).
 - [Fasting](../christian-life/fasting.md) — "humble yourselves" and the one commanded fast.
 - [Israel's Regathering and Refining](../israel-and-church/israels-regathering-and-refining.md) —
   Zechariah 12-13.
+- [Fully God, Fully Man](../jesus/fully-god-fully-man.md#he-bore-our-sins-and-was-made-sin) — what it means that Jesus bore
+  our sins.

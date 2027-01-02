@@ -32,6 +32,7 @@ draft: false
 - [The Golden Altar of Incense](../../jesus/the-heavenly-pattern/incense-altar.md) — 21:22
 - [The Harlot and the Bride](../../last-things/the-harlot-and-the-bride.md) — 21:2
 - [The Heavenly Pattern](../../jesus/the-heavenly-pattern/index.md) — 21:3
+- [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 21:27
 - [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 21:12-14
 - [The Lampstand](../../jesus/the-heavenly-pattern/lampstand.md) — 21:22-23
 - [The New Jerusalem](../../last-things/new-jerusalem.md) — 21:2

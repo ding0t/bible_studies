@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [Faith](../../salvation/faith.md) — 3:7-8
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 3:9
 - [Jesus, Priest in the Order of Melchizedek](../../jesus/melchizedek-priesthood.md) — 3:7
 - [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 3:12-19
 - [Repentance](../../salvation/repentance.md) — 3:15

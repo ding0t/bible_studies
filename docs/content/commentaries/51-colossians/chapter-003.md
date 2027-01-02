@@ -24,6 +24,7 @@ draft: false
 - [Submission in Context](../../christian-life/submission-in-context.md) — 3:18-19
 - [Take Up Your Cross](../../christian-life/take-up-your-cross.md) — 3:2
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 3:23-25
+- [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 3:9-10
 - [The Lord's Supper: Do This in Remembrance of Me](../../feasts/lords-supper.md) — 3:1-2
 - [The Rapture of the Church](../../last-things/rapture.md) — 3:4
 - [The Unforgiving Servant: A Debt No Servant Could Pay](../../salvation/the-unforgiving-servant.md) — 3:13

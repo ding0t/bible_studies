@@ -22,6 +22,7 @@ draft: false
 - [The Bride of Christ](../../israel-and-church/bride-of-christ.md) — 61:10
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 61:10
 - [The King's Invitation: The Wedding Feast of Matthew 22](../../salvation/the-kings-invitation.md) — 61:10
+- [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 61:3
 - [The Names of the Holy Spirit](../../holy-spirit/names-of-the-holy-spirit.md) — 61:1
 - [The Thousand Years: What the Saints Do When Christ Reigns](../../last-things/the-thousand-years.md) — 61:1-4
 - [They Were Given White Robes](../../last-things/they-were-given-white-robes.md) — 61:10

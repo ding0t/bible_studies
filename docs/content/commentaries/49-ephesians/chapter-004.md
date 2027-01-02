@@ -25,6 +25,7 @@ draft: false
 - [Teaching the Lord's Prayer at Home](../../christian-life/teaching-the-lords-prayer-at-home.md) — 4:32
 - [Test the Spirits: Recognising False Teachers and Wolves](../../christian-life/test-the-spirits.md) — 4:11-15
 - [The Bride of Christ](../../israel-and-church/bride-of-christ.md) — 4:30
+- [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 4:22-24
 - [The Lord's Prayer: What Jesus Taught Us About How to Pray](../../christian-life/lords-prayer.md) — 4:32
 - [The Names of the Holy Spirit](../../holy-spirit/names-of-the-holy-spirit.md) — 4:30
 - [The Unforgiving Servant: A Debt No Servant Could Pay](../../salvation/the-unforgiving-servant.md) — 4:32

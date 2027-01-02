@@ -19,6 +19,7 @@ draft: false
 - [Andrew](../../biblical-figures/andrew.md) — 13:3
 - [Bible Prophecy Essentials](../../last-things/prophecy-essentials.md) — 13:1-8
 - [Charting End Times](../../last-things/prophecy-chart.md) — 13:32
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 13:32
 - [Heaven and Earth Will Pass Away](../../last-things/heaven-and-earth-will-pass-away.md) — 13:3
 - [Immediately After: Daniel's Seventieth Week and the Olivet Discourse](../../last-things/immediately-after.md) — 13:24
 - [James son of Zebedee](../../biblical-figures/james-son-of-zebedee.md) — 13:3

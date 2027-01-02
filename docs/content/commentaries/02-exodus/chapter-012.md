@@ -18,10 +18,12 @@ draft: false
 - [Chronology Anchors: What Can Actually Be Dated, and How Tightly](../../chronology/chronology-anchors.md) — 12:2-3
 - [Firstfruits: The Sheaf Waved on the Third Day](../../feasts/firstfruits.md) — 12:14
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 12:2
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 12:5
 - [Six Days of History](../../last-things/six-days-of-history.md) — 12:1-28
 - [The Appointed Times](../../feasts/feasts.md) — 12:2
 - [The Combined Timeline: One Line, Two Zones](../../chronology/combined-timeline.md) — 12:40-41
 - [The Cups Jesus Drank](../../jesus/the-cups-jesus-drank.md) — 12:22
+- [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 12:15
 - [The Lord's Supper: Do This in Remembrance of Me](../../feasts/lords-supper.md) — 12:11
 - [The Mustard Seed and the Leaven: A Small Kingdom That Fills the Whole](../../last-things/the-mustard-seed-and-the-leaven.md) — 12:15
 - [The Nephilim: Sons of God and the Giants of Genesis](../../spiritual-beings/nephilim.md) — 12:5

@@ -17,6 +17,7 @@ draft: false
 - ["You Are Gods": Psalm 82, John 10 and the Authority God Lends](../../jesus/you-are-gods.md) — 8:39-41
 - [As the Snake Was Lifted Up: The Bronze Serpent and the Son of Man](../../jesus/as-the-snake-was-lifted.md) — 8:28
 - [Foretold Long Ago: Why Fulfilled Prophecy Proves Jesus Is the Christ](../../jesus/foretold-long-ago.md) — 8:28
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 8:29
 - [Precious Stones in Scripture](../../god/precious-stones.md) — 8:12
 - [Salt, Light and the Aroma of Christ](../../christian-life/salt-light-and-aroma.md) — 8:12
 - [Tabernacles: God Dwelling with His People](../../feasts/tabernacles.md) — 8:12

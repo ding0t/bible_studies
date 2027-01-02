@@ -15,6 +15,7 @@ draft: false
 - [A Thousand Years in Your Sight](../../last-things/a-thousand-years-in-your-sight.md) — 13:8
 - [Archaeological Sites](../../scripture/archaeological-sites.md) — 13:12-13
 - [Faith](../../salvation/faith.md) — 13:7
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 13:12
 - [Is Christ Divided?](../../christian-life/is-christ-divided.md) — 13:21
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 13:12
 - [Prayer: Communion with God](../../christian-life/prayer-as-communion.md) — 13:20

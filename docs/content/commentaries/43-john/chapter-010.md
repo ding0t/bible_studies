@@ -18,6 +18,7 @@ draft: false
 - [Christians and Deliverance Ministry](../../spiritual-beings/deliverance/christians-and-deliverance.md) — 10:20-21
 - [Chronology Anchors: What Can Actually Be Dated, and How Tightly](../../chronology/chronology-anchors.md) — 10:22
 - [Ezekiel's Temple: The Glory Comes Back to Stay](../../last-things/ezekiels-temple.md) — 10:11-16
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 10:18
 - [Is Christ Divided?](../../christian-life/is-christ-divided.md) — 10:19
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 10:36
 - [Melchizedek in Second Temple Judaism](../../scripture/melchizedek-in-second-temple-judaism.md) — 10:34-36

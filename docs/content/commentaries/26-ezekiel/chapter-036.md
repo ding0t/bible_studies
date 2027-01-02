@@ -18,6 +18,7 @@ draft: false
 - [Repentance](../../salvation/repentance.md) — 36:26-27
 - [Teaching the Lord's Prayer at Home](../../christian-life/teaching-the-lords-prayer-at-home.md) — 36:17-20
 - [The Fig Tree and This Generation](../../last-things/fig-tree-and-this-generation.md) — 36:24-26
+- [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 36:25-27
 - [The Lord's Prayer: What Jesus Taught Us About How to Pray](../../christian-life/lords-prayer.md) — 36:20-22
 - [The Names of the Holy Spirit](../../holy-spirit/names-of-the-holy-spirit.md) — 36:26-27
 - [The Thousand Years: What the Saints Do When Christ Reigns](../../last-things/the-thousand-years.md) — 36:33-36

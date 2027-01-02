@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [Run the Race: Come to Me, All Who Are Weary](../../christian-life/run-the-race.md) — 11:28-30 (primary passage)
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 11:11
 - [In Humility](../../christian-life/humility.md) — 11:28-30
 - [Partakers of the Divine Nature](../../christian-life/partakers-of-the-divine-nature.md) — 11:28-30
 - [The Cities of the Plain](../../scripture/cities-of-the-plain.md) — 11:23-24

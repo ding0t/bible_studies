@@ -24,7 +24,7 @@ import tomllib
 from pathlib import Path
 
 from lib.larkin import (W, INK, MUTED, PAPER as PAPER_, CARD, RED, RED_TINT, GOLD, GOLD_EDGE, GOLD_TINT, BLUE,
-                        BLUE_TINT, EARTH_TINT, HALO, text, svg_open, heading, arrow_head, credit)
+                        BLUE_TINT, EARTH_TINT, HALO, text, svg_open, heading, arrow_head, credit, banner)
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "docs" / "content" / "assets" / "img" / "jesus"
@@ -926,6 +926,145 @@ def what_she_touched():
     return "\n".join(out)
 
 
+# --- one-man-and-one-man: Romans 5:12-21 ----------------------------------------------------------
+
+from build_sin_graphics import figure_at, tree, rays, DUSK, ROBE, ROBE_FALLEN, THREAD  # noqa: E402
+
+OM_W, OM_H = 306, 196          # each scene, and the two are always one size
+OM_X = (40, W - 40 - OM_W)
+CROSS_WOOD = "#6b4a2b"
+
+
+def om_scene(i, x, y):
+    """Left: Adam at the tree. Right: the cross in light; Jesus is named in words and is not drawn."""
+    if i == 0:
+        g = [f'<rect width="{OM_W}" height="{OM_H}" fill="#e9ecd9"/>',
+             f'<path d="M0 158 Q{OM_W / 2} 142 {OM_W} 158 V{OM_H} H0 Z" fill="#c9cfa8"/>']
+        g += tree(212, 166, 1.55) + figure_at("omA", 112, 172, .74, ROBE)
+        # the serpent's voice, at the tree (Genesis 3:1)
+        g.append('<path d="M206 164 q-16 -10 0 -20 q17 -9 2 -20 q-13 -9 0 -19" fill="none" '
+                 'stroke="#3f4a2c" stroke-width="5" stroke-linecap="round"/>'
+                 '<circle cx="208" cy="104" r="4.6" fill="#3f4a2c"/>'
+                 f'<path d="M204 102 l-8 -2 m8 2 l-8 3" stroke="{RED}" stroke-width="1.2" fill="none"/>')
+    else:
+        cx, cy = OM_W / 2, 74
+        g = [f'<rect width="{OM_W}" height="{OM_H}" fill="#f8efcf"/>',
+             f'<circle cx="{cx}" cy="{cy}" r="78" fill="{GOLD}" opacity="0.35"/>',
+             f'<circle cx="{cx}" cy="{cy}" r="48" fill="#fff8e2" opacity="0.8"/>']
+        g += rays(cx, cy, 84, 190, 40, GOLD, 1.5)
+        g.append(f'<path d="M0 176 Q{cx} 120 {OM_W} 176 V{OM_H} H0 Z" fill="#b9a078"/>')
+        g.append(f'<path d="M{cx - 6} 152 V22 H{cx + 6} V152 Z M{cx - 44} 50 H{cx + 44} V62 H{cx - 44} Z" '
+                 f'fill="{CROSS_WOOD}" stroke="{INK}" stroke-width="1.4"/>')
+    return ([f'<g transform="translate({x} {y})"><clipPath id="om{i}"><rect width="{OM_W}" height="{OM_H}" '
+             f'rx="5"/></clipPath><g clip-path="url(#om{i})">'] + g +
+            [f'</g><rect width="{OM_W}" height="{OM_H}" rx="5" fill="none" stroke="{INK}" '
+             f'stroke-width="1.6"/></g>'])
+
+
+def om_crowd(i, x, y, h=176):
+    """The many: five people, the same five on each side, with what has come down to them."""
+    spots = [(40, 156), (96, 166), (153, 156), (210, 166), (266, 156)]
+    g = [f'<rect width="{OM_W}" height="{h}" fill="{DUSK if i == 0 else "#fff8e2"}"/>',
+         f'<path d="M0 146 Q{OM_W / 2} 136 {OM_W} 146 V{h} H0 Z" fill="{"#8c7a63" if i == 0 else "#e6e3cc"}"/>']
+    # one fan from above over them all: shadow on the left, light on the right
+    for spread, opacity in ((150, .28), (105, .28), (60, .28)):
+        g.append(f'<path d="M{OM_W / 2 - 14} 0 H{OM_W / 2 + 14} L{OM_W / 2 + spread} {h} H{OM_W / 2 - spread} Z" '
+                 f'fill="{THREAD if i == 0 else GOLD}" opacity="{opacity}"/>')
+    for k, (cx, feet) in enumerate(spots):
+        g += figure_at(f"om{i}{k}", cx, feet, .52, ROBE_FALLEN if i == 0 else "#ffffff", "all" if i == 0 else None,
+                       edge="#1f1812" if i == 0 else GOLD_EDGE)
+    return ([f'<g transform="translate({x} {y})"><clipPath id="omc{i}"><rect width="{OM_W}" height="{h}" '
+             f'rx="5"/></clipPath><g clip-path="url(#omc{i})">'] + g +
+            [f'</g><rect width="{OM_W}" height="{h}" rx="5" fill="none" stroke="{INK}" stroke-width="1.6"/></g>'],
+            h)
+
+
+OM_ROWS = [
+    # (left rows, right rows), each pair one step of Paul's comparison
+    ([("παρακοή, parakoē: refusing to listen", "red"),
+      ("“through the disobedience of the one man”", "quote"), ("Romans 5:19", "ref")],
+     [("ὑπακοή, hypakoē: listening and doing", "red"),
+      ("“through the obedience of the one man”", "quote"), ("Romans 5:19", "ref")]),
+    ([("One trespass", "title"), ("“brought condemnation for all men”", "quote"), ("Romans 5:18", "ref")],
+     [("One act of righteousness", "title"), ("“brought justification", "quote"),
+      ("and life for all men”", "quote"), ("Romans 5:18", "ref")]),
+]
+OM_MANY = ([("“the many were made sinners”", "title"), ("Romans 5:19", "ref"),
+            ("“death reigned through that one man”", "quote"), ("Romans 5:17", "ref")],
+           [("“the many will be made righteous”", "title"), ("Romans 5:19", "ref"),
+            ("they will “reign in life through the one man, Jesus Christ”", "quote"), ("Romans 5:17", "ref")])
+
+
+def one_man_and_one_man():
+    out = heading("One man, and one Man", "Adam “is a pattern of the One to come” (Romans 5:14)", y=50)
+    y = 114
+    mids = [x + OM_W / 2 for x in OM_X]
+    for cx, label, fill in zip(mids, ("THE ONE MAN, ADAM", "THE ONE MAN, JESUS"), (INK, GOLD_EDGE)):
+        out += banner(cx, y, OM_W - 40, label, fill=fill)
+    y += 40
+    for i in (0, 1):
+        out += om_scene(i, OM_X[i], y)
+    y += OM_H + 14
+    for pair in OM_ROWS:
+        h = max(node(0, 0, OM_W, rows, pad=5)[1] + 12 for rows in pair)
+        for i in (0, 1):
+            card, _ = node(OM_X[i], y, OM_W, pair[i], pad=5, fill=(RED_TINT, GOLD_TINT)[i], min_h=h, centre=True)
+            out += card
+        y += h
+        for i in (0, 1):
+            out += arrow(mids[i], y + 2, mids[i], y + 24, colour=(RED, GOLD_EDGE)[i], width=3.5, head=12)
+        y += 28
+    for i in (0, 1):
+        svg, h = om_crowd(i, OM_X[i], y)
+        out += svg
+    y += h + 12
+    h = max(node(0, 0, OM_W, rows, pad=5)[1] + 12 for rows in OM_MANY)
+    for i in (0, 1):
+        card, _ = node(OM_X[i], y, OM_W, OM_MANY[i], pad=5, fill=(RED_TINT, GOLD_TINT)[i], min_h=h, centre=True)
+        out += card
+    y += h + 30
+    # the way across: from being born in Adam to receiving Christ
+    cross = [("From one to the other", "title"),
+             ("“those who receive the abundance of grace", "quote"), ("and of the gift of righteousness”", "quote"),
+             ("Romans 5:17", "ref"),
+             ("“But to all who did receive Him, to those who believed in His name, He gave the right to become "
+              "children of God”", "quote"), ("John 1:12", "ref")]
+    cw = 430
+    card, h = node(W / 2 - cw / 2, y, cw, cross, centre=True, stroke=GOLD_EDGE, sw=2.4)
+    out += card
+    mid = y + h / 2
+    out += arrow_path([(mids[0] - 90, y - 26), (mids[0] - 90, mid), (W / 2 - cw / 2 - 4, mid)],
+                      colour=GOLD_EDGE, width=4, head=14)
+    out += arrow_path([(W / 2 + cw / 2 + 4, mid), (mids[1] + 90, mid), (mids[1] + 90, y - 26)],
+                      colour=GOLD_EDGE, width=4, head=14)
+    y += h + 26
+    note = [("The shadow, the dark threads and the light are our drawing of what comes to the many from each man. Solid cards "
+             "quote Paul, and John where marked. Both Greek words are built on the word for hearing.", "muted")]
+    card, h = node(40, y, W - 80, note, dashed=True)
+    out += card
+    y += h + 54
+    c, h = closing(y, "“just as sin reigned in death, so also grace might reign through righteousness to bring "
+                      "eternal life through Jesus Christ our Lord”", "Romans 5:21")
+    out += c
+    y += h + 14
+    out.append(text(W / 2, y, "Scripture quotations: BSB", 12, "middle", fill=MUTED))
+    y += 48
+    desc = ("Two columns of one size, set side by side. Left, the one man, Adam: a robed figure without a face beside a "
+            "fruiting tree with a serpent in it; disobedience, parakoe, refusing to listen (Romans 5:19); one trespass "
+            "brought condemnation for all men (Romans 5:18); below, five people under a dark sky with a shadow "
+            "falling over them and dark threads running through each; the many were made sinners (Romans 5:19), and death "
+            "reigned (Romans 5:17). Right, the one Man, Jesus: an empty cross on a hill in golden light; He is named "
+            "and not drawn; obedience, hypakoe, listening and doing (Romans 5:19); one act of righteousness "
+            "brought justification and life for all men (Romans 5:18); below, the same five people in white, with "
+            "light coming down to each; the many will be made righteous (Romans 5:19) and will reign in life (Romans "
+            "5:17). An arrow runs from the left column to the right through a card: those who receive the abundance "
+            "of grace and of the gift of righteousness (Romans 5:17), and to all who did receive Him He gave the "
+            "right to become children of God (John 1:12). A dashed note says that the shadow, the threads and the light "
+            "are this site's drawing. Closing verse: Romans 5:21.")
+    return "\n".join(svg_open(round(y), "One man, and one Man: Romans 5:12-21", desc) + out +
+                     [credit(round(y)), "</svg>"])
+
+
 CHARTS = {"where-jesus-stopped-reading": where_jesus_stopped_reading,
           "known-before-seen-after": known_before_seen_after,
           "prophets-view-historys-view": prophets_view_historys_view,
@@ -933,7 +1072,8 @@ CHARTS = {"where-jesus-stopped-reading": where_jesus_stopped_reading,
           "the-lords-words": the_lords_words,
           "which-text": which_text,
           "the-lords-courtroom": the_lords_courtroom,
-          "what-she-touched": what_she_touched}
+          "what-she-touched": what_she_touched,
+          "one-man-and-one-man": one_man_and_one_man}
 
 
 def main():

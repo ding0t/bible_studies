@@ -17,6 +17,7 @@ draft: false
 - [Deliverance and the Edge of Sorcery](../../spiritual-beings/deliverance/deliverance-and-the-edge-of-sorcery.md) — 4:1-4
 - [Dreams and Visions: Godly and Otherwise](../../holy-spirit/dreams-and-visions/index.md) — 4:1-3
 - [First Take the Log Out](../../christian-life/first-take-the-log-out.md) — 4:1
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 4:2
 - [Hurt by the Church: Wolves, Weeds and the Good Shepherd](../../christian-life/hurt-by-the-church.md) — 4:1-3
 - [John son of Zebedee](../../biblical-figures/john.md) — 4:8
 - [Know the Truth](../../christian-life/know-the-truth.md) — 4:6

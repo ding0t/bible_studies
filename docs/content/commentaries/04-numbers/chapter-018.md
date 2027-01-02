@@ -13,6 +13,7 @@ draft: false
 ## Studies referencing this chapter
 
 - [Before Aaron: Who Offered Sacrifice?](../../jesus/priesthood-before-sinai.md) — 18:7
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 18:22
 - [Jesus, Priest in the Order of Melchizedek](../../jesus/melchizedek-priesthood.md) — 18:21
 - [Salt, Light and the Aroma of Christ](../../christian-life/salt-light-and-aroma.md) — 18:19
 - [The Almond](../../jesus/the-heavenly-pattern/almond.md) — 18:1-7

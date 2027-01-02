@@ -21,6 +21,7 @@ draft: false
 - [Christians and Deliverance Ministry](../../spiritual-beings/deliverance/christians-and-deliverance.md) — 5:17-18
 - [First Take the Log Out](../../christian-life/first-take-the-log-out.md) — 5:10
 - [Forgive Us Our Debts](../../christian-life/forgiveness.md) — 5:18-21
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 5:19-21
 - [Justified](../../salvation/justified.md) — 5:19-21
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 5:21
 - [Saved as Through Fire](../../salvation/saved-as-through-fire.md) — 5:10
@@ -28,6 +29,7 @@ draft: false
 - [Take Up Your Cross](../../christian-life/take-up-your-cross.md) — 5:10
 - [The Bride of Christ](../../israel-and-church/bride-of-christ.md) — 5:5
 - [The King's Invitation: The Wedding Feast of Matthew 22](../../salvation/the-kings-invitation.md) — 5:20
+- [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 5:17-21
 - [The Names of God](../../god/names-of-god.md) — 5:21
 - [The Names of the Holy Spirit](../../holy-spirit/names-of-the-holy-spirit.md) — 5:5
 - [The Rapture of the Church](../../last-things/rapture.md) — 5:10

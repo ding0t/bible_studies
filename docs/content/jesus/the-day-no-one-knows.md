@@ -8,7 +8,7 @@ draft: false
 primary_passage: "Matthew 24:36; Mark 13:32"
 bible_references: ["Matthew 24:36", "Mark 13:32", "Acts 1:7", "John 2:24-25", "John 21:17", "John 16:30", "Luke 2:52", "Hebrews 5:8", "Philippians 2:6-7", "Zechariah 14:7", "Matthew 25:1-13", "Matthew 24:42", "Matthew 24:45-46", "Matthew 25:19", "Matthew 25:40", "Romans 14:12", "Mark 2:8", "Mark 5:30-32", "Mark 9:21", "Mark 10:33-34", "Mark 10:40", "Mark 11:13", "Mark 13:23", "Mark 14:36", "Matthew 20:23", "John 4:6", "John 19:28", "Matthew 4:2", "1 Corinthians 2:8", "2 Corinthians 11:2"]
 date_created: 2026-09-04
-date_modified: 2026-12-26
+date_modified: 2027-01-02
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -100,7 +100,8 @@ men" (Philippians 2:7, ESV). He emptied Himself *by taking*: He added to what He
 Mark 13:32 belongs with them. The one Son did not know the day, as man.
 
 The Council of Chalcedon (AD 451) gave the church words to guard this: two natures, unmixed and undivided, in one Person. How
-both are true in one Person, Scripture does not explain, and this study does not try to.
+both are true in one Person, Scripture does not explain, and this study does not try to. [Fully God, Fully
+Man](fully-god-fully-man.md) follows what Scripture does say.
 
 ## The day belongs to the Father
 

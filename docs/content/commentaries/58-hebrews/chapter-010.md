@@ -16,6 +16,7 @@ draft: false
 - [Charting End Times](../../last-things/prophecy-chart.md) — 10:37
 - [Ezekiel's Temple: The Glory Comes Back to Stay](../../last-things/ezekiels-temple.md) — 10:9-11
 - [Faith](../../salvation/faith.md) — 10:38-39
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 10:4-12
 - [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 10:1
 - [Hurt by the Church: Wolves, Weeds and the Good Shepherd](../../christian-life/hurt-by-the-church.md) — 10:25
 - [Immediately After: Daniel's Seventieth Week and the Olivet Discourse](../../last-things/immediately-after.md) — 10:1-9

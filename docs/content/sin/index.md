@@ -49,6 +49,14 @@ Sin, temptation, and the pattern of redemption in Scripture.
 
     [:octicons-arrow-right-24: Read](sorcery.md)
 
+-   __The Knowledge of Good and Evil__
+
+    ---
+
+    God made us very good. Adam took the knowledge of good and evil by disobeying, and sin has run through human nature ever since, like leaven through dough. No washing of ours can lift it out. God washes us by the blood of His Son Jesus, creates a clean heart, and will finish the work in a new body.
+
+    [:octicons-arrow-right-24: Read](the-knowledge-of-good-and-evil.md)
+
 -   __Why We Need Saving__
 
     ---

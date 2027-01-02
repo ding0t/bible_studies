@@ -20,6 +20,7 @@ draft: false
 - [The Almond](../../jesus/the-heavenly-pattern/almond.md) — 5:4-6
 - [The Cups Jesus Drank](../../jesus/the-cups-jesus-drank.md) — 5:7
 - [The Day No One Knows](../../jesus/the-day-no-one-knows.md) — 5:8
+- [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 5:14
 - [The Names of Jesus](../../jesus/names-of-jesus.md) — 5:5-6
 - [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 5:8
 <!-- commentary-index:auto-end -->

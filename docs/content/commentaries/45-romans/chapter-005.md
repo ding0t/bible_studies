@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 5:12-21 (primary passage)
 - [Forgive Us Our Debts](../../christian-life/forgiveness.md) — 5:8-10
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 5:6
 - [Genealogy and Times: From Creation to Christ](../../chronology/genealogy-times.md) — 5:12-21
@@ -21,6 +22,7 @@ draft: false
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 5:1-2
 - [Passover: When I See the Blood](../../feasts/passover.md) — 5:8-9
 - [Taken Before Judgment: Enoch, Noah, Lot and Elijah](../../last-things/taken-before-judgment.md) — 5:14
+- [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 5:12-19
 - [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 5:8
 - [They Were Given White Robes](../../last-things/they-were-given-white-robes.md) — 5:18
 - [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 5:3-4

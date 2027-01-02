@@ -21,6 +21,7 @@ draft: false
 - [Christians and Deliverance Ministry](../../spiritual-beings/deliverance/christians-and-deliverance.md) — 2:14-15
 - [Deliverance and the Edge of Sorcery](../../spiritual-beings/deliverance/deliverance-and-the-edge-of-sorcery.md) — 2:15
 - [Forgive Us Our Debts](../../christian-life/forgiveness.md) — 2:13-14
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 2:9-10
 - [In Humility](../../christian-life/humility.md) — 2:16-23
 - [Jesus, Priest in the Order of Melchizedek](../../jesus/melchizedek-priesthood.md) — 2:17
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 2:9

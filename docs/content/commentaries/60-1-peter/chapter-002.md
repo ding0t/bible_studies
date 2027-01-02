@@ -18,6 +18,7 @@ draft: false
 - [Bible Prophecy Essentials](../../last-things/prophecy-essentials.md) — 2:24
 - [Christians and Deliverance Ministry](../../spiritual-beings/deliverance/christians-and-deliverance.md) — 2:9
 - [Forgive Us Our Debts](../../christian-life/forgiveness.md) — 2:23
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 2:22-24
 - [Is Christ Divided?](../../christian-life/is-christ-divided.md) — 2:23
 - [Israel and the Church](../../israel-and-church/israel-and-the-church.md) — 2:9
 - [Partakers of the Divine Nature](../../christian-life/partakers-of-the-divine-nature.md) — 2:9

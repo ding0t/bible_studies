@@ -13,5 +13,6 @@ draft: false
 ## Studies referencing this chapter
 
 - [Idolatry](../../sin/idolatry.md) — 17:5-8
+- [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 17:9
 - [The Woman at the Well](../../jesus/woman-at-well.md) — 17:13
 <!-- commentary-index:auto-end -->

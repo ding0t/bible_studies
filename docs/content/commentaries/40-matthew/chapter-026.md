@@ -16,6 +16,7 @@ draft: false
 - [Judas Iscariot](../../biblical-figures/judas-iscariot.md) — 26:14-16 (primary passage)
 - [Ancient Texts and Manuscripts](../../scripture/ancient-texts-manuscripts.md) — 26:3
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 26:61
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 26:38-39
 - [How God Answers Prayer](../../christian-life/how-god-answers-prayer.md) — 26:39
 - [Immediately After: Daniel's Seventieth Week and the Olivet Discourse](../../last-things/immediately-after.md) — 26:74
 - [Israel's Regathering and Refining](../../israel-and-church/israels-regathering-and-refining.md) — 26:31

@@ -17,6 +17,7 @@ draft: false
 - [A New Heaven and a New Earth](../../last-things/new-heaven-and-new-earth.md) — 3:21
 - [Adopted](../../salvation/adopted.md) — 3:7
 - [Biblical Numerology](../../scripture/numerology.md) — 3:20
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 3:18
 - [Genealogy and Times: From Creation to Christ](../../chronology/genealogy-times.md) — 3:20
 - [Jesus and Women](../../jesus/jesus-and-women.md) — 3:7
 - [Jesus, Priest in the Order of Melchizedek](../../jesus/melchizedek-priesthood.md) — 3:18

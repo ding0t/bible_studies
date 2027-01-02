@@ -16,6 +16,7 @@ draft: false
 - [Sin and Sorcery](../../sin/sorcery.md) — 3:5
 - [The Angel of the LORD: God the Son Before Bethlehem](../../jesus/the-angel-of-the-lord.md) — 3:1
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 3:16-18
+- [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 3:1-3
 - [The Wife of the Lamb](../../israel-and-church/wife-of-the-lamb.md) — 3:17
 - [Those Who Sigh and Groan: A Heart After God's Own](../../christian-life/those-who-sigh-and-groan.md) — 3:16-18
 - [What Literary Criticism Declares: Many Writers, One Story](../../scripture/what-literary-criticism-declares.md) — 3:1

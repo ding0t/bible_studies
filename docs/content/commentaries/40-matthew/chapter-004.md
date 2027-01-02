@@ -17,6 +17,7 @@ draft: false
 - [Bread of Life: The Feeding of the 5,000 and the 4,000](../../jesus/bread-of-life-feeding-the-multitudes.md) — 4:1-4
 - [Fasting](../../christian-life/fasting.md) — 4:1-4
 - [Forgive Us Our Debts](../../christian-life/forgiveness.md) — 4:20
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 4:2
 - [How to Read the Bible](../../scripture/how-to-read-the-bible.md) — 4:1-11
 - [Immediately After: Daniel's Seventieth Week and the Olivet Discourse](../../last-things/immediately-after.md) — 4:20
 - [Is Christ Divided?](../../christian-life/is-christ-divided.md) — 4:21

@@ -15,6 +15,7 @@ draft: false
 - [Ancient Texts and Manuscripts](../../scripture/ancient-texts-manuscripts.md) — 53:1-12
 - [Bible Prophecy Essentials](../../last-things/prophecy-essentials.md) — 53:5
 - [Foretold Long Ago: Why Fulfilled Prophecy Proves Jesus Is the Christ](../../jesus/foretold-long-ago.md) — 53:5
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 53:5-12
 - [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 53:7-8
 - [Justified](../../salvation/justified.md) — 53:11
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 53:11-12

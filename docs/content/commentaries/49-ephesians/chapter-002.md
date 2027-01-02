@@ -28,6 +28,7 @@ draft: false
 - [Simon the Zealot](../../biblical-figures/simon-the-zealot.md) — 2:14
 - [Take Up Your Cross](../../christian-life/take-up-your-cross.md) — 2:8-9
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 2:8-10
+- [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 2:1-5
 - [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 2:14-18
 - [The New Jerusalem](../../last-things/new-jerusalem.md) — 2:20
 - [The Restrainer](../../last-things/the-restrainer.md) — 2:21-22

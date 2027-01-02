@@ -17,6 +17,7 @@ draft: false
 - [Bible Prophecy Essentials](../../last-things/prophecy-essentials.md) — 22:37
 - [Christians and Deliverance Ministry](../../spiritual-beings/deliverance/christians-and-deliverance.md) — 22:31
 - [Ezekiel's Temple: The Glory Comes Back to Stay](../../last-things/ezekiels-temple.md) — 22:15-16
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 22:42
 - [In Humility](../../christian-life/humility.md) — 22:24-27
 - [Jesus and Women](../../jesus/jesus-and-women.md) — 22:25-27
 - [Passover: When I See the Blood](../../feasts/passover.md) — 22:15

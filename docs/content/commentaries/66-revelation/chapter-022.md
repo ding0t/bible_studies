@@ -25,6 +25,7 @@ draft: false
 - [The Harlot and the Bride](../../last-things/the-harlot-and-the-bride.md) — 22:4
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 22:12-14
 - [The King's Invitation: The Wedding Feast of Matthew 22](../../salvation/the-kings-invitation.md) — 22:17
+- [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 22:1-3
 - [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 22:3-4
 - [The Lampstand](../../jesus/the-heavenly-pattern/lampstand.md) — 22:5
 - [The Names of Jesus](../../jesus/names-of-jesus.md) — 22:16

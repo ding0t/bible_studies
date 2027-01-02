@@ -14,6 +14,7 @@ draft: false
 
 - [Adopted](../../salvation/adopted.md) — 3:13
 - [Faith](../../salvation/faith.md) — 3:11
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 3:13
 - [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 3:16
 - [Israel and the Church](../../israel-and-church/israel-and-the-church.md) — 3:29
 - [Jesus and Women](../../jesus/jesus-and-women.md) — 3:28

@@ -16,4 +16,5 @@ draft: false
 - [Idolatry](../../sin/idolatry.md) — 3:14-16
 - [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 3:2
 - [The Fig Tree and This Generation](../../last-things/fig-tree-and-this-generation.md) — 3:12
+- [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 3:9
 <!-- commentary-index:auto-end -->

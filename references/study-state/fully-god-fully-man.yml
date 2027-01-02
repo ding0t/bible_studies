@@ -1,0 +1,151 @@
+slug: "fully-god-fully-man"
+title: "Fully God, Fully Man"
+status: published # 2027-01-02, both studies together
+target_path: "docs/content/jesus/fully-god-fully-man.md"
+
+primary_passage: "Romans 5:12-21; Philippians 2:5-11; Luke 1:26-38"
+supporting_passages: ["John 1:1-18", "Hebrews 2:5-18", "Hebrews 4:14-5:10", "Hebrews 7:26-28", "Romans 8:1-4", "1 Corinthians 15:20-49", "Colossians 1:15-20", "Colossians 2:8-10", "Galatians 4:4-5", "Matthew 1:16-25", "Luke 3:38-4:13", "Job 14:1-4", "Job 25:4", "2 Corinthians 5:21", "1 John 3:5", "James 1:13-15"]
+genre: [epistle, gospel, topical]
+
+author_brief: "2027-01-02. Develop a study on how Christ was fully man and fully God, and sinless. The sin nature was not there by nature of birth: because of the virgin birth, or another reason, and do we know? We do know that He was in very nature God. Research the words. Link back to how in Adam all sinned, yet in the one man Christ we can be made righteous. Follows on from sin/the-knowledge-of-good-and-evil.md ('The Man without it'). Give an explicit verdict on the virgin-birth question."
+
+sibling_studies:
+  - {slug: "sin/the-knowledge-of-good-and-evil.md", role: cited, use: build-on, note: "DRAFT. 'The Man without it' gives this subject four paragraphs. Publish it first or together; until then no link (Check 24)."}
+  - {slug: "sin/why-we-need-saving.md", role: cited, use: build-on, note: "'Because all sinned: the open question' gives both readings of Romans 5:12 and takes the second, all sinned in Adam. Follow it; do not re-argue."}
+  - {slug: "salvation/justified.md", role: cited, use: link, note: "'Appointed righteous' settles kathistemi in Romans 5:19 as a standing. 'The great exchange' covers 2 Corinthians 5:21."}
+  - {slug: "christian-life/humility.md", role: primary, use: link, note: "Philippians 2:1-11 in full; 'What emptied himself means'. Here: morphe and hyparchon only, then link."}
+  - {slug: "jesus/the-day-no-one-knows.md", role: cited, use: link, note: "'One Person, fully God and fully man' covers what Jesus did not know, and Chalcedon."}
+  - {slug: "last-things/we-shall-all-be-changed.md", role: cited, use: link, note: "'Two Adams' and its plate cover 1 Corinthians 15:45-49. A plate here must show Romans 5 and not repeat it."}
+  - {slug: "jesus/melchizedek-priesthood.md", role: cited, use: link, note: "Hebrews 7; Levi in the loins of Abraham (Hebrews 7:9-10); 'once for all'."}
+  - {slug: "jesus/kinsman-redeemer.md", role: cited, use: link, note: "Hebrews 2:11-17: He had to be our kinsman to redeem."}
+  - {slug: "christian-life/test-the-spirits.md", role: cited, use: link, note: "'The heresy John faced': Cerinthus and 1 John 4:2."}
+  - {slug: "jesus/as-the-snake-was-lifted.md", role: cited, use: link, note: "Romans 8:3, likeness of sinful flesh."}
+  - {slug: "christian-life/partakers-of-the-divine-nature.md", role: cited, use: link, note: "2 Peter 1:4: what we share in because of Him."}
+
+thesis: "The eternal Son of God took our whole human nature, without sin, by the Holy Spirit's work in the virgin Mary, and where Adam's disobedience made the many sinners, the obedience of this one Man makes righteous all who receive Him (Romans 5:17-19)."
+outline:
+  - {section: "Key Takeaways", says: "Adam a pattern of the One to come (Romans 5:14); Isaiah 7:14. Think, Attitude, Do. Prayer."}
+  - {section: "In very nature God", says: "He was God before He was man and stayed God: morphe with hyparchon (Philippians 2:6), 'was' beside 'became' (John 1:1, 14), all the fullness of Deity in a body (Colossians 2:9), the exact stamp of God's being (Hebrews 1:3)."}
+  - {section: "Made like His brothers in every way", says: "He was truly man, and had to be: the same flesh and blood (Hebrews 2:14, 17), 'truly a servant' by the same word morphe (Philippians 2:7), born, growing, hungry, dying. He saves as one of us."}
+  - {section: "Yet without sin", says: "The witnesses: He knew no sin, committed no sin, and in Him is no sin (2 Corinthians 5:21; 1 Peter 2:22; 1 John 3:5). 'Likeness of sinful flesh' (Romans 8:3). The temptation was real and came from outside Him: James 1:14 beside John 14:30. Then: could He have sinned?"}
+  - {section: "Why He had no sin nature", says: "The author's question. What Scripture states, what it leaves unsaid, and the verdict on the virgin birth."}
+  - {section: "One man, and one Man", says: "Romans 5:12-21. Adam's not-listening (parakoe) and Christ's listening (hypakoe). In Adam the many were made sinners; in Christ those who receive the gift are made righteous."}
+  - {section: "He bore our sins, and was made sin", says: "The sacrifice instructions beside Jesus; nasa, to carry (its penalty, and away); 2 Corinthians 5:21 as sin counted to Him, with the sin offering, most holy and given to bear iniquity (Leviticus 10:17)."}
+  - {section: "What He took, He makes new", says: "Landing: you are in Adam by birth, and you come to be in Christ by receiving Him (John 1:12-13; Romans 5:17). He can sympathise, and He can save."}
+  - {section: "Discussion questions; References", says: ""}
+word_budget: 4800
+word_budget_reason: "Two natures, the sinlessness question and Romans 5 each need their own section; siblings carry Philippians 2, Romans 5:12 and 1 Corinthians 15 in depth. Raised from 4,500 on 2027-01-02: the author asked for a section on the sacrifices, 'bore our sins' and 'made sin'."
+
+stages:
+  scoping: {done: true, notes: "Section jesus/. No study has the two natures or the virgin birth as its subject."}
+  exegesis:
+    historical_context:
+      done: true
+      notes: "Philippians 2:5-11 is given as a pattern for how believers treat each other. Hebrews 2 is written to people tempted to draw back. Galatians 4:4 argues about the law and adoption. None is a treatise on the two natures; each states them on the way to something else."
+    literary_context:
+      done: true
+      notes: "Luke 1:35 answers Mary's question, How can this be? Luke then ends the genealogy at 'the son of Adam, the son of God' (3:38) and goes straight to the temptation (4:1): Adam's line, then Adam's test. Matthew 1 repeats 'fathered' down to Joseph, then changes: 'of whom [feminine] was born Jesus' (1:16)."
+    content_word_studies:
+      done: true
+      notes: "All through bible_word_study, 2027-01-02."
+      terms:
+        - {word: "μορφή", language: greek, transliteration: "morphē", strongs_id: "G3444", gloss: "form, nature", range_of_meanings: ["nature or character", "visual form (Mark 16:12)"], notes: "3 uses. Philippians 2:6 form of God, 2:7 form of a servant. The same word both times: as truly God, as truly a servant. In general Greek it is mostly visible form, so the word alone does not prove deity; 'equality with God' beside it does. NIV: 'being in very nature God'. No open translation says 'nature'."}
+        - {word: "ὑπάρχω", language: greek, transliteration: "hyparchō", strongs_id: "G5225", gloss: "to be, exist", range_of_meanings: [], notes: "Present participle in 2:6, 'existing', against the aorists 'emptied', 'taking', 'being made'. Abbott-Smith: continuance of an antecedent state. Louw-Nida: simply 'to be' in most places. Rest the point on the tense contrast and John 1:1, 14, not on the verb's history."}
+        - {word: "θεότης", language: greek, transliteration: "theotēs", strongs_id: "G2320", gloss: "deity", range_of_meanings: [], notes: "Once in the NT, Colossians 2:9: the state of being God. With pan to pleroma, 'all the fullness': the source of the word 'fully'."}
+        - {word: "χαρακτήρ", language: greek, transliteration: "charaktēr", strongs_id: "G5481", gloss: "stamp, exact imprint", range_of_meanings: [], notes: "Once in the NT, Hebrews 1:3. From engraving: the impress of a seal or coin. Of God's hypostasis, His real being."}
+        - {word: "ὁμοίωμα", language: greek, transliteration: "homoiōma", strongs_id: "G3667", gloss: "likeness", range_of_meanings: [], notes: "6 uses. Philippians 2:7 'in human likeness' of a true man, so 'likeness' in Romans 8:3 does not make the flesh unreal. 'Of sinful flesh' is what He was like and did not share."}
+        - {word: "μετέχω / κοινωνέω", language: greek, transliteration: "metechō / koinōneō", strongs_id: "G3348 / G2841", gloss: "share in", range_of_meanings: [], notes: "Hebrews 2:14: the children have shared (perfect) in blood and flesh; He took part (aorist) in the same things. A point in time: He was before He shared."}
+        - {word: "ἐπισκιάζω", language: greek, transliteration: "episkiazō", strongs_id: "G1982", gloss: "overshadow", range_of_meanings: [], notes: "5 NT uses; three are the cloud at the transfiguration. LXX Exodus 40:35 of the cloud on the tabernacle when glory filled it. John 1:14 'made His dwelling', tented. Luke does not quote Exodus: mark as an echo."}
+        - {word: "παρακοή / ὑπακοή", language: greek, transliteration: "parakoē / hypakoē", strongs_id: "G3876 / G5218", gloss: "disobedience / obedience", range_of_meanings: ["refusing to listen (NT); hearing amiss (older Greek)", "listening and obeying"], notes: "Romans 5:19. Both are built on akouo, hear. Genesis 3:17 LXX: 'because you listened (ekousas) to the voice of your wife'. Philippians 2:8 hypekoos, 'obedient to death'. Joining Genesis 3:17 to Romans 5:19 by this word is the study's observation."}
+        - {word: "ἀμίαντος", language: greek, transliteration: "amiantos", strongs_id: "G283", gloss: "undefiled", range_of_meanings: [], notes: "Hebrews 7:26 of Jesus; 1 Peter 1:4 of our inheritance. Answers the stain of the earlier study."}
+  hermeneutics:
+    cultural_vs_transcultural: {done: true, notes: "Doctrine about the person of Christ; no cultural layer to remove."}
+    theological_principle:
+      done: true
+      notes: |
+        WHY HE HAD NO SIN NATURE. Verdict: that He had none is stated plainly. The reason Scripture gives is
+        who He is and the Holy Spirit's work in His conception. That the absence of a human father is what
+        kept sin out is an inference, and no verse states it.
+        STATED: (1) Luke 1:35, the Spirit will come, the power will overshadow, 'therefore' (dio kai) the one
+        born is holy, the Son of God. True in either punctuation (BSB 'the Holy One to be born will be called
+        the Son of God'; ESV 'the child to be born will be called holy, the Son of God'). (2) The person born
+        is the eternal Son, from heaven (John 1:14; 1 Corinthians 15:47). (3) Human nature as God made it was
+        very good (Genesis 1:31), so a man without sin is wholly a man.
+        FOR the no-father reading: Paul names the one man though Eve ate first (Romans 5:12; 1 Timothy 2:14);
+        Matthew breaks the chain of fathers at Joseph (1:16); Hebrews 7:10 speaks of Levi in Abraham's loins.
+        So the virgin birth may well mark Him out as not one of the many under Adam's headship.
+        AGAINST making it the cause: Job asks who can bring clean from unclean of man 'born of woman' (14:1-4),
+        and Eliphaz and Bildad say the same (15:14; 25:4; weigh that God rebukes the friends, 42:7); David names
+        his mother (Psalm 51:5); Mary calls God her Savior (Luke 1:47); Jesus was 'born of a woman' (Galatians
+        4:4) and Luke traces Him to Adam (3:38). A human mother alone would pass on what we are.
+        So the virgin birth is the sign (Isaiah 7:14) and the way God did it; the Spirit's holy work is the
+        stated ground. Romans 5 then sets Him beside Adam as a second head, 'the one man'.
+    could_he_have_sinned:
+      done: true
+      notes: |
+        AUTHOR, 2027-01-02: "i belive jesus could have sinned. that is the point - but look into what scripture says".
+        No verse states that He could or that He could not. FOR a real choice: made like His brothers in every way
+        and tempted in every way as we are (Hebrews 2:17; 4:15); Adam had no sin in him and could fall; "not My
+        will, but Yours" (Luke 22:42); He learned obedience (Hebrews 5:8); as man He was tempted, slept and died,
+        none of which is true of God as God (James 1:13; Psalm 121:4; 1 Timothy 6:16), so James 1:13 alone does not
+        settle it. AGAINST: peirazo is also used of Israel testing God, who cannot fail (Hebrews 3:9); a person sins
+        and this Person is the Son (John 5:19; 2 Timothy 2:13); the outcome was promised (Isaiah 42:4; 1 Peter 1:20).
+        The draft gives both, says no verse states it, and takes the author's reading: as a man He could have said
+        no; the outcome was never in doubt because of who He is. Weighed and left out: Matthew 26:53 (the Father
+        would have granted the angels, so asking is not shown to be sin). Irenaeus 3.19.3 says He was capable of
+        being tempted, and does not say capable of sinning.
+    application_draft: {done: true, notes: "Hebrews 2:18 and 4:16; the Do prays Luke 22:42 over a named temptation."}
+  cross_reference:
+    done: true
+    cross_refs:
+      - {ref: "Isaiah 7:14", relation: "fulfilled, Matthew 1:22-23"}
+      - {ref: "Genesis 3:15", relation: "the woman's seed; the NT does not cite it of the virgin birth, so an echo at most"}
+      - {ref: "Exodus 40:35", relation: "episkiazo in the Septuagint; echo"}
+      - {ref: "Genesis 2:7", relation: "1 Corinthians 15:45 quotes it"}
+      - {ref: "Isaiah 53:9", relation: "quoted in 1 Peter 2:22"}
+    translations_compared: ["BSB", "WEB", "ESV", "NIV"]
+    divergences_noted: "Romans 8:3: BSB 'likeness of sinful man' hides 'flesh'; quote WEB. John 14:30: BSB 'no claim on Me', WEB 'nothing in me', which keeps the Greek. Philippians 2:6: NIV alone has 'very nature'."
+  drafting: {done: true, file: "docs/content/jesus/fully-god-fully-man.md", notes: "With the plate one-man-and-one-man.svg (utils/build_jesus_graphics.py)."}
+  review:
+    done: true
+    validated: true
+    notes: |
+      2027-01-02: review and read passes run by two subagents; findings checked against source and applied, with the
+      sections reordered. Corrected: 2 Timothy 2:13 is said of Christ; "born of woman" means human (Matthew 11:11)
+      and says nothing about which parent; Luke's genealogy runs through Joseph (Luke 3:23), so it is no evidence
+      against the no-father view; Genesis 5:3, Hebrews 7:9-10 and Irenaeus 5.1.3 added for that view; parakoe glossed
+      by its NT sense; Cerinthus told apart from those who said Jesus only seemed to suffer.
+      The author approved the wording of "A real choice, and an outcome never in doubt" on 2027-01-02, and asked for
+      "He bore our sins, and was made sin" with the parallels from the sacrifice laws. That section was
+      reviewed by a subagent the same day and corrected: Leviticus 6:25 replaced by 10:17; the sin-offering background
+      of 2 Corinthians 5:21 is "may be"; the goat and blood rows of the table are marked as our pairings.
+      The author then asked whether the page answers how Jesus did not inherit Adam's sin nature; the answer is now
+      gathered in one place, under "What we know, and what God has not told us", and the author approved its wording.
+
+evidence:
+  - {id: theotes-once, what: "theotes, Deity, comes once in the NT: Colossians 2:9", tool: bible_concordance, args: {strongs: G2320, work_id: macula-greek-sblgnt}, expect_count: 1, checked: 2027-01-02}
+  - {id: morphe-three, what: "morphe comes three times in the NT", tool: bible_concordance, args: {strongs: G3444, work_id: macula-greek-sblgnt}, expect_count: 3, checked: 2027-01-02}
+  - {id: parakoe-three, what: "parakoe comes three times in the NT", tool: bible_concordance, args: {strongs: G3876, work_id: macula-greek-sblgnt}, expect_count: 3, checked: 2027-01-02}
+  - {id: exod40-lxx, what: "the cloud overshadowed the tabernacle: episkiazo", tool: bible_passage, args: {reference: "Exod 40:35", translation: ebible-grcbrent}, expect_contains: "ἐπεσκίαζεν", checked: 2027-01-02}
+  - {id: gen3-17-lxx, what: "Adam listened to the voice of his wife: ekousas", tool: bible_passage, args: {reference: "Gen 3:17", translation: ebible-grcbrent}, expect_contains: "ἤκουσας", checked: 2027-01-02}
+  - {id: job25-woman, what: "How can one born of woman be pure?", tool: bible_passage, args: {reference: "Job 25:4", translation: BSB}, expect_contains: "born of woman be pure", checked: 2027-01-02}
+  - {id: gal4-woman, what: "born of a woman", tool: bible_passage, args: {reference: "Gal 4:4", translation: BSB}, expect_contains: "born of a woman", checked: 2027-01-02}
+
+  - {id: heb3-tested-god, what: "Israel tested God: peirazo", tool: bible_passage, args: {reference: "Heb 3:9", translation: sblgnt}, expect_contains: "ἐπείρασαν", checked: 2027-01-02}
+  - {id: charakter-once, what: "charakter comes once in the NT: Hebrews 1:3", tool: bible_concordance, args: {strongs: G5481, work_id: macula-greek-sblgnt}, expect_count: 1, checked: 2027-01-02}
+  - {id: exod35-women, what: "the women spun the goat hair", tool: bible_passage, args: {reference: "Exod 35:26", translation: BSB}, expect_contains: "spun the goat hair", checked: 2027-01-02}
+  - {id: exod29-glory, what: "the place consecrated by God's glory", tool: bible_passage, args: {reference: "Exod 29:43", translation: BSB}, expect_contains: "consecrated by My glory", checked: 2027-01-02}
+  - {id: lev10-most-holy-bears, what: "the sin offering is most holy and given to bear iniquity", tool: bible_passage, args: {reference: "Lev 10:17", translation: WEB}, expect_contains: "to bear the iniquity of the congregation", checked: 2027-01-02}
+  - {id: lev4-24-lxx, what: "the Greek OT says of the sin offering, it is sin", tool: bible_passage, args: {reference: "Lev 4:24", translation: ebible-grcbrent}, expect_contains: "ἁμαρτία ἐστί", checked: 2027-01-02}
+  - {id: amos5-lean, what: "samak with hand: rests his hand against the wall", tool: bible_passage, args: {reference: "Amos 5:19", translation: BSB}, expect_contains: "rests his hand against the wall", checked: 2027-01-02}
+  - {id: num18-bear-die, what: "nasa with sin, and death: bear sin, and die", tool: bible_passage, args: {reference: "Num 18:22", translation: WEB}, expect_contains: "lest they bear sin, and die", checked: 2027-01-02}
+
+open_questions:
+  - "Back-links added at publish, 2027-01-02, from eleven siblings."
+  - "Left out: the sinlessness of Mary. Scripture is silent on it; Luke 1:47 is enough here."
+resources_consulted:
+  - {type: lexicon, title: "Louw-Nida; Abbott-Smith; LSJ", author: "", note: "through bible_word_study"}
+  - {type: other, title: "To the Ephesians 7.2; To the Smyrnaeans 1-2", author: "Ignatius of Antioch, about 107-117 (trans. Lake)", note: "'both of Mary and of God'; 'truly born of a Virgin'; against those who said He only seemed to suffer"}
+  - {type: other, title: "Dialogue with Trypho 23; 100", author: "Justin Martyr, about 155-165", note: "'born without sin, of a virgin'. Gives both facts and does not say one caused the other."}
+  - {type: other, title: "Against Heresies 3.18.7; 3.19.3; 3.21.10; 3.22.1; 5.1.3", author: "Irenaeus, about 180", note: "Adam formed by God from untilled 'virgin soil', Christ formed by God from a virgin, from Mary so that it is the same humanity that is saved. 5.1.3: 'by the former generation we inherited death, so by this new generation we might inherit life'. His reading, not Scripture's statement."}
+last_updated: "2027-01-02"

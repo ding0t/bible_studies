@@ -1,0 +1,96 @@
+slug: "the-knowledge-of-good-and-evil"
+title: "The Knowledge of Good and Evil"
+status: published # 2027-01-02, both studies together
+target_path: "docs/content/sin/the-knowledge-of-good-and-evil.md"
+
+primary_passage: "Genesis 2:15-3:24"
+supporting_passages: ["Genesis 1:31", "Genesis 4:7", "Genesis 5:1-3", "Genesis 6:5", "Genesis 8:21", "Genesis 9:6", "Romans 5:12-19", "Romans 6:6", "Romans 7:14-25", "Romans 8:1-14", "Galatians 5:16-25", "Ephesians 2:1-5", "Ephesians 4:22-24", "Colossians 2:11-13", "Colossians 3:9-10", "John 3:6", "Hebrews 4:15", "Romans 16:19-20"]
+
+author_brief: "2027-01-01. The author had heard that the Hebrew word in 'knowledge of good and evil' means the sin nature becoming part of our nature, and asked whether the context holds that up: more than knowing, a change in and corruption of our nature as God made us. Then: develop the study, and discuss the sin nature as in the NT too. Give an explicit verdict on the claim."
+author_brief_2: "2027-01-01, with approval to draft and of the four-state graphic. Draw out the concept of nature, grounded in Scripture: what analogies does it use, what does the language picture, as the dictionary does. The author's picture: a corruption like yeast, a tainting that cannot be removed or put aside and becomes part of us; separate from the corruption of blood with the Nephilim; and through God's grace He redeems, restores, renews and washes us clean. Link the many existing studies. The statement of faith stays as it is (the author's answer)."
+
+sibling_studies:
+  - {slug: "sin/why-we-need-saving.md", role: cited, use: build-on, note: "Covers the lie, the tree's tov/nechmad, hiding and blaming, Genesis 4:7, the words for sin, Romans 5:12 (two readings) and Ephesians 2:3 in one paragraph. Does not explain 'knowledge of good and evil' or sarx. Link, do not re-argue. Back-link from Hiding and blaming and Through one man at publish (Check 24)."}
+  - {slug: "salvation/made-holy.md", role: cited, use: link, note: "Works Romans 6:1-14, Colossians 3, Galatians 5:16-25 and both readings of the 'I' in Romans 7. Send the how-to-fight there. Back-link at publish."}
+  - {slug: "last-things/day-is-a-thousand-years.md", role: primary, use: link, note: "Genesis 2:17 'in the day' and Jubilees; one clause here."}
+  - {slug: "last-things/they-were-given-white-robes.md", role: cited, use: link, note: "Genesis 3:7, 21 clothing."}
+  - {slug: "christian-life/partakers-of-the-divine-nature.md", role: cited, use: link, note: "2 Peter 1:4, physis of God shared; the other end of 'nature'."}
+  - {slug: "sin/pride.md", role: cited, use: link, note: "'like God', Genesis 3:5."}
+  - {slug: "salvation/the-potter-and-the-clay.md", role: cited, use: none, note: "DRAFT, with uncommitted author edits. Treats yatsar in Genesis 2:7. Do not link while it is a draft (Check 24)."}
+genre: [ot-narrative, epistle, topical]
+
+thesis: "God made us very good, and when Adam took the knowledge of good and evil by disobeying, sin ran through the nature every one of us is born with; no washing of ours can lift it out, so God washes you by the blood of His Son Jesus, creates a clean heart in you, and will finish the work in a new body."
+outline:
+  - {section: "God made us very good", says: "Human nature as God made it had no sin in it; the temptation came from outside."}
+  - {section: "What the words mean", says: "da'at is knowing, often by experience. Children lack it, Solomon asks for the like, God has it, so the phrase cannot mean a sin nature. The disobedience did the harm."}
+  - {section: "What the disobedience changed", says: "Nakedness known, fear, blame, death, barred from the tree of life in mercy; then every inclination evil, before the flood and after."}
+  - {section: "What a nature is", says: "yetser, what the heart forms; physis, what you are by birth and root; Adam's likeness passed on, God's image kept."}
+  - {section: "Scripture's pictures of the corruption", says: "Ruined cloth and pot (shachat), leaven through the dough, stain no soap lifts, bad tree, heart beyond cure; each paired with what God does."}
+  - {section: "The sin nature: the New Testament calls it the flesh", says: "sarx, and why the body is not the enemy."}
+  - {section: "A different matter from the Nephilim", says: "Different beginning, different reach, survives the flood, stated outright where the bloodline view is an inference."}
+  - {section: "Jesus, the Man without sin", says: "Jesus took our flesh without our sin, so sin is no part of being human."}
+  - {section: "How God makes you clean", says: "Guilt forgiven and corruption cleansed: the launderer's soap, a created heart, old self off while the flesh fights, the body redeemed."}
+word_budget: 5000
+word_budget_reason: "The author's second brief (2027-01-01) added Scripture's pictures of nature and corruption, the Nephilim distinction and the cleansing, and asked for many sibling links. They are the centre of the study, so the budget rose instead of forking them."
+
+stages:
+  scoping: {done: true, notes: "Backlog searched: no entry. sin/ section. No sibling treats the phrase or sarx. Author's question is the brief."}
+  exegesis:
+    historical_context: {done: true, notes: "Kept to what the argument needs: 1 Corinthians 5 (tolerated sin at Corinth), Jeremiah to Judah, Malachi 3 to the priests, Ezekiel 36 to Israel, each said in the text."}
+    literary_context: {done: true, notes: "Masoretic paragraph runs Genesis 2:4-3:15 (setumah), section 2:4-3:21 (petuchah): command, disobedience and sentence are one unit. 2:25 'not ashamed' and 3:7 'knew that they were naked' frame the eating. The toledot of chapter 5 then contrasts God's likeness (5:1) with Adam's (5:3)."}
+    content_word_studies:
+      done: true
+      notes: ""
+      terms:
+        - {word: "דַּעַת", language: hebrew, transliteration: "da'at", strongs_id: "H1847", gloss: "knowledge", range_of_meanings: ["knowing", "skill", "acknowledging God", "discernment, wisdom"], notes: "93 uses in bible_word_study; counts by source differ: macula 89, morphhb 93. Name the source with any count. BDB 1d lists Genesis 2:9, 17 'the knowing good and evil', verbal force. No lexicon consulted gives 'sin nature'."}
+        - {word: "יָדַע", language: hebrew, transliteration: "yada'", strongs_id: "H3045", gloss: "know", range_of_meanings: [], notes: "946 in macula-hebrew-wlc. Genesis 3:5 (God knows; knowing), 3:7 (knew that they were naked), 3:22, 4:1 (Adam knew Eve). Experience is in the range; the count forbids resting the case on the word."}
+        - {word: "יֵצֶר", language: hebrew, transliteration: "yetser", strongs_id: "H3336", gloss: "inclination, what is formed", range_of_meanings: ["thing formed by a potter", "human frame", "inclination"], notes: "10 uses. Genesis 6:5; 8:21; also good or neutral (1 Chronicles 29:18; Isaiah 26:3), so the word is not itself 'evil inclination'. Same root as yatsar 'formed', Genesis 2:7. BDB: later Hebrew uses it of the good and bad impulse."}
+        - {word: "σάρξ", language: greek, transliteration: "sarx", strongs_id: "G4561", gloss: "flesh", range_of_meanings: ["meat", "body", "people", "human descent", "human nature set against God"], notes: "147 in SBLGNT, 91 in Paul, 26 in Romans. Louw-Nida 26.7 warns that a 'lower nature / higher nature' split is Greek and not Semitic. Neutral at John 1:14; good at Ezekiel 36:26 LXX/Hebrew basar 'heart of flesh'."}
+        - {word: "φύσις", language: greek, transliteration: "physis", strongs_id: "G5449", gloss: "nature", range_of_meanings: [], notes: "14 uses. Ephesians 2:3 physei; compare Galatians 2:15 'Jews by birth' (physei), which supports 'by birth'. 2 Peter 1:4 divine nature."}
+        - {word: "παλαιὸς ἄνθρωπος", language: greek, transliteration: "palaios anthropos", strongs_id: "G3820 + G444", gloss: "old self, old man", range_of_meanings: [], notes: "3 uses: Romans 6:6, Ephesians 4:22, Colossians 3:9. Ephesians 4:22 'being corrupted' is phtheiro G5351, the verb of 2 Corinthians 11:3, Eve and the serpent."}
+  hermeneutics:
+    cultural_vs_transcultural: {done: true, notes: "Adam's command was his alone; the corruption and its remedy are stated of all (Romans 5:12-19)."}
+    theological_principle: {done: true, notes: "See thesis. Statement of faith says every person is 'born under sin's condemnation'; it does not mention an inherited corruption. No conflict. Whether to add a line is the author's call."}
+    application_draft: {done: true, notes: "Think 1 John 1:9; Attitude Psalm 51:10; Do: pray Psalm 51:1-12, then 1 John 1:9 as the answer."}
+  cross_reference:
+    done: true
+    cross_refs:
+      - {ref: "Genesis 1:4, 10, 12, 18, 21, 25 / 3:6", relation: "ra'ah + ki tov: God six times, then the woman; next in Genesis 40:16 and 49:15 (bible_search morphhb-wlc 'ki tov'). 1:31 is hinneh tov me'od."}
+      - {ref: "Jeremiah 4:22", relation: "'They are skillful in doing evil, but they don't know how to do good' (WEB): yada' with good and evil, the corrupted form of the knowledge"}
+      - {ref: "Hebrews 5:14", relation: "The mature trained to distinguish good from evil: the knowledge as a good thing"}
+      - {ref: "Romans 16:19-20", relation: "Wise about good, innocent about evil, then Satan crushed underfoot: Genesis 3:15 language"}
+    translations_compared: ["BSB", "WEB", "ASV", "NIV", "NLT", "ESV"]
+    divergences_noted: "Romans 8:3: BSB has 'sinful man' for sarkos hamartias; quote WEB or ASV ('sinful flesh'). Romans 8:8-9: BSB 'controlled by the flesh' for en sarki; WEB 'in the flesh'. 'Sinful nature' for sarx: BSB twice (Colossians 2:11, 13), NIV in the local text twice (Romans 7:18, 25), NLT (Life Application text) in 24 verses, some of which render other words (1 Corinthians 3:3 sarkikos; Ephesians 4:22 and Colossians 3:9 palaios anthropos). bible_variants: no scroll divergence at Genesis 2:17; 3:22; 6:5; 8:21."
+  drafting: {done: true, file: "docs/content/sin/the-knowledge-of-good-and-evil.md"}
+  read: {done: true, notes: "2027-01-02, by a separate agent: six headings renamed, the Nephilim section moved after the flesh, no body sentence changed."}
+  review: {done: true, validated: true, notes: "2027-01-02, by a separate agent, 21 findings; main claims re-checked against the text before fixing. Chief corrections: Matthew 12:33 dropped as God's answer to the bad tree (it says 'make a tree good... or make a tree bad') for Isaiah 61:3; the claim that every picture shows God's remedy withdrawn (Jeremiah 13:10 and Matthew 7:19 do not); John 3:6 given to Jesus and read as human birth; Genesis 3:22 and the readings of 'knowing' stated; shachat also of God's judgment (Jeremiah 13:9; Genesis 6:13); first hearers added for Jeremiah 2:22, 17:9 and Psalm 51; Luke 1:35 added; plate 1 state 2 now Genesis 8:21. New wording has not had a second review."}
+
+prophecy_ledger: []
+evidence:
+  - {id: borit-twice, what: "borit, soap, comes twice: Jeremiah 2:22 and Malachi 3:2", tool: bible_concordance, args: {strongs: H1287, work_id: macula-hebrew-wlc}, expect_count: 2, checked: 2027-01-01}
+  - {id: katam-once, what: "the verb katam, be stained, comes once: Jeremiah 2:22", tool: bible_concordance, args: {strongs: H3799, work_id: macula-hebrew-wlc}, expect_count: 1, checked: 2027-01-01}
+  - {id: mal3-2-kabas, what: "Malachi 3:2 has borit with kabas, as Jeremiah 2:22 does", tool: bible_interlinear, args: {reference: "Mal 3:2"}, expect_contains: "H3526", checked: 2027-01-01}
+  - {id: jer2-22-kabas, what: "Jeremiah 2:22 has kabas", tool: bible_interlinear, args: {reference: "Jer 2:22"}, expect_contains: "H3526", checked: 2027-01-01}
+  - {id: jer13-7-shachat, what: "the loincloth is ruined: shachat", tool: bible_interlinear, args: {reference: "Jer 13:7"}, expect_contains: "H7843", checked: 2027-01-01}
+  - {id: jer18-4-shachat, what: "the pot is flawed: shachat", tool: bible_interlinear, args: {reference: "Jer 18:4"}, expect_contains: "H7843", checked: 2027-01-01}
+  - {id: gen6-11-lxx, what: "the Greek of Genesis 6:11 has phtheiro", tool: bible_passage, args: {reference: "Gen 6:11", translation: ebible-grcbrent}, expect_contains: "Ἐφθάρη", checked: 2027-01-01}
+  - {id: gen4-1-web, what: "The man knew Eve his wife", tool: bible_passage, args: {reference: "Gen 4:1", translation: WEB}, expect_contains: "The man knew Eve his wife", checked: 2027-01-01}
+open_questions:
+  - "Decided 2027-01-02: the pictures table stays. It reads at a glance and the page is inside its budget by the validator's count."
+  - "AUTHOR: the 'In one sentence' line runs to about 65 words. Shorten it?"
+  - "Back-links added at publish, 2027-01-02, from why-we-need-saving, made-holy, unleavened-bread, nephilim and partakers-of-the-divine-nature."
+  - "Enrichment to offer: they-were-given-white-robes ('As no one on earth could bleach them') has no mention of Malachi 3:2 and Jeremiah 2:22 sharing borit and kabas."
+  - "Left out as an overreach unless the author wants it as an illustration: Leviticus 13:47-58, mildew in cloth that washing (kabas) cannot remove. Scripture does not apply it to the heart."
+  - "Done 2027-01-01 at the author's ask: second plate, ruined-and-made-new (utils/build_sin_graphics.py). Each row names who the words were first said to. The table stays below it so its references open as pop-ups."
+  - "Fork candidate: Romans 5:12 imputation in full; already listed in why-we-need-saving.yml."
+  - "Early readers differ: 2 Esdras 3:21 has Adam 'bearing a wicked heart' before he transgressed, and 4:30 an evil seed sown 'from the beginning'. Genesis 1:31 says otherwise. Not used on the page."
+resources_consulted:
+  - {type: lexicon, title: "Brown-Driver-Briggs; UBS Dictionary of Biblical Hebrew", author: "", note: "da'at, yetser, through bible_word_study"}
+  - {type: lexicon, title: "Louw-Nida; Abbott-Smith; LSJ", author: "", note: "sarx, physis, palaios, through bible_word_study"}
+  - {type: other, title: "To Autolycus 2.25", author: "Theophilus of Antioch, about 180-185", note: "The tree was good; the disobedience had death in it."}
+  - {type: other, title: "Epistle to Diognetus 12.2", author: "Anonymous, about 130-200; chapters 11-12 look like another work", note: "'the tree of knowledge does not kill, but disobedience kills'"}
+  - {type: other, title: "Against Heresies 3.23.6; 4.39.1", author: "Irenaeus, about 180", note: "3.23.6: barred from the tree of life in pity, so that sin should not be immortal. 4.39.1: knowledge of good and evil as experience of obedience and disobedience."}
+  - {type: other, title: "2 Esdras 3:20-26; 4:30-31; 7:48 (KJV)", author: "", note: "Jewish background; raw-only scrollmapper source"}
+  - {type: commentary, title: "ESV Study Bible", author: "Crossway", note: "Genesis 2:17: lists four views and prefers moral experience; agrees with the reading reached here. Ephesians 2:3: born into a fallen state."}
+  - {type: commentary, title: "NKJV / NIV Cultural Backgrounds Study Bible, 'Flesh and Spirit'", author: "Zondervan", note: "Dead Sea Scrolls use flesh of moral weakness, without calling the body evil. Background only."}
+last_updated: "2027-01-02"

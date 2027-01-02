@@ -18,12 +18,14 @@ draft: false
 - [Behemoth and Leviathan: The Lord's Two Exhibits in Job 40-41](../../god/behemoth-and-leviathan.md) — 1:2
 - [Biblical Numerology](../../scripture/numerology.md) — 1:1
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 1:5
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 1:31
 - [Jesus and Women](../../jesus/jesus-and-women.md) — 1:27-28
 - [Reading the Original-Language Data](../../scripture/original-language-data.md) — 1:1
 - [Salt, Light and the Aroma of Christ](../../christian-life/salt-light-and-aroma.md) — 1:14
 - [Submission in Context](../../christian-life/submission-in-context.md) — 1:27-28
 - [The Appointed Times](../../feasts/feasts.md) — 1:14
 - [The Bright Morning Star: How Scripture Uses 'Star'](../../jesus/the-bright-morning-star.md) — 1:14-18
+- [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 1:31
 - [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 1:22-28
 - [The Names of God](../../god/names-of-god.md) — 1:1
 - [The Names of the Holy Spirit](../../holy-spirit/names-of-the-holy-spirit.md) — 1:2

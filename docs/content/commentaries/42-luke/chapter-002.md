@@ -15,6 +15,7 @@ draft: false
 - [Dating the Nativity: 3/2 BC](../../chronology/dating-the-nativity.md) — 2:1-2 (primary passage)
 - [Chronology Anchors: What Can Actually Be Dated, and How Tightly](../../chronology/chronology-anchors.md) — 2:1-7
 - [Fasting](../../christian-life/fasting.md) — 2:37
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 2:52
 - [Grace](../../salvation/grace.md) — 2:52
 - [Jesus and Women](../../jesus/jesus-and-women.md) — 2:36-38
 - [Known Before, Seen After: Which Prophecies of Christ Were Understood, and When](../../jesus/known-before-seen-after.md) — 2:25-26

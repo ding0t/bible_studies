@@ -7,7 +7,7 @@ draft: false
 primary_passage: "2 Peter 1:3-11"
 bible_references: ["2 Peter 1:1-11", "2 Peter 3:18", "1 Peter 1:8", "1 Peter 2:9", "1 Peter 4:11", "Galatians 3:5", "Galatians 5:16-25", "John 15:1-11", "Matthew 7:17-18", "Psalm 1:1-3", "1 John 5:3", "Matthew 11:28-30", "Matthew 23:4", "Philippians 2:12-13", "1 Corinthians 15:10", "Colossians 1:29", "Colossians 2:19", "2 Corinthians 9:10", "James 2:17-20", "Ephesians 2:8-10", "Nehemiah 8:10", "Romans 14:17", "Hebrews 12:2", "Matthew 25:21"]
 date_created: 2026-10-15
-date_modified: 2026-11-15
+date_modified: 2027-01-02
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -382,3 +382,5 @@ start, and He supplies the welcome richly at the end, so that you enter the joy 
 - [Saved as Through Fire](../salvation/saved-as-through-fire.md): the believer saved with loss.
 - [They Were Given White Robes](../last-things/they-were-given-white-robes.md): the fine linen of
   righteous deeds, granted.
+- [The Knowledge of Good and Evil](../sin/the-knowledge-of-good-and-evil.md): the nature we are born with, and what God makes new.
+- [Fully God, Fully Man](../jesus/fully-god-fully-man.md): the Son of God, who took our nature without its sin.

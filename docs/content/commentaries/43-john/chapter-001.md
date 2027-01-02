@@ -22,6 +22,7 @@ draft: false
 - [Dating the Nativity: 3/2 BC](../../chronology/dating-the-nativity.md) — 1:29
 - [Ezekiel's Temple: The Glory Comes Back to Stay](../../last-things/ezekiels-temple.md) — 1:14
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 1:29-34
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 1:1-14
 - [Grace](../../salvation/grace.md) — 1:14-18
 - [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 1:41
 - [How to Read the Bible](../../scripture/how-to-read-the-bible.md) — 1:18
@@ -42,6 +43,7 @@ draft: false
 - [The Appointed Times](../../feasts/feasts.md) — 1:14
 - [The Bride of Christ](../../israel-and-church/bride-of-christ.md) — 1:11
 - [The Fig Tree and This Generation](../../last-things/fig-tree-and-this-generation.md) — 1:48-50
+- [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 1:14
 - [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 1:14-18
 - [The Lord's Prayer: What Jesus Taught Us About How to Pray](../../christian-life/lords-prayer.md) — 1:12
 - [The Names of God](../../god/names-of-god.md) — 1:29

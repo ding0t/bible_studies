@@ -22,6 +22,7 @@ draft: false
 - [Be Prepared: A Reason for the Hope That Is in You](../../christian-life/be-prepared.md) — 8:31
 - [First Take the Log Out](../../christian-life/first-take-the-log-out.md) — 8:1
 - [Firstfruits: The Sheaf Waved on the Third Day](../../feasts/firstfruits.md) — 8:23
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 8:3
 - [Heaven and Earth Will Pass Away](../../last-things/heaven-and-earth-will-pass-away.md) — 8:18-25
 - [Jesus, Priest in the Order of Melchizedek](../../jesus/melchizedek-priesthood.md) — 8:34
 - [Justified](../../salvation/justified.md) — 8:1
@@ -34,6 +35,7 @@ draft: false
 - [The Donkey and Her Prophet: How God Turned a Hired Curse into a Star](../../biblical-figures/the-donkey-and-her-prophet.md) — 8:31-34
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 8:1
 - [The King's Invitation: The Wedding Feast of Matthew 22](../../salvation/the-kings-invitation.md) — 8:28-30
+- [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 8:1-9
 - [The Names of the Holy Spirit](../../holy-spirit/names-of-the-holy-spirit.md) — 8:2
 - [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 8:32
 - [The Unforgiving Servant: A Debt No Servant Could Pay](../../salvation/the-unforgiving-servant.md) — 8:1

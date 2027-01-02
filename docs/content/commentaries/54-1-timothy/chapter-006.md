@@ -14,6 +14,7 @@ draft: false
 
 - [Ancient Texts and Manuscripts](../../scripture/ancient-texts-manuscripts.md) — 6:13
 - [Bread of Life: The Feeding of the 5,000 and the 4,000](../../jesus/bread-of-life-feeding-the-multitudes.md) — 6:6-8
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 6:16
 - [Idolatry](../../sin/idolatry.md) — 6:9-10
 - [Test the Spirits: Recognising False Teachers and Wolves](../../christian-life/test-the-spirits.md) — 6:3-5
 - [We Shall All Be Changed](../../last-things/we-shall-all-be-changed.md) — 6:16

@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Exodus 12:1-28; Exodus 12:43-49; Leviticus 23:5"
 bible_references: ["Exodus 12:1-14", "Exodus 12:21-27", "Exodus 12:43-49", "Exodus 13:14-15", "Leviticus 23:5", "Numbers 9:10-12", "Deuteronomy 16:1-7", "Joshua 5:10", "2 Kings 23:21-22", "2 Chronicles 30:1", "Isaiah 31:5", "Psalm 34:20", "John 1:29", "John 1:36", "John 12:1", "John 12:12-13", "John 18:28", "John 19:14", "John 19:29", "John 19:32-33", "John 19:36", "Exodus 12:46", "Luke 22:15", "1 Corinthians 5:7-8", "1 Peter 1:18-19", "Romans 5:8-9", "Hebrews 11:28", "Revelation 5:6", "Isaiah 53:7", "Acts 8:32-35"]
 date_created: 2026-10-02
-date_modified: 2026-12-26
+date_modified: 2027-01-02
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -270,3 +270,5 @@ For the meal Jesus ate that night and the cup He left undrunk, see
 - ["I Will Not Drink Again": The Last Supper and the Cups of Passover](last-supper-four-cups.md)
 - [Three Days and Three Nights](../jesus/three-days-and-three-nights.md)
 - [Chronology Anchors](../chronology/chronology-anchors.md)
+- [Fully God, Fully Man](../jesus/fully-god-fully-man.md#what-god-asked-for-in-a-sacrifice) — Israel's sacrifices beside Jesus,
+  the Lamb of God.

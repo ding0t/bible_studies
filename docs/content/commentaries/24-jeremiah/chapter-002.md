@@ -14,5 +14,6 @@ draft: false
 
 - [Idolatry](../../sin/idolatry.md) — 2:11-13
 - [The Bride of Christ](../../israel-and-church/bride-of-christ.md) — 2:2
+- [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 2:21-23
 - [The Woman at the Well](../../jesus/woman-at-well.md) — 2:13
 <!-- commentary-index:auto-end -->

@@ -21,9 +21,11 @@ draft: false
 - ["You Are Gods": Psalm 82, John 10 and the Authority God Lends](../../jesus/you-are-gods.md) — 14:10-11
 - [Christians and Deliverance Ministry](../../spiritual-beings/deliverance/christians-and-deliverance.md) — 14:16-17
 - [Foretold Long Ago: Why Fulfilled Prophecy Proves Jesus Is the Christ](../../jesus/foretold-long-ago.md) — 14:29
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 14:30
 - [Know the Truth](../../christian-life/know-the-truth.md) — 14:6
 - [One Taken, One Left](../../last-things/one-taken-one-left.md) — 14:3
 - [Prayer: Communion with God](../../christian-life/prayer-as-communion.md) — 14:13-14
+- [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 14:30
 - [The Lord's Prayer: What Jesus Taught Us About How to Pray](../../christian-life/lords-prayer.md) — 14:13
 - [The Lord's Supper: Do This in Remembrance of Me](../../feasts/lords-supper.md) — 14:26
 - [The Names of Jesus](../../jesus/names-of-jesus.md) — 14:6

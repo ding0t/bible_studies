@@ -20,6 +20,7 @@ draft: false
 - [Archaeological Sites](../../scripture/archaeological-sites.md) — 24:5-6
 - [Forgive Us Our Debts](../../christian-life/forgiveness.md) — 24:47
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 24:21
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 24:39
 - [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 24:25-27
 - [Jesus and Women](../../jesus/jesus-and-women.md) — 24:10-11
 - [Repentance](../../salvation/repentance.md) — 24:46-47

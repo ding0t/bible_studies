@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 17:5
 - [Is Christ Divided?](../../christian-life/is-christ-divided.md) — 17:20-21
 - [Judas Iscariot](../../biblical-figures/judas-iscariot.md) — 17:12
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 17:11-24

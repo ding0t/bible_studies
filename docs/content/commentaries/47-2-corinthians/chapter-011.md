@@ -21,6 +21,7 @@ draft: false
 - [The Bride of Christ](../../israel-and-church/bride-of-christ.md) — 11:2
 - [The Day No One Knows](../../jesus/the-day-no-one-knows.md) — 11:2
 - [The Harlot and the Bride](../../last-things/the-harlot-and-the-bride.md) — 11:2-3
+- [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 11:3
 - [The New Jerusalem](../../last-things/new-jerusalem.md) — 11:2
 - [The Wife of the Lamb](../../israel-and-church/wife-of-the-lamb.md) — 11:2
 - [Through a Glass, Darkly](../../christian-life/through-a-glass-darkly.md) — 11:3

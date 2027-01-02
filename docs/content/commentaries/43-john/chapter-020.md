@@ -16,6 +16,7 @@ draft: false
 - [Adopted](../../salvation/adopted.md) — 20:17
 - [As the Snake Was Lifted Up: The Bronze Serpent and the Son of Man](../../jesus/as-the-snake-was-lifted.md) — 20:30-31
 - [Bible Prophecy Essentials](../../last-things/prophecy-essentials.md) — 20:25-27
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 20:28
 - [Jesus and Women](../../jesus/jesus-and-women.md) — 20:15-18
 - [Known Before, Seen After: Which Prophecies of Christ Were Understood, and When](../../jesus/known-before-seen-after.md) — 20:9
 - [Repentance](../../salvation/repentance.md) — 20:31

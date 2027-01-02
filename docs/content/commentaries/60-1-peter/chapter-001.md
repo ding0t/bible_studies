@@ -16,6 +16,7 @@ draft: false
 - [Assurance of Salvation](../../salvation/assurance-of-salvation.md) — 1:3-5
 - [Be Prepared: A Reason for the Hope That Is in You](../../christian-life/be-prepared.md) — 1:1
 - [Foretold Long Ago: Why Fulfilled Prophecy Proves Jesus Is the Christ](../../jesus/foretold-long-ago.md) — 1:10-12
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 1:19-20
 - [Heaven and Earth Will Pass Away](../../last-things/heaven-and-earth-will-pass-away.md) — 1:24-25
 - [How to Read the Bible](../../scripture/how-to-read-the-bible.md) — 1:10-12
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 1:2

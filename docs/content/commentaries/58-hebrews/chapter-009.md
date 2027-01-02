@@ -17,6 +17,7 @@ draft: false
 - ["I Will Not Drink Again": The Last Supper and the Cups of Passover](../../feasts/last-supper-four-cups.md) — 9:15
 - [Ezekiel's Temple: The Glory Comes Back to Stay](../../last-things/ezekiels-temple.md) — 9:7
 - [Fasting](../../christian-life/fasting.md) — 9:11-12
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 9:14
 - [Jesus, Priest in the Order of Melchizedek](../../jesus/melchizedek-priesthood.md) — 9:6-28
 - [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 9:19-20
 - [Run the Race: Come to Me, All Who Are Weary](../../christian-life/run-the-race.md) — 9:9

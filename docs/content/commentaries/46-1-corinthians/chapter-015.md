@@ -23,6 +23,7 @@ draft: false
 - [Firstfruits: The Sheaf Waved on the Third Day](../../feasts/firstfruits.md) — 15:20-23
 - [Foretold Long Ago: Why Fulfilled Prophecy Proves Jesus Is the Christ](../../jesus/foretold-long-ago.md) — 15:3-4
 - [Friday, 3 April AD 33: Dating the Cross](../../chronology/dating-the-cross.md) — 15:4
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 15:22
 - [Genealogy and Times: From Creation to Christ](../../chronology/genealogy-times.md) — 15:22
 - [Grace](../../salvation/grace.md) — 15:57
 - [Heaven and Earth Will Pass Away](../../last-things/heaven-and-earth-will-pass-away.md) — 15:42
@@ -35,6 +36,7 @@ draft: false
 - [The Appointed Times](../../feasts/feasts.md) — 15:20-23
 - [The Bright Morning Star: How Scripture Uses 'Star'](../../jesus/the-bright-morning-star.md) — 15:41-42
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 15:10
+- [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 15:42-53
 - [The Labourers in the Vineyard: Is Your Eye Evil Because I Am Good?](../../salvation/the-labourers-in-the-vineyard.md) — 15:8-10
 - [The Names of Jesus](../../jesus/names-of-jesus.md) — 15:45
 - [The Rapture of the Church](../../last-things/rapture.md) — 15:51-53

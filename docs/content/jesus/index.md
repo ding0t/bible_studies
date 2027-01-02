@@ -54,6 +54,14 @@ Old Testament promised Him. It sits between [God the Father](../god/index.md) an
 
     [:octicons-arrow-right-24: Read](foretold-long-ago.md)
 
+-   __Fully God, Fully Man__
+
+    ---
+
+    The eternal Son of God took our whole human nature and had no sin in Him. Was that because He had no human father? What Scripture says, what it leaves unsaid, whether Jesus could have sinned, and how the obedience of this one Man makes righteous all who receive Him.
+
+    [:octicons-arrow-right-24: Read](fully-god-fully-man.md)
+
 -   __Jesus and Women__
 
     ---

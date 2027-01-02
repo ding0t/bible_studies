@@ -14,6 +14,7 @@ draft: false
 
 - [First Take the Log Out](../../christian-life/first-take-the-log-out.md) — 1:5
 - [Firstfruits: The Sheaf Waved on the Third Day](../../feasts/firstfruits.md) — 1:1
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 1:13-14
 - [Teaching the Lord's Prayer at Home](../../christian-life/teaching-the-lords-prayer-at-home.md) — 1:13
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 1:12
 - [The Lord's Prayer: What Jesus Taught Us About How to Pray](../../christian-life/lords-prayer.md) — 1:13-14

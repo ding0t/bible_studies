@@ -7,7 +7,7 @@ draft: false
 primary_passage: "1 Corinthians 15:35-58"
 bible_references: ["1 Corinthians 15:12", "1 Corinthians 15:20-26", "Genesis 2:7", "Isaiah 25:8", "Isaiah 26:19", "Hosea 13:14", "Job 14:7-14", "Job 19:25-27", "Job 33:24-28", "Job 42:17", "Psalm 102:26", "Acts 2:27", "1 Corinthians 2:14-15", "Romans 5:14", "Philippians 3:20-21", "Romans 8:11", "Romans 8:23", "Romans 8:29", "1 John 3:2", "1 Thessalonians 4:16-17", "2 Corinthians 5:1-4", "Luke 24:36-43", "John 20:19-27", "1 Timothy 6:16", "Hebrews 1:12", "Revelation 6:11", "Daniel 12:2-3", "Job 19:25-27", "1 Corinthians 15:8", "Acts 26:13", "Revelation 1:16", "Luke 24:26", "1 Timothy 3:16", "Acts 1:3", "Matthew 17:2"]
 date_created: 2026-09-28
-date_modified: 2026-12-21
+date_modified: 2027-01-02
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -536,3 +536,4 @@ be changed with them, in the twinkling of an eye.
   applied to the creation.
 - [They Were Given White Robes](they-were-given-white-robes.md) — the robe given before the
   resurrection, and the fine linen of the saints.
+- [Fully God, Fully Man](../jesus/fully-god-fully-man.md) — Adam and Christ in Romans 5.

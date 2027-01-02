@@ -20,4 +20,5 @@ draft: false
 - [Pride](../../sin/pride.md) — 7:21-23
 - [Scribes and Pharisees: a Trade and a School](../../scripture/scribes-and-pharisees.md) — 7:3
 - [Sin and Sexual Immorality](../../sin/sexual-immorality.md) — 7:21-23
+- [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 7:20-23
 <!-- commentary-index:auto-end -->

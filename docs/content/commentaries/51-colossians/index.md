@@ -13,7 +13,7 @@ draft: false
 ## Chapters with linked studies
 
 - [Chapter 1](chapter-001.md) — 21 study(ies)
-- [Chapter 2](chapter-002.md) — 27 study(ies)
-- [Chapter 3](chapter-003.md) — 19 study(ies)
+- [Chapter 2](chapter-002.md) — 28 study(ies)
+- [Chapter 3](chapter-003.md) — 20 study(ies)
 - [Chapter 4](chapter-004.md) — 5 study(ies)
 <!-- commentary-index:auto-end -->

@@ -13,5 +13,6 @@ draft: false
 ## Studies referencing this chapter
 
 - [Made Holy: What Sanctification Is](../../salvation/made-holy.md) — 7:5-25
+- [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 7:17-25
 - [Why We Need Saving](../../sin/why-we-need-saving.md) — 7:11-13
 <!-- commentary-index:auto-end -->

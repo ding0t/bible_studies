@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 2:5-11 (primary passage)
 - [In Humility](../../christian-life/humility.md) — 2:1-11 (primary passage)
 - [Foretold Long Ago: Why Fulfilled Prophecy Proves Jesus Is the Christ](../../jesus/foretold-long-ago.md) — 2:9-11
 - [Justified, Sanctified, Glorified](../../salvation/justified-sanctified-glorified.md) — 2:12-13
