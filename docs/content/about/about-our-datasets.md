@@ -208,7 +208,7 @@ re-derived and checked.
 
 Studies are written against these tables, through the same lookups anyone can run. The AI agent that
 drafts a study connects through an MCP server (Model Context Protocol, a standard way for an AI
-model to call tools). Its 49 tools wrap the query library; they add no second copy of the logic. Ask
+model to call tools). Its 50 tools wrap the query library; they add no second copy of the logic. Ask
 for a verse and get its text, its per-word parsing and its cross-references. Ask for a word and get
 every occurrence. Ask what an English word is translating and get the original behind it.
 

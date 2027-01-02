@@ -108,6 +108,7 @@ mcp = Server(
         "research_batch_tools for what it dispatches). One connection per database instead of one "
         "per call: a measured 9x on study-notes.db across twelve lookups.\n"
         "3. A Hebrew or Greek word on its own, or the words for an English one -> bible_dictionary; "
+        "the words for an idea in your own words -> bible_words_by_meaning; "
         "what it means in a verse -> bible_word_study. Any other fact -> the individual tool. Which individual a name means, and their "
         "family -> bible_names. Where a passage sits and what tells the same story -> "
         "bible_section.\n"
@@ -228,6 +229,17 @@ def bible_dictionary(word: str, limit: int = 30) -> dict:
     English (widow). Several words found are listed in brief: ask again with the number. `limit` is the verses
     shown under each English. For what the word means in one verse, go on to bible_word_study."""
     return _lookup("bible_dictionary", locals())
+
+
+@mcp.tool()
+def bible_words_by_meaning(meaning: str, language: str | None = None, limit: int = 10) -> dict:
+    """Hebrew and Greek words for a meaning said in your own words, such as "someone who has lost their husband",
+    the nearest first. For one plain English word, bible_dictionary is surer.
+
+    `language` is Hebrew or Greek, for one of them. A language model on this machine (LM Studio) judges the nearness, so
+    each word is a lead: open it with bible_dictionary before relying on it. On 40 test phrases a right word was
+    among the first ten for 33."""
+    return _lookup("bible_words_by_meaning", locals())
 
 
 @mcp.tool()

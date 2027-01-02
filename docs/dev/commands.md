@@ -186,6 +186,7 @@ uv run python question_search.py --measure   # how often the right study comes u
 uv run python master_dictionary.py # our own dictionary: the `entries` and `imagery` tables (build.py runs it too)
 uv run python export_popups.py && uv run python export_dictionary.py     # the cards, then the Dictionary page's data
 uv run python lookup.py bible_dictionary widow     # a word's entry, by number, Hebrew, Greek, sound or English
+uv run python lookup.py bible_words_by_meaning "slow to lose your temper"     # words for an idea; LM Studio must be running
 uv run python export_popups.py     # verse + word pop-up data -> docs/content/assets/popups/ (committed; re-run when bible-text.db changes)
 uv run python export_harmony.py    # STEP's harmony of the gospels -> docs/data/gospel-harmony.json (committed), the timeline's
                                    # "Also told in"; re-run after build.py's STEP_APP_COMMIT moves

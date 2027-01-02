@@ -48,3 +48,29 @@ def test_a_meaning_says_whose_it_is():
 def test_a_letter_or_word_there_is_none_of_is_said_plainly():
     assert "the number has" in lookup.call("bible_dictionary", {"word": "H8577q"})["error"]
     assert "no word found" in ask("zzqx")["warning"]
+
+
+def by_meaning(meaning, **more):
+    answer = lookup.call("bible_words_by_meaning", {"meaning": meaning, **more})
+    if answer["status"] == "unavailable":
+        assert "LM Studio" in answer["remedy"]
+        pytest.skip("LM Studio is not running")
+    assert answer["status"] == "ok", answer
+    return answer["result"]
+
+
+def test_a_word_is_found_by_an_idea_in_the_language_asked_for():
+    assert by_meaning("someone who has lost their husband")["words"][0]["strongs"] == "H490"
+    greek = by_meaning("someone who has lost their husband", language="Greek")["words"]
+    assert greek[0]["strongs"] == "G5503" and all(w["strongs"][0] == "G" for w in greek)
+
+
+def test_without_the_model_it_says_what_to_start(monkeypatch):
+    monkeypatch.setattr("word_meanings.MODEL_URL", "http://127.0.0.1:9/v1/embeddings")
+    answer = lookup.call("bible_words_by_meaning", {"meaning": "a widow"})
+    assert answer["status"] == "unavailable" and "LM Studio" in answer["remedy"]
+
+
+def test_a_meaning_that_cannot_be_asked_is_refused():
+    assert "Hebrew or Greek" in lookup.call("bible_words_by_meaning", {"meaning": "a widow", "language": "Latin"})["error"]
+    assert "letters" in lookup.call("bible_words_by_meaning", {"meaning": " "})["error"]

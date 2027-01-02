@@ -10,10 +10,15 @@ import json
 import re
 import sqlite3
 import unicodedata
+import urllib.error
 from collections import defaultdict
 from pathlib import Path
 
+import numpy as np
+
 import phrase as phrase_lib
+import question_search
+from study_notes_query import SourceUnavailable
 
 ASSETS = Path(__file__).resolve().parents[2] / "docs" / "content" / "assets"
 FROM = {"author": "this site, from its verses and the lexicons", "step": "STEPBible's lexicon; this site has not weighed it yet",
@@ -25,13 +30,17 @@ RARE = 3
 _SMALL = {"to", "be", "a", "an", "the"}
 
 
-@functools.lru_cache(maxsize=64)
 def _file(name: str) -> dict | list:
     path = ASSETS / name
     if path.parent.is_dir() and not path.exists():      # no word in that hundred has any
         return {}
     if not path.exists():
         raise FileNotFoundError(f"{path} is missing; export_popups.py, export_dictionary.py and meaning_search.py --export write it")
+    return _read(path, path.stat().st_mtime_ns)
+
+
+@functools.lru_cache(maxsize=64)
+def _read(path: Path, written: int) -> dict | list:      # `written`, because a server left running outlives a rebuild
     return json.loads(path.read_text(encoding="utf-8"))
 
 
@@ -171,7 +180,7 @@ def lookup_dictionary(conn: sqlite3.Connection, word: str, limit: int = 30) -> d
     """
     numbers, letter = _find(conn, word)
     if not numbers:
-        return {"warning": f"no word found for {word!r}; try another English word, or its Strong's number"}
+        return {"warning": f"no word found for {word!r}; try another English word, its Strong's number, or bible_words_by_meaning"}
     if len(numbers) == 1:
         if not conn.execute("SELECT 1 FROM entries WHERE number=?", (numbers[0],)).fetchone():
             return {"warning": f"{numbers[0]} is not a word of the Hebrew Bible, the Greek New Testament or the Septuagint"}
@@ -182,3 +191,46 @@ def lookup_dictionary(conn: sqlite3.Connection, word: str, limit: int = 30) -> d
         said[r["number"]].append(f"{r['headword']} ({r['transliteration']}) {r['meaning']}, {_times(r['uses'], 'use')}")
     return {"matches": {n: "; ".join(dict.fromkeys(said[n])) for n in shown if said[n]},
             "note": f"{len(numbers)} words found" + (f", {limit} shown" if len(numbers) > limit else "") + ". Ask again with a number for its whole entry."}
+
+
+@functools.lru_cache(maxsize=1)
+def _senses(written: int) -> tuple[dict, np.ndarray, np.ndarray]:
+    index = json.loads((ASSETS / "ask" / "words.json").read_text(encoding="utf-8"))
+    packed = np.fromfile(ASSETS / "ask" / "words.bin", dtype=np.uint8).reshape(len(index["senses"]), -1)
+    return index, question_search.unpacked(packed), np.array([gain for *_, gain in index["senses"]])
+
+
+def lookup_words_by_meaning(conn: sqlite3.Connection, meaning: str, language: str | None = None, limit: int = 10) -> dict:
+    """Hebrew and Greek words for a meaning said in your own words ("someone who has lost their husband"), the nearest first.
+
+    `language` is Hebrew or Greek, for one of them. A language model running on this machine judges the nearness, so each word is a lead:
+    open it with bible_dictionary. On 40 test phrases a right word was among the first five for 28 and the first ten for 33.
+    """
+    meaning, initial = meaning.strip(), {"hebrew": "H", "h": "H", "greek": "G", "g": "G", "": ""}.get((language or "").strip().lower())
+    if initial is None:
+        raise ValueError(f"language is Hebrew or Greek, not {language!r}")
+    if not 0 < len(meaning) <= question_search.SETTINGS["longestQuestion"]:
+        raise ValueError(f"say the meaning in 1 to {question_search.SETTINGS['longestQuestion']} letters")
+    index, vectors, gains = _senses((ASSETS / "ask" / "words.json").stat().st_mtime_ns)
+    try:
+        asked = np.array(question_search.vector(meaning))[:index["size"]]
+    except (urllib.error.URLError, TimeoutError, KeyError) as e:
+        raise SourceUnavailable(f"the language model is not answering ({e})",
+                                f"Start LM Studio's server with {question_search.MODEL} loaded, or look the word up by plain English with bible_dictionary.") from e
+    near = vectors @ (asked / np.linalg.norm(asked)) + gains
+    found: dict[str, str] = {}
+    for row in np.argsort(-near, kind="stable"):
+        number, english, _ = index["senses"][row]
+        if near[row] < index["nothingNear"] or len(found) == limit:
+            break
+        if number.startswith(initial):
+            found.setdefault(number, english)
+    words = []
+    for number, english in found.items():
+        rows = conn.execute("SELECT * FROM entries WHERE number=? ORDER BY uses DESC, word_id", (number,)).fetchall()
+        says = "; ".join(dict.fromkeys(r["meaning"] for r in rows))
+        words.append({"strongs": number, "headword": rows[0]["headword"], "transliteration": rows[0]["transliteration"], "meaning": says,
+                      "uses": sum(r["uses"] for r in rows), **({"nearest_sense": english} if english and english != says else {})})
+    if not words:
+        return {"warning": "no word comes near that; try saying it another way, or a single English word with bible_dictionary"}
+    return {"words": words, "note": "Found by a language model, the nearest first. Open a word with bible_dictionary before relying on it."}

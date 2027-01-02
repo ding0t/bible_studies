@@ -69,6 +69,7 @@ REGISTRY: dict[str, Spec] = {
     "bible_concordance": Spec(query.lookup_concordance, "bible-text"),
     "bible_word_study": Spec(word_study.lookup_word_study, "bible-text"),
     "bible_dictionary": Spec(dictionary_lookup.lookup_dictionary, "bible-text"),
+    "bible_words_by_meaning": Spec(dictionary_lookup.lookup_words_by_meaning, "bible-text"),
     "bible_search": Spec(query.lookup_search, "bible-text"),
     "bible_domain": Spec(query.lookup_domain, "bible-text"),
     "bible_verse": Spec(query.lookup_verse, "bible-text"),

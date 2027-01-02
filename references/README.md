@@ -833,6 +833,7 @@ restart it after a change here.
 | `bible_passage` | A range or a whole chapter, text only |
 | `bible_word_study` | The word study behind a verse: senses, counts by writer, the Septuagint link, every use |
 | `bible_dictionary` | A word's whole entry in this site's own dictionary, by number, Hebrew, Greek, sound or English |
+| `bible_words_by_meaning` | Hebrew and Greek words for a meaning in your own words; needs LM Studio running |
 | `bible_search` | Where, and how often, a wording occurs in an open translation |
 | `bible_word` | Every occurrence of a Strong's number or lemma, with form, gloss and domain |
 | `bible_concordance` | References for a Strong's number, or its count in each source |
