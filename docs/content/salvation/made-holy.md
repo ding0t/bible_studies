@@ -11,6 +11,7 @@ date_created: 2026-12-22
 date_modified: 2027-01-02
 ai_provider_models:
   - anthropic/claude-opus-5.5
+  - anthropic/claude-opus-5.6
 ---
 
 # Made Holy: What Sanctification Is

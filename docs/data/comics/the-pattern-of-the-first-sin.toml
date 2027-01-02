@@ -1,0 +1,198 @@
+# One-minute comic for docs/content/sin/the-pattern-of-the-first-sin.md.
+# Drawn by: python3 utils/build_comics.py the-pattern-of-the-first-sin
+# BSB wording (source = "bsb"), checked against bible-text.db with --verify, 2027-01-02.
+#
+# The study in five beats. Paul is afraid that Corinth will be deceived as Eve was (2 Corinthians
+# 11:3), so Scripture itself reads the garden as a pattern. Then the garden runs down the left and
+# Jesus in the wilderness down the right, beat for beat: God's word doubted ("Did God really say",
+# Genesis 3:1; "If You are the Son of God", Matthew 4:3, just after the Father had said so, 3:17);
+# the offer ("like God", Genesis 3:5; all the kingdoms, Matthew 4:8-9); and where each went (hiding,
+# Genesis 3:8-10; obedience to death, Philippians 2:8). The last panel is God's covering (Genesis
+# 3:21) with the way out of hiding (1 John 1:7).
+# Setting the garden beside the wilderness is the study's own comparison, and the note says so.
+# why-we-need-saving already draws the garden as the story of our rescue; this one draws it only as the
+# left half of the comparison.
+# No person is drawn in the garden before Genesis 3:21: the man answers from the thicket he hid in.
+# Matthew gives the tempter no form, so he is a voice from outside the frame, as in test-the-spirits.
+# God gives no form in Genesis 3, so He is a voice. The crosses have no figures on them, by the site's
+# rule, under the darkness of Luke 23:44.
+
+title = "The Pattern of the First Sin"
+subtitle = "The same lie, met twice"
+layout = [[250, 1], [310, 1, 1], [310, 1, 1], [310, 1, 1], [310, 1]]
+headers = ["In the garden", "Jesus"]
+header_row = 1
+phone = true
+share = { panel = 2 }
+phone_layout = [[330, 1], [330, 1], [330, 1], [330, 1], [330, 1], [330, 1], [330, 1], [390, 1]]
+note = "Setting the garden beside the wilderness is this study's comparison. Genesis gives the serpent no shape before the curse and names no fruit; Matthew gives the tempter no form. Scripture quotations: BSB."
+point = "The lie still says that God is keeping something from you, and that you can be like Him without Him. Jesus did not grasp at it. Come out of hiding to Him: His blood cleanses you from all sin (1 John 1:7)."
+
+[[panel]]
+ref = "2 Corinthians 11:3"
+scene = "room"
+sky = "day"
+caption = "Paul writes to the church at Corinth. He is afraid for them."
+caption_w = 260
+shows = "Paul standing in a room with a scroll in his hand"
+cast = [
+  { who = "paul", x = 0.20, face = "right", pose = "hold", holds = "scroll", tag = "Paul", s = 1.12 },
+]
+say = [
+  { by = "paul", text = "just as *Eve was deceived* by the serpent’s cunning, your minds may be led astray from your simple and pure devotion to Christ.", source = "bsb", at = [0.64, 0.26], w = 330 },
+]
+[panel.phone]
+cast = [
+  { x = 0.20, s = 0.9 },
+]
+say = [
+  { at = [0.62, 0.28], w = 220 },
+]
+
+[[panel]]
+ref = "Genesis 3:1"
+scene = "eden"
+sky = "day"
+caption = "God’s word is doubted."
+caption_w = 190
+shows = "a fruit tree in the garden in Eden, and the serpent at its foot with its head raised"
+props = [
+  { what = "fruit_tree", x = 0.28, s = 1.1 },
+  { what = "serpent", x = 0.52, s = 1.4 },
+]
+say = [
+  { by = "serpent", name = "the serpent", from = [0.64, 0.64], style = "whisper", text = "*Did God really say*, ‘You must not eat from any tree in the garden?’", source = "bsb", at = [0.70, 0.17], w = 170 },
+]
+[panel.phone]
+caption = "In the garden. God’s word is doubted."
+caption_w = 300
+
+[[panel]]
+ref = "Matthew 4:3-4"
+scene = "vista"
+sky = "day"
+horizon = 0.55
+caption = "In the wilderness. God’s word is doubted."
+caption_w = 180
+shows = "Jesus alone in the wilderness; the tempter's voice comes from outside the frame"
+cast = [
+  { who = "jesus", x = 0.80, face = "left", pose = "open", s = 0.85 },
+]
+say = [
+  { by = "tempter", name = "the tempter", from = [-0.05, 0.44], style = "whisper", text = "*If You are the Son of God*, tell these stones to become bread.", source = "bsb", at = [0.33, 0.20], w = 180 },
+  { by = "jesus", text = "*It is written*: ‘Man shall not live on bread alone, but on every word that comes from the mouth of God.’", source = "bsb", at = [0.33, 0.55], w = 180 },
+]
+[panel.phone]
+caption = "In the wilderness. God’s word is doubted."
+caption_w = 320
+
+[[panel]]
+ref = "Genesis 3:5-6"
+scene = "eden"
+sky = "day"
+caption = "The offer."
+caption_w = 110
+shows = "the same tree and the serpent, closer"
+props = [
+  { what = "fruit_tree", x = 0.72, s = 1.25 },
+  { what = "serpent", x = 0.44, s = 1.5, face = "left" },
+]
+say = [
+  { by = "serpent", name = "the serpent", from = [0.30, 0.62], style = "whisper", text = "you will be *like God*, knowing good and evil.", source = "bsb", at = [0.27, 0.20], w = 150 },
+  { by = "genesis", name = "Genesis", from = [1.05, 1.0], style = "text", text = "she *took* the fruit and ate it.", source = "bsb", at = [0.76, 0.12], w = 130 },
+]
+[panel.phone]
+caption = "In the garden. The offer."
+caption_w = 210
+
+[[panel]]
+ref = "Matthew 4:8-10"
+scene = "vista"
+sky = "dusk"
+horizon = 0.5
+caption = "The offer: all the kingdoms of the world."
+caption_w = 175
+shows = "Jesus on a very high mountain; the devil's voice comes from outside the frame"
+props = [
+  { what = "mountain", x = 0.74, s = 0.60, back = true },
+]
+cast = [
+  { who = "jesus", x = 0.74, face = "left", pose = "open", s = 0.7, dy = -0.41 },
+]
+say = [
+  { by = "devil", name = "the devil", from = [-0.05, 0.50], style = "whisper", text = "*All this* I will give You,", source = "bsb", at = [0.24, 0.24], w = 130 },
+  { by = "jesus", text = "For it is written: ‘*Worship the Lord your God* and serve Him only.’", source = "bsb", at = [0.28, 0.51], w = 168 },
+]
+[panel.phone]
+caption = "The offer: all the kingdoms of the world."
+caption_w = 190
+
+[[panel]]
+ref = "Genesis 3:8-10"
+scene = "eden"
+sky = "dusk"
+grade = "dark"
+caption = "And then, hiding."
+caption_w = 150
+shows = "the garden at evening, dark, with light falling on the thicket where the man is hiding; God's voice calls from above and the man answers from the thicket"
+spotlight = { at = [0.58, 0.78], r = 0.7 }
+props = [
+  { what = "fruit_tree", x = 0.14, s = 1.0 },
+  { what = "thicket", x = 0.58, s = 1.15 },
+]
+say = [
+  { by = "lord", name = "the LORD God", from = [0.62, -0.1], style = "voice", text = "*Where are you?*", source = "bsb", at = [0.26, 0.42], w = 120 },
+  { by = "man", name = "the man", from = [0.58, 0.74], text = "I was afraid because I was naked; so *I hid myself*.", source = "bsb", at = [0.72, 0.34], w = 150 },
+]
+[panel.phone]
+caption = "In the garden. And then, hiding."
+caption_w = 150
+say = [
+  { from = [0.86, -0.1] },
+]
+
+[[panel]]
+ref = "Philippians 2:6-8"
+scene = "hills"
+sky = "storm"
+caption = "He did not grasp."
+caption_w = 150
+shows = "three crosses on a rise under a dark sky, with no figures on them"
+props = [
+  { what = "crosses", x = 0.74, s = 0.95 },
+]
+say = [
+  { by = "paul", name = "Paul", from = [1.05, 1.0], style = "text", text = "He humbled Himself and became *obedient to death*—even death on a cross.", source = "bsb", at = [0.27, 0.28], w = 155 },
+]
+[panel.phone]
+caption = "Jesus did not grasp."
+caption_w = 180
+
+[[panel]]
+ref = "Genesis 3:21; 1 John 1:7"
+scene = "eden"
+sky = "dawn"
+caption = "God called them out, and He clothed them. He is calling you."
+caption_w = 260
+shows = "Adam and Eve in the garden in the garments of skin God made for them, their fig leaves cast off on the ground"
+props = [
+  { what = "figleaves", x = 0.30, s = 0.9 },
+]
+cast = [
+  { who = "adam", x = 0.16, face = "right", pose = "look_up", tag = "Adam", s = 0.85 },
+  { who = "eve", x = 0.43, face = "left", pose = "look_up", tag = "Eve", s = 0.85 },
+]
+say = [
+  { by = "john", name = "John", from = [1.05, 1.0], style = "text", text = "if we *walk in the light* as He is in the light, we have fellowship with one another, and the blood of Jesus His Son *cleanses us from all sin*.", source = "bsb", at = [0.76, 0.14], w = 270 },
+]
+[panel.phone]
+cast = [
+  { x = 0.22, s = 0.75 },
+  { x = 0.74, s = 0.75 },
+]
+props = [
+  { x = 0.48, s = 0.75 },
+]
+say = [
+  { at = [0.52, 0.20], w = 320 },
+]

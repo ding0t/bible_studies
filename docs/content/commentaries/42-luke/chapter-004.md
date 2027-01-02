@@ -26,6 +26,7 @@ draft: false
 - [Melchizedek in Second Temple Judaism](../../scripture/melchizedek-in-second-temple-judaism.md) — 4:18-21
 - [Submission in Context](../../christian-life/submission-in-context.md) — 4:29-30
 - [The Names of the Holy Spirit](../../holy-spirit/names-of-the-holy-spirit.md) — 4:18
+- [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 4:1-13
 - [The Thousand Years: What the Saints Do When Christ Reigns](../../last-things/the-thousand-years.md) — 4:16-21
 - [The Two Witnesses](../../last-things/two-witnesses.md) — 4:25
 <!-- commentary-index:auto-end -->

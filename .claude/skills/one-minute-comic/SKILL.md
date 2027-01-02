@@ -21,7 +21,7 @@ python3 utils/build_comics.py <slug>         # docs/data/comics/<slug>.toml -> d
 python3 utils/build_comics.py --alt <slug>   # the alt text, every panel and every word, for the embed
 python3 utils/build_comics.py --cast         # cast.svg and emphasis.svg beside this file
 python3 utils/build_comics.py --draft <slug> # render despite layout faults and list them
-python3 utils/build_comics.py --verify <slug># every source = "esv" bubble checked against the ESV of its panel's ref
+python3 utils/build_comics.py --verify <slug># every source = "bsb" or "esv" bubble checked against that text of its panel's ref
 qlmanage -t -s 1400 -o <scratchpad> docs/content/assets/img/comics/<slug>.svg   # render and look
 ```
 
@@ -76,9 +76,10 @@ drawn twice). A seventh beat is a second comic, or a sign the point is two point
 
 The bubbles are the comic, and the likeliest place for it to say something Scripture does not.
 
-- **Every bubble is traceable to its panel's `ref`.** `source = "esv"` is the ESV as printed,
+- **Every bubble is traceable to its panel's `ref`.** `source = "bsb"` is the BSB as printed
+  (the default since 2026-12-29; name it in the `note`), `source = "esv"` the ESV,
   verified with `study_verse`, never recalled. `source = "condensed"` is shortened from those
-  verses; its tag reads "· condensed". There is no third kind.
+  verses; its tag reads "· condensed". There is no other kind.
 - **Condense; never compose.** A condensed line keeps the speaker's own claim and drops words, and
   never gives a speaker what the passage gives someone else. In John 10 the authorities say "you,
   being a man, make yourself God" (John 10:33, ESV), and Jesus answers in His own terms: "I and the
@@ -91,7 +92,7 @@ The bubbles are the comic, and the likeliest place for it to say something Scrip
 - **A speaker the comic may not draw speaks from where they are.** Adam and Eve are reserved for
   after Genesis 3:21, so the man answers "I hid myself" (Genesis 3:10) from the `thicket`, with a
   spotlight on it. Say in the `note` who is not drawn and why.
-- **Run `--verify` before embedding.** It fails on any ESV bubble not found in its panel's `ref`, so
+- **Run `--verify` before embedding.** It fails on any BSB or ESV bubble not found in its panel's `ref`, so
   the `ref` is the bubble's evidence: widen it if a line comes from outside. Read each condensed line
   it lists against its verses.
 - **One idea per bubble, about twenty words at most**, two bubbles a panel (three is crowded), and

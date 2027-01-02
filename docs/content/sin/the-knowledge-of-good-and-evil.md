@@ -533,6 +533,8 @@ is good and innocent about what is evil. The God of peace will soon crush Satan 
 
 ### On this site
 
+- [The Pattern of the First Sin](the-pattern-of-the-first-sin.md) — how the serpent's lie was built, and the same marks in later sin and
+  false teaching.
 - [Why We Need Saving](why-we-need-saving.md) — the lie in the garden, the Hebrew words for sin, and Romans 5.
 - [Made Holy: What Sanctification Is](../salvation/made-holy.md) — how God makes you holy, and the fight with
   the flesh.

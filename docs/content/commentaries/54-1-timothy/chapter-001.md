@@ -15,4 +15,5 @@ draft: false
 - [Grace](../../salvation/grace.md) — 1:13-15
 - [Paul: Apostle to the Gentiles](../../biblical-figures/paul.md) — 1:12-16
 - [Submission in Context](../../christian-life/submission-in-context.md) — 1:3-7
+- [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 1:3
 <!-- commentary-index:auto-end -->

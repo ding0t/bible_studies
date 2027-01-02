@@ -10,6 +10,7 @@ date_created: 2026-09-28
 date_modified: 2027-01-02
 ai_provider_models:
   - anthropic/claude-opus-5.5
+  - anthropic/claude-opus-5.6
 ---
 
 # In Humility

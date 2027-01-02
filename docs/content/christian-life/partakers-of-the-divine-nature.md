@@ -10,6 +10,7 @@ date_created: 2026-10-15
 date_modified: 2027-01-02
 ai_provider_models:
   - anthropic/claude-opus-5.5
+  - anthropic/claude-opus-5.6
 ---
 
 # Partakers of the Divine Nature

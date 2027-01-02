@@ -30,6 +30,7 @@ draft: false
 - [Teaching the Lord's Prayer at Home](../../christian-life/teaching-the-lords-prayer-at-home.md) — 4:1-11
 - [The Day No One Knows](../../jesus/the-day-no-one-knows.md) — 4:2
 - [The Lord's Prayer: What Jesus Taught Us About How to Pray](../../christian-life/lords-prayer.md) — 4:1-4
+- [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 4:1-11
 - [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 4:18-22
 - [The Twelve: Disciples and Apostles](../../biblical-figures/twelve-apostles.md) — 4:18-22
 - [True Worship](../../christian-life/true-worship.md) — 4:8-10

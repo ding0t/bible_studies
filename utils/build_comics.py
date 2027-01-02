@@ -5,7 +5,7 @@
     python3 utils/build_comics.py --cast          # the model sheets: every cast member and pose, and the emphasis tools
     python3 utils/build_comics.py --alt you-are-gods   # print the alt text for the markdown embed
     python3 utils/build_comics.py --draft peter        # render despite layout faults, and list them
-    python3 utils/build_comics.py --verify             # every source = "esv" bubble against the ESV text
+    python3 utils/build_comics.py --verify             # every source = "bsb" or "esv" bubble against that text
 
 A comic with `phone = true` also gets <slug>-phone.svg, one panel per row (render_phone).
 One with `share = { panel = 4 }` gets a link-preview picture from utils/comic_share.py.
@@ -63,29 +63,38 @@ def _plain(s):
 
 
 def verify(slugs):
-    """Check that every bubble marked source = "esv" is the ESV's own wording, found in the verses its
-    panel's ref names. The bubble may end with different punctuation (a sentence cut at a clause) but
+    """Check that every bubble marked source = "bsb" or "esv" is that version's own wording, found in the
+    verses its panel's ref names. The bubble may end with different punctuation (a sentence cut at a clause) but
     every word must appear in that order. Condensed bubbles are listed for a person to read."""
     sys.path.insert(0, str(ROOT / "references" / "build"))
+    import query
     import study_notes_query as q
-    try:
-        conn = q.connect()
-    except q.SourceUnavailable as exc:
-        print(f"unverified: study-notes.db is not reachable ({exc}). Nothing was checked.")
-        return 1
+    comics = {slug: load(slug) for slug in slugs}
+    used = {b.get("source") for c in comics.values() for p in c["panel"] for b in p.get("say", [])}
+    texts = {}
+    if "bsb" in used:
+        bsb = query.connect()
+        texts["bsb"] = lambda o, c, a, z: query.lookup_passage(bsb, o, c, a, z, c, "berean-bsb")["verses"]
+    if "esv" in used:
+        # Only an ESV comic needs the external volume, so a BSB one is checked without it.
+        try:
+            esv = q.connect()
+        except q.SourceUnavailable as exc:
+            print(f"unverified: study-notes.db is not reachable ({exc}). Nothing was checked.")
+            return 1
+        texts["esv"] = lambda o, c, a, z: q.lookup_verse(esv, o, c, a, "esv-study-bible", z)
     failures = 0
-    for slug in slugs:
-        comic = load(slug)
+    for slug, comic in comics.items():
         panels = [p for p in comic["panel"] if p.get("kind") not in ("gap", "thread")]
         for i, p in enumerate(panels, 1):
-            text = " ".join(r["text"] for o, c, a, z in verses(p.get("ref", ""))
-                            for r in q.lookup_verse(conn, o, c, a, "esv-study-bible", z))
+            found = {name: " ".join(r["text"] for o, c, a, z in verses(p.get("ref", "")) for r in lookup(o, c, a, z))
+                     for name, lookup in texts.items()}
             for b in p.get("say", []):
                 words = lib.plain(b.get("text", ""))
                 if not words:
                     continue
-                if b.get("source") == "esv":
-                    if _plain(words).rstrip(".!?,;:") in _plain(text):
+                if b.get("source") in found:
+                    if _plain(words).rstrip(".!?,;:") in _plain(found[b["source"]]):
                         print(f"  ok        {slug} panel {i}: {words}")
                     else:
                         failures += 1

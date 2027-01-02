@@ -22,6 +22,7 @@ draft: false
 - [Taken Before Judgment: Enoch, Noah, Lot and Elijah](../../last-things/taken-before-judgment.md) — 2:7
 - [Test the Spirits: Recognising False Teachers and Wolves](../../christian-life/test-the-spirits.md) — 2:9-11
 - [The Image and the Kingdoms: Daniel 2 and 7 Through History](../../last-things/the-image-and-the-kingdoms.md) — 2:3-4
+- [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 2:4
 - [The Rapture of the Church](../../last-things/rapture.md) — 2:1-7
 - [The Tribulation: Daniel's Seventieth Week, Year by Year](../../last-things/tribulation.md) — 2:3-8
 - [The Two Witnesses](../../last-things/two-witnesses.md) — 2:4

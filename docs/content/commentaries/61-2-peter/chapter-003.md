@@ -24,6 +24,7 @@ draft: false
 - [Repentance](../../salvation/repentance.md) — 3:9
 - [The Cities of the Plain](../../scripture/cities-of-the-plain.md) — 3:7
 - [The Olivet Discourse](../../last-things/olivet-discourse.md) — 3:3-13
+- [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 3:4
 - [The Tribulation: Daniel's Seventieth Week, Year by Year](../../last-things/tribulation.md) — 3:9
 - [Verses Often Misquoted](../../scripture/verses-often-misquoted.md) — 3:16
 - [Walking in His Will](../../christian-life/walking-in-his-will.md) — 3:9

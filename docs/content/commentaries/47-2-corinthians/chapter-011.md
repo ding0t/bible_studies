@@ -23,6 +23,7 @@ draft: false
 - [The Harlot and the Bride](../../last-things/the-harlot-and-the-bride.md) — 11:2-3
 - [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 11:3
 - [The New Jerusalem](../../last-things/new-jerusalem.md) — 11:2
+- [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 11:3-4
 - [The Wife of the Lamb](../../israel-and-church/wife-of-the-lamb.md) — 11:2
 - [Through a Glass, Darkly](../../christian-life/through-a-glass-darkly.md) — 11:3
 - [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 11:32-33

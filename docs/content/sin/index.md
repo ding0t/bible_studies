@@ -4,10 +4,11 @@ category: "other"
 description: "Sin, temptation, and the pattern of redemption in Scripture."
 draft: false
 date_created: 2026-08-07
-date_modified: 2026-10-23
+date_modified: 2027-01-02
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
+  - anthropic/claude-opus-5.6
 ---
 
 # Sin
@@ -56,6 +57,14 @@ Sin, temptation, and the pattern of redemption in Scripture.
     God made us very good. Adam took the knowledge of good and evil by disobeying, and sin has run through human nature ever since, like leaven through dough. No washing of ours can lift it out. God washes us by the blood of His Son Jesus, creates a clean heart, and will finish the work in a new body.
 
     [:octicons-arrow-right-24: Read](the-knowledge-of-good-and-evil.md)
+
+-   __The Pattern of the First Sin__
+
+    ---
+
+    Genesis 3 shows how sin works: true words bent into a lie about God, an offer to be like Him, then hiding. Nine marks to know it by, in your own heart and in what you are taught.
+
+    [:octicons-arrow-right-24: Read](the-pattern-of-the-first-sin.md)
 
 -   __Why We Need Saving__
 

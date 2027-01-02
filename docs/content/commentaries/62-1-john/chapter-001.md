@@ -20,5 +20,6 @@ draft: false
 - [Sin and Sexual Immorality](../../sin/sexual-immorality.md) — 1:9
 - [Submission in Context](../../christian-life/submission-in-context.md) — 1:9
 - [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 1:7-9
+- [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 1:7-9
 - [They Were Given White Robes](../../last-things/they-were-given-white-robes.md) — 1:7
 <!-- commentary-index:auto-end -->

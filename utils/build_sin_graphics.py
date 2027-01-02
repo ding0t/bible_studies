@@ -1,4 +1,5 @@
-"""Draw the sin plates: four-states and ruined-and-made-new, both for sin/the-knowledge-of-good-and-evil.md.
+"""Draw the sin plates: four-states and ruined-and-made-new for sin/the-knowledge-of-good-and-evil.md, and
+nine-marks for sin/the-pattern-of-the-first-sin.md.
 
     python3 utils/build_sin_graphics.py
 
@@ -11,6 +12,10 @@ and the key says so. Jesus is named on the plate in words and is not drawn.
 ruined-and-made-new is a relationship plate: six of Scripture's pictures of what sin has done to us, each
 beside the same thing as God makes it new. Every row names the people the words were first said to, and a
 dashed note says that reading the six together of everyone born of Adam is the study's own step.
+
+nine-marks is a relationship plate: the nine marks of the first sin in the words of Genesis 3, each beside
+something God has said that answers it. The serpent runs down the first six, which are the lie at work, and
+stops where the last three begin. The pairing is the study's, so the arrows are dashed.
 """
 
 from pathlib import Path
@@ -444,9 +449,161 @@ PAIRS_DESC = (
     "2 Corinthians 5:17.")
 
 
+# --- nine-marks ----------------------------------------------------------------------------------
+
+SERPENT = "#6b7434"
+SERPENT_EDGE = "#3a401c"
+
+
+def fruit_icon():
+    return (f'<circle cx="0" cy="4" r="15" fill="{RED}" stroke="{INK}" stroke-width="1.8"/>'
+            f'<path d="M0 -10 Q1 -18 6 -21" stroke="{INK}" stroke-width="2.4" fill="none"/>'
+            f'<path d="M3 -14 Q14 -24 20 -14 Q12 -8 3 -14 Z" fill="{LEAF}" stroke="{LEAF_DARK}" stroke-width="1.4"/>')
+
+
+def leaf_icon():
+    """A fig leaf: five lobes on a stem."""
+    return (f'<path d="M0 22 V8 M0 10 C-8 14 -20 12 -19 3 C-14 4 -12 2 -12 -1 C-20 -3 -20 -14 -11 -15 C-9 -10 -6 -9 -4 -11 '
+            f'C-7 -19 -2 -24 0 -24 C2 -24 7 -19 4 -11 C6 -9 9 -10 11 -15 C20 -14 20 -3 12 -1 C12 2 14 4 19 3 '
+            f'C20 12 8 14 0 10 Z" fill="{LEAF}" stroke="{LEAF_DARK}" stroke-width="1.8" stroke-linejoin="round"/>'
+            f'<path d="M0 8 V-16 M0 4 L-12 5 M0 -2 L-12 -9 M0 4 L12 5 M0 -2 L12 -9" stroke="{LEAF_DARK}" stroke-width="1.1" fill="none"/>')
+
+
+def scales_icon():
+    return (f'<path d="M0 -20 V18 M-11 20 H11 M-18 -13 H18" stroke="{GOLD_EDGE}" stroke-width="2.8" fill="none" stroke-linecap="round"/>'
+            f'<path d="M-18 -13 L-25 4 H-11 Z M18 -13 L11 4 H25 Z" fill="none" stroke="{INK}" stroke-width="1.2"/>'
+            f'<path d="M-26 4 H-10 Q-12 12 -18 12 Q-24 12 -26 4 Z M10 4 H26 Q24 12 18 12 Q12 12 10 4 Z" fill="{GOLD}" stroke="{INK}" stroke-width="1.5"/>')
+
+
+def pointing_icon():
+    """A hand pointing away from itself."""
+    return (f'<path d="M-24 -7 H-13 V13 H-24 Z" fill="{EARTH_TINT}" stroke="{INK}" stroke-width="1.6"/>'
+            f'<path d="M-13 -6 L-2 -11 H2 L1 -5 H21 Q25 -5 25 -1.5 Q25 2 21 2 H6 Q10 3 9 6 Q9 8 7 8 Q8 13 3 13 H-6 L-13 11 Z" '
+            f'fill="#c79a72" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round"/>')
+
+
+# (group, [(mark, its words in Genesis 3, reference, pictogram, lead-in, God's answer, reference)])
+MARKS = [
+    ("What the lie says about God", [
+        ("It doubts His word", "“Did God really say...?”", "Genesis 3:1", "question",
+         "Jesus answered,", "“It is written”", "Matthew 4:4"),
+        ("It doubts His goodness", "“For God knows...”", "Genesis 3:5", "tree_garden",
+         None, "“He withholds no good thing from those who walk with integrity”", "Psalm 84:11"),
+        ("It denies His judgment", "“You will not surely die”", "Genesis 3:4", scales_icon,
+         None, "“Turn from your evil ways! For why should you die...?”", "Ezekiel 33:11"),
+    ]),
+    ("What the lie offers you", [
+        ("You will be like God", "“you will be like God”", "Genesis 3:5", "crown",
+         None, "“when Christ appears, we will be like Him”", "1 John 3:2"),
+        ("You will have secret knowledge", "“your eyes will be opened”", "Genesis 3:5", "eye",
+         "Christ,", "“in whom are hidden all the treasures of wisdom and knowledge”", "Colossians 2:3"),
+        ("It is good, and you can use it for good", "“good for food and pleasing to the eyes”", "Genesis 3:6", fruit_icon,
+         None, "“obedience is better than sacrifice”", "1 Samuel 15:22"),
+    ]),
+    ("What the sin does next", [
+        ("It spreads", "“She also gave some to her husband”", "Genesis 3:6", "people",
+         None, "“through the obedience of the one man the many will be made righteous”", "Romans 5:19"),
+        ("It hides", "“they hid themselves”", "Genesis 3:8", leaf_icon,
+         "God called,", "“Where are you?”", "Genesis 3:9"),
+        ("It blames", "“The woman whom You gave me”", "Genesis 3:12", pointing_icon,
+         None, "“If we confess our sins, He is faithful and just to forgive us our sins”", "1 John 1:9"),
+    ]),
+]
+
+
+def serpent(x, top, bottom):
+    """A body winding down the margin from a raised head at `top`, turned to the first mark as it speaks."""
+    n = 5
+    step = (bottom - top) / n
+    d = f"M{x + 14} {top} C{x - 24} {top - 4} {x - 24} {top + step * .3:.1f} {x} {top + step * .6:.1f}"
+    y = top + step * .6
+    for i in range(n - 1):
+        side = 24 if i % 2 == 0 else -24
+        d += f" C{x + side} {y + step * .3:.1f} {x + side} {y + step * .7:.1f} {x} {y + step:.1f}"
+        y += step
+    tail = f" Q{x + (24 if (n - 1) % 2 == 0 else -24)} {y + step * .2:.1f} {x} {bottom}"
+    out = []
+    tail = f"M{x} {y:.1f}{tail}"
+    # Edge first, then fill, so the narrower tail joins the body without a line across it.
+    for colour, trim in [(SERPENT_EDGE, 0), (SERPENT, 4)]:
+        out.append(f'<path d="{tail}" stroke="{colour}" stroke-width="{11 - trim}" fill="none" stroke-linecap="round"/>')
+        out.append(f'<path d="{d}" stroke="{colour}" stroke-width="{17 - trim}" fill="none" stroke-linecap="round"/>')
+    out.append(f'<path d="{d}" stroke="{GOLD}" stroke-width="2.4" stroke-dasharray="5 14" fill="none"/>')
+    hx = x + 18
+    out.append(f'<path d="M{hx + 15} {top + 1} h9 m0 0 l6 -4 m-6 4 l6 4" stroke="{RED}" stroke-width="1.8" fill="none"/>')
+    out.append(f'<path d="M{hx - 12} {top - 8} Q{hx + 6} {top - 15} {hx + 18} {top + 1} Q{hx + 6} {top + 12} {hx - 12} {top + 8} Z" '
+               f'fill="{SERPENT}" stroke="{SERPENT_EDGE}" stroke-width="2"/>')
+    out.append(f'<circle cx="{hx + 5}" cy="{top - 4}" r="2" fill="{INK}"/>')
+    return out
+
+
+def nine_marks():
+    lx, lw, rx = 100, 282, 420
+    rw = W - 34 - rx
+    out = heading("The nine marks", "The first sin in Genesis 3, and what God says to each mark", y=50)
+    y, n, ys = 112, 0, []
+    for g, (group, marks) in enumerate(MARKS):
+        out += banner(lx + lw / 2, y, lw - 30, group, fill=THREAD, size=13)
+        if g == 0:
+            out += banner(rx + rw / 2, y, rw - 40, "What God says", fill=GOLD_EDGE, size=13)
+        y += 40
+        for mark, words, ref, icon, lead, answer, aref in marks:
+            n += 1
+            left = [(mark, "title"), (words, "quote"), (ref, "ref")]
+            right = ([(lead, "body")] if lead else []) + [(answer, "quote"), (aref, "ref")]
+            row = max(76, rows_height(left, lw - 76) + 24, rows_height(right, rw - 24) + 24)
+            drawn = callable(icon)
+            # A drawn icon takes the same room as a named one, so every mark's words start on one line.
+            svg, _ = node(lx, y, lw, left, icon="question" if drawn else icon, icon_size=44, min_h=row, pad=12)
+            if drawn:
+                svg = [s for s in svg if not s.startswith("<g")]
+                svg.append(f'<g transform="translate({lx + 34} {y + row / 2:.1f}) scale(.88)">{icon()}</g>')
+            out += svg
+            svg, _ = node(rx, y, rw, right, min_h=row, pad=12, stroke=GOLD_EDGE, fill=GOLD_TINT, sw=1.8)
+            out += svg
+            out += arrow(lx + lw + 5, y + row / 2, rx - 5, y + row / 2, colour=GOLD_EDGE, dashed=True, width=2.2, head=10)
+            out.append(f'<circle cx="{lx}" cy="{y + 2:.1f}" r="12" fill="{INK}"/>')
+            out.append(text(lx, y + 7, str(n), 14, "middle", "bold", fill=PAPER))
+            ys.append((y, row))
+            y += row + 14
+        y += 12
+    out += serpent(47, ys[0][0] + 38, ys[5][0] + ys[5][1] - 6)
+    for k, (ry, row) in enumerate(ys[6:]):
+        # The serpent has gone; what is left in the margin is the leaves they sewed (Genesis 3:7).
+        out.append(f'<g transform="translate({[50, 62, 48][k]} {ry + row / 2:.1f}) rotate({[-24, 38, 150][k]}) scale(.72)" opacity=".8">{leaf_icon()}</g>')
+    note, nh = node(36, y, W - 72, [
+        ("The words on the left are Genesis 3. Setting these answers beside them is this study’s pairing, so the "
+         "arrows are dashed. Ezekiel spoke to the house of Israel, and Samuel to Saul. Genesis gives the serpent "
+         "no shape before the curse (Genesis 3:14), and names no fruit.", "muted")], dashed=True)
+    out += note
+    y += nh + 52
+    c, ch = closing(y, "“the Son of God was revealed, to destroy the works of the devil”", "1 John 3:8")
+    out += c
+    y += ch + 8
+    out.append(text(W / 2, y + 6, "Scripture quotations: BSB", 12, "middle", fill=MUTED))
+    y += 52
+    return "\n".join(svg_open(round(y), "The nine marks of the first sin, and what God says to each", marks_desc())
+                     + out + [credit(round(y)), "</svg>"]) + "\n"
+
+
+def marks_desc():
+    """Built from MARKS, so the alt text cannot drift from the plate."""
+    said, n = [], 0
+    for group, marks in MARKS:
+        said.append(f"{group}.")
+        for mark, words, ref, _, lead, answer, aref in marks:
+            n += 1
+            said.append(f"{n}: {mark[0].lower() + mark[1:]}, {words} ({ref}); beside it, {lead + ' ' if lead else ''}{answer} ({aref}).")
+    return ("Nine rows. On the left is each mark of the first sin in the words of Genesis 3, on the right something God "
+            "has said that answers it, with a dashed arrow between them. A serpent winds down beside marks 1 to 6, and "
+            "fallen fig leaves lie beside marks 7 to 9. " + " ".join(said) + " A dashed note says that the pairing is this "
+            "study's own. Closing verse: 1 John 3:8, the Son of God was revealed to destroy the works of the devil.")
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    for name, fn in [("four-states", four_states), ("ruined-and-made-new", ruined_and_made_new)]:
+    for name, fn in [("four-states", four_states), ("ruined-and-made-new", ruined_and_made_new),
+                     ("nine-marks", nine_marks)]:
         (OUT / f"{name}.svg").write_text(fn(), encoding="utf-8")
         print(f"wrote {OUT / name}.svg")
 

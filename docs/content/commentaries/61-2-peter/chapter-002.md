@@ -26,6 +26,7 @@ draft: false
 - [The Donkey and Her Prophet: How God Turned a Hired Curse into a Star](../../biblical-figures/the-donkey-and-her-prophet.md) — 2:15-16
 - [The King on a Donkey: The Humble Beast from Abraham to the Triumphal Entry](../../jesus/the-king-on-a-donkey.md) — 2:16
 - [The Nephilim: Sons of God and the Giants of Genesis](../../spiritual-beings/nephilim.md) — 2:4-5
+- [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 2:1
 - [The Way](../../jesus/the-way.md) — 2:2
 - [Those Who Sigh and Groan: A Heart After God's Own](../../christian-life/those-who-sigh-and-groan.md) — 2:7-9
 <!-- commentary-index:auto-end -->

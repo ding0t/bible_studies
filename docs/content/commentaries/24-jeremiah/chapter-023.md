@@ -18,4 +18,5 @@ draft: false
 - [The Bright Morning Star: How Scripture Uses 'Star'](../../jesus/the-bright-morning-star.md) — 23:5
 - [The Names of God](../../god/names-of-god.md) — 23:5-6
 - [The Names of Jesus](../../jesus/names-of-jesus.md) — 23:5-6
+- [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 23:15-17
 <!-- commentary-index:auto-end -->

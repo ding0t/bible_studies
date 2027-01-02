@@ -163,7 +163,8 @@ The roles anyone may fill, varied by `tone` so a crowd is not clones:
   19:12's many crowns, set by `y` on a rider's head). `y` defaults to
   the ground line; `s` scales. **`n` with `x2` draws a counted row**, so twelve baskets are twelve;
   stack two rows for a heap that still counts.
-  `face = "left"` turns a prop round, so a flock can walk toward its shepherd.
+  `back = true` draws a prop behind everyone, for a `mountain` with a figure on its summit
+  (`the-pattern-of-the-first-sin` panel 5). `face = "left"` turns a prop round, so a flock can walk toward its shepherd.
 - `stance = "sit"` seats a figure cross-legged. A seated crowd at `s = 0.4` with a negative `dy`
   sits in the background, behind the speakers.
 - `s = 0.8` on cast entries draws them smaller, which buys bubble room in a half-width panel under a

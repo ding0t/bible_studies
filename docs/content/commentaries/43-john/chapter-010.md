@@ -30,6 +30,7 @@ draft: false
 - [The Cups Jesus Drank](../../jesus/the-cups-jesus-drank.md) — 10:18
 - [The Lord's Supper: Do This in Remembrance of Me](../../feasts/lords-supper.md) — 10:9
 - [The Names of Jesus](../../jesus/names-of-jesus.md) — 10:9-11
+- [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 10:10
 - [Those Called Gods: Judges, Angels and the Powers Over the Nations](../../spiritual-beings/those-called-gods.md) — 10:34-36
 - [Verses Often Misquoted](../../scripture/verses-often-misquoted.md) — 10:21
 - [What the Scripture Links Reveal](../../scripture/what-the-links-reveal.md) — 10:34

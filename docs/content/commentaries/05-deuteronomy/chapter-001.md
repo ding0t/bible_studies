@@ -18,4 +18,5 @@ draft: false
 - [The Bright Morning Star: How Scripture Uses 'Star'](../../jesus/the-bright-morning-star.md) — 1:10
 - [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 1:39
 - [The Nephilim: Sons of God and the Giants of Genesis](../../spiritual-beings/nephilim.md) — 1:28
+- [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 1:27
 <!-- commentary-index:auto-end -->

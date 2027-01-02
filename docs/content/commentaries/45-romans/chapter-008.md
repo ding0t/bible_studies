@@ -37,6 +37,7 @@ draft: false
 - [The King's Invitation: The Wedding Feast of Matthew 22](../../salvation/the-kings-invitation.md) — 8:28-30
 - [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 8:1-9
 - [The Names of the Holy Spirit](../../holy-spirit/names-of-the-holy-spirit.md) — 8:2
+- [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 8:32
 - [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 8:32
 - [The Unforgiving Servant: A Debt No Servant Could Pay](../../salvation/the-unforgiving-servant.md) — 8:1
 - [The Wife of the Lamb](../../israel-and-church/wife-of-the-lamb.md) — 8:15-17

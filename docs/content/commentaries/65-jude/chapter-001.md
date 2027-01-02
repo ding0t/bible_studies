@@ -33,6 +33,7 @@ draft: false
 - [The Donkey and Her Prophet: How God Turned a Hired Curse into a Star](../../biblical-figures/the-donkey-and-her-prophet.md) — 1:11
 - [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 1:1-2
 - [The Nephilim: Sons of God and the Giants of Genesis](../../spiritual-beings/nephilim.md) — 1:6-7
+- [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 1:4
 - [The Restrainer](../../last-things/the-restrainer.md) — 1:9
 - [The Two Witnesses](../../last-things/two-witnesses.md) — 1:14-15
 - [The Way](../../jesus/the-way.md) — 1:11

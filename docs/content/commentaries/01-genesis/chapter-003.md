@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 3:1-13 (primary passage)
 - [A Thousand Years in Your Sight](../../last-things/a-thousand-years-in-your-sight.md) — 3:19
 - [As the Snake Was Lifted Up: The Bronze Serpent and the Son of Man](../../jesus/as-the-snake-was-lifted.md) — 3:14-15
 - [Before Aaron: Who Offered Sacrifice?](../../jesus/priesthood-before-sinai.md) — 3:23-24

@@ -17,5 +17,6 @@ draft: false
 - [Fully God, Fully Man](../../jesus/fully-god-fully-man.md) — 6:16
 - [Idolatry](../../sin/idolatry.md) — 6:9-10
 - [Test the Spirits: Recognising False Teachers and Wolves](../../christian-life/test-the-spirits.md) — 6:3-5
+- [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 6:20-21
 - [We Shall All Be Changed](../../last-things/we-shall-all-be-changed.md) — 6:16
 <!-- commentary-index:auto-end -->

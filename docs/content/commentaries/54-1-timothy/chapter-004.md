@@ -15,4 +15,5 @@ draft: false
 - [Deliverance and the Edge of Sorcery](../../spiritual-beings/deliverance/deliverance-and-the-edge-of-sorcery.md) — 4:1
 - [Submission in Context](../../christian-life/submission-in-context.md) — 4:3
 - [Test the Spirits: Recognising False Teachers and Wolves](../../christian-life/test-the-spirits.md) — 4:1-3
+- [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 4:3-4
 <!-- commentary-index:auto-end -->

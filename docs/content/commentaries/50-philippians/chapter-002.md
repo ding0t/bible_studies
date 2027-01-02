@@ -30,6 +30,7 @@ draft: false
 - [The Labourers in the Vineyard: Is Your Eye Evil Because I Am Good?](../../salvation/the-labourers-in-the-vineyard.md) — 2:5-8
 - [The Names of God](../../god/names-of-god.md) — 2:9-11
 - [The Names of Jesus](../../jesus/names-of-jesus.md) — 2:9-11
+- [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 2:5-8
 - [The Restrainer](../../last-things/the-restrainer.md) — 2:15
 - [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 2:5-11
 - [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 2:13

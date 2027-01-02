@@ -28,6 +28,7 @@ draft: false
 - [The King's Invitation: The Wedding Feast of Matthew 22](../../salvation/the-kings-invitation.md) — 10:11-15
 - [The Olivet Discourse](../../last-things/olivet-discourse.md) — 10:35-36
 - [The Parables of the Olivet Discourse](../../last-things/olivet-discourse-parables.md) — 10:40-42
+- [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 10:16
 - [Thomas](../../biblical-figures/thomas.md) — 10:3
 - [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 10:42
 - [Where Two or Three Are Gathered](../../israel-and-church/where-two-or-three-are-gathered.md) — 10:3

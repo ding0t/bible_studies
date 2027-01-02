@@ -27,6 +27,7 @@ draft: false
 - [The Kinsman Redeemer: Boaz, Ruth, and the Right to Buy Back](../../jesus/kinsman-redeemer.md) — 2:11
 - [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 2:14
 - [The Nephilim: Sons of God and the Giants of Genesis](../../spiritual-beings/nephilim.md) — 2:14
+- [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 2:14
 - [Those Called Gods: Judges, Angels and the Powers Over the Nations](../../spiritual-beings/those-called-gods.md) — 2:6-7
 - [Three Days and Three Nights](../../jesus/three-days-and-three-nights.md) — 2:14-15
 - [Weighing the Prophecies: The Ledger of the Prophecies of Christ in Depth](../../jesus/weighing-the-prophecies.md) — 2:11-12

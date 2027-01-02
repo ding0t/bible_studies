@@ -28,6 +28,7 @@ draft: false
 - [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 4:22-24
 - [The Lord's Prayer: What Jesus Taught Us About How to Pray](../../christian-life/lords-prayer.md) — 4:32
 - [The Names of the Holy Spirit](../../holy-spirit/names-of-the-holy-spirit.md) — 4:30
+- [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 4:14
 - [The Unforgiving Servant: A Debt No Servant Could Pay](../../salvation/the-unforgiving-servant.md) — 4:32
 - [They Were Given White Robes](../../last-things/they-were-given-white-robes.md) — 4:1
 - [Those Who Sigh and Groan: A Heart After God's Own](../../christian-life/those-who-sigh-and-groan.md) — 4:30

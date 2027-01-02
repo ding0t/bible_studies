@@ -2617,7 +2617,9 @@ def _stage(w, h, p, key):
         if pr.get("front"):
             front.append((py - 0.5, svg))
         else:
-            drawn.append((py - 0.5, svg, False))
+            # Things are drawn in order of the ground they stand on, so a hill would hide whoever stands on
+            # its summit; `back` puts it behind everyone.
+            drawn.append((-1 if pr.get("back") else py - 0.5, svg, False))
     for e in _expand_cast(p.get("cast", [])):
         fy = gy + 6 + (e.get("dy", 0)) * h
         fx = e["x"] * w

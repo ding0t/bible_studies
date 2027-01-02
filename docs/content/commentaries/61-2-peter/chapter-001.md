@@ -24,6 +24,7 @@ draft: false
 - [The Day Is Near](../../last-things/day-is-near.md) — 1:16
 - [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 1:4
 - [The Lord's Supper: Do This in Remembrance of Me](../../feasts/lords-supper.md) — 1:12-13
+- [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 1:3
 - [Through a Glass, Darkly](../../christian-life/through-a-glass-darkly.md) — 1:16-19
 - [Weighing the Prophecies: The Ledger of the Prophecies of Christ in Depth](../../jesus/weighing-the-prophecies.md) — 1:21
 - [What Literary Criticism Declares: Many Writers, One Story](../../scripture/what-literary-criticism-declares.md) — 1:19-21

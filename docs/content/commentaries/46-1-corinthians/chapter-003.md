@@ -22,6 +22,7 @@ draft: false
 - [Teaching the Lord's Prayer at Home](../../christian-life/teaching-the-lords-prayer-at-home.md) — 3:6
 - [The Labourers in the Vineyard: Is Your Eye Evil Because I Am Good?](../../salvation/the-labourers-in-the-vineyard.md) — 3:8
 - [The Names of the Holy Spirit](../../holy-spirit/names-of-the-holy-spirit.md) — 3:16
+- [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 3:2
 - [The Rapture of the Church](../../last-things/rapture.md) — 3:11-15
 - [The Restrainer](../../last-things/the-restrainer.md) — 3:16
 - [Through a Glass, Darkly](../../christian-life/through-a-glass-darkly.md) — 3:1

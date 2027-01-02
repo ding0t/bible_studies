@@ -458,6 +458,7 @@ free gift of God is eternal life in Christ Jesus our Lord" (Romans 6:23, ESV). T
 - [Grace](../salvation/grace.md) — week two: God's favour given freely to people who had earned the
   opposite.
 - [Pride](pride.md) — "you will be like God", and pride through Scripture.
+- [The Pattern of the First Sin](the-pattern-of-the-first-sin.md) — nine marks of the lie in the garden, and what God says to each.
 - [Sin and Idolatry](idolatry.md) — the heart that sets up something in God's place.
 - [Forgive Us Our Debts](../christian-life/forgiveness.md) — Romans 5:8-10 and the forgiveness that
   came before anyone asked.

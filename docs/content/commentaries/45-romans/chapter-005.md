@@ -23,6 +23,7 @@ draft: false
 - [Passover: When I See the Blood](../../feasts/passover.md) — 5:8-9
 - [Taken Before Judgment: Enoch, Noah, Lot and Elijah](../../last-things/taken-before-judgment.md) — 5:14
 - [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 5:12-19
+- [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 5:12-19
 - [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 5:8
 - [They Were Given White Robes](../../last-things/they-were-given-white-robes.md) — 5:18
 - [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 5:3-4

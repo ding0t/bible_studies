@@ -13,5 +13,6 @@ draft: false
 ## Studies referencing this chapter
 
 - [The King on a Donkey: The Humble Beast from Abraham to the Triumphal Entry](../../jesus/the-king-on-a-donkey.md) — 13:24-28
+- [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 13:16-22
 - [What Literary Criticism Declares: Many Writers, One Story](../../scripture/what-literary-criticism-declares.md) — 13:2
 <!-- commentary-index:auto-end -->

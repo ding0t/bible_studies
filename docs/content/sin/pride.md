@@ -8,7 +8,7 @@ draft: false
 primary_passage: "Proverbs 16:18"
 bible_references: ["Daniel 4:29-37", "Genesis 3:5", "Genesis 2:9", "Genesis 3:6", "Exodus 20:17", "Joshua 7:21", "Deuteronomy 8:11-17", "Isaiah 2:10-12", "Isaiah 14:11", "Proverbs 8:13", "Proverbs 6:16-17", "Proverbs 16:5", "Proverbs 29:23", "Proverbs 3:34", "Obadiah 1:3-4", "Mark 7:21-23", "2 Chronicles 26:16", "2 Chronicles 32:25-26", "1 Corinthians 4:7", "1 Corinthians 4:18", "1 Corinthians 8:1", "1 Timothy 3:6", "Luke 18:9-14", "James 4:6", "James 4:13-16", "1 John 2:16", "3 John 1:9", "Acts 12:21-23", "Acts 14:11-15", "Ezekiel 28:2", "2 Thessalonians 2:3-8", "1 John 3:2", "2 Chronicles 26:19-21", "Psalm 82:1-8", "John 10:33-36", "2 Peter 1:4", "Colossians 2:18", "Luke 1:51-52", "Revelation 18:7-8", "Isaiah 14:4-21", "Ezekiel 28:11-19", "Luke 10:15-18", "Revelation 12:9", "Jeremiah 9:23-24", "1 Corinthians 1:28-31", "Romans 3:24-27", "Galatians 6:14", "1 Peter 5:7", "Numbers 13:33", "Numbers 14:1-4", "Numbers 14:11", "Numbers 14:39-45", "Deuteronomy 1:41-43", "Habakkuk 2:4", "Galatians 3:3", "Galatians 5:4", "Philippians 3:4-9", "Romans 8:30", "Philippians 1:6", "Revelation 3:14-18", "Hosea 12:8", "1 Corinthians 5:2"]
 date_created: 2026-09-28
-date_modified: 2026-11-15
+date_modified: 2027-01-02
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -116,7 +116,8 @@ ESV). Pride forgets the Giver and credits the self.
 
 At its root, pride wants God's place. The serpent's offer to Eve was "you will be like God, knowing
 good and evil" (Genesis 3:5, ESV). Eve was already made in God's image. The temptation was to have
-God's place without God. Every later form of pride has that shape.
+God's place without God. Every later form of pride has that shape. [The Pattern of the First
+Sin](the-pattern-of-the-first-sin.md) sets this offer among the nine marks of that first sin.
 
 Eve then judged the tree by her own eyes. Genesis 2:9 calls the trees God gave
 <span dir="rtl">נֶחְמָד</span> (*nechmad*, H2530, "pleasant") and <span dir="rtl">טוֹב</span>
@@ -145,7 +146,8 @@ God's majesty is His own. A person who lifts himself up takes a height that was 
 Two more words fill out the picture. The second half of Proverbs 16:18 has
 <span dir="rtl">גֹּבַהּ רוּחַ</span> (*govah ruach*, H1363), "height of spirit." And
 <span dir="rtl">זָדוֹן</span> (*zadon*, H2087) is presumption, the pride that takes liberties. Obadiah
-uses it for Edom: "The pride of your heart has deceived you" (Obadiah 1:3, ESV).
+uses it for Edom: "The pride of your heart has deceived you" (Obadiah 1:3, ESV). *Deceived* is
+<span dir="rtl">נָשָׁא</span> (*nasha*, H5377), the verb Eve used of the serpent (Genesis 3:13).
 
 ### Showing off, smoke and swelling
 
@@ -480,6 +482,8 @@ Humility](../christian-life/humility.md).
 
 ### On this site
 
+- [The Pattern of the First Sin](the-pattern-of-the-first-sin.md) — the companion to this study: the nine marks of the lie in the
+  garden, and how to know them in what you are taught.
 - [Precious Stones in Scripture](../god/precious-stones.md#stones-worn-and-stones-built) — the
   Hebrew of Ezekiel 28:13 names nine of the high priest's breastpiece stones; the Greek names all
   twelve, in the breastpiece's order.

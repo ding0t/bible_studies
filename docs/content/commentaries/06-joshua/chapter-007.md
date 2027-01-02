@@ -13,5 +13,6 @@ draft: false
 ## Studies referencing this chapter
 
 - [Pride](../../sin/pride.md) — 7:21
+- [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 7:1-21
 - [Why We Need Saving](../../sin/why-we-need-saving.md) — 7:21
 <!-- commentary-index:auto-end -->

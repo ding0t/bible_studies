@@ -14,5 +14,6 @@ draft: false
 
 - [Idolatry](../../sin/idolatry.md) — 17:5-8
 - [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 17:9
+- [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 17:15
 - [The Woman at the Well](../../jesus/woman-at-well.md) — 17:13
 <!-- commentary-index:auto-end -->

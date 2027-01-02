@@ -14,4 +14,5 @@ draft: false
 
 - [Idolatry](../../sin/idolatry.md) — 15:22-23
 - [Repentance](../../salvation/repentance.md) — 15:24-30
+- [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 15:9-23
 <!-- commentary-index:auto-end -->

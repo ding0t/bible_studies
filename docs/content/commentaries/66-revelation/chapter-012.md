@@ -18,6 +18,7 @@ draft: false
 - [Pride](../../sin/pride.md) — 12:9
 - [The Bright Morning Star: How Scripture Uses 'Star'](../../jesus/the-bright-morning-star.md) — 12:1-9
 - [The Harlot and the Bride](../../last-things/the-harlot-and-the-bride.md) — 12:9
+- [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 12:9
 - [The Rapture of the Church](../../last-things/rapture.md) — 12:5
 - [The Restrainer](../../last-things/the-restrainer.md) — 12:7-8
 - [The Thousand Years: What the Saints Do When Christ Reigns](../../last-things/the-thousand-years.md) — 12:9

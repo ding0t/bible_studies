@@ -1,0 +1,109 @@
+slug: "the-pattern-of-the-first-sin"
+title: "The Pattern of the First Sin"
+status: published # 2027-01-02, at the author's word
+target_path: "docs/content/sin/the-pattern-of-the-first-sin.md"
+
+# The author's brief, 2027-01-02, in the author's words:
+brief: |
+  How the first sin is a pattern to recognise in sin. Root sin of all: "You will be like God". We see it
+  thoroughly. Being aware of the lies of sin creeping in to corrupt sound doctrine. Indicators from the
+  first sin (find more if they are there too, and correct the order): part truth to make a lie;
+  questioning the goodness of God; you will be like God; you will have a power; you can use it for good;
+  secretive, must hide it.
+  Added the same day: the pride study should come up as a peer.
+  Added after the first draft: secrecy is also the promise of secret knowledge, the temptation of the tree and
+  of the New Testament churches too; counter the promise of secret or deeper knowledge, for a fuller life, with Christ.
+  Added after that: tell apart what some teachers offered, in effect Gnosticism, and the legitimate fullness of
+  knowledge in Christ, which is not hidden or kept for a select few. The early church fathers called it heresy too.
+
+primary_passage: "Genesis 3:1-13"
+supporting_passages: ["Genesis 1:26-27", "Genesis 2:16-17", "Genesis 3:15", "Genesis 3:21-22", "2 Corinthians 11:3-4", "2 Corinthians 11:13-15", "2 Corinthians 4:2", "Romans 7:11", "James 1:13-17", "Joshua 7:19-21", "1 Samuel 15:15-23", "Acts 8:18-23", "2 Peter 2:1-3", "Jude 1:4", "Galatians 2:4", "Obadiah 1:3", "Matthew 4:1-11", "Philippians 2:5-8", "1 John 1:5-9", "1 Timothy 2:14"]
+sibling_studies:
+  - {slug: "sin/pride", role: cited, use: build-on, note: "PEER, at the author's ask. Pride owns the root: wanting God's place, the 'You are gods' claims, Isaiah 14 and Ezekiel 28. This study takes 'you will be like God' as the centre of nine marks and links there. Enrichment to offer: Obadiah 1:3 'has deceived you' is the verb of Genesis 3:13 (nasha, H5377); Pride quotes Obadiah 1:3 without that link."}
+  - {slug: "sin/the-knowledge-of-good-and-evil", role: primary, use: build-on, note: "Same chapter, other question: what the knowledge is and what it did to our nature. Link for both."}
+  - {slug: "sin/why-we-need-saving", role: cited, use: build-on, note: "Already walks Genesis 3:1-13 in brief, with nechmad/tov, Achan, and exapatao in 2 Corinthians 11:3 and Romans 7:11. Keep those short here. It stops Achan's confession before 'hidden'; this study needs that step."}
+  - {slug: "scripture/verses-often-misquoted", role: cited, use: link, note: "Owns the misquotation in the garden and the devil's use of Psalm 91."}
+  - {slug: "christian-life/test-the-spirits", role: cited, use: link, note: "Owns testing a teacher, 2 Peter 2:1 pareisago and 2 Corinthians 11. Link at the doctrine section."}
+  - {slug: "christian-life/know-the-truth", role: cited, use: link, note: "Ephesians 4:14, the father of lies."}
+  - {slug: "sin/sorcery", role: cited, use: link, note: "Hidden knowledge and bought power; Simon in Acts 8."}
+  - {slug: "last-things/they-were-given-white-robes", role: cited, use: link, note: "Fig leaves and garments of skin."}
+  - {slug: "blog/2026-11-27-choose-what-you-will-study", role: prose, use: link, note: "House policy: error gets a short answer. So the doctrine section uses only Scripture's own cases and names no modern group."}
+genre: [ot-narrative, topical]
+
+thesis: "The first sin shows you how every sin works: true words bent into a lie about God, an offer to be like Him without Him, and then hiding; Paul feared the same lie would reach the church through its teaching, and Jesus, who is God and did not grasp at it, crushed the liar and calls you out of hiding."
+outline:
+  - {section: "Paul read Genesis 3 as a pattern", says: "2 Corinthians 11:3-4, Romans 7:11 and James 1:13-17 use the first sin to explain later sin, so Scripture itself gives the warrant."}
+  - {section: "How the lie works: true words, bent", says: "Eyes opened (Genesis 3:7) and like God (3:22) both came true. The lie was in what they were made to mean. This runs through marks 1 to 6; marks 7 to 9 are what the lie leaves behind."}
+  - {section: "What the lie says about God", says: "1 doubts His word (3:1). 2 doubts His goodness (3:1, 5). 3 denies His judgment (3:4)."}
+  - {section: "What the lie offers you", says: "4 you will be like God, the centre (3:5), to people already made in His likeness (1:26). 5 you will have knowledge, and so power. 6 it is good, and you can use it for good (3:6)."}
+  - {section: "What the sin does next", says: "7 it spreads: she gave (3:6). 8 it hides: leaves, trees, fear (3:7-10). 9 it blames, and the blame reaches God (3:12-13)."}
+  - {section: "The same steps again", says: "Achan: saw, coveted, took, hid. Saul: disobedience 'to sacrifice to the LORD'. Simon: 'give me this power', for the good of others."}
+  - {section: "When it comes into the church's teaching", says: "One table: each mark, the garden, the Old Testament, the New. The promise of secret knowledge (Thyatira, Ephesus, Colossae) is answered by the fullness of Christ (Colossians 2:3, 9-10; 1:26-28). In teaching the secrecy comes first (2 Peter 2:1; Jude 4; Galatians 2:4). 2 Corinthians 4:2 is the opposite, mark for mark."}
+  - {section: "Jesus and the way out of hiding", says: "He answered the tempter with what is written, did not grasp (Philippians 2:6), was promised in Genesis 3:15. God asks 'Where are you?', covers them, and 1 John 1:7-9 brings you into the light. We will be like Him, as a gift (1 John 3:2)."}
+word_budget: 4300
+word_budget_reason: "3500 as first planned; raised when the author added the promise of secret knowledge, then the distinction between Gnosticism and the fullness in Christ, which no sibling covers."
+
+stages:
+  scoping: {done: true, notes: "New study: no sibling sets the whole pattern out or carries it into doctrine."}
+  exegesis:
+    historical_context: {done: true, notes: "Genesis 2:4-3:24, Moses to Israel. Nothing in the reading turns on background."}
+    literary_context:
+      done: true
+      notes: "One Hebrew paragraph, Genesis 2:4-3:15. The narrator says 'the LORD God' 20 times in 2:4-3:24; from 3:1b to 3:5 the serpent and the woman say only 'God'. Arummim (naked, 2:25) sets up arum (crafty, 3:1)."
+    content_word_studies:
+      done: true
+      notes: "God gave 'akhol tokhel' (you may freely eat, 2:16) and 'mot tamut' (you will surely die, 2:17). The serpent turns 'from every tree' into 'not from any tree', then puts 'not' in front of God's own 'surely die' (lo mot temutun, 3:4). The woman leaves out 'freely' and 'surely' and adds 'touch'; the text does not say whose addition it was, and Irenaeus says she 'simply related the command' (5.23.1)."
+      terms:
+        - {word: "עָרוּם", language: hebrew, transliteration: "arum", strongs_id: "H6175", gloss: "crafty, prudent", notes: "11 uses; 8 in Proverbs, all praise. The word is neutral: cleverness, put to a bad end here."}
+        - {word: "נָשָׁא", language: hebrew, transliteration: "nasha", strongs_id: "H5377", gloss: "deceive", notes: "Genesis 3:13 and Obadiah 1:3, 'the pride of your heart has deceived you'."}
+        - {word: "ἐξαπατάω", language: greek, transliteration: "exapatao", strongs_id: "G1818", gloss: "deceive", notes: "6 NT uses, all Paul: Romans 7:11; 16:18; 1 Corinthians 3:18; 2 Corinthians 11:3; 2 Thessalonians 2:3; 1 Timothy 2:14."}
+        - {word: "πανουργία", language: greek, transliteration: "panourgia", strongs_id: "G3834", gloss: "craftiness", notes: "5 NT uses. The serpent's in 2 Corinthians 11:3, renounced in 4:2, false teaching in Ephesians 4:14. The Septuagint has phronimotatos at Genesis 3:1, but it has panourgos for arum in 7 of the 11 uses (Proverbs and Job), so panourgia does reach back to the Hebrew word."}
+  hermeneutics:
+    cultural_vs_transcultural: {done: true, notes: "Narrative alone would not establish a pattern. Paul and James do."}
+    theological_principle: {done: true, notes: "Sin is a lie believed about God before it is a deed."}
+    application_draft: {done: true, notes: "In the draft."}
+  cross_reference:
+    done: true
+    cross_refs:
+      - {ref: "2 Corinthians 11:3-4", relation: "Paul applies Genesis 3 to false teaching by name"}
+      - {ref: "2 Corinthians 4:2", relation: "secret and shameful ways, craftiness, distorting the word: all renounced"}
+      - {ref: "James 1:13-17", relation: "blame God, desire, sin, death; 'do not be deceived', every good gift is from Him"}
+      - {ref: "Joshua 7:21", relation: "saw, good (tovah), coveted (chamad), took, hidden"}
+    translations_compared: ["BSB", "WEB", "ASV", "ESV"]
+    divergences_noted: "2 Corinthians 4:2: the BSB has 'deceit' for panourgia; the ASV's 'craftiness' keeps the link to 11:3."
+  drafting: {done: true, file: "docs/content/sin/the-pattern-of-the-first-sin.md"}
+  review: {done: true, validated: true}
+
+evidence:
+  - {id: nasha-gen3, what: "Genesis 3:13 has nasha", tool: bible_interlinear, args: {reference: "Gen 3:13"}, expect_contains: "H5377", checked: 2027-01-02}
+  - {id: nasha-obad, what: "Obadiah 1:3 has nasha", tool: bible_interlinear, args: {reference: "Obad 1:3"}, expect_contains: "H5377", checked: 2027-01-02}
+  - {id: nasha-jer, what: "Jeremiah 29:8 has nasha, of false prophets", tool: bible_interlinear, args: {reference: "Jer 29:8"}, expect_contains: "H5377", checked: 2027-01-02}
+  - {id: exapatao-nt, what: "exapatao comes 6 times in the NT", tool: bible_concordance, args: {strongs: G1818, work_id: macula-greek-sblgnt}, expect_count: 6, checked: 2027-01-02}
+  - {id: panourgia-nt, what: "panourgia comes 5 times in the NT", tool: bible_concordance, args: {strongs: G3834, work_id: macula-greek-sblgnt}, expect_count: 5, checked: 2027-01-02}
+  - {id: arum-11, what: "arum comes 11 times", tool: bible_concordance, args: {strongs: H6175, work_id: macula-hebrew-wlc}, expect_count: 11, checked: 2027-01-02}
+  - {id: lord-god-20, what: "'the LORD God' comes 20 times in Genesis, all in chapters 2 and 3", tool: bible_search, args: {phrase: "יהוה אלהים", translation: morphhb-wlc, book: Genesis}, expect_contains: '"occurrences": 20', checked: 2027-01-02}
+  - {id: josh7-chamad, what: "Achan coveted: chamad", tool: bible_interlinear, args: {reference: "Josh 7:21"}, expect_contains: "H2530", checked: 2027-01-02}
+  - {id: josh7-tov, what: "the cloak was good: tov", tool: bible_interlinear, args: {reference: "Josh 7:21"}, expect_contains: "H2896", checked: 2027-01-02}
+  - {id: prov14-arum, what: "the prudent man of Proverbs 14:15 is arum", tool: bible_interlinear, args: {reference: "Prov 14:15"}, expect_contains: "H6175", checked: 2027-01-02}
+  - {id: gen3-1-lxx, what: "the Greek of Genesis 3:1 has phronimotatos", tool: bible_passage, args: {reference: "Gen 3:1", translation: ebible-grcbrent}, expect_contains: "φρονιμώτατος", checked: 2027-01-02}
+  - {id: col2-9-pleroma, what: "fullness in Colossians 2:9 is pleroma", tool: bible_interlinear, args: {reference: "Col 2:9"}, expect_contains: "πλήρωμα", checked: 2027-01-02}
+  - {id: col2-10-pleroo, what: "made full in Colossians 2:10 is pleroo", tool: bible_interlinear, args: {reference: "Col 2:10"}, expect_contains: "πληρόω", checked: 2027-01-02}
+  - {id: col2-3-apokryphos, what: "hidden in Colossians 2:3 is apokryphos", tool: bible_interlinear, args: {reference: "Col 2:3"}, expect_contains: "ἀπόκρυφος", checked: 2027-01-02}
+  - {id: gnosis-1tim, what: "knowledge in 1 Timothy 6:20 is gnosis", tool: bible_interlinear, args: {reference: "1 Tim 6:20"}, expect_contains: "γνῶσις", checked: 2027-01-02}
+  - {id: teleios-1cor, what: "mature in 1 Corinthians 2:6 is teleios", tool: bible_interlinear, args: {reference: "1 Cor 2:6"}, expect_contains: "τέλειος", checked: 2027-01-02}
+  - {id: teleios-col, what: "perfect in Colossians 1:28 is teleios", tool: bible_interlinear, args: {reference: "Col 1:28"}, expect_contains: "τέλειος", checked: 2027-01-02}
+open_questions:
+  - "Decided 2027-01-02: thesis, outline and nine marks approved."
+  - "Decided 2027-01-02: by 'root' the author means pattern. The page says pattern and never calls it the root sin."
+  - "Decided 2027-01-02: the teaching section uses the relevant Old and New Testament cases, and names no modern group."
+  - "Marks 5 and 6 (power; use it for good) are weaker in Genesis 3 than in later Scripture. Genesis gives knowledge, wisdom and 'good'; Acts 8:19 and 1 Samuel 15:15 give power and the good excuse. The draft must say which comes from where."
+  - "1 Timothy 2:14: Adam was not deceived. The lie explains the woman; the man ate with his eyes open. Say so, since deceit does not excuse."
+  - "Done at publish: linked back from pride, the-knowledge-of-good-and-evil, why-we-need-saving and test-the-spirits."
+  - "Drawn 2027-01-02 at the author's ask: the nine-marks plate (utils/build_sin_graphics.py) and the comic (docs/data/comics/the-pattern-of-the-first-sin.toml), both in the BSB. The pairing of an answer with each mark, and of the garden with the wilderness, is the study's own, and both drawings say so."
+  - "Reviewed 2027-01-02 by a separate agent: seven errors and nine overstatements found, all corrected. Its second pass on the rewritten parts found ten more points, all corrected. Read the same day by another: outline now lists the nine marks, the secret-knowledge part split in two, the table cut to three columns for phones, six questions."
+  - "1 Timothy 6:20 and Colossians 2:18 do not say a secret was on offer, so the page dates the Gnostic schools to the second century and does not call the teachers at Ephesus or Colossae Gnostics."
+  - "Decided 2027-01-02: Jeremiah 29:8 (nasha, the verb of Genesis 3:13) added to the teaching section."
+resources_consulted:
+  - {type: other, title: "Against Heresies 1.preface.2; 1.1.3; 1.3.1; 1.3.4; 3.2.1; 3.15.1-2; 3.23.5; 4.preface.4; 5.23.1", author: "Irenaeus, about 180", note: "Error 'is never set forth in its naked deformity'; the serpent's falsehoods in order; Adam hides in confusion."}
+  - {type: lexicon, title: "Brown-Driver-Briggs; UBS Dictionary of Biblical Hebrew", author: "", note: "nasha, arum, through bible_word_study"}
+last_updated: "2027-01-02"

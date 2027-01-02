@@ -18,5 +18,6 @@ draft: false
 - [Prayer: Communion with God](../../christian-life/prayer-as-communion.md) — 32:11-14
 - [Sin and Sexual Immorality](../../sin/sexual-immorality.md) — 32:6
 - [The Angel of the LORD: God the Son Before Bethlehem](../../jesus/the-angel-of-the-lord.md) — 32:34
+- [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 32:4-5
 - [Weeks: Fifty Days to Pentecost](../../feasts/weeks.md) — 32:28
 <!-- commentary-index:auto-end -->
