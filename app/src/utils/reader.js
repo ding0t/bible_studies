@@ -44,8 +44,9 @@ export function parseHash(hash, saved = {}) {
   return { ref, view: view === TIME && ref.v1 === undefined ? DEFAULTS.view : view, cols: cols.length ? cols : saved.cols ?? DEFAULTS.cols };
 }
 
-export function refCode({ book, c1, v1, v2 }) {
-  return `${book} ${c1}${v1 === undefined ? '' : `:${v1}${v2 !== undefined && v2 !== v1 ? `-${v2}` : ''}`}`;
+// Read shows a chapter at a time, so a passage that runs on into the next is opened at its first verse.
+export function refCode({ book, c1, v1, c2 = c1, v2 }) {
+  return `${book} ${c1}${v1 === undefined ? '' : `:${v1}${v2 !== undefined && v2 !== v1 && c2 === c1 ? `-${v2}` : ''}`}`;
 }
 
 export function toHash({ ref, view, cols }) {

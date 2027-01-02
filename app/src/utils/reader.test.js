@@ -8,6 +8,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import {
   chapterCounts, columnsFor, englishSegments, fathersAt, joinedMeaning, layoutBlocks, neighbour, nthUse, parseHash, refCode, toHash, usedIn, wordsOf,
 } from './reader.js';
+import { parseRef } from './scriptureRefs.js';
 
 const ASSETS = new URL('../../../docs/content/assets/', import.meta.url);
 const json = (path) => JSON.parse(readFileSync(new URL(path, ASSETS)));
@@ -27,6 +28,11 @@ test('a mistyped address still opens a chapter, and Through time needs a verse',
   assert.equal(refCode(parseHash('', { ref: 'John 3' }).ref), 'John 3');
   assert.equal(refCode(parseHash('#ref=Jude 1').ref), 'Jude 1');
   assert.equal(refCode(parseHash('#ref=ps 40').ref), 'Ps 40');
+});
+
+test('a passage that runs on into the next chapter opens at its first verse', () => {
+  assert.equal(refCode(parseRef('Isaiah 52:13-53:12')), 'Isa 52:13');
+  assert.equal(refCode(parseRef('Genesis 11:10-32')), 'Gen 11:10-32');
 });
 
 test('the next chapter crosses into the next book and stops at the ends', () => {
