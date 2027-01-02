@@ -16,6 +16,7 @@ import re
 from pathlib import Path
 
 from lib import larkin
+from lib.serpent import serpent_body, serpent_head
 from lib.larkin import (W, INK, MUTED, PAPER, CARD, RED, GOLD, GOLD_EDGE, GOLD_TINT, esc, text, svg_open, heading, banner,
                         cloud as larkin_cloud)
 
@@ -1701,20 +1702,14 @@ def prop_thicket(x, y, s):
 
 
 def prop_serpent(x, y, s):
-    """The serpent, "more crafty than any other beast of the field" (Genesis 3:1), its head raised toward
-    the one it speaks to. Genesis gives it no form before the curse ("on your belly you shall go",
-    Genesis 3:14), so a comic drawing it says so in its `note`. Faces right; about 46 units tall."""
-    body = "#6f7a3a"
-    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})">'
-            '<ellipse cx="-4" cy="-3" rx="34" ry="5" fill="#00000022"/>'
-            f'<path d="M-36 -4 Q-30 -14 -14 -10 Q4 -6 10 -14 Q14 -24 4 -30 Q-6 -36 2 -42 Q8 -46 16 -44" fill="none" '
-            f'stroke="#3e4520" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>'
-            f'<path d="M-36 -4 Q-30 -14 -14 -10 Q4 -6 10 -14 Q14 -24 4 -30 Q-6 -36 2 -42 Q8 -46 16 -44" fill="none" '
-            f'stroke="{body}" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>'
-            '<path d="M-30 -9 l3 -2 M-20 -10 l3 -2 M-8 -9 l3 -2 M6 -12 l2 -3 M8 -24 l-3 -2 M0 -34 l-3 -1" stroke="#c9b24a" stroke-width="1.6"/>'
-            f'<path d="M12 -48 Q22 -52 28 -45 Q24 -40 14 -40 Z" fill="{body}" stroke="#3e4520" stroke-width="1.1"/>'
-            '<circle cx="21" cy="-47" r="1.4" fill="#1a1a0a"/>'
-            '<path d="M28 -45 l7 -1 m-7 1 l6 2" stroke="#a5421f" stroke-width="1" fill="none"/></g>')
+    """The serpent, "more crafty than any beast of the field" (Genesis 3:1), its head raised toward the one
+    it speaks to; lib/serpent.py says what the text gives it. Faces right; about 48 units tall."""
+    # Drawn three times over and scaled down, so the scales keep their detail at a comic's size.
+    path = [(34, -134), (10, -138), (-8, -122), (0, -98), (26, -76), (34, -46), (10, -22), (-30, -18), (-66, -30),
+            (-94, -22), (-112, -8), (-126, -10)]
+    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({s / 3:.4f})">'
+            '<ellipse cx="-34" cy="-8" rx="104" ry="13" fill="#00000022"/>'
+            + "".join(serpent_body(path, neck=14, girth=25) + serpent_head(30, -134, 6, .98)) + '</g>')
 
 
 DONKEY = "#8d8478"
