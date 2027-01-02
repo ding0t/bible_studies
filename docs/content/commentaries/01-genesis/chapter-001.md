@@ -31,6 +31,7 @@ draft: false
 - [The Names of the Holy Spirit](../../holy-spirit/names-of-the-holy-spirit.md) — 1:2
 - [The Nephilim: Sons of God and the Giants of Genesis](../../spiritual-beings/nephilim.md) — 1:24-25
 - [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 1:26-28
+- [The Potter and the Clay](../../salvation/the-potter-and-the-clay.md) — 1:31
 - [The Zadok Calendar](../../feasts/zadok-calendar.md) — 1:14-19
 - [Those Called Gods: Judges, Angels and the Powers Over the Nations](../../spiritual-beings/those-called-gods.md) — 1:1
 - [What World Population Declares: Biblical Chronology and the Arithmetic of Growth](../../chronology/world-population-declares-gods-creation-and-biblical-truth.md) — 1:20-21

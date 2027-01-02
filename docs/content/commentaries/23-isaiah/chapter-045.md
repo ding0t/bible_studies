@@ -18,5 +18,6 @@ draft: false
 - [Prophecy Events and Times](../../last-things/prophecy-events-times.md) — 45:13
 - [The Judgment Seat of Christ](../../last-things/judgment-seat-of-christ.md) — 45:23
 - [The Names of God](../../god/names-of-god.md) — 45:23
+- [The Potter and the Clay](../../salvation/the-potter-and-the-clay.md) — 45:9-13
 - [What Literary Criticism Declares: Many Writers, One Story](../../scripture/what-literary-criticism-declares.md) — 45:21
 <!-- commentary-index:auto-end -->

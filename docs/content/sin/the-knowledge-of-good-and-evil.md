@@ -239,7 +239,8 @@ Genesis says the earth before the flood was "corrupt" (Genesis 6:11-12, BSB). Th
 God told Jeremiah to buy a linen loincloth, wear it, and then hide it in a crevice of the rocks. Many
 days later he dug it up, and "it was ruined—of no use at all" (Jeremiah 13:7, BSB). Later he watched a
 potter, and the pot in his hands "became flawed" (Jeremiah 18:4, BSB). "Corrupt", "ruined" and "flawed" are
-the same Hebrew verb in the same passive form.
+the same Hebrew verb in the same passive form. The potter made the flawed clay into another vessel, and
+[The Potter and the Clay](../salvation/the-potter-and-the-clay.md#at-the-potters-house) follows what he did.
 
 Both things were made well and for a purpose. The cloth was worn close to the body, as God had made
 His people "cling" to Him (Jeremiah 13:11, BSB). In these two pictures, corruption is a good thing spoiled

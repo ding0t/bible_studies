@@ -16,4 +16,5 @@ draft: false
 - [Adopted](../../salvation/adopted.md) — 43:6
 - [Foretold Long Ago: Why Fulfilled Prophecy Proves Jesus Is the Christ](../../jesus/foretold-long-ago.md) — 43:8-13
 - [Idolatry](../../sin/idolatry.md) — 43:7
+- [The Potter and the Clay](../../salvation/the-potter-and-the-clay.md) — 43:1-7
 <!-- commentary-index:auto-end -->

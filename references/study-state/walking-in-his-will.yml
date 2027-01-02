@@ -101,7 +101,7 @@ stages:
 open_questions:
   - "SETTLED 2026-12-10 (author): the study now holds the second view (moral will, wisdom and freedom under His sovereign will), giving the first its texts. Was -- Contested: is there an individual, specific will of God for each decision (traditional view) or the moral will plus freedom and wisdom within it (Garry Friesen, Decision Making and the Will of God)? Present both sides with textual reasons; Rom 12:2's will is defined by 12:3-15:13 (moral), but Acts 16 and James 4:15 show God directing particulars."
   - "Run bible_trace on Rom 12:2 and Col 1:9 in Phase 6."
-  - "PENDING LINK (simplify 2026-12-14): '#### The potter in Romans 9, a contested reading' forked to docs/content/salvation/the-potter-and-the-clay.md (draft). When it is published, add a one-line pointer and link under '### Vessels for honourable use' and in On this site; until then no link (Check 24)."
+  - "DONE 2027-01-02, published and linked. Was: PENDING LINK (simplify 2026-12-14): '#### The potter in Romans 9, a contested reading' forked to docs/content/salvation/the-potter-and-the-clay.md (draft). When it is published, add a one-line pointer and link under '### Vessels for honourable use' and in On this site; until then no link (Check 24)."
 resources_consulted:
   - {type: commentary, title: "ESV Study Bible", author: "Crossway", note: "Rom intro (date/place); Rom 12:1, 12:1-2, 12:2 (dokimazo 'putting it to use', contrast 1:28 -- confirmed the arc already found in the concordance); Col 1:9; Eph 5:10"}
   - {type: commentary, title: "NIV Biblical Theology Study Bible", author: "Zondervan", note: "Rom 12:2 aion list and 'depraved mind' (1:28) link; Col 1:9 'pleasing God' list"}

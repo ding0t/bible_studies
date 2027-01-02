@@ -12,6 +12,7 @@ draft: false
 <!-- commentary-index:auto-start -->
 ## Studies referencing this chapter
 
+- [The Potter and the Clay](../../salvation/the-potter-and-the-clay.md) — 9:19-24 (primary passage)
 - [Adopted](../../salvation/adopted.md) — 9:4-8
 - [Grace](../../salvation/grace.md) — 9:15
 - [Hebrew Roots of Christianity](../../israel-and-church/hebrew-roots.md) — 9:4-5

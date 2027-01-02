@@ -18,5 +18,6 @@ draft: false
 - [Prayer: Communion with God](../../christian-life/prayer-as-communion.md) — 2:1-2
 - [Submission in Context](../../christian-life/submission-in-context.md) — 2:11-15
 - [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 2:14
+- [The Potter and the Clay](../../salvation/the-potter-and-the-clay.md) — 2:13
 - [Walking in His Will](../../christian-life/walking-in-his-will.md) — 2:4
 <!-- commentary-index:auto-end -->

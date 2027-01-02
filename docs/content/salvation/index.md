@@ -4,9 +4,10 @@ category: "other"
 description: "Grace, redemption, assurance, and what happens at death."
 draft: false
 date_created: 2026-08-24
-date_modified: 2026-12-27
+date_modified: 2027-01-02
 ai_provider_models:
   - anthropic/claude-opus-5.5
+  - anthropic/claude-opus-5.6
   - anthropic/claude-sonnet-5
 ---
 
@@ -104,6 +105,14 @@ Grace, redemption, assurance, and what happens at death.
     Matthew 20:1-16: a master pays the last workers as much as the first, and the first complain. Read as Jesus' answer to Peter's 'What then will we have?', with the law of wages, the evil eye of Deuteronomy 15, what the denarius is, and the cross that follows: God wrongs no one and gives to the last what no one could earn, because He is good.
 
     [:octicons-arrow-right-24: Read](the-labourers-in-the-vineyard.md)
+
+-   __The Potter and the Clay__
+
+    ---
+
+    God formed the first man from the dust as a potter forms clay, and Scripture's potter texts, from Genesis 2 through Jeremiah 18, Isaiah and Romans 9, show Him using His right over the clay for mercy. A study of the potter's word in Hebrew and Greek, the clay that argues, refuses and prays, and the contested reading of Romans 9:21.
+
+    [:octicons-arrow-right-24: Read](the-potter-and-the-clay.md)
 
 -   __The Treasure and the Pearl: Who Pays the Price?__
 

@@ -25,6 +25,7 @@ draft: false
 - [Submission in Context](../../christian-life/submission-in-context.md) — 3:16
 - [The Nephilim: Sons of God and the Giants of Genesis](../../spiritual-beings/nephilim.md) — 3:15
 - [The New Jerusalem](../../last-things/new-jerusalem.md) — 3:17
+- [The Potter and the Clay](../../salvation/the-potter-and-the-clay.md) — 3:19
 - [They Were Given White Robes](../../last-things/they-were-given-white-robes.md) — 3:7-10
 - [To Live Is Christ: Valuing the Time You Have Now](../../christian-life/to-live-is-christ.md) — 3:17
 - [Verses Often Misquoted](../../scripture/verses-often-misquoted.md) — 3:1-5

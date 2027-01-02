@@ -1,6 +1,6 @@
 slug: "the-potter-and-the-clay"
 title: "The Potter and the Clay"
-status: review # drafted 2026-12-15; forked 2026-12-14 by simplify-bible-study; needs develop-bible-study for its own opening, Key Takeaways, discussion questions and References
+status: published # 2027-01-02, on the author's word
 target_path: "docs/content/salvation/the-potter-and-the-clay.md"
 
 primary_passage: "Romans 9:20-24"
@@ -11,10 +11,11 @@ sibling_studies:
   - {slug: "lords-prayer", role: cited, use: none, note: "Quotes Isaiah 64:8 for God as Father; this study uses the same verse as the clay's prayer. Possible enrichment only."}
   - {slug: "judas-iscariot", role: prose, use: none, note: "Mentions Jeremiah 18-19 for the potter's field (Matthew 27:7-10). Out of scope here; see open_questions."}
   - {slug: "walking-in-his-will", role: cited, use: link, note: "Parent. The section came from it; its 'Vessels for honourable use' (2 Timothy 2:20-21) is the sibling picture. Add the parent's pointer and link here when this is published."}
+  - {slug: "the-knowledge-of-good-and-evil", role: cited, use: link, note: "Published 2027-01-01, after this study's review. Owns yetser (Genesis 6:5) and shachat (Jeremiah 13:7; 18:4); linked from 'Marred'. Agrees. Link back from its '### Ruined: the cloth and the pot' on publishing."}
 genre: [epistle, prophets, topical]
 
 # Approved by the author 2026-12-15 ("approved as is"), who asked for the link back to Genesis: "beginnings when God formed man out of His good will and love" -- added as the first body section, grounded in Gen 2:7 yatsar/eplasen, Isa 43:1-7 (formed + "I love you"), Eph 1:4-5 (in love, eudokia). The fork's working thesis was: "God is the potter, He has the right to shape each vessel for a use, and no clay may answer back; whether Romans 9:21 speaks of persons shaped for mercy or wrath or of peoples in His plan is contested."
-thesis: "God is the potter and has every right over His clay, and Scripture shows Him using that right for mercy: the clay that argues is answered, the clay that refuses is broken, and the clay that turns and cries \"you are our potter\" is reworked, as He now calls vessels of mercy from Jews and Gentiles alike (Jeremiah 18:6-11; Isaiah 64:8; Romans 9:21-24)."
+thesis: "God is the potter and has every right over His clay, and Scripture shows Him using that right for mercy: the clay that argues is answered, the clay that refuses is broken, and the clay that turns to Him and prays is reworked, as He now calls vessels of mercy from Jews and Gentiles alike (Jeremiah 18:6-11; Isaiah 64:8; Romans 9:21-24)."
 outline:
   - {section: "Key Takeaways", says: "Lessons about Jesus: the stone in Zion where the clay's outcome is decided (Romans 9:32-33); memory verses Jeremiah 18:6, Isaiah 64:8, Romans 9:23-24"}
   - {section: "In the beginning, the Potter (author's addition 2026-12-15)", says: "Gen 2:7 yatsar (participle yotser = potter); LXX eplasen, plasso only Rom 9:20 and 1 Tim 2:13 in the NT; Job 10:9 chomer; formed in love (Isa 43:1, 4, 7 -- Israel; Eph 1:4-5 for the church, eudokia); marred: Gen 3:19, Gen 6:11-12 shachat = Jer 18:4 'spoiled'"}
@@ -111,13 +112,27 @@ stages:
       Optional evaluative outline notes (which section carries the main point) are the author's
       to write. This pass verified nothing: accuracy rests on review_2026-12-15.
 
+revision_2026-12-29:
+  translations: "Moved from the ESV to the open translations (AGENTS.md, 2026-12-29). BSB by default. WEB where it keeps the original's shape: Jeremiah 18:3-4 (marred, made it again), Romans 9:21-24 (honor/dishonor; 'willing' leaves thelon open), Isaiah 64:8-9 ('our potter', where the BSB has 'the potter'), Ephesians 2:10, 2 Timothy 2:20, Romans 11:16 ('lump'). ESV once, Jeremiah 18:11, for 'shaping' (yotser). quotation_check: 76 ok."
+  corrected: "(1) 'The first thing the LORD God made with His hands was a man' claimed an order Scripture does not give (Isaiah 45:12, the heavens). (2) 'Within a few generations' for Genesis 6:11: Genesis 5 lists ten; now 'By Noah's day'. (3) The Attitude bullet asked a reader to lay down 'Why have you made me like this?', which could wound someone ill or disabled; now Isaiah 29:16's judging of God's wisdom."
+  added: "shuv H7725 in Jeremiah 18:4 (the potter 'returned and made'), 18:8 and 18:11 (macula-hebrew-wlc; an idiom for 'again' in 18:4, and the page says so). Romans 9:14-16. Job 10:8 as the clay in pain. choikos G5517 (1 Corinthians 15:49). Closing section for a reader afraid of being a vessel of wrath, resting on Romans 9:33 and 10:13 and true on either reading. Links to Repentance, Adopted and The Labourers in the Vineyard (Matthew 20:15)."
+
+revision_2027-01-02:
+  added: "(1) 'Marred': yetser H3336 (Genesis 6:5) and the link to the-knowledge-of-good-and-evil. (2) 2 Clement 8.1-2 (Lake) after Jeremiah 19: clay remade on the wheel, past mending once fired, as a plea to repent; dated, and its anonymity stated. 8.4-6 (commandment-keeping obtaining eternal life) left out. (3) Isaiah 64:8 in Hebrew: 11 words (morphhb-wlc 64:7), -nu closing four of them (avinu, anachnu, yotsrenu, kullanu), attah twice; set against the 'He' of Isaiah 29:16. (4) Irenaeus, Against Heresies 4.39.2. (5) Hebrew script in question 1."
+  corrected: "'Two chapters on' -> 'In Romans 11'. yotser pronunciation matched to the-knowledge-of-good-and-evil (yoh-TSAIR). fathers_on_passage finds no father to AD 200 (or Eusebius) whose editors' notes name Romans 9:20-24, so the persons/peoples section cites none."
+  checks: "quotation_check 77 ok; verify_claims --only-evidence; npm run validate: nothing on this file; mkdocs build --strict passes."
+  on_publish: "Flip draft: false and status: published. Link back from walking-in-his-will '### Vessels for honourable use', the-knowledge-of-good-and-evil '### Ruined: the cloth and the pot', repentance and adopted ('On this site'), israel-and-the-church ('Related studies on this site'). Re-run refresh_frontmatter_provenance.py, commentary_index.py, section_index.py, validate."
+
+published_2027-01-02:
+  added: "'### Mercy begins with God, and He calls you to turn', after the contested reading: Romans 9:16 beside Jeremiah 18:8, both taught, the join left unexplained as Paul leaves it (Romans 11:33). Approved by the author 2027-01-02."
+  links: "Linked from walking-in-his-will, the-knowledge-of-good-and-evil, repentance, adopted and israel-and-the-church."
+
 open_questions:
   - "Fork candidate, left out: the potter's field (Matthew 27:7-10; Zechariah 11:12-13; Jeremiah 19; 32) -- judas-iscariot.md touches it."
   - "Review 2026-12-15: propose word-renderings.toml entries for H3335 (ULT 'fashioner' / BSB 'formed'; this study follows 'formed' for the verb and 'potter' for the participle) and G2309 (θέλων in Rom 9:22, 'desiring' -- causal or concessive, left open in the study)."
   - "Author asked 2026-12-15 about overlap with Proverbs 5:15 (cistern) and being filled with the Spirit: answered no textual overlap (Prov 5:15-20 is marriage; no potter text speaks of filling). 'Being filled with the Spirit' offered as a separate study (no site study exists); awaiting the author's answer on adding it to the backlog."
-  - "When published: add the pointer and link from walking-in-his-will '### Vessels for honourable use' (pending link recorded there); re-run commentary_index.py and section_index.py."
   - "Statement of faith on election checked in review 2026-12-15: consistent (see review_2026-12-15.phase6_context)."
-last_updated: "2026-12-15"
+last_updated: "2027-01-02"
 
 evidence:
   - {id: proetoimazo-occ, what: "προετοιμάζω only Eph 2:10 and Rom 9:23", tool: bible_concordance, args: {strongs: G4282, work_id: macula-greek-sblgnt, count_only: true}, expect_contains: "2", checked: 2026-11-03}
@@ -148,3 +163,8 @@ evidence:
   - {id: makrothymia-rom-count, what: "μακροθυμία exactly twice in Romans (2:4; 9:22)", tool: bible_concordance, args: {strongs: G3115, work_id: macula-greek-sblgnt, book: Rom}, expect_count: 2, checked: 2026-12-15}
   - {id: rom2-4-esv, what: "ESV Rom 2:4 'riches of his kindness and forbearance and patience'", tool: study_verse, args: {book: Rom, chapter: 2, verse: 4, work_id: esv-study-bible}, expect_contains: "riches of his kindness and forbearance and patience", checked: 2026-12-15}
   - {id: eudokia-eph1-5, what: "εὐδοκία at Eph 1:5", tool: bible_concordance, args: {strongs: G2107, work_id: macula-greek-sblgnt, book: Eph}, expect_contains: "\"verse\": 5", checked: 2026-12-15}
+  # added 2027-01-02
+  - {id: isa64-8-heb, what: "Isa 64:8 (Heb 64:7): avinu, anachnu, yotsrenu, kullanu, and attah twice, in 11 words", tool: bible_verse, args: {book: Isa, chapter: 64, verse: 8, translation: ebible-heb}, expect_contains: "יהוה אבינו אתה אנחנו החמר ואתה יצרנו ומעשה ידך כלנו", checked: 2027-01-02}
+  - {id: 2clem8, what: "2 Clement 8.2: a vessel past mending once it is fired", tool: fathers_read, args: {citation: "2 Clement 8"}, expect_contains: "he can do nothing to mend it any more", checked: 2027-01-02}
+  - {id: iren-4-39-2, what: "Irenaeus AH 4.39.2: 'lose the impressions of His fingers'", tool: fathers_read, args: {citation: "Irenaeus, Against Heresies 4.39.2"}, expect_contains: "lest, by becoming hardened, thou lose the impressions of His fingers", checked: 2027-01-02}
+  - {id: yetser-gen6-5, what: "yetser H3336 at Gen 6:5", tool: bible_concordance, args: {strongs: H3336, work_id: morphhb-wlc, book: Gen}, expect_contains: "\"chapter\": 6, \"verse\": 5", checked: 2027-01-02}

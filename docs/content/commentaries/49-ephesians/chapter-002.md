@@ -31,6 +31,7 @@ draft: false
 - [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 2:1-5
 - [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 2:14-18
 - [The New Jerusalem](../../last-things/new-jerusalem.md) — 2:20
+- [The Potter and the Clay](../../salvation/the-potter-and-the-clay.md) — 2:10
 - [The Restrainer](../../last-things/the-restrainer.md) — 2:21-22
 - [The Thousand Years: What the Saints Do When Christ Reigns](../../last-things/the-thousand-years.md) — 2:6
 - [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 2:8-9

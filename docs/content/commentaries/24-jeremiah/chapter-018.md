@@ -13,4 +13,5 @@ draft: false
 ## Studies referencing this chapter
 
 - [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 18:1-12
+- [The Potter and the Clay](../../salvation/the-potter-and-the-clay.md) — 18:1-12
 <!-- commentary-index:auto-end -->

@@ -39,6 +39,7 @@ draft: false
 - [The Knowledge of Good and Evil](../../sin/the-knowledge-of-good-and-evil.md) — 15:42-53
 - [The Labourers in the Vineyard: Is Your Eye Evil Because I Am Good?](../../salvation/the-labourers-in-the-vineyard.md) — 15:8-10
 - [The Names of Jesus](../../jesus/names-of-jesus.md) — 15:45
+- [The Potter and the Clay](../../salvation/the-potter-and-the-clay.md) — 15:47-49
 - [The Rapture of the Church](../../last-things/rapture.md) — 15:51-53
 - [The Thousand Years: What the Saints Do When Christ Reigns](../../last-things/the-thousand-years.md) — 15:23-25
 - [The Trumpet Call of God](../../last-things/trumpet.md) — 15:51-53

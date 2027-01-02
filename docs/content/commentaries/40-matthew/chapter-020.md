@@ -20,6 +20,7 @@ draft: false
 - [The Day No One Knows](../../jesus/the-day-no-one-knows.md) — 20:23
 - [The King's Invitation: The Wedding Feast of Matthew 22](../../salvation/the-kings-invitation.md) — 20:13
 - [The Parables of the Olivet Discourse](../../last-things/olivet-discourse-parables.md) — 20:1-16
+- [The Potter and the Clay](../../salvation/the-potter-and-the-clay.md) — 20:15
 - [The Treasure and the Pearl: Who Pays the Price?](../../salvation/the-treasure-and-the-pearl.md) — 20:28
 - [The Unforgiving Servant: A Debt No Servant Could Pay](../../salvation/the-unforgiving-servant.md) — 20:2
 - [Verses Often Misquoted](../../scripture/verses-often-misquoted.md) — 20:2

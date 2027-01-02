@@ -21,6 +21,7 @@ draft: false
 - [Submission in Context](../../christian-life/submission-in-context.md) — 4:7
 - [The LORD Bless You and Keep You: the Priestly Blessing](../../israel-and-church/the-priestly-blessing.md) — 4:6
 - [The Pattern of the First Sin](../../sin/the-pattern-of-the-first-sin.md) — 4:2
+- [The Potter and the Clay](../../salvation/the-potter-and-the-clay.md) — 4:6-7
 - [The Thousand Years: What the Saints Do When Christ Reigns](../../last-things/the-thousand-years.md) — 4:4
 - [Those Called Gods: Judges, Angels and the Powers Over the Nations](../../spiritual-beings/those-called-gods.md) — 4:4
 - [Through a Glass, Darkly](../../christian-life/through-a-glass-darkly.md) — 4:4-6
