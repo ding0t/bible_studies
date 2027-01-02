@@ -18,6 +18,7 @@ MkDocs building the live site until the switch.
 | Drafts left out of the build | Done: `draft_docs` in `zensical.toml`, written from frontmatter by `utils/zensical_drafts.py` |
 | Navigation | Done: a `.nav.yml` beside each `.pages` (awesome-nav; `"*"` where awesome-pages had `...`). The sidebar order matches |
 | `docs/overrides/main.html` and `sitemap.xml` | Done: one template each, rendered by both builders |
+| `docs/overrides/partials/palette.html` | The Read and Dictionary links in the top bar, before the theme's own light and dark switch. Written for both builders; compare it with the theme's copy when the theme changes |
 | MkDocs pinned in the deploy (`deploy.yml`) | Done: the versions that built the live site on 2026-12-09 |
 | The hooks | 6 of 17 done: songbook, memory verses, Hebrew and Greek cards, Hebrew writing sheets and the subject wheel are macros in `macros/` (below) |
 | The switch | Not started (below) |

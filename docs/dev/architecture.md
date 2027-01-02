@@ -199,6 +199,8 @@ short. `AGENTS.md` keeps the rules that break things if forgotten.
   (doers and deeds, company, partners in poetry, New Testament quotations). The keys are in `export_dictionary.py`'s
   docstring. The full lexicon articles (`articles/`) load only when opened. A tagging slip goes in
   `word_studies.NOT_ITS_DEED` with its reason.
+- **Read and Dictionary in the top bar** are `docs/overrides/partials/palette.html`, a copy of the theme's piece that stands there, with
+  `tool-links.css`. On a page with a `primary_passage`, `popups.js` points Read at it.
 - **The Read page (`docs/content/read.md`)** sets a chapter in up to three columns in four layouts. Its address
   holds the passage and layout (`#ref=Isa 7:14&view=side&cols=reading,original,lxx`; `reader.js`). Its text is
   the pop-ups' own: their verse and original files, and `assets/lang/chapters/` for the translations

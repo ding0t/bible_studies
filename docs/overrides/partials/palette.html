@@ -1,0 +1,27 @@
+{#- Read and the Dictionary, in the bar on every page: in the menu alone they were out of sight while reading a
+    study. This is the theme's own palette.html (mkdocs-material 9.8.2) with the two links before it, because it
+    stands where they go and is a quarter of header.html. app/src/entries/popups.js points Read at the page's passage. -#}
+<div class="md-header__option tool-links">
+  {% for page_url, name, icon, does in [
+    ("read/", "Read", "material/book-open-variant", "Read the Bible"),
+    ("dictionary/", "Dictionary", "material/alphabet-greek", "Dictionary of Hebrew and Greek"),
+  ] %}
+  <a class="md-header__button md-icon" href="{{ page_url | url }}" title="{{ does }}" aria-label="{{ does }}"{% if page and page.url == page_url %} aria-current="page"{% endif %}>
+    {% include ".icons/" ~ icon ~ ".svg" %}
+    <span>{{ name }}</span>
+  </a>
+  {% endfor %}
+</div>
+<form class="md-header__option" data-md-component="palette">
+  {% for option in config.theme.palette %}
+    {% set scheme  = option.scheme  | d("default", true) %}
+    {% set primary = option.primary | d("indigo", true) %}
+    {% set accent  = option.accent  | d("indigo", true) %}
+    <input class="md-option" data-md-color-media="{{ option.media }}" data-md-color-scheme="{{ scheme | replace(' ', '-') }}" data-md-color-primary="{{ primary | replace(' ', '-') }}" data-md-color-accent="{{ accent | replace(' ', '-') }}" {% if option.toggle %} aria-label="{{ option.toggle.name }}" {% else %} aria-hidden="true" {% endif %} type="radio" name="__palette" id="__palette_{{ loop.index0 }}">
+    {% if option.toggle %}
+      <label class="md-header__button md-icon" title="{{ option.toggle.name }}" for="__palette_{{ loop.index % loop.length }}" hidden>
+        {% include ".icons/" ~ option.toggle.icon ~ ".svg" %}
+      </label>
+    {% endif %}
+  {% endfor %}
+</form>

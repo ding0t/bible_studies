@@ -1,0 +1,28 @@
+/* Read and the Dictionary in the top bar (docs/overrides/partials/palette.html): icons on a phone, with their names where there is room. */
+.tool-links .md-header__button {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.75rem;
+}
+
+.tool-links .md-header__button[aria-current] {
+  box-shadow: inset 0 -0.1rem currentcolor;
+}
+
+@media screen and (max-width: 59.9375em) {
+  .tool-links span {
+    display: none;
+  }
+
+  /* Four buttons beside the name of the site, on the narrowest phones too. */
+  .tool-links .md-header__button {
+    margin-inline: 0;
+  }
+}
+
+@media screen and (max-width: 22em) {
+  .md-header .md-header__title {
+    margin-inline: 0.2rem 0;
+  }
+}

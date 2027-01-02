@@ -536,6 +536,7 @@ extra_css:
   - assets/stylesheets/videos.css
   # Collapses Blog and About in the sidebar until the reader is inside one.
   - assets/stylesheets/nav.css
+  - assets/stylesheets/tool-links.css
   - assets/stylesheets/video-embed.css
   - assets/stylesheets/memory-verses.css
   - assets/stylesheets/songbook.css

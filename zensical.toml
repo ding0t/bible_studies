@@ -26,6 +26,7 @@ extra_css = [
   "assets/stylesheets/new-pages.css",
   "assets/stylesheets/videos.css",
   "assets/stylesheets/nav.css",
+  "assets/stylesheets/tool-links.css",
   "assets/stylesheets/video-embed.css",
   "assets/stylesheets/memory-verses.css",
   "assets/stylesheets/songbook.css",

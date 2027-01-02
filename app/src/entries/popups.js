@@ -1126,6 +1126,14 @@ function init() {
   const root = document.querySelector('article.md-content__inner');
   if (!root) return;
   scan(root);
+  // In the top bar (docs/overrides/partials/palette.html), Read opens at the passage this page is about.
+  const passage = parseRef(root.querySelector('[data-primary-passage]')?.dataset.primaryPassage);
+  const read = document.querySelector('.tool-links a');
+  if (passage && read) {
+    read.hash = `ref=${encodeURIComponent(refCode(passage))}`;
+    read.title = `Read ${formatRef(passage)}`;
+    read.setAttribute('aria-label', read.title);
+  }
   document.body.append(card);
   // The interactive tools render after this scan; they pass their own late-rendered panels here so
   // the references in them pop up like any other.
