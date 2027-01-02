@@ -40,6 +40,10 @@ JESUS_MANTLE = "#9b3b2c"
 SHAWL = "#ece3cc"
 SHAWL_STRIPE = "#2f4f7f"
 SEPIA = "#a67c3d"
+CLAY = "#b5704a"          # wet on the wheel
+CLAY_DARK = "#8a4f33"
+CLAY_LITE = "#dda37e"
+FIRED = "#c98a5c"         # out of the kiln: paler and dry
 
 # Sky gradients, top to horizon.
 SKIES = {
@@ -126,6 +130,10 @@ CAST = {
     # the ring. Give found_son tone = 4 so his skin matches lost_son at tone 0. The robe's blue is a choice.
     "father": dict(name="the father", robes=["#d3a84c"], mantle="stole", mantle_fill="#5a2e2a", hair="short",
                    hair_color=HAIR_GREY, beard="full", belt="#5a2e2a"),
+    # The potter Jeremiah watched (Jeremiah 18:3), a workman and generic: bare-headed, a work tunic and a
+    # leather apron streaked with clay. Scripture gives no dress, so it is a fixed choice. He is the man at
+    # the wheel; where God is the Potter (Isaiah 64:8) no figure is drawn, only light on the wheel.
+    "potter": dict(name="the potter", robes=["#9c8f78"], mantle=None, hair="short", beard=True, apron="#6e4b32"),
     "lost_son": dict(name="the younger son", robes=["#8f8474"], mantle=None, hair="short", beard=False,
                      ragged=True, barefoot=True),
     "found_son": dict(name="the younger son in the best robe", robes=["#3f6fb0"], mantle="stole",
@@ -263,6 +271,13 @@ FIGURES = {
                         why="King of Judah (2 Chronicles 20:31), who sat \"arrayed\" in his royal robes (2 Chronicles "
                             "18:9): a crimson robe, a pale gold stole and a plain gold circlet. The colours are a fixed "
                             "choice, kept apart from the slate and purple of the parables' king."),
+    "jeremiah": dict(name="Jeremiah", study="salvation/the-potter-and-the-clay.md", robes=["#94708a"], mantle="stole",
+                     mantle_fill="#3c4048", hair="short", beard="full", belt="#efe8d8",
+                     why="Jeremiah son of Hilkiah, of the priests in Anathoth (Jeremiah 1:1). Scripture gives no detail of "
+                         "his looks. A pale linen belt, for the linen waistcloth the LORD told him to buy and wear "
+                         "(Jeremiah 13:1); a dusty mauve tunic and a slate stole are a fixed choice, kept apart from every "
+                         "other tunic colour. Bare-headed, so he never reads as Ezekiel, the other prophet from a priest's "
+                         "house. Dark hair: he was called young (Jeremiah 1:6) and Jeremiah 18 is not dated."),
     "isaiah": dict(name="Isaiah", study="salvation/made-holy.md", robes=["#8fbab4"], mantle="stole",
                    mantle_fill="#4a3f38", hair="short", beard=True, belt="#6b5d49",
                    why="Isaiah the son of Amoz (Isaiah 1:1). He wore sackcloth at his waist (Isaiah 20:2), so a coarse "
@@ -294,6 +309,8 @@ POSES = {
     "run":    {"near": ((18, -60), (30, -74)), "far": ((-18, -60), (-28, -46))},
     "offer":  {"near": ((20, -60), (36, -58)), "far": ((-10, -54), (-10, -34))},
     "embrace": {"near": ((20, -58), (36, -52)), "far": ((20, -68), (36, -66))},
+    # Both hands round a vessel on the wheel: kneel a figure and set a wheel 42 units in front of him.
+    "shape":  {"near": ((18, -56), (30, -60)), "far": ((28, -78), (55, -66))},
 }
 
 # Where a figure's head sits, in its own units, by stance. The bubble tail aims here.
@@ -454,6 +471,9 @@ def figure(who, x, y, s=1.0, face=1, pose="stand", stance="stand", holds=None, t
         g.append(f'<path d="M-13 -54 Q0 -59 13 -54 Q16 -30 14 -20 Q24 -16 26 -5 Q26 0 21 0 H-12 '
                  f'Q-19 -2 -17 -12 Q-16 -30 -13 -54 Z" fill="{robe}" stroke="{edge}" stroke-width="1"/>')
         g.append(f'<path d="M-6 -40 Q-4 -24 -8 -6 M6 -44 Q10 -30 8 -18" fill="none" stroke="{FOLD}" stroke-width="1.2"/>')
+        if c.get("apron"):
+            g.append(f'<path d="M-8 -48 H11 Q15 -28 14 -20 Q22 -14 22 -4 H-8 Q-12 -26 -8 -48 Z" fill="{c["apron"]}" stroke="{edge}" stroke-width="0.8"/>'
+                     f'<path d="M-2 -32 l5 9 M8 -24 l4 8" stroke="{CLAY}" stroke-width="2.4" stroke-linecap="round" opacity="0.8"/>')
     elif stance == "run":
         # Running, for the father of Luke 15:20 (δραμών): the body leans into it (the rotation on the
         # group), the robe streams behind and the legs stride below it.
@@ -498,6 +518,9 @@ def figure(who, x, y, s=1.0, face=1, pose="stand", stance="stand", holds=None, t
         if c.get("pleated"):
             g.append('<path d="M-10 -40 L-13 -4 M-5 -42 L-6 -2 M0 -43 V-2 M5 -42 L6 -2 M10 -40 L13 -4" '
                      'stroke="#00000018" stroke-width="0.9"/>')
+        if c.get("apron"):
+            g.append(f'<path d="M-8 -70 H10 L14 -14 Q2 -10 -11 -14 Z" fill="{c["apron"]}" stroke="{edge}" stroke-width="0.8"/>'
+                     f'<path d="M-4 -40 l5 9 M5 -32 l4 8" stroke="{CLAY}" stroke-width="2.4" stroke-linecap="round" opacity="0.8"/>')
         if c.get("ragged"):
             g.append(f'<rect x="-11" y="-30" width="7" height="6" fill="{_shade(robe)}" transform="rotate(-8 -8 -27)"/>'
                      f'<rect x="6" y="-58" width="6" height="5" fill="{_shade(robe)}"/>')
@@ -2059,7 +2082,101 @@ def prop_prison(x, y, s):
     return "".join(out)
 
 
-PROPS = {"prison": prop_prison, "beam": prop_beam, "fruit_tree": prop_fruit_tree, "thicket": prop_thicket, "serpent": prop_serpent, "vine": prop_vine, "sheep": prop_sheep, "load": prop_load, "shaft": prop_shaft, "spring": prop_spring, "yoke": prop_yoke, "well": prop_well, "tomb_sealed": prop_tomb_sealed, "jar": prop_jar, "lampstand": prop_lampstand, "golden_lampstand": prop_golden_lampstand, "gift": prop_gift, "crosses": prop_crosses, "tomb": prop_tomb, "cloud": prop_cloud,
+def _on_wheel(x, y, s, clay):
+    """Clay on a potter's wheel. The Hebrew of Jeremiah 18:3 is a dual from the word for stone (H70, הָאָבְנָיִם,
+    from H68), "the two stones": a broad stone below and the working stone above it on one axle."""
+    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})">'
+            f'<path d="M-30 -5 V1 Q0 11 30 1 V-5 Z" fill="#8c8273" stroke="{STONE_EDGE}" stroke-width="1"/>'
+            f'<ellipse cx="0" cy="-5" rx="30" ry="6.5" fill="{STONE}" stroke="{STONE_EDGE}" stroke-width="1"/>'
+            f'<rect x="-4" y="-24" width="8" height="20" fill="{WOOD}" stroke="{WOOD_EDGE}" stroke-width="0.9"/>'
+            f'<path d="M-23 -28 V-24 Q0 -15 23 -24 V-28 Z" fill="#8c8273" stroke="{STONE_EDGE}" stroke-width="1"/>'
+            f'<ellipse cx="0" cy="-28" rx="23" ry="5" fill="#b3a898" stroke="{STONE_EDGE}" stroke-width="1"/>'
+            f'<ellipse cx="0" cy="-28" rx="17" ry="3.4" fill="none" stroke="{STONE_EDGE}" stroke-width="0.5" opacity="0.6"/>'
+            f'{clay}</g>')
+
+
+def prop_wheel_marred(x, y, s):
+    """The vessel marred in the potter's hand (Jeremiah 18:4): the wall slumped and torn, still wet."""
+    return _on_wheel(x, y, s,
+        f'<path d="M-11 -28 Q-17 -38 -12 -48 Q-13 -57 -6 -58 Q0 -60 4 -54 Q9 -50 15 -46 Q23 -40 19 -33 Q16 -28 11 -27 Q0 -24 -11 -28 Z" '
+        f'fill="{CLAY}" stroke="{INK}" stroke-width="1.1"/>'
+        f'<path d="M-11 -54 Q-5 -49 1 -53 Q7 -46 15 -45 Q8 -41 2 -47 Q-4 -45 -11 -54 Z" fill="{CLAY_DARK}" stroke="{INK}" stroke-width="0.8"/>'
+        f'<path d="M1 -47 L4 -40 L-1 -36 L2 -29" fill="none" stroke="{INK}" stroke-width="1.3"/>'
+        f'<path d="M15 -42 Q20 -37 15 -31 M-12 -44 Q-14 -37 -10 -32" fill="none" stroke="{CLAY_DARK}" stroke-width="1.3"/>')
+
+
+def _vessel(k=""):
+    return (f'<path d="M-8 -28 Q-18 -38 -12 -49 Q-8 -54 -9 -59 H9 Q8 -54 12 -49 Q18 -38 8 -28 Q0 -25 -8 -28 Z" '
+            f'fill="{CLAY}" stroke="{INK}" stroke-width="1.1"/>'
+            f'<ellipse cx="0" cy="-59" rx="9" ry="2.6" fill="{CLAY_DARK}" stroke="{INK}" stroke-width="0.9"/>'
+            f'<path d="M-10 -47 Q-15 -39 -9 -32" fill="none" stroke="{CLAY_LITE}" stroke-width="1.8" stroke-linecap="round"/>'
+            f'<path d="M-13 -44 Q0 -40 13 -44 M-14.4 -40 Q0 -36 14.4 -40" fill="none" stroke="{CLAY_DARK}" stroke-width="0.8"/>{k}')
+
+
+def prop_wheel_made(x, y, s):
+    """The same clay formed "into another vessel" (Jeremiah 18:4), on the same two stones."""
+    return _on_wheel(x, y, s, _vessel())
+
+
+def prop_wheel_light(x, y, s):
+    """The clay in God's hand (Jeremiah 18:6; Isaiah 64:8): the vessel on the wheel in light. God is the Potter
+    here, so no figure is drawn."""
+    rays = "".join(f'<path d="M{math.cos(a) * 30:.1f} {-46 + math.sin(a) * 30:.1f} L{math.cos(a) * r:.1f} {-46 + math.sin(a) * r:.1f}" '
+                   f'stroke="{GOLD}" stroke-width="1.3" stroke-linecap="round" opacity="0.75"/>'
+                   for a, r in [(math.radians(-172 + 16.4 * k), 52 if k % 2 else 64) for k in range(11)])
+    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})"><ellipse cx="0" cy="-46" rx="74" ry="66" fill="url(#comic-glow)"/>'
+            f'<ellipse cx="0" cy="-46" rx="44" ry="42" fill="url(#comic-glow)"/>{rays}</g>' + _on_wheel(x, y, s, _vessel()))
+
+
+def prop_flask(x, y, s):
+    """A fired clay flask with a narrow neck, the בַּקְבֻּק (baqbuq, H1228) of Jeremiah 19:1, named for the sound it pours with."""
+    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})">'
+            f'<path d="M-3.4 -36 V-24 Q-13 -20 -13 -10 Q-13 0 0 0 Q13 0 13 -10 Q13 -20 3.4 -24 V-36 Z" fill="{FIRED}" stroke="{INK}" stroke-width="1.1"/>'
+            f'<path d="M3 -33 Q11 -32 7 -22" fill="none" stroke="{INK}" stroke-width="2.8"/><path d="M3 -33 Q11 -32 7 -22" fill="none" stroke="{FIRED}" stroke-width="1.4"/>'
+            f'<ellipse cx="0" cy="-36" rx="5" ry="1.8" fill="{CLAY_DARK}" stroke="{INK}" stroke-width="0.9"/>'
+            f'<path d="M-9 -15 Q-10 -9 -7 -5" fill="none" stroke="#f0cba6" stroke-width="1.8" stroke-linecap="round"/></g>')
+
+
+def prop_flask_smashed(x, y, s):
+    """The flask shattered, so that it "can never again be repaired" (Jeremiah 19:10-11): the neck rolled clear,
+    the belly in shards, splinters flung out."""
+    shade = f'fill="{CLAY_DARK}" stroke="{INK}" stroke-width="0.8"'
+    wall = f'fill="{FIRED}" stroke="{INK}" stroke-width="1.1"'
+    # what is left of the belly, standing open with a jagged rim, and its dark inside
+    base = (f'<path d="M-15 -11 L-10 -15 L-5 -10 L1 -16 L6 -11 L11 -15 L14 -9 Q12 2 0 2 Q-13 2 -15 -11 Z" {wall}/>'
+            f'<path d="M-15 -11 L-10 -15 L-5 -10 L1 -16 L6 -11 L11 -15 L14 -9 Q0 -3 -15 -11 Z" {shade}/>')
+    # curved pieces of the wall: each a crescent, outside face light and broken edge dark
+    curved = "".join(f'<g transform="translate({a} {b}) rotate({r}) scale({k})"><path d="M-10 0 Q-6 -11 5 -10 L9 -4 L3 -3 Q-3 -3 -5 3 Z" {wall}/>'
+                     f'<path d="M-10 0 L-5 3 Q-3 -3 3 -3 L9 -4" fill="none" stroke="{CLAY_DARK}" stroke-width="2"/></g>'
+                     for a, b, r, k in [(-30, 2, -10, 1.0), (-22, 9, 160, 0.8), (21, 8, 30, 0.9), (4, 11, 200, 0.75), (-42, 8, 60, 0.6)])
+    bits = "".join(f'<path d="M{a} {b} l4 -3 l3 4 l-5 2 Z" fill="{FIRED}" stroke="{INK}" stroke-width="0.7"/>'
+                   for a, b in [(-36, -14), (40, -2), (30, -20), (-20, -24), (12, -26), (50, 7), (-52, 4)])
+    burst = "".join(f'<path d="M{math.cos(a) * 26:.1f} {-10 + math.sin(a) * 20:.1f} L{math.cos(a) * 38:.1f} {-10 + math.sin(a) * 30:.1f}" stroke="{INK}" stroke-width="1.2" stroke-linecap="round"/>'
+                    for a in [math.radians(d) for d in (-165, -140, -115, -90, -65, -40, -15)])
+    # the narrow neck, snapped off with its handle
+    neck = (f'<g transform="translate(36 6) rotate(68)"><path d="M3 -8 Q12 -7 8 4" fill="none" stroke="{INK}" stroke-width="2.8"/>'
+            f'<path d="M3 -8 Q12 -7 8 4" fill="none" stroke="{FIRED}" stroke-width="1.4"/>'
+            f'<path d="M-3.4 -11 V2 L-7 7 L-2 4 L2 8 L7 4 L3.4 1 V-11 Z" {wall}/><ellipse cx="0" cy="-11" rx="5" ry="1.9" {shade}/></g>')
+    return f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})">{burst}{base}{curved}{bits}{neck}</g>'
+
+
+def prop_pot_shelf(x, y, s):
+    """A potter's shelf of finished pots. Atmosphere: Jeremiah 18 names the house, the wheel and the clay only."""
+    out = [f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})">']
+    for sy in (0, -34):
+        out.append(f'<rect x="-52" y="{sy}" width="104" height="5" fill="{WOOD}" stroke="{WOOD_EDGE}" stroke-width="0.9"/>')
+        for k, px in enumerate((-38, -14, 12, 37)):
+            h, r = [(20, 9), (15, 11), (23, 7), (17, 10)][(k + (sy < 0)) % 4]
+            fill = FIRED if (k + (sy < 0)) % 2 else "#b98560"
+            out.append(f'<path d="M{px - r * .55:.1f} {sy - h} H{px + r * .55:.1f} Q{px + r * .4:.1f} {sy - h * .8:.1f} {px + r} {sy - h * .5:.1f} '
+                       f'Q{px + r} {sy - 2} {px + r * .5:.1f} {sy} H{px - r * .5:.1f} Q{px - r} {sy - 2} {px - r} {sy - h * .5:.1f} '
+                       f'Q{px - r * .4:.1f} {sy - h * .8:.1f} {px - r * .55:.1f} {sy - h} Z" fill="{fill}" stroke="{CLAY_DARK}" stroke-width="0.9"/>')
+    return "".join(out) + '</g>'
+
+
+PROPS = {"wheel_marred": prop_wheel_marred, "wheel_made": prop_wheel_made, "wheel_light": prop_wheel_light,
+         "flask": prop_flask, "flask_smashed": prop_flask_smashed, "pot_shelf": prop_pot_shelf,
+         "prison": prop_prison, "beam": prop_beam, "fruit_tree": prop_fruit_tree, "thicket": prop_thicket, "serpent": prop_serpent, "vine": prop_vine, "sheep": prop_sheep, "load": prop_load, "shaft": prop_shaft, "spring": prop_spring, "yoke": prop_yoke, "well": prop_well, "tomb_sealed": prop_tomb_sealed, "jar": prop_jar, "lampstand": prop_lampstand, "golden_lampstand": prop_golden_lampstand, "gift": prop_gift, "crosses": prop_crosses, "tomb": prop_tomb, "cloud": prop_cloud,
          "ruin": prop_ruin, "breath": prop_breath, "fire": prop_fire, "burning": prop_burning, "rooster": prop_rooster, "kophinos": prop_kophinos, "spyris": prop_spyris,
          "hull": prop_hull, "loaf": prop_loaf, "refined": prop_refined, "bema": prop_bema, "throne": prop_throne, "seat": prop_seat,
          "books": prop_books, "crown": prop_crown, "figleaves": prop_figleaves, "hand": prop_hand, "wall": prop_wall, "idol": prop_idol,
@@ -3049,8 +3166,10 @@ def render_share(comic):
     title = fit(comic["title"].upper(), room * 0.8, 54)[0]
     sub = fit(comic.get("subtitle", ""), room, 31)[0]
     y = 335 - (len(title) * 62 + 34 + len(sub) * 42) / 2
+    # Capitals run about 0.74 of the type size plus the spacing, so a long word shrinks the title to fit.
+    size = round(min(54, (room / max(map(len, title)) - 3) / 0.74), 1)
     for r in title:
-        out.append(text(cx, y, r, 54, "middle", "bold", spacing="3"))
+        out.append(text(cx, y, r, size, "middle", "bold", spacing="3"))
         y += 62
     out += [f'<path d="M{cx - 150} {y - 24} H{cx + 150}" stroke="{INK}" stroke-width="1.5"/>',
             f'<circle cx="{cx}" cy="{y - 24}" r="5" fill="{INK}"/>']

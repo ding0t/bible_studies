@@ -174,6 +174,8 @@ ROW = {
     "ref": (12.5, None, True, MUTED, 16),
     "red": (14, "bold", False, RED, 18),
     "big": (18, "bold", False, INK, 22),
+    "say": (16.5, None, True, INK, 20.5),   # a quotation that is the point of its card, not a caption
+    "gap": (1, None, False, INK, 9),        # space between two groups in one card: give it a blank string
 }
 
 

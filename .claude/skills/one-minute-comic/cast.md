@@ -35,6 +35,7 @@ Each is reserved once, in `FIGURES` in `utils/lib/comic.py`, and drawn the same 
 | `apollos` | Apollos | Cool grey-lilac tunic, dark brown stole, leather belt, short hair and beard (a fixed choice; Acts 18:24 gives only "a native of Alexandria" and "eloquent"), kept apart from Paul's rust so the two servants of 1 Corinthians 3:6 never read as one man | is-christ-divided |
 | `zacchaeus` | Zacchaeus | Terracotta-rose tunic, dark green stole, a gold belt since he "was rich" (Luke 19:2); draw him smaller than anyone beside him, "small in stature" (Luke 19:3) | justified |
 | `isaiah` | Isaiah son of Amoz | Pale sea-green tunic, dark umber stole, a coarse sackcloth belt (Isaiah 20:2), dark hair and short beard | made-holy |
+| `jeremiah` | Jeremiah son of Hilkiah | Dusty mauve tunic, slate stole, a pale linen belt (the linen waistcloth of Jeremiah 13:1), dark hair and full beard, bare-headed so he never reads as Ezekiel | the-potter-and-the-clay |
 | `jehoshaphat` | Jehoshaphat, king of Judah | Crimson robe, pale gold stole, plain gold circlet, full beard: "arrayed" in royal robes (2 Chronicles 18:9), the colours a fixed choice | faith |
 
 ## Generic roles
@@ -59,6 +60,7 @@ The roles anyone may fill, varied by `tone` so a crowd is not clones:
 | `father` | The father of Luke 15:11-32, a man in a story Jesus told: wheat-gold tunic, dark stole, grey hair and full beard, all a fixed choice since Luke gives no detail. Blank-faced like everyone |
 | `master` | The master of a house in Jesus' vineyard parable (Matthew 20:1): a brick tunic, a cream stole, a full dark beard and no head cloth, so he reads apart from the workers. A fixed choice; Matthew gives no dress |
 | `lost_son`, `found_son` | The younger son, one young man in two states: ragged and barefoot in the far country, then in the best robe with a ring and shoes (Luke 15:22). Give `found_son` `tone = 4` so his skin matches |
+| `potter` | The potter Jeremiah watched (Jeremiah 18:3), a workman: a work tunic and a leather apron streaked with clay, a fixed choice. Kneel him with `pose = "shape"` and set a wheel prop in front of him. Where God is the Potter (Isaiah 64:8) draw no figure: use `wheel_light` |
 | `robed` | A white robe and pale stole, no head cloth: one clothed in the robe "made white in the blood of the Lamb" (Revelation 7:14). Brighter than the priest's linen, so it reads as a gift and not an office |
 
 ## Poses, panels and props
@@ -147,6 +149,7 @@ The roles anyone may fill, varied by `tone` so a crowd is not clones:
   tree chopped down, stump, felled trunk and birds flying off (Daniel 4:14), and `leavened_loaf` a
   risen loaf for the Feast of Weeks' "two loaves… baked with leaven" (Leviticus 23:17); give it a `y`
   to set it in a priest's raised hands. Also
+  `wheel_marred`, `wheel_made` and `wheel_light` (clay on a potter's wheel of two stones, the Hebrew dual of Jeremiah 18:3: slumped and torn, formed again, and in light with no potter, for God as the Potter; `front = true` over a `potter` kneeling at 0.113 of a 660px panel to its left for `s = 1.2`), `flask` and `flask_smashed` (the narrow-necked baqbuq of Jeremiah 19:1, whole and shattered) and `pot_shelf` (finished pots on two shelves; atmosphere, `back = true`). Also
   `prison`, a barred window in a stone wall (Matthew 18:30): give it `front = true` and stand a figure at its `x` so he shows between the bars. Also
   `refined`, the counterpart of `burning`: gold, silver and precious stones standing whole in the
   fire on the same foundation (1 Corinthians 3:12-14). Also `beam` (the timber of Matthew 7:5, laid down), `figleaves` (the sewn loincloths of

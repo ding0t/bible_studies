@@ -126,6 +126,7 @@ revision_2027-01-02:
 published_2027-01-02:
   added: "'### Mercy begins with God, and He calls you to turn', after the contested reading: Romans 9:16 beside Jeremiah 18:8, both taught, the join left unexplained as Paul leaves it (Romans 11:33). Approved by the author 2027-01-02."
   links: "Linked from walking-in-his-will, the-knowledge-of-good-and-evil, repentance, adopted and israel-and-the-church."
+  graphics: "Drawn and approved by the author 2027-01-02. (1) One-minute comic, docs/data/comics/the-potter-and-the-clay.toml (BSB, --verify clean): Jeremiah 18-19 and Isaiah 64:8. Wheel drawn as two stones (H70, dual from H68); jar as a narrow-necked flask (baqbuq, H1228); no figure where God is the Potter. (2) how-the-clay-answers, utils/build_salvation_graphics.py. It adds one thing the page's text does not say: God answers Job and calls him 'My servant Job' (Job 38:1; 42:7). Isaiah 64:8 to Jeremiah 18:4, 8 is dashed as this study's reading. Romans 9 is not drawn: a picture of two vessels would choose a side."
 
 open_questions:
   - "Fork candidate, left out: the potter's field (Matthew 27:7-10; Zechariah 11:12-13; Jeremiah 19; 32) -- judas-iscariot.md touches it."

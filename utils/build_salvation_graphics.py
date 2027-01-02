@@ -1,5 +1,6 @@
-"""Draw the salvation plates: two-debts-to-scale for salvation/the-unforgiving-servant.md, and
-three-tenses for salvation/justified-sanctified-glorified.md.
+"""Draw the salvation plates: two-debts-to-scale for salvation/the-unforgiving-servant.md,
+three-tenses for salvation/justified-sanctified-glorified.md, and how-the-clay-answers for
+salvation/the-potter-and-the-clay.md.
 
     python3 utils/build_salvation_graphics.py
 
@@ -15,14 +16,22 @@ three-tenses is a sequence plate with a relationship grid on it: time runs down 
 three words falls, and the Father, the Son and the Spirit each have a column of what the text says
 they do at that station. Solid is a text that says it; dashed is the study's reading (Romans 8:30's
 past tense as a certain future).
+
+how-the-clay-answers is a relationship plate: the four times clay speaks to its Maker, one row each, with
+the vessel drawn in the state its own verse gives (upside down, Isaiah 29:16; smashed, Jeremiah 19:10-11;
+going back to dust, Job 10:9; on the wheel, Jeremiah 18:4) beside what the clay says and what Scripture
+gives next. Solid is in the same book; dashed sets one prophet's words beside another's, the study's reading.
+The wheel, the vessel and the smashed flask are the comic's own props, so the two read as one set.
 """
 
+import random
 from pathlib import Path
 
 from lib.larkin import (W, PAPER, INK, MUTED, CARD, RED, RED_TINT, GOLD, GOLD_EDGE, GOLD_TINT,
                         BLUE, BLUE_TINT, text, svg_open, heading, credit, closing, node, banner,
                         arrow, arrow_path, key_solid_dashed, esc)
 from lib.pictos import pict
+from lib import comic
 
 OUT = Path(__file__).resolve().parent.parent / "docs" / "content" / "assets" / "img" / "salvation"
 
@@ -348,9 +357,109 @@ def three_tenses():
                      + out + [credit(y), "</svg>"]) + "\n"
 
 
+def clay_picture(kind, cid):
+    """One state of the clay in a 168 x 132 window; the ground line is at y = 112."""
+    sky, ground = {"over": ("#d9d3c6", "#b9a88c"), "smashed": ("#b9b2ae", "#a89a80"),
+                   "dust": ("#dcd6c8", "#cbb98c"), "light": ("#f6ead0", "#dccb98")}[kind]
+    out = [f'<clipPath id="{cid}"><rect width="168" height="132" rx="5"/></clipPath><g clip-path="url(#{cid})">'
+           f'<rect width="168" height="132" fill="{sky}"/><path d="M0 104 Q84 97 168 104 V132 H0 Z" fill="{ground}"/>']
+    vessel = comic._vessel()
+    if kind == "over":
+        # The vessel stood on its mouth: "You have turned things upside down" (Isaiah 29:16).
+        out.append(f'<g transform="translate(84 116) scale(1.9 -1.9) translate(0 61)">{vessel}</g>')
+    elif kind == "smashed":
+        out.append(comic.prop_flask_smashed(80, 104, 1.32))
+    elif kind == "dust":
+        # Going back to dust from one side: whole on the left, grains on the right (Job 10:9).
+        out.append(f'<clipPath id="{cid}d"><path d="M0 0 H96 L90 20 L99 34 L88 50 L98 66 L86 82 L95 98 L84 132 H0 Z"/></clipPath>'
+                   f'<g clip-path="url(#{cid}d)"><g transform="translate(84 165) scale(1.9)">{vessel}</g></g>')
+        rnd = random.Random(10)  # seeded, so the plate is the same on every run
+        for k in range(120):
+            # falling grains: close to the break at the top, spreading as they drop
+            v = rnd.random()
+            gx, gy = 93 + abs(rnd.gauss(0, 5 + 15 * v)), 50 + 64 * v
+            out.append(f'<circle cx="{gx:.1f}" cy="{gy:.1f}" r="{rnd.uniform(0.7, 2.1):.1f}" fill="{comic.CLAY if k % 3 else comic.CLAY_DARK}"/>')
+        out.append(f'<path d="M84 116 Q112 98 146 116 Z" fill="{comic.CLAY}" stroke="{comic.CLAY_DARK}" stroke-width="1"/>')
+    else:
+        out.append(comic.prop_wheel_light(84, 120, 1.42))
+    return "".join(out) + (f'</g><rect width="168" height="132" rx="5" fill="none" stroke="{INK}" stroke-width="1.6"/>')
+
+
+# kind, the clay, who, what it says [(quote, ref)], what comes next (lead, quote, ref), dashed
+ANSWERS = [
+    ("over", "The clay that judges", "Israel, in Isaiah 29 and 45",
+     [("“He has no understanding”", "Isaiah 29:16"), ("“What are you making?”", "Isaiah 45:9")],
+     ("God teaches it.", "“the wayward in spirit will come to understanding, and those who grumble will accept instruction.”",
+      "Isaiah 29:24"), False),
+    ("smashed", "The clay that refuses", "Judah, warned at the potter’s house",
+     [("“It is hopeless. We will follow our own plans”", "Jeremiah 18:12")],
+     ("It is broken.", "“like one shatters a potter’s jar that can never again be repaired.”", "Jeremiah 19:11"), False),
+    ("dust", "The clay that hurts", "Job, in his grief",
+     [("“Your hands shaped me and altogether formed me. Would You now turn and destroy me?”", "Job 10:8")],
+     ("God answers him.", "“My servant Job”", "Job 38:1; 42:7"), False),
+    ("light", "The clay that prays", "Israel, after judgment",
+     [("“You are our Father; we are the clay, and You are the potter”", "Isaiah 64:8")],
+     ("The Potter reworks the clay that turns.", "“so he formed it into another vessel”", "Jeremiah 18:4, 8"), True),
+]
+
+
+def how_the_clay_answers():
+    out = ['<defs><radialGradient id="comic-glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#f6e2a0" stop-opacity="0.9"/>'
+           '<stop offset="1" stop-color="#f6e2a0" stop-opacity="0"/></radialGradient></defs>']
+    out += heading("How the clay answers", "Four ways the clay speaks to its Maker", y=50)
+    px, sx, nx, cw = 36, 218, 466, 218
+    y = 112
+    out += banner(sx + cw / 2, y, cw - 20, "What it says", fill=INK)
+    out += banner(nx + cw / 2, y, cw - 20, "What comes next", fill=GOLD_EDGE)
+    y += 36
+    for i, (kind, title, who, said, (lead, quote, ref), dashed) in enumerate(ANSWERS):
+        out.append(text(px, y + 16, title, 18, weight="bold"))
+        out.append(text(W - 36, y + 16, who, 13.5, "end", fill=MUTED, italic=True))
+        y += 28
+        said_rows = [r for k, (q, rf) in enumerate(said) for r in ([("\u00a0", "gap")] if k else []) + [(q, "say"), (rf, "ref")]]
+        next_rows = [(lead, "title"), (quote, "say"), (ref, "ref")]
+        left, lh = node(sx, y, cw, said_rows, min_h=132)
+        right, rh = node(nx, y, cw, next_rows, dashed=dashed, min_h=132, stroke=GOLD_EDGE)
+        h = max(lh, rh)
+        if lh != rh:
+            left, _ = node(sx, y, cw, said_rows, min_h=h)
+            right, _ = node(nx, y, cw, next_rows, dashed=dashed, min_h=h, stroke=GOLD_EDGE)
+        out.append(f'<g transform="translate({px} {y + (h - 132) / 2:.1f})">{clay_picture(kind, f"clay{i}")}</g>')
+        out += left + right + arrow(sx + cw + 4, y + h / 2, nx - 4, y + h / 2, colour=GOLD_EDGE, width=3, head=12, dashed=dashed)
+        y += h + 22
+        if i < len(ANSWERS) - 1:
+            out.append(f'<path d="M{px} {y - 8} H{W - 36}" stroke="{GOLD_EDGE}" stroke-width="0.7" opacity="0.6"/>')
+            y += 6
+    y += 4
+    out += key_solid_dashed(px, y, "Next in the same book", "Jeremiah’s wheel set beside Isaiah’s prayer: this study’s reading")
+    y += 62
+    c, ch = closing(y, "“Just like clay in the potter’s hand, so are you in My hand”", "Jeremiah 18:6")
+    out += c
+    y += ch + 8
+    out.append(text(W / 2, y + 6, "Scripture quotations: BSB", 12, "middle", fill=MUTED))
+    y += 48
+    desc = ("Four rows. Each has a picture of a clay vessel, what the clay says to its Maker, and what comes next. "
+            "1: The clay that judges, Israel in Isaiah 29 and 45, a vessel turned upside down. It says: He has no "
+            "understanding (Isaiah 29:16) and What are you making? (Isaiah 45:9). God teaches it: the wayward in spirit will come "
+            "to understanding, and those who grumble will accept instruction (Isaiah 29:24). "
+            "2: The clay that refuses, Judah warned at the potter's house, a flask smashed to pieces. It says: It is hopeless. We "
+            "will follow our own plans (Jeremiah 18:12). It is broken, like one shatters a potter's jar that can never again be "
+            "repaired (Jeremiah 19:11). "
+            "3: The clay that hurts, Job in his grief, a vessel crumbling to dust on one side. He says: Your hands shaped me and "
+            "altogether formed me. Would You now turn and destroy me? (Job 10:8). God answers him: My servant Job "
+            "(Job 38:1; 42:7). "
+            "4: The clay that prays, Israel after judgment, a sound vessel on the wheel in gold light with no potter drawn. It says: "
+            "You are our Father; we are the clay, and You are the potter (Isaiah 64:8). The Potter reworks the clay that turns: so "
+            "he formed it into another vessel (Jeremiah 18:4, 8); this link is dashed, because setting Jeremiah's wheel beside "
+            "Isaiah's prayer is this study's reading. Closing verse: Jeremiah 18:6.")
+    return "\n".join(svg_open(round(y), "How the clay answers: four ways the clay speaks to its Maker", desc)
+                     + out + [credit(round(y)), "</svg>"]) + "\n"
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    for name, fn in [("two-debts-to-scale", two_debts_to_scale), ("three-tenses", three_tenses)]:
+    for name, fn in [("two-debts-to-scale", two_debts_to_scale), ("three-tenses", three_tenses),
+                     ("how-the-clay-answers", how_the_clay_answers)]:
         (OUT / f"{name}.svg").write_text(fn(), encoding="utf-8")
         print(f"wrote {OUT / name}.svg")
 

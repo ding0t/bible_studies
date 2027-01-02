@@ -1,0 +1,174 @@
+# One-minute comic for docs/content/salvation/the-potter-and-the-clay.md.
+# Drawn by: python3 utils/build_comics.py the-potter-and-the-clay
+# BSB wording, checked with --verify, 2027-01-02.
+#
+# The study in five beats: the LORD sends Jeremiah to the potter's house (Jeremiah 18:1-3); the vessel is
+# flawed in the potter's hand and he forms the same clay into another (18:4, one beat drawn twice, with no
+# words because the text gives none); the LORD says what it means and calls Judah to turn (18:6, 11); Judah
+# will refuse, and the flask is smashed past mending (18:12; 19:10-11); the clay that prays (Isaiah 64:8).
+# The wheel is two stones, because the Hebrew of 18:3 is a dual from "stone" (H70, from H68). The jar of
+# 19:1, 10 is a baqbuq (H1228), a narrow-necked flask, so it is drawn with a neck.
+# 18:12 is the LORD telling Jeremiah what the people will say, so panel 5's caption says so.
+# The potter is a workman Jeremiah watched, so he is drawn. In panel 7 God is the Potter: light, no figure.
+# 19:1 sends elders and senior priests with Jeremiah, 19:2 to the Valley of Ben-hinnom: two of each are drawn.
+# Romans 9 is left to the study: a picture of its two vessels would choose a side in a contested reading.
+
+title = "At the potter’s house"
+subtitle = "What God does with clay that has gone wrong, in one minute"
+layout = [[310, 1], [300, 1, 1], [335, 1], [330, 1, 1], [315, 1]]
+phone = true
+share = { panel = 3 }
+phone_layout = [[370, 1], [300, 1], [300, 1], [430, 1], [330, 1], [330, 1], [400, 1]]
+note = "The potter is a workman Jeremiah watched. In the last picture God is the Potter, so only light is drawn. The shelves are our detail."
+point = "You are clay in God’s hand, and you are still on the wheel. What is marred He can make new. Turn to Him today and call on His Son Jesus: “Everyone who calls on the name of the Lord will be saved” (Jeremiah 18:4-8; Romans 10:13)."
+
+[[panel]]
+ref = "Jeremiah 18:1-3"
+scene = "room"
+caption = "Jerusalem, before Babylon comes. God sends Jeremiah to watch a craftsman."
+caption_w = 300
+shows = "Jeremiah comes into a potter's workshop, where the potter kneels at a wheel made of two stones, with shelves of pots behind him"
+props = [
+  { what = "pot_shelf", x = 0.50, y = 0.62, s = 1.0, back = true },
+  { what = "wheel_made", x = 0.855, s = 1.2, front = true },
+]
+cast = [
+  { who = "jeremiah", x = 0.20, face = "right", stance = "walk", pose = "open", tag = "Jeremiah", s = 1.12 },
+  { who = "potter", x = 0.742, face = "right", stance = "kneel", pose = "shape", s = 1.2 },
+]
+say = [
+  { by = "lord", name = "The LORD", from = [0.50, -0.1], style = "voice", text = "Go down at once to *the potter’s house*, and there I will give you My message.", source = "bsb", at = [0.70, 0.05], w = 285 },
+]
+[panel.phone]
+caption_w = 250
+props = [
+  { x = 0.45, y = 0.62, s = 0.55 },
+  { x = 0.845, s = 0.72 },
+]
+cast = [
+  { x = 0.17, s = 0.72 },
+  { x = 0.70, s = 0.72 },
+]
+say = [
+  { at = [0.56, 0.225], w = 270, from = [0.93, -0.1] },
+]
+
+[[panel]]
+ref = "Jeremiah 18:4"
+scene = "room"
+caption = "The vessel is flawed in his hand."
+caption_w = 250
+shows = "close on the potter at the wheel, the wet clay slumped and torn between his hands"
+props = [
+  { what = "wheel_marred", x = 0.66, s = 1.6, y = 0.97, front = true },
+]
+cast = [
+  { who = "potter", x = 0.385, dy = 0.10, face = "right", stance = "kneel", pose = "shape", s = 1.6 },
+]
+
+[[panel]]
+ref = "Jeremiah 18:4"
+scene = "room"
+grade = "warm"
+caption = "He keeps the clay, and forms it into another vessel."
+caption_w = 250
+shows = "the same potter at the same wheel, the same clay now a sound vessel between his hands"
+props = [
+  { what = "wheel_made", x = 0.66, s = 1.6, y = 0.97, front = true },
+]
+cast = [
+  { who = "potter", x = 0.385, dy = 0.10, face = "right", stance = "kneel", pose = "shape", s = 1.6 },
+]
+
+[[panel]]
+ref = "Jeremiah 18:5-6, 11"
+scene = "street"
+sky = "day"
+caption = "God tells Jeremiah what it means, and sends him to Judah."
+caption_w = 250
+shows = "Jeremiah in a street of Jerusalem, holding out his hands to a crowd of men and women"
+cast = [
+  { who = "jeremiah", x = 0.27, face = "right", pose = "open", s = 0.95 },
+  { who = "man", id = "judah", name = "the people of Judah", x = 0.62, x2 = 0.90, n = 3, face = "left", pose = ["stand", "fold", "fold"], tone = 1, s = 0.9 },
+  { who = "woman", name = "a woman of Judah", x = 0.70, face = "left", pose = "heart", tone = 2, s = 0.84, dy = 0.02 },
+]
+say = [
+  { by = "lord", name = "The LORD", from = [0.58, -0.1], style = "voice", text = "Just like clay in the potter’s hand, so are you *in My hand*, O house of Israel.", source = "bsb", at = [0.70, 0.045], w = 300 },
+  { by = "jeremiah", text = "*Turn now*, each of you, from your evil ways", source = "bsb", at = [0.475, 0.31], w = 200 },
+]
+[panel.phone]
+cast = [
+  { x = 0.20, s = 0.68 },
+  { x = 0.56, x2 = 0.90, s = 0.62 },
+  { x = 0.655, s = 0.58 },
+]
+say = [
+  { at = [0.53, 0.18], w = 300, from = [0.93, -0.1] },
+  { at = [0.42, 0.40], w = 220 },
+]
+
+[[panel]]
+ref = "Jeremiah 18:12"
+scene = "street"
+sky = "dusk"
+caption = "The LORD tells him how they will answer."
+caption_w = 260
+shows = "the people of Judah turning their backs and walking away from Jeremiah"
+cast = [
+  { who = "jeremiah", x = 0.13, face = "right", pose = "heart", s = 0.82 },
+  { who = "man", id = "judah", name = "the people of Judah", x = 0.50, x2 = 0.86, n = 3, face = "right", stance = "walk", pose = ["turn", "stand", "fold"], tone = 1, s = 0.85 },
+]
+say = [
+  { by = "judah2", text = "It is hopeless. We will follow *our own plans*", source = "bsb", at = [0.62, 0.20], w = 200 },
+]
+
+[[panel]]
+ref = "Jeremiah 19:1-11"
+scene = "hills"
+sky = "storm"
+caption = "So he smashes a fired jar. Clay can be reworked; this cannot."
+caption_w = 260
+shows = "in the valley outside the city, Jeremiah stands over a narrow-necked clay flask smashed to pieces, with two elders and two priests watching"
+props = [
+  { what = "flask_smashed", x = 0.395, s = 1.05, y = 0.88, front = true },
+]
+cast = [
+  { who = "jeremiah", x = 0.14, face = "right", pose = "point", s = 0.82 },
+  { who = "man", id = "elders", name = "an elder", x = 0.755, x2 = 0.93, n = 2, face = "left", pose = ["stand", "fold"], tone = 3, s = 0.8 },
+  { who = "priest", name = "a priest", x = 0.655, x2 = 0.845, n = 2, face = "left", pose = ["fold", "stand"], s = 0.78, dy = -0.045 },
+]
+say = [
+  { by = "jeremiah", text = "I will shatter this nation and this city, like one shatters a potter’s jar that can *never again be repaired*.", source = "bsb", at = [0.60, 0.20], w = 250 },
+]
+
+[[panel]]
+ref = "Isaiah 64:8"
+scene = "plain"
+sky = "dawn"
+grade = "warm"
+caption = "But clay can pray. Isaiah gives God’s people the words:"
+caption_w = 260
+shows = "men and women kneel with open hands before a potter's wheel bathed in gold light, a new vessel standing on it and no potter drawn"
+props = [
+  { what = "wheel_light", x = 0.76, s = 1.35, y = 0.90 },
+]
+cast = [
+  { who = "man", id = "people", name = "God's people", x = 0.10, x2 = 0.34, n = 2, face = "right", stance = "kneel", pose = ["open", "offer"], tone = 1, s = 0.9 },
+  { who = "woman", name = "a woman", x = 0.46, face = "right", stance = "kneel", pose = "open", tone = 1, s = 0.86 },
+  { who = "child", name = "a child", x = 0.23, face = "right", stance = "kneel", pose = "heart", tone = 1, s = 0.9 },
+]
+say = [
+  { by = "people2", text = "You are *our Father*; we are the clay, and You are the potter", source = "bsb", at = [0.40, 0.28], w = 250 },
+]
+[panel.phone]
+props = [
+  { x = 0.79, s = 0.82 },
+]
+cast = [
+  { x = 0.13, x2 = 0.38, s = 0.62 },
+  { x = 0.53, s = 0.6 },
+  { x = 0.255, s = 0.62 },
+]
+say = [
+  { at = [0.45, 0.38], w = 260 },
+]
