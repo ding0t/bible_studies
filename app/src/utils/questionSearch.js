@@ -43,7 +43,17 @@ export function nearnessFast(question, packed, rows) {
   const near = new Float32Array(rows.length / 3);
   for (let row = 0, at = 0; row < near.length; row += 1) {
     let dot = 0;
-    for (let i = 0; i < share.length; i += 256, at += 1) dot += share[i + packed[at]];
+    // Eight at a time, because that halves the time and the free plan allows 10 ms in all.
+    for (let i = 0; i < share.length; i += 2048, at += 8)
+      dot +=
+        share[i + packed[at]] +
+        share[i + 256 + packed[at + 1]] +
+        share[i + 512 + packed[at + 2]] +
+        share[i + 768 + packed[at + 3]] +
+        share[i + 1024 + packed[at + 4]] +
+        share[i + 1280 + packed[at + 5]] +
+        share[i + 1536 + packed[at + 6]] +
+        share[i + 1792 + packed[at + 7]];
     near[row] = dot * rows[3 * row] + rows[3 * row + 1];
   }
   return near;

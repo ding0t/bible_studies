@@ -73,8 +73,8 @@ short. `AGENTS.md` keeps the rules that break things if forgotten.
   the rules of `references/build/quotation_check.py`. `word_study` (`dictionary.js`) gives a word's entry from the files the
   Dictionary page is served, under the names `bible_dictionary` uses (`references/build/dictionary_lookup.py`): a field added to one
   belongs in the other. `words_by_meaning` compares a phrase with the Dictionary's 21,587 senses inside the Worker. It looks each byte's share up
-  in a table and reads only the lines it shows (`words-rows.bin` and `words-lines.txt` from `meaning_search.py --export`), which keeps it near 4 ms where the
-  page's own way takes 10. The phrase goes to Cloudflare's model, and like every tool's arguments into the connector's log. MACULA's semantic-domain codes are left out:
+  in a table and reads only the lines it shows (`words-rows.bin` and `words-lines.txt` from `meaning_search.py --export`), and the Worker keeps
+  those files in memory between requests. On a Mac that takes 2.5 ms where the page's own way takes 10, and the first search after a Worker starts takes about 8. The phrase goes to Cloudflare's model, and like every tool's arguments into the connector's log. MACULA's semantic-domain codes are left out:
   they are the United Bible Societies', used by permission given to MACULA alone.
   The early church writings are `assets/lang/fathers/`, from `export_fathers.py`, read by `fathers.js`. A citation
   is read there and in `references/build/fathers.py` by the same rules, and both are tested on `fathers_citations.json`.
