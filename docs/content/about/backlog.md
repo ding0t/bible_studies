@@ -755,10 +755,6 @@ Matthew's ten parables that open "the kingdom of heaven is like" (Matthew 13:24,
 18:23; 20:1; 22:2; 25:1), with the scribe of Matthew 13:52 as an eleventh, in eight weeks. All eight
 are written; the last three were published 2026-12-27 and are under [Completed](#completed).
 
-- **The aorist ὡμοιώθη (*hōmoiōthē*, G3666).** Worked out for Matthew 18:23 and 22:2, in
-  [The Unforgiving Servant](../salvation/the-unforgiving-servant.md#may-be-compared-to) and
-  [The King's Invitation](../salvation/the-kings-invitation.md#told-to-men-who-had-made-up-their-minds).
-  Open: [The End of the Age](../last-things/end-of-the-age.md) does not mention it at Matthew 13:24.
 - **The mustard seed and the leaven (Matthew 13:31-33).** Published 2026-12-06 as
   [The Mustard Seed and the Leaven](../last-things/the-mustard-seed-and-the-leaven.md): growth,
   held as contested, with the warning reading's truths kept (settled by the author 2026-12-05). The
@@ -1074,3 +1070,4 @@ Kept here so that an old reference like "work on 3.1" still resolves.
 | 2.6 (part) | The unforgiving servant | [The Unforgiving Servant](../salvation/the-unforgiving-servant.md) (Matthew 18:23-35), published 2026-12-27 |
 | 2.6 (part) | The labourers in the vineyard | [The Labourers in the Vineyard](../salvation/the-labourers-in-the-vineyard.md) (Matthew 20:1-16), published 2026-12-27 |
 | 2.6 (part) | The wedding feast for the king's son | [The King's Invitation](../salvation/the-kings-invitation.md) (Matthew 22:1-14), published 2026-12-27; it completes the series |
+| 2.6 (part) | The aorist ὡμοιώθη (*hōmoiōthē*, G3666) | Weighed at each of its three parables: [The End of the Age](../last-things/end-of-the-age.md#the-weeds-and-the-wheat) (Matthew 13:24), [The Unforgiving Servant](../salvation/the-unforgiving-servant.md#may-be-compared-to) (Matthew 18:23) and [The King's Invitation](../salvation/the-kings-invitation.md#told-to-men-who-had-made-up-their-minds) (Matthew 22:2), 2027-01-02 |

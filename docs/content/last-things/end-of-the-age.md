@@ -7,7 +7,7 @@ draft: false
 primary_passage: "Matthew 13:36-43; Matthew 24:3; Matthew 28:20"
 bible_references: ["Matthew 13:24-30", "Matthew 13:36-43", "Matthew 13:47-50", "Matthew 24:3", "Matthew 24:14-15", "Matthew 24:29-31", "Matthew 28:18-20", "Matthew 12:32", "Daniel 9:27", "Daniel 12:4", "Daniel 12:13", "Hebrews 1:2", "Hebrews 9:26-28", "1 Corinthians 10:11", "Galatians 1:4", "Romans 12:2", "Titus 2:12-13", "1 Thessalonians 4:17", "Revelation 3:10", "Revelation 7:9-14"]
 date_created: 2026-10-03
-date_modified: 2026-12-26
+date_modified: 2027-01-02
 ai_provider_models:
   - anthropic/claude-opus-5.5
 ---
@@ -183,6 +183,15 @@ righteous are left to shine. "Shine like the sun" echoes Daniel again: "those wh
 like the brightness of the sky above" (Daniel 12:3, ESV), one verse before the sealed book and the time
 of the end. The verb is ἐκλάμπω (*eklampō*, G1584), its only use in the New Testament, and Theodotion's Daniel has it in
 that verse.
+
+The parable opens with a past form. "The kingdom of heaven may be compared to a man who sowed good
+seed in his field" (Matthew 13:24, ESV) begins with ὡμοιώθη (*hōmoiōthē*, G3666), "has been likened".
+The net opens with ὁμοία ἐστίν, "is like" (Matthew 13:47). The past form can state what is always true
+of the kingdom. It can also mean that the kingdom has already become like this, because the Sower has
+come: "The one who sows the good seed is the Son of Man" (Matthew 13:37, ESV). Which is meant is
+debated. The story's own order is plain. The seed is sown, the wheat and the weeds are growing, and the
+harvest is still to come. [The Unforgiving Servant](../salvation/the-unforgiving-servant.md#may-be-compared-to)
+sets out the three forms Matthew uses.
 
 ### The net
 
