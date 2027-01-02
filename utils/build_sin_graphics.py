@@ -18,6 +18,7 @@ something God has said that answers it. The serpent runs down the first six, whi
 stops where the last three begin. The pairing is the study's, so the arrows are dashed.
 """
 
+import math
 from pathlib import Path
 
 from lib.larkin import (W, PAPER, INK, MUTED, CARD, RED, RED_TINT, GOLD, GOLD_EDGE, GOLD_TINT,
@@ -451,8 +452,9 @@ PAIRS_DESC = (
 
 # --- nine-marks ----------------------------------------------------------------------------------
 
-SERPENT = "#6b7434"
-SERPENT_EDGE = "#3a401c"
+SERPENT = "#66763a"
+SERPENT_EDGE = "#2b3316"
+SERPENT_BELLY = "#d9c68a"
 
 
 def fruit_icon():
@@ -511,36 +513,106 @@ MARKS = [
 ]
 
 
-def serpent(x, top, bottom):
-    """A body winding down the margin from a raised head at `top`, turned to the first mark as it speaks."""
-    n = 5
-    step = (bottom - top) / n
-    d = f"M{x + 14} {top} C{x - 24} {top - 4} {x - 24} {top + step * .3:.1f} {x} {top + step * .6:.1f}"
-    y = top + step * .6
-    for i in range(n - 1):
-        side = 24 if i % 2 == 0 else -24
-        d += f" C{x + side} {y + step * .3:.1f} {x + side} {y + step * .7:.1f} {x} {y + step:.1f}"
-        y += step
-    tail = f" Q{x + (24 if (n - 1) % 2 == 0 else -24)} {y + step * .2:.1f} {x} {bottom}"
-    out = []
-    tail = f"M{x} {y:.1f}{tail}"
-    # Edge first, then fill, so the narrower tail joins the body without a line across it.
-    for colour, trim in [(SERPENT_EDGE, 0), (SERPENT, 4)]:
-        out.append(f'<path d="{tail}" stroke="{colour}" stroke-width="{11 - trim}" fill="none" stroke-linecap="round"/>')
-        out.append(f'<path d="{d}" stroke="{colour}" stroke-width="{17 - trim}" fill="none" stroke-linecap="round"/>')
-    out.append(f'<path d="{d}" stroke="{GOLD}" stroke-width="2.4" stroke-dasharray="5 14" fill="none"/>')
-    hx = x + 18
-    out.append(f'<path d="M{hx + 15} {top + 1} h9 m0 0 l6 -4 m-6 4 l6 4" stroke="{RED}" stroke-width="1.8" fill="none"/>')
-    out.append(f'<path d="M{hx - 12} {top - 8} Q{hx + 6} {top - 15} {hx + 18} {top + 1} Q{hx + 6} {top + 12} {hx - 12} {top + 8} Z" '
-               f'fill="{SERPENT}" stroke="{SERPENT_EDGE}" stroke-width="2"/>')
-    out.append(f'<circle cx="{hx + 5}" cy="{top - 4}" r="2" fill="{INK}"/>')
+def _smooth(points, step=3.0):
+    """Points evenly spaced along a smooth curve (Catmull-Rom) through the given ones."""
+    pts = [points[0]] + points + [points[-1]]
+    dense = []
+    for p0, p1, p2, p3 in zip(pts, pts[1:], pts[2:], pts[3:]):
+        for k in range(40):
+            t = k / 40
+            dense.append(tuple(.5 * (2 * b + (c - a) * t + (2 * a - 5 * b + 4 * c - d) * t * t + (3 * b - a - 3 * c + d) * t ** 3)
+                               for a, b, c, d in zip(p0, p1, p2, p3)))
+    dense.append(points[-1])
+    out, left = [dense[0]], step
+    for (x0, y0), (x1, y1) in zip(dense, dense[1:]):
+        d = math.hypot(x1 - x0, y1 - y0)
+        while d >= left > 0:
+            x0, y0 = x0 + (x1 - x0) * left / d, y0 + (y1 - y0) * left / d
+            out.append((x0, y0))
+            d, left = math.hypot(x1 - x0, y1 - y0), step
+        left -= d
     return out
+
+
+def _poly(pts, fill, extra=""):
+    return f'<path d="M{" L".join(f"{x:.1f} {y:.1f}" for x, y in pts)} Z" fill="{fill}"{extra}/>'
+
+
+def serpent_body(points, neck=13, girth=23):
+    """A scaled body along a curve: a slim neck, a full middle and a fine tail."""
+    line_ = _smooth(points)
+    n = len(line_)
+    half, normal = [], []
+    for i in range(n):
+        f = i / (n - 1)
+        w = neck + (girth - neck) * min(1, f / .22) if f < .66 else girth * (1 - ((f - .66) / .34) ** 1.5) + 1.2
+        half.append(w / 2)
+        (x0, y0), (x1, y1) = line_[max(0, i - 1)], line_[min(n - 1, i + 1)]
+        d = math.hypot(x1 - x0, y1 - y0) or 1
+        normal.append((-(y1 - y0) / d, (x1 - x0) / d))
+
+    def at(i, across):
+        i = max(0, min(n - 1, i))
+        return line_[i][0] + normal[i][0] * half[i] * across, line_[i][1] + normal[i][1] * half[i] * across
+
+    def ribbon(lo, hi):
+        return [at(i, lo) for i in range(n)] + [at(i, hi) for i in reversed(range(n))]
+
+    out = [_poly(ribbon(-1, 1), SERPENT, f' stroke="{SERPENT_EDGE}" stroke-width="2.4" stroke-linejoin="round"'),
+           _poly(ribbon(.62, .97), SERPENT_BELLY)]
+    plates = " ".join(f"M{at(i, .62)[0]:.1f} {at(i, .62)[1]:.1f} L{at(i, .97)[0]:.1f} {at(i, .97)[1]:.1f}" for i in range(2, n - 8, 2))
+    out.append(f'<path d="{plates}" stroke="{SERPENT_EDGE}" stroke-width=".7" opacity=".7"/>')
+    small, diamonds, hearts = [], [], []
+    for i in range(3, n - 6, 2):
+        for k, across in enumerate((-.78, -.42, -.06, .30) if (i // 2) % 2 else (-.60, -.24, .12, .46)):
+            a, b, c, d = at(i - 2, across), at(i, across - .17), at(i + 2, across), at(i, across + .17)
+            small.append("M" + " L".join(f"{x:.1f} {y:.1f}" for x, y in (a, b, c, d)) + " Z")
+    for i in range(8, n - 10, 11):
+        for bag, along, wide in ((diamonds, 5, .50), (hearts, 2.6, .24)):
+            k = round(along)
+            bag.append("M" + " L".join(f"{x:.1f} {y:.1f}" for x, y in
+                                       (at(i - k, -.14), at(i, -.14 - wide), at(i + k, -.14), at(i, -.14 + wide))) + " Z")
+    out.append(f'<path d="{" ".join(small)}" fill="none" stroke="{SERPENT_EDGE}" stroke-width=".6" opacity=".55"/>')
+    out.append(f'<path d="{" ".join(diamonds)}" fill="{SERPENT_EDGE}"/>')
+    out.append(f'<path d="{" ".join(hearts)}" fill="{GOLD_EDGE}"/>')
+    out.append(_poly(ribbon(-1, -.66), SERPENT_EDGE, ' opacity=".38"'))
+    return out
+
+
+def serpent_head(x, y, tilt, s=1.0):
+    """Seen from the side, pointing right, its neck joining at (x, y): a low brow over a slit eye, and the
+    mouth drawn back at the corner. All of it is snake; nothing is added that Genesis does not say."""
+    return [
+        f'<g transform="translate({x} {y}) rotate({tilt}) scale({s})" stroke-linejoin="round" stroke-linecap="round">',
+        f'<path d="M50 5 Q57 6 61 4 M61 4 Q65 1 69 1 M61 4 Q65 6 68 9" stroke="{RED}" stroke-width="1.7" fill="none"/>',
+        f'<path d="M-4 5 C4 13 14 16 26 14 C38 13 47 10 51 5 L30 3 L8 2 Z" fill="{SERPENT_BELLY}" stroke="{SERPENT_EDGE}" stroke-width="2"/>',
+        f'<path d="M-5 -7 C3 -11 8 -17 19 -17 C29 -17 35 -12 43 -8 C50 -5 54 -2 53 2 C52 5 47 6 41 6 C31 6 22 10 13 8 C6 7 0 8 -5 7 Z" '
+        f'fill="{SERPENT}" stroke="{SERPENT_EDGE}" stroke-width="2.2"/>',
+        f'<path d="M52 4 C44 8 35 5 25 8 C17 10.500 10 8 7 2" stroke="{SERPENT_EDGE}" stroke-width="1.7" fill="none"/>',
+        f'<path d="M0 -6 L8 -11 L13 -6 L6 -1 Z M12 -13 L19 -14.500 L20 -9 L14 -7 Z M0 3 L6 1 L9 4" fill="{SERPENT_EDGE}" opacity=".55"/>',
+        f'<ellipse cx="28.500" cy="-5" rx="5.400" ry="4.400" fill="{GOLD}" stroke="{SERPENT_EDGE}" stroke-width="1.3"/>',
+        f'<path d="M29.500 -9 Q31.500 -5 29.500 -1 Q27.500 -5 29.500 -9 Z" fill="#14120a"/><circle cx="27" cy="-6.300" r=".9" fill="#fff"/>',
+        f'<path d="M19 -11.500 Q28 -12 37 -5.500 L35 -4.500 Q28 -9 20 -8 Z" fill="{SERPENT_EDGE}"/>',
+        f'<circle cx="46.500" cy="-2.500" r="1.200" fill="{SERPENT_EDGE}"/></g>']
+
+
+def serpent(top, bottom):
+    """Down the margin and in behind the cards, so that it is seen, lost and seen again; the tail in a coil."""
+    pts = [(38, top + 1), (29, top - 1), (25, top + 12), (32, top + 30)]
+    turns = 6
+    end = bottom - 46
+    y0 = top + 62
+    for k in range(turns + 1):
+        pts.append((97 if k % 2 == 0 else 37, y0 + (end - y0) * k / turns))
+    pts += [(64, end + 36), (42, end + 42), (30, end + 25), (44, end + 12), (66, end + 22), (72, end + 42), (56, end + 56), (38, end + 58)]
+    return serpent_body(pts), serpent_head(36, top + 1, 8, .84)
 
 
 def nine_marks():
     lx, lw, rx = 100, 282, 420
     rw = W - 34 - rx
     out = heading("The nine marks", "The first sin in Genesis 3, and what God says to each mark", y=50)
+    at_back = len(out)
     y, n, ys = 112, 0, []
     for g, (group, marks) in enumerate(MARKS):
         out += banner(lx + lw / 2, y, lw - 30, group, fill=THREAD, size=13)
@@ -567,14 +639,17 @@ def nine_marks():
             ys.append((y, row))
             y += row + 14
         y += 12
-    out += serpent(47, ys[0][0] + 38, ys[5][0] + ys[5][1] - 6)
+    body, head = serpent(118, ys[5][0] + ys[5][1])
+    # Behind every card, but in front of the page.
+    out[at_back:at_back] = body
+    out += head
     for k, (ry, row) in enumerate(ys[6:]):
         # The serpent has gone; what is left in the margin is the leaves they sewed (Genesis 3:7).
         out.append(f'<g transform="translate({[50, 62, 48][k]} {ry + row / 2:.1f}) rotate({[-24, 38, 150][k]}) scale(.72)" opacity=".8">{leaf_icon()}</g>')
     note, nh = node(36, y, W - 72, [
         ("The words on the left are Genesis 3. Setting these answers beside them is this study’s pairing, so the "
-         "arrows are dashed. Ezekiel spoke to the house of Israel, and Samuel to Saul. Genesis gives the serpent "
-         "no shape before the curse (Genesis 3:14), and names no fruit.", "muted")], dashed=True)
+         "arrows are dashed. Ezekiel spoke to the house of Israel, and Samuel to Saul. Genesis calls the serpent "
+         "a nachash, the ordinary Hebrew word for a snake. It names no fruit.", "muted")], dashed=True)
     out += note
     y += nh + 52
     c, ch = closing(y, "“the Son of God was revealed, to destroy the works of the devil”", "1 John 3:8")
@@ -595,7 +670,7 @@ def marks_desc():
             n += 1
             said.append(f"{n}: {mark[0].lower() + mark[1:]}, {words} ({ref}); beside it, {lead + ' ' if lead else ''}{answer} ({aref}).")
     return ("Nine rows. On the left is each mark of the first sin in the words of Genesis 3, on the right something God "
-            "has said that answers it, with a dashed arrow between them. A serpent winds down beside marks 1 to 6, and "
+            "has said that answers it, with a dashed arrow between them. A scaled serpent with a watching eye winds down beside marks 1 to 6, slipping behind the cards, and "
             "fallen fig leaves lie beside marks 7 to 9. " + " ".join(said) + " A dashed note says that the pairing is this "
             "study's own. Closing verse: 1 John 3:8, the Son of God was revealed to destroy the works of the devil.")
 

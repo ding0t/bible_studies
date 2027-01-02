@@ -80,6 +80,7 @@ evidence:
   - {id: nasha-jer, what: "Jeremiah 29:8 has nasha, of false prophets", tool: bible_interlinear, args: {reference: "Jer 29:8"}, expect_contains: "H5377", checked: 2027-01-02}
   - {id: exapatao-nt, what: "exapatao comes 6 times in the NT", tool: bible_concordance, args: {strongs: G1818, work_id: macula-greek-sblgnt}, expect_count: 6, checked: 2027-01-02}
   - {id: panourgia-nt, what: "panourgia comes 5 times in the NT", tool: bible_concordance, args: {strongs: G3834, work_id: macula-greek-sblgnt}, expect_count: 5, checked: 2027-01-02}
+  - {id: nachash-31, what: "nachash comes 31 times, the ordinary word for a snake", tool: bible_concordance, args: {strongs: H5175, work_id: macula-hebrew-wlc}, expect_count: 31, checked: 2027-01-02}
   - {id: arum-11, what: "arum comes 11 times", tool: bible_concordance, args: {strongs: H6175, work_id: macula-hebrew-wlc}, expect_count: 11, checked: 2027-01-02}
   - {id: lord-god-20, what: "'the LORD God' comes 20 times in Genesis, all in chapters 2 and 3", tool: bible_search, args: {phrase: "יהוה אלהים", translation: morphhb-wlc, book: Genesis}, expect_contains: '"occurrences": 20', checked: 2027-01-02}
   - {id: josh7-chamad, what: "Achan coveted: chamad", tool: bible_interlinear, args: {reference: "Josh 7:21"}, expect_contains: "H2530", checked: 2027-01-02}
@@ -103,6 +104,7 @@ open_questions:
   - "Reviewed 2027-01-02 by a separate agent: seven errors and nine overstatements found, all corrected. Its second pass on the rewritten parts found ten more points, all corrected. Read the same day by another: outline now lists the nine marks, the secret-knowledge part split in two, the table cut to three columns for phones, six questions."
   - "1 Timothy 6:20 and Colossians 2:18 do not say a secret was on offer, so the page dates the Gnostic schools to the second century and does not call the teachers at Ephesus or Colossae Gnostics."
   - "Decided 2027-01-02: Jeremiah 29:8 (nasha, the verb of Genesis 3:13) added to the teaching section."
+  - "The serpent on the plate, redrawn 2027-01-02 at the author's ask from the words: nachash is the ordinary word for a snake (Moses' staff, Exodus 4:3; the snakes of Numbers 21:6), so it is drawn as one, with no legs or wings; arum (crafty) gives it the raised head and the watching eye, and the body that slips behind the cards. Legs before the curse of 3:14 are an inference. Revelation 12:9 calls Satan 'the great dragon' and 'that ancient serpent'; that is John's vision, so it is left off a plate of Genesis 3."
 resources_consulted:
   - {type: other, title: "Against Heresies 1.preface.2; 1.1.3; 1.3.1; 1.3.4; 3.2.1; 3.15.1-2; 3.23.5; 4.preface.4; 5.23.1", author: "Irenaeus, about 180", note: "Error 'is never set forth in its naked deformity'; the serpent's falsehoods in order; Adam hides in confusion."}
   - {type: lexicon, title: "Brown-Driver-Briggs; UBS Dictionary of Biblical Hebrew", author: "", note: "nasha, arum, through bible_word_study"}
