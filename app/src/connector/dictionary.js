@@ -1,7 +1,10 @@
+/* global TextDecoder */
 // A word's entry in the site's own dictionary, from the files its Dictionary page is served. references/build/dictionary_lookup.py gives
 // the local tools the same entry under the same names.
 import { parseUses } from '../utils/dictionary.js';
 import { bookName } from '../utils/scriptureRefs.js';
+import { nearnessFast } from '../utils/questionSearch.js';
+import settings from '../utils/questionSearch.json' with { type: 'json' };
 import { refLabel } from './data.js';
 
 const WEIGHED = 'this site, from its verses and the lexicons';
@@ -133,4 +136,46 @@ export async function entryOf(data, id, letter = '') {
     opposites: (near.o ?? []).map((n) => named[n]).filter(Boolean),
     only_the_original_shows: (lex.i ?? []).map(([kind, note, certainty, who]) => ({ kind, note, certainty, who_says: who })),
   });
+}
+
+const SIZE = 256;       // of the model's 768 numbers, as meaning_search.py keeps them
+const NOTHING_NEAR = 0.63;
+const SHOWN = 10;
+
+export async function wordsByMeaning(data, { meaning, language }) {
+  const phrase = String(meaning ?? '').trim();
+  if (!phrase || phrase.length > settings.longestQuestion)
+    throw new Error(`Say the meaning in 1 to ${settings.longestQuestion} letters, e.g. "someone who has lost their husband".`);
+  const initial = { hebrew: 'H', greek: 'G', '': '' }[String(language ?? '').trim().toLowerCase()];
+  if (initial === undefined) throw new Error('language is "Hebrew" or "Greek".');
+  const [numbers, packed, table, lines] = await Promise.all([
+    data.numbersOf(phrase).catch((e) => {
+      // The day's free allowance is spent, or the model is down or retired.
+      console.error('words_by_meaning:', e.code ?? e.name);
+      throw new Error("The search by meaning is not answering just now. Look the word up by its Strong's number with word_study, or by a verse with beneath_the_english.");
+    }),
+    data.bytes('assets/ask/words.bin'),
+    data.bytes('assets/ask/words-rows.bin'),
+    data.bytes('assets/ask/words-lines.txt'),
+  ]);
+  const near = nearnessFast(numbers.slice(0, SIZE), new Uint8Array(packed), new Float32Array(table));
+  const ends = new Uint32Array(table);
+  const kept = [];
+  for (let row = 0; row < near.length; row += 1) if (near[row] >= NOTHING_NEAR) kept.push(row);
+  kept.sort((a, b) => near[b] - near[a]);
+  const words = new Map();
+  const text = new TextDecoder();
+  for (const row of kept) {
+    if (words.size === SHOWN) break;
+    const line = text.decode(new Uint8Array(lines, row ? ends[3 * row - 1] : 0, ends[3 * row + 2] - (row ? ends[3 * row - 1] : 0)));
+    const [strongs, headword, transliteration, says, uses, english] = JSON.parse(line.split('\n').pop());
+    if (strongs.startsWith(initial) && !words.has(strongs))
+      words.set(strongs, filled({ strongs, headword, transliteration, meaning: says, uses, nearest_sense: english === says ? '' : english }));
+  }
+  return {
+    words: [...words.values()],
+    note: words.size
+      ? 'Found by a language model, the nearest first. Each is a lead: open it with word_study before relying on it.'
+      : 'No word comes near that. Try saying it another way.',
+  };
 }

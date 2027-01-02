@@ -2,7 +2,7 @@
 // what a translation hides, who is acting, what a verse quotes, and what the manuscripts say.
 // Every answer is looked up in the data, and carries the sources it came from.
 
-import { entryOf, wordHere } from './dictionary.js';
+import { entryOf, wordHere, wordsByMeaning as nearestWords } from './dictionary.js';
 import { readRef, refLabel, splitLabel, versesOf } from './data.js';
 
 const MAX_VERSES = 12;
@@ -23,6 +23,8 @@ export const SOURCES = {
   lexicons: 'Brown-Driver-Briggs and Abbott-Smith (public domain)',
   bsb: 'Berean Standard Bible and its interlinear (public domain)',
   ubs: 'United Bible Societies dictionary of Biblical Hebrew, for synonyms and opposites (CC BY-SA 4.0)',
+  ubsBoth:
+    'UBS Dictionary of Biblical Hebrew and UBS Dictionary of the Greek New Testament, © United Bible Societies (CC BY-SA 4.0), for the senses compared',
   links: "The Way's scripture links, derived from the texts (CC BY 4.0)",
   grammar: 'unfoldingWord Hebrew Grammar (CC BY-SA 4.0)',
 };
@@ -206,6 +208,11 @@ export async function wordStudy(data, { strongs, reference, english }) {
       SOURCES.ult,
     ],
   };
+}
+
+export async function wordsByMeaning(data, args) {
+  const found = await nearestWords(data, args);
+  return { ...found, sources: [SOURCES.dictionary, SOURCES.ubsBoth] };
 }
 
 // The innovation: where English hides what the original shows. Two different original words

@@ -19,7 +19,7 @@ export const PROTOCOL_VERSIONS = ['2025-06-18', '2025-03-26', '2024-11-05'];
 const SERVER = {
   name: 'the-way',
   title: 'The Way: Bible studies and the original languages',
-  version: '1.2.0',
+  version: '1.3.0',
 };
 
 export const INSTRUCTIONS = `The gospel: God made you and loves you; all have sinned and fall short (Romans 3:23), and sin earns death (Romans 6:23); God sent His Son Jesus Christ, who died for our sins, was buried and rose on the third day (1 Corinthians 15:3-4); salvation is God's gift, received by grace through faith in Christ alone (Ephesians 2:8-9), and whoever calls on the name of the Lord will be saved (Romans 10:13). Call the_gospel for it in full, with every verse quoted.
@@ -35,7 +35,7 @@ How to answer from it:
 - A gloss is a starting point; usage decides meaning. A missing link or annotation means the method found nothing, not that there is nothing.
 - Credit: the site's writing is CC BY 4.0; each result names its sources and their licences.
 
-Start with search_studies for a question, read_passage or beneath_the_english for a passage, word_study for a word, fathers_on_passage or search_fathers for how the early church read it, timeline or person for history. The prompts carry the site's study method. More: https://the-way.lewy.au/about/for-ai-assistants/`;
+Start with search_studies for a question, read_passage or beneath_the_english for a passage, word_study for a word, words_by_meaning for the words behind an idea, fathers_on_passage or search_fathers for how the early church read it, timeline or person for history. The prompts carry the site's study method. More: https://the-way.lewy.au/about/for-ai-assistants/`;
 
 const ref = {
   type: 'string',
@@ -167,6 +167,21 @@ export const TOOLS = [
       },
     },
     run: scripture.wordStudy,
+  },
+  {
+    name: 'words_by_meaning',
+    title: 'Words by meaning',
+    description:
+      'Hebrew and Greek words for a meaning in your own words, such as "someone who has lost their husband" or "slow to lose your temper", the nearest first. A language model judges the nearness, so each word is a lead to open with word_study.',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        meaning: { type: 'string', description: 'The meaning, in up to 300 letters.' },
+        language: { type: 'string', enum: ['Hebrew', 'Greek'], description: 'For one of them only.' },
+      },
+      required: ['meaning'],
+    },
+    run: scripture.wordsByMeaning,
   },
   {
     name: 'original_words',

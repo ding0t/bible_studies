@@ -6,6 +6,11 @@ import settings from './questionSearch.json' with { type: 'json' };
 
 const SHOWN = 5;
 
+export async function numbersOf(text, ai) {
+  const reply = await ai.run(settings.cloudflareModel, { input: [settings.questionPrefix + text] });
+  return reply.data[0].embedding.map((x) => Math.round(x * 1e4));
+}
+
 // A question can be private: it is never logged or stored, and it travels in the body because addresses are logged.
 export async function readQuestion(request, ai) {
   const refuse = (status, headers) => new Response(null, { status, headers });
@@ -16,16 +21,32 @@ export async function readQuestion(request, ai) {
   const question = (await request.text()).trim();
   if (!question || question.length > settings.longestQuestion) return refuse(400);
   try {
-    const reply = await ai.run(settings.cloudflareModel, {
-      input: [settings.questionPrefix + question],
-    });
-    const numbers = reply.data[0].embedding.map((x) => Math.round(x * 1e4));
-    return Response.json(numbers, { headers: { 'Cache-Control': 'no-store' } });
+    return Response.json(await numbersOf(question, ai), { headers: { 'Cache-Control': 'no-store' } });
   } catch (error) {
     // The day's free allowance is spent, or the model is down or retired.
     console.error('question search:', error.code ?? error.name);
     return refuse(503);
   }
+}
+
+// The same for the connector, which works it out inside the Worker: every byte's share is worked out once and then looked up,
+// a quarter of the work. `rows` has, for each row, 1 / the length of its numbers and its gain (meaning_search.py), then a third
+// value this leaves alone.
+export function nearnessFast(question, packed, rows) {
+  const size = Math.hypot(...question);
+  const wide = question.length / 2;
+  const share = new Float32Array(wide * 256);
+  for (let i = 0; i < wide; i += 1)
+    for (let byte = 0; byte < 256; byte += 1)
+      share[i * 256 + byte] =
+        (((byte >> 4) - 8) * question[2 * i] + ((byte & 15) - 8) * question[2 * i + 1]) / size;
+  const near = new Float32Array(rows.length / 3);
+  for (let row = 0, at = 0; row < near.length; row += 1) {
+    let dot = 0;
+    for (let i = 0; i < share.length; i += 256, at += 1) dot += share[i + packed[at]];
+    near[row] = dot * rows[3 * row] + rows[3 * row + 1];
+  }
+  return near;
 }
 
 // How near each packed row is to the question, from -1 to 1. A row's numbers are two to a byte, each from -7 to 7.

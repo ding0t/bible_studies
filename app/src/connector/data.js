@@ -8,7 +8,8 @@
 
 import { BOOK_ORDER, bookName, parseRef } from '../utils/scriptureRefs.js';
 
-export function createData(fetchText) {
+// `fetchBytes` reads a file as an ArrayBuffer, and `numbersOf` asks the model for a phrase's numbers: both are for words_by_meaning.
+export function createData(fetchText, { fetchBytes, numbersOf } = {}) {
   const cache = new Map();
 
   async function json(path) {
@@ -23,6 +24,8 @@ export function createData(fetchText) {
 
   return {
     text: (path) => fetchText(path),
+    bytes: (path) => fetchBytes(path),
+    numbersOf,
     json,
     chapter: (book, chapter) => json(`assets/lang/chapters/${book}/${chapter}.json`),
     lexicon: (id) =>

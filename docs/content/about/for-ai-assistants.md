@@ -42,7 +42,8 @@ HTTP, no sign-in) that a reader can add to Claude, ChatGPT or any assistant that
   every verse you are about to quote with its text. Run it before you answer.
 - **The original languages:** the Hebrew or Greek under every English word of a verse
   (`beneath_the_english`), a word's entry in the site's own dictionary, with the reason for its
-  meaning, its verses and its close words (`word_study`), what a
+  meaning, its verses and its close words (`word_study`),
+  the Hebrew and Greek words for an idea in your own words (`words_by_meaning`), what a
   translation hides in a passage, such as two Greek words for "love" in John 21:15-17
   (`hidden_distinctions`), who is acting in a verse (`who_is_acting`), what a verse quotes and
   whether it follows the Septuagint or the Hebrew (`quotation_trace`), and manuscript readings

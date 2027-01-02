@@ -8,12 +8,24 @@ import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { test } from 'node:test';
 
+import { closest } from '../utils/meaningSearch.js';
 import { createData } from './data.js';
 import { resolve } from './fathers.js';
 import { handleHttp, handleMessage, MAX_BATCH, MAX_BYTES, TOOLS } from './server.js';
 
 const SITE = process.env.CONNECTOR_SITE ?? join(import.meta.dirname, '../../../site');
-const data = createData((path) => readFile(join(SITE, path), 'utf8').catch(() => null));
+const bytes = async (path) => new Uint8Array(await readFile(join(SITE, path))).buffer;
+// The model is not here to ask, so a phrase gets the numbers of the widow's own sense.
+const numbersOf = async () => {
+  const { senses, size } = JSON.parse(await readFile(join(SITE, 'assets/ask/words.json'), 'utf8'));
+  const at = (senses.findIndex(([id]) => id === 'H490') * size) / 2;
+  const own = new Uint8Array(await bytes('assets/ask/words.bin')).subarray(at, at + size / 2);
+  return [...[...own].flatMap((byte) => [(byte >> 4) - 8, (byte & 15) - 8]), ...Array(512).fill(9)];
+};
+const data = createData((path) => readFile(join(SITE, path), 'utf8').catch(() => null), {
+  fetchBytes: bytes,
+  numbersOf,
+});
 
 async function rpc(method, params = {}) {
   const response = await handleMessage(data, { jsonrpc: '2.0', id: 1, method, params });
@@ -108,6 +120,20 @@ test('a verse names the word it has, where unlike words share the number', async
   assert.equal((await chesed('Proverbs 14:34')).gloss, 'disgrace');
   assert.match((await chesed('Psalm 136:1')).gloss, /^loving devotion/);
   assert.doesNotMatch((await chesed('Psalm 136:1')).gloss, /disgrace/);
+});
+
+test('words are found by meaning, in the language asked for, just as the Dictionary page finds them', async () => {
+  const { words } = await call('words_by_meaning', { meaning: 'someone who has lost their husband' });
+  assert.equal(words[0].strongs, 'H490');
+  assert.equal(words[0].meaning, 'widow');
+  const page = closest(
+    await numbersOf(),
+    JSON.parse(await readFile(join(SITE, 'assets/ask/words.json'), 'utf8')),
+    new Uint8Array(await bytes('assets/ask/words.bin'))
+  );
+  assert.deepEqual(words.map((w) => w.strongs), page.slice(0, 10).map((w) => w.id));
+  const greek = await call('words_by_meaning', { meaning: 'a widow', language: 'Greek' });
+  assert.ok(greek.words.length && greek.words.every((w) => w.strongs[0] === 'G'));
 });
 
 test('a meaning nobody has weighed is credited to its lexicon', async () => {

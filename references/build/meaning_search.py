@@ -7,12 +7,14 @@
 
 What the model reads for a word is each of its senses in the United Bible Societies' dictionaries, and what the author
 settled: the meaning with its reason, and the senses of a fuller entry. The page (app/src/utils/meaningSearch.js) compares
-a phrase with the numbers; the phrase itself is read by the Worker's /ask, as the home page's questions are.
+a phrase with the numbers; the phrase itself is read by the Worker's /ask, as the home page's questions are. The lookup
+bible_words_by_meaning (dictionary_lookup.py) and the connector's words_by_meaning (app/src/connector/dictionary.js) answer from the same files.
 
 The UBS explanations help the matching and are never shown. For God and for spirits even the matching goes without them,
 because one calls God's Spirit a force.
 """
 import argparse
+import json
 import math
 import re
 import tomllib
@@ -22,6 +24,7 @@ from pathlib import Path
 import numpy as np
 
 import close_words
+import export_dictionary
 import export_popups as popups
 import query
 import question_search
@@ -95,6 +98,18 @@ def export(words: Words) -> None:
     popups.dump(OUT / "words.json", {"from": word_fields.CREDIT, "nothingNear": NOTHING_NEAR, "size": SIZE,
                                        "senses": [[number, english, gain] for number, english, gain, _ in words.rows]})
     (OUT / "words.bin").write_bytes(words.packed.tobytes())
+    # For the connector, which has 10 ms to answer in: what it would else work out for every sense, and a line to read for each
+    # of the few it shows. A row is 1 / the length of its numbers, its gain, and where its line ends. The credit stands before the first line.
+    cards = {e[0]: e for e in json.loads((export_dictionary.OUT / "index.json").read_text(encoding="utf-8"))}
+    lines = [json.dumps([number, *cards[number][1:5], english], ensure_ascii=False, separators=(",", ":")).encode() for number, english, *_ in words.rows]
+    lines[0] = f"{word_fields.CREDIT}\n".encode() + lines[0]
+    steps = np.stack([words.packed >> 4, words.packed & 15]).astype(float) - 8
+    rows = np.zeros(len(lines), dtype=[("scale", "<f4"), ("gain", "<f4"), ("end", "<u4")])
+    rows["scale"] = 1 / np.sqrt((steps ** 2).sum(axis=(0, 2)))
+    rows["gain"] = [gain for _, _, gain, _ in words.rows]
+    rows["end"] = np.cumsum([len(line) for line in lines])
+    (OUT / "words-rows.bin").write_bytes(rows.tobytes())
+    (OUT / "words-lines.txt").write_bytes(b"".join(lines))
     print(f"{len(words.rows)} senses of {len({r[0] for r in words.rows})} words, {len(words.packed.tobytes()) / 1e6:.1f} MB")
 
 

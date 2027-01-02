@@ -5,17 +5,24 @@
 
 import { createData } from '../connector/data.js';
 import { handleHttp } from '../connector/server.js';
-import { readQuestion } from '../utils/questionSearch.js';
+import { numbersOf, readQuestion } from '../utils/questionSearch.js';
 import { recordVisit } from '../utils/visits.js';
 
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname === '/mcp' || url.pathname === '/mcp/') {
-      const data = createData(async (path) => {
-        const response = await env.ASSETS.fetch(new Request(new URL(`/${path}`, url.origin)));
-        return response.ok ? response.text() : null;
-      });
+      const asset = (path) => env.ASSETS.fetch(new Request(new URL(`/${path}`, url.origin)));
+      const data = createData(
+        async (path) => {
+          const response = await asset(path);
+          return response.ok ? response.text() : null;
+        },
+        {
+          fetchBytes: async (path) => (await asset(path)).arrayBuffer(),
+          numbersOf: (phrase) => numbersOf(phrase, env.AI),
+        }
+      );
       return handleHttp(request, data);
     }
     if (url.pathname === '/visit') return recordVisit(request, env.VISITS);
