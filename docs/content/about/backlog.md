@@ -5,7 +5,7 @@ description: "A public working list of study topics and research items still to 
 tags: ["backlog", "planning", "research", "development"]
 draft: false
 date_created: 2026-08-25
-date_modified: 2027-01-01
+date_modified: 2027-01-02
 ai_provider_models:
   - anthropic/claude-opus-5
   - anthropic/claude-opus-5.5
@@ -752,40 +752,18 @@ between a memorial and a ceremonial-cleansing reading, with a marked lean to cle
 
 The series page is live at [The Kingdom of Heaven Is Like…](../series/kingdom-of-heaven-is-like.md):
 Matthew's ten parables that open "the kingdom of heaven is like" (Matthew 13:24, 31, 33, 44, 45, 47;
-18:23; 20:1; 22:2; 25:1), with the scribe of Matthew 13:52 as an eleventh, in eight weeks. Five weeks
-are written (End of the Age, The Mustard Seed and the Leaven, The Treasure and the Pearl, The Scribe
-Trained for the Kingdom, The Parables of the Olivet Discourse). Three are planned and need a study
-each, next in Matthew's order the unforgiving servant; when one is published, swap its `planned:`
-line on the series page for `study:`.
+18:23; 20:1; 22:2; 25:1), with the scribe of Matthew 13:52 as an eleventh, in eight weeks. All eight
+are written; the last three were published 2026-12-27 and are under [Completed](#completed).
 
-Three of the ten open with ὡμοιώθη (*hōmoiōthē*, G3666), which the ESV renders "may be compared to"
-(Matthew 13:24; 18:23; 22:2): the weeds is written, and the other two are the unforgiving servant and
-the wedding feast. Weigh what the aorist adds in each, beside the present ὁμοία ἐστίν ("is like") of
-the others and the future ὁμοιωθήσεται ("will be like") of Matthew 25:1.
-
+- **The aorist ὡμοιώθη (*hōmoiōthē*, G3666).** Worked out for Matthew 18:23 and 22:2, in
+  [The Unforgiving Servant](../salvation/the-unforgiving-servant.md#may-be-compared-to) and
+  [The King's Invitation](../salvation/the-kings-invitation.md#told-to-men-who-had-made-up-their-minds).
+  Open: [The End of the Age](../last-things/end-of-the-age.md) does not mention it at Matthew 13:24.
 - **The mustard seed and the leaven (Matthew 13:31-33).** Published 2026-12-06 as
   [The Mustard Seed and the Leaven](../last-things/the-mustard-seed-and-the-leaven.md): growth,
   held as contested, with the warning reading's truths kept (settled by the author 2026-12-05). The
   Thousand Years cites Matthew 13:33 only as the postmillennial argument, so nothing conflicts. Open,
   the author's call: add the premillennial reply there (growth in the mystery age, beside the weeds).
-- **The unforgiving servant (Matthew 18:23-35).** Ten thousand talents against a hundred denarii,
-  the arithmetic verified from a primary source; "my heavenly Father" applies it (Matthew 18:35). The
-  question it answers is Peter's (Matthew 18:21-22). Link
-  [Forgive Us Our Debts](../christian-life/forgiveness.md) and
-  [Where Two or Three Are Gathered](../israel-and-church/where-two-or-three-are-gathered.md), which
-  cite it without treating it.
-- **The labourers in the vineyard (Matthew 20:1-16).** Framed by "the last will be first" (Matthew
-  19:30; 20:16), and told straight after Peter's "what then will we have?" (Matthew 19:27): it
-  answers the same chapter The Treasure and the Pearl reads against the merchant. The master's
-  "do you begrudge my generosity?" (Matthew 20:15) and a denarius as the day's agreed wage (Matthew
-  20:2).
-- **The wedding feast for the king's son (Matthew 22:1-14).** It follows the tenants (Matthew
-  21:33-46): servants sent, then the son, and here servants sent twice to the son's wedding (Matthew
-  22:3-4) before the invitation goes to the roads (Matthew 22:9). The Treasure and the Pearl's "God
-  came looking first" section already uses Matthew 22:4 and 22:9; link it. The wedding garment (Matthew
-  22:11-13) is treated in They Were Given White Robes. Read Luke 14:15-24 in its own setting before
-  comparing. Who the first guests and the later ones are touches Israel and the church: check the
-  conclusion against the [statement of faith](statement-of-faith.md) after the exegesis.
 
 ## 4. Salvation
 
@@ -1093,3 +1071,6 @@ Kept here so that an old reference like "work on 3.1" still resolves.
 | 5.11 | A prophetic chart for the future | [Charting End Times](../last-things/prophecy-chart.md) is now a study: the seventy weeks and the thousand years as the frame, the beast that joins them, a rule for testing any chart (counted, ordered, inferred) with its own plate, and Larkin's three charts tested by it, 2026-12-27. The timeline prints [the last days in order](/timeline/#last-days&view=chart) on one A4 sheet |
 | 0.6 (part) | Every reference names its book | 1,106 book names added to bare references across 79 pages, each chosen from its paragraph; validator Check 26 now warns on a bare reference, 2026-11-15 |
 | 2.1 | Prophecy and Jesus | The [Prophecies of Christ](../prophecies-of-christ.md) ledger with its explorer, and the series led by [Foretold Long Ago](../jesus/foretold-long-ago.md), with [Where Jesus Stopped Reading](../jesus/where-jesus-stopped-reading.md), [Known Before, Seen After](../jesus/known-before-seen-after.md) and [Weighing the Prophecies](../jesus/weighing-the-prophecies.md), published 2026-11-26 to 2026-11-28. Open research leads (rabbinic sources, scroll dates) stay in `references/study-state/prophecy-and-jesus.yml` |
+| 2.6 (part) | The unforgiving servant | [The Unforgiving Servant](../salvation/the-unforgiving-servant.md) (Matthew 18:23-35), published 2026-12-27 |
+| 2.6 (part) | The labourers in the vineyard | [The Labourers in the Vineyard](../salvation/the-labourers-in-the-vineyard.md) (Matthew 20:1-16), published 2026-12-27 |
+| 2.6 (part) | The wedding feast for the king's son | [The King's Invitation](../salvation/the-kings-invitation.md) (Matthew 22:1-14), published 2026-12-27; it completes the series |

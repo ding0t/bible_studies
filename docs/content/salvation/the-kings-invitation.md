@@ -8,7 +8,7 @@ draft: false
 primary_passage: "Matthew 22:1-14"
 bible_references: ["Matthew 21:23-46", "Matthew 22:15", "Matthew 23:34-39", "Matthew 10:11-15", "Matthew 5:45", "Matthew 8:10-12", "Matthew 7:21-23", "Matthew 22:34", "Matthew 24:22-31", "Matthew 25:30", "Matthew 20:13", "Matthew 26:50", "Luke 14:1-24", "Luke 19:41-44", "Zephaniah 1:7-8", "Isaiah 65:9-15", "Isaiah 61:10", "Isaiah 64:6", "Isaiah 25:6-9", "Zechariah 3:3-5", "Jeremiah 7:25-26", "2 Chronicles 36:15-16", "Hebrews 2:3", "Romans 3:19-24", "Romans 11:1-2", "Romans 10:13", "Romans 11:25-29", "Romans 13:14", "Galatians 3:27", "Acts 4:4", "Acts 6:7", "Acts 13:46-47", "Acts 14:1", "Isaiah 55:1", "Luke 12:20", "Romans 8:28-30", "John 6:37", "Revelation 3:17-18", "Revelation 19:7-9", "Revelation 22:17", "2 Corinthians 5:20"]
 date_created: 2026-12-27
-date_modified: 2026-12-27
+date_modified: 2027-01-02
 ai_provider_models:
   - anthropic/claude-opus-5.6
 ---
@@ -85,6 +85,8 @@ They knew whom He meant. "When the chief priests and the Pharisees heard his par
 
 So the first people to hear this parable were the invited guests, and they were refusing the invitation as He spoke.
 
+"The kingdom of heaven may be compared to a king" (Matthew 22:2, ESV), He begins. The Greek opens with ὡμοιώθη (*hōmoiōthē*, G3666), a past form: "has been likened". It can state what is always true of the kingdom. It can also mean that the kingdom has already become like this, because the Son has come and the servants have been sent. Which is meant is debated. Jesus' other wedding parable looks ahead: "Then the kingdom of heaven will be like ten virgins" (Matthew 25:1, ESV). [The Unforgiving Servant](the-unforgiving-servant.md#may-be-compared-to) sets the past, present and future openings side by side.
+
 The feast itself is one that Scripture had long promised, and [The Bride of Christ](../israel-and-church/bride-of-christ.md#7-married-and-feasting-still-ahead) follows it through to the marriage supper of the Lamb. This parable never mentions the bride. It looks at the guests.
 
 ## The King who sends, and sends again
@@ -105,7 +107,7 @@ A chapter later, still in the temple, Jesus uses it twice, once of Himself and o
 
 So the king sends more servants, with a longer message. He tells them what is on the table. "See, I have prepared my dinner, my oxen and my fat calves have been slaughtered, and everything is ready. Come" (Matthew 22:4, ESV).
 
-God had always done this. "I have persistently sent all my servants the prophets to them, day after day" (Jeremiah 7:25, ESV). And the reason He kept sending was "because he had compassion on his people" (2 Chronicles 36:15, ESV).
+God had always done this. "I have persistently sent all my servants the prophets to them, day after day" (Jeremiah 7:25, ESV). And the reason He kept sending was "because he had compassion on his people" (2 Chronicles 36:15, ESV). [The Treasure and the Pearl](the-treasure-and-the-pearl.md#god-came-looking-first) follows the God who goes out looking through Matthew's other parables.
 
 ### Two ways to refuse a king
 
