@@ -1,7 +1,7 @@
 {
   "name": "bible-studies-tools",
   "type": "module",
-  "version": "0.46.1",
+  "version": "0.47.0",
   "description": "Biblical studies with interactive timeline and dual calendar views (Gregorian & Zadok)",
   "engines": {
     "node": ">=22.12.0"
